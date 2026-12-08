@@ -1,0 +1,5 @@
+new_world_entry	table_entry	evidence
+0x058AC4	0x054744	selector 0x10 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer
+0x058B54	0x05469A	selector 0x08 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer
+0x058B90	0x0546BE	selector 0x14 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer
+0x058C28	0x0546AC	selector 0x18 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer

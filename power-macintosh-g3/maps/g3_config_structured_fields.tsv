@@ -1,0 +1,192 @@
+start	end_exclusive	field	value	evidence
+0x30C000	0x30D000	zeros	4096 bytes	bloco zerado que antecede ConfigInfo
+0x30D000	0x30D020	ChecksumByteLanes	47470699,51577548,34287622,42253663,45012163,58275946,36701749,44653645	oito somas de bytes por índice módulo 8, recalculadas para toda a ROM com o campo de 40 bytes zerado
+0x30D020	0x30D028	ChecksumWeightedSum	0x7B8375AF2E19914D	soma ponderada das oito lanes, reduzida a 64 bits
+0x30D028	0x30D02C	ROMImageBaseOffset	0xFFCF3000	deslocamento relativo à ConfigInfo, componente em 0x000000
+0x30D02C	0x30D030	ROMImageSize	0x00400000	campo com largura e posição da estrutura ConfigInfo
+0x30D030	0x30D034	ROMImageVersion	0x00000000	campo com largura e posição da estrutura ConfigInfo
+0x30D034	0x30D038	Mac68KROMOffset	0xFFCF3000	deslocamento relativo à ConfigInfo, componente em 0x000000
+0x30D038	0x30D03C	Mac68KROMSize	0x00300000	campo com largura e posição da estrutura ConfigInfo
+0x30D03C	0x30D040	ExceptionTableOffset	0xFFFF3000	deslocamento relativo à ConfigInfo, componente em 0x300000
+0x30D040	0x30D044	ExceptionTableSize	0x0000C000	campo com largura e posição da estrutura ConfigInfo
+0x30D044	0x30D048	HWInitCodeOffset	0x00013000	deslocamento relativo à ConfigInfo, componente em 0x320000
+0x30D048	0x30D04C	HWInitCodeSize	0x00000000	campo com largura e posição da estrutura ConfigInfo
+0x30D04C	0x30D050	KernelCodeOffset	0x00003000	deslocamento relativo à ConfigInfo, componente em 0x310000
+0x30D050	0x30D054	KernelCodeSize	0x00010000	campo com largura e posição da estrutura ConfigInfo
+0x30D054	0x30D058	EmulatorCodeOffset	0x00053000	deslocamento relativo à ConfigInfo, componente em 0x360000
+0x30D058	0x30D05C	EmulatorCodeSize	0x00020000	campo com largura e posição da estrutura ConfigInfo
+0x30D05C	0x30D060	OpcodeTableOffset	0x00073000	deslocamento relativo à ConfigInfo, componente em 0x380000
+0x30D060	0x30D064	OpcodeTableSize	0x00080000	campo com largura e posição da estrutura ConfigInfo
+0x30D064	0x30D074	BootstrapVersion	Boot Gossamer 0.	assinatura de versão de 16 bytes, campo de ConfigInfo
+0x30D074	0x30D078	BootVersionOffset	0x00000F00	campo com largura e posição da estrutura ConfigInfo
+0x30D078	0x30D07C	ECBOffset	0x00000100	campo com largura e posição da estrutura ConfigInfo
+0x30D07C	0x30D080	IplValueOffset	0x00000070	campo com largura e posição da estrutura ConfigInfo
+0x30D080	0x30D084	EmulatorEntryOffset	0x0000E6F4	offset somado à base $360000, entrada 0x36E6F4
+0x30D084	0x30D088	KernelTrapTableOffset	0x0000E740	offset somado a $360000, tabela de traps do kernel em 0x36E740
+0x30D088	0x30D08C	TestIntMaskInit	0x00200000	campo com largura e posição da estrutura ConfigInfo
+0x30D08C	0x30D090	ClearIntMaskInit	0xFF9FFFFF	campo com largura e posição da estrutura ConfigInfo
+0x30D090	0x30D094	PostIntMaskInit	0x00E00000	campo com largura e posição da estrutura ConfigInfo
+0x30D094	0x30D098	LA_InterruptCtl	0xF3000028	campo com largura e posição da estrutura ConfigInfo
+0x30D098	0x30D09C	InterruptHandlerKind	7	byte seletor e três bytes reservados zero
+0x30D09C	0x30D0A0	LA_InfoRecord	0x5FFFE000	campo com largura e posição da estrutura ConfigInfo
+0x30D0A0	0x30D0A4	LA_KernelData	0x68FFE000	campo com largura e posição da estrutura ConfigInfo
+0x30D0A4	0x30D0A8	LA_EmulatorData	0x68FFF000	campo com largura e posição da estrutura ConfigInfo
+0x30D0A8	0x30D0AC	LA_DispatchTable	0x68080000	base lógica usada pelo emulador para a tabela de 65.536 slots de 8 bytes
+0x30D0AC	0x30D0B0	LA_EmulatorCode	0x68060000	campo com largura e posição da estrutura ConfigInfo
+0x30D0B0	0x30D0B4	MacLowMemInitOffset	0x00000FD4	0x3103F8 e 0x310400 calculam o endereço relativo; 0x310404–0x310418 aplicam pares e param no zero
+0x30D0B4	0x30D0B8	PageAttributeInit	0x00000012	0x3102B8 lê esta word de atributos inicial de página
+0x30D0B8	0x30D0BC	PageMapInitSize	0x00000198	0x3102C4 lê o tamanho de PMDT; intervalo coincide até MacLowMemInit
+0x30D0BC	0x30D0C0	PageMapInitOffset	0x00000E3C	ConfigInfo PageMapInitOffset identifica o início dos registros PMDT de 8 bytes
+0x30D0C0	0x30D0C4	PageMapIRPOffset	0x00000058	slot PMDT para IRP, deslocamento da tabela PMDT
+0x30D0C4	0x30D0C8	PageMapKDPOffset	0x00000078	slot PMDT para KDP, deslocamento da tabela PMDT
+0x30D0C8	0x30D0CC	PageMapEDPOffset	0x00000070	slot PMDT para EDP, deslocamento da tabela PMDT
+0x30D0CC	0x30D0D4	SegMap32SupInit[0]	PMDT+0x008, SR=0x00000000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0D4	0x30D0DC	SegMap32SupInit[1]	PMDT+0x018, SR=0x00100000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0DC	0x30D0E4	SegMap32SupInit[2]	PMDT+0x028, SR=0x00200000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0E4	0x30D0EC	SegMap32SupInit[3]	PMDT+0x038, SR=0x00300000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0EC	0x30D0F4	SegMap32SupInit[4]	PMDT+0x048, SR=0x00400000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0F4	0x30D0FC	SegMap32SupInit[5]	PMDT+0x058, SR=0x00500000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D0FC	0x30D104	SegMap32SupInit[6]	PMDT+0x070, SR=0x00600000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D104	0x30D10C	SegMap32SupInit[7]	PMDT+0x0A8, SR=0x00700000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D10C	0x30D114	SegMap32SupInit[8]	PMDT+0x0C0, SR=0x00800000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D114	0x30D11C	SegMap32SupInit[9]	PMDT+0x0D8, SR=0x00900000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D11C	0x30D124	SegMap32SupInit[10]	PMDT+0x0F0, SR=0x00A00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D124	0x30D12C	SegMap32SupInit[11]	PMDT+0x108, SR=0x00B00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D12C	0x30D134	SegMap32SupInit[12]	PMDT+0x120, SR=0x00C00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D134	0x30D13C	SegMap32SupInit[13]	PMDT+0x138, SR=0x00D00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D13C	0x30D144	SegMap32SupInit[14]	PMDT+0x150, SR=0x00E00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D144	0x30D14C	SegMap32SupInit[15]	PMDT+0x168, SR=0x00F00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D14C	0x30D154	SegMap32UsrInit[0]	PMDT+0x008, SR=0x00000000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D154	0x30D15C	SegMap32UsrInit[1]	PMDT+0x018, SR=0x00100000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D15C	0x30D164	SegMap32UsrInit[2]	PMDT+0x028, SR=0x00200000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D164	0x30D16C	SegMap32UsrInit[3]	PMDT+0x038, SR=0x00300000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D16C	0x30D174	SegMap32UsrInit[4]	PMDT+0x048, SR=0x00400000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D174	0x30D17C	SegMap32UsrInit[5]	PMDT+0x058, SR=0x00500000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D17C	0x30D184	SegMap32UsrInit[6]	PMDT+0x070, SR=0x00600000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D184	0x30D18C	SegMap32UsrInit[7]	PMDT+0x0A8, SR=0x00700000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D18C	0x30D194	SegMap32UsrInit[8]	PMDT+0x0C0, SR=0x00800000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D194	0x30D19C	SegMap32UsrInit[9]	PMDT+0x0D8, SR=0x00900000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D19C	0x30D1A4	SegMap32UsrInit[10]	PMDT+0x0F0, SR=0x00A00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1A4	0x30D1AC	SegMap32UsrInit[11]	PMDT+0x108, SR=0x00B00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1AC	0x30D1B4	SegMap32UsrInit[12]	PMDT+0x120, SR=0x00C00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1B4	0x30D1BC	SegMap32UsrInit[13]	PMDT+0x138, SR=0x00D00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1BC	0x30D1C4	SegMap32UsrInit[14]	PMDT+0x150, SR=0x00E00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1C4	0x30D1CC	SegMap32UsrInit[15]	PMDT+0x168, SR=0x00F00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1CC	0x30D1D4	SegMap32CPUInit[0]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1D4	0x30D1DC	SegMap32CPUInit[1]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1DC	0x30D1E4	SegMap32CPUInit[2]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1E4	0x30D1EC	SegMap32CPUInit[3]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1EC	0x30D1F4	SegMap32CPUInit[4]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1F4	0x30D1FC	SegMap32CPUInit[5]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D1FC	0x30D204	SegMap32CPUInit[6]	PMDT+0x070, SR=0x00600000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D204	0x30D20C	SegMap32CPUInit[7]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D20C	0x30D214	SegMap32CPUInit[8]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D214	0x30D21C	SegMap32CPUInit[9]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D21C	0x30D224	SegMap32CPUInit[10]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D224	0x30D22C	SegMap32CPUInit[11]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D22C	0x30D234	SegMap32CPUInit[12]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D234	0x30D23C	SegMap32CPUInit[13]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D23C	0x30D244	SegMap32CPUInit[14]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D244	0x30D24C	SegMap32CPUInit[15]	PMDT+0x000, SR=0x00FFFFFF	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D24C	0x30D254	SegMap32OvlInit[0]	PMDT+0x008, SR=0x00000000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D254	0x30D25C	SegMap32OvlInit[1]	PMDT+0x018, SR=0x00100000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D25C	0x30D264	SegMap32OvlInit[2]	PMDT+0x028, SR=0x00200000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D264	0x30D26C	SegMap32OvlInit[3]	PMDT+0x038, SR=0x00300000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D26C	0x30D274	SegMap32OvlInit[4]	PMDT+0x048, SR=0x00400000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D274	0x30D27C	SegMap32OvlInit[5]	PMDT+0x058, SR=0x00500000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D27C	0x30D284	SegMap32OvlInit[6]	PMDT+0x070, SR=0x00600000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D284	0x30D28C	SegMap32OvlInit[7]	PMDT+0x0A8, SR=0x00700000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D28C	0x30D294	SegMap32OvlInit[8]	PMDT+0x0C0, SR=0x00800000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D294	0x30D29C	SegMap32OvlInit[9]	PMDT+0x0D8, SR=0x00900000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D29C	0x30D2A4	SegMap32OvlInit[10]	PMDT+0x0F0, SR=0x00A00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2A4	0x30D2AC	SegMap32OvlInit[11]	PMDT+0x108, SR=0x00B00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2AC	0x30D2B4	SegMap32OvlInit[12]	PMDT+0x120, SR=0x00C00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2B4	0x30D2BC	SegMap32OvlInit[13]	PMDT+0x138, SR=0x00D00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2BC	0x30D2C4	SegMap32OvlInit[14]	PMDT+0x150, SR=0x00E00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2C4	0x30D2CC	SegMap32OvlInit[15]	PMDT+0x168, SR=0x00F00000	segundo word inicializa SR; primeiro indexa registros PMDT de 8 bytes
+0x30D2CC	0x30D2D4	BATRangeInit[0]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2D4	0x30D2DC	BATRangeInit[1]	0xFFC0007F,0xFFCF3243	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2DC	0x30D2E4	BATRangeInit[2]	0x0000007F,0xFFCF3243	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2E4	0x30D2EC	BATRangeInit[3]	0x6800001F,0xFFFF3203	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2EC	0x30D2F4	BATRangeInit[4]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2F4	0x30D2FC	BATRangeInit[5]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D2FC	0x30D304	BATRangeInit[6]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D304	0x30D30C	BATRangeInit[7]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D30C	0x30D314	BATRangeInit[8]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D314	0x30D31C	BATRangeInit[9]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D31C	0x30D324	BATRangeInit[10]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D324	0x30D32C	BATRangeInit[11]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D32C	0x30D334	BATRangeInit[12]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D334	0x30D33C	BATRangeInit[13]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D33C	0x30D344	BATRangeInit[14]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D344	0x30D34C	BATRangeInit[15]	0x00000000,0x00000000	par BATU/BATL apontado pelos índices nibble de BatMap32 quando referenciado
+0x30D34C	0x30D350	BatMap32SupInit	0x13FF13FF	campo com largura e posição da estrutura ConfigInfo
+0x30D350	0x30D354	BatMap32UsrInit	0x13FF13FF	campo com largura e posição da estrutura ConfigInfo
+0x30D354	0x30D358	BatMap32CPUInit	0xF3FFF3FF	campo com largura e posição da estrutura ConfigInfo
+0x30D358	0x30D35C	BatMap32OvlInit	0x13FF13FF	campo com largura e posição da estrutura ConfigInfo
+0x30D35C	0x30D360	SharedMemoryAddr	0x00000000	0x31023C e 0x3102AC carregam a base de memória compartilhada
+0x30D360	0x30D364	PA_RelocatedLowMemInit	0x00000000	0x310098 e 0x310234 carregam a base LowMem realocada inicial
+0x30D364	0x30D368	OpenFWBundleOffset	0x00013000	deslocamento relativo à ConfigInfo, componente em 0x320000
+0x30D368	0x30D36C	OpenFWBundleSize	0x00030000	campo com largura e posição da estrutura ConfigInfo
+0x30D36C	0x30D370	LA_OpenFirmware	0xFF800000	campo com largura e posição da estrutura ConfigInfo
+0x30D370	0x30D374	PA_OpenFirmware	0x00400000	campo com largura e posição da estrutura ConfigInfo
+0x30D374	0x30D378	LA_HardwarePriv	0xFFF0C000	campo com largura e posição da estrutura ConfigInfo
+0x30D378	0x30DE3C	zeros	até PMDT	bytes nulos entre o fim fixo da ConfigInfo e a tabela page-map
+0x30DE3C	0x30DE44	PageMapInit[0]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE44	0x30DE4C	PageMapInit[1]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE4C	0x30DE54	PageMapInit[2]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE54	0x30DE5C	PageMapInit[3]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE5C	0x30DE64	PageMapInit[4]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE64	0x30DE6C	PageMapInit[5]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE6C	0x30DE74	PageMapInit[6]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE74	0x30DE7C	PageMapInit[7]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE7C	0x30DE84	PageMapInit[8]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE84	0x30DE8C	PageMapInit[9]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE8C	0x30DE94	PageMapInit[10]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE94	0x30DE9C	PageMapInit[11]	offset 0xFFFE, contagem-1 0x0000, página/flags 0x00000010	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DE9C	0x30DEA4	PageMapInit[12]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEA4	0x30DEAC	PageMapInit[13]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00001643	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEAC	0x30DEB4	PageMapInit[14]	offset 0x8FFF, contagem-1 0x0000, página/flags 0x00000010	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEB4	0x30DEBC	PageMapInit[15]	offset 0x8FFE, contagem-1 0x0000, página/flags 0x00000083	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEBC	0x30DEC4	PageMapInit[16]	offset 0x8060, contagem-1 0x001F, página/flags 0x00053303	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEC4	0x30DECC	PageMapInit[17]	offset 0x8080, contagem-1 0x007F, página/flags 0x00073303	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DECC	0x30DED4	PageMapInit[18]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DED4	0x30DEDC	PageMapInit[19]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEDC	0x30DEE4	PageMapInit[20]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEE4	0x30DEEC	PageMapInit[21]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEEC	0x30DEF4	PageMapInit[22]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEF4	0x30DEFC	PageMapInit[23]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DEFC	0x30DF04	PageMapInit[24]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x8000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF04	0x30DF0C	PageMapInit[25]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF0C	0x30DF14	PageMapInit[26]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF14	0x30DF1C	PageMapInit[27]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x9000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF1C	0x30DF24	PageMapInit[28]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF24	0x30DF2C	PageMapInit[29]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF2C	0x30DF34	PageMapInit[30]	offset 0x0000, contagem-1 0xFFFF, página/flags 0xA000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF34	0x30DF3C	PageMapInit[31]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF3C	0x30DF44	PageMapInit[32]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF44	0x30DF4C	PageMapInit[33]	offset 0x0000, contagem-1 0xFFFF, página/flags 0xB000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF4C	0x30DF54	PageMapInit[34]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF54	0x30DF5C	PageMapInit[35]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF5C	0x30DF64	PageMapInit[36]	offset 0x0000, contagem-1 0xFFFF, página/flags 0xC000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF64	0x30DF6C	PageMapInit[37]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF6C	0x30DF74	PageMapInit[38]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF74	0x30DF7C	PageMapInit[39]	offset 0x0000, contagem-1 0xFFFF, página/flags 0xD000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF7C	0x30DF84	PageMapInit[40]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF84	0x30DF8C	PageMapInit[41]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF8C	0x30DF94	PageMapInit[42]	offset 0x0000, contagem-1 0xFFFF, página/flags 0xE000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF94	0x30DF9C	PageMapInit[43]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DF9C	0x30DFA4	PageMapInit[44]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFA4	0x30DFAC	PageMapInit[45]	offset 0xF800, contagem-1 0x03FF, página/flags 0x00400012	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFAC	0x30DFB4	PageMapInit[46]	offset 0xFC00, contagem-1 0x02FF, página/flags 0xFFCF3343	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFB4	0x30DFBC	PageMapInit[47]	offset 0x3000, contagem-1 0x0000, página/flags 0xF3000028	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFBC	0x30DFC4	PageMapInit[48]	offset 0x0000, contagem-1 0xF00F, página/flags 0xF000002A	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFC4	0x30DFCC	PageMapInit[49]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A01	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFCC	0x30DFD4	PageMapInit[50]	offset 0x0000, contagem-1 0xFFFF, página/flags 0x00000A00	registro PMDT delimitado por PageMapInitOffset e PageMapInitSize
+0x30DFD4	0x30DFDC	LowMemInitPair	0x00000004 <- 0xFFC0002A	0x310400–0x310418 lê offset e valor e usa STWX sobre a base LowMem
+0x30DFDC	0x30DFE4	LowMemInitPair	0x00000C20 <- 0x028001E0	0x310400–0x310418 lê offset e valor e usa STWX sobre a base LowMem
+0x30DFE4	0x30DFEC	LowMemInitPair	0x00000104 <- 0x00000050	0x310400–0x310418 lê offset e valor e usa STWX sobre a base LowMem
+0x30DFEC	0x30DFF4	LowMemInitPair	0x00000824 <- 0x00000000	0x310400–0x310418 lê offset e valor e usa STWX sobre a base LowMem
+0x30DFF4	0x30DFFC	LowMemInitPair	0x000001D4 <- 0xF3016000	0x310400–0x310418 lê offset e valor e usa STWX sobre a base LowMem
+0x30DFFC	0x30E000	LowMemInitTerminator	0	0x310404 testa offset zero antes de ler outro valor
+0x30E000	0x310000	zeros	8192 bytes	cauda zerada do módulo de configuração

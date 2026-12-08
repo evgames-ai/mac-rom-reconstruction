@@ -1,0 +1,16 @@
+start	end_exclusive	classification	evidence
+0x32795C	0x33D728	fcode_tokens	32570 tokens e operandos desmontados na imagem 0x327954. 80 destinos de desvios em aberto.
+0x33D73C	0x33DF98	fcode_tokens	686 tokens e operandos desmontados na imagem 0x33D73C. 0 destinos de desvios em aberto.
+0x33DFAC	0x33E84F	fcode_tokens	611 tokens e operandos desmontados na imagem 0x33DFAC. 0 destinos de desvios em aberto.
+0x33E864	0x33F4F4	fcode_tokens	1014 tokens e operandos desmontados na imagem 0x33E864. 0 destinos de desvios em aberto.
+0x33F50C	0x33FAE9	fcode_tokens	511 tokens e operandos desmontados na imagem 0x33F504. 0 destinos de desvios em aberto.
+0x33FB04	0x34093E	fcode_tokens	1208 tokens e operandos desmontados na imagem 0x33FAFC. 4 destinos de desvios em aberto.
+0x34095C	0x340BCC	fcode_tokens	257 tokens e operandos desmontados na imagem 0x340954. 0 destinos de desvios em aberto.
+0x340BE4	0x3411B7	fcode_tokens	585 tokens e operandos desmontados na imagem 0x340BDC. 0 destinos de desvios em aberto.
+0x3411D4	0x3417F2	fcode_tokens	504 tokens e operandos desmontados na imagem 0x3411CC. 0 destinos de desvios em aberto.
+0x34180C	0x342299	fcode_tokens	893 tokens e operandos desmontados na imagem 0x341804. 2 destinos de desvios em aberto.
+0x3422AC	0x34323A	fcode_tokens	1310 tokens e operandos desmontados na imagem 0x3422AC. 0 destinos de desvios em aberto.
+0x34324C	0x344286	fcode_tokens	1197 tokens e operandos desmontados na imagem 0x34324C. 1 destinos de desvios em aberto.
+0x3442A4	0x3469CC	fcode_tokens	2948 tokens e operandos desmontados na imagem 0x34429C. 3 destinos de desvios em aberto.
+0x3469E4	0x348C84	fcode_tokens	3899 tokens e operandos desmontados na imagem 0x3469DC. 0 destinos de desvios em aberto.
+0x348C9C	0x34ADE5	fcode_tokens	3791 tokens e operandos desmontados na imagem 0x348C94. 0 destinos de desvios em aberto.

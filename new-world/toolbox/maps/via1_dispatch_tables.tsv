@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x015D80	0x015D82	instrucao_remontada	RTS instalado em múltiplos slots pelo descritor de interrupções; por exemplo $01A2 pelo registro $015F4A.
+0x015D88	0x015DA6	instrucao_remontada	Lê máscara VIA1, consulta $015DA8 e salta pelo endereço RAM selecionado; a origem do primeiro salto para este dispatcher permanece indeterminada.
+0x015DA8	0x015EA8	tabela	128 palavras indexadas em $015D9E pelo AND de status e máscara VIA1, limitado por $7F. Zero escolhe $01AE; caso contrário escolhe $0192 + quatro vezes o índice do primeiro bit ativo, do menos significativo ao maior.
+0x015F08	0x015F36	instrucao_remontada	Chamado em $00029E; primeiro laço segue os deslocamentos de grupos, segundo materializa cada vetor e avança o destino RAM em 4; JMP final usa a primeira entrada do descritor.
+0x015F36	0x015FBE	tabela	Grupos $015F36/$015F7E/$015F96 referenciados pelos registros $01601E–$016026.
+0x015FC2	0x01601A	tabela	Base obtida por $0DD8 + deslocamento no campo +$50; o valor inicial é consumido pelo JMP final do instalador. Os outros campos permanecem numerados.
+0x01601A	0x01602E	tabela	Quatro offsets de grupos e terminador consumidos por $015F16–$015F28.
+0x01606E	0x01608E	tabela	Grupo de RAM $0064, lido via primeiro registro $01601A.
+0x015ED4	0x015ED8	padding	quatro zeros depois de JMP (A2), antes da entrada instalada em $01B6
+0x015EE4	0x015EE8	padding	quatro zeros depois do BRA, antes da entrada instalada em $01C6
+0x015F06	0x015F08	padding	dois zeros depois de JMP (A2), antes do instalador
+0x015BD8	0x015BDC	estrutura	longword $420 lido em $015B46; laço $015B5C–$015B6A passa seus bytes como argumentos do trap $AAF3
+0x015BDC	0x015BE8	string	ASCII diagnostics terminado por NUL; PEA em $015B52 passa seu endereço ao trap $AAF3
+0x015FBE	0x015FC2	estrutura	longword 27 entre o terminador de grupo e a base alcançada pelo campo +$50; significado em aberto

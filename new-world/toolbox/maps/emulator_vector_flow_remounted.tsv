@@ -1,0 +1,1425 @@
+offset	mnemonic	operands	evidence
+0x360000	extsh	r5,r8	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x360004	b	.+24384	continuação de $360000
+0x365F44	add	r3,r3,r5	desvio direto em $360004
+0x365F48	blr		continuação de $365F44
+0x36C644	addi	r1,r1,8	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C648	bl	.-604	continuação de $36C644
+0x36C64C	lhz	r4,6(r1)	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C650	mr	r5,r31	continuação de $36C64C
+0x36C654	rlwimi	r5,r4,22,26,29	continuação de $36C650
+0x36C658	lwz	r5,2096(r5)	continuação de $36C654
+0x36C65C	lhz	r4,0(r1)	continuação de $36C658
+0x36C660	mtlr	r5	continuação de $36C65C
+0x36C664	lwz	r3,2(r1)	continuação de $36C660
+0x36C668	blrl		continuação de $36C664
+0x36C66C	addi	r1,r1,4	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C670	addi	r1,r1,8	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C674	bl	.-648	continuação de $36C670
+0x36C678	lha	r27,0(r3)	continuação após desvio ou chamada em $36C674
+0x36C67C	mr	r24,r3	continuação de $36C678
+0x36C680	rlwimi	r29,r24,20,11,11	continuação de $36C67C
+0x36C684	rlwimi	r29,r27,3,13,28	continuação de $36C680
+0x36C688	mtlr	r29	continuação de $36C684
+0x36C68C	lhau	r27,2(r24)	continuação de $36C688
+0x36C694	b	.+2624	continuação após desvio condicional ou chamada indireta em $36C690
+0x36C698	li	r6,56	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C69C	b	.+4164	continuação de $36C698
+0x36C6A8	rlwimi	r29,r27,3,13,28	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C6AC	mtlr	r29	continuação de $36C6A8
+0x36C6B0	lhau	r27,2(r24)	continuação de $36C6AC
+0x36C6B4	stw	r4,72(r31)	continuação de $36C6B0
+0x36C6BC	b	.+2584	continuação após desvio condicional ou chamada indireta em $36C6B8
+0x36C6C8	mtctr	r4	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C6CC	lwz	r4,72(r31)	continuação de $36C6C8
+0x36C6D0	bctr		continuação de $36C6CC
+0x36C7A0	bc	4,27,.+52	vetor write_continuation em emulator_movec.tsv
+0x36C7A4	mr	r1,r7	continuação após desvio ou chamada em $36C7A0
+0x36C7A8	b	.+44	continuação de $36C7A4
+0x36C7AC	bc	12,27,.+40	vetor write_continuation em emulator_movec.tsv
+0x36C7B0	mr	r1,r7	continuação após desvio ou chamada em $36C7AC
+0x36C7B4	b	.+32	continuação de $36C7B0
+0x36C944	mtcrf	12,r6	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C948	ori	r5,r30,22272	continuação de $36C944
+0x36C94C	rlwimi	r5,r6,24,24,27	continuação de $36C948
+0x36C950	bc	12,20,.+56	continuação de $36C94C
+0x36C954	mflr	r7	continuação após desvio ou chamada em $36C950
+0x36C958	lwz	r4,88(r31)	continuação de $36C954
+0x36C95C	bc	12,16,.+20	continuação de $36C958
+0x36C960	mtctr	r5	continuação após desvio ou chamada em $36C95C
+0x36C964	addi	r7,r7,8	continuação de $36C960
+0x36C968	mtlr	r7	continuação de $36C964
+0x36C96C	bctr		continuação de $36C968
+0x36C970	addi	r7,r7,20	desvio direto em $36C95C
+0x36C974	mtctr	r7	continuação de $36C970
+0x36C978	addi	r5,r5,8	continuação de $36C974
+0x36C97C	mtlr	r5	continuação de $36C978
+0x36C980	bctr		continuação de $36C97C
+0x36C988	mtctr	r5	desvio direto em $36C950
+0x36C98C	lwz	r4,92(r31)	continuação de $36C988
+0x36C990	bctr		continuação de $36C98C
+0x36C998	rlwimi	r29,r27,3,13,28	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36C99C	eieio		continuação de $36C998
+0x36C9A0	bl	.+4356	continuação de $36C99C
+0x36C9A4	bl	.+7588	continuação após desvio ou chamada em $36C9A0
+0x36C9A8	lwz	r4,2584(r31)	continuação após desvio ou chamada em $36C9A4
+0x36C9AC	mtctr	r4	continuação de $36C9A8
+0x36C9B0	bctrl		continuação de $36C9AC
+0x36C9B4	mtlr	r29	continuação após desvio condicional ou chamada indireta em $36C9B0
+0x36C9B8	lhau	r27,2(r24)	continuação de $36C9B4
+0x36C9C0	b	.+1812	continuação após desvio condicional ou chamada indireta em $36C9BC
+0x36D53C	lhz	r6,54(r1)	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36D540	srwi	r7,r6,12	continuação de $36D53C
+0x36D544	cmpwi	cr7,r7,14	continuação de $36D540
+0x36D548	lwz	r5,88(r1)	continuação de $36D544
+0x36D54C	bc	4,30,.-3764	continuação de $36D548
+0x36D550	ori	r25,r25,2048	continuação após desvio ou chamada em $36D54C
+0x36D554	lhz	r7,14(r1)	continuação de $36D550
+0x36D558	slwi	r7,r7,16	continuação de $36D554
+0x36D55C	mtcrf	64,r7	continuação de $36D558
+0x36D560	lwz	r7,2576(r31)	continuação de $36D55C
+0x36D564	bc	4,5,.+12	continuação de $36D560
+0x36D568	mtctr	r7	continuação após desvio ou chamada em $36D564
+0x36D56C	bctrl		continuação de $36D568
+0x36D570	lhz	r6,54(r1)	desvio direto em $36D564
+0x36D574	sth	r6,186(r31)	continuação de $36D570
+0x36D578	lhz	r7,10(r1)	continuação de $36D574
+0x36D57C	lwz	r6,28(r1)	continuação de $36D578
+0x36D580	mtcrf	15,r7	continuação de $36D57C
+0x36D584	stw	r5,388(r31)	continuação de $36D580
+0x36D588	lwz	r5,16(r1)	continuação de $36D584
+0x36D58C	sth	r7,188(r31)	continuação de $36D588
+0x36D590	bc	12,23,.+16	continuação de $36D58C
+0x36D594	rlwinm	r7,r6,31,27,31	continuação após desvio ou chamada em $36D590
+0x36D598	add	r5,r5,r7	continuação de $36D594
+0x36D59C	rlwinm	r6,r6,0,31,25	continuação de $36D598
+0x36D5A0	lwz	r7,20(r1)	desvio direto em $36D590
+0x36D5A4	stw	r5,372(r31)	continuação de $36D5A0
+0x36D5A8	lwz	r5,48(r1)	continuação de $36D5A4
+0x36D5AC	stw	r6,356(r31)	continuação de $36D5A8
+0x36D5B0	lwz	r6,40(r1)	continuação de $36D5AC
+0x36D5B4	stw	r7,380(r31)	continuação de $36D5B0
+0x36D5B8	lwz	r7,44(r1)	continuação de $36D5B4
+0x36D5BC	stw	r5,320(r31)	continuação de $36D5B8
+0x36D5C0	lhz	r5,8(r1)	continuação de $36D5BC
+0x36D5C4	stw	r6,360(r31)	continuação de $36D5C0
+0x36D5C8	lwz	r3,2(r1)	continuação de $36D5C4
+0x36D5CC	lhz	r6,12(r1)	continuação de $36D5C8
+0x36D5D0	addi	r24,r3,2	continuação de $36D5CC
+0x36D5D4	stw	r7,364(r31)	continuação de $36D5D0
+0x36D5D8	lwz	r7,32(r1)	continuação de $36D5D4
+0x36D5DC	sth	r5,184(r31)	continuação de $36D5D8
+0x36D5E0	lhz	r5,52(r1)	continuação de $36D5DC
+0x36D5E4	rlwimi	r29,r6,3,13,28	continuação de $36D5E0
+0x36D5E8	lhz	r6,14(r1)	continuação de $36D5E4
+0x36D5EC	stw	r7,108(r31)	continuação de $36D5E8
+0x36D5F0	lwz	r7,72(r1)	continuação de $36D5EC
+0x36D5F4	sth	r6,180(r31)	continuação de $36D5F0
+0x36D5F8	lwz	r6,60(r1)	continuação de $36D5F4
+0x36D5FC	sth	r5,182(r31)	continuação de $36D5F8
+0x36D600	lwz	r5,64(r1)	continuação de $36D5FC
+0x36D604	stw	r6,152(r31)	continuação de $36D600
+0x36D608	lwz	r6,68(r1)	continuação de $36D604
+0x36D60C	stw	r7,160(r31)	continuação de $36D608
+0x36D610	lwz	r7,84(r1)	continuação de $36D60C
+0x36D614	lwz	r3,56(r1)	continuação de $36D610
+0x36D618	stw	r6,156(r31)	continuação de $36D614
+0x36D61C	lwz	r6,80(r1)	continuação de $36D618
+0x36D620	stw	r7,396(r31)	continuação de $36D61C
+0x36D624	lwz	r27,76(r1)	continuação de $36D620
+0x36D628	stw	r6,168(r31)	continuação de $36D624
+0x36D62C	lhz	r4,0(r1)	continuação de $36D628
+0x36D630	addi	r1,r1,92	continuação de $36D62C
+0x36D634	bl	.-4680	continuação de $36D630
+0x36D638	crnand	gt,lt,eq	continuação após desvio ou chamada em $36D634
+0x36D63C	lwz	r4,152(r31)	continuação de $36D638
+0x36D640	lwz	r6,156(r31)	continuação de $36D63C
+0x36D644	lwz	r7,160(r31)	continuação de $36D640
+0x36D648	stw	r3,404(r31)	continuação de $36D644
+0x36D64C	stw	r4,412(r31)	continuação de $36D648
+0x36D650	lwz	r3,348(r31)	continuação de $36D64C
+0x36D654	lhz	r4,184(r31)	continuação de $36D650
+0x36D658	mtlr	r3	continuação de $36D654
+0x36D65C	mfxer	r3	continuação de $36D658
+0x36D660	rlwimi	r3,r4,0,16,31	continuação de $36D65C
+0x36D664	mtcrf	3,r4	continuação de $36D660
+0x36D668	rlwimi	r3,r4,24,0,0	continuação de $36D664
+0x36D66C	lhz	r4,186(r31)	continuação de $36D668
+0x36D670	crmove	so,4*cr7+so	continuação de $36D66C
+0x36D674	mtxer	r3	continuação de $36D670
+0x36D678	mtcrf	7,r4	continuação de $36D674
+0x36D67C	rlwimi	r26,r4,30,1,1	continuação de $36D678
+0x36D680	cror	4*cr2+lt,4*cr2+lt,4*cr5+gt	continuação de $36D67C
+0x36D684	rlwimi	r25,r4,0,20,23	continuação de $36D680
+0x36D688	rlwimi	r29,r25,11,11,11	continuação de $36D684
+0x36D68C	lwz	r3,168(r31)	continuação de $36D688
+0x36D690	cror	4*cr2+lt,4*cr2+lt,4*cr5+so	continuação de $36D68C
+0x36D694	lwz	r4,180(r31)	continuação de $36D690
+0x36D698	mtctr	r3	continuação de $36D694
+0x36D69C	li	r3,0	continuação de $36D698
+0x36D6A0	mtcrf	79,r4	continuação de $36D69C
+0x36D6A4	rlwinm	r25,r25,0,21,19	continuação de $36D6A0
+0x36D6A8	blr		continuação de $36D6A4
+0x36D920	mtcrf	64,r0	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36D928	b	.-2132	continuação após desvio condicional ou chamada indireta em $36D924
+0x36D92C	blr		vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36DAA4	crclr	4*cr1+so	desvio direto em $36C9A0
+0x36DAA8	crclr	4*cr1+eq	continuação de $36DAA4
+0x36DAAC	crclr	4*cr1+gt	continuação de $36DAA8
+0x36DAB0	crclr	4*cr1+lt	continuação de $36DAAC
+0x36DAB4	oris	r4,r0,0	continuação de $36DAB0
+0x36DAB8	ori	r4,r4,8695	continuação de $36DAB4
+0x36DABC	stw	r4,1816(r31)	continuação de $36DAB8
+0x36DAC0	oris	r4,r0,0	continuação de $36DABC
+0x36DAC4	ori	r4,r4,3584	continuação de $36DAC0
+0x36DAC8	stw	r4,1968(r31)	continuação de $36DAC4
+0x36DACC	oris	r4,r0,0	continuação de $36DAC8
+0x36DAD0	ori	r4,r4,1024	continuação de $36DACC
+0x36DAD4	stw	r4,1972(r31)	continuação de $36DAD0
+0x36DAD8	stw	r0,1824(r31)	continuação de $36DAD4
+0x36DADC	stw	r0,1828(r31)	continuação de $36DAD8
+0x36DAE0	stw	r0,1832(r31)	continuação de $36DADC
+0x36DAE4	stw	r0,1836(r31)	continuação de $36DAE0
+0x36DAE8	lis	r4,-32768	continuação de $36DAE4
+0x36DAEC	ori	r4,r4,1	continuação de $36DAE8
+0x36DAF0	stw	r4,1952(r31)	continuação de $36DAEC
+0x36DAF4	addis	r4,r30,1	continuação de $36DAF0
+0x36DAF8	stw	r4,2816(r31)	continuação de $36DAF4
+0x36DAFC	mtcrf	64,r0	continuação de $36DAF8
+0x36DB00	rlwimi	r25,r0,0,0,15	continuação de $36DAFC
+0x36DB04	rlwimi	r25,r0,0,21,21	continuação de $36DB00
+0x36DB08	stw	r0,1840(r31)	continuação de $36DB04
+0x36DB0C	stw	r0,1844(r31)	continuação de $36DB08
+0x36DB10	stw	r0,1848(r31)	continuação de $36DB0C
+0x36DB14	stw	r0,1852(r31)	continuação de $36DB10
+0x36DB18	ori	r5,r30,56142	continuação de $36DB14
+0x36DB1C	addi	r3,r31,2044	continuação de $36DB18
+0x36DB20	li	r4,151	continuação de $36DB1C
+0x36DB24	mtctr	r4	continuação de $36DB20
+0x36DB28	lhzu	r4,2(r5)	continuação de $36DB24
+0x36DB2C	or	r4,r4,r30	continuação de $36DB28
+0x36DB30	stwu	r4,4(r3)	continuação de $36DB2C
+0x36DB34	bc	16,0,.-12	continuação de $36DB30
+0x36DB38	lwz	r4,2816(r31)	continuação após desvio ou chamada em $36DB34
+0x36DB3C	ori	r3,r4,33196	continuação de $36DB38
+0x36DB40	stw	r3,2580(r31)	continuação de $36DB3C
+0x36DB44	ori	r3,r4,33192	continuação de $36DB40
+0x36DB48	stw	r3,2584(r31)	continuação de $36DB44
+0x36DB4C	b	.+308	continuação de $36DB48
+0x36DC80	addi	r3,r31,1856	desvio direto em $36DB4C
+0x36DC84	stw	r3,1800(r31)	continuação de $36DC80
+0x36DC88	ori	r3,r30,56560	continuação de $36DC84
+0x36DC8C	stw	r3,1804(r31)	continuação de $36DC88
+0x36DC90	stw	r3,1792(r31)	continuação de $36DC8C
+0x36DC94	stw	r3,1812(r31)	continuação de $36DC90
+0x36DC98	ori	r3,r30,58084	continuação de $36DC94
+0x36DC9C	stw	r3,1956(r31)	continuação de $36DC98
+0x36DCA0	li	r3,2311	continuação de $36DC9C
+0x36DCA4	stw	r3,1964(r31)	continuação de $36DCA0
+0x36DCA8	li	r3,6	continuação de $36DCA4
+0x36DCAC	stw	r3,1960(r31)	continuação de $36DCA8
+0x36DCB0	li	r3,96	continuação de $36DCAC
+0x36DCB4	mtctr	r3	continuação de $36DCB0
+0x36DCB8	addi	r3,r31,1792	continuação de $36DCB4
+0x36DCBC	stw	r0,-4(r3)	continuação de $36DCB8
+0x36DCC0	stwu	r0,-8(r3)	continuação de $36DCBC
+0x36DCC4	bc	16,0,.-8	continuação de $36DCC0
+0x36DCC8	stw	r3,1808(r31)	continuação após desvio ou chamada em $36DCC4
+0x36DCCC	lwz	r7,1960(r31)	continuação de $36DCC8
+0x36DCD0	stw	r7,0(r3)	continuação de $36DCCC
+0x36DCD4	stw	r7,64(r3)	continuação de $36DCD0
+0x36DCD8	mr	r3,r16	continuação de $36DCD4
+0x36DCDC	mr	r4,r17	continuação de $36DCD8
+0x36DCE0	mr	r5,r8	continuação de $36DCDC
+0x36DCE4	mr	r6,r9	continuação de $36DCE0
+0x36DCE8	mr	r7,r10	continuação de $36DCE4
+0x36DCEC	blr		continuação de $36DCE8
+0x36DD04	lhz	r3,8(r7)	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36DD08	lbz	r4,15(r7)	continuação de $36DD04
+0x36DD0C	cmplwi	cr4,r3,0	continuação de $36DD08
+0x36DD10	cmplwi	cr5,r4,1	continuação de $36DD0C
+0x36DD14	addi	r5,r7,10	continuação de $36DD10
+0x36DD18	addi	r1,r1,4	continuação de $36DD14
+0x36DD1C	bc	4,18,.+40	continuação de $36DD18
+0x36DD20	bc	12,20,.+160	continuação após desvio ou chamada em $36DD1C
+0x36DD24	bc	4,22,.+236	continuação após desvio ou chamada em $36DD20
+0x36DD28	lwz	r3,1808(r31)	continuação após desvio ou chamada em $36DD24
+0x36DD2C	lwz	r4,1792(r31)	continuação de $36DD28
+0x36DD30	addi	r7,r7,-2	continuação de $36DD2C
+0x36DD34	ori	r25,r25,2048	continuação de $36DD30
+0x36DD38	stw	r7,500(r3)	continuação de $36DD34
+0x36DD3C	stw	r5,492(r3)	continuação de $36DD38
+0x36DD40	b	.+720	continuação de $36DD3C
+0x36DD44	lbz	r4,7(r7)	desvio direto em $36DD1C
+0x36DD48	lhz	r6,6(r5)	continuação de $36DD44
+0x36DD4C	cmpwi	cr6,r4,0	continuação de $36DD48
+0x36DD50	mtcrf	1,r6	continuação de $36DD4C
+0x36DD54	mtctr	r3	continuação de $36DD50
+0x36DD58	bc	4,26,.+232	continuação de $36DD54
+0x36DD5C	mtlr	r5	continuação após desvio ou chamada em $36DD58
+0x36DD60	bc	12,29,.+64	continuação de $36DD5C
+0x36DD64	bc	12,20,.+92	continuação após desvio ou chamada em $36DD60
+0x36DD68	lbz	r4,25(r5)	continuação após desvio ou chamada em $36DD64
+0x36DD6C	bc	12,10,.+652	continuação de $36DD68
+0x36DD70	addi	r5,r5,20	continuação após desvio ou chamada em $36DD6C
+0x36DD74	cmplwi	cr5,r4,1	continuação de $36DD70
+0x36DD78	bc	0,20,.-16	continuação de $36DD74
+0x36DD7C	bc	12,20,.+68	continuação após desvio ou chamada em $36DD78
+0x36DD80	bc	12,22,.-88	continuação após desvio ou chamada em $36DD7C
+0x36DD84	bc	12,18,.+140	desvio direto em $36DDBC
+0x36DD88	cmpw	cr4,r0,r0	continuação após desvio ou chamada em $36DD84
+0x36DD8C	mflr	r5	continuação de $36DD88
+0x36DD90	lbz	r4,5(r5)	continuação de $36DD8C
+0x36DD94	mtctr	r3	continuação de $36DD90
+0x36DD98	cmplwi	cr5,r4,1	continuação de $36DD94
+0x36DD9C	bc	12,29,.-56	continuação de $36DD98
+0x36DDA0	bc	12,22,.-120	desvio direto em $36DD60
+0x36DDA4	lbz	r4,25(r5)	continuação após desvio ou chamada em $36DDA0
+0x36DDA8	bc	12,10,.+592	continuação de $36DDA4
+0x36DDAC	addi	r5,r5,20	continuação após desvio ou chamada em $36DDA8
+0x36DDB0	cmplwi	cr5,r4,1	continuação de $36DDAC
+0x36DDB4	bc	0,22,.-16	continuação de $36DDB0
+0x36DDB8	bc	12,22,.-144	continuação após desvio ou chamada em $36DDB4
+0x36DDBC	bc	12,21,.-56	continuação após desvio ou chamada em $36DDB8
+0x36DDC0	lhz	r6,6(r5)	desvio direto em $36DD20
+0x36DDC4	lwz	r24,8(r5)	continuação de $36DDC0
+0x36DDC8	mtcrf	1,r6	continuação de $36DDC4
+0x36DDCC	bc	12,31,.+56	continuação de $36DDC8
+0x36DDD0	lha	r27,0(r24)	continuação após desvio ou chamada em $36DDCC
+0x36DDD4	li	r3,1223	continuação de $36DDD0
+0x36DDD8	and	r3,r3,r25	continuação de $36DDD4
+0x36DDDC	cmpwi	cr7,r3,0	continuação de $36DDD8
+0x36DDE0	mtctr	r23	continuação de $36DDDC
+0x36DDE4	crand	4*cr1+gt,4*cr1+so,4*cr7+eq	continuação de $36DDE0
+0x36DDE8	rlwimi	r29,r24,20,11,11	continuação de $36DDE4
+0x36DDEC	rlwimi	r29,r27,3,13,28	continuação de $36DDE8
+0x36DDF0	mtlr	r29	continuação de $36DDEC
+0x36DDF4	lhau	r27,2(r24)	continuação de $36DDF0
+0x36DDF8	bgtctr	cr1	continuação de $36DDF4
+0x36DE00	b	.-3372	continuação após desvio condicional ou chamada indireta em $36DDFC
+0x36DE04	addi	r7,r7,-2	desvio direto em $36DDCC
+0x36DE08	lhaux	r27,r24,r7	continuação de $36DE04
+0x36DE0C	b	.-56	continuação de $36DE08
+0x36DE10	li	r4,1	desvio direto em $36DD24
+0x36DE14	b	.+32	continuação de $36DE10
+0x36DE18	li	r4,2	desvio direto em $36DE7C
+0x36DE1C	b	.+24	continuação de $36DE18
+0x36DE20	li	r4,3	desvio direto em $36DE94
+0x36DE24	b	.+16	continuação de $36DE20
+0x36DE28	li	r4,4	desvio direto em $36DEB4
+0x36DE2C	b	.+8	continuação de $36DE28
+0x36DE30	li	r4,5	desvio direto em $36DFF4
+0x36DE34	lha	r27,0(r24)	desvio direto em $36DE14
+0x36DE38	stwu	r7,-4(r1)	continuação de $36DE34
+0x36DE3C	b	.-4260	continuação de $36DE38
+0x36DE40	rlwinm	r6,r4,0,28,30	desvio direto em $36DD58
+0x36DE44	cmpwi	cr4,r6,8	continuação de $36DE40
+0x36DE48	cmpwi	cr5,r6,12	continuação de $36DE44
+0x36DE4C	oris	r6,r6,49154	continuação de $36DE48
+0x36DE50	rlwnm.	r6,r6,r6,0,0	continuação de $36DE4C
+0x36DE54	lbz	r6,1(r7)	continuação de $36DE50
+0x36DE58	rlwinm	r4,r4,27,29,30	continuação de $36DE54
+0x36DE5C	addi	r4,r4,14357	continuação de $36DE58
+0x36DE60	rlwnm	r4,r4,r4,27,28	continuação de $36DE5C
+0x36DE64	mtcrf	1,r6	continuação de $36DE60
+0x36DE68	slw	r6,r8,r4	continuação de $36DE64
+0x36DE6C	bc	12,18,.+20	continuação de $36DE68
+0x36DE70	slw	r6,r9,r4	continuação após desvio ou chamada em $36DE6C
+0x36DE74	bc	12,22,.+12	continuação de $36DE70
+0x36DE78	lwz	r6,4(r1)	continuação após desvio ou chamada em $36DE74
+0x36DE7C	bc	12,2,.-100	continuação de $36DE78
+0x36DE80	sraw	r6,r6,r4	desvio direto em $36DE6C
+0x36DE84	bc	4,31,.+52	continuação de $36DE80
+0x36DE88	lwz	r4,16(r5)	continuação após desvio ou chamada em $36DE84
+0x36DE8C	subfc	r4,r4,r6	continuação de $36DE88
+0x36DE90	cmplw	cr4,r4,r3	continuação de $36DE8C
+0x36DE94	bc	12,17,.-116	continuação de $36DE90
+0x36DE98	mulli	r4,r4,20	continuação após desvio ou chamada em $36DE94
+0x36DE9C	add	r5,r5,r4	continuação de $36DE98
+0x36DEA0	lwz	r3,16(r5)	continuação de $36DE9C
+0x36DEA4	lbz	r4,5(r5)	continuação de $36DEA0
+0x36DEA8	cmplw	cr4,r3,r6	continuação de $36DEA4
+0x36DEAC	cmplwi	cr5,r4,1	continuação de $36DEA8
+0x36DEB0	bc	12,18,.-400	continuação de $36DEAC
+0x36DEB4	b	.-140	continuação após desvio ou chamada em $36DEB0
+0x36DEB8	lwzu	r4,16(r5)	desvio direto em $36DE84
+0x36DEBC	cmpwi	cr5,r3,15	continuação de $36DEB8
+0x36DEC0	cmpw	cr4,r4,r6	continuação de $36DEBC
+0x36DEC4	bc	12,18,.+160	continuação de $36DEC0
+0x36DEC8	bc	12,20,.+140	continuação após desvio ou chamada em $36DEC4
+0x36DECC	addi	r4,r3,1	continuação após desvio ou chamada em $36DEC8
+0x36DED0	cntlzw	r27,r4	continuação de $36DECC
+0x36DED4	rlwnm	r4,r4,r27,1,31	continuação de $36DED0
+0x36DED8	srw	r4,r4,r27	continuação de $36DED4
+0x36DEDC	subfc	r3,r4,r3	continuação de $36DED8
+0x36DEE0	mulli	r4,r4,20	continuação de $36DEDC
+0x36DEE4	lwzux	r4,r5,r4	continuação de $36DEE0
+0x36DEE8	subfic	r27,r27,29	continuação de $36DEE4
+0x36DEEC	cmpw	cr4,r4,r6	continuação de $36DEE8
+0x36DEF0	mtctr	r27	continuação de $36DEEC
+0x36DEF4	li	r4,40	continuação de $36DEF0
+0x36DEF8	slw	r27,r4,r27	continuação de $36DEF4
+0x36DEFC	bc	12,16,.+12	continuação de $36DEF8
+0x36DF00	lhz	r3,8(r7)	continuação após desvio ou chamada em $36DEFC
+0x36DF04	addi	r5,r7,26	continuação de $36DF00
+0x36DF08	slwi	r3,r3,16	desvio direto em $36DEFC
+0x36DF0C	lwzx	r4,r5,r27	continuação de $36DF08
+0x36DF10	srwi	r27,r27,1	continuação de $36DF0C
+0x36DF14	cmpw	cr4,r4,r6	continuação de $36DF10
+0x36DF18	bc	0,16,.-12	continuação de $36DF14
+0x36DF1C	bc	4,16,.+36	continuação após desvio ou chamada em $36DF18
+0x36DF20	mfctr	r4	continuação após desvio ou chamada em $36DF1C
+0x36DF24	add	r5,r5,r27	continuação de $36DF20
+0x36DF28	cmpwi	cr4,r4,0	continuação de $36DF24
+0x36DF2C	add	r5,r5,r27	continuação de $36DF28
+0x36DF30	srw	r3,r3,r4	continuação de $36DF2C
+0x36DF34	addis	r3,r3,-4	continuação de $36DF30
+0x36DF38	slw	r3,r3,r4	continuação de $36DF34
+0x36DF3C	bc	4,18,.-48	continuação de $36DF38
+0x36DF40	lwz	r4,0(r5)	desvio direto em $36DF1C
+0x36DF44	srwi	r3,r3,16	continuação de $36DF40
+0x36DF48	cmpw	cr4,r4,r6	continuação de $36DF44
+0x36DF4C	mtctr	r3	continuação de $36DF48
+0x36DF50	bc	12,18,.+20	continuação de $36DF4C
+0x36DF54	lwzu	r4,20(r5)	desvio direto em $36DEC8
+0x36DF58	cmpw	cr4,r4,r6	continuação de $36DF54
+0x36DF5C	bc	8,16,.-8	continuação de $36DF58
+0x36DF60	bc	4,18,.+112	continuação após desvio ou chamada em $36DF5C
+0x36DF64	mfctr	r3	desvio direto em $36DEC4
+0x36DF68	cmpwi	cr4,r3,0	continuação de $36DF64
+0x36DF6C	addi	r4,r5,-16	continuação de $36DF68
+0x36DF70	li	r3,-1	continuação de $36DF6C
+0x36DF74	mtlr	r4	continuação de $36DF70
+0x36DF78	bc	12,18,.+64	continuação de $36DF74
+0x36DF7C	lwzu	r4,20(r5)	continuação após desvio ou chamada em $36DF78
+0x36DF80	addi	r3,r3,1	continuação de $36DF7C
+0x36DF84	cmpw	cr4,r4,r6	continuação de $36DF80
+0x36DF88	bc	8,18,.-12	continuação de $36DF84
+0x36DF8C	bc	12,18,.+44	continuação após desvio ou chamada em $36DF88
+0x36DF90	mflr	r5	desvio direto em $36DFC4
+0x36DF94	lbz	r4,5(r5)	continuação de $36DF90
+0x36DF98	cmplwi	cr4,r3,0	continuação de $36DF94
+0x36DF9C	cmplwi	cr5,r4,1	continuação de $36DF98
+0x36DFA0	bc	12,18,.-640	continuação de $36DF9C
+0x36DFA4	lhz	r6,6(r5)	continuação após desvio ou chamada em $36DFA0
+0x36DFA8	mtctr	r3	continuação de $36DFA4
+0x36DFAC	mtcrf	1,r6	continuação de $36DFA8
+0x36DFB0	bc	12,29,.-528	continuação de $36DFAC
+0x36DFB4	b	.-592	continuação após desvio ou chamada em $36DFB0
+0x36DFB8	lhz	r6,-10(r5)	desvio direto em $36DF78
+0x36DFBC	addic.	r3,r3,1	continuação de $36DFB8
+0x36DFC0	mtcrf	3,r6	continuação de $36DFBC
+0x36DFC4	bc	4,27,.-52	continuação de $36DFC0
+0x36DFC8	addi	r3,r3,-1	continuação após desvio ou chamada em $36DFC4
+0x36DFCC	bc	4,2,.-60	continuação de $36DFC8
+0x36DFD0	lhz	r3,8(r7)	desvio direto em $36DF60
+0x36DFD4	mulli	r3,r3,20	continuação de $36DFD0
+0x36DFD8	add	r3,r7,r3	continuação de $36DFD4
+0x36DFDC	lhz	r6,16(r3)	continuação de $36DFD8
+0x36DFE0	addi	r5,r3,10	continuação de $36DFDC
+0x36DFE4	lbz	r4,5(r5)	continuação de $36DFE0
+0x36DFE8	mtcrf	3,r6	continuação de $36DFE4
+0x36DFEC	cmplwi	cr5,r4,1	continuação de $36DFE8
+0x36DFF0	bc	12,27,.-720	continuação de $36DFEC
+0x36DFF4	b	.-452	continuação após desvio ou chamada em $36DFF0
+0x36DFF8	rlwinm	r25,r25,0,24,22	desvio direto em $36DDA8
+0x36DFFC	lhau	r27,-2(r24)	continuação de $36DFF8
+0x36E000	stwu	r7,-4(r1)	continuação de $36DFFC
+0x36E004	b	.-32640	continuação de $36E000
+0x36E288	lhz	r6,20(r1)	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36E28C	lbz	r5,791(r1)	continuação de $36E288
+0x36E290	cmpwi	cr7,r6,4864	continuação de $36E28C
+0x36E294	lwz	r7,8(r1)	continuação de $36E290
+0x36E298	bc	4,30,.-7168	continuação de $36E294
+0x36E29C	ori	r25,r25,2048	continuação após desvio ou chamada em $36E298
+0x36E2A0	mr	r24,r3	continuação de $36E29C
+0x36E2A4	stw	r7,108(r31)	continuação de $36E2A0
+0x36E2A8	li	r6,96	continuação de $36E2A4
+0x36E2AC	lwz	r5,1808(r31)	continuação de $36E2A8
+0x36E2B0	addi	r3,r1,792	continuação de $36E2AC
+0x36E2B4	mtctr	r6	continuação de $36E2B0
+0x36E2B8	addi	r5,r5,768	continuação de $36E2B4
+0x36E2BC	lwz	r6,-4(r3)	continuação de $36E2B8
+0x36E2C0	lwzu	r7,-8(r3)	continuação de $36E2BC
+0x36E2C4	stw	r6,-4(r5)	continuação de $36E2C0
+0x36E2C8	stwu	r7,-8(r5)	continuação de $36E2C4
+0x36E2CC	bc	16,0,.-16	continuação de $36E2C8
+0x36E2D0	lwz	r5,12(r1)	continuação após desvio ou chamada em $36E2CC
+0x36E2D4	lwz	r3,16(r1)	continuação de $36E2D0
+0x36E2D8	addi	r1,r1,792	continuação de $36E2D4
+0x36E2DC	mtlr	r5	continuação de $36E2D8
+0x36E2E0	b	.-7924	continuação de $36E2DC
+0x36E300	bc	4,6,.+16	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36E304	lwz	r4,2564(r31)	continuação após desvio ou chamada em $36E300
+0x36E308	mtctr	r4	continuação de $36E304
+0x36E30C	bctrl		continuação de $36E308
+0x36E310	b	.-33420	desvio direto em $36E300
+0x36E314	b	.-33424	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36E3D4	ori	r5,r30,22408	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36E3D8	rlwimi	r5,r27,24,25,27	continuação de $36E3D4
+0x36E3DC	mtlr	r5	continuação de $36E3D8
+0x36E3E0	clrrwi	r3,r3,4	continuação de $36E3DC
+0x36E3E4	lwz	r4,-16(r3)	continuação de $36E3E0
+0x36E3E8	lwz	r6,-12(r3)	continuação de $36E3E4
+0x36E3EC	lwz	r5,-8(r3)	continuação de $36E3E8
+0x36E3F0	lwz	r27,-4(r3)	continuação de $36E3EC
+0x36E3F4	clrrwi	r3,r7,4	continuação de $36E3F0
+0x36E3F8	stw	r4,0(r3)	continuação de $36E3F4
+0x36E3FC	stw	r6,4(r3)	continuação de $36E3F8
+0x36E400	stw	r5,8(r3)	continuação de $36E3FC
+0x36E404	stw	r27,12(r3)	continuação de $36E400
+0x36E408	lhau	r27,2(r24)	continuação de $36E404
+0x36E40C	addi	r7,r7,16	continuação de $36E408
+0x36E410	blr		continuação de $36E40C
+0x36E60C	ori	r4,r30,58660	vetor handler_rom_under_image_base em emulator_init_handlers.tsv
+0x36E610	stw	r4,2112(r31)	continuação de $36E60C
+0x36E614	ori	r5,r30,58934	continuação de $36E610
+0x36E618	addi	r3,r31,2200	continuação de $36E614
+0x36E61C	li	r4,40	continuação de $36E618
+0x36E620	mtctr	r4	continuação de $36E61C
+0x36E624	lhzu	r4,2(r5)	continuação de $36E620
+0x36E628	or	r4,r4,r30	continuação de $36E624
+0x36E62C	stwu	r4,4(r3)	continuação de $36E628
+0x36E630	bc	16,0,.-12	continuação de $36E62C
+0x36E634	b	.-34224	continuação após desvio ou chamada em $36E630
+0x370034	add	r23,r23,r5	desvio direto em $370C48
+0x370038	bcl	12,8,.+508	desvio direto em $37044C
+0x37003C	lwz	r3,2920(r31)	continuação após desvio ou chamada em $370038
+0x370040	sth	r30,4(r29)	continuação de $37003C
+0x370044	cmpwi	cr6,r3,0	continuação de $370040
+0x370048	cmpwi	cr7,r23,120	continuação de $370044
+0x37004C	bc	4,26,.+88	continuação de $370048
+0x370050	sth	r6,0(r29)	continuação após desvio ou chamada em $37004C
+0x370054	addi	r29,r29,12	continuação de $370050
+0x370058	bc	4,28,.+40	continuação de $370054
+0x370080	li	r3,1	desvio direto em $370058
+0x370084	sth	r3,2858(r31)	continuação de $370080
+0x370088	sth	r23,2(r29)	continuação de $370084
+0x37008C	ori	r6,r0,33536	continuação de $370088
+0x370090	li	r30,25392	continuação de $37008C
+0x370094	b	.+52	continuação de $370090
+0x370098	li	r30,25344	desvio direto em $3700EC
+0x37009C	sth	r30,4(r29)	continuação de $370098
+0x3700A0	b	.+92	continuação de $37009C
+0x3700A4	mr	r23,r3	desvio direto em $3700D8
+0x3700A8	lhz	r3,-12(r29)	continuação de $3700A4
+0x3700AC	rlwinm	r4,r6,2,21,21	continuação de $3700A8
+0x3700B0	andc	r6,r6,r4	continuação de $3700AC
+0x3700B4	rlwinm	r6,r6,24,29,29	continuação de $3700B0
+0x3700B8	stw	r0,2920(r31)	continuação de $3700B4
+0x3700BC	or	r3,r3,r6	continuação de $3700B8
+0x3700C0	sth	r3,-12(r29)	continuação de $3700BC
+0x3700C4	b	.-104	continuação de $3700C0
+0x3700C8	lwz	r3,2920(r31)	desvio direto em $370508
+0x3700CC	lhz	r4,2(r29)	continuação de $3700C8
+0x3700D0	cmpwi	cr6,r3,0	continuação de $3700CC
+0x3700D4	sth	r30,4(r29)	continuação de $3700D0
+0x3700D8	bc	5,26,.-52	continuação de $3700D4
+0x3700DC	ori	r6,r6,33536	continuação após desvio ou chamada em $3700D8
+0x3700E0	mtcrf	8,r6	continuação de $3700DC
+0x3700E4	sth	r6,0(r29)	continuação de $3700E0
+0x3700E8	stw	r4,2852(r31)	continuação de $3700E4
+0x3700EC	bc	12,17,.-84	continuação de $3700E8
+0x3700F0	bc	4,18,.+12	continuação após desvio ou chamada em $3700EC
+0x3700F4	addi	r29,r29,12	continuação após desvio ou chamada em $3700F0
+0x3700F8	sth	r23,2(r29)	continuação de $3700F4
+0x3700FC	bcl	12,8,.+312	desvio direto em $3700F0
+0x370100	lhz	r3,2858(r31)	continuação após desvio ou chamada em $3700FC
+0x370104	cmpwi	cr7,r3,0	continuação de $370100
+0x370108	lwz	r6,2836(r31)	continuação de $370104
+0x37010C	bc	12,30,.+36	continuação de $370108
+0x370110	lwz	r4,2860(r31)	continuação após desvio ou chamada em $37010C
+0x370114	addi	r3,r7,30124	continuação de $370110
+0x370118	subf	r3,r4,r3	continuação de $370114
+0x37011C	rlwinm	r3,r3,0,6,29	continuação de $370118
+0x370120	oris	r3,r3,18432	continuação de $37011C
+0x370124	stw	r3,0(r4)	continuação de $370120
+0x370128	addi	r4,r4,4	continuação de $370124
+0x37012C	stw	r4,2860(r31)	continuação de $370128
+0x370130	lwz	r4,2860(r31)	desvio direto em $37010C
+0x370134	lhz	r3,2856(r31)	continuação de $370130
+0x370138	add	r4,r3,r4	continuação de $370134
+0x37013C	stw	r4,2860(r31)	continuação de $370138
+0x370140	li	r3,3072	continuação de $37013C
+0x370144	addi	r29,r29,-12	continuação de $370140
+0x370148	cmplw	cr7,r29,r6	continuação de $370144
+0x37014C	b	.+44	continuação de $370148
+0x370150	lhz	r4,0(r29)	desvio direto em $37017C
+0x370154	and	r5,r4,r3	continuação de $370150
+0x370158	andc	r3,r3,r4	continuação de $370154
+0x37015C	rlwimi	r4,r5,28,24,25	continuação de $370158
+0x370160	rlwinm	r5,r4,2,20,21	continuação de $37015C
+0x370164	rlwimi	r4,r3,0,20,21	continuação de $370160
+0x370168	or	r3,r3,r5	continuação de $370164
+0x37016C	sth	r4,0(r29)	continuação de $370168
+0x370170	addi	r29,r29,-12	continuação de $37016C
+0x370174	cmplw	cr7,r29,r6	continuação de $370170
+0x370178	bcl	12,8,.+188	desvio direto em $37014C
+0x37017C	bc	4,28,.-44	continuação após desvio ou chamada em $370178
+0x370180	lwz	r30,2860(r31)	continuação após desvio ou chamada em $37017C
+0x370184	addi	r7,r7,4280	continuação de $370180
+0x370188	addi	r30,r30,-4	continuação de $370184
+0x37018C	bcl	12,8,.+168	continuação de $370188
+0x370190	addi	r29,r29,12	continuação após desvio ou chamada em $37018C
+0x370194	lha	r3,4(r29)	continuação de $370190
+0x370198	lwz	r4,2848(r31)	continuação de $370194
+0x37019C	lhz	r23,2(r29)	continuação de $370198
+0x3701A0	subf	r4,r4,r30	continuação de $37019C
+0x3701A4	addi	r4,r4,4	continuação de $3701A0
+0x3701A8	sth	r4,4(r29)	continuação de $3701A4
+0x370234	lhz	r5,2870(r31)	desvio direto em $370038
+0x370238	cmpwi	cr6,r5,0	continuação de $370234
+0x37023C	bnelr	cr6	continuação de $370238
+0x370240	addi	r24,r24,2	continuação após desvio condicional ou chamada indireta em $37023C
+0x370244	crclr	4*cr1+lt	continuação de $370240
+0x370248	lwz	r29,116(r31)	continuação de $370244
+0x37024C	lwz	r30,120(r31)	continuação de $370248
+0x370250	b	.+30172	continuação de $37024C
+0x370714	addi	r23,r23,2	desvio direto em $3706F4
+0x370718	bc	12,25,.+20	continuação de $370714
+0x37071C	addi	r30,r30,4	continuação após desvio ou chamada em $370718
+0x370720	bc	4,24,.+12	continuação de $37071C
+0x370724	addi	r23,r23,2	continuação após desvio ou chamada em $370720
+0x370728	addi	r30,r30,4	continuação de $370724
+0x37072C	addi	r4,r4,-2	desvio direto em $370718
+0x370730	cmplwi	cr4,r4,1	continuação de $37072C
+0x370734	addi	r5,r7,3640	continuação de $370730
+0x370738	bc	4,17,.+8	continuação de $370734
+0x37073C	li	r6,1024	continuação após desvio ou chamada em $370738
+0x370740	lbzx	r4,r5,r3	desvio direto em $370738
+0x370744	mtcrf	1,r4	continuação de $370740
+0x370748	add	r23,r23,r4	continuação de $370744
+0x37074C	bcl	12,31,.+2192	continuação de $370748
+0x370750	b	.-1816	continuação após desvio ou chamada em $37074C
+0x370754	mtcrf	1,r4	desvio direto em $3702F8
+0x370758	add	r23,r23,r4	continuação de $370754
+0x37075C	bcl	12,31,.+2208	continuação de $370758
+0x370760	b	.-1832	continuação após desvio ou chamada em $37075C
+0x370764	lhzx	r3,r24,r23	desvio direto em $3702CC
+0x370768	cmpwi	cr7,r3,26364	continuação de $370764
+0x37076C	bnelr	cr7	continuação de $370768
+0x370770	li	r4,1	continuação após desvio condicional ou chamada indireta em $37076C
+0x370774	lhz	r3,2856(r31)	continuação de $370770
+0x370778	sth	r4,2858(r31)	continuação de $370774
+0x37077C	sth	r3,6(r29)	continuação de $370778
+0x370780	addi	r3,r3,12	continuação de $37077C
+0x370784	sth	r3,2856(r31)	continuação de $370780
+0x370788	li	r30,5792	continuação de $370784
+0x37078C	li	r6,9216	continuação de $370788
+0x370790	addi	r23,r23,2	continuação de $37078C
+0x370794	b	.-1884	continuação de $370790
+0x370798	subf	r23,r4,r23	desvio direto em $37031C
+0x37079C	cmpwi	cr4,r3,59	continuação de $370798
+0x3707A0	rlwinm	r3,r3,29,29,31	continuação de $37079C
+0x3707A4	bc	12,18,.+2172	continuação de $3707A0
+0x3707A8	cmpwi	cr4,r3,6	continuação após desvio ou chamada em $3707A4
+0x3707AC	bc	12,18,.+12	continuação de $3707A8
+0x3707B0	li	r6,17152	continuação após desvio ou chamada em $3707AC
+0x3707B4	b	.-1772	continuação de $3707B0
+0x3707B8	lhzx	r5,r24,r23	desvio direto em $3707AC
+0x3707BC	cmplwi	cr4,r27,12080	continuação de $3707B8
+0x3707C0	cmplwi	cr5,r5,33250	continuação de $3707BC
+0x3707C4	bc	4,18,.+2140	continuação de $3707C0
+0x3707C8	bc	4,22,.+2136	continuação após desvio ou chamada em $3707C4
+0x3707CC	addi	r23,r23,6	continuação após desvio ou chamada em $3707C8
+0x3707D0	li	r30,5132	continuação de $3707CC
+0x3707D4	b	.-1948	continuação de $3707D0
+0x3707D8	rlwinm	r3,r27,0,16,25	desvio direto em $37088C
+0x3707DC	cmpwi	cr7,r3,17088	continuação de $3707D8
+0x3707E0	cmpwi	cr6,r3,17600	continuação de $3707DC
+0x3707E4	bc	12,30,.+12	continuação de $3707E0
+0x3707E8	bc	12,26,.+44	continuação após desvio ou chamada em $3707E4
+0x3707EC	b	.-1080	continuação após desvio ou chamada em $3707E8
+0x3707F0	li	r30,6400	desvio direto em $3707E4
+0x3707F4	clrlwi	r3,r27,26	continuação de $3707F0
+0x3707F8	addi	r5,r7,3640	continuação de $3707F4
+0x3707FC	lbzx	r4,r5,r3	continuação de $3707F8
+0x370800	li	r6,768	continuação de $3707FC
+0x370804	mtcrf	1,r4	continuação de $370800
+0x370808	add	r23,r23,r4	continuação de $370804
+0x37080C	bcl	12,31,.+2000	continuação de $370808
+0x370810	b	.-2008	continuação após desvio ou chamada em $37080C
+0x370814	li	r30,6500	desvio direto em $3707E8
+0x370818	clrlwi	r3,r27,26	continuação de $370814
+0x37081C	addi	r5,r7,3512	continuação de $370818
+0x370820	lbzx	r4,r5,r3	continuação de $37081C
+0x370824	li	r6,3072	continuação de $370820
+0x370828	mtcrf	1,r4	continuação de $370824
+0x37082C	add	r23,r23,r4	continuação de $370828
+0x370830	bcl	12,31,.+1964	continuação de $37082C
+0x370834	b	.-2044	continuação após desvio ou chamada em $370830
+0x370838	li	r30,22712	desvio direto em $37038C
+0x37083C	clrlwi	r3,r27,26	continuação de $370838
+0x370840	addi	r5,r7,4216	continuação de $37083C
+0x370844	lbzx	r4,r5,r3	continuação de $370840
+0x370848	mr	r6,r0	continuação de $370844
+0x37084C	mtcrf	1,r4	continuação de $370848
+0x370850	add	r23,r23,r4	continuação de $37084C
+0x370854	bcl	12,31,.+8	continuação de $370850
+0x370858	b	.-2080	continuação após desvio ou chamada em $370854
+0x37085C	rlwinm	r5,r27,0,16,28	desvio direto em $370854
+0x370860	cmpwi	cr4,r5,18880	continuação de $37085C
+0x370864	bc	4,18,.+1912	continuação de $370860
+0x370868	subf	r23,r4,r23	continuação após desvio ou chamada em $370864
+0x37086C	li	r30,22676	continuação de $370868
+0x370870	li	r6,1024	continuação de $37086C
+0x370874	b	.-2108	continuação de $370870
+0x370878	clrlwi	r3,r27,26	desvio direto em $370398
+0x37087C	bc	12,23,.-1224	continuação de $370878
+0x370880	crand	4*cr6+eq,4*cr6+gt,4*cr6+lt	continuação após desvio ou chamada em $37087C
+0x370884	addi	r5,r7,3640	continuação de $370880
+0x370888	lbzx	r4,r5,r3	continuação de $370884
+0x37088C	bc	13,26,.-180	continuação de $370888
+0x370890	li	r6,1024	continuação após desvio ou chamada em $37088C
+0x370894	bc	12,22,.+20	continuação de $370890
+0x370898	li	r6,3072	continuação após desvio ou chamada em $370894
+0x37089C	li	r30,16308	continuação de $370898
+0x3708A0	bc	4,21,.-1260	continuação de $37089C
+0x3708A4	b	.+16	continuação após desvio ou chamada em $3708A0
+0x3708A8	li	r30,6200	desvio direto em $370894
+0x3708AC	bc	4,21,.+8	continuação de $3708A8
+0x3708B0	li	r30,19012	continuação após desvio ou chamada em $3708AC
+0x3708B4	mtcrf	1,r4	desvio direto em $3708AC
+0x3708B8	rlwinm	r3,r27,28,28,29	continuação de $3708B4
+0x3708BC	add	r30,r30,r3	continuação de $3708B8
+0x3708C0	add	r23,r23,r4	continuação de $3708BC
+0x3708C4	clrlwi	r3,r27,26	continuação de $3708C0
+0x3708C8	bcl	12,31,.+1788	continuação de $3708C4
+0x3708CC	b	.-2196	continuação após desvio ou chamada em $3708C8
+0x3708D0	rlwinm	r3,r27,29,27,31	desvio direto em $37039C
+0x3708D4	bc	12,24,.+96	continuação de $3708D0
+0x3708D8	cmpwi	cr4,r3,1	continuação após desvio ou chamada em $3708D4
+0x3708DC	bc	12,25,.+24	continuação de $3708D8
+0x3708E0	bc	4,18,.-1324	continuação após desvio ou chamada em $3708DC
+0x3708E4	li	r30,22896	continuação após desvio ou chamada em $3708E0
+0x3708E8	li	r6,0	continuação de $3708E4
+0x3708EC	addi	r23,r23,4	continuação de $3708E8
+0x3708F0	b	.-2232	continuação de $3708EC
+0x3708F4	li	r30,22744	desvio direto em $3708DC
+0x3708F8	clrlwi	r3,r27,26	continuação de $3708F4
+0x3708FC	addi	r5,r7,4216	continuação de $3708F8
+0x370900	lbzx	r4,r5,r3	continuação de $3708FC
+0x370904	mr	r6,r0	continuação de $370900
+0x370908	mtcrf	1,r4	continuação de $370904
+0x37090C	add	r23,r23,r4	continuação de $370908
+0x370910	bcl	12,31,.+8	continuação de $37090C
+0x370914	b	.-2268	continuação após desvio ou chamada em $370910
+0x370918	rlwinm	r5,r27,0,16,28	desvio direto em $370910
+0x37091C	cmpwi	cr4,r5,18496	continuação de $370918
+0x370920	bc	4,18,.+1724	continuação de $37091C
+0x370924	subf	r23,r4,r23	continuação após desvio ou chamada em $370920
+0x370928	li	r30,22548	continuação de $370924
+0x37092C	li	r6,1024	continuação de $370928
+0x370930	b	.-2296	continuação de $37092C
+0x370934	clrlwi	r3,r27,26	desvio direto em $3708D4
+0x370938	li	r30,6644	continuação de $370934
+0x37093C	rlwinm	r4,r27,28,29,29	continuação de $370938
+0x370940	add	r30,r30,r4	continuação de $37093C
+0x370944	addi	r5,r7,4152	continuação de $370940
+0x370948	lbzx	r4,r5,r3	continuação de $370944
+0x37094C	addi	r23,r23,2	continuação de $370948
+0x370950	mr	r6,r0	continuação de $37094C
+0x370954	mtcrf	1,r4	continuação de $370950
+0x370958	add	r23,r23,r4	continuação de $370954
+0x37095C	bcl	12,31,.+8	continuação de $370958
+0x370960	b	.-2344	continuação após desvio ou chamada em $37095C
+0x370964	rlwinm	r5,r27,29,29,31	desvio direto em $37095C
+0x370968	cmpwi	cr4,r5,0	continuação de $370964
+0x37096C	bc	4,18,.+1624	continuação de $370968
+0x370970	subf	r23,r4,r23	continuação após desvio ou chamada em $37096C
+0x370974	addi	r23,r23,-2	continuação de $370970
+0x370978	li	r30,22660	continuação de $370974
+0x37097C	bc	12,25,.+8	continuação de $370978
+0x370980	li	r30,22604	continuação após desvio ou chamada em $37097C
+0x370984	li	r6,1024	desvio direto em $37097C
+0x370988	b	.-2384	continuação de $370984
+0x37098C	bc	12,24,.+112	desvio direto em $3703A4
+0x370990	bc	4,26,.+64	continuação após desvio ou chamada em $37098C
+0x370994	cmpwi	cr4,r27,20085	continuação após desvio ou chamada em $370990
+0x370998	cmpwi	cr7,r27,20084	continuação de $370994
+0x37099C	li	r6,8192	continuação de $370998
+0x3709A0	bc	12,18,.+28	continuação de $37099C
+0x3709A4	cmpwi	cr4,r27,20081	continuação após desvio ou chamada em $3709A0
+0x3709A8	bc	12,30,.+28	continuação de $3709A4
+0x3709AC	bc	4,18,.-1528	continuação após desvio ou chamada em $3709A8
+0x3709B0	li	r30,22536	continuação após desvio ou chamada em $3709AC
+0x3709B4	mr	r6,r0	continuação de $3709B0
+0x3709B8	b	.-2432	continuação de $3709B4
+0x3709BC	li	r30,25036	desvio direto em $3709A0
+0x3709C0	b	.-2296	continuação de $3709BC
+0x3709C4	li	r30,24952	desvio direto em $3709A8
+0x3709C8	addi	r23,r23,2	continuação de $3709C4
+0x3709CC	b	.-2308	continuação de $3709C8
+0x3709D0	rlwinm	r3,r27,29,28,31	desvio direto em $370990
+0x3709D4	cmpwi	cr4,r3,10	continuação de $3709D0
+0x3709D8	cmpwi	cr7,r3,11	continuação de $3709D4
+0x3709DC	mr	r6,r0	continuação de $3709D8
+0x3709E0	bc	12,18,.+16	continuação de $3709DC
+0x3709E4	li	r30,22936	continuação após desvio ou chamada em $3709E0
+0x3709E8	bc	12,30,.-2480	continuação de $3709E4
+0x3709EC	b	.-1592	continuação após desvio ou chamada em $3709E8
+0x3709F0	li	r30,22816	desvio direto em $3709E0
+0x3709F4	addi	r23,r23,2	continuação de $3709F0
+0x3709F8	b	.-2496	continuação de $3709F4
+0x3709FC	li	r30,25080	desvio direto em $37098C
+0x370A00	bc	12,25,.+120	continuação de $3709FC
+0x370A04	li	r30,25092	continuação após desvio ou chamada em $370A00
+0x370A08	clrlwi	r3,r27,26	continuação de $370A04
+0x370A0C	cmpwi	cr7,r3,58	continuação de $370A08
+0x370A10	cmpwi	cr4,r3,57	continuação de $370A0C
+0x370A14	addi	r5,r7,4216	continuação de $370A10
+0x370A18	lbzx	r4,r5,r3	continuação de $370A14
+0x370A1C	li	r6,8192	continuação de $370A18
+0x370A20	bc	12,30,.+44	continuação de $370A1C
+0x370A24	mtcrf	1,r4	continuação após desvio ou chamada em $370A20
+0x370A28	bcl	12,18,.+16	continuação de $370A24
+0x370A2C	add	r23,r23,r4	continuação após desvio ou chamada em $370A28
+0x370A30	bcl	12,31,.+1452	continuação de $370A2C
+0x370A34	b	.-2412	continuação após desvio ou chamada em $370A30
+0x370A38	lwzx	r5,r24,r23	desvio direto em $370A28
+0x370A3C	cmpwi	cr4,r5,0	continuação de $370A38
+0x370A40	bnelr	cr4	continuação de $370A3C
+0x370A44	li	r6,17152	continuação após desvio condicional ou chamada indireta em $370A40
+0x370A48	b	.-2432	continuação de $370A44
+0x370A4C	li	r4,1	desvio direto em $370A20
+0x370A50	sth	r4,2858(r31)	continuação de $370A4C
+0x370A54	lhzx	r5,r24,r23	continuação de $370A50
+0x370A58	addi	r23,r23,2	continuação de $370A54
+0x370A5C	mtcrf	1,r5	continuação de $370A58
+0x370A60	li	r30,24072	continuação de $370A5C
+0x370A64	bc	12,25,.-2460	continuação de $370A60
+0x370A68	li	r30,24044	continuação após desvio ou chamada em $370A64
+0x370A6C	bc	4,31,.-2468	continuação de $370A68
+0x370A70	li	r6,17152	continuação após desvio ou chamada em $370A6C
+0x370A74	b	.-2476	continuação de $370A70
+0x370A78	lhzx	r5,r24,r23	desvio direto em $370A00
+0x370A7C	cmplwi	cr4,r27,20212	continuação de $370A78
+0x370A80	cmplwi	cr5,r5,1313	continuação de $370A7C
+0x370A84	bc	4,18,.-124	continuação de $370A80
+0x370A88	bc	4,22,.-128	continuação após desvio ou chamada em $370A84
+0x370A8C	addi	r23,r23,6	continuação após desvio ou chamada em $370A88
+0x370A90	li	r6,8192	continuação de $370A8C
+0x370A94	li	r30,25132	continuação de $370A90
+0x370A98	b	.-2512	continuação de $370A94
+0x370A9C	clrlwi	r3,r27,26	desvio direto em $3703AC
+0x370AA0	bc	4,24,.-1772	continuação de $370A9C
+0x370AA4	li	r30,7052	continuação após desvio ou chamada em $370AA0
+0x370AA8	rlwinm	r4,r27,28,29,29	continuação de $370AA4
+0x370AAC	add	r30,r30,r4	continuação de $370AA8
+0x370AB0	addi	r5,r7,4088	continuação de $370AAC
+0x370AB4	lbzx	r4,r5,r3	continuação de $370AB0
+0x370AB8	addi	r23,r23,2	continuação de $370AB4
+0x370ABC	mr	r6,r0	continuação de $370AB8
+0x370AC0	mtcrf	1,r4	continuação de $370ABC
+0x370AC4	add	r23,r23,r4	continuação de $370AC0
+0x370AC8	bcl	12,31,.+1300	continuação de $370AC4
+0x370ACC	b	.-2708	continuação após desvio ou chamada em $370AC8
+0x370AD0	crand	4*cr6+eq,4*cr6+gt,4*cr6+lt	desvio direto em $3703B0
+0x370AD4	clrlwi	r3,r27,26	continuação de $370AD0
+0x370AD8	li	r6,1024	continuação de $370AD4
+0x370ADC	bc	12,26,.-1832	continuação de $370AD8
+0x370AE0	li	r30,15260	continuação após desvio ou chamada em $370ADC
+0x370AE4	bc	12,25,.+904	continuação de $370AE0
+0x370AE8	li	r30,14552	continuação após desvio ou chamada em $370AE4
+0x370AEC	bc	12,24,.+920	continuação de $370AE8
+0x370AF0	li	r30,15604	continuação após desvio ou chamada em $370AEC
+0x370AF4	b	.-1304	continuação de $370AF0
+0x370AF8	bc	12,25,.+60	desvio direto em $3703C4
+0x370AFC	li	r30,8152	continuação após desvio ou chamada em $370AF8
+0x370B00	bc	4,23,.+24	continuação de $370AFC
+0x370B04	li	r30,11472	continuação após desvio ou chamada em $370B00
+0x370B08	b	.+16	continuação de $370B04
+0x370B0C	li	r30,9344	desvio direto em $3703C8
+0x370B10	bc	4,23,.+8	continuação de $370B0C
+0x370B14	li	r30,12416	continuação após desvio ou chamada em $370B10
+0x370B18	li	r6,3072	desvio direto em $370B00
+0x370B1C	addi	r5,r7,3640	continuação de $370B18
+0x370B20	lbzx	r4,r5,r3	continuação de $370B1C
+0x370B24	mtcrf	1,r4	continuação de $370B20
+0x370B28	add	r23,r23,r4	continuação de $370B24
+0x370B2C	bcl	12,31,.+1244	continuação de $370B28
+0x370B30	b	.-2808	continuação após desvio ou chamada em $370B2C
+0x370B34	addi	r5,r7,3640	desvio direto em $370AF8
+0x370B38	lbzx	r4,r5,r3	continuação de $370B34
+0x370B3C	li	r6,768	continuação de $370B38
+0x370B40	mtcrf	1,r4	continuação de $370B3C
+0x370B44	add	r23,r23,r4	continuação de $370B40
+0x370B48	li	r30,23044	continuação de $370B44
+0x370B4C	bcl	12,31,.+8	continuação de $370B48
+0x370B50	b	.-2840	continuação após desvio ou chamada em $370B4C
+0x370B54	subf	r23,r4,r23	desvio direto em $370B4C
+0x370B58	rlwinm	r3,r3,29,29,31	continuação de $370B54
+0x370B5C	cmpwi	cr4,r3,6	continuação de $370B58
+0x370B60	cmpwi	cr5,r3,1	continuação de $370B5C
+0x370B64	bc	12,18,.+1212	continuação de $370B60
+0x370B68	bc	12,22,.+12	continuação após desvio ou chamada em $370B64
+0x370B6C	li	r6,17152	continuação após desvio ou chamada em $370B68
+0x370B70	b	.-2728	continuação de $370B6C
+0x370B74	li	r4,1	desvio direto em $370B68
+0x370B78	rlwinm	r3,r27,24,28,31	continuação de $370B74
+0x370B7C	cmpwi	cr7,r3,1	continuação de $370B78
+0x370B80	lhz	r3,2856(r31)	continuação de $370B7C
+0x370B84	sth	r4,2858(r31)	continuação de $370B80
+0x370B88	sth	r3,6(r29)	continuação de $370B84
+0x370B8C	bc	12,30,.+12	continuação de $370B88
+0x370B90	addi	r3,r3,32	continuação após desvio ou chamada em $370B8C
+0x370B94	sth	r3,2856(r31)	continuação de $370B90
+0x370B98	lhax	r27,r24,r23	desvio direto em $370B8C
+0x370B9C	li	r30,24432	continuação de $370B98
+0x370BA0	mtcrf	1,r27	continuação de $370B9C
+0x370BA4	li	r6,8960	continuação de $370BA0
+0x370BA8	li	r5,2	continuação de $370BA4
+0x370BAC	bc	12,31,.+176	continuação de $370BA8
+0x370BB0	add	r4,r23,r27	continuação após desvio ou chamada em $370BAC
+0x370BB4	add	r23,r23,r5	continuação de $370BB0
+0x370BB8	srwi	r3,r4,4	continuação de $370BB4
+0x370BBC	cmpwi	cr6,r4,0	continuação de $370BB8
+0x370BC0	add	r5,r31,r3	continuação de $370BBC
+0x370BC4	cmpwi	cr7,r4,120	continuação de $370BC0
+0x370BC8	li	r3,128	continuação de $370BC4
+0x370BCC	rlwinm	r4,r4,31,29,31	continuação de $370BC8
+0x370BD0	srw	r3,r3,r4	continuação de $370BCC
+0x370BD4	bc	12,24,.-2972	continuação de $370BD0
+0x370BD8	bc	4,28,.-2976	continuação após desvio ou chamada em $370BD4
+0x370BDC	lbz	r4,2984(r5)	continuação após desvio ou chamada em $370BD8
+0x370BE0	or	r4,r4,r3	continuação de $370BDC
+0x370BE4	stb	r4,2984(r5)	continuação de $370BE0
+0x370BE8	b	.-2992	continuação de $370BE4
+0x370C0C	addi	r4,r7,2412	desvio direto em $370428
+0x370C10	rlwinm	r5,r27,25,27,30	continuação de $370C0C
+0x370C14	lhzx	r6,r4,r5	continuação de $370C10
+0x370C18	addi	r3,r3,16	continuação de $370C14
+0x370C1C	addi	r30,r30,24	continuação de $370C18
+0x370C20	lwzx	r27,r24,r23	continuação de $370C1C
+0x370C24	li	r5,4	continuação de $370C20
+0x370C28	mtcrf	1,r27	continuação de $370C24
+0x370C2C	bc	12,31,.+48	continuação de $370C28
+0x370C30	lwz	r4,2920(r31)	continuação após desvio ou chamada em $370C2C
+0x370C34	bc	12,16,.+264	continuação de $370C30
+0x370C38	addi	r30,r30,4	continuação após desvio ou chamada em $370C34
+0x370C3C	cmpwi	cr7,r4,0	continuação de $370C38
+0x370C40	bc	12,18,.+252	continuação de $370C3C
+0x370C44	addi	r30,r30,4	continuação após desvio ou chamada em $370C40
+0x370C48	bc	4,30,.-3092	continuação de $370C44
+0x370C4C	sth	r3,2856(r31)	continuação após desvio ou chamada em $370C48
+0x370C50	add	r5,r23,r5	continuação de $370C4C
+0x370C54	stw	r5,2920(r31)	continuação de $370C50
+0x370C58	b	.+156	continuação de $370C54
+0x370C5C	add	r23,r23,r5	desvio direto em $370CC8
+0x370C60	li	r6,17152	continuação de $370C5C
+0x370C64	b	.-2972	continuação de $370C60
+0x370C68	addi	r4,r7,2412	desvio direto em $37042C
+0x370C6C	rlwinm	r5,r27,25,27,30	continuação de $370C68
+0x370C70	lhzx	r6,r4,r5	continuação de $370C6C
+0x370C74	addi	r3,r3,16	continuação de $370C70
+0x370C78	addi	r30,r30,12	continuação de $370C74
+0x370C7C	lhax	r27,r24,r23	continuação de $370C78
+0x370C80	li	r5,2	continuação de $370C7C
+0x370C84	mtcrf	1,r27	continuação de $370C80
+0x370C88	bc	13,31,.-44	continuação de $370C84
+0x370C8C	lwz	r4,2920(r31)	continuação após desvio ou chamada em $370C88
+0x370C90	bc	12,16,.+172	continuação de $370C8C
+0x370C94	addi	r30,r30,4	continuação após desvio ou chamada em $370C90
+0x370C98	cmpwi	cr7,r4,0	continuação de $370C94
+0x370C9C	bc	12,18,.+160	continuação de $370C98
+0x370CA0	addi	r30,r30,4	continuação após desvio ou chamada em $370C9C
+0x370CA4	bc	4,30,.-3184	continuação de $370CA0
+0x370CA8	sth	r3,2856(r31)	continuação após desvio ou chamada em $370CA4
+0x370CAC	add	r5,r23,r5	continuação de $370CA8
+0x370CB0	stw	r5,2920(r31)	continuação de $370CAC
+0x370CB4	b	.+64	continuação de $370CB0
+0x370CB8	addi	r4,r7,2412	desvio direto em $370434
+0x370CBC	rlwinm	r5,r27,25,27,30	continuação de $370CB8
+0x370CC0	lhzx	r6,r4,r5	continuação de $370CBC
+0x370CC4	li	r5,0	continuação de $370CC0
+0x370CC8	bc	13,31,.-108	continuação de $370CC4
+0x370CCC	lwz	r4,2920(r31)	continuação após desvio ou chamada em $370CC8
+0x370CD0	extsb	r27,r27	continuação de $370CCC
+0x370CD4	bc	12,16,.+104	continuação de $370CD0
+0x370CD8	addi	r30,r30,4	continuação após desvio ou chamada em $370CD4
+0x370CDC	cmpwi	cr7,r4,0	continuação de $370CD8
+0x370CE0	bc	12,18,.+92	continuação de $370CDC
+0x370CE4	addi	r30,r30,4	continuação após desvio ou chamada em $370CE0
+0x370CE8	bc	4,30,.-3248	continuação de $370CE4
+0x370CEC	sth	r3,2856(r31)	continuação após desvio ou chamada em $370CE8
+0x370CF0	stw	r23,2920(r31)	continuação de $370CEC
+0x370CF4	add	r23,r23,r27	continuação de $370CF0
+0x370CF8	stw	r23,8(r29)	continuação de $370CF4
+0x370CFC	sth	r6,0(r29)	continuação de $370CF8
+0x370D00	sth	r30,4(r29)	continuação de $370CFC
+0x370D04	addi	r29,r29,12	continuação de $370D00
+0x370D08	srwi	r3,r23,4	continuação de $370D04
+0x370D0C	cmpwi	cr6,r23,0	continuação de $370D08
+0x370D10	add	r4,r31,r3	continuação de $370D0C
+0x370D14	cmpwi	cr7,r23,120	continuação de $370D10
+0x370D18	li	r5,128	continuação de $370D14
+0x370D1C	rlwinm	r3,r23,31,29,31	continuação de $370D18
+0x370D20	srw	r5,r5,r3	continuação de $370D1C
+0x370D24	bc	12,24,.-3272	continuação de $370D20
+0x370D28	bc	4,28,.-3276	continuação após desvio ou chamada em $370D24
+0x370D2C	lbz	r3,2984(r4)	continuação após desvio ou chamada em $370D28
+0x370D30	or	r3,r3,r5	continuação de $370D2C
+0x370D34	stb	r3,2984(r4)	continuação de $370D30
+0x370D38	b	.-3292	continuação de $370D34
+0x370D3C	add	r4,r23,r27	desvio direto em $370C34
+0x370D40	add	r23,r23,r5	continuação de $370D3C
+0x370D44	srwi	r3,r4,4	continuação de $370D40
+0x370D48	cmpwi	cr6,r4,0	continuação de $370D44
+0x370D4C	add	r5,r31,r3	continuação de $370D48
+0x370D50	cmpwi	cr7,r4,120	continuação de $370D4C
+0x370D54	li	r3,128	continuação de $370D50
+0x370D58	rlwinm	r4,r4,31,29,31	continuação de $370D54
+0x370D5C	srw	r3,r3,r4	continuação de $370D58
+0x370D60	bc	12,24,.-3224	continuação de $370D5C
+0x370D64	bc	4,28,.-3228	continuação após desvio ou chamada em $370D60
+0x370D68	lbz	r4,2984(r5)	continuação após desvio ou chamada em $370D64
+0x370D6C	or	r4,r4,r3	continuação de $370D68
+0x370D70	stb	r4,2984(r5)	continuação de $370D6C
+0x370D74	b	.-3244	continuação de $370D70
+0x370D78	addi	r5,r7,3832	desvio direto em $370494
+0x370D7C	lbzx	r4,r5,r3	continuação de $370D78
+0x370D80	li	r30,16780	continuação de $370D7C
+0x370D84	b	.-2264	continuação de $370D80
+0x370D88	li	r30,13696	desvio direto em $37048C
+0x370D8C	bc	12,23,.+8	continuação de $370D88
+0x370D90	li	r30,13892	continuação após desvio ou chamada em $370D8C
+0x370D94	addi	r5,r7,3704	desvio direto em $370D8C
+0x370D98	lbzx	r4,r5,r3	continuação de $370D94
+0x370D9C	mtcrf	1,r4	continuação de $370D98
+0x370DA0	add	r23,r23,r4	continuação de $370D9C
+0x370DA4	bcl	12,31,.+568	continuação de $370DA0
+0x370DA8	b	.-3440	continuação após desvio ou chamada em $370DA4
+0x370DAC	li	r30,16860	desvio direto em $370490
+0x370DB0	rlwinm	r4,r27,28,28,29	continuação de $370DAC
+0x370DB4	add	r30,r30,r4	continuação de $370DB0
+0x370DB8	addi	r5,r7,4024	continuação de $370DB4
+0x370DBC	lbzx	r4,r5,r3	continuação de $370DB8
+0x370DC0	mtcrf	1,r4	continuação de $370DBC
+0x370DC4	add	r23,r23,r4	continuação de $370DC0
+0x370DC8	bcl	12,31,.+532	continuação de $370DC4
+0x370DCC	b	.-3476	continuação após desvio ou chamada em $370DC8
+0x370DD0	crand	4*cr5+so,4*cr6+gt,4*cr6+lt	desvio direto em $3705C4
+0x370DD4	mr	r6,r0	continuação de $370DD0
+0x370DD8	cror	4*cr6+eq,4*cr6+eq,4*cr6+so	continuação de $370DD4
+0x370DDC	li	r30,7900	continuação de $370DD8
+0x370DE0	bc	12,23,.+164	continuação de $370DDC
+0x370DE4	li	r30,8036	continuação após desvio ou chamada em $370DE0
+0x370DE8	bc	12,26,.+52	continuação de $370DE4
+0x370DEC	li	r30,8360	continuação após desvio ou chamada em $370DE8
+0x370DF0	li	r6,3584	continuação de $370DEC
+0x370DF4	rlwinm	r4,r27,28,28,29	continuação de $370DF0
+0x370DF8	rlwimi	r4,r27,1,27,27	continuação de $370DF4
+0x370DFC	add	r30,r30,r4	continuação de $370DF8
+0x370E00	b	.-3528	continuação de $370DFC
+0x370E04	crand	4*cr5+so,4*cr6+gt,4*cr6+lt	desvio direto em $3704C4
+0x370E08	mr	r6,r0	continuação de $370E04
+0x370E0C	cror	4*cr6+eq,4*cr6+eq,4*cr6+so	continuação de $370E08
+0x370E10	li	r30,11216	continuação de $370E0C
+0x370E14	bc	12,23,.+112	continuação de $370E10
+0x370E18	li	r30,11356	continuação após desvio ou chamada em $370E14
+0x370E1C	li	r6,3072	continuação de $370E18
+0x370E20	addi	r5,r7,3960	continuação de $370E1C
+0x370E24	lbzx	r4,r5,r3	continuação de $370E20
+0x370E28	mtcrf	1,r4	continuação de $370E24
+0x370E2C	add	r23,r23,r4	continuação de $370E28
+0x370E30	bcl	12,31,.+404	continuação de $370E2C
+0x370E34	rlwinm	r4,r27,28,28,29	continuação após desvio ou chamada em $370E30
+0x370E38	add	r30,r30,r4	continuação de $370E34
+0x370E3C	b	.-3588	continuação de $370E38
+0x370E40	mr	r6,r0	desvio direto em $3705C8
+0x370E44	li	r30,8928	continuação de $370E40
+0x370E48	bc	12,24,.+36	continuação de $370E44
+0x370E4C	li	r30,8708	continuação após desvio ou chamada em $370E48
+0x370E50	li	r6,3072	continuação de $370E4C
+0x370E54	b	.+24	continuação de $370E50
+0x370E58	mr	r6,r0	desvio direto em $3704C8
+0x370E5C	li	r30,11968	continuação de $370E58
+0x370E60	bc	12,24,.+12	continuação de $370E5C
+0x370E64	li	r30,11756	continuação após desvio ou chamada em $370E60
+0x370E68	li	r6,3072	continuação de $370E64
+0x370E6C	addi	r5,r7,3576	desvio direto em $370E60
+0x370E70	lbzx	r4,r5,r3	continuação de $370E6C
+0x370E74	mtcrf	1,r4	continuação de $370E70
+0x370E78	add	r23,r23,r4	continuação de $370E74
+0x370E7C	bcl	12,31,.+352	continuação de $370E78
+0x370E80	b	.-3656	continuação após desvio ou chamada em $370E7C
+0x370E84	addi	r5,r7,3768	desvio direto em $3704D4
+0x370E88	lbzx	r4,r5,r3	continuação de $370E84
+0x370E8C	mtcrf	1,r4	continuação de $370E88
+0x370E90	add	r23,r23,r4	continuação de $370E8C
+0x370E94	bcl	12,31,.+328	continuação de $370E90
+0x370E98	b	.-3680	continuação após desvio ou chamada em $370E94
+0x370E9C	li	r30,14660	desvio direto em $37054C
+0x370EA0	bc	12,24,.+8	continuação de $370E9C
+0x370EA4	li	r30,14820	continuação após desvio ou chamada em $370EA0
+0x370EA8	addi	r5,r7,3576	desvio direto em $370EA0
+0x370EAC	lbzx	r4,r5,r3	continuação de $370EA8
+0x370EB0	b	.-2380	continuação de $370EAC
+0x370EB4	crand	4*cr6+eq,4*cr6+lt,4*cr6+gt	desvio direto em $370548
+0x370EB8	li	r30,14192	continuação de $370EB4
+0x370EBC	addi	r5,r7,3640	continuação de $370EB8
+0x370EC0	bc	12,26,.-60	continuação de $370EBC
+0x370EC4	li	r6,1024	continuação após desvio ou chamada em $370EC0
+0x370EC8	li	r30,18352	continuação de $370EC4
+0x370ECC	bc	12,24,.+16	continuação de $370EC8
+0x370ED0	li	r30,18536	continuação após desvio ou chamada em $370ECC
+0x370ED4	bc	12,25,.+8	continuação de $370ED0
+0x370ED8	li	r30,18780	continuação após desvio ou chamada em $370ED4
+0x370EDC	addi	r5,r7,3640	desvio direto em $370ECC
+0x370EE0	lbzx	r4,r5,r3	continuação de $370EDC
+0x370EE4	mtcrf	1,r4	continuação de $370EE0
+0x370EE8	add	r23,r23,r4	continuação de $370EE4
+0x370EEC	bcl	12,31,.+8	continuação de $370EE8
+0x370EF0	b	.-3768	continuação após desvio ou chamada em $370EEC
+0x370EF4	subf	r23,r4,r23	desvio direto em $370EEC
+0x370EF8	rlwinm	r3,r3,29,29,31	continuação de $370EF4
+0x370EFC	cmpwi	cr4,r3,6	continuação de $370EF8
+0x370F00	bc	12,18,.+288	continuação de $370EFC
+0x370F04	cmpwi	cr7,r3,1	continuação após desvio ou chamada em $370F00
+0x370F08	bc	12,30,.+12	continuação de $370F04
+0x370F0C	li	r6,17152	continuação após desvio ou chamada em $370F08
+0x370F10	b	.-3656	continuação de $370F0C
+0x370F14	li	r6,1024	desvio direto em $370F08
+0x370F18	rlwinm	r5,r27,28,28,29	continuação de $370F14
+0x370F1C	li	r30,15684	continuação de $370F18
+0x370F20	add	r30,r30,r5	continuação de $370F1C
+0x370F24	b	.-3820	continuação de $370F20
+0x370F28	li	r30,17576	desvio direto em $370594
+0x370F2C	addi	r5,r7,3832	continuação de $370F28
+0x370F30	lbzx	r4,r5,r3	continuação de $370F2C
+0x370F34	b	.-2440	continuação de $370F30
+0x370F38	li	r30,13484	desvio direto em $37058C
+0x370F3C	bc	12,23,.+8	continuação de $370F38
+0x370F40	li	r30,13576	continuação após desvio ou chamada em $370F3C
+0x370F44	addi	r5,r7,3512	desvio direto em $370F3C
+0x370F48	lbzx	r4,r5,r3	continuação de $370F44
+0x370F4C	mtcrf	1,r4	continuação de $370F48
+0x370F50	add	r23,r23,r4	continuação de $370F4C
+0x370F54	bcl	12,31,.+136	continuação de $370F50
+0x370F58	b	.-3872	continuação após desvio ou chamada em $370F54
+0x370F5C	li	r30,17656	desvio direto em $370590
+0x370F60	rlwinm	r4,r27,28,28,29	continuação de $370F5C
+0x370F64	add	r30,r30,r4	continuação de $370F60
+0x370F68	addi	r5,r7,4024	continuação de $370F64
+0x370F6C	lbzx	r4,r5,r3	continuação de $370F68
+0x370F70	mtcrf	1,r4	continuação de $370F6C
+0x370F74	add	r23,r23,r4	continuação de $370F70
+0x370F78	bcl	12,31,.+8	continuação de $370F74
+0x370F7C	b	.-3908	continuação após desvio ou chamada em $370F78
+0x370F80	subf	r23,r4,r23	desvio direto em $370F78
+0x370F84	rlwinm	r3,r3,29,29,31	continuação de $370F80
+0x370F88	cmpwi	cr4,r3,6	continuação de $370F84
+0x370F8C	rlwinm	r3,r27,29,27,31	continuação de $370F88
+0x370F90	bc	12,18,.+144	continuação de $370F8C
+0x370F94	addi	r3,r3,-8	continuação após desvio ou chamada em $370F90
+0x370F98	cmplwi	cr4,r3,1	continuação de $370F94
+0x370F9C	mr	r6,r0	continuação de $370F98
+0x370FA0	cmplwi	cr5,r3,9	continuação de $370F9C
+0x370FA4	li	r30,6016	continuação de $370FA0
+0x370FA8	bc	12,18,.-3952	continuação de $370FA4
+0x370FAC	li	r30,6076	continuação após desvio ou chamada em $370FA8
+0x370FB0	bc	12,16,.-3960	continuação de $370FAC
+0x370FB4	li	r30,6076	continuação após desvio ou chamada em $370FB0
+0x370FB8	bc	12,22,.-3968	continuação de $370FB4
+0x370FBC	li	r6,17152	continuação após desvio ou chamada em $370FB8
+0x370FC0	b	.-3832	continuação de $370FBC
+0x370FC4	subf	r23,r4,r23	desvio direto em $370E30
+0x370FC8	rlwinm	r3,r3,29,29,31	continuação de $370FC4
+0x370FCC	cmpwi	cr4,r3,6	continuação de $370FC8
+0x370FD0	bc	12,18,.+80	continuação de $370FCC
+0x370FD4	li	r6,17152	continuação após desvio ou chamada em $370FD0
+0x370FD8	b	.-3856	continuação de $370FD4
+0x370FDC	subf	r23,r4,r23	desvio direto em $37035C
+0x370FE0	cmpwi	cr4,r3,59	continuação de $370FDC
+0x370FE4	rlwinm	r3,r3,29,29,31	continuação de $370FE0
+0x370FE8	bc	12,18,.+56	continuação de $370FE4
+0x370FEC	cmpwi	cr4,r3,6	continuação após desvio ou chamada em $370FE8
+0x370FF0	bc	12,18,.+48	continuação de $370FEC
+0x370FF4	li	r6,17152	continuação após desvio ou chamada em $370FF0
+0x370FF8	b	.-3888	continuação de $370FF4
+0x370FFC	subf	r23,r4,r23	desvio direto em $3703EC
+0x371000	rlwinm	r3,r3,29,29,31	continuação de $370FFC
+0x371004	b	.-24	continuação de $371000
+0x371008	rlwinm	r3,r3,29,29,31	desvio direto em $370B2C
+0x37100C	cmpwi	cr4,r3,1	continuação de $371008
+0x371010	subf	r23,r4,r23	continuação de $37100C
+0x371014	bc	5,18,.-40	continuação de $371010
+0x371018	li	r6,0	continuação após desvio ou chamada em $371014
+0x37101C	b	.-4068	continuação de $371018
+0x371020	lhax	r5,r24,r23	desvio direto em $3707A4
+0x371024	mtcrf	4,r5	continuação de $371020
+0x371028	addi	r23,r23,2	continuação de $371024
+0x37102C	bnslr	cr5	continuação de $371028
+0x371030	li	r6,17152	continuação após desvio condicional ou chamada indireta em $37102C
+0x371034	b	.-3948	continuação de $371030
+0x377940	lwz	r5,-16(r7)	desvio direto em $3779C4
+0x377944	stw	r24,-16(r7)	continuação de $377940
+0x37794C	lwz	r6,-12(r7)	continuação de $377948
+0x377950	stw	r5,-8(r7)	continuação de $37794C
+0x377954	mtctr	r4	continuação de $377950
+0x377958	stw	r4,-12(r7)	continuação de $377954
+0x37795C	stw	r6,-4(r7)	continuação de $377958
+0x377960	bctr		continuação de $37795C
+0x377964	lha	r5,-2(r24)	vetor target_rom_offset em emulator_secondary_handlers.tsv
+0x37796C	lwz	r4,2944(r31)	continuação de $377968
+0x377970	cmpwi	cr6,r5,-21762	continuação de $37796C
+0x377974	cmpwi	cr7,r5,-510	continuação de $377970
+0x377978	bc	13,8,.-332	continuação de $377974
+0x37797C	beqlr	cr6	continuação após desvio ou chamada em $377978
+0x377980	beqlr	cr7	continuação após desvio condicional ou chamada indireta em $37797C
+0x377984	cmplwi	cr6,r3,0	continuação após desvio condicional ou chamada indireta em $377980
+0x37798C	bc	4,26,.+96	continuação de $377988
+0x377990	bc	4,30,.+304	continuação após desvio ou chamada em $37798C
+0x377994	lwz	r7,2820(r31)	continuação após desvio ou chamada em $377990
+0x377998	rlwimi	r7,r24,4,16,26	continuação de $377994
+0x37799C	lwz	r4,0(r7)	continuação de $377998
+0x3779A0	mtcrf	1,r24	continuação de $37799C
+0x3779A4	lwz	r5,4(r7)	continuação de $3779A0
+0x3779AC	cmpw	cr7,r4,r24	continuação após desvio ou chamada em $3779A8
+0x3779B0	mtctr	r5	continuação de $3779AC
+0x3779B4	lwzu	r4,8(r7)	continuação de $3779B0
+0x3779B8	beqctr	cr7	continuação de $3779B4
+0x3779BC	cmpw	cr7,r4,r24	continuação após desvio condicional ou chamada indireta em $3779B8
+0x3779C0	lwzu	r4,8(r7)	continuação de $3779BC
+0x3779C4	bc	12,30,.-132	continuação de $3779C0
+0x3779CC	lwzu	r4,8(r7)	continuação de $3779C8
+0x3779D0	bc	12,30,.-144	continuação de $3779CC
+0x3779D4	cmpw	cr7,r4,r24	continuação após desvio ou chamada em $3779D0
+0x3779D8	addi	r7,r7,8	continuação de $3779D4
+0x3779DC	bc	13,30,.-156	continuação de $3779D8
+0x3779E0	mr	r23,r7	continuação após desvio ou chamada em $3779DC
+0x3779E4	sth	r0,2868(r31)	continuação de $3779E0
+0x377AA4	stw	r3,2932(r31)	desvio direto em $377A58
+0x377AAC	stw	r3,2928(r31)	desvio direto em $377A0C
+0x377AB0	mfcr	r5	continuação de $377AAC
+0x377AB4	rlwinm	r5,r5,0,6,4	continuação de $377AB0
+0x377AB8	mtcrf	64,r5	continuação de $377AB4
+0x377ABC	b	.-656	continuação de $377AB8
+0x377AC0	lwz	r3,2936(r31)	desvio direto em $377990
+0x377AC4	cmplwi	cr6,r4,0	continuação de $377AC0
+0x377ACC	bc	12,26,.-312	continuação de $377AC8
+0x377AD0	stw	r7,2948(r31)	continuação após desvio ou chamada em $377ACC
+0x377AD4	slwi	r7,r7,4	continuação de $377AD0
+0x377AD8	add	r7,r3,r7	continuação de $377AD4
+0x377ADC	lwz	r6,12(r7)	continuação de $377AD8
+0x377AE0	stw	r7,2952(r31)	continuação de $377ADC
+0x377AE4	lwz	r3,0(r7)	continuação de $377AE0
+0x377AEC	lwz	r4,4(r7)	continuação de $377AE8
+0x377AF0	lwz	r7,8(r7)	continuação de $377AEC
+0x377AF4	bc	12,24,.+8	continuação de $377AF0
+0x377AF8	li	r6,64	continuação após desvio ou chamada em $377AF4
+0x377AFC	bc	12,8,.-76	desvio direto em $377AF4
+0x377B00	mtctr	r6	continuação após desvio ou chamada em $377AFC
+0x377B04	stw	r6,2956(r31)	continuação de $377B00
+0x377B0C	cmplw	cr7,r5,r3	continuação de $377B08
+0x377B10	cmplw	cr6,r5,r4	continuação de $377B0C
+0x377B14	bc	12,28,.+8	continuação de $377B10
+0x377B18	bcl	12,24,.+208	continuação após desvio ou chamada em $377B14
+0x377B1C	lwzu	r5,8(r7)	desvio direto em $377B14
+0x377B20	cmplw	cr7,r5,r3	continuação de $377B1C
+0x377B24	cmplw	cr6,r5,r4	continuação de $377B20
+0x377B2C	bcl	12,24,.+188	continuação após desvio ou chamada em $377B28
+0x377B30	lwzu	r5,8(r7)	desvio direto em $377B28
+0x377B34	cmplw	cr7,r5,r3	continuação de $377B30
+0x377B38	cmplw	cr6,r5,r4	continuação de $377B34
+0x377B3C	bc	12,28,.+8	continuação de $377B38
+0x377B40	bcl	12,24,.+168	continuação após desvio ou chamada em $377B3C
+0x377B44	lwzu	r5,8(r7)	desvio direto em $377B3C
+0x377B4C	cmplw	cr6,r5,r4	continuação de $377B48
+0x377B50	bc	12,28,.+8	continuação de $377B4C
+0x377B54	bcl	12,24,.+148	continuação após desvio ou chamada em $377B50
+0x377B58	addi	r7,r7,8	desvio direto em $377B50
+0x377B5C	rlwinm	r5,r7,0,16,26	continuação de $377B58
+0x377B60	cmpwi	cr7,r5,0	continuação de $377B5C
+0x377B64	bc	5,30,.+8	continuação de $377B60
+0x377B6C	bc	16,0,.-100	desvio direto em $377B64
+0x377B70	lwz	r5,2952(r31)	continuação após desvio ou chamada em $377B6C
+0x377B74	lwz	r6,2956(r31)	continuação de $377B70
+0x377B78	stw	r7,8(r5)	continuação de $377B74
+0x377B7C	lwz	r7,12(r5)	continuação de $377B78
+0x377B80	subf	r6,r6,r7	continuação de $377B7C
+0x377B84	cmplwi	cr7,r6,0	continuação de $377B80
+0x377B8C	stw	r6,12(r5)	continuação de $377B88
+0x377B90	lwz	r7,8(r5)	continuação de $377B8C
+0x377B94	bc	12,30,.+16	continuação de $377B90
+0x377B98	bc	12,24,.-156	continuação após desvio ou chamada em $377B94
+0x377B9C	li	r6,64	continuação após desvio ou chamada em $377B98
+0x377BA0	b	.-164	continuação de $377B9C
+0x377BA4	lwz	r7,2948(r31)	desvio direto em $377B94
+0x377BAC	lis	r5,-32768	continuação de $377BA8
+0x377BB0	srw	r5,r5,r7	continuação de $377BAC
+0x377BB4	mcrf	cr7,cr0	continuação de $377BB0
+0x377BB8	lwarx	r4,0,r6	continuação de $377BB4
+0x377BBC	andc	r4,r4,r5	continuação de $377BB8
+0x377BC0	stwcx.	r4,0,r6	continuação de $377BBC
+0x377BC4	bc	5,2,.-12	continuação de $377BC0
+0x377BCC	lwarx	r4,0,r6	continuação de $377BC8
+0x377BD0	andc	r4,r4,r5	continuação de $377BCC
+0x377BD4	stwcx.	r4,0,r6	continuação de $377BD0
+0x377BD8	bc	5,2,.-12	continuação de $377BD4
+0x377BDC	mcrf	cr0,cr7	continuação após desvio ou chamada em $377BD8
+0x377BE0	lwz	r4,2944(r31)	continuação de $377BDC
+0x377BE4	b	.-292	continuação de $377BE0
+0x377BEC	lwz	r5,2816(r31)	continuação de $377BE8
+0x377BF0	lwz	r6,4(r7)	continuação de $377BEC
+0x377BF4	ori	r5,r5,31884	continuação de $377BF0
+0x377BF8	cmpwi	cr7,r6,0	continuação de $377BF4
+0x377BFC	stw	r0,4(r7)	continuação de $377BF8
+0x377C00	subf	r5,r6,r5	continuação de $377BFC
+0x377C04	rlwinm	r5,r5,0,6,29	continuação de $377C00
+0x377C0C	beqlr	cr7	continuação de $377C08
+0x377C10	stw	r5,0(r6)	continuação após desvio condicional ou chamada indireta em $377C0C
+0x377C14	dcbst	0,r6	continuação de $377C10
+0x377C18	sync		continuação de $377C14
+0x377C1C	icbi	0,r6	continuação de $377C18
+0x377C20	sync		continuação de $377C1C
+0x377C24	isync		continuação de $377C20
+0x377E00	mflr	r23	vetor target_rom_offset em emulator_secondary_handlers.tsv
+0x377E04	lwz	r5,2924(r31)	continuação de $377E00
+0x377E0C	cmplwi	cr5,r5,0	continuação de $377E08
+0x377E10	bc	12,18,.+356	continuação de $377E0C
+0x377E14	bc	12,16,.+348	continuação após desvio ou chamada em $377E10
+0x377E18	bc	4,22,.+348	continuação após desvio ou chamada em $377E14
+0x377E1C	addi	r4,r4,1	continuação após desvio ou chamada em $377E18
+0x377E20	add	r4,r3,r4	continuação de $377E1C
+0x377E24	cmplw	cr5,r3,r4	continuação de $377E20
+0x377E2C	bc	4,20,.+348	continuação de $377E28
+0x377E30	bc	4,17,.+336	continuação após desvio ou chamada em $377E2C
+0x377E34	addi	r3,r3,-128	continuação após desvio ou chamada em $377E30
+0x377E38	lwz	r6,2968(r31)	continuação de $377E34
+0x377E3C	lwz	r7,2960(r31)	continuação de $377E38
+0x377E40	cmplw	cr4,r4,r6	continuação de $377E3C
+0x377E44	cmplwi	cr5,r7,0	continuação de $377E40
+0x377E4C	srwi	r6,r3,14	continuação de $377E48
+0x377E50	bc	12,17,.+128	continuação de $377E4C
+0x377E54	bc	12,22,.+124	continuação após desvio ou chamada em $377E50
+0x377E58	subf	r5,r6,r5	continuação após desvio ou chamada em $377E54
+0x377E5C	cmplwi	cr4,r5,0	continuação de $377E58
+0x377E60	mtctr	r5	continuação de $377E5C
+0x377E64	bc	13,18,.+72	continuação de $377E60
+0x377E6C	lwzux	r6,r7,r6	continuação de $377E68
+0x377E70	rlwinm	r5,r3,23,27,31	continuação de $377E6C
+0x377E74	slw	r6,r6,r5	continuação de $377E70
+0x377E78	cmplwi	cr4,r6,0	continuação de $377E74
+0x377E7C	bc	4,18,.+84	continuação de $377E78
+0x377E80	bc	18,0,.+20	continuação após desvio ou chamada em $377E7C
+0x377E84	lwzu	r6,4(r7)	continuação após desvio ou chamada em $377E80
+0x377E8C	bc	4,18,.+68	continuação de $377E88
+0x377E90	bc	16,0,.-12	continuação após desvio ou chamada em $377E8C
+0x377E94	lwzu	r6,4(r7)	desvio direto em $377E80
+0x377E98	rlwinm	r5,r4,23,27,31	continuação de $377E94
+0x377E9C	cntlzw	r6,r6	continuação de $377E98
+0x377EA0	cmplw	cr4,r6,r5	continuação de $377E9C
+0x377EA4	bc	13,17,.+208	continuação de $377EA0
+0x377EAC	rlwinm	r6,r3,20,12,29	desvio direto em $377E64
+0x377EB0	lwzx	r6,r7,r6	continuação de $377EAC
+0x377EB4	rlwinm	r5,r3,23,27,31	continuação de $377EB0
+0x377EB8	slw	r6,r6,r5	continuação de $377EB4
+0x377EBC	cntlzw	r6,r6	continuação de $377EB8
+0x377EC0	add	r6,r6,r5	continuação de $377EBC
+0x377EC4	rlwinm	r5,r4,23,27,31	continuação de $377EC0
+0x377ECC	bc	13,17,.+168	continuação de $377EC8
+0x377ED0	mcrf	cr5,cr0	desvio direto em $377E50
+0x377ED4	mtctr	r23	continuação de $377ED0
+0x377ED8	addi	r6,r31,2940	continuação de $377ED4
+0x377EDC	lwarx	r5,0,r6	continuação de $377ED8
+0x377EE0	lis	r23,-32768	continuação de $377EDC
+0x377EE4	not.	r7,r5	continuação de $377EE0
+0x377EEC	bc	12,2,.+124	continuação de $377EE8
+0x377EF0	srw	r23,r23,r7	continuação após desvio ou chamada em $377EEC
+0x377EF4	or	r5,r5,r23	continuação de $377EF0
+0x377EF8	stwcx.	r5,0,r6	continuação de $377EF4
+0x377EFC	bc	5,2,.-32	continuação de $377EF8
+0x377F00	lwz	r6,2936(r31)	continuação após desvio ou chamada em $377EFC
+0x377F04	slwi	r5,r7,4	continuação de $377F00
+0x377F0C	lwz	r5,2820(r31)	continuação de $377F08
+0x377F10	stw	r3,0(r6)	continuação de $377F0C
+0x377F14	stw	r4,4(r6)	continuação de $377F10
+0x377F18	rlwimi	r5,r3,4,16,26	continuação de $377F14
+0x377F1C	stw	r5,8(r6)	continuação de $377F18
+0x377F20	srwi	r3,r3,1	continuação de $377F1C
+0x377F24	addi	r4,r4,2	continuação de $377F20
+0x377F2C	subf	r5,r3,r4	continuação de $377F28
+0x377F30	cmplwi	cr4,r5,2048	continuação de $377F2C
+0x377F34	bc	5,17,.+8	continuação de $377F30
+0x377F38	li	r5,2048	continuação após desvio ou chamada em $377F34
+0x377F3C	stw	r5,12(r6)	desvio direto em $377F34
+0x377F40	addi	r6,r31,2944	continuação de $377F3C
+0x377F44	lwarx	r5,0,r6	continuação de $377F40
+0x377F4C	srw	r23,r23,r7	continuação de $377F48
+0x377F50	or	r5,r5,r23	continuação de $377F4C
+0x377F54	stwcx.	r5,0,r6	continuação de $377F50
+0x377F58	bc	5,2,.-20	continuação de $377F54
+0x377F5C	mfctr	r23	continuação após desvio ou chamada em $377F58
+0x377F60	mcrf	cr0,cr5	continuação de $377F5C
+0x377F64	b	.+16	continuação de $377F60
+0x377F6C	mcrf	cr0,cr5	continuação de $377F68
+0x377F70	bl	.+48	desvio direto em $377E14
+0x377F74	mtlr	r23	desvio direto em $377E10
+0x377F78	lwz	r23,2560(r31)	continuação de $377F74
+0x377F7C	blr		continuação de $377F78
+0x377F80	mr	r3,r0	desvio direto em $377E30
+0x377F84	b	.-332	continuação de $377F80
+0x377F8C	b	.-348	continuação de $377F88
+0x377FFC	mr	r7,r4	vetor target_rom_offset em emulator_secondary_handlers.tsv
+0x378000	bc	12,4,.+112	continuação de $377FFC
+0x378004	lwz	r4,2824(r31)	continuação após desvio ou chamada em $378000
+0x37800C	lwz	r4,2828(r31)	continuação de $378008
+0x378010	bc	12,28,.+76	continuação de $37800C
+0x378014	cmplw	cr7,r3,r4	continuação após desvio ou chamada em $378010
+0x378018	bc	4,28,.+68	continuação de $378014
+0x37801C	lwz	r4,28(r1)	continuação após desvio ou chamada em $378018
+0x378020	lwz	r23,2820(r31)	continuação de $37801C
+0x378024	rlwimi	r23,r4,4,16,26	continuação de $378020
+0x37802C	cmplw	cr7,r5,r4	continuação de $378028
+0x378030	bc	12,30,.+32	continuação de $37802C
+0x378034	lwzu	r5,8(r23)	continuação após desvio ou chamada em $378030
+0x378038	cmplw	cr7,r5,r4	continuação de $378034
+0x37803C	bc	12,30,.+20	continuação de $378038
+0x378040	lwzu	r5,8(r23)	continuação após desvio ou chamada em $37803C
+0x378044	cmplw	cr7,r5,r4	continuação de $378040
+0x37804C	addi	r23,r23,8	continuação após desvio ou chamada em $378048
+0x378050	lwz	r5,4(r23)	desvio direto em $378030
+0x378054	subf	r5,r5,r3	continuação de $378050
+0x378058	stw	r5,28(r1)	continuação de $378054
+0x37805C	lwz	r23,2560(r31)	desvio direto em $378010
+0x378060	lwz	r29,116(r31)	continuação de $37805C
+0x378064	lwz	r30,120(r31)	continuação de $378060
+0x37806C	blr		continuação de $378068
+0x378070	mflr	r5	desvio direto em $378000
+0x378074	crclr	4*cr1+lt	continuação de $378070
+0x378078	lhz	r3,2868(r31)	continuação de $378074
+0x37807C	sth	r0,2868(r31)	continuação de $378078
+0x378080	stw	r3,28(r1)	continuação de $37807C
+0x378084	bl	.-228	continuação de $378080
+0x37808C	lwz	r3,2872(r31)	continuação de $378088
+0x378090	stw	r3,48(r1)	continuação de $37808C
+0x378094	lwz	r3,2876(r31)	continuação de $378090
+0x378098	stw	r3,52(r1)	continuação de $378094
+0x37809C	lwz	r3,2880(r31)	continuação de $378098
+0x3780A0	stw	r3,56(r1)	continuação de $37809C
+0x3780A4	lwz	r3,2884(r31)	continuação de $3780A0
+0x3780AC	addi	r24,r24,2	continuação de $3780A8
+0x3780B0	lwz	r23,2560(r31)	continuação de $3780AC
+0x3780B4	lwz	r29,116(r31)	continuação de $3780B0
+0x3780B8	lwz	r30,120(r31)	continuação de $3780B4
+0x3780BC	mr	r4,r7	continuação de $3780B8
+0x3780C0	blr		continuação de $3780BC
+0x3780C4	bc	12,4,.+196	vetor target_rom_offset em emulator_secondary_handlers.tsv
+0x3780CC	lwz	r4,2828(r31)	continuação de $3780C8
+0x3780D0	cmplw	cr7,r5,r3	continuação de $3780CC
+0x3780D4	cmplw	cr6,r5,r4	continuação de $3780D0
+0x3780D8	bltlr	cr7	continuação de $3780D4
+0x3780DC	bgelr	cr6	continuação após desvio condicional ou chamada indireta em $3780D8
+0x3780E0	lwz	r5,2816(r31)	continuação após desvio condicional ou chamada indireta em $3780DC
+0x3780E4	lwz	r4,36(r1)	continuação de $3780E0
+0x3780EC	addi	r4,r4,4	continuação de $3780E8
+0x3780F0	sth	r4,2868(r31)	continuação de $3780EC
+0x3780F4	blr		continuação de $3780F0
+0x37818C	rlwinm	r3,r3,0,28,26	continuação de $378188
+0x378190	stw	r3,48(r1)	continuação de $37818C
+0x378194	lwz	r3,36(r1)	continuação de $378190
+0x378198	lwz	r5,2816(r31)	continuação de $378194
+0x37819C	sth	r3,2868(r31)	continuação de $378198
+0x3781A0	ori	r5,r5,33016	continuação de $37819C
+0x3781A4	blr		continuação de $3781A0

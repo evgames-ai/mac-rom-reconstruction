@@ -1,0 +1,28 @@
+start	end_exclusive	classification	evidence
+0x0817B6	0x0817BC	tabela	leitura PC indexada em $0817C6.
+0x081934	0x08193C	instrucao_remontada	bloco após BRA $081930 sai para $081B0E. Entrada não confirmada.
+0x084422	0x084426	instrucao_remontada	empilha vetor de cache. BRA $084420 pula a instrução; entrada não confirmada.
+0x08547A	0x08547E	instrucao_remontada	limpa bit no byte apontado. BRA $085478 pula a instrução; entrada não confirmada.
+0x086D20	0x086D28	zeros	Oito zeros contíguos ao preenchimento precedente.
+0x086D28	0x086D2A	instrucao_remontada	BNE para $086D30 sem entrada confirmada.
+0x086F66	0x086F6A	instrucao_remontada	continuidade do teste de CPU em $086F64.
+0x08864A	0x08864C	instrucao_remontada	NOP entre RTS e BATINT.
+0x088C74	0x088C78	instrucao_remontada	salta usando base do registro e o valor carregado em A1.
+0x088C7A	0x088C7E	instrucao_remontada	entrada do seletor 8 da tabela em $0888B4.
+0x088C92	0x088C9A	instrucao_remontada	carrega deslocamento e salta para rotina da estrutura indicada por A0.
+0x089B10	0x089B18	instrucao_remontada	base de JSR indexado em $089ACC mais seletor VIA 2.
+0x08BC8A	0x08BC94	instrucao_remontada	continuidade de BNE $08BC88, define o bit de seletor e desvia para $006ECA.
+0x08C408	0x08C40A	instrucao_remontada	BRA $08C406 pula a atribuição; entrada alternativa não confirmada.
+0x08C4AE	0x08C4B0	zeros	Dois zeros após as oito entradas indexadas.
+0x08C4A6	0x08C4AE	tabela	leitura indexada por D0.W em $08C482; dois zeros seguem as oito entradas.
+0x0991D0	0x0991D2	instrucao_remontada	RTS após salto a CLEARSCSIINT. Entrada não confirmada.
+0x099594	0x099598	instrucao_remontada	status 5 e desvio ao epílogo. Entrada não confirmada.
+0x099692	0x09969C	instrucao_remontada	leitura de byte SCSI e desvio para $099616. Entrada não confirmada.
+0x0996A0	0x0996A4	instrucao_remontada	status 5 e desvio ao epílogo. Entrada não confirmada.
+0x0997E0	0x0997E4	instrucao_remontada	status 5 e desvio ao epílogo. Entrada não confirmada.
+0x0A01CE	0x0A01D0	instrucao_remontada	desvio curto para $0A0198, após JMP que termina o caminho conhecido.
+0x08E102	0x08E104	instrucao_remontada	NOP entre o salto longo e a próxima entrada.
+0x08FC7C	0x08FC84	tabela	Quatro offsets relativos, lidos em $08FC88 e usados em JMP $08FC8C.
+0x08FC8E	0x08FC90	instrucao_remontada	RTS selecionado pela primeira word da tabela em $08FC7C.
+0x0909C6	0x0909CC	instrucao_remontada	Quando BNE $0909C4 não é tomado, FMOVEM.X carrega o NaN de mantissa toda em uns de $090940 em FP0 antes de retornar.
+0x093320	0x093322	instrucao_remontada	RTS entre o salto longo e a entrada seguinte. Entrada desse RTS ainda sem confirmação.

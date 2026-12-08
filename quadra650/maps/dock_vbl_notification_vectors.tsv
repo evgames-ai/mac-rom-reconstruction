@@ -1,0 +1,9 @@
+reference	target	symbol	evidence
+0x0B74CC	0x0B7AD0	DockInitialVBLTask	LEA; endereço no descritor VBL entregue a _VInstall em $0B74D6
+0x0B74DC	0x0B7AB2	DockCancelEjectNotification	LEA e helper $0B752A gravam nmResp em registro Dock +20
+0x0B74E6	0x0B7AA0	DockClearSleepState	LEA e helper $0B752A gravam nmResp em registro Dock +56
+0x0B74F0	0x0B7AC4	DockRemoveNotification	LEA e helper $0B752A gravam nmResp em registro Dock +96
+0x0B7AEC	0x0B7B72	DockPatchedABF7	LEA e _SetTrapAddress em $0B7AF4 após teste contra trap de referência $A89F
+0x0B7AF6	0x0B7B00	DockPollVBLTask	LEA; endereço gravado no descritor VBL em $0B7AFA
+0x0B7B8E			JSR via vetor +232 da estrutura apontada por $1FF8; o perfil do Dock escolhe o alvo
+0x0B7BAE			JMP via +140 da estrutura apontada por $1FF8; endereço anterior de $ABF7 salvo em $0B7AE8

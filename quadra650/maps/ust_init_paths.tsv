@@ -1,0 +1,32 @@
+start	end_exclusive	classification	evidence
+0x0475D2	0x0475D4	instrucao_remontada	A6 carregado em USTINIT antes da consulta de hardware
+0x0475D4	0x0475D8	instrucao_remontada	fallthrough from 0x0475d2
+0x0475D8	0x0475DC	instrucao_remontada	fallthrough from 0x0475d4
+0x0475DC	0x0475DE	instrucao_remontada	continuacao carregada em $0475D4 antes do salto $0475D8
+0x0475DE	0x0475E0	instrucao_remontada	fallthrough from 0x0475dc
+0x0475E0	0x0475E6	instrucao_remontada	fallthrough from 0x0475de
+0x0475E6	0x0475EA	instrucao_remontada	fallthrough from 0x0475e0
+0x0475EA	0x0475EE	instrucao_remontada	fallthrough from 0x0475e6
+0x0475EE	0x0475F0	instrucao_remontada	fallthrough from 0x0475ea
+0x0475F0	0x0475F6	instrucao_remontada	fallthrough from 0x0475ee
+0x0475F6	0x0475FA	instrucao_remontada	fallthrough from 0x0475f0
+0x0475FA	0x0475FE	instrucao_remontada	fallthrough from 0x0475f6
+0x0475FE	0x047602	instrucao_remontada	fallthrough from 0x0475fa
+0x047602	0x047606	instrucao_remontada	fallthrough from 0x0475fe
+0x047606	0x04760A	instrucao_remontada	fallthrough from 0x047602
+0x04760A	0x04760C	instrucao_remontada	fallthrough from 0x047606
+0x04760C	0x04760E	instrucao_remontada	fallthrough from 0x04760a
+0x047612	0x047614	instrucao_remontada	fallthrough from 0x04760e
+0x047614	0x047616	instrucao_remontada	fallthrough from 0x047612
+0x047616	0x047618	instrucao_remontada	fallthrough from 0x047614
+0x047618	0x04761A	instrucao_remontada	fallthrough from 0x047616
+0x04761A	0x04761C	instrucao_remontada	fallthrough from 0x047618
+0x04761C	0x047620	instrucao_remontada	direct edge from 0x047612
+0x047620	0x047624	instrucao_remontada	fallthrough from 0x04761c
+0x047624	0x047628	instrucao_remontada	fallthrough from 0x047620
+0x047628	0x04762C	instrucao_remontada	fallthrough from 0x047624
+0x04762C	0x04762E	instrucao_remontada	fallthrough from 0x047628
+0x04762E	0x047632	instrucao_remontada	fallthrough from 0x04762c
+0x047632	0x047638	instrucao_remontada	fallthrough from 0x04762e
+0x047638	0x04763C	instrucao_remontada	fallthrough from 0x047632
+0x04763C	0x04763E	instrucao_remontada	continuacao carregada em $04762E antes do salto $047638

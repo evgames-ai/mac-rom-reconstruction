@@ -1,0 +1,18 @@
+trap	selector_d0_word	selector_entry	destination	evidence
+0xABC0	0	0x08DC54	0x08DC98	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	1	0x08DC58	0x08DCA0	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	2	0x08DC5C	0x08DCB2	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	3	0x08DC60	0x08DCA4	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	4	0x08DC64	0x08DCB6	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	5	0x08DC68	0x08DCFA	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	6	0x08DC6C	0x08DD2A	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	7	0x08DC70	0x08DCFE	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	8	0x08DC74	0x08DD2E	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	9	0x08DC78	0x08DD5A	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	10	0x08DC7C	0x08DD84	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	11	0x08DC80	0x08DE10	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	12	0x08DC84	0x08DE30	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	13	0x08DC88	0x08DE50	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	14	0x08DC8C	0x08DE80	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	15	0x08DC90	0x08DEB0	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.
+0xABC0	16	0x08DC94	0x08DED0	JMP em $08DC50 usa base $08DC54 e escala 4. A entrada executa BRA.W.

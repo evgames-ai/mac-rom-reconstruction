@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x003A98	0x003ACE	tabela	Nove registros VIA1 de seis bytes; descritor +$28 resolve em $002E98 e grava portas, direção, ACR e PCR até $002EBC
+0x003ACE	0x003AEC	tabela	Cinco registros VIA2 de seis bytes; descritor +$2C resolve em $002ED2 e grava até $002EEE; primeiro byte combinado por OR

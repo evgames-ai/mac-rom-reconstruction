@@ -1,0 +1,115 @@
+start	end_exclusive	classification	evidence
+0x000A6C	0x000A70	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A70	0x000A74	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A74	0x000A78	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A78	0x000A7C	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A7C	0x000A80	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A80	0x000A84	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A84	0x000A88	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A88	0x000A8C	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A8C	0x000A90	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A90	0x000A94	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A94	0x000A98	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A98	0x000A9C	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000A9C	0x000AA0	tabela	Pares de seletor de bit e endereço RAM. 0x000A28 lê o seletor e 0x000A2E lê o endereço; os três caminhos de teste copiam um longword quando o bit está ativo.
+0x000AA0	0x000AA2	tabela	Sentinela negativa encerra o loop em 0x000A2A.
+0x000CFE	0x000D04	estrutura	Reserva uniforme de seis bytes 0x88.
+0x0015F0	0x0015F9	string	Propriedades e identificadores da rotina de dispositivos CHRP.
+0x0015F9	0x0015FA	zeros	Propriedades e identificadores da rotina de dispositivos CHRP. Separador zero.
+0x0015FA	0x001605	string	Propriedades e identificadores da rotina de dispositivos CHRP.
+0x001605	0x001606	zeros	Propriedades e identificadores da rotina de dispositivos CHRP. Separador zero.
+0x001606	0x00160A	string	Propriedades e identificadores da rotina de dispositivos CHRP.
+0x00160A	0x00160F	string	Propriedades e identificadores da rotina de dispositivos CHRP.
+0x00160F	0x001610	zeros	Propriedades e identificadores da rotina de dispositivos CHRP. Separador zero.
+0x001741	0x001742	zeros	Nomes de propriedades e identificador da biblioteca de rede. Separador zero.
+0x001742	0x00175C	string	Nomes de propriedades e identificador da biblioteca de rede.
+0x00175C	0x001761	string	Nomes de propriedades e identificador da biblioteca de rede.
+0x001761	0x001762	zeros	Nomes de propriedades e identificador da biblioteca de rede. Separador zero.
+0x001762	0x00176B	string	Nomes de propriedades e identificador da biblioteca de rede.
+0x00176B	0x001770	zeros	Nomes de propriedades e identificador da biblioteca de rede. Separador zero.
+0x001A7A	0x001A85	string	Nomes das propriedades usadas no carregamento do driver Open Firmware.
+0x001A85	0x001A86	zeros	Nomes das propriedades usadas no carregamento do driver Open Firmware. Separador zero.
+0x001A86	0x001AA0	string	Nomes das propriedades usadas no carregamento do driver Open Firmware.
+0x001AA0	0x001AB2	string	Nomes das propriedades usadas no carregamento do driver Open Firmware.
+0x001AB2	0x001AB7	string	Nomes das propriedades usadas no carregamento do driver Open Firmware.
+0x001AB7	0x001ABA	zeros	Nomes das propriedades usadas no carregamento do driver Open Firmware. Separador zero.
+0x002C46	0x002C4F	string	Nome Pascal do dispositivo passado pela rotina 0x002C28 ao trap 0xA000.
+0x002C4F	0x002C50	zeros	Alinhamento do nome Pascal .LANDisk.
+0x002F50	0x002F56	estrutura	Buffer reservado passado por PEA 0x002F26 antes do trap 0xAA14.
+0x0039BE	0x0039C8	string	O endereço em PEA 0x0038F4 aponta para a string Apple_HFS.
+0x0039C8	0x0039D0	zeros	O endereço em PEA 0x0038F4 aponta para a string Apple_HFS. Separador zero.
+0x003B5E	0x003B62	string	Propriedades ATA/IDE usadas por PEA 0x003B20 e 0x003B34.
+0x003B62	0x003B66	string	Propriedades ATA/IDE usadas por PEA 0x003B20 e 0x003B34.
+0x003B66	0x003B70	zeros	Propriedades ATA/IDE usadas por PEA 0x003B20 e 0x003B34. Separador zero.
+0x003BB4	0x003BB9	string	Nome SCSI usado por PEA 0x003B90.
+0x003BB9	0x003BC0	zeros	Nome SCSI usado por PEA 0x003B90. Separador zero.
+0x003C0E	0x003C12	string	Nome PCI usado por PEA 0x003BEC.
+0x003C12	0x003C20	zeros	Nome PCI usado por PEA 0x003BEC. Separador zero.
+0x003ED6	0x003EE0	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003EE0	0x003EE4	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003EE4	0x003EF0	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003EF0	0x003EF4	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003EF4	0x003F00	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003F00	0x003F04	string	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo.
+0x003F04	0x003F10	zeros	Propriedades Open Firmware usadas na descoberta de barramento e dispositivo. Separador zero.
+0x00404A	0x00405B	string	AAPL,boot-cookie referenciada em PEA 0x003F9E e 0x004010.
+0x00405B	0x00405C	zeros	AAPL,boot-cookie referenciada em PEA 0x003F9E e 0x004010. Separador zero.
+0x00405C	0x004068	string	AAPL,boot-cookie referenciada em PEA 0x003F9E e 0x004010.
+0x004068	0x00406D	string	AAPL,boot-cookie referenciada em PEA 0x003F9E e 0x004010.
+0x00406D	0x004070	zeros	AAPL,boot-cookie referenciada em PEA 0x003F9E e 0x004010. Separador zero.
+0x0042AC	0x0042B0	string	Nome reg usado por PEA 0x004254 e 0x004278.
+0x0042FE	0x004303	string	Propriedade name e terminação zero.
+0x004303	0x004310	zeros	Propriedade name e terminação zero. Separador zero.
+0x004540	0x004548	string	Lista textual contém tipo network, caminho de device tree e rota enet:bootp.
+0x004548	0x004552	string	Lista textual contém tipo network, caminho de device tree e rota enet:bootp.
+0x004552	0x004566	string	Lista textual contém tipo network, caminho de device tree e rota enet:bootp.
+0x004566	0x004570	string	Lista textual contém tipo network, caminho de device tree e rota enet:bootp.
+0x0046CE	0x0046D9	string	Rota enet:bootp apontada pelo PEA em 0x0046A8.
+0x0046D9	0x0046DA	zeros	Rota enet:bootp apontada pelo PEA em 0x0046A8. Separador zero.
+0x0046DA	0x0046E1	string	Rota enet:bootp apontada pelo PEA em 0x0046A8.
+0x0046E1	0x0046EE	zeros	Rota enet:bootp apontada pelo PEA em 0x0046A8. Separador zero.
+0x0047CA	0x0047D3	string	Nomes e caminho bootpath usados por PEA 0x004750 e 0x004780.
+0x0047D3	0x0047D4	zeros	Nomes e caminho bootpath usados por PEA 0x004750 e 0x004780. Separador zero.
+0x0047D4	0x0047EF	string	Nomes e caminho bootpath usados por PEA 0x004750 e 0x004780.
+0x0047EF	0x0047F0	zeros	Nomes e caminho bootpath usados por PEA 0x004750 e 0x004780. Separador zero.
+0x00B484	0x00B490	zeros	Zeros entre RTS 0x00B482 e primeiro cabeçalho ADB.
+0x00B490	0x00B494	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x00B498	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x00.
+0x00B498	0x00B49C	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x04.
+0x00B49C	0x00B4A0	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x08.
+0x00B4A0	0x00B4A4	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x0C.
+0x00B4A4	0x00B4A8	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x10.
+0x00B4A8	0x00B4AC	tabela	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x14.
+0x00B4AC	0x00B4B0	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x00B4B4	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x00.
+0x00B4B4	0x00B4B8	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x04.
+0x00B4B8	0x00B4BC	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x08.
+0x00B4BC	0x00B4C0	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x0C.
+0x00B4C0	0x00B4C4	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x10.
+0x00B4C4	0x00B4C8	tabela	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto. Slot +0x14.
+0x00B4C8	0x00B4CC	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x00B4D0	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x00.
+0x00B4D0	0x00B4D4	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x04.
+0x00B4D4	0x00B4D8	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x08.
+0x00B4D8	0x00B4DC	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x0C.
+0x00B4DC	0x00B4E0	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x10.
+0x00B4E0	0x00B4E4	tabela	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18. Slot +0x14.
+0x00BDF6	0x00BE00	zeros	Zeros entre a última rotina ADB e a primeira tabela Clock/PRAM.
+0x00BE00	0x00BE04	tabela	Cabeçalho de tabela Clock/PRAM com onze slots.
+0x00BE04	0x00BE08	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE08	0x00BE0C	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE0C	0x00BE10	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE10	0x00BE14	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE14	0x00BE18	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE18	0x00BE1C	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE1C	0x00BE20	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE20	0x00BE24	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE24	0x00BE28	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE28	0x00BE2C	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE2C	0x00BE30	tabela	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE30	0x00BE34	tabela	Cabeçalho de tabela Clock/PRAM com onze slots.
+0x01155E	0x011572	estrutura	Cinco longwords copiados ao buffer pelo laço MOVEL/DBF em 0x0114DC–0x0114E4.
+0x011572	0x01157E	estrutura	Início do bloco persistente cujo comprimento é calculado com LEA 0x01152A–0x011532. A052 escreve o bloco inteiro.
+0x01157E	0x011587	estrutura	Início do bloco persistente cujo comprimento é calculado com LEA 0x01152A–0x011532. A052 escreve o bloco inteiro.
+0x011C04	0x011C10	estrutura	Constante FP estendida no formato 68881: expoente 0x400F, mantissa normalizada 0x8000000000000000 (65536). Leitor não comprovado.
+0x011D1C	0x011D1F	estrutura	Prefixo de constante FP estendida 0x3FFF/0x8000 (1.0). O restante são bytes zero já mapeados.

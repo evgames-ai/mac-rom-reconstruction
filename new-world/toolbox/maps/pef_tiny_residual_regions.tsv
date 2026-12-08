@@ -1,0 +1,41 @@
+section	start	end_exclusive	classification	evidence
+20dd10-0	0x20E800	0x20E80C	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E80C	0x20E818	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E818	0x20E824	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E824	0x20E830	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E830	0x20E83C	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E83C	0x20E848	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E848	0x20E854	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E854	0x20E860	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E860	0x20E86C	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E86C	0x20E878	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+20dd10-0	0x20E878	0x20E884	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+2143c0-0	0x216EE8	0x216EEC	instrucao_sem_entrada_confirmada	BLR após desvio final para $216868. Chamador externo em aberto.
+2143c0-0	0x216EF0	0x216EF4	instrucao_sem_entrada_confirmada	BLR após desvio final para $216558. Chamador externo em aberto.
+2143c0-0	0x216EF8	0x216EFC	instrucao_sem_entrada_confirmada	BLR após desvio final para $216704. Chamador externo em aberto.
+2143c0-0	0x216F00	0x216F04	instrucao_sem_entrada_confirmada	BLR após desvio final para $2163FC. Chamador externo em aberto.
+2143c0-0	0x218B1C	0x218B20	instrucao_sem_entrada_confirmada	BLR após cauda com r6=1 e desvio para $218A0C. Chamador externo em aberto.
+2143c0-0	0x218B28	0x218B2C	instrucao_sem_entrada_confirmada	BLR após cauda com r6=0 e desvio para $218A0C. Chamador externo em aberto.
+2143c0-0	0x219420	0x219428	instrucao_sem_entrada_confirmada	NOP/BLR após cauda para $219344, com acesso ao TOC r2-40. Chamador externo em aberto.
+2143c0-0	0x219438	0x219440	instrucao_sem_entrada_confirmada	NOP/BLR após cauda para $219344, com acesso ao TOC r2-36. Chamador externo em aberto.
+2143c0-0	0x219450	0x219458	instrucao_sem_entrada_confirmada	NOP/BLR após cauda para $219344, com acesso ao TOC r2-32. Chamador externo em aberto.
+2143c0-0	0x219CF8	0x219CFC	instrucao_sem_entrada_confirmada	BLR após mudança no campo $2C do objeto e desvio final para $219C88. Chamador externo em aberto.
+2143c0-0	0x219E2C	0x219E30	instrucao_sem_entrada_confirmada	BLR após mudança no campo $2C do objeto e desvio final para $219C88. Chamador externo em aberto.
+247140-0	0x248128	0x248134	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248134	0x248140	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248140	0x24814C	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x24814C	0x248158	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248158	0x248164	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248164	0x248170	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248170	0x24817C	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x24817C	0x248188	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248188	0x248194	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x248194	0x2481A0	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481A0	0x2481AC	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481AC	0x2481B8	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481B8	0x2481C4	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481C4	0x2481D0	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481D0	0x2481DC	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481DC	0x2481E8	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481E8	0x2481F4	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.
+247140-0	0x2481F4	0x248200	metadados	Registro de extensão de função. Offset relativo à base da seção, tamanho de código com bit 31 ativo e flags ainda sem interpretação completa.

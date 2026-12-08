@@ -1,0 +1,24 @@
+start	end_exclusive	classification	evidence
+0x008386	0x00838C	dados_estruturados	Tipo 3, chave 0xF610, deslocamento assinado relativo ao campo $008388, destino $008B38. Rotina $011FEC–$011FF4.
+0x00838C	0x008392	dados_estruturados	Tipo 3, chave 0xFF1F, deslocamento assinado relativo ao campo $00838E, destino $008650. Rotina $011FEC–$011FF4.
+0x008392	0x008398	dados_estruturados	Tipo 3, chave 0xFF58, deslocamento assinado relativo ao campo $008394, destino $0086A8. Rotina $011FEC–$011FF4.
+0x008398	0x00839E	dados_estruturados	Tipo 3, chave 0xFE68, deslocamento assinado relativo ao campo $00839A, destino $00A3D8. Rotina $011FEC–$011FF4.
+0x00839E	0x0083A4	dados_estruturados	Tipo 3, chave 0xF740, deslocamento assinado relativo ao campo $0083A0, destino $008AA4. Rotina $011FEC–$011FF4.
+0x0083A4	0x0083AA	dados_estruturados	Tipo 3, chave 0xFF4F, deslocamento assinado relativo ao campo $0083A6, destino $008EBE. Rotina $011FEC–$011FF4.
+0x0083AA	0x0083B0	dados_estruturados	Tipo 3, chave 0xFF4D, deslocamento assinado relativo ao campo $0083AC, destino $0086B8. Rotina $011FEC–$011FF4.
+0x0083B0	0x0083B6	dados_estruturados	Tipo 3, chave 0xFF60, deslocamento assinado relativo ao campo $0083B2, destino $0086BC. Rotina $011FEC–$011FF4.
+0x0083B6	0x0083BC	dados_estruturados	Tipo 3, chave 0xFF6A, deslocamento assinado relativo ao campo $0083B8, destino $0086BC. Rotina $011FEC–$011FF4.
+0x0083BC	0x0083BE	dados_estruturados	Palavra zero encerra o loop de $011FF2–$011FF4. Cabeçalho $00837E, acesso pelo campo $0081E6 do descritor $0081D2.
+0x008650	0x008654	instrucao_remontada	Registro $00838C aponta para SUBQ.W seguido de RTS. A rotina linear a partir de $008654 tem entrada em aberto neste lote.
+0x0086B8	0x0086E4	instrucao_remontada	FF4D aponta para retorno zero em $0086B8. FF60 e FF6A apontam para o manipulador compartilhado $0086BC.
+0x008AA4	0x008B4E	instrucao_remontada	Duas entradas em $008AA4 e $008B38 vêm dos registros F740 e F610.
+0x008EBE	0x008ED4	instrucao_remontada	Entrada FF4F pelo registro $0083A4.
+0x00A676	0x00A68A	instrucao_remontada	Vetor $008226 na tabela $00821A do descritor $0081D2. Testa e chama a função opcional do campo +$34.
+0x00A68A	0x00A694	instrucao_remontada	BNE.W em $00A5F6 aponta para este caminho. Origem de chamada para $00A5F2 em aberto.
+0x00A694	0x00A6DE	instrucao_remontada	Fluxo de $00A676 converge em $00A694, classifica estado por limites e chama $00A6CE para mapear D0.
+0x00A6DE	0x00A6EA	dados_estruturados	Seis palavras com sinal. O LEA em $00A6D0 escolhe base $00A6E0 e ADD em $00A6CE escala o índice por dois.
+0x00A6EA	0x00A800	instrucao_remontada	BEQ.W em $00A41E aponta para o prólogo. Origem de chamada para $00A41A em aberto. PMGROP com operações $6D e $6B, usa divisões saturadas em $00A800/$00A816 e combina flags no retorno.
+0x008C54	0x008C60	instrucao_remontada	BSR em $008DE6 aponta para este trecho. Copia os quatro bits baixos de A2+$12B para (A0).
+0x008C60	0x008CC8	instrucao_remontada	BSR em $008DEA aponta para este trecho. Atualiza quatro bits baixos e bit 7 de A2+$12B, podendo chamar $00AFF0.
+0x008CC8	0x008CE0	instrucao_remontada	Lê palavra longa do campo +$38 do objeto obtido via $0DD8 e isola três bits com máscara $1C000000. Chamador em aberto.
+0x008DC8	0x008DF8	instrucao_remontada	Salva A2, usa [$0D18] e define o bit 4 em A2+$12B conforme D0.W. Os BSR em $008DE6/$008DEA chamam $008C54/$008C60. Origem da chamada inicial em aberto.

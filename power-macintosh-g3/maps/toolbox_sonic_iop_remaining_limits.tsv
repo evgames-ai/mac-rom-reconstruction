@@ -1,0 +1,2 @@
+start	end_exclusive	bytes	hex	evidence	limit
+0x013B86	0x013BB6	48	00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 78 ea 1f 00 00 00 00 00 00 00 00 00 00 00 00 ff 83 01 00 00 80 01 00 00 00 00 00 00 00 00 00	Bloco entre a lista de grupos e o registro do grupo em $013BC6, com sequências nulas e três longwords não nulos quando agrupado a partir de $013B86.	A área equivalente do New World $01602E–$01606E tem 64 bytes zero. O consumidor, o layout e os limites lógicos do registro continuam em aberto. Os bytes até $013BC6 incluem um segmento zero já classificado.

@@ -1,0 +1,11 @@
+start	end_exclusive	classification	evidence
+0x036D40	0x036D42	instrucao_remontada	GNU as reproduz os bytes com bra.b .+4
+0x039CE0	0x039CE2	instrucao_remontada	GNU as reproduz os bytes com bra.b .+4
+0x042CD8	0x042CDC	instrucao_remontada	GNU as reproduz os bytes com bne.w .+14
+0x043996	0x043998	instrucao_remontada	GNU as reproduz os bytes com bra.b .-8
+0x05CAC4	0x05CAC8	instrucao_remontada	GNU as reproduz os bytes com addib #128,%d0
+0x082088	0x08208C	instrucao_remontada	GNU as reproduz os bytes com subib #253,%d1
+0x08F6BA	0x08F6C0	instrucao_remontada	GNU as reproduz os bytes com jsr %fp@(0xffffffffffffffe4:w,%za0:w)@(0)
+0x08F9FA	0x08FA00	instrucao_remontada	GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)
+0x08FCF2	0x08FCF8	instrucao_remontada	GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)
+0x08FDCA	0x08FDD0	instrucao_remontada	GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)

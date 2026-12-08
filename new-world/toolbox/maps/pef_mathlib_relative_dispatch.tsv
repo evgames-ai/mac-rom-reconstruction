@@ -1,0 +1,25 @@
+branch	selector	table_word	target	evidence
+0x14F0AC	0	0x1619C0	0x14F0B0	Seleção MathLib de 0 a 5, posição 0x1619C0 contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x14F0AC	1	0x1619C4	0x14F0BC	Seleção MathLib de 0 a 5, posição 0x1619C4 contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x14F0AC	2	0x1619C8	0x14F0E4	Seleção MathLib de 0 a 5, posição 0x1619C8 contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x14F0AC	3	0x1619CC	0x14F118	Seleção MathLib de 0 a 5, posição 0x1619CC contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x14F0AC	4	0x1619D0	0x14F14C	Seleção MathLib de 0 a 5, posição 0x1619D0 contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x14F0AC	5	0x1619D4	0x14F14C	Seleção MathLib de 0 a 5, posição 0x1619D4 contém deslocamento assinado a partir de 0x14F048. O caminho usa dois ponteiros TOC realocados (0x00350C e 0x003510) e BCTR em 0x14F0AC.
+0x15B8C4	0	0x162000	0x15B8C8	Seleção MathLib de 0 a 5, posição 0x162000 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15B8C4	1	0x162004	0x15B8D4	Seleção MathLib de 0 a 5, posição 0x162004 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15B8C4	2	0x162008	0x15B904	Seleção MathLib de 0 a 5, posição 0x162008 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15B8C4	3	0x16200C	0x15B93C	Seleção MathLib de 0 a 5, posição 0x16200C contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15B8C4	4	0x162010	0x15B974	Seleção MathLib de 0 a 5, posição 0x162010 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15B8C4	5	0x162014	0x15B974	Seleção MathLib de 0 a 5, posição 0x162014 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15B8C4.
+0x15C55C	0	0x162018	0x15C560	Seleção MathLib de 0 a 5, posição 0x162018 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x15C55C	1	0x16201C	0x15C56C	Seleção MathLib de 0 a 5, posição 0x16201C contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x15C55C	2	0x162020	0x15C5BC	Seleção MathLib de 0 a 5, posição 0x162020 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x15C55C	3	0x162024	0x15C5F0	Seleção MathLib de 0 a 5, posição 0x162024 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x15C55C	4	0x162028	0x15C620	Seleção MathLib de 0 a 5, posição 0x162028 contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x15C55C	5	0x16202C	0x15C620	Seleção MathLib de 0 a 5, posição 0x16202C contém deslocamento assinado a partir de 0x15B800. O caminho usa dois ponteiros TOC realocados (0x0035A4 e 0x0035A8) e BCTR em 0x15C55C.
+0x16118C	0	0x162258	0x161190	Seleção MathLib de 0 a 5, posição 0x162258 contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.
+0x16118C	1	0x16225C	0x16119C	Seleção MathLib de 0 a 5, posição 0x16225C contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.
+0x16118C	2	0x162260	0x1611F0	Seleção MathLib de 0 a 5, posição 0x162260 contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.
+0x16118C	3	0x162264	0x161224	Seleção MathLib de 0 a 5, posição 0x162264 contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.
+0x16118C	4	0x162268	0x161254	Seleção MathLib de 0 a 5, posição 0x162268 contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.
+0x16118C	5	0x16226C	0x161278	Seleção MathLib de 0 a 5, posição 0x16226C contém deslocamento assinado a partir de 0x160E20. O caminho usa dois ponteiros TOC realocados (0x0035E8 e 0x0035EC) e BCTR em 0x16118C.

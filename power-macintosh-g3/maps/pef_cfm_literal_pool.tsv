@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x136524	0x136527	literal_com_comprimento	O byte inicial vale 2. LWZ de TOC+0x114 em 0x12DD08 fixa o endereço inicial; 0x12DEE8 chama BlockMoveData.
+0x136527	0x13652A	literal_terminado_em_zero	0x12DF10 acessa literal em TOC[0x114]+3 e prepara cópia de três bytes.
+0x13652A	0x13654C	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FABC.
+0x13654C	0x13656F	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FB3C.
+0x13656F	0x13658E	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FBD0.
+0x13658E	0x136598	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FE94.
+0x136598	0x136599	string_pascal_vazia	0x130144 calcula o endereço deslocado 0x6E, passado em R7 à chamada em 0x130150.
+0x136599	0x1365CE	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x130494.
+0x1365CE	0x1365F4	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x130884.
+0x1365F4	0x136636	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1308B4.
+0x136636	0x136659	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1308D4.
+0x136659	0x13668D	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x132650.
+0x13668D	0x1366CB	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1328A4.
+0x1366CB	0x1366CC	byte_zero	Byte zero final imediatamente após a última string.

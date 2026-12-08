@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x02744A	0x027498	residuo_sem_consumidor	Entre FontManagerDefaultMetrics e GETFONTNAME. Coincide em 78 bytes com G3 e NewWorldToolbox e 77 com Mac 128K. A cópia do bloco de métricas termina antes desta faixa. Formato e consumidor ainda indeterminados. Ver quickdraw_font_data_layout.tsv.
+0x0988A4	0x0988A6	residuo_sem_consumidor	Word $1000 após RTS, antes de $0988A6. É decodificável como MOVE.B D0,D0, mas não há entrada confirmada.
+0x0A0672	0x0A067A	residuo_sem_consumidor	Duas longwords preservadas entre o JMP de $0A0670 e NEWREDOMAP. Nenhum consumidor confirmado.
+0x00161C	0x00161E	residuo_sem_consumidor	Word $0200 depois de BRA.L BOOTBLOCKFLUSHPATCH. O patch retorna em $00161E e não referencia a word.
+0x009826	0x009828	instrucao_sem_entrada_confirmada	BRA.B para $009868, após RTS $009824. Entrada alternativa ainda sem confirmação.
+0x009828	0x009830	residuo_sem_consumidor	Oito bytes antes de CACHEPROC. Nenhum consumidor confirmado.
+0x01688E	0x016892	residuo_sem_consumidor	Longword $0000000A após BRA.W para GestaltSaveResponse, antes de GestaltQuery_hdwr. Nenhum consumidor confirmado.

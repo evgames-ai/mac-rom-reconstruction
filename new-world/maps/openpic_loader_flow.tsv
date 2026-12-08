@@ -1,0 +1,12 @@
+elf_file_offset	evidence
+0x004164	lwz r15,-0x90(r2) resolve o ponteiro para tabela usando TOC virtual $001000E8
+0x004168	cmplwi r25,20 limita o seletor a 0–20
+0x00417C	bctr transfere controle para endereço lido da tabela
+0x00AA8C	slot 9 contém endereço virtual $00204510 que corresponde ao offset ELF $4610
+0x00B788	descritor do nó OpenPIC contém seletor 9
+0x00B77C	ponteiro para a cadeia chrp,open-pic do descritor do nó
+0x004620	chama $3F5C para obter o endereço do nó
+0x003FB0	acessa getproplen para assigned-addresses
+0x003FF8	acessa getprop para assigned-addresses quando a propriedade está presente
+0x00463C	grava o endereço calculado em +$18 do registro de hardware
+0x004650	mensagem de diagnóstico em $B42F identifica o valor como OpenPIC base address

@@ -1,0 +1,1096 @@
+start	end_exclusive	classification	evidence
+0x0000CA	0x0000CE	instrucao_remontada	Continuidade após instrução estabelecida 0x0000C8 (reset).
+0x000EAC	0x000EAE	trap_line_a	Continuidade após instrução estabelecida 0x000EAA (moveq).
+0x000F00	0x000F04	instrucao_remontada	Continuidade após instrução estabelecida 0x000EFC (move).
+0x000F32	0x000F34	trap_line_a	Continuidade após instrução estabelecida 0x000F2E (move).
+0x000F48	0x000F4A	trap_line_a	Continuidade após instrução estabelecida 0x000F44 (move).
+0x000F58	0x000F5A	trap_line_a	Continuidade após instrução estabelecida 0x000F54 (move).
+0x000F6A	0x000F6C	trap_line_a	Continuidade após instrução estabelecida 0x000F66 (move).
+0x000F72	0x000F76	instrucao_remontada	Destino direto de 0x000F3A (bne).
+0x000FAA	0x000FAC	trap_line_a	Continuidade após instrução estabelecida 0x000FA8 (moveq).
+0x000FB4	0x000FB6	trap_line_a	Continuidade após instrução estabelecida 0x000FB2 (moveq).
+0x000FC0	0x000FC2	trap_line_a	Continuidade após instrução estabelecida 0x000FBE (moveq).
+0x001036	0x001038	trap_line_a	Continuidade após instrução estabelecida 0x001034 (moveq).
+0x001056	0x001058	trap_line_a	Continuidade após instrução estabelecida 0x001054 (moveq).
+0x001060	0x001062	trap_line_a	Continuidade após instrução estabelecida 0x00105C (move).
+0x001064	0x001066	trap_line_a	Continuidade após instrução estabelecida 0x001062 (bne).
+0x001072	0x001074	trap_line_a	Continuidade após instrução estabelecida 0x001070 (moveq).
+0x00110C	0x00110E	trap_line_a	Continuidade após instrução estabelecida 0x001108 (move).
+0x00112C	0x00112E	trap_line_a	Continuidade após instrução estabelecida 0x00112A (move).
+0x002280	0x002284	instrucao_remontada	Continuidade após instrução estabelecida 0x00227C (lea).
+0x002284	0x002286	instrucao_remontada	Queda do fluxo de 0x002280 (move).
+0x002290	0x002294	instrucao_remontada	Continuidade após instrução estabelecida 0x00228C (lea).
+0x002294	0x002296	instrucao_remontada	Queda do fluxo de 0x002290 (move).
+0x00229A	0x00229E	instrucao_remontada	Continuidade após instrução estabelecida 0x002296 (lea).
+0x00229E	0x0022A0	instrucao_remontada	Queda do fluxo de 0x00229A (move).
+0x0022A8	0x0022AC	instrucao_remontada	Continuidade após instrução estabelecida 0x0022A4 (lea).
+0x0022AC	0x0022AE	instrucao_remontada	Queda do fluxo de 0x0022A8 (move).
+0x0022AE	0x0022B4	instrucao_remontada	Queda do fluxo de 0x0022AC (move).
+0x0022B4	0x0022B6	instrucao_remontada	Queda do fluxo de 0x0022AE (move).
+0x0022B6	0x0022B8	instrucao_remontada	Queda do fluxo de 0x0022B4 (subq).
+0x0022B8	0x0022BA	trap_line_a	Queda do fluxo de 0x0022B6 (move).
+0x0022BA	0x0022BC	instrucao_remontada	Queda do fluxo de 0x0022B8 (trap).
+0x0022BC	0x0022BE	instrucao_remontada	Queda do fluxo de 0x0022BA (move).
+0x0022BE	0x0022C0	instrucao_remontada	Queda do fluxo de 0x0022BC (movea).
+0x0022C0	0x0022C2	instrucao_remontada	Queda do fluxo de 0x0022BE (beq).
+0x0022C2	0x0022C4	instrucao_remontada	Queda do fluxo de 0x0022C0 (move).
+0x0022C4	0x0022C6	instrucao_remontada	Queda do fluxo de 0x0022C2 (bsr).
+0x0022C6	0x0022C8	instrucao_remontada	Queda do fluxo de 0x0022C4 (move).
+0x0022C8	0x0022CA	trap_line_a	Queda do fluxo de 0x0022C6 (move).
+0x0022CA	0x0022CC	instrucao_remontada	Queda do fluxo de 0x0022C8 (trap).
+0x0022CC	0x0022CE	trap_line_a	Queda do fluxo de 0x0022CA (addq).
+0x0022CE	0x0022D0	instrucao_remontada	Queda do fluxo de 0x0022CC (trap).
+0x0022D0	0x0022D2	instrucao_remontada	Destino direto de 0x0022BE (beq).
+0x0022D2	0x0022D4	instrucao_remontada	Queda do fluxo de 0x0022D0 (move).
+0x0022D4	0x0022D8	instrucao_remontada	Queda do fluxo de 0x0022D2 (bsr).
+0x0022D8	0x0022DA	instrucao_remontada	Queda do fluxo de 0x0022D4 (move).
+0x0022DA	0x0022DE	instrucao_remontada	Queda do fluxo de 0x0022D8 (move).
+0x0022DE	0x0022E0	instrucao_remontada	Queda do fluxo de 0x0022DA (lea).
+0x0022E0	0x0022E2	instrucao_remontada	Queda do fluxo de 0x0022DE (move).
+0x0022E2	0x0022E4	instrucao_remontada	Queda do fluxo de 0x0022E0 (move).
+0x0022E4	0x0022E6	instrucao_remontada	Queda do fluxo de 0x0022E2 (move).
+0x0022E6	0x0022EA	instrucao_remontada	Queda do fluxo de 0x0022E4 (movea).
+0x0022EA	0x0022EC	instrucao_remontada	Queda do fluxo de 0x0022E6 (pea).
+0x0022EC	0x0022F0	instrucao_remontada	Queda do fluxo de 0x0022EA (move).
+0x0022F0	0x0022F2	instrucao_remontada	Queda do fluxo de 0x0022EC (pea).
+0x0022F2	0x0022F4	instrucao_remontada	Queda do fluxo de 0x0022F0 (movea).
+0x0022F4	0x0022F8	instrucao_remontada	Queda do fluxo de 0x0022F2 (movea).
+0x0022F8	0x0022FC	instrucao_remontada	Queda do fluxo de 0x0022F4 (pea).
+0x0022FC	0x0022FE	instrucao_remontada	Queda do fluxo de 0x0022F8 (pea).
+0x0022FE	0x002300	instrucao_remontada	Queda do fluxo de 0x0022FC (move).
+0x002300	0x002302	trap_line_a	Queda do fluxo de 0x0022FE (move).
+0x002302	0x002306	instrucao_remontada	Queda do fluxo de 0x002300 (trap).
+0x002306	0x002308	instrucao_remontada	Queda do fluxo de 0x002302 (lea).
+0x00230C	0x00230E	instrucao_remontada	Continuidade após instrução estabelecida 0x002308 (movem).
+0x0027F8	0x0027FA	trap_line_a	Continuidade após instrução estabelecida 0x0027F2 (move).
+0x002808	0x00280A	trap_line_a	Continuidade após instrução estabelecida 0x002802 (move).
+0x002814	0x002816	trap_line_a	Continuidade após instrução estabelecida 0x002810 (movea).
+0x00281E	0x002820	trap_line_a	Continuidade após instrução estabelecida 0x00281A (movea).
+0x002826	0x002828	trap_line_a	Continuidade após instrução estabelecida 0x002822 (movea).
+0x002830	0x002832	trap_line_a	Continuidade após instrução estabelecida 0x00282C (movea).
+0x002838	0x00283A	trap_line_a	Continuidade após instrução estabelecida 0x002834 (movea).
+0x002842	0x002844	trap_line_a	Continuidade após instrução estabelecida 0x00283E (movea).
+0x00284A	0x00284C	trap_line_a	Continuidade após instrução estabelecida 0x002846 (movea).
+0x002854	0x002856	trap_line_a	Continuidade após instrução estabelecida 0x002850 (movea).
+0x002A6C	0x002A72	instrucao_remontada	Continuidade após instrução estabelecida 0x002A6A (clr).
+0x002A72	0x002A78	instrucao_remontada	Queda do fluxo de 0x002A6C (bsr).
+0x002A78	0x002A7E	instrucao_remontada	Queda do fluxo de 0x002A72 (bsr).
+0x002A7E	0x002A84	instrucao_remontada	Queda do fluxo de 0x002A78 (bsr).
+0x002A84	0x002A8A	instrucao_remontada	Queda do fluxo de 0x002A7E (bsr).
+0x002AA6	0x002AAA	instrucao_remontada	Continuidade após instrução estabelecida 0x002AA2 (lea).
+0x002AE4	0x002AEA	instrucao_remontada	Destino direto de 0x002AD8 (bra).
+0x002AEA	0x002AF0	instrucao_remontada	Queda do fluxo de 0x002AE4 (bsr).
+0x002AF0	0x002AF6	instrucao_remontada	Queda do fluxo de 0x002AEA (bsr).
+0x002AFA	0x002AFC	instrucao_remontada	Continuidade após instrução estabelecida 0x002AF6 (tst).
+0x002B32	0x002B34	trap_line_a	Continuidade após instrução estabelecida 0x002B30 (moveq).
+0x002B46	0x002B48	trap_line_a	Continuidade após instrução estabelecida 0x002B44 (moveq).
+0x002B5C	0x002B5E	trap_line_a	Continuidade após instrução estabelecida 0x002B5A (moveq).
+0x002B72	0x002B76	instrucao_remontada	Continuidade após instrução estabelecida 0x002B6E (move).
+0x002B76	0x002B78	instrucao_remontada	Queda do fluxo de 0x002B72 (bsr).
+0x002B88	0x002B8A	instrucao_remontada	Continuidade após instrução estabelecida 0x002B82 (cmpi).
+0x002B8A	0x002B8E	instrucao_remontada	Queda do fluxo de 0x002B88 (bne).
+0x002B8E	0x002B90	instrucao_remontada	Queda do fluxo de 0x002B8A (bsr).
+0x002E70	0x002E74	instrucao_remontada	Continuidade após instrução estabelecida 0x002E6C (lea).
+0x002E74	0x002E76	instrucao_remontada	Queda do fluxo de 0x002E70 (movea).
+0x002E76	0x002E78	instrucao_remontada	Queda do fluxo de 0x002E74 (moveq).
+0x002E78	0x002E7A	instrucao_remontada	Queda do fluxo de 0x002E76 (move).
+0x002E7A	0x002E7C	instrucao_remontada	Queda do fluxo de 0x002E78 (moveq).
+0x002E7C	0x002E7E	instrucao_remontada	Queda do fluxo de 0x002E7A (mulu).
+0x002E7E	0x002E80	instrucao_remontada	Queda do fluxo de 0x002E7C (adda).
+0x002E80	0x002E82	instrucao_remontada	Queda do fluxo de 0x002E7E (subq).
+0x002E82	0x002E84	instrucao_remontada	Queda do fluxo de 0x002E80 (moveq).
+0x002E84	0x002E86	instrucao_remontada	Queda do fluxo de 0x002E82 (move).
+0x002E86	0x002E8A	instrucao_remontada	Queda do fluxo de 0x002E84 (adda).
+0x002E8A	0x002E8C	instrucao_remontada	Queda do fluxo de 0x002E86 (dbra).
+0x002E8C	0x002E8E	instrucao_remontada	Queda do fluxo de 0x002E8A (move).
+0x003092	0x003094	instrucao_remontada	Continuidade após instrução estabelecida 0x00308E (tst).
+0x0030AA	0x0030AE	instrucao_remontada	Continuidade após instrução estabelecida 0x0030A6 (cmpi).
+0x0030B4	0x0030B6	instrucao_remontada	Continuidade após instrução estabelecida 0x0030AE (btst).
+0x0030BC	0x0030BE	instrucao_remontada	Continuidade após instrução estabelecida 0x0030B6 (btst).
+0x0030C6	0x0030C8	instrucao_remontada	Continuidade após instrução estabelecida 0x0030C2 (btst).
+0x0030DA	0x0030DC	instrucao_remontada	Continuidade após instrução estabelecida 0x0030D6 (btst).
+0x0030E0	0x0030E2	instrucao_remontada	Continuidade após instrução estabelecida 0x0030DC (bset).
+0x0030E8	0x0030EA	instrucao_remontada	Continuidade após instrução estabelecida 0x0030E2 (btst).
+0x0030F6	0x0030F8	instrucao_remontada	Continuidade após instrução estabelecida 0x0030F2 (btst).
+0x003124	0x003126	instrucao_remontada	Continuidade após instrução estabelecida 0x003120 (cmpi).
+0x003132	0x003136	instrucao_remontada	Continuidade após instrução estabelecida 0x00312E (move).
+0x003136	0x003138	instrucao_remontada	Queda do fluxo de 0x003132 (bsr).
+0x003138	0x00313A	instrucao_remontada	Queda do fluxo de 0x003136 (bpl).
+0x003142	0x003144	instrucao_remontada	Continuidade após instrução estabelecida 0x003140 (moveq).
+0x008A26	0x008A28	trap_line_f	Continuidade após instrução estabelecida 0x008A24 (moveq).
+0x008C20	0x008C22	trap_line_f	Continuidade após instrução estabelecida 0x008C1E (moveq).
+0x008C2E	0x008C30	trap_line_f	Continuidade após instrução estabelecida 0x008C2C (moveq).
+0x008C6A	0x008C6E	instrucao_remontada	Continuidade após instrução estabelecida 0x008C66 (clr).
+0x008C72	0x008C74	trap_line_a	Continuidade após instrução estabelecida 0x008C6E (move).
+0x008C8A	0x008C8C	trap_line_a	Continuidade após instrução estabelecida 0x008C88 (moveq).
+0x008CA2	0x008CA6	instrucao_remontada	Continuidade após instrução estabelecida 0x008CA0 (moveq).
+0x008CA6	0x008CAA	instrucao_remontada	Queda do fluxo de 0x008CA2 (lea).
+0x008CAC	0x008CB0	instrucao_remontada	Destino direto de 0x008C9E (beq).
+0x008CB0	0x008CB4	instrucao_remontada	Queda do fluxo de 0x008CAC (lea).
+0x008D6C	0x008D6E	trap_line_a	Continuidade após instrução estabelecida 0x008D68 (move).
+0x008D70	0x008D72	trap_line_a	Continuidade após instrução estabelecida 0x008D6E (moveq).
+0x008DA0	0x008DA4	instrucao_remontada	Continuidade após instrução estabelecida 0x008D9E (beq).
+0x008DB2	0x008DB4	trap_line_a	Continuidade após instrução estabelecida 0x008DB0 (movea).
+0x008DCE	0x008DD0	trap_line_a	Continuidade após instrução estabelecida 0x008DCA (move).
+0x008DD2	0x008DD4	trap_line_a	Continuidade após instrução estabelecida 0x008DD0 (moveq).
+0x008DEA	0x008DEC	trap_line_a	Continuidade após instrução estabelecida 0x008DE6 (move).
+0x008DF2	0x008DF4	trap_line_a	Continuidade após instrução estabelecida 0x008DEC (move).
+0x008DF6	0x008DF8	trap_line_a	Continuidade após instrução estabelecida 0x008DF4 (movea).
+0x008DFC	0x008DFE	trap_line_a	Continuidade após instrução estabelecida 0x008DFA (movea).
+0x008E32	0x008E34	trap_line_a	Continuidade após instrução estabelecida 0x008E30 (movea).
+0x008E42	0x008E44	trap_line_a	Continuidade após instrução estabelecida 0x008E3E (lea).
+0x008E46	0x008E48	trap_line_a	Continuidade após instrução estabelecida 0x008E44 (movea).
+0x008E5A	0x008E5E	instrucao_remontada	Continuidade após instrução estabelecida 0x008E56 (move).
+0x008E70	0x008E72	trap_line_a	Continuidade após instrução estabelecida 0x008E6E (movea).
+0x008E76	0x008E78	trap_line_a	Continuidade após instrução estabelecida 0x008E74 (movea).
+0x008F7C	0x008F7E	instrucao_remontada	Continuidade após instrução estabelecida 0x008F7A (bsr).
+0x008F92	0x008F94	trap_line_a	Continuidade após instrução estabelecida 0x008F90 (moveq).
+0x008FAE	0x008FB0	trap_line_a	Continuidade após instrução estabelecida 0x008FAA (move).
+0x008FC8	0x008FCA	trap_line_a	Continuidade após instrução estabelecida 0x008FC6 (lea).
+0x008FE8	0x008FEC	instrucao_remontada	Continuidade após instrução estabelecida 0x008FE4 (move).
+0x008FF2	0x008FF4	trap_line_a	Continuidade após instrução estabelecida 0x008FF0 (lea).
+0x008FF8	0x008FFA	trap_line_a	Continuidade após instrução estabelecida 0x008FF6 (movea).
+0x00900C	0x00900E	trap_line_a	Continuidade após instrução estabelecida 0x00900A (move).
+0x009040	0x009042	trap_line_a	Continuidade após instrução estabelecida 0x00903E (move).
+0x0090A8	0x0090AA	trap_line_a	Continuidade após instrução estabelecida 0x0090A4 (move).
+0x0090EA	0x0090EC	trap_line_a	Continuidade após instrução estabelecida 0x0090E6 (move).
+0x00916A	0x00916C	instrucao_remontada	Continuidade após instrução estabelecida 0x009168 (moveq).
+0x009EA8	0x009EB0	instrucao_remontada	Destino direto de 0x0340F2 (bsr).
+0x00A92C	0x00A92E	instrucao_remontada	Continuidade após instrução estabelecida 0x00A92A (moveq).
+0x00AD4A	0x00AD4E	instrucao_remontada	Destino direto de 0x00AEBE (bsr).
+0x00AFE6	0x00AFEA	instrucao_remontada	Continuidade após instrução estabelecida 0x00AFE2 (andi).
+0x00B00C	0x00B010	instrucao_remontada	Destino direto de 0x00AFF2 (bne).
+0x00B06E	0x00B072	instrucao_remontada	Continuidade após instrução estabelecida 0x00B06A (clr).
+0x00B08C	0x00B090	instrucao_remontada	Destino direto de 0x00AF30 (bsr).
+0x00B090	0x00B094	instrucao_remontada	Queda do fluxo de 0x00B08C (clr).
+0x00B094	0x00B098	instrucao_remontada	Queda do fluxo de 0x00B090 (clr).
+0x00B098	0x00B09C	instrucao_remontada	Queda do fluxo de 0x00B094 (clr).
+0x00B09C	0x00B0A2	instrucao_remontada	Queda do fluxo de 0x00B098 (clr).
+0x00B0A2	0x00B0A6	instrucao_remontada	Queda do fluxo de 0x00B09C (move).
+0x00B0A6	0x00B0AA	instrucao_remontada	Queda do fluxo de 0x00B0A2 (clr).
+0x00B0AA	0x00B0AE	instrucao_remontada	Queda do fluxo de 0x00B0A6 (clr).
+0x00B0AE	0x00B0B4	instrucao_remontada	Queda do fluxo de 0x00B0AA (clr).
+0x00B0B4	0x00B0B8	instrucao_remontada	Queda do fluxo de 0x00B0AE (move).
+0x00B0B8	0x00B0BA	instrucao_remontada	Queda do fluxo de 0x00B0B4 (andi).
+0x00BA74	0x00BA7C	instrucao_remontada	Seletor 10 no despacho 0x00B8DA, entrada 0x00B8BC.
+0x00BAA8	0x00BAAA	trap_line_f	Continuidade após instrução estabelecida 0x00BAA6 (moveq).
+0x00BBBC	0x00BBBE	instrucao_remontada	Continuidade após instrução estabelecida 0x00BBB8 (movem).
+0x00BE86	0x00BE88	trap_line_a	Continuidade após instrução estabelecida 0x00BE84 (move).
+0x00BF0A	0x00BF0C	trap_line_f	Continuidade após instrução estabelecida 0x00BF08 (moveq).
+0x00BF18	0x00BF1A	trap_line_f	Continuidade após instrução estabelecida 0x00BF16 (moveq).
+0x00BF32	0x00BF34	trap_line_f	Continuidade após instrução estabelecida 0x00BF2E (addi).
+0x00E920	0x00E924	instrucao_remontada	Destino direto de 0x0000CE (bra).
+0x00E926	0x00E92A	instrucao_remontada	Continuidade após instrução estabelecida 0x00E924 (movea).
+0x00E942	0x00E946	instrucao_remontada	Continuidade após instrução estabelecida 0x00E940 (moveq).
+0x00EABE	0x00EAC2	instrucao_remontada	Destino direto de 0x00E946 (bra).
+0x00F17A	0x00F17C	instrucao_remontada	Continuidade após instrução estabelecida 0x00F178 (cmp).
+0x00F95E	0x00F960	instrucao_remontada	Continuidade após instrução estabelecida 0x00F95C (btst).
+0x00F962	0x00F964	instrucao_remontada	Continuidade após instrução estabelecida 0x00F960 (move).
+0x00F96C	0x00F96E	instrucao_remontada	Continuidade após instrução estabelecida 0x00F968 (btst).
+0x00F97A	0x00F97C	instrucao_remontada	Continuidade após instrução estabelecida 0x00F978 (tst).
+0x00F9A2	0x00F9A6	instrucao_remontada	Continuidade após instrução estabelecida 0x00F99E (movea).
+0x00F9D0	0x00F9D4	instrucao_remontada	Destino direto de 0x00F98A (blt).
+0x00F9E0	0x00F9E4	instrucao_remontada	Vetor Line-A 0xA031 GETOSEVENT da tabela ROM.
+0x00F9E4	0x00F9E6	instrucao_remontada	Queda do fluxo de 0x00F9E0 (bsr).
+0x00FAC2	0x00FAC4	instrucao_remontada	Continuidade após instrução estabelecida 0x00FAC0 (cmpa).
+0x00FACC	0x00FACE	instrucao_remontada	Continuidade após instrução estabelecida 0x00FAC8 (cmpa).
+0x00FAD0	0x00FAD2	instrucao_remontada	Continuidade após instrução estabelecida 0x00FACE (moveq).
+0x00FAD4	0x00FAD6	instrucao_remontada	Continuidade após instrução estabelecida 0x00FAD2 (cmpa).
+0x00FADA	0x00FADC	instrucao_remontada	Continuidade após instrução estabelecida 0x00FAD6 (move).
+0x00FB40	0x00FB44	instrucao_remontada	Continuidade após instrução estabelecida 0x00FB3C (movem).
+0x00FB64	0x00FB68	instrucao_remontada	Vetor Line-A 0xA039 READDATETIME da tabela ROM.
+0x00FB72	0x00FB76	instrucao_remontada	Continuidade após instrução estabelecida 0x00FB6E (move).
+0x010052	0x010056	instrucao_remontada	Continuidade após instrução estabelecida 0x010050 (clr).
+0x01005A	0x01005C	instrucao_remontada	Continuidade após instrução estabelecida 0x010056 (lea).
+0x01005C	0x010060	instrucao_remontada	Queda do fluxo de 0x01005A (bsr).
+0x010074	0x010078	instrucao_remontada	Continuidade após instrução estabelecida 0x010072 (move).
+0x010078	0x01007C	instrucao_remontada	Queda do fluxo de 0x010074 (dbra).
+0x0102A4	0x0102A6	trap_line_a	Continuidade após instrução estabelecida 0x0102A2 (moveq).
+0x0102AE	0x0102B0	trap_line_a	Continuidade após instrução estabelecida 0x0102A8 (move).
+0x0102C2	0x0102C4	trap_line_a	Continuidade após instrução estabelecida 0x0102C0 (moveq).
+0x01047E	0x010482	instrucao_remontada	Destino direto de 0x010478 (bcc).
+0x010488	0x01048A	trap_line_a	Continuidade após instrução estabelecida 0x010486 (moveq).
+0x01055E	0x010560	instrucao_remontada	Continuidade após instrução estabelecida 0x010558 (btst).
+0x010588	0x01058A	trap_line_a	Continuidade após instrução estabelecida 0x010582 (move).
+0x0105A0	0x0105A6	instrucao_remontada	Vetor Line-A 0xAAFB Trap_AAFB da tabela ROM.
+0x0105B8	0x0105BE	instrucao_remontada	Continuidade após instrução estabelecida 0x0105B6 (addq).
+0x010634	0x010636	trap_line_a	Continuidade após instrução estabelecida 0x010630 (move).
+0x012C0A	0x012C10	instrucao_remontada	Continuidade após instrução estabelecida 0x012C06 (lea).
+0x012C72	0x012C74	instrucao_remontada	Continuidade após instrução estabelecida 0x012C6C (btst).
+0x012C8E	0x012C94	instrucao_remontada	Continuidade após instrução estabelecida 0x012C8A (lea).
+0x012C9E	0x012CA0	instrucao_remontada	Continuidade após instrução estabelecida 0x012C98 (btst).
+0x012CA6	0x012CA8	instrucao_remontada	Continuidade após instrução estabelecida 0x012CA0 (btst).
+0x012CC6	0x012CCA	instrucao_remontada	Continuidade após instrução estabelecida 0x012CC4 (move).
+0x012CD0	0x012CD2	instrucao_remontada	Continuidade após instrução estabelecida 0x012CCA (btst).
+0x012CD6	0x012CD8	instrucao_remontada	Continuidade após instrução estabelecida 0x012CD2 (lea).
+0x012CF6	0x012CFE	instrucao_remontada	Vetor Line-A 0xA800 BadTrap da tabela ROM.
+0x01AE68	0x01AE6A	trap_line_a	Destino direto de 0x01AE56 (bne).
+0x01AF18	0x01AF1A	trap_line_a	Continuidade após instrução estabelecida 0x01AF12 (move).
+0x01AF68	0x01AF6C	instrucao_remontada	Continuidade após instrução estabelecida 0x01AF66 (bne).
+0x01AF6C	0x01AF74	instrucao_remontada	Queda do fluxo de 0x01AF68 (lea).
+0x01B072	0x01B074	trap_line_a	Continuidade após instrução estabelecida 0x01B070 (moveq).
+0x01B0B6	0x01B0BA	instrucao_remontada	Continuidade após instrução estabelecida 0x01B0B2 (move).
+0x01B0BA	0x01B0BE	instrucao_remontada	Queda do fluxo de 0x01B0B6 (bsr).
+0x01B0D6	0x01B0D8	trap_line_a	Continuidade após instrução estabelecida 0x01B0D0 (move).
+0x01B1B6	0x01B1B8	trap_line_a	Continuidade após instrução estabelecida 0x01B1B4 (moveq).
+0x01B1F0	0x01B1F2	trap_line_a	Continuidade após instrução estabelecida 0x01B1EE (moveq).
+0x01B238	0x01B23A	trap_line_a	Continuidade após instrução estabelecida 0x01B236 (moveq).
+0x01B25A	0x01B25C	trap_line_a	Continuidade após instrução estabelecida 0x01B258 (moveq).
+0x01B282	0x01B284	trap_line_a	Continuidade após instrução estabelecida 0x01B280 (moveq).
+0x01B2AC	0x01B2AE	trap_line_a	Continuidade após instrução estabelecida 0x01B2AA (moveq).
+0x01B2B8	0x01B2BA	trap_line_a	Continuidade após instrução estabelecida 0x01B2B6 (moveq).
+0x01B2E6	0x01B2E8	trap_line_a	Continuidade após instrução estabelecida 0x01B2E4 (moveq).
+0x01B3AC	0x01B3AE	trap_line_a	Continuidade após instrução estabelecida 0x01B3AA (moveq).
+0x01B412	0x01B414	trap_line_a	Continuidade após instrução estabelecida 0x01B410 (moveq).
+0x01B430	0x01B432	trap_line_a	Continuidade após instrução estabelecida 0x01B42E (moveq).
+0x01B486	0x01B488	trap_line_a	Continuidade após instrução estabelecida 0x01B484 (moveq).
+0x01B4A0	0x01B4A2	trap_line_a	Continuidade após instrução estabelecida 0x01B49E (moveq).
+0x01B508	0x01B50A	trap_line_a	Continuidade após instrução estabelecida 0x01B506 (moveq).
+0x01B52A	0x01B52C	trap_line_a	Continuidade após instrução estabelecida 0x01B528 (moveq).
+0x01B536	0x01B538	trap_line_a	Continuidade após instrução estabelecida 0x01B534 (moveq).
+0x01D0D6	0x01D0DE	instrucao_remontada	Ponteiro inicial de execução em 0x004F38, publicado a partir de 0x004B90.
+0x01D0DE	0x01D0E0	instrucao_remontada	Queda do fluxo de 0x01D0D6 (move).
+0x01D1FC	0x01D204	instrucao_remontada	Destino direto de 0x002AEA (bsr).
+0x01F260	0x01F266	instrucao_remontada	Destino direto de 0x0200EC (jsr).
+0x01F266	0x01F268	instrucao_remontada	Queda do fluxo de 0x01F260 (bset).
+0x01F268	0x01F270	instrucao_remontada	Destino direto de 0x01FEBA (bsr).
+0x01F270	0x01F272	instrucao_remontada	Queda do fluxo de 0x01F268 (move).
+0x01F272	0x01F27A	instrucao_remontada	Destino direto de 0x020E50 (jsr).
+0x01F27A	0x01F27C	instrucao_remontada	Queda do fluxo de 0x01F272 (move).
+0x01F27C	0x01F284	instrucao_remontada	Destino direto de 0x0210BC (jsr).
+0x01F284	0x01F286	instrucao_remontada	Queda do fluxo de 0x01F27C (move).
+0x01F286	0x01F28E	instrucao_remontada	Destino direto de 0x0202BA (jsr).
+0x01F28E	0x01F290	instrucao_remontada	Queda do fluxo de 0x01F286 (move).
+0x01F682	0x01F684	trap_line_a	Continuidade após instrução estabelecida 0x01F680 (movea).
+0x01F7CC	0x01F7CE	trap_line_a	Continuidade após instrução estabelecida 0x01F7CA (exg).
+0x01F864	0x01F866	trap_line_a	Continuidade após instrução estabelecida 0x01F862 (exg).
+0x01F886	0x01F888	trap_line_a	Continuidade após instrução estabelecida 0x01F882 (movea).
+0x01F940	0x01F942	trap_line_a	Continuidade após instrução estabelecida 0x01F93C (move).
+0x01F976	0x01F978	trap_line_a	Continuidade após instrução estabelecida 0x01F972 (move).
+0x01F9BE	0x01F9C2	instrucao_remontada	Continuidade após instrução estabelecida 0x01F9BA (movem).
+0x01FC38	0x01FC3A	trap_line_a	Continuidade após instrução estabelecida 0x01FC36 (beq).
+0x01FC3C	0x01FC3E	trap_line_a	Destino direto de 0x01FC2A (beq).
+0x01FC40	0x01FC42	trap_line_a	Destino direto de 0x01FC30 (beq).
+0x01FC44	0x01FC46	trap_line_a	Destino direto de 0x01FC36 (beq).
+0x02001E	0x020020	trap_line_a	Continuidade após instrução estabelecida 0x02001C (moveq).
+0x0200A2	0x0200A4	trap_line_a	Continuidade após instrução estabelecida 0x0200A0 (movea).
+0x02016A	0x02016C	trap_line_a	Continuidade após instrução estabelecida 0x020168 (addq).
+0x020290	0x020292	trap_line_a	Continuidade após instrução estabelecida 0x02028E (moveq).
+0x0207A0	0x0207A2	trap_line_a	Continuidade após instrução estabelecida 0x02079E (ext).
+0x02094E	0x020950	trap_line_a	Continuidade após instrução estabelecida 0x02094A (ori).
+0x0209C4	0x0209C6	trap_line_a	Continuidade após instrução estabelecida 0x0209C2 (lea).
+0x020AAC	0x020AAE	trap_line_a	Continuidade após instrução estabelecida 0x020AAA (moveq).
+0x020AD8	0x020ADC	instrucao_remontada	Continuidade após instrução estabelecida 0x020AD6 (bne).
+0x020B0A	0x020B0E	instrucao_remontada	Continuidade após instrução estabelecida 0x020B06 (bclr).
+0x020B12	0x020B16	instrucao_remontada	Continuidade após instrução estabelecida 0x020B0E (move).
+0x020B5E	0x020B62	instrucao_remontada	Continuidade após instrução estabelecida 0x020B5A (movem).
+0x020D88	0x020D8A	trap_line_a	Continuidade após instrução estabelecida 0x020D86 (movea).
+0x0210F6	0x0210F8	trap_line_a	Continuidade após instrução estabelecida 0x0210F4 (add).
+0x0214E0	0x0214E2	instrucao_remontada	Continuidade após instrução estabelecida 0x0214DA (cmpi).
+0x0214E2	0x0214E6	instrucao_remontada	Queda do fluxo de 0x0214E0 (bne).
+0x0214EC	0x0214EE	instrucao_remontada	Continuidade após instrução estabelecida 0x0214EA (add).
+0x0214F4	0x0214F6	instrucao_remontada	Continuidade após instrução estabelecida 0x0214F2 (btst).
+0x0214F6	0x0214FA	instrucao_remontada	Queda do fluxo de 0x0214F4 (beq).
+0x021688	0x02168A	instrucao_remontada	Continuidade após instrução estabelecida 0x021686 (move).
+0x02174C	0x02174E	trap_line_a	Continuidade após instrução estabelecida 0x021748 (move).
+0x021900	0x021902	trap_line_a	Continuidade após instrução estabelecida 0x0218FE (moveq).
+0x021AB2	0x021AB4	instrucao_remontada	Continuidade após instrução estabelecida 0x021AAE (cmp).
+0x021ABE	0x021AC0	instrucao_remontada	Continuidade após instrução estabelecida 0x021ABA (cmpi).
+0x021AC8	0x021ACA	instrucao_remontada	Continuidade após instrução estabelecida 0x021AC4 (cmp).
+0x021AFA	0x021AFC	instrucao_remontada	Continuidade após instrução estabelecida 0x021AF6 (cmpi).
+0x021AFE	0x021B00	instrucao_remontada	Continuidade após instrução estabelecida 0x021AFC (cmp).
+0x021B02	0x021B06	instrucao_remontada	Continuidade após instrução estabelecida 0x021B00 (move).
+0x021B06	0x021B08	instrucao_remontada	Queda do fluxo de 0x021B02 (dbra).
+0x021B0A	0x021B0C	instrucao_remontada	Continuidade após instrução estabelecida 0x021B08 (moveq).
+0x021E1C	0x021E1E	trap_line_a	Continuidade após instrução estabelecida 0x021E1A (ext).
+0x0220CC	0x0220CE	instrucao_remontada	Continuidade após instrução estabelecida 0x0220C8 (clr).
+0x0220D4	0x0220D6	instrucao_remontada	Continuidade após instrução estabelecida 0x0220CE (cmpi).
+0x0221BC	0x0221BE	instrucao_remontada	Continuidade após instrução estabelecida 0x0221BA (moveq).
+0x0221C0	0x0221C2	instrucao_remontada	Continuidade após instrução estabelecida 0x0221BE (add).
+0x0221C2	0x0221C4	instrucao_remontada	Queda do fluxo de 0x0221C0 (bsr).
+0x0221C6	0x0221C8	instrucao_remontada	Continuidade após instrução estabelecida 0x0221C4 (tst).
+0x0221CE	0x0221D0	instrucao_remontada	Continuidade após instrução estabelecida 0x0221CC (cmp).
+0x0221D2	0x0221D4	instrucao_remontada	Continuidade após instrução estabelecida 0x0221D0 (move).
+0x0221D8	0x0221DA	instrucao_remontada	Continuidade após instrução estabelecida 0x0221D6 (sub).
+0x0221DE	0x0221E0	instrucao_remontada	Continuidade após instrução estabelecida 0x0221DC (subq).
+0x0221E4	0x0221E6	instrucao_remontada	Continuidade após instrução estabelecida 0x0221E0 (move).
+0x0221E8	0x0221EA	instrucao_remontada	Continuidade após instrução estabelecida 0x0221E6 (move).
+0x0221EA	0x0221EC	instrucao_remontada	Queda do fluxo de 0x0221E8 (bsr).
+0x0221F0	0x0221F2	instrucao_remontada	Continuidade após instrução estabelecida 0x0221EC (add).
+0x02250C	0x02250E	trap_line_a	Continuidade após instrução estabelecida 0x02250A (moveq).
+0x0228A4	0x0228AC	instrucao_remontada	Destino direto de 0x020A8C (jmp).
+0x0228AC	0x0228AE	instrucao_remontada	Queda do fluxo de 0x0228A4 (move).
+0x022CA6	0x022CA8	instrucao_remontada	Continuidade após instrução estabelecida 0x022CA2 (move).
+0x022CA8	0x022CAC	instrucao_remontada	Queda do fluxo de 0x022CA6 (beq).
+0x022CAC	0x022CAE	instrucao_remontada	Queda do fluxo de 0x022CA8 (bsr).
+0x022DA6	0x022DAA	instrucao_remontada	Continuidade após instrução estabelecida 0x022DA2 (move).
+0x022E22	0x022E24	trap_line_a	Continuidade após instrução estabelecida 0x022E20 (movea).
+0x022EDC	0x022EE2	instrucao_remontada	Continuidade após instrução estabelecida 0x022ED8 (lea).
+0x022EEA	0x022EEE	instrucao_remontada	Destino direto de 0x022E14 (bsr).
+0x022F16	0x022F18	trap_line_a	Destino direto de 0x022EF6 (beq).
+0x022F52	0x022F54	trap_line_a	Continuidade após instrução estabelecida 0x022F50 (move).
+0x022F68	0x022F6A	trap_line_a	Continuidade após instrução estabelecida 0x022F66 (move).
+0x022F7A	0x022F7C	trap_line_a	Continuidade após instrução estabelecida 0x022F74 (move).
+0x022F8A	0x022F8C	trap_line_a	Continuidade após instrução estabelecida 0x022F88 (moveq).
+0x022FB2	0x022FB8	instrucao_remontada	Continuidade após instrução estabelecida 0x022FAC (move).
+0x022FD6	0x022FD8	trap_line_a	Continuidade após instrução estabelecida 0x022FD4 (moveq).
+0x0231B0	0x0231B4	instrucao_remontada	Destino direto de 0x022FF0 (jsr).
+0x0231B8	0x0231BC	instrucao_remontada	Continuidade após instrução estabelecida 0x0231B4 (move).
+0x0231C4	0x0231C8	instrucao_remontada	Continuidade após instrução estabelecida 0x0231C0 (movea).
+0x0231CC	0x0231D0	instrucao_remontada	Continuidade após instrução estabelecida 0x0231C8 (move).
+0x0231D4	0x0231D8	instrucao_remontada	Continuidade após instrução estabelecida 0x0231D0 (move).
+0x0231DC	0x0231E0	instrucao_remontada	Continuidade após instrução estabelecida 0x0231D8 (move).
+0x0231E4	0x0231E8	instrucao_remontada	Continuidade após instrução estabelecida 0x0231E0 (move).
+0x023288	0x02328C	instrucao_remontada	Continuidade após instrução estabelecida 0x023286 (movea).
+0x02328E	0x023292	instrucao_remontada	Continuidade após instrução estabelecida 0x02328C (movea).
+0x02329A	0x02329E	instrucao_remontada	Continuidade após instrução estabelecida 0x023298 (bne).
+0x0232B6	0x0232BA	instrucao_remontada	Continuidade após instrução estabelecida 0x0232B2 (move).
+0x0232BC	0x0232C0	instrucao_remontada	Continuidade após instrução estabelecida 0x0232BA (bls).
+0x0232CC	0x0232D0	instrucao_remontada	Destino direto de 0x02327A (bne).
+0x0234CE	0x0234D2	instrucao_remontada	Vetor Line-A 0xA00F MOUNTVOL da tabela ROM.
+0x02350A	0x02350C	trap_line_a	Continuidade após instrução estabelecida 0x023502 (move).
+0x0235BA	0x0235BE	instrucao_remontada	Continuidade após instrução estabelecida 0x0235B8 (tst).
+0x0235C8	0x0235CC	instrucao_remontada	Continuidade após instrução estabelecida 0x0235C2 (btst).
+0x0235FA	0x0235FC	trap_line_a	Continuidade após instrução estabelecida 0x0235F4 (move).
+0x023664	0x023668	instrucao_remontada	Continuidade após instrução estabelecida 0x023660 (jsr).
+0x02372C	0x02372E	trap_line_a	Continuidade após instrução estabelecida 0x023728 (lea).
+0x0237B4	0x0237B6	instrucao_remontada	Continuidade após instrução estabelecida 0x0237AE (btst).
+0x0237B6	0x0237BA	instrucao_remontada	Queda do fluxo de 0x0237B4 (bne).
+0x0237BA	0x0237BE	instrucao_remontada	Queda do fluxo de 0x0237B6 (bsr).
+0x0237BE	0x0237C2	instrucao_remontada	Destino direto de 0x0237A6 (bne).
+0x0237DC	0x0237E0	instrucao_remontada	Continuidade após instrução estabelecida 0x0237DA (tst).
+0x02381E	0x023820	trap_line_a	Continuidade após instrução estabelecida 0x02381C (swap).
+0x0239B8	0x0239BA	instrucao_remontada	Continuidade após instrução estabelecida 0x0239B6 (movea).
+0x0239C2	0x0239C6	instrucao_remontada	Continuidade após instrução estabelecida 0x0239BE (cmpi).
+0x0239D6	0x0239DA	instrucao_remontada	Continuidade após instrução estabelecida 0x0239D4 (move).
+0x0239DA	0x0239DC	instrucao_remontada	Queda do fluxo de 0x0239D6 (bsr).
+0x023B8E	0x023B92	instrucao_remontada	Vetor Line-A 0xA017 EJECT da tabela ROM.
+0x023BB2	0x023BB6	instrucao_remontada	Continuidade após instrução estabelecida 0x023BAE (tst).
+0x023BB6	0x023BBA	instrucao_remontada	Destino direto de 0x023BA0 (bne).
+0x023C4C	0x023C52	instrucao_remontada	Continuidade após instrução estabelecida 0x023C48 (lea).
+0x023C52	0x023C58	instrucao_remontada	Queda do fluxo de 0x023C4C (bsr).
+0x023C7C	0x023C80	instrucao_remontada	Vetor Line-A 0xA00E UNMOUNTVOL da tabela ROM.
+0x023C80	0x023C84	instrucao_remontada	Queda do fluxo de 0x023C7C (bsr).
+0x023D18	0x023D1C	instrucao_remontada	Vetor Line-A 0xA013 FLUSHVOL da tabela ROM.
+0x023D74	0x023D78	instrucao_remontada	Destino direto de 0x023C8C (bne).
+0x023F34	0x023F36	trap_line_a	Continuidade após instrução estabelecida 0x023F32 (move).
+0x023F44	0x023F46	instrucao_remontada	Continuidade após instrução estabelecida 0x023F42 (moveq).
+0x023F74	0x023F78	instrucao_remontada	Vetor Line-A 0xA007 GETVOLINFO da tabela ROM.
+0x023FEC	0x023FEE	instrucao_remontada	Continuidade após instrução estabelecida 0x023FE8 (cmpa).
+0x023FFA	0x023FFC	instrucao_remontada	Continuidade após instrução estabelecida 0x023FF6 (tst).
+0x023FFE	0x024000	instrucao_remontada	Continuidade após instrução estabelecida 0x023FFC (tst).
+0x024004	0x024006	instrucao_remontada	Continuidade após instrução estabelecida 0x024000 (move).
+0x024006	0x024008	instrucao_remontada	Queda do fluxo de 0x024004 (bgt).
+0x02400A	0x02400C	instrucao_remontada	Continuidade após instrução estabelecida 0x024008 (moveq).
+0x024034	0x024036	instrucao_remontada	Continuidade após instrução estabelecida 0x02402E (cmpi).
+0x024040	0x024042	instrucao_remontada	Continuidade após instrução estabelecida 0x02403C (jsr).
+0x02404E	0x024050	instrucao_remontada	Continuidade após instrução estabelecida 0x02404A (move).
+0x024162	0x024166	instrucao_remontada	Destino direto de 0x023F8A (bne).
+0x02440C	0x024410	instrucao_remontada	Continuidade após instrução estabelecida 0x024408 (btst).
+0x024410	0x024414	instrucao_remontada	Queda do fluxo de 0x02440C (bne).
+0x024418	0x02441A	instrucao_remontada	Continuidade após instrução estabelecida 0x024414 (move).
+0x024422	0x024424	instrucao_remontada	Continuidade após instrução estabelecida 0x02441C (move).
+0x024424	0x024428	instrucao_remontada	Destino direto de 0x02442A (bra).
+0x024452	0x024454	instrucao_remontada	Continuidade após instrução estabelecida 0x02444E (btst).
+0x024454	0x024458	instrucao_remontada	Queda do fluxo de 0x024452 (bne).
+0x024458	0x02445C	instrucao_remontada	Queda do fluxo de 0x024454 (bsr).
+0x02445C	0x02445E	instrucao_remontada	Queda do fluxo de 0x024458 (bsr).
+0x02448A	0x02448E	instrucao_remontada	Continuidade após instrução estabelecida 0x024488 (moveq).
+0x02448E	0x024492	instrucao_remontada	Destino direto de 0x024452 (bne).
+0x024492	0x024496	instrucao_remontada	Queda do fluxo de 0x02448E (bsr).
+0x024496	0x024498	instrucao_remontada	Queda do fluxo de 0x024492 (bsr).
+0x0244C0	0x0244C4	instrucao_remontada	Destino direto de 0x02449C (bne).
+0x0244C4	0x0244C8	instrucao_remontada	Destino direto de 0x02440C (bne).
+0x0244C8	0x0244CC	instrucao_remontada	Queda do fluxo de 0x0244C4 (bsr).
+0x0244E4	0x0244E8	instrucao_remontada	Destino direto de 0x0244D2 (beq).
+0x024548	0x02454A	instrucao_remontada	Destino direto de 0x024766 (bsr).
+0x02454A	0x02454E	instrucao_remontada	Queda do fluxo de 0x024548 (movea).
+0x02454E	0x024552	instrucao_remontada	Queda do fluxo de 0x02454A (movea).
+0x024552	0x024556	instrucao_remontada	Queda do fluxo de 0x02454E (movea).
+0x024556	0x02455A	instrucao_remontada	Queda do fluxo de 0x024552 (move).
+0x02455A	0x02455C	instrucao_remontada	Queda do fluxo de 0x024556 (lea).
+0x02455C	0x02455E	instrucao_remontada	Queda do fluxo de 0x02455A (movea).
+0x02455E	0x024560	instrucao_remontada	Queda do fluxo de 0x02455C (adda).
+0x024560	0x024562	instrucao_remontada	Queda do fluxo de 0x02455E (moveq).
+0x024562	0x024566	instrucao_remontada	Queda do fluxo de 0x024560 (moveq).
+0x024566	0x024568	instrucao_remontada	Queda do fluxo de 0x024562 (bsr).
+0x024568	0x02456A	instrucao_remontada	Queda do fluxo de 0x024566 (bne).
+0x02456A	0x02456C	instrucao_remontada	Queda do fluxo de 0x024568 (suba).
+0x02456C	0x024570	instrucao_remontada	Queda do fluxo de 0x02456A (move).
+0x024570	0x024574	instrucao_remontada	Queda do fluxo de 0x02456C (lea).
+0x024574	0x024578	instrucao_remontada	Queda do fluxo de 0x024570 (pea).
+0x024578	0x02457A	trap_line_a	Queda do fluxo de 0x024574 (move).
+0x02457A	0x02457E	instrucao_remontada	Queda do fluxo de 0x024578 (trap).
+0x02457E	0x024580	instrucao_remontada	Queda do fluxo de 0x02457A (lea).
+0x024580	0x024582	instrucao_remontada	Queda do fluxo de 0x02457E (move).
+0x024582	0x024584	instrucao_remontada	Queda do fluxo de 0x024580 (move).
+0x024584	0x024586	instrucao_remontada	Destino direto de 0x024566 (bne).
+0x024586	0x02458A	instrucao_remontada	Queda do fluxo de 0x024584 (moveq).
+0x02458A	0x02458E	instrucao_remontada	Queda do fluxo de 0x024586 (jsr).
+0x02458E	0x024590	instrucao_remontada	Queda do fluxo de 0x02458A (jsr).
+0x024590	0x024594	instrucao_remontada	Queda do fluxo de 0x02458E (adda).
+0x024594	0x024596	instrucao_remontada	Queda do fluxo de 0x024590 (jsr).
+0x024596	0x02459A	instrucao_remontada	Queda do fluxo de 0x024594 (bcc).
+0x02459A	0x02459C	instrucao_remontada	Queda do fluxo de 0x024596 (tst).
+0x02459C	0x02459E	instrucao_remontada	Queda do fluxo de 0x02459A (bne).
+0x02459E	0x0245A0	instrucao_remontada	Queda do fluxo de 0x02459C (tst).
+0x0245A0	0x0245A2	instrucao_remontada	Queda do fluxo de 0x02459E (bne).
+0x0245A2	0x0245A4	instrucao_remontada	Queda do fluxo de 0x0245A0 (move).
+0x0245A4	0x0245A8	instrucao_remontada	Destino direto de 0x02459A (bne).
+0x0245A8	0x0245AA	instrucao_remontada	Queda do fluxo de 0x0245A4 (cmpa).
+0x0245AA	0x0245AE	instrucao_remontada	Queda do fluxo de 0x0245A8 (bne).
+0x0245AE	0x0245B0	instrucao_remontada	Queda do fluxo de 0x0245AA (cmp).
+0x0245B0	0x0245B2	instrucao_remontada	Queda do fluxo de 0x0245AE (bne).
+0x0245B2	0x0245B4	instrucao_remontada	Queda do fluxo de 0x0245B0 (move).
+0x0245B4	0x0245B8	instrucao_remontada	Queda do fluxo de 0x0245B2 (beq).
+0x0245B8	0x0245BC	instrucao_remontada	Queda do fluxo de 0x0245B4 (move).
+0x0245BC	0x0245BE	instrucao_remontada	Queda do fluxo de 0x0245B8 (cmp).
+0x0245BE	0x0245C0	instrucao_remontada	Queda do fluxo de 0x0245BC (bne).
+0x0245C0	0x0245C4	instrucao_remontada	Destino direto de 0x0245B2 (beq).
+0x0245C4	0x0245C6	instrucao_remontada	Queda do fluxo de 0x0245C0 (cmp).
+0x0245C6	0x0245C8	instrucao_remontada	Queda do fluxo de 0x0245C4 (bne).
+0x0245C8	0x0245CA	instrucao_remontada	Queda do fluxo de 0x0245C6 (cmp).
+0x0245CA	0x0245CE	instrucao_remontada	Queda do fluxo de 0x0245C8 (bne).
+0x0245CE	0x0245D2	instrucao_remontada	Queda do fluxo de 0x0245CA (clr).
+0x0245D2	0x0245D4	instrucao_remontada	Queda do fluxo de 0x0245CE (addi).
+0x0245D4	0x0245D6	instrucao_remontada	Destino direto de 0x024594 (bcc).
+0x0245D6	0x0245D8	instrucao_remontada	Queda do fluxo de 0x0245D4 (move).
+0x0245D8	0x0245DE	instrucao_remontada	Queda do fluxo de 0x0245D6 (beq).
+0x0245DE	0x0245E0	instrucao_remontada	Queda do fluxo de 0x0245D8 (move).
+0x0245E0	0x0245E2	instrucao_remontada	Queda do fluxo de 0x0245DE (moveq).
+0x0245E2	0x0245E6	instrucao_remontada	Queda do fluxo de 0x0245E0 (move).
+0x0245E6	0x0245E8	instrucao_remontada	Queda do fluxo de 0x0245E2 (move).
+0x0245E8	0x0245EA	instrucao_remontada	Queda do fluxo de 0x0245E6 (divu).
+0x0245EA	0x0245EE	instrucao_remontada	Queda do fluxo de 0x0245E8 (lsl).
+0x0245EE	0x0245F2	instrucao_remontada	Queda do fluxo de 0x0245EA (move).
+0x0245F2	0x0245F6	instrucao_remontada	Queda do fluxo de 0x0245EE (move).
+0x0245F6	0x0245FA	instrucao_remontada	Queda do fluxo de 0x0245F2 (jsr).
+0x0245FA	0x0245FC	instrucao_remontada	Queda do fluxo de 0x0245F6 (move).
+0x0245FC	0x0245FE	instrucao_remontada	Queda do fluxo de 0x0245FA (moveq).
+0x0245FE	0x024600	instrucao_remontada	Destino direto de 0x0245D6 (beq).
+0x024600	0x024602	instrucao_remontada	Queda do fluxo de 0x0245FE (moveq).
+0x0247AE	0x0247B0	trap_line_a	Continuidade após instrução estabelecida 0x0247AA (clr).
+0x0247DA	0x0247DC	trap_line_a	Continuidade após instrução estabelecida 0x0247D8 (move).
+0x024A9A	0x024A9E	instrucao_remontada	Vetor Line-A 0xA00A OPENRF da tabela ROM.
+0x024AA2	0x024AA4	instrucao_remontada	Continuidade após instrução estabelecida 0x024A9E (clr).
+0x024AAA	0x024AAE	instrucao_remontada	Vetor Line-A 0xA0E1 VFILEOPEN da tabela ROM.
+0x024AB2	0x024AB6	instrucao_remontada	Continuidade após instrução estabelecida 0x024AAE (st).
+0x024AB6	0x024AB8	instrucao_remontada	Queda do fluxo de 0x024AB2 (bsr).
+0x024AC8	0x024ACC	instrucao_remontada	Continuidade após instrução estabelecida 0x024AC4 (clr).
+0x024C26	0x024C2A	instrucao_remontada	Continuidade após instrução estabelecida 0x024C24 (moveq).
+0x024CA0	0x024CA4	instrucao_remontada	Vetor Line-A 0xA008 FILECREATE da tabela ROM.
+0x024D18	0x024D1C	instrucao_remontada	Destino direto de 0x024CB2 (bra).
+0x024D90	0x024D94	instrucao_remontada	Destino direto de 0x024D84 (bne).
+0x024D94	0x024D96	instrucao_remontada	Queda do fluxo de 0x024D90 (bsr).
+0x024D96	0x024D9A	instrucao_remontada	Queda do fluxo de 0x024D94 (bne).
+0x024D9E	0x024DA2	instrucao_remontada	Destino direto de 0x024D94 (bne).
+0x024DB6	0x024DBA	instrucao_remontada	Continuidade após instrução estabelecida 0x024DB4 (moveq).
+0x024DBA	0x024DBC	instrucao_remontada	Destino direto de 0x024DAA (blt).
+0x024DBC	0x024DBE	instrucao_remontada	Queda do fluxo de 0x024DBA (bsr).
+0x024ECA	0x024ECE	instrucao_remontada	Vetor Line-A 0xA009 FILEDELETE da tabela ROM.
+0x024ECE	0x024ED2	instrucao_remontada	Queda do fluxo de 0x024ECA (bsr).
+0x024ED2	0x024ED6	instrucao_remontada	Queda do fluxo de 0x024ECE (bsr).
+0x024ED6	0x024EDA	instrucao_remontada	Queda do fluxo de 0x024ED2 (bsr).
+0x024F26	0x024F28	instrucao_remontada	Continuidade após instrução estabelecida 0x024F22 (jsr).
+0x024F46	0x024F4A	instrucao_remontada	Destino direto de 0x024EE2 (bne).
+0x024F4A	0x024F4E	instrucao_remontada	Vetor Line-A 0xA00B RENAME da tabela ROM.
+0x024F82	0x024F86	instrucao_remontada	Destino direto de 0x024F7E (bne).
+0x024F86	0x024F8A	instrucao_remontada	Destino direto de 0x024F72 (beq).
+0x024F8A	0x024F8C	instrucao_remontada	Queda do fluxo de 0x024F86 (bsr).
+0x024F8C	0x024F90	instrucao_remontada	Queda do fluxo de 0x024F8A (bne).
+0x024F90	0x024F94	instrucao_remontada	Queda do fluxo de 0x024F8C (bsr).
+0x024F94	0x024F98	instrucao_remontada	Queda do fluxo de 0x024F90 (bne).
+0x024F98	0x024F9A	instrucao_remontada	Queda do fluxo de 0x024F94 (bsr).
+0x025132	0x025136	instrucao_remontada	Continuidade após instrução estabelecida 0x02512E (jsr).
+0x025260	0x025264	instrucao_remontada	Continuidade após instrução estabelecida 0x02525C (jsr).
+0x025266	0x02526A	instrucao_remontada	Destino direto de 0x025236 (bne).
+0x02531A	0x02531E	instrucao_remontada	Destino direto de 0x0252CA (bne).
+0x025356	0x02535A	instrucao_remontada	Vetor Line-A 0xA043 SETFILTYPE da tabela ROM.
+0x02538E	0x025392	instrucao_remontada	Vetor Line-A 0xA041 SETFILLOCK da tabela ROM.
+0x025396	0x025398	instrucao_remontada	Continuidade após instrução estabelecida 0x025392 (st).
+0x025398	0x02539C	instrucao_remontada	Vetor Line-A 0xA042 RSTFILLOCK da tabela ROM.
+0x0253DE	0x0253E0	instrucao_remontada	Continuidade após instrução estabelecida 0x0253DA (jsr).
+0x0253E2	0x0253E6	instrucao_remontada	Destino direto de 0x02537C (bne).
+0x0253E6	0x0253EA	instrucao_remontada	Vetor Line-A 0xA00D SETFILEINFO da tabela ROM.
+0x0253EA	0x0253EE	instrucao_remontada	Queda do fluxo de 0x0253E6 (bsr).
+0x0253EE	0x0253F2	instrucao_remontada	Queda do fluxo de 0x0253EA (bsr).
+0x0253F2	0x0253F6	instrucao_remontada	Queda do fluxo de 0x0253EE (bsr).
+0x025416	0x025418	instrucao_remontada	Continuidade após instrução estabelecida 0x025410 (movem).
+0x02549C	0x0254A0	instrucao_remontada	Continuidade após instrução estabelecida 0x02549A (addq).
+0x0255F2	0x0255F6	instrucao_remontada	Vetor Line-A 0xA00C GETFILEINFO da tabela ROM.
+0x025748	0x02574C	instrucao_remontada	Destino direto de 0x02560C (bne).
+0x0258A0	0x0258A4	instrucao_remontada	Continuidade após instrução estabelecida 0x02589C (jsr).
+0x0258A6	0x0258AA	instrucao_remontada	Continuidade após instrução estabelecida 0x0258A4 (moveq).
+0x025978	0x02597C	instrucao_remontada	Continuidade após instrução estabelecida 0x025976 (moveq).
+0x025A34	0x025A38	instrucao_remontada	Vetor Line-A 0xA0EA VFILEREAD da tabela ROM.
+0x025ADE	0x025AE4	instrucao_remontada	Continuidade após instrução estabelecida 0x025ADA (movea).
+0x025AE8	0x025AEC	instrucao_remontada	Continuidade após instrução estabelecida 0x025AE6 (move).
+0x025AEC	0x025AEE	instrucao_remontada	Destino direto de 0x025A5C (bcs).
+0x025AEE	0x025AF0	instrucao_remontada	Queda do fluxo de 0x025AEC (bsr).
+0x025B70	0x025B74	instrucao_remontada	Vetor Line-A 0xA0EB VFILEWRITE da tabela ROM.
+0x025B74	0x025B78	instrucao_remontada	Queda do fluxo de 0x025B70 (bsr).
+0x025B78	0x025B7A	instrucao_remontada	Queda do fluxo de 0x025B74 (bsr).
+0x025B7A	0x025B7E	instrucao_remontada	Queda do fluxo de 0x025B78 (bne).
+0x025B7E	0x025B80	instrucao_remontada	Queda do fluxo de 0x025B7A (bsr).
+0x025BC8	0x025BCA	instrucao_remontada	Continuidade após instrução estabelecida 0x025BC6 (move).
+0x025BD0	0x025BD2	instrucao_remontada	Continuidade após instrução estabelecida 0x025BCE (tst).
+0x025BEC	0x025BF0	instrucao_remontada	Continuidade após instrução estabelecida 0x025BE6 (move).
+0x025C8A	0x025C8E	instrucao_remontada	Vetor Line-A 0xA045 FLUSHFILE da tabela ROM.
+0x025CA0	0x025CA2	instrucao_remontada	Continuidade após instrução estabelecida 0x025C9E (movea).
+0x025D0A	0x025D0E	instrucao_remontada	Continuidade após instrução estabelecida 0x025D06 (movem).
+0x025D1C	0x025D1E	instrucao_remontada	Continuidade após instrução estabelecida 0x025D18 (cmpi).
+0x025D1E	0x025D20	instrucao_remontada	Destino direto de 0x025D16 (beq).
+0x025D20	0x025D24	instrucao_remontada	Queda do fluxo de 0x025D1E (bsr).
+0x025D62	0x025D64	instrucao_remontada	Continuidade após instrução estabelecida 0x025D5E (jsr).
+0x025F16	0x025F1A	instrucao_remontada	Vetor Line-A 0xA011 GETEOF da tabela ROM.
+0x025F1A	0x025F1C	instrucao_remontada	Queda do fluxo de 0x025F16 (bsr).
+0x025F1C	0x025F1E	instrucao_remontada	Queda do fluxo de 0x025F1A (bsr).
+0x025F24	0x025F28	instrucao_remontada	Continuidade após instrução estabelecida 0x025F1E (move).
+0x02606C	0x026070	instrucao_remontada	Vetor Line-A 0xA010 FILEALLOC da tabela ROM.
+0x026070	0x026074	instrucao_remontada	Queda do fluxo de 0x02606C (bsr).
+0x026074	0x026076	instrucao_remontada	Queda do fluxo de 0x026070 (bsr).
+0x026098	0x02609C	instrucao_remontada	Destino direto de 0x026086 (bne).
+0x02609C	0x0260A0	instrucao_remontada	Vetor Line-A 0xA012 SETEOF da tabela ROM.
+0x0260A0	0x0260A4	instrucao_remontada	Queda do fluxo de 0x02609C (bsr).
+0x0260A4	0x0260A6	instrucao_remontada	Queda do fluxo de 0x0260A0 (bsr).
+0x0260D2	0x0260D6	instrucao_remontada	Continuidade após instrução estabelecida 0x0260D0 (moveq).
+0x0260D6	0x0260DA	instrucao_remontada	Destino direto de 0x0260B2 (bcs).
+0x0260DA	0x0260DC	instrucao_remontada	Queda do fluxo de 0x0260D6 (bsr).
+0x0260E6	0x0260E8	instrucao_remontada	Continuidade após instrução estabelecida 0x0260E2 (jsr).
+0x0261B6	0x0261BA	instrucao_remontada	Vetor Line-A 0xA0BF VLG2PHYS da tabela ROM.
+0x0261BA	0x0261BC	instrucao_remontada	Queda do fluxo de 0x0261B6 (bsr).
+0x0265A0	0x0265A6	instrucao_remontada	Destino direto de 0x023A2C (jsr).
+0x026780	0x026784	instrucao_remontada	Destino direto de 0x0267D0 (jsr).
+0x02695E	0x026966	instrucao_remontada	Destino direto de 0x024562 (bsr).
+0x026966	0x026968	instrucao_remontada	Queda do fluxo de 0x02695E (move).
+0x026C80	0x026C82	trap_line_a	Continuidade após instrução estabelecida 0x026C7E (bne).
+0x026C84	0x026C86	trap_line_a	Destino direto de 0x026C7E (bne).
+0x026CCE	0x026CD0	trap_line_a	Continuidade após instrução estabelecida 0x026CCC (bne).
+0x026CD2	0x026CD4	trap_line_a	Destino direto de 0x026CCC (bne).
+0x0275A0	0x0275A4	instrucao_remontada	Destino direto de 0x024F22 (jsr).
+0x027866	0x02786A	instrucao_remontada	Destino direto de 0x0261BC (jmp).
+0x027A4A	0x027A4C	instrucao_remontada	Continuidade após instrução estabelecida 0x027A46 (jsr).
+0x027A56	0x027A58	instrucao_remontada	Continuidade após instrução estabelecida 0x027A50 (btst).
+0x027AD8	0x027ADA	instrucao_remontada	Continuidade após instrução estabelecida 0x027AD4 (jsr).
+0x02A090	0x02A092	trap_line_a	Continuidade após instrução estabelecida 0x02A08A (move).
+0x02A0AC	0x02A0AE	trap_line_a	Continuidade após instrução estabelecida 0x02A0AA (moveq).
+0x02A0D2	0x02A0D4	trap_line_a	Continuidade após instrução estabelecida 0x02A0D0 (moveq).
+0x02A0E4	0x02A0E6	trap_line_a	Continuidade após instrução estabelecida 0x02A0E2 (moveq).
+0x02A0EC	0x02A0EE	trap_line_a	Continuidade após instrução estabelecida 0x02A0E6 (move).
+0x02A134	0x02A136	trap_line_a	Continuidade após instrução estabelecida 0x02A132 (moveq).
+0x02A5EA	0x02A5F2	instrucao_remontada	Destino direto de 0x02A098 (bsr).
+0x02A5F2	0x02A5F4	instrucao_remontada	Queda do fluxo de 0x02A5EA (move).
+0x02B75A	0x02B75E	instrucao_remontada	Continuidade após instrução estabelecida 0x02B758 (sne).
+0x02B75E	0x02B762	instrucao_remontada	Queda do fluxo de 0x02B75A (bsr).
+0x02B774	0x02B776	instrucao_remontada	Continuidade após instrução estabelecida 0x02B76E (btst).
+0x02B776	0x02B77A	instrucao_remontada	Destino direto de 0x02B76C (bne).
+0x02B77A	0x02B77C	instrucao_remontada	Queda do fluxo de 0x02B776 (bsr).
+0x02B788	0x02B78A	instrucao_remontada	Continuidade após instrução estabelecida 0x02B784 (cmpa).
+0x02B78A	0x02B78E	instrucao_remontada	Queda do fluxo de 0x02B788 (bne).
+0x02B78E	0x02B790	instrucao_remontada	Queda do fluxo de 0x02B78A (bsr).
+0x02B7C6	0x02B7CA	instrucao_remontada	Destino direto de 0x02B7B2 (bne).
+0x02B814	0x02B818	instrucao_remontada	Destino direto de 0x02B7FE (ble).
+0x02B818	0x02B81A	instrucao_remontada	Queda do fluxo de 0x02B814 (bsr).
+0x02B81E	0x02B822	instrucao_remontada	Continuidade após instrução estabelecida 0x02B81A (movea).
+0x02B822	0x02B826	instrucao_remontada	Queda do fluxo de 0x02B81E (bsr).
+0x02B834	0x02B836	instrucao_remontada	Continuidade após instrução estabelecida 0x02B832 (tst).
+0x02B83C	0x02B840	instrucao_remontada	Continuidade após instrução estabelecida 0x02B836 (move).
+0x02B840	0x02B842	instrucao_remontada	Queda do fluxo de 0x02B83C (bsr).
+0x02B86C	0x02B870	instrucao_remontada	Continuidade após instrução estabelecida 0x02B868 (addq).
+0x02B872	0x02B876	instrucao_remontada	Continuidade após instrução estabelecida 0x02B870 (movea).
+0x02B904	0x02B908	instrucao_remontada	Continuidade após instrução estabelecida 0x02B902 (add).
+0x02B910	0x02B914	instrucao_remontada	Continuidade após instrução estabelecida 0x02B90C (clr).
+0x02B914	0x02B918	instrucao_remontada	Destino direto de 0x02B8F6 (ble).
+0x02B94C	0x02B950	instrucao_remontada	Continuidade após instrução estabelecida 0x02B94A (movea).
+0x02B954	0x02B956	instrucao_remontada	Continuidade após instrução estabelecida 0x02B950 (lea).
+0x02B956	0x02B95A	instrucao_remontada	Destino direto de 0x02B936 (beq).
+0x02B960	0x02B964	instrucao_remontada	Continuidade após instrução estabelecida 0x02B95E (movea).
+0x02B97E	0x02B982	instrucao_remontada	Continuidade após instrução estabelecida 0x02B97A (movea).
+0x02B982	0x02B984	instrucao_remontada	Queda do fluxo de 0x02B97E (bsr).
+0x02B984	0x02B988	instrucao_remontada	Queda do fluxo de 0x02B982 (bne).
+0x02B988	0x02B98A	instrucao_remontada	Queda do fluxo de 0x02B984 (bsr).
+0x02B998	0x02B99A	instrucao_remontada	Continuidade após instrução estabelecida 0x02B994 (move).
+0x02B99A	0x02B99E	instrucao_remontada	Destino direto de 0x02B982 (bne).
+0x02B99E	0x02B9A2	instrucao_remontada	Queda do fluxo de 0x02B99A (bsr).
+0x02B9D6	0x02B9DA	instrucao_remontada	Continuidade após instrução estabelecida 0x02B9D2 (movea).
+0x02B9DA	0x02B9DC	instrucao_remontada	Queda do fluxo de 0x02B9D6 (bsr).
+0x02B9E8	0x02B9EA	instrucao_remontada	Continuidade após instrução estabelecida 0x02B9E6 (cmpa).
+0x02B9EA	0x02B9EE	instrucao_remontada	Queda do fluxo de 0x02B9E8 (beq).
+0x02B9F0	0x02B9F4	instrucao_remontada	Continuidade após instrução estabelecida 0x02B9EE (movea).
+0x02BA2E	0x02BA32	instrucao_remontada	Continuidade após instrução estabelecida 0x02BA2C (move).
+0x02BA5A	0x02BA5E	instrucao_remontada	Continuidade após instrução estabelecida 0x02BA56 (movem).
+0x02BA7E	0x02BA82	instrucao_remontada	Destino direto de 0x02BA72 (bra).
+0x02BAB0	0x02BAB4	instrucao_remontada	Continuidade após instrução estabelecida 0x02BAAC (movea).
+0x02BAD4	0x02BAD8	instrucao_remontada	Continuidade após instrução estabelecida 0x02BAD2 (moveq).
+0x02BAEE	0x02BAF2	instrucao_remontada	Continuidade após instrução estabelecida 0x02BAEA (move).
+0x02BB44	0x02BB46	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB42 (tst).
+0x02BB46	0x02BB4A	instrucao_remontada	Queda do fluxo de 0x02BB44 (beq).
+0x02BB4A	0x02BB4C	instrucao_remontada	Queda do fluxo de 0x02BB46 (bsr).
+0x02BB7E	0x02BB82	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB7A (lea).
+0x02BB84	0x02BB86	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB82 (movea).
+0x02BB88	0x02BB8C	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB86 (moveq).
+0x02BB8C	0x02BB8E	instrucao_remontada	Queda do fluxo de 0x02BB88 (bsr).
+0x02BB8E	0x02BB92	instrucao_remontada	Queda do fluxo de 0x02BB8C (beq).
+0x02BB94	0x02BB96	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB92 (not).
+0x02BB96	0x02BB9A	instrucao_remontada	Queda do fluxo de 0x02BB94 (beq).
+0x02BB9A	0x02BB9C	instrucao_remontada	Queda do fluxo de 0x02BB96 (bsr).
+0x02BBA2	0x02BBA4	instrucao_remontada	Continuidade após instrução estabelecida 0x02BB9C (cmpi).
+0x02BBA4	0x02BBA8	instrucao_remontada	Queda do fluxo de 0x02BBA2 (beq).
+0x02BC14	0x02BC18	instrucao_remontada	Continuidade após instrução estabelecida 0x02BC12 (move).
+0x02BC18	0x02BC1C	instrucao_remontada	Queda do fluxo de 0x02BC14 (bsr).
+0x02BC28	0x02BC2C	instrucao_remontada	Continuidade após instrução estabelecida 0x02BC24 (st).
+0x02BC54	0x02BC58	instrucao_remontada	Continuidade após instrução estabelecida 0x02BC52 (sne).
+0x02BC7A	0x02BC7E	instrucao_remontada	Continuidade após instrução estabelecida 0x02BC78 (add).
+0x02BC8E	0x02BC92	instrucao_remontada	Continuidade após instrução estabelecida 0x02BC8C (move).
+0x02BC92	0x02BC94	instrucao_remontada	Queda do fluxo de 0x02BC8E (bsr).
+0x02BCC2	0x02BCC6	instrucao_remontada	Continuidade após instrução estabelecida 0x02BCBE (st).
+0x02BCCA	0x02BCCC	instrucao_remontada	Continuidade após instrução estabelecida 0x02BCC6 (movem).
+0x02BCFA	0x02BCFE	instrucao_remontada	Continuidade após instrução estabelecida 0x02BCF8 (sne).
+0x02BD06	0x02BD08	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD02 (jsr).
+0x02BD0A	0x02BD0C	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD08 (move).
+0x02BD10	0x02BD14	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD0E (add).
+0x02BD48	0x02BD4C	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD46 (move).
+0x02BD4C	0x02BD4E	instrucao_remontada	Queda do fluxo de 0x02BD48 (bsr).
+0x02BD4E	0x02BD50	instrucao_remontada	Queda do fluxo de 0x02BD4C (bne).
+0x02BD56	0x02BD5A	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD54 (move).
+0x02BD5A	0x02BD5C	instrucao_remontada	Queda do fluxo de 0x02BD56 (bsr).
+0x02BD5C	0x02BD60	instrucao_remontada	Queda do fluxo de 0x02BD5A (bne).
+0x02BD8E	0x02BD92	instrucao_remontada	Continuidade após instrução estabelecida 0x02BD88 (move).
+0x02BD9A	0x02BD9E	instrucao_remontada	Destino direto de 0x02BD76 (bra).
+0x02BFC8	0x02BFCA	trap_line_a	Continuidade após instrução estabelecida 0x02BFC2 (move).
+0x02C84E	0x02C856	instrucao_remontada	Destino direto de 0x024908 (jsr).
+0x02CD74	0x02CD76	instrucao_remontada	Continuidade após instrução estabelecida 0x02CD70 (cmpi).
+0x02CD7A	0x02CD7C	instrucao_remontada	Continuidade após instrução estabelecida 0x02CD76 (cmpi).
+0x033D26	0x033D28	trap_line_a	Continuidade após instrução estabelecida 0x033D20 (move).
+0x033D9A	0x033D9E	instrucao_remontada	Continuidade após instrução estabelecida 0x033D96 (movea).
+0x033D9E	0x033DA2	instrucao_remontada	Queda do fluxo de 0x033D9A (bsr).
+0x033E30	0x033E32	instrucao_remontada	Continuidade após instrução estabelecida 0x033E2E (move).
+0x033E44	0x033E46	instrucao_remontada	Continuidade após instrução estabelecida 0x033E40 (move).
+0x033E5E	0x033E60	instrucao_remontada	Continuidade após instrução estabelecida 0x033E5C (addq).
+0x033E76	0x033E78	instrucao_remontada	Continuidade após instrução estabelecida 0x033E74 (cmp).
+0x033EEE	0x033EF0	instrucao_remontada	Continuidade após instrução estabelecida 0x033EE8 (btst).
+0x033EF0	0x033EF4	instrucao_remontada	Queda do fluxo de 0x033EEE (bne).
+0x033EF4	0x033EF8	instrucao_remontada	Queda do fluxo de 0x033EF0 (bsr).
+0x033F04	0x033F08	instrucao_remontada	Continuidade após instrução estabelecida 0x033F00 (move).
+0x033F08	0x033F0C	instrucao_remontada	Destino direto de 0x033EE2 (bsr).
+0x033F1A	0x033F1E	instrucao_remontada	Continuidade após instrução estabelecida 0x033F16 (move).
+0x033F5E	0x033F62	instrucao_remontada	Continuidade após instrução estabelecida 0x033F5A (move).
+0x033F68	0x033F6A	instrucao_remontada	Continuidade após instrução estabelecida 0x033F64 (cmpi).
+0x033F70	0x033F72	instrucao_remontada	Continuidade após instrução estabelecida 0x033F6A (btst).
+0x033F7A	0x033F7C	instrucao_remontada	Continuidade após instrução estabelecida 0x033F76 (move).
+0x033F82	0x033F84	instrucao_remontada	Continuidade após instrução estabelecida 0x033F7C (btst).
+0x033F8A	0x033F8C	instrucao_remontada	Continuidade após instrução estabelecida 0x033F86 (move).
+0x033FB4	0x033FB8	instrucao_remontada	Continuidade após instrução estabelecida 0x033FB0 (addq).
+0x033FB8	0x033FBA	instrucao_remontada	Queda do fluxo de 0x033FB4 (bsr).
+0x033FBA	0x033FBE	instrucao_remontada	Queda do fluxo de 0x033FB8 (bmi).
+0x033FBE	0x033FC0	instrucao_remontada	Queda do fluxo de 0x033FBA (bsr).
+0x033FCA	0x033FCE	instrucao_remontada	Continuidade após instrução estabelecida 0x033FC6 (move).
+0x033FD2	0x033FD6	instrucao_remontada	Continuidade após instrução estabelecida 0x033FCE (move).
+0x033FD8	0x033FDA	instrucao_remontada	Continuidade após instrução estabelecida 0x033FD6 (tst).
+0x033FDA	0x033FDC	instrucao_remontada	Queda do fluxo de 0x033FD8 (beq).
+0x033FE2	0x033FE4	instrucao_remontada	Continuidade após instrução estabelecida 0x033FDC (move).
+0x033FEC	0x033FF0	instrucao_remontada	Continuidade após instrução estabelecida 0x033FE8 (move).
+0x033FF4	0x033FF8	instrucao_remontada	Continuidade após instrução estabelecida 0x033FF0 (move).
+0x033FFA	0x033FFC	instrucao_remontada	Continuidade após instrução estabelecida 0x033FF8 (tst).
+0x033FFC	0x033FFE	instrucao_remontada	Queda do fluxo de 0x033FFA (beq).
+0x034004	0x034006	instrucao_remontada	Continuidade após instrução estabelecida 0x033FFE (move).
+0x0340CA	0x0340CE	instrucao_remontada	Continuidade após instrução estabelecida 0x0340C8 (moveq).
+0x0340F2	0x0340F8	instrucao_remontada	Continuidade após instrução estabelecida 0x0340F0 (moveq).
+0x0341A4	0x0341A6	trap_line_a	Continuidade após instrução estabelecida 0x0341A2 (movea).
+0x03423C	0x03423E	trap_line_a	Continuidade após instrução estabelecida 0x034238 (pea).
+0x034254	0x034258	instrucao_remontada	Continuidade após instrução estabelecida 0x034252 (bmi).
+0x034270	0x034272	trap_line_a	Continuidade após instrução estabelecida 0x03426C (movea).
+0x03427C	0x03427E	trap_line_a	Continuidade após instrução estabelecida 0x034278 (bclr).
+0x0342F2	0x0342F4	trap_line_a	Continuidade após instrução estabelecida 0x0342F0 (movea).
+0x034342	0x034344	trap_line_a	Continuidade após instrução estabelecida 0x03433E (bclr).
+0x03436A	0x03436C	instrucao_remontada	Continuidade após instrução estabelecida 0x034366 (cmp).
+0x03438C	0x03438E	instrucao_remontada	Continuidade após instrução estabelecida 0x03438A (move).
+0x0343BC	0x0343C0	instrucao_remontada	Destino direto de 0x0343A8 (beq).
+0x0345F8	0x0345FA	instrucao_remontada	Continuidade após instrução estabelecida 0x0345F6 (movea).
+0x03460A	0x03460C	instrucao_remontada	Continuidade após instrução estabelecida 0x034608 (move).
+0x034676	0x034678	instrucao_remontada	Continuidade após instrução estabelecida 0x034674 (neg).
+0x034682	0x034684	instrucao_remontada	Destino direto de 0x034672 (bpl).
+0x034936	0x034938	trap_line_a	Continuidade após instrução estabelecida 0x034934 (moveq).
+0x034944	0x034948	instrucao_remontada	Continuidade após instrução estabelecida 0x03493E (move).
+0x0349F4	0x0349F6	trap_line_a	Continuidade após instrução estabelecida 0x0349F2 (moveq).
+0x034A88	0x034A8C	instrucao_remontada	Continuidade após instrução estabelecida 0x034A84 (move).
+0x034A8C	0x034A90	instrucao_remontada	Queda do fluxo de 0x034A88 (bsr).
+0x034A9C	0x034A9E	instrucao_remontada	Continuidade após instrução estabelecida 0x034A98 (tst).
+0x034ADE	0x034AE4	instrucao_remontada	Continuidade após instrução estabelecida 0x034ADC (movea).
+0x034AFC	0x034AFE	trap_line_a	Continuidade após instrução estabelecida 0x034AFA (beq).
+0x034B40	0x034B42	trap_line_a	Continuidade após instrução estabelecida 0x034B3E (bsr).
+0x034B76	0x034B7C	instrucao_remontada	Continuidade após instrução estabelecida 0x034B74 (movea).
+0x034BB8	0x034BBA	trap_line_a	Continuidade após instrução estabelecida 0x034BB6 (bne).
+0x034BEE	0x034BF0	instrucao_remontada	Continuidade após instrução estabelecida 0x034BEC (move).
+0x034BFA	0x034BFC	instrucao_remontada	Continuidade após instrução estabelecida 0x034BF4 (btst).
+0x034E28	0x034E2C	instrucao_remontada	Continuidade após instrução estabelecida 0x034E24 (move).
+0x034E34	0x034E38	instrucao_remontada	Continuidade após instrução estabelecida 0x034E30 (jsr).
+0x034E40	0x034E44	instrucao_remontada	Continuidade após instrução estabelecida 0x034E3C (jsr).
+0x034E4C	0x034E50	instrucao_remontada	Continuidade após instrução estabelecida 0x034E48 (jsr).
+0x034E58	0x034E5C	instrucao_remontada	Continuidade após instrução estabelecida 0x034E54 (jsr).
+0x034E64	0x034E68	instrucao_remontada	Continuidade após instrução estabelecida 0x034E60 (jsr).
+0x034F36	0x034F3C	instrucao_remontada	Destino direto de 0x034F30 (bmi).
+0x034F72	0x034F78	instrucao_remontada	Continuidade após instrução estabelecida 0x034F6E (and).
+0x034FB2	0x034FB6	instrucao_remontada	Continuidade após instrução estabelecida 0x034FAE (bsr).
+0x0351D6	0x0351D8	trap_line_f	Continuidade após instrução estabelecida 0x0351D4 (moveq).
+0x0351EE	0x0351F0	trap_line_f	Continuidade após instrução estabelecida 0x0351EC (moveq).
+0x0351F0	0x0351F2	instrucao_remontada	Queda do fluxo de 0x0351EE (emulator).
+0x0351F2	0x0351F6	instrucao_remontada	Queda do fluxo de 0x0351F0 (move).
+0x0351FC	0x0351FE	trap_line_f	Continuidade após instrução estabelecida 0x0351FA (moveq).
+0x03520A	0x03520C	trap_line_f	Continuidade após instrução estabelecida 0x035208 (moveq).
+0x035224	0x035226	trap_line_f	Continuidade após instrução estabelecida 0x035222 (moveq).
+0x035232	0x035234	trap_line_f	Continuidade após instrução estabelecida 0x035230 (moveq).
+0x035234	0x035238	instrucao_remontada	Queda do fluxo de 0x035232 (emulator).
+0x035238	0x03523A	instrucao_remontada	Queda do fluxo de 0x035234 (movem).
+0x03523A	0x03523C	instrucao_remontada	Queda do fluxo de 0x035238 (move).
+0x0352D2	0x0352D6	instrucao_remontada	Continuidade após instrução estabelecida 0x0352D0 (trap).
+0x0352F0	0x0352F4	instrucao_remontada	Continuidade após instrução estabelecida 0x0352EE (move).
+0x035312	0x035316	instrucao_remontada	Continuidade após instrução estabelecida 0x035310 (asl).
+0x0354B2	0x0354B6	instrucao_remontada	Destino direto de 0x034EE6 (bsr).
+0x035782	0x035784	trap_line_a	Continuidade após instrução estabelecida 0x035780 (move).
+0x03578A	0x03578C	trap_line_a	Continuidade após instrução estabelecida 0x035788 (move).
+0x0357BA	0x0357BC	trap_line_a	Continuidade após instrução estabelecida 0x0357B8 (add).
+0x0357CE	0x0357D0	trap_line_a	Continuidade após instrução estabelecida 0x0357CC (add).
+0x035CD0	0x035CD2	trap_line_a	Destino direto de 0x035CA6 (bcc).
+0x035CDA	0x035CDC	trap_line_a	Continuidade após instrução estabelecida 0x035CD8 (subq).
+0x035D5E	0x035D60	trap_line_a	Continuidade após instrução estabelecida 0x035D58 (move).
+0x035DDA	0x035DDC	trap_line_a	Destino direto de 0x035D8C (bne).
+0x035E0A	0x035E0C	trap_line_a	Continuidade após instrução estabelecida 0x035E08 (move).
+0x035E1C	0x035E1E	trap_line_a	Continuidade após instrução estabelecida 0x035E18 (pea).
+0x035E3E	0x035E40	trap_line_a	Continuidade após instrução estabelecida 0x035E3A (move).
+0x035ECC	0x035ECE	trap_line_a	Continuidade após instrução estabelecida 0x035ECA (bgt).
+0x035FA0	0x035FA2	trap_line_a	Destino direto de 0x035F86 (beq).
+0x035FC2	0x035FC4	trap_line_a	Continuidade após instrução estabelecida 0x035FC0 (movea).
+0x036142	0x036144	instrucao_remontada	Continuidade após instrução estabelecida 0x036140 (cmp).
+0x03619E	0x0361A0	trap_line_a	Continuidade após instrução estabelecida 0x03619C (beq).
+0x0361C6	0x0361C8	trap_line_a	Continuidade após instrução estabelecida 0x0361C4 (move).
+0x0361CA	0x0361CC	trap_line_a	Destino direto de 0x03619C (beq).
+0x036208	0x03620A	trap_line_a	Continuidade após instrução estabelecida 0x036204 (move).
+0x03620C	0x03620E	trap_line_a	Destino direto de 0x036202 (beq).
+0x036454	0x036458	instrucao_remontada	Continuidade após instrução estabelecida 0x036450 (movem).
+0x03645C	0x036460	instrucao_remontada	Continuidade após instrução estabelecida 0x036458 (move).
+0x036464	0x036468	instrucao_remontada	Continuidade após instrução estabelecida 0x036460 (move).
+0x03646C	0x036470	instrucao_remontada	Continuidade após instrução estabelecida 0x036468 (move).
+0x036578	0x03657A	trap_line_a	Continuidade após instrução estabelecida 0x036574 (movea).
+0x0366EC	0x0366EE	trap_line_a	Continuidade após instrução estabelecida 0x0366EA (moveq).
+0x036752	0x036754	trap_line_a	Continuidade após instrução estabelecida 0x03674E (movea).
+0x036794	0x036796	trap_line_a	Continuidade após instrução estabelecida 0x036790 (movem).
+0x0368FA	0x0368FE	instrucao_remontada	Continuidade após instrução estabelecida 0x0368F6 (clr).
+0x0369D4	0x0369D6	trap_line_a	Continuidade após instrução estabelecida 0x0369D2 (moveq).
+0x0369E2	0x0369E4	trap_line_a	Continuidade após instrução estabelecida 0x0369E0 (moveq).
+0x036AC0	0x036AC2	trap_line_a	Continuidade após instrução estabelecida 0x036ABE (moveq).
+0x036ACE	0x036AD0	trap_line_a	Continuidade após instrução estabelecida 0x036ACC (moveq).
+0x036BB4	0x036BB6	trap_line_a	Continuidade após instrução estabelecida 0x036BB2 (move).
+0x036C58	0x036C5C	instrucao_remontada	Continuidade após instrução estabelecida 0x036C56 (moveq).
+0x036D56	0x036D58	trap_line_a	Continuidade após instrução estabelecida 0x036D50 (move).
+0x036E3A	0x036E3E	instrucao_remontada	Continuidade após instrução estabelecida 0x036E38 (moveq).
+0x036E42	0x036E46	instrucao_remontada	Continuidade após instrução estabelecida 0x036E40 (swap).
+0x036E82	0x036E86	instrucao_remontada	Continuidade após instrução estabelecida 0x036E80 (moveq).
+0x036FB8	0x036FBA	trap_line_a	Continuidade após instrução estabelecida 0x036FB4 (movea).
+0x0370AA	0x0370AC	trap_line_a	Continuidade após instrução estabelecida 0x0370A6 (movea).
+0x037128	0x03712A	trap_line_a	Continuidade após instrução estabelecida 0x037126 (move).
+0x03713C	0x03713E	trap_line_a	Continuidade após instrução estabelecida 0x03713A (moveq).
+0x037146	0x037148	trap_line_a	Continuidade após instrução estabelecida 0x037144 (moveq).
+0x037180	0x037182	trap_line_a	Continuidade após instrução estabelecida 0x03717E (add).
+0x0371B4	0x0371B6	trap_line_a	Continuidade após instrução estabelecida 0x0371B2 (add).
+0x037254	0x037256	trap_line_a	Continuidade após instrução estabelecida 0x037252 (moveq).
+0x0372C2	0x0372C4	trap_line_a	Continuidade após instrução estabelecida 0x0372BE (pea).
+0x03756E	0x037570	trap_line_a	Continuidade após instrução estabelecida 0x037568 (move).
+0x0375D2	0x0375D4	trap_line_a	Continuidade após instrução estabelecida 0x0375CC (move).
+0x0375EC	0x0375EE	trap_line_a	Continuidade após instrução estabelecida 0x0375E6 (move).
+0x03791C	0x03791E	trap_line_a	Continuidade após instrução estabelecida 0x037916 (move).
+0x037948	0x03794A	trap_line_a	Continuidade após instrução estabelecida 0x037942 (move).
+0x037962	0x037964	trap_line_a	Continuidade após instrução estabelecida 0x03795C (move).
+0x0379D2	0x0379D4	trap_line_a	Continuidade após instrução estabelecida 0x0379CC (move).
+0x0379DE	0x0379E0	trap_line_a	Continuidade após instrução estabelecida 0x0379D8 (move).
+0x037AFA	0x037AFC	trap_line_a	Continuidade após instrução estabelecida 0x037AF4 (move).
+0x037B58	0x037B5A	trap_line_a	Continuidade após instrução estabelecida 0x037B56 (move).
+0x037B5C	0x037B5E	trap_line_a	Continuidade após instrução estabelecida 0x037B5A (bne).
+0x037B72	0x037B74	trap_line_a	Continuidade após instrução estabelecida 0x037B70 (move).
+0x037B76	0x037B78	trap_line_a	Destino direto de 0x037B5A (bne).
+0x037BBA	0x037BBC	trap_line_a	Continuidade após instrução estabelecida 0x037BB6 (movea).
+0x0380D8	0x0380DA	trap_line_a	Continuidade após instrução estabelecida 0x0380D2 (move).
+0x038502	0x038504	trap_line_a	Continuidade após instrução estabelecida 0x038500 (move).
+0x0385F4	0x0385F6	trap_line_a	Destino direto de 0x0385E8 (bmi).
+0x0387B6	0x0387B8	trap_line_a	Destino direto de 0x0387B0 (bra).
+0x0389D2	0x0389D4	trap_line_a	Continuidade após instrução estabelecida 0x0389D0 (move).
+0x038B06	0x038B0A	instrucao_remontada	Continuidade após instrução estabelecida 0x038B04 (move).
+0x038B3C	0x038B40	instrucao_remontada	Continuidade após instrução estabelecida 0x038B3A (moveq).
+0x038B82	0x038B84	trap_line_a	Continuidade após instrução estabelecida 0x038B7C (move).
+0x038BC2	0x038BC4	trap_line_a	Continuidade após instrução estabelecida 0x038BBC (move).
+0x038BEE	0x038BF0	trap_line_a	Continuidade após instrução estabelecida 0x038BE8 (move).
+0x039236	0x039238	trap_line_a	Continuidade após instrução estabelecida 0x039234 (movea).
+0x03923C	0x03923E	trap_line_a	Continuidade após instrução estabelecida 0x03923A (bpl).
+0x039294	0x039296	trap_line_a	Continuidade após instrução estabelecida 0x039290 (bsr).
+0x0392F4	0x0392F6	trap_line_a	Continuidade após instrução estabelecida 0x0392F0 (movea).
+0x039304	0x039306	trap_line_a	Continuidade após instrução estabelecida 0x039300 (bsr).
+0x03934C	0x03934E	trap_line_a	Continuidade após instrução estabelecida 0x03934A (movea).
+0x03936C	0x03936E	trap_line_a	Continuidade após instrução estabelecida 0x03936A (suba).
+0x039372	0x039374	trap_line_a	Continuidade após instrução estabelecida 0x039370 (movea).
+0x03937E	0x039380	trap_line_a	Continuidade após instrução estabelecida 0x03937A (movea).
+0x0393B0	0x0393B2	trap_line_a	Continuidade após instrução estabelecida 0x0393AC (movea).
+0x0394B8	0x0394BC	instrucao_remontada	Continuidade após instrução estabelecida 0x0394B6 (moveq).
+0x039592	0x039594	trap_line_a	Continuidade após instrução estabelecida 0x039590 (beq).
+0x0396D4	0x0396D6	trap_line_a	Continuidade após instrução estabelecida 0x0396D2 (movea).
+0x0399DA	0x0399DC	trap_line_a	Continuidade após instrução estabelecida 0x0399D8 (movea).
+0x039BD0	0x039BD2	trap_line_a	Continuidade após instrução estabelecida 0x039BCE (move).
+0x039D64	0x039D66	trap_line_a	Destino direto de 0x039D18 (bsr).
+0x039D68	0x039D6A	trap_line_a	Continuidade após instrução estabelecida 0x039D66 (bne).
+0x039D70	0x039D72	trap_line_a	Continuidade após instrução estabelecida 0x039D6E (move).
+0x039D74	0x039D76	trap_line_a	Destino direto de 0x039622 (bne).
+0x039DCA	0x039DCC	trap_line_a	Continuidade após instrução estabelecida 0x039DC4 (move).
+0x039E20	0x039E22	trap_line_a	Continuidade após instrução estabelecida 0x039E1C (movea).
+0x03A116	0x03A118	trap_line_a	Continuidade após instrução estabelecida 0x03A110 (move).
+0x03A1A4	0x03A1A6	trap_line_a	Continuidade após instrução estabelecida 0x03A19E (move).
+0x03A1F0	0x03A1F2	trap_line_a	Continuidade após instrução estabelecida 0x03A1EA (move).
+0x03A22A	0x03A22C	trap_line_a	Continuidade após instrução estabelecida 0x03A224 (move).
+0x03A250	0x03A252	trap_line_a	Continuidade após instrução estabelecida 0x03A24A (move).
+0x03A262	0x03A264	trap_line_a	Continuidade após instrução estabelecida 0x03A260 (move).
+0x03A34A	0x03A34C	trap_line_a	Continuidade após instrução estabelecida 0x03A344 (move).
+0x03A35E	0x03A360	trap_line_a	Continuidade após instrução estabelecida 0x03A358 (move).
+0x03A3CE	0x03A3D0	trap_line_a	Continuidade após instrução estabelecida 0x03A3CC (move).
+0x03A58A	0x03A58C	trap_line_a	Continuidade após instrução estabelecida 0x03A588 (move).
+0x03A5E0	0x03A5E2	trap_line_a	Continuidade após instrução estabelecida 0x03A5DE (movea).
+0x03A5E6	0x03A5E8	trap_line_a	Continuidade após instrução estabelecida 0x03A5E4 (subq).
+0x03A5FE	0x03A600	trap_line_a	Continuidade após instrução estabelecida 0x03A5FA (move).
+0x03A604	0x03A606	trap_line_a	Continuidade após instrução estabelecida 0x03A600 (move).
+0x03A840	0x03A844	instrucao_remontada	Destino direto de 0x03AC06 (bsr).
+0x03A844	0x03A848	instrucao_remontada	Queda do fluxo de 0x03A840 (movea).
+0x03A848	0x03A84A	instrucao_remontada	Queda do fluxo de 0x03A844 (movea).
+0x03A9D2	0x03A9D6	instrucao_remontada	Destino direto de 0x03A1D8 (bsr).
+0x03A9D6	0x03A9D8	instrucao_remontada	Queda do fluxo de 0x03A9D2 (movea).
+0x03A9D8	0x03A9DC	instrucao_remontada	Queda do fluxo de 0x03A9D6 (movea).
+0x03A9DC	0x03A9DE	instrucao_remontada	Queda do fluxo de 0x03A9D8 (movea).
+0x03A9DE	0x03A9E2	instrucao_remontada	Queda do fluxo de 0x03A9DC (movea).
+0x03A9E2	0x03A9E4	instrucao_remontada	Queda do fluxo de 0x03A9DE (movea).
+0x03A9E4	0x03A9E6	instrucao_remontada	Queda do fluxo de 0x03A9E2 (movea).
+0x03A9E6	0x03A9E8	instrucao_remontada	Queda do fluxo de 0x03A9E4 (tst).
+0x03AC26	0x03AC2A	instrucao_remontada	Continuidade após instrução estabelecida 0x03AC22 (move).
+0x03B2BA	0x03B2BC	trap_line_a	Continuidade após instrução estabelecida 0x03B2B6 (bne).
+0x03B2CA	0x03B2CC	trap_line_a	Continuidade após instrução estabelecida 0x03B2C8 (bne).
+0x03B2CE	0x03B2D0	trap_line_a	Continuidade após instrução estabelecida 0x03B2CC (bne).
+0x03B2E6	0x03B2E8	trap_line_a	Continuidade após instrução estabelecida 0x03B2E0 (bset).
+0x03B2FC	0x03B2FE	trap_line_a	Continuidade após instrução estabelecida 0x03B2FA (bsr).
+0x03B32E	0x03B330	trap_line_a	Continuidade após instrução estabelecida 0x03B32C (move).
+0x03B33A	0x03B33C	trap_line_a	Continuidade após instrução estabelecida 0x03B338 (bsr).
+0x03B370	0x03B372	trap_line_a	Continuidade após instrução estabelecida 0x03B36E (bgt).
+0x03B382	0x03B384	trap_line_a	Continuidade após instrução estabelecida 0x03B37E (clr).
+0x03B390	0x03B392	trap_line_a	Continuidade após instrução estabelecida 0x03B38E (adda).
+0x03B3E8	0x03B3EA	trap_line_a	Continuidade após instrução estabelecida 0x03B3E6 (movea).
+0x03B446	0x03B448	trap_line_a	Continuidade após instrução estabelecida 0x03B444 (movea).
+0x03B464	0x03B466	trap_line_a	Continuidade após instrução estabelecida 0x03B462 (movea).
+0x03B538	0x03B53E	instrucao_remontada	Continuidade após instrução estabelecida 0x03B536 (movea).
+0x03B570	0x03B572	trap_line_a	Continuidade após instrução estabelecida 0x03B56E (movea).
+0x03B5F0	0x03B5F2	trap_line_a	Continuidade após instrução estabelecida 0x03B5EA (move).
+0x03B618	0x03B61A	trap_line_a	Continuidade após instrução estabelecida 0x03B616 (move).
+0x03B626	0x03B628	trap_line_a	Continuidade após instrução estabelecida 0x03B622 (clr).
+0x03B662	0x03B664	trap_line_a	Continuidade após instrução estabelecida 0x03B65C (move).
+0x03B674	0x03B676	trap_line_a	Continuidade após instrução estabelecida 0x03B672 (movea).
+0x03B686	0x03B688	trap_line_a	Continuidade após instrução estabelecida 0x03B684 (movea).
+0x03B690	0x03B692	trap_line_a	Continuidade após instrução estabelecida 0x03B68A (move).
+0x03B8CC	0x03B8CE	trap_line_a	Continuidade após instrução estabelecida 0x03B8C8 (move).
+0x03B8E6	0x03B8E8	trap_line_a	Continuidade após instrução estabelecida 0x03B8E2 (move).
+0x03B966	0x03B968	trap_line_a	Continuidade após instrução estabelecida 0x03B962 (move).
+0x03BACE	0x03BAD0	trap_line_a	Destino direto de 0x03BAAE (bge).
+0x03BADC	0x03BADE	trap_line_a	Destino direto de 0x03BAD4 (bne).
+0x03BB5E	0x03BB60	trap_line_a	Continuidade após instrução estabelecida 0x03BB5A (move).
+0x03BB7A	0x03BB7C	trap_line_a	Continuidade após instrução estabelecida 0x03BB76 (move).
+0x03BB80	0x03BB82	trap_line_a	Continuidade após instrução estabelecida 0x03BB7E (move).
+0x03BB96	0x03BB98	trap_line_a	Continuidade após instrução estabelecida 0x03BB94 (move).
+0x03BBAC	0x03BBAE	trap_line_a	Destino direto de 0x03BBA6 (beq).
+0x03BBB6	0x03BBB8	trap_line_a	Continuidade após instrução estabelecida 0x03BBB2 (move).
+0x03BDB4	0x03BDB6	instrucao_remontada	Continuidade após instrução estabelecida 0x03BDB0 (movea).
+0x03C3F2	0x03C3FA	instrucao_remontada	Vetor Line-A 0xA0A4 Trap_A0A4 da tabela ROM.
+0x041C86	0x041C8C	instrucao_remontada	Continuidade após instrução estabelecida 0x041C82 (lea).
+0x041C92	0x041C94	instrucao_remontada	Continuidade após instrução estabelecida 0x041C8C (btst).
+0x041C9A	0x041C9C	instrucao_remontada	Continuidade após instrução estabelecida 0x041C94 (btst).
+0x041CA2	0x041CA4	instrucao_remontada	Continuidade após instrução estabelecida 0x041C9C (btst).
+0x041CA4	0x041CA6	instrucao_remontada	Queda do fluxo de 0x041CA2 (beq).
+0x041CAC	0x041CB0	instrucao_remontada	Continuidade após instrução estabelecida 0x041CA6 (bclr).
+0x0428B6	0x0428B8	trap_line_a	Continuidade após instrução estabelecida 0x0428B4 (beq).
+0x0428DE	0x0428E4	instrucao_remontada	Continuidade após instrução estabelecida 0x0428DA (clr).
+0x0428E4	0x0428EA	instrucao_remontada	Queda do fluxo de 0x0428DE (bsr).
+0x0428EA	0x0428EC	instrucao_remontada	Queda do fluxo de 0x0428E4 (bsr).
+0x0428EC	0x0428EE	instrucao_remontada	Queda do fluxo de 0x0428EA (bsr).
+0x0428EE	0x0428F4	instrucao_remontada	Queda do fluxo de 0x0428EC (bsr).
+0x042936	0x04293C	instrucao_remontada	Continuidade após instrução estabelecida 0x042934 (move).
+0x04293C	0x04293E	instrucao_remontada	Queda do fluxo de 0x042936 (bsr).
+0x04293E	0x042942	instrucao_remontada	Destino direto de 0x042932 (bra).
+0x042942	0x042944	instrucao_remontada	Queda do fluxo de 0x04293E (dbra).
+0x042CAE	0x042CB0	instrucao_remontada	Continuidade após instrução estabelecida 0x042CAA (tst).
+0x042CC2	0x042CC4	instrucao_remontada	Continuidade após instrução estabelecida 0x042CC0 (tst).
+0x042CC8	0x042CCA	instrucao_remontada	Continuidade após instrução estabelecida 0x042CC4 (btst).
+0x042CD2	0x042CD4	instrucao_remontada	Continuidade após instrução estabelecida 0x042CCE (cmpa).
+0x042F98	0x042F9C	instrucao_remontada	Continuidade após instrução estabelecida 0x042F96 (move).
+0x0437C4	0x0437CC	instrucao_remontada	Destino direto de 0x041CAC (bra).
+0x043802	0x043806	instrucao_remontada	Continuidade após instrução estabelecida 0x043800 (move).
+0x043814	0x043818	instrucao_remontada	Continuidade após instrução estabelecida 0x043810 (btst).
+0x04381E	0x043822	instrucao_remontada	Continuidade após instrução estabelecida 0x04381C (tst).
+0x043830	0x043832	instrucao_remontada	Continuidade após instrução estabelecida 0x04382C (tst).
+0x043844	0x043848	instrucao_remontada	Continuidade após instrução estabelecida 0x043842 (clr).
+0x043848	0x04384A	instrucao_remontada	Queda do fluxo de 0x043844 (bsr).
+0x043850	0x043852	instrucao_remontada	Continuidade após instrução estabelecida 0x04384E (move).
+0x04385C	0x04385E	instrucao_remontada	Continuidade após instrução estabelecida 0x04385A (cmp).
+0x04387E	0x043882	instrucao_remontada	Destino direto de 0x043850 (bmi).
+0x0438B2	0x0438B6	instrucao_remontada	Continuidade após instrução estabelecida 0x0438AC (subi).
+0x0438DC	0x0438E0	instrucao_remontada	Continuidade após instrução estabelecida 0x0438DA (cmpa).
+0x0438E2	0x0438E6	instrucao_remontada	Continuidade após instrução estabelecida 0x0438E0 (cmp).
+0x0438E8	0x0438EA	instrucao_remontada	Continuidade após instrução estabelecida 0x0438E6 (cmp).
+0x0438F2	0x0438F4	instrucao_remontada	Continuidade após instrução estabelecida 0x0438F0 (cmp).
+0x0438FA	0x0438FC	instrucao_remontada	Continuidade após instrução estabelecida 0x0438F8 (lsr).
+0x043900	0x043902	instrucao_remontada	Continuidade após instrução estabelecida 0x0438FC (cmpi).
+0x043906	0x043908	instrucao_remontada	Continuidade após instrução estabelecida 0x043902 (cmpi).
+0x043910	0x043912	instrucao_remontada	Continuidade após instrução estabelecida 0x04390C (tst).
+0x043918	0x04391A	instrucao_remontada	Continuidade após instrução estabelecida 0x043914 (btst).
+0x04391E	0x043920	instrucao_remontada	Continuidade após instrução estabelecida 0x04391A (btst).
+0x043924	0x043926	instrucao_remontada	Continuidade após instrução estabelecida 0x043922 (move).
+0x043930	0x043932	instrucao_remontada	Continuidade após instrução estabelecida 0x04392C (tst).
+0x043936	0x043938	instrucao_remontada	Continuidade após instrução estabelecida 0x043932 (add).
+0x04393C	0x04393E	instrucao_remontada	Continuidade após instrução estabelecida 0x043938 (tst).
+0x043942	0x043944	instrucao_remontada	Continuidade após instrução estabelecida 0x04393E (tst).
+0x043954	0x043956	instrucao_remontada	Continuidade após instrução estabelecida 0x043952 (movea).
+0x04395C	0x04395E	instrucao_remontada	Continuidade após instrução estabelecida 0x043956 (move).
+0x043966	0x043968	instrucao_remontada	Continuidade após instrução estabelecida 0x043962 (cmp).
+0x043978	0x04397C	instrucao_remontada	Continuidade após instrução estabelecida 0x043976 (adda).
+0x043984	0x043986	instrucao_remontada	Continuidade após instrução estabelecida 0x043980 (move).
+0x043990	0x043992	instrucao_remontada	Continuidade após instrução estabelecida 0x04398E (tst).
+0x044F0E	0x044F12	instrucao_remontada	Continuidade após instrução estabelecida 0x044F0C (cmp).
+0x044F4C	0x044F4E	instrucao_remontada	Continuidade após instrução estabelecida 0x044F4A (add).
+0x044F50	0x044F52	instrucao_remontada	Continuidade após instrução estabelecida 0x044F4E (tst).
+0x044F56	0x044F58	instrucao_remontada	Continuidade após instrução estabelecida 0x044F54 (addq).
+0x044F6E	0x044F70	instrucao_remontada	Continuidade após instrução estabelecida 0x044F6C (addq).
+0x044F76	0x044F78	instrucao_remontada	Continuidade após instrução estabelecida 0x044F72 (bfextu).
+0x044F7C	0x044F7E	instrucao_remontada	Continuidade após instrução estabelecida 0x044F78 (bfextu).
+0x04508A	0x04508C	instrucao_remontada	Continuidade após instrução estabelecida 0x045088 (cmpa).
+0x045096	0x045098	instrucao_remontada	Continuidade após instrução estabelecida 0x045094 (and).
+0x0450AA	0x0450AC	instrucao_remontada	Continuidade após instrução estabelecida 0x0450A8 (sub).
+0x0450C2	0x0450C4	instrucao_remontada	Continuidade após instrução estabelecida 0x0450C0 (sub).
+0x0450D6	0x0450D8	trap_line_a	Continuidade após instrução estabelecida 0x0450D2 (pea).
+0x0450F0	0x0450F4	instrucao_remontada	Destino direto de 0x0451A8 (jsr).
+0x0450F4	0x0450F8	instrucao_remontada	Queda do fluxo de 0x0450F0 (link).
+0x0450F8	0x0450FC	instrucao_remontada	Queda do fluxo de 0x0450F4 (movem).
+0x0450FC	0x045102	instrucao_remontada	Queda do fluxo de 0x0450F8 (movea).
+0x045102	0x045104	trap_line_a	Queda do fluxo de 0x0450FC (move).
+0x045104	0x045106	instrucao_remontada	Queda do fluxo de 0x045102 (trap).
+0x045106	0x045108	instrucao_remontada	Queda do fluxo de 0x045104 (move).
+0x045108	0x04510A	instrucao_remontada	Queda do fluxo de 0x045106 (bne).
+0x04510A	0x04510E	instrucao_remontada	Queda do fluxo de 0x045108 (subq).
+0x04510E	0x045112	instrucao_remontada	Queda do fluxo de 0x04510A (move).
+0x045112	0x045114	instrucao_remontada	Queda do fluxo de 0x04510E (move).
+0x045114	0x045116	instrucao_remontada	Destino direto de 0x045106 (bne).
+0x045116	0x04511A	instrucao_remontada	Queda do fluxo de 0x045114 (subq).
+0x04511A	0x04511E	instrucao_remontada	Queda do fluxo de 0x045116 (move).
+0x04511E	0x045120	instrucao_remontada	Queda do fluxo de 0x04511A (move).
+0x045120	0x045122	instrucao_remontada	Queda do fluxo de 0x04511E (moveq).
+0x045122	0x045124	instrucao_remontada	Queda do fluxo de 0x045120 (move).
+0x045124	0x045128	instrucao_remontada	Queda do fluxo de 0x045122 (move).
+0x045128	0x04512C	instrucao_remontada	Queda do fluxo de 0x045124 (pea).
+0x04512C	0x045130	instrucao_remontada	Queda do fluxo de 0x045128 (move).
+0x045130	0x045134	instrucao_remontada	Queda do fluxo de 0x04512C (move).
+0x045134	0x045136	instrucao_remontada	Queda do fluxo de 0x045130 (jsr).
+0x045136	0x045138	instrucao_remontada	Queda do fluxo de 0x045134 (move).
+0x045138	0x04513A	instrucao_remontada	Queda do fluxo de 0x045136 (beq).
+0x04513A	0x04513C	trap_line_a	Queda do fluxo de 0x045138 (movea).
+0x04513C	0x04513E	instrucao_remontada	Queda do fluxo de 0x04513A (trap).
+0x04513E	0x045140	instrucao_remontada	Queda do fluxo de 0x04513C (moveq).
+0x045140	0x045144	instrucao_remontada	Destino direto de 0x045136 (beq).
+0x045144	0x04514A	instrucao_remontada	Destino direto de 0x045112 (bra).
+0x04514A	0x04514C	instrucao_remontada	Queda do fluxo de 0x045144 (movem).
+0x04514C	0x045150	instrucao_remontada	Queda do fluxo de 0x04514A (unlk).
+0x0451BE	0x0451C0	instrucao_remontada	Continuidade após instrução estabelecida 0x0451BA (movea).
+0x045312	0x045314	trap_line_a	Continuidade após instrução estabelecida 0x045310 (moveq).
+0x04532C	0x04532E	trap_line_a	Continuidade após instrução estabelecida 0x04532A (moveq).
+0x045348	0x04534A	instrucao_remontada	Continuidade após instrução estabelecida 0x045344 (movea).
+0x046646	0x04664A	instrucao_remontada	Seletor 5 no despacho 0x04836C, entrada 0x048394.
+0x04664E	0x046650	instrucao_remontada	Continuidade após instrução estabelecida 0x04664A (movea).
+0x046690	0x046692	instrucao_remontada	Continuidade após instrução estabelecida 0x04668C (movea).
+0x0466D8	0x0466DA	instrucao_remontada	Continuidade após instrução estabelecida 0x0466D4 (movea).
+0x0468AE	0x0468B0	trap_line_a	Continuidade após instrução estabelecida 0x0468AC (moveq).
+0x0468EE	0x0468F0	trap_line_a	Continuidade após instrução estabelecida 0x0468EC (moveq).
+0x046912	0x046914	trap_line_a	Continuidade após instrução estabelecida 0x046910 (moveq).
+0x046930	0x046932	trap_line_a	Continuidade após instrução estabelecida 0x04692E (moveq).
+0x04694C	0x04694E	instrucao_remontada	Continuidade após instrução estabelecida 0x046948 (movea).
+0x046B4A	0x046B4C	trap_line_a	Continuidade após instrução estabelecida 0x046B48 (moveq).
+0x046B86	0x046B88	instrucao_remontada	Continuidade após instrução estabelecida 0x046B82 (movea).
+0x047B60	0x047B64	instrucao_remontada	Destino direto de 0x045130 (jsr).
+0x047B64	0x047B68	instrucao_remontada	Queda do fluxo de 0x047B60 (movea).
+0x047B68	0x047B6A	instrucao_remontada	Queda do fluxo de 0x047B64 (movea).
+0x047BF6	0x047BF8	instrucao_remontada	Continuidade após instrução estabelecida 0x047BF2 (movea).
+0x047D00	0x047D04	instrucao_remontada	Continuidade após instrução estabelecida 0x047CFC (movea).
+0x047D04	0x047D06	instrucao_remontada	Queda do fluxo de 0x047D00 (movea).
+0x047DB0	0x047DB2	trap_line_a	Continuidade após instrução estabelecida 0x047DAE (moveq).
+0x047DD4	0x047DD6	instrucao_remontada	Continuidade após instrução estabelecida 0x047DD0 (movea).
+0x047EBA	0x047EBC	instrucao_remontada	Continuidade após instrução estabelecida 0x047EB6 (movea).
+0x0485BA	0x0485BC	trap_line_a	Continuidade após instrução estabelecida 0x0485B8 (move).
+0x0485FE	0x048600	trap_line_a	Continuidade após instrução estabelecida 0x0485FC (moveq).
+0x04861C	0x04861E	trap_line_a	Continuidade após instrução estabelecida 0x04861A (move).
+0x04865A	0x04865C	trap_line_a	Continuidade após instrução estabelecida 0x048658 (move).
+0x048698	0x04869A	trap_line_a	Continuidade após instrução estabelecida 0x048696 (move).
+0x0486EC	0x0486EE	instrucao_remontada	Continuidade após instrução estabelecida 0x0486E8 (movea).
+0x0486F0	0x0486F6	instrucao_remontada	Destino direto de 0x0486D6 (jsr).
+0x0487EE	0x0487F0	instrucao_remontada	Continuidade após instrução estabelecida 0x0487EA (movea).
+0x04B97A	0x04B982	instrucao_remontada	Seletor 0 no despacho 0x04836C, entrada 0x048380.
+0x04B9DC	0x04B9DE	trap_line_a	Continuidade após instrução estabelecida 0x04B9DA (addq).
+0x04BA10	0x04BA12	trap_line_a	Continuidade após instrução estabelecida 0x04BA0E (subq).
+0x04BA18	0x04BA1A	trap_line_a	Continuidade após instrução estabelecida 0x04BA16 (clr).
+0x04BA34	0x04BA36	trap_line_a	Continuidade após instrução estabelecida 0x04BA32 (moveq).
+0x04BA56	0x04BA58	trap_line_a	Continuidade após instrução estabelecida 0x04BA52 (clr).
+0x04BAA2	0x04BAA4	trap_line_a	Continuidade após instrução estabelecida 0x04BAA0 (moveq).
+0x04BB0A	0x04BB0C	trap_line_a	Continuidade após instrução estabelecida 0x04BB06 (move).
+0x04BB12	0x04BB14	trap_line_a	Continuidade após instrução estabelecida 0x04BB10 (clr).
+0x04BB22	0x04BB24	trap_line_a	Continuidade após instrução estabelecida 0x04BB1E (move).
+0x04BB44	0x04BB46	trap_line_a	Continuidade após instrução estabelecida 0x04BB40 (move).
+0x04BB52	0x04BB54	trap_line_a	Continuidade após instrução estabelecida 0x04BB50 (subq).
+0x04BB58	0x04BB5A	trap_line_a	Continuidade após instrução estabelecida 0x04BB54 (move).
+0x04BB6A	0x04BB6C	trap_line_a	Continuidade após instrução estabelecida 0x04BB68 (clr).
+0x04BB74	0x04BB76	trap_line_a	Continuidade após instrução estabelecida 0x04BB72 (movea).
+0x04BBD6	0x04BBDA	instrucao_remontada	Continuidade após instrução estabelecida 0x04BBD4 (bne).
+0x04BC72	0x04BC74	trap_line_a	Continuidade após instrução estabelecida 0x04BC6C (move).
+0x04BC80	0x04BC84	instrucao_remontada	Continuidade após instrução estabelecida 0x04BC7C (bne).
+0x04BCA2	0x04BCA4	trap_line_a	Continuidade após instrução estabelecida 0x04BCA0 (moveq).
+0x04BCC0	0x04BCC2	trap_line_a	Continuidade após instrução estabelecida 0x04BCBE (subq).
+0x04BCDC	0x04BCDE	trap_line_a	Continuidade após instrução estabelecida 0x04BCDA (moveq).
+0x04BCF0	0x04BCF2	trap_line_a	Continuidade após instrução estabelecida 0x04BCEE (moveq).
+0x04BD04	0x04BD06	trap_line_a	Continuidade após instrução estabelecida 0x04BD02 (moveq).
+0x04BD38	0x04BD3A	trap_line_a	Continuidade após instrução estabelecida 0x04BD34 (move).
+0x04BD6C	0x04BD6E	trap_line_a	Continuidade após instrução estabelecida 0x04BD6A (move).
+0x04BD70	0x04BD72	trap_line_a	Continuidade após instrução estabelecida 0x04BD6E (subq).
+0x04BD84	0x04BD86	trap_line_a	Continuidade após instrução estabelecida 0x04BD80 (move).
+0x04BDC4	0x04BDC6	trap_line_a	Continuidade após instrução estabelecida 0x04BDC2 (moveq).
+0x04BDCA	0x04BDCC	trap_line_a	Continuidade após instrução estabelecida 0x04BDC6 (bne).
+0x04BE46	0x04BE48	trap_line_a	Continuidade após instrução estabelecida 0x04BE44 (move).
+0x04BEE6	0x04BEE8	trap_line_a	Continuidade após instrução estabelecida 0x04BEE4 (movea).
+0x04BF3E	0x04BF40	trap_line_a	Continuidade após instrução estabelecida 0x04BF3C (clr).
+0x04BF9E	0x04BFA0	trap_line_a	Continuidade após instrução estabelecida 0x04BF9C (movea).
+0x04BFEE	0x04BFF0	trap_line_a	Continuidade após instrução estabelecida 0x04BFEC (movea).
+0x04C006	0x04C008	trap_line_a	Continuidade após instrução estabelecida 0x04C004 (addq).
+0x04C07A	0x04C07C	trap_line_a	Continuidade após instrução estabelecida 0x04C074 (move).
+0x04C0D2	0x04C0D4	trap_line_a	Continuidade após instrução estabelecida 0x04C0D0 (moveq).
+0x04C0F6	0x04C0F8	trap_line_a	Continuidade após instrução estabelecida 0x04C0F0 (move).
+0x04C100	0x04C102	trap_line_a	Continuidade após instrução estabelecida 0x04C0FE (bne).
+0x04C102	0x04C104	trap_line_a	Queda do fluxo de 0x04C100 (trap).
+0x04C154	0x04C158	instrucao_remontada	Continuidade após instrução estabelecida 0x04C14C (move).
+0x04C15E	0x04C160	trap_line_a	Continuidade após instrução estabelecida 0x04C15C (moveq).
+0x04C180	0x04C182	trap_line_a	Continuidade após instrução estabelecida 0x04C17E (moveq).
+0x04C192	0x04C194	trap_line_a	Continuidade após instrução estabelecida 0x04C190 (moveq).
+0x04C1AC	0x04C1AE	trap_line_a	Continuidade após instrução estabelecida 0x04C1AA (moveq).
+0x04C1C6	0x04C1C8	trap_line_a	Continuidade após instrução estabelecida 0x04C1C4 (moveq).
+0x04C206	0x04C20A	instrucao_remontada	Continuidade após instrução estabelecida 0x04C200 (move).
+0x04C214	0x04C216	trap_line_a	Continuidade após instrução estabelecida 0x04C20E (move).
+0x04C21E	0x04C220	trap_line_a	Continuidade após instrução estabelecida 0x04C21C (bne).
+0x04C22A	0x04C22C	trap_line_a	Continuidade após instrução estabelecida 0x04C228 (moveq).
+0x04C242	0x04C244	trap_line_a	Continuidade após instrução estabelecida 0x04C240 (moveq).
+0x04C2A6	0x04C2A8	trap_line_a	Continuidade após instrução estabelecida 0x04C2A4 (moveq).
+0x04C2D8	0x04C2DA	trap_line_a	Continuidade após instrução estabelecida 0x04C2D6 (moveq).
+0x04C2FC	0x04C300	instrucao_remontada	Continuidade após instrução estabelecida 0x04C2F8 (lea).
+0x04C30C	0x04C30E	trap_line_a	Continuidade após instrução estabelecida 0x04C30A (addq).
+0x04C316	0x04C31A	instrucao_remontada	Continuidade após instrução estabelecida 0x04C314 (move).
+0x04C39A	0x04C39C	trap_line_a	Continuidade após instrução estabelecida 0x04C396 (lea).
+0x04C3BC	0x04C3BE	trap_line_a	Continuidade após instrução estabelecida 0x04C3BA (move).
+0x04C3D4	0x04C3D6	trap_line_a	Continuidade após instrução estabelecida 0x04C3D2 (moveq).
+0x04C3F4	0x04C3F6	trap_line_a	Continuidade após instrução estabelecida 0x04C3F2 (moveq).
+0x04C40E	0x04C410	trap_line_a	Continuidade após instrução estabelecida 0x04C40C (moveq).
+0x04C418	0x04C41A	trap_line_a	Continuidade após instrução estabelecida 0x04C416 (moveq).
+0x04C430	0x04C432	trap_line_a	Continuidade após instrução estabelecida 0x04C42E (moveq).
+0x04C472	0x04C474	trap_line_a	Continuidade após instrução estabelecida 0x04C470 (moveq).
+0x04C4A2	0x04C4A4	trap_line_a	Continuidade após instrução estabelecida 0x04C4A0 (moveq).

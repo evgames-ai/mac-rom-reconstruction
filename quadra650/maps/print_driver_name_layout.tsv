@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x0261B6	0x0261BD	string_pascal	LEA em $02601E carrega o nome e $026022 o copia para ioNamePtr no bloco de parâmetros. O prefixo 6 delimita .Print e exclui os bytes seguintes.
+0x0261BD	0x0261BE	padding	O espaço após a string torna par seu comprimento de armazenamento. A mesma sequência de oito bytes é preservada no Mac SE em PrintDriverName_Str; G3 e NewWorldToolbox usam zero nesta posição.
+0x0261BE	0x0261C0	padding	Dois zeros após o espaço e antes da entrada INITPACK em $0261C0.

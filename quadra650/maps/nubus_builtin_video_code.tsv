@@ -1,0 +1,7 @@
+driver	decoded_instructions	remounted_mnemonics	reachable_ranges
+.Display_Video_Apple_RBV1	156	137	9
+.Display_Video_Apple_V8	164	149	8
+.Display_Video_Apple_DAFB	958	832	7
+.Display_Video_Apple_TIM	136	114	7
+.Display_Video_Apple_DBLite	130	112	5
+.Display_Video_Apple_Sonora	392	346	7

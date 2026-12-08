@@ -1,0 +1,85 @@
+dispatch	kind	bound_or_definition	selector	pc_base	entry	first_target	target_after_stub	symbol	evidence
+0x00B8DA	tabela relativa	0x00B8D0	0	0x00B8A8	0x00B8A8	0x00B8F8	0x00B8F8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	1	0x00B8A8	0x00B8AA	0x00B922	0x00B922		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	2	0x00B8A8	0x00B8AC	0x00B938	0x00B938		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	3	0x00B8A8	0x00B8AE	0x00B954	0x00B954		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	4	0x00B8A8	0x00B8B0	0x00B964	0x00B964		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	5	0x00B8A8	0x00B8B2	0x00B970	0x00B970		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	6	0x00B8A8	0x00B8B4	0x00B98A	0x00B98A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	7	0x00B8A8	0x00B8B6	0x00B9DA	0x00B9DA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	8	0x00B8A8	0x00B8B8	0x008C00	0x008C00		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	9	0x00B8A8	0x00B8BA	0x00B9F8	0x00B9F8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	10	0x00B8A8	0x00B8BC	0x00BA74	0x00BA74		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	11	0x00B8A8	0x00B8BE	0x00B8E0	0x00B8E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	12	0x00B8A8	0x00B8C0	0x00BA84	0x00BA84		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	13	0x00B8A8	0x00B8C2	0x00B8E0	0x00B8E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	14	0x00B8A8	0x00B8C4	0x00B8E0	0x00B8E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	15	0x00B8A8	0x00B8C6	0x00B8E0	0x00B8E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00B8DA	tabela relativa	0x00B8D0	16	0x00B8A8	0x00B8C8	0x00BAB8	0x00BAB8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	0	0x00BAD2	0x00BAD2	0x00BB00	0x00BB00		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	1	0x00BAD2	0x00BAD4	0x00BB10	0x00BB10		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	2	0x00BAD2	0x00BAD6	0x00BB20	0x00BB20		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	3	0x00BAD2	0x00BAD8	0x00BB50	0x00BB50		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	4	0x00BAD2	0x00BADA	0x00BBA0	0x00BBA0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	5	0x00BAD2	0x00BADC	0x00BC00	0x00BC00		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	6	0x00BAD2	0x00BADE	0x00BD90	0x00BD90		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	7	0x00BAD2	0x00BAE0	0x00BDD0	0x00BDD0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	8	0x00BAD2	0x00BAE2	0x00BAF6	0x00BAF6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	9	0x00BAD2	0x00BAE4	0x00BAF6	0x00BAF6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00BAF2	tabela relativa	0x00BAE8	10	0x00BAD2	0x00BAE6	0x00BB20	0x00BB20		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	0	0x034E86	0x034E86	0x034E20	0x034E20		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	1	0x034E86	0x034E88	0x034F96	0x034F96		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	2	0x034E86	0x034E8A	0x034EE6	0x034EE6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	3	0x034E86	0x034E8C	0x034E94	0x034E94		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	4	0x034E86	0x034E8E	0x034EB0	0x034EB0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x034E82	tabela relativa	0x034E78	5	0x034E86	0x034E90	0x034FEA	0x034FEA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	0	0x048380	0x048380	0x04B97A	0x04B97A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	1	0x048380	0x048384	0x046688	0x046688		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	2	0x048380	0x048388	0x045178	0x045178		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	3	0x048380	0x04838C	0x045340	0x045340		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	4	0x048380	0x048390	0x048380	0x048380		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	5	0x048380	0x048394	0x046646	0x046646		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	6	0x048380	0x048398	0x0466D0	0x0466D0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	7	0x048380	0x04839C	0x046838	0x046838		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	8	0x048380	0x0483A0	0x0451B6	0x0451B6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	9	0x048380	0x0483A4	0x0452C2	0x0452C2		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	10	0x048380	0x0483A8	0x04BD94	0x04BD94		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	11	0x048380	0x0483AC	0x04C08A	0x04C08A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	12	0x048380	0x0483B0	0x046B0E	0x046B0E		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	13	0x048380	0x0483B4	0x046B7E	0x046B7E		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	14	0x048380	0x0483B8	0x04B9F6	0x04B9F6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	15	0x048380	0x0483BC	0x046944	0x046944		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	16	0x048380	0x0483C0	0x047BEE	0x047BEE		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	17	0x048380	0x0483C4	0x047CFC	0x047CFC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	18	0x048380	0x0483C8	0x047D68	0x047D68		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	19	0x048380	0x0483CC	0x047DCC	0x047DCC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	20	0x048380	0x0483D0	0x047EB2	0x047EB2		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	21	0x048380	0x0483D4	0x048500	0x048500		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	22	0x048380	0x0483D8	0x0485C8	0x0485C8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	23	0x048380	0x0483DC	0x04862A	0x04862A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	24	0x048380	0x0483E0	0x048666	0x048666		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	25	0x048380	0x0483E4	0x0486E4	0x0486E4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	26	0x048380	0x0483E8	0x0487A2	0x0487A2		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	27	0x048380	0x0483EC	0x0487E6	0x0487E6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	28	0x048380	0x0483F0	0x0486AA	0x0486AA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x04836C	tabela relativa	0x048360	29	0x048380	0x0483F4	0x0450DA	0x0450DA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x08E59A	constante no caminho local	0x08E594		0x08E594		0x096776	0x096776		LEA/MOVEA absoluto imediatamente anterior
+0x093628	entrada de código indexada	0x093620	0	0x09362C	0x09362C	0x09362C	0x093670		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	1	0x09362C	0x093630	0x093630	0x093680		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	2	0x09362C	0x093634	0x093634	0x093690		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	3	0x09362C	0x093638	0x093638	0x0936A0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	4	0x09362C	0x09363C	0x09363C	0x0936B0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	5	0x09362C	0x093640	0x093640	0x0936C0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	6	0x09362C	0x093644	0x093644	0x0936D0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	7	0x09362C	0x093648	0x093648	0x0936E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	8	0x09362C	0x09364C	0x09364C	0x0936F0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	9	0x09362C	0x093650	0x093650	0x093700		comparação sem sinal e desvio de rejeição pulam o despacho
+0x093628	entrada de código indexada	0x093620	10	0x09362C	0x093654	0x093654	0x093710		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0942A8	entrada de código indexada	0x0942A0	0	0x0942AC	0x0942AC	0x0942AC	0x0942AC		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	1	0x0942AC	0x0942AE	0x0942AE	0x0942AE		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	2	0x0942AC	0x0942B0	0x0942B0	0x0942B0		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	3	0x0942AC	0x0942B2	0x0942B2	0x0942B2		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	4	0x0942AC	0x0942B4	0x0942B4	0x0942B4		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	5	0x0942AC	0x0942B6	0x0942B6	0x0942B6		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	6	0x0942AC	0x0942B8	0x0942B8	0x0942B8		ANDI.W limita o índice a uma máscara contígua
+0x0942A8	entrada de código indexada	0x0942A0	7	0x0942AC	0x0942BA	0x0942BA	0x0942BA		ANDI.W limita o índice a uma máscara contígua

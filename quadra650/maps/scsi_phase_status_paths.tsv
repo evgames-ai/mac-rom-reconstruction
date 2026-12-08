@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x0D2128	0x0D213E	instrucao_remontada	Destinos dos BNE em $0D20DA e $0D20E2. Espera interrupção, testa bit 4 de D5 e os três bits de fase.
+0x0D2148	0x0D214A	instrucao_remontada	Destinos do BNE em $0D210A e do BEQ em $0D213C. Define status 2 em D0.
+0x0D2264	0x0D2266	instrucao_remontada	Destino do BNE em $0D2236. Define status 2 em D0.
+0x0D23A4	0x0D23A8	instrucao_remontada	Destino dos BEQ em $0D234E e $0D2366. Define status 9 em D0 e salta ao epílogo $0D23AE.

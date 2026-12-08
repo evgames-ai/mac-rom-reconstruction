@@ -1,0 +1,9 @@
+instruction	destination	decoded_operand	status
+0x00981E	0x009820	selector fallthrough via Continuation restores A0, transfer through A1	novo destino
+0x009820	0x009822	selector via-a via Same register capture routine in G3 at 0x006F2E; caller unproved	novo destino
+0x009848	0x00984A	selector via-b via Same register capture routine in G3 at 0x006F56; caller unproved	novo destino
+0x009874	0x009876	selector state via Same routine in G3 at 0x006F82; caller unproved	novo destino
+0x00988C	0x0098BC	bne.b $98bc	novo destino
+0x0098EA	0x0098EC	selector fpu via Fallthrough of BEQ after test of bit 12 at 0x0098E4	novo destino
+0x0098F4	0x0098F6	selector mmu040 via Exact G3 state-capture sequence; caller unproved	novo destino
+0x009938	0x00993A	selector mmu030 via Exact G3 state-capture sequence; caller unproved	novo destino

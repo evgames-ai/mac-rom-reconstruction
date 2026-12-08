@@ -1,0 +1,44 @@
+start	end_exclusive	classification	evidence
+0x00010E	0x000114	instrucao_remontada	LEA $000104 configura retorno em A6 para o caminho de boot que inicia em $00EA48 e termina em JMP (A6) $00EABC.
+0x000114	0x000116	instrucao_remontada	Queda do fluxo de 0x00010E (bsr).
+0x000116	0x00011A	instrucao_remontada	Queda do fluxo de 0x000114 (movea).
+0x00011A	0x00011E	instrucao_remontada	Queda do fluxo de 0x000116 (bsr).
+0x00011E	0x000122	instrucao_remontada	Queda do fluxo de 0x00011A (bsr).
+0x000122	0x000128	instrucao_remontada	Queda do fluxo de 0x00011E (bsr).
+0x006554	0x006556	instrucao_remontada	Registro Hnfo tipo 1 no relocador em $0063F8, payload $006400. O primeiro longword desloca +$154 até esta rotina, cujo prólogo empilha A0.
+0x006556	0x00655C	instrucao_remontada	Queda do fluxo de 0x006554 (move).
+0x00655C	0x006562	instrucao_remontada	Queda do fluxo de 0x006556 (movea).
+0x006562	0x006564	instrucao_remontada	Queda do fluxo de 0x00655C (move).
+0x006564	0x00656A	instrucao_remontada	Queda do fluxo de 0x006562 (nop).
+0x00656A	0x00656C	instrucao_remontada	Queda do fluxo de 0x006564 (movea).
+0x00656C	0x00656E	instrucao_remontada	Queda do fluxo de 0x00656A (move).
+0x00656E	0x006574	instrucao_remontada	Queda do fluxo de 0x00656C (nop).
+0x006574	0x00657A	instrucao_remontada	Queda do fluxo de 0x00656E (movea).
+0x00657A	0x00657C	instrucao_remontada	Queda do fluxo de 0x006574 (move).
+0x00657C	0x006582	instrucao_remontada	Queda do fluxo de 0x00657A (nop).
+0x006582	0x006588	instrucao_remontada	Queda do fluxo de 0x00657C (movea).
+0x006588	0x00658A	instrucao_remontada	Queda do fluxo de 0x006582 (ori).
+0x00658A	0x00658C	instrucao_remontada	Queda do fluxo de 0x006588 (move).
+0x00658C	0x00658E	instrucao_remontada	Queda do fluxo de 0x00658A (nop).
+0x00658E	0x006590	trap_line_f	Queda do fluxo de 0x00658C (moveq).
+0x006590	0x006596	instrucao_remontada	Queda do fluxo de 0x00658E (emulator).
+0x006596	0x00659C	instrucao_remontada	Queda do fluxo de 0x006590 (movea).
+0x00659C	0x00659E	instrucao_remontada	Queda do fluxo de 0x006596 (move).
+0x00659E	0x0065A4	instrucao_remontada	Queda do fluxo de 0x00659C (nop).
+0x0065A4	0x0065A6	instrucao_remontada	Queda do fluxo de 0x00659E (movea).
+0x0065A6	0x0065A8	instrucao_remontada	Queda do fluxo de 0x0065A4 (move).
+0x0065A8	0x0065AE	instrucao_remontada	Queda do fluxo de 0x0065A6 (nop).
+0x0065AE	0x0065B4	instrucao_remontada	Queda do fluxo de 0x0065A8 (movea).
+0x0065B4	0x0065B6	instrucao_remontada	Queda do fluxo de 0x0065AE (move).
+0x0065B6	0x0065BC	instrucao_remontada	Queda do fluxo de 0x0065B4 (nop).
+0x0065BC	0x0065C2	instrucao_remontada	Queda do fluxo de 0x0065B6 (movea).
+0x0065C2	0x0065C4	instrucao_remontada	Queda do fluxo de 0x0065BC (andi).
+0x0065C4	0x0065C6	instrucao_remontada	Queda do fluxo de 0x0065C2 (move).
+0x0065C6	0x0065C8	instrucao_remontada	Queda do fluxo de 0x0065C4 (nop).
+0x0065C8	0x0065CA	instrucao_remontada	Queda do fluxo de 0x0065C6 (movea).
+0x008742	0x008746	instrucao_remontada	Destino direto de 0x000122 (bsr).
+0x008746	0x00874A	instrucao_remontada	Queda do fluxo de 0x008742 (link).
+0x00874A	0x00874E	instrucao_remontada	Queda do fluxo de 0x008746 (bsr).
+0x008A00	0x008A04	instrucao_remontada	Destino padrão de 0x003A na tabela $0089C6 usada pelo JMP indexado em $0089C2.
+0x008A04	0x008A08	instrucao_remontada	Destino alternativo de 0x003E na tabela $0089C6 usada pelo JMP indexado em $0089C2.
+0x008A08	0x008A0A	instrucao_remontada	Queda do fluxo de 0x008A04 (movem).

@@ -1,0 +1,5 @@
+start	end_exclusive	bytes	evidence
+0x000012	0x00001A	8	bytes de cabeçalho entre vetor de boot e ponteiro do diretório de recursos; sem consumidor demonstrado para os campos
+0x00161C	0x00161E	2	word $0200 depois de BRA.L BOOTBLOCKFLUSHPATCH. O patch salta a $00161E; sem referência ao word
+0x009826	0x009830	10	primeira palavra $6040 decodifica como BRA.B para $009868, sem entrada comprovada após RTS $009824; os oito bytes seguintes precedem CACHEPROC e nenhum consumidor foi identificado
+0x01688E	0x016892	4	longword $0000000A após BRA.W para GestaltSaveResponse, antes de GestaltQuery_hdwr; sem referência comprovada

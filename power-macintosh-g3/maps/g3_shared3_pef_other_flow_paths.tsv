@@ -1,0 +1,6 @@
+section	start	end_exclusive	evidence
+136bb0-0	0x13B2A4	0x13B2A8	Relocação PEF em 0x136D64 aplica base da seção de código à posição 0x0DE4 da seção de dados.
+136bb0-0	0x13B2A8	0x13B2AC	Continuação de 0x13B2A4
+136bb0-0	0x13B2AC	0x13B2B0	Continuação de 0x13B2A8
+136bb0-0	0x13B2B0	0x13B2B4	Continuação de 0x13B2AC
+136bb0-0	0x13B2B4	0x13B2B8	Continuação de 0x13B2B0

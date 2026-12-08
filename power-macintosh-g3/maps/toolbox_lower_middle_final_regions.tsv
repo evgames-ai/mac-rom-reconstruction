@@ -1,0 +1,59 @@
+start	end_exclusive	classification	evidence
+0x024AA4	0x024AA8	instrucao_remontada	Invólucro empilha o vetor low memory $0784 e faz RTS, transferindo controle pelo endereço na pilha.
+0x024AA8	0x024AAA	instrucao_remontada	Queda do fluxo de 0x024AA4 (move).
+0x024D9A	0x024D9E	instrucao_remontada	CLR.W no campo 24(A0) antes de continuar para instrução já delimitada.
+0x025B6A	0x025B6E	instrucao_remontada	Invólucro empilha o vetor low memory $07AC e faz RTS, transferindo controle pelo endereço na pilha.
+0x025B6E	0x025B70	instrucao_remontada	Queda do fluxo de 0x025B6A (move).
+0x02822A	0x02822E	instrucao_remontada	Seletor 0 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x02823E	0x028242	instrucao_remontada	Seletor 1 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x028252	0x028256	instrucao_remontada	Seletor 2 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x028264	0x028268	instrucao_remontada	Seletor 3 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x028276	0x02827A	instrucao_remontada	Seletor 4 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x028288	0x02828C	instrucao_remontada	Seletor 5 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x0282AA	0x0282AE	instrucao_remontada	Seletor 6 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x0282CE	0x0282D2	instrucao_remontada	Seletor 7 no CacheTrap $A074 usa tabela em $028200 e JMP $028224.
+0x028320	0x028326	instrucao_remontada	Invólucro usa BSET em 0x5F(A1) e retorna por RTS, junto dos auxiliares do CacheTrap.
+0x028326	0x028328	instrucao_remontada	Queda do fluxo de 0x028320 (bset).
+0x02889A	0x02889E	instrucao_remontada	MOVE.W de código de erro em D0 e desvio para bloco com destino delimitado.
+0x02889E	0x0288A0	instrucao_remontada	Queda do fluxo de 0x02889A (move).
+0x028CDA	0x028CDE	instrucao_remontada	LEA do campo 14(A1) seguida por chamada PC-relativa, na rotina vizinha de acesso ao bloco de dispositivo.
+0x028CDE	0x028CE2	instrucao_remontada	Queda do fluxo de 0x028CDA (lea).
+0x02AF80	0x02AF86	instrucao_remontada	Operação de bit de tamanho verificado seguida por instrução já delimitada.
+0x02C764	0x02C766	tabela	Word assinada 0 aponta à fronteira de instrução 0x02B736 quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C766	0x02C768	tabela	Word assinada 1 aponta à fronteira de instrução 0x02B7DC quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C768	0x02C76A	tabela	Word assinada 2 aponta à fronteira de instrução 0x02BA2C quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C76A	0x02C76C	tabela	Word assinada 3 aponta à fronteira de instrução 0x02BA54 quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C76C	0x02C76E	tabela	Word assinada 4 aponta à fronteira de instrução 0x02BB3E quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C76E	0x02C770	tabela	Word assinada 5 aponta à fronteira de instrução 0x02BACE quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C770	0x02C772	tabela	Word assinada 6 aponta à fronteira de instrução 0x02BD44 quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02C772	0x02C774	tabela	Word assinada 7 aponta à fronteira de instrução 0x02BBDC quando somada à base $02C764. O consumidor da tabela segue em aberto.
+0x02D18C	0x02D190	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x02D430	0x02D434	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x02D586	0x02D58A	instrucao_remontada	Entrada carrega ponteiro global de $2050 antes da leitura de slot e salto indireto.
+0x02D720	0x02D724	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02D724	0x02D726	instrucao_remontada	Queda do fluxo de 0x02D720 (link).
+0x02D726	0x02D728	instrucao_remontada	Queda do fluxo de 0x02D724 (moveq).
+0x02D728	0x02D72A	instrucao_remontada	Queda do fluxo de 0x02D726 (unlk).
+0x02D96E	0x02D972	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x02DD9C	0x02DDA0	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x02EA46	0x02EA4A	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x02EAF8	0x02EAFC	metadados	Par de words 0x012A e 0x0000 entre fim de rotina e invólucro de despacho de vetor. Significado dos campos em aberto.
+0x0307A0	0x0307A4	instrucao_remontada	Continuidade após instrução estabelecida 0x03079C (move).
+0x031234	0x03123C	string_pascal	Rótulo Pascal de visitante armazenado em bloco constante.
+0x03123C	0x03123E	zeros	Zeros imediatamente depois da cadeia Pascal.
+0x031C9E	0x031CA6	dados_textuais	Oito bytes ASCII junto a dois bytes nulos. Leitor e divisão interna em campos em aberto.
+0x031CA6	0x031CA8	zeros	Dois bytes nulos depois do texto ASCII.
+0x032518	0x03251D	string_pascal	Nome Pascal do driver .DSP, seguido de byte nulo.
+0x03251D	0x03251E	zeros	Zeros imediatamente depois da cadeia Pascal.
+0x032C32	0x032C3A	metadados	Identificador de rotina OPENUGBT com bit alto no primeiro caractere, no padrão de nomes curtos MacsBug após função.
+0x032C3A	0x032C3C	zeros	Sequência nula fora das instruções e dos dados com limites estabelecidos. Finalidade específica em aberto.
+0x032C78	0x032C80	metadados	Identificador de rotina BLDFSKEY com bit alto no primeiro caractere, no padrão de nomes curtos MacsBug após função.
+0x032C80	0x032C82	zeros	Word nula depois do identificador BLDFSKEY.
+0x034500	0x034502	instrucao_remontada	BRA de dois bytes com alvo delimitado no bloco imediatamente seguinte.
+0x03520C	0x035210	instrucao_remontada	LEA absoluta curta consome a word 0x1000, que antes aparecia isoladamente como MOVE.B. A instrução seguinte usa A0.
+0x036526	0x036528	trap_line_a	Chamada Line-A $A9C9, adjacente a código já delimitado.
+0x03C8A8	0x03C8B0	zeros	Sequência nula fora das instruções e dos dados com limites estabelecidos. Finalidade específica em aberto.
+0x03C8B0	0x03C8B6	instrucao_remontada	BRA longo com destino no módulo 68k da mesma ROM; entrada não publicada no mapa estático.
+0x03FA76	0x03FA7A	instrucao_remontada	Continuidade após instrução estabelecida 0x03FA72 (move).
+0x034684	0x034688	constante	Multiplicador inline lido por MOVE.L (A2)+ em $034634. Mesma palavra em New World $032364.
+0x034688	0x03468C	constante	Máscara inline lida por MOVE.L (A2)+ em $03463A. O leitor retoma o fluxo após os dois argumentos.

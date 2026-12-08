@@ -1,0 +1,5 @@
+new_world_entry	table_entry	evidence
+0x0099E6	0x0099E2	selector tail via fallthrough do MOVEM seguido de JMP por A1
+0x0099F0	0x0099F0	selector board-a via sequência compartilhada com a G3 $0070F4; chamador em aberto
+0x009A20	0x009A20	selector board-b via sequência compartilhada com a G3 $007124; chamador em aberto
+0x009A78	0x009A78	selector board-c via sequência compartilhada com a G3 $00717C; chamador em aberto

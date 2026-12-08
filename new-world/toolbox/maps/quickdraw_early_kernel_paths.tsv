@@ -1,0 +1,396 @@
+start	end_exclusive	classification	evidence
+0x08B69A	0x08B69C	instrucao_remontada	tabela em $08B694 fornece o seletor 0, chamada indireta em $08B48A e caminhos associados
+0x08B69C	0x08B69E	instrucao_remontada	continuação de 0x08B69A
+0x08B69E	0x08B6A0	instrucao_remontada	continuação de 0x08B69C
+0x08B6A0	0x08B6A2	instrucao_remontada	continuação de 0x08B69E
+0x08B6A2	0x08B6A4	instrucao_remontada	continuação de 0x08B6A0
+0x08B6A4	0x08B6A6	instrucao_remontada	continuação de 0x08B6A2
+0x08B6A6	0x08B6A8	instrucao_remontada	continuação de 0x08B6A4
+0x08B6A8	0x08B6AA	instrucao_remontada	continuação de 0x08B6A6
+0x08B6AA	0x08B6AC	instrucao_remontada	continuação de 0x08B6A8
+0x08B6AC	0x08B6AE	instrucao_remontada	continuação de 0x08B6AA
+0x08B6AE	0x08B6B0	instrucao_remontada	continuação de 0x08B6AC
+0x08B6B0	0x08B6B2	instrucao_remontada	continuação de 0x08B6AE
+0x08B6B2	0x08B6B4	instrucao_remontada	tabela em $08B694 fornece o seletor 1, chamada indireta em $08B48A e caminhos associados
+0x08B6B4	0x08B6B6	instrucao_remontada	continuação de 0x08B6B2
+0x08B6B6	0x08B6B8	instrucao_remontada	continuação de 0x08B6B4
+0x08B6B8	0x08B6BA	instrucao_remontada	continuação de 0x08B6B6
+0x08B6BA	0x08B6BC	instrucao_remontada	continuação de 0x08B6B8
+0x08B6BC	0x08B6BE	instrucao_remontada	continuação de 0x08B6BA
+0x08B6BE	0x08B6C0	instrucao_remontada	continuação de 0x08B6BC
+0x08B6C0	0x08B6C2	instrucao_remontada	continuação de 0x08B6BE
+0x08B6C2	0x08B6C4	instrucao_remontada	continuação de 0x08B6C0
+0x08B6C4	0x08B6C6	instrucao_remontada	continuação de 0x08B6C2
+0x08B6C6	0x08B6C8	instrucao_remontada	continuação de 0x08B6C4
+0x08B6C8	0x08B6CA	instrucao_remontada	continuação de 0x08B6C6
+0x08B6CA	0x08B6CC	instrucao_remontada	tabela em $08B694 fornece o seletor 2, chamada indireta em $08B48A e caminhos associados
+0x08B6CC	0x08B6CE	instrucao_remontada	continuação de 0x08B6CA
+0x08B6CE	0x08B6D0	instrucao_remontada	continuação de 0x08B6CC
+0x08B6D0	0x08B6D2	instrucao_remontada	continuação de 0x08B6CE
+0x08B6D2	0x08B6D4	instrucao_remontada	continuação de 0x08B6D0
+0x08B6D4	0x08B6D6	instrucao_remontada	continuação de 0x08B6D2
+0x08B6D6	0x08B6D8	instrucao_remontada	continuação de 0x08B6D4
+0x08B6D8	0x08B6DA	instrucao_remontada	continuação de 0x08B6D6
+0x08B6DA	0x08B6DC	instrucao_remontada	continuação de 0x08B6D8
+0x08B6DC	0x08B6DE	instrucao_remontada	continuação de 0x08B6DA
+0x08B6DE	0x08B6E0	instrucao_remontada	continuação de 0x08B6DC
+0x08B6E0	0x08B6E2	instrucao_remontada	continuação de 0x08B6DE
+0x08B694	0x08B69A	tabela	Três offsets assinados indexados pelo campo −$10E(A6) menos 3 em $08B46E–$08B474 e $08B59A–$08B5A0. A0 aponta à tabela selecionada por LEA; $08B48A chama o resultado.
+0x08B6F2	0x08B6F4	instrucao_remontada	tabela em $08B6EC fornece o seletor 0, chamada indireta em $08B48A e caminhos associados
+0x08B6F4	0x08B6F6	instrucao_remontada	continuação de 0x08B6F2
+0x08B6F6	0x08B6F8	instrucao_remontada	continuação de 0x08B6F4
+0x08B6F8	0x08B6FA	instrucao_remontada	continuação de 0x08B6F6
+0x08B6FA	0x08B6FC	instrucao_remontada	continuação de 0x08B6F8
+0x08B6FC	0x08B6FE	instrucao_remontada	continuação de 0x08B6FA
+0x08B6FE	0x08B700	instrucao_remontada	continuação de 0x08B6FC
+0x08B700	0x08B702	instrucao_remontada	continuação de 0x08B6FE
+0x08B702	0x08B704	instrucao_remontada	continuação de 0x08B700
+0x08B704	0x08B706	instrucao_remontada	continuação de 0x08B702
+0x08B706	0x08B708	instrucao_remontada	continuação de 0x08B704
+0x08B708	0x08B70A	instrucao_remontada	continuação de 0x08B706
+0x08B70A	0x08B70C	instrucao_remontada	tabela em $08B6EC fornece o seletor 1, chamada indireta em $08B48A e caminhos associados
+0x08B70C	0x08B70E	instrucao_remontada	continuação de 0x08B70A
+0x08B70E	0x08B710	instrucao_remontada	continuação de 0x08B70C
+0x08B710	0x08B712	instrucao_remontada	continuação de 0x08B70E
+0x08B712	0x08B714	instrucao_remontada	continuação de 0x08B710
+0x08B714	0x08B716	instrucao_remontada	continuação de 0x08B712
+0x08B716	0x08B718	instrucao_remontada	continuação de 0x08B714
+0x08B718	0x08B71A	instrucao_remontada	continuação de 0x08B716
+0x08B71A	0x08B71C	instrucao_remontada	continuação de 0x08B718
+0x08B71C	0x08B71E	instrucao_remontada	continuação de 0x08B71A
+0x08B71E	0x08B720	instrucao_remontada	continuação de 0x08B71C
+0x08B720	0x08B722	instrucao_remontada	continuação de 0x08B71E
+0x08B722	0x08B724	instrucao_remontada	tabela em $08B6EC fornece o seletor 2, chamada indireta em $08B48A e caminhos associados
+0x08B724	0x08B726	instrucao_remontada	continuação de 0x08B722
+0x08B726	0x08B728	instrucao_remontada	continuação de 0x08B724
+0x08B728	0x08B72A	instrucao_remontada	continuação de 0x08B726
+0x08B72A	0x08B72C	instrucao_remontada	continuação de 0x08B728
+0x08B72C	0x08B72E	instrucao_remontada	continuação de 0x08B72A
+0x08B72E	0x08B730	instrucao_remontada	continuação de 0x08B72C
+0x08B730	0x08B732	instrucao_remontada	continuação de 0x08B72E
+0x08B732	0x08B734	instrucao_remontada	continuação de 0x08B730
+0x08B734	0x08B736	instrucao_remontada	continuação de 0x08B732
+0x08B736	0x08B738	instrucao_remontada	continuação de 0x08B734
+0x08B738	0x08B73A	instrucao_remontada	continuação de 0x08B736
+0x08B6EC	0x08B6F2	tabela	Três offsets assinados indexados pelo campo −$10E(A6) menos 3 em $08B46E–$08B474 e $08B59A–$08B5A0. A0 aponta à tabela selecionada por LEA; $08B48A chama o resultado.
+0x08B8D2	0x08B8D4	instrucao_remontada	tabela em $08B8CC fornece o seletor 0, chamada indireta em $08B48A e caminhos associados
+0x08B8D4	0x08B8D6	instrucao_remontada	continuação de 0x08B8D2
+0x08B8D6	0x08B8D8	instrucao_remontada	continuação de 0x08B8D4
+0x08B8D8	0x08B8DA	instrucao_remontada	continuação de 0x08B8D6
+0x08B8DA	0x08B8DC	instrucao_remontada	continuação de 0x08B8D8
+0x08B8DC	0x08B8DE	instrucao_remontada	continuação de 0x08B8DA
+0x08B8DE	0x08B8E0	instrucao_remontada	continuação de 0x08B8DC
+0x08B8E0	0x08B8E2	instrucao_remontada	continuação de 0x08B8DE
+0x08B8E2	0x08B8E4	instrucao_remontada	continuação de 0x08B8E0
+0x08B8E4	0x08B8E6	instrucao_remontada	continuação de 0x08B8E2
+0x08B8E6	0x08B8E8	instrucao_remontada	continuação de 0x08B8E4
+0x08B8E8	0x08B8EA	instrucao_remontada	continuação de 0x08B8E6
+0x08B8EA	0x08B8EC	instrucao_remontada	continuação de 0x08B8E8
+0x08B8EC	0x08B8EE	instrucao_remontada	continuação de 0x08B8EA
+0x08B8EE	0x08B8F0	instrucao_remontada	continuação de 0x08B8EC
+0x08B8F0	0x08B8F2	instrucao_remontada	continuação de 0x08B8EE
+0x08B8F2	0x08B8F4	instrucao_remontada	continuação de 0x08B8F0
+0x08B8F4	0x08B8F6	instrucao_remontada	continuação de 0x08B8F2
+0x08B8F6	0x08B8F8	instrucao_remontada	continuação de 0x08B8F4
+0x08B8F8	0x08B8FA	instrucao_remontada	continuação de 0x08B8F6
+0x08B8FA	0x08B8FC	instrucao_remontada	continuação de 0x08B8F8
+0x08B8FC	0x08B8FE	instrucao_remontada	tabela em $08B8CC fornece o seletor 1, chamada indireta em $08B48A e caminhos associados
+0x08B8FE	0x08B900	instrucao_remontada	continuação de 0x08B8FC
+0x08B900	0x08B902	instrucao_remontada	continuação de 0x08B8FE
+0x08B902	0x08B904	instrucao_remontada	continuação de 0x08B900
+0x08B904	0x08B906	instrucao_remontada	continuação de 0x08B902
+0x08B906	0x08B908	instrucao_remontada	continuação de 0x08B904
+0x08B908	0x08B90A	instrucao_remontada	continuação de 0x08B906
+0x08B90A	0x08B90C	instrucao_remontada	continuação de 0x08B908
+0x08B90C	0x08B90E	instrucao_remontada	continuação de 0x08B90A
+0x08B90E	0x08B910	instrucao_remontada	continuação de 0x08B90C
+0x08B910	0x08B912	instrucao_remontada	continuação de 0x08B90E
+0x08B912	0x08B914	instrucao_remontada	continuação de 0x08B910
+0x08B914	0x08B916	instrucao_remontada	continuação de 0x08B912
+0x08B916	0x08B918	instrucao_remontada	continuação de 0x08B914
+0x08B918	0x08B91A	instrucao_remontada	continuação de 0x08B916
+0x08B91A	0x08B91C	instrucao_remontada	continuação de 0x08B918
+0x08B91C	0x08B91E	instrucao_remontada	continuação de 0x08B91A
+0x08B91E	0x08B920	instrucao_remontada	continuação de 0x08B91C
+0x08B920	0x08B922	instrucao_remontada	continuação de 0x08B91E
+0x08B922	0x08B924	instrucao_remontada	continuação de 0x08B920
+0x08B924	0x08B926	instrucao_remontada	continuação de 0x08B922
+0x08B926	0x08B928	instrucao_remontada	tabela em $08B8CC fornece o seletor 2, chamada indireta em $08B48A e caminhos associados
+0x08B928	0x08B92A	instrucao_remontada	continuação de 0x08B926
+0x08B92A	0x08B92C	instrucao_remontada	continuação de 0x08B928
+0x08B92C	0x08B92E	instrucao_remontada	continuação de 0x08B92A
+0x08B92E	0x08B930	instrucao_remontada	continuação de 0x08B92C
+0x08B930	0x08B932	instrucao_remontada	continuação de 0x08B92E
+0x08B932	0x08B934	instrucao_remontada	continuação de 0x08B930
+0x08B934	0x08B936	instrucao_remontada	continuação de 0x08B932
+0x08B936	0x08B938	instrucao_remontada	continuação de 0x08B934
+0x08B938	0x08B93A	instrucao_remontada	continuação de 0x08B936
+0x08B93A	0x08B93C	instrucao_remontada	continuação de 0x08B938
+0x08B93C	0x08B93E	instrucao_remontada	continuação de 0x08B93A
+0x08B93E	0x08B940	instrucao_remontada	continuação de 0x08B93C
+0x08B940	0x08B942	instrucao_remontada	continuação de 0x08B93E
+0x08B942	0x08B944	instrucao_remontada	continuação de 0x08B940
+0x08B944	0x08B946	instrucao_remontada	continuação de 0x08B942
+0x08B946	0x08B948	instrucao_remontada	continuação de 0x08B944
+0x08B948	0x08B94A	instrucao_remontada	continuação de 0x08B946
+0x08B94A	0x08B94C	instrucao_remontada	continuação de 0x08B948
+0x08B94C	0x08B94E	instrucao_remontada	continuação de 0x08B94A
+0x08B94E	0x08B950	instrucao_remontada	continuação de 0x08B94C
+0x08B8CC	0x08B8D2	tabela	Três offsets assinados indexados pelo campo −$10E(A6) menos 3 em $08B46E–$08B474 e $08B59A–$08B5A0. A0 aponta à tabela selecionada por LEA; $08B48A chama o resultado.
+0x08B960	0x08B962	instrucao_remontada	tabela em $08B95A fornece o seletor 0, chamada indireta em $08B48A e caminhos associados
+0x08B962	0x08B964	instrucao_remontada	continuação de 0x08B960
+0x08B964	0x08B966	instrucao_remontada	continuação de 0x08B962
+0x08B966	0x08B968	instrucao_remontada	continuação de 0x08B964
+0x08B968	0x08B96A	instrucao_remontada	continuação de 0x08B966
+0x08B96A	0x08B96C	instrucao_remontada	continuação de 0x08B968
+0x08B96C	0x08B96E	instrucao_remontada	continuação de 0x08B96A
+0x08B96E	0x08B970	instrucao_remontada	continuação de 0x08B96C
+0x08B970	0x08B972	instrucao_remontada	continuação de 0x08B96E
+0x08B972	0x08B974	instrucao_remontada	continuação de 0x08B970
+0x08B974	0x08B976	instrucao_remontada	continuação de 0x08B972
+0x08B976	0x08B978	instrucao_remontada	continuação de 0x08B974
+0x08B978	0x08B97A	instrucao_remontada	continuação de 0x08B976
+0x08B97A	0x08B97C	instrucao_remontada	continuação de 0x08B978
+0x08B97C	0x08B97E	instrucao_remontada	continuação de 0x08B97A
+0x08B97E	0x08B980	instrucao_remontada	continuação de 0x08B97C
+0x08B980	0x08B982	instrucao_remontada	continuação de 0x08B97E
+0x08B982	0x08B984	instrucao_remontada	continuação de 0x08B980
+0x08B984	0x08B986	instrucao_remontada	continuação de 0x08B982
+0x08B986	0x08B988	instrucao_remontada	continuação de 0x08B984
+0x08B988	0x08B98A	instrucao_remontada	continuação de 0x08B986
+0x08B98A	0x08B98C	instrucao_remontada	tabela em $08B95A fornece o seletor 1, chamada indireta em $08B48A e caminhos associados
+0x08B98C	0x08B98E	instrucao_remontada	continuação de 0x08B98A
+0x08B98E	0x08B990	instrucao_remontada	continuação de 0x08B98C
+0x08B990	0x08B992	instrucao_remontada	continuação de 0x08B98E
+0x08B992	0x08B994	instrucao_remontada	continuação de 0x08B990
+0x08B994	0x08B996	instrucao_remontada	continuação de 0x08B992
+0x08B996	0x08B998	instrucao_remontada	continuação de 0x08B994
+0x08B998	0x08B99A	instrucao_remontada	continuação de 0x08B996
+0x08B99A	0x08B99C	instrucao_remontada	continuação de 0x08B998
+0x08B99C	0x08B99E	instrucao_remontada	continuação de 0x08B99A
+0x08B99E	0x08B9A0	instrucao_remontada	continuação de 0x08B99C
+0x08B9A0	0x08B9A2	instrucao_remontada	continuação de 0x08B99E
+0x08B9A2	0x08B9A4	instrucao_remontada	continuação de 0x08B9A0
+0x08B9A4	0x08B9A6	instrucao_remontada	continuação de 0x08B9A2
+0x08B9A6	0x08B9A8	instrucao_remontada	continuação de 0x08B9A4
+0x08B9A8	0x08B9AA	instrucao_remontada	continuação de 0x08B9A6
+0x08B9AA	0x08B9AC	instrucao_remontada	continuação de 0x08B9A8
+0x08B9AC	0x08B9AE	instrucao_remontada	continuação de 0x08B9AA
+0x08B9AE	0x08B9B0	instrucao_remontada	continuação de 0x08B9AC
+0x08B9B0	0x08B9B2	instrucao_remontada	continuação de 0x08B9AE
+0x08B9B2	0x08B9B4	instrucao_remontada	continuação de 0x08B9B0
+0x08B9B4	0x08B9B6	instrucao_remontada	tabela em $08B95A fornece o seletor 2, chamada indireta em $08B48A e caminhos associados
+0x08B9B6	0x08B9B8	instrucao_remontada	continuação de 0x08B9B4
+0x08B9B8	0x08B9BA	instrucao_remontada	continuação de 0x08B9B6
+0x08B9BA	0x08B9BC	instrucao_remontada	continuação de 0x08B9B8
+0x08B9BC	0x08B9BE	instrucao_remontada	continuação de 0x08B9BA
+0x08B9BE	0x08B9C0	instrucao_remontada	continuação de 0x08B9BC
+0x08B9C0	0x08B9C2	instrucao_remontada	continuação de 0x08B9BE
+0x08B9C2	0x08B9C4	instrucao_remontada	continuação de 0x08B9C0
+0x08B9C4	0x08B9C6	instrucao_remontada	continuação de 0x08B9C2
+0x08B9C6	0x08B9C8	instrucao_remontada	continuação de 0x08B9C4
+0x08B9C8	0x08B9CA	instrucao_remontada	continuação de 0x08B9C6
+0x08B9CA	0x08B9CC	instrucao_remontada	continuação de 0x08B9C8
+0x08B9CC	0x08B9CE	instrucao_remontada	continuação de 0x08B9CA
+0x08B9CE	0x08B9D0	instrucao_remontada	continuação de 0x08B9CC
+0x08B9D0	0x08B9D2	instrucao_remontada	continuação de 0x08B9CE
+0x08B9D2	0x08B9D4	instrucao_remontada	continuação de 0x08B9D0
+0x08B9D4	0x08B9D6	instrucao_remontada	continuação de 0x08B9D2
+0x08B9D6	0x08B9D8	instrucao_remontada	continuação de 0x08B9D4
+0x08B9D8	0x08B9DA	instrucao_remontada	continuação de 0x08B9D6
+0x08B9DA	0x08B9DC	instrucao_remontada	continuação de 0x08B9D8
+0x08B9DC	0x08B9DE	instrucao_remontada	continuação de 0x08B9DA
+0x08B95A	0x08B960	tabela	Três offsets assinados indexados pelo campo −$10E(A6) menos 3 em $08B46E–$08B474 e $08B59A–$08B5A0. A0 aponta à tabela selecionada por LEA; $08B48A chama o resultado.
+0x08C580	0x08C582	instrucao_remontada	LEA $08C56E e JMP (A0) em $08C57E
+0x08C582	0x08C584	instrucao_remontada	continuação de 0x08C580
+0x08C584	0x08C586	instrucao_remontada	continuação de 0x08C582
+0x08C586	0x08C588	instrucao_remontada	continuação de 0x08C584
+0x08C588	0x08C58A	instrucao_remontada	continuação de 0x08C586
+0x08C58A	0x08C58C	instrucao_remontada	continuação de 0x08C588
+0x08C58C	0x08C58E	instrucao_remontada	continuação de 0x08C58A
+0x08C58E	0x08C590	instrucao_remontada	continuação de 0x08C58C
+0x08C590	0x08C592	instrucao_remontada	LEA de destino indexado em $08C562; base $08C596, recuo em passos de 2
+0x08C592	0x08C594	instrucao_remontada	LEA de destino indexado em $08C562; base $08C596, recuo em passos de 2
+0x08C594	0x08C596	instrucao_remontada	LEA de destino indexado em $08C562; base $08C596, recuo em passos de 2
+0x08C596	0x08C598	instrucao_remontada	LEA de destino indexado em $08C562; base $08C596, recuo em passos de 2
+0x08C598	0x08C59A	instrucao_remontada	continuação de 0x08C596
+0x08C59A	0x08C59E	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C59E	0x08C5A2	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5A2	0x08C5A6	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5A6	0x08C5AA	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5AA	0x08C5AE	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5AE	0x08C5B2	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5B2	0x08C5B6	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5B6	0x08C5BA	instrucao_remontada	LEA de destino indexado em $08C554; base $08C5B6, recuo em passos de 4
+0x08C5BA	0x08C5BE	instrucao_remontada	continuação de 0x08C5B6
+0x08C5BE	0x08C5C0	instrucao_remontada	continuação de 0x08C5BA
+0x08C5C0	0x08C5C2	instrucao_remontada	LEA de destino indexado em $08C502; base $08C5DE, recuo em passos de 2
+0x08C5C2	0x08C5C4	instrucao_remontada	LEA de destino indexado em $08C502; base $08C5DE, recuo em passos de 2
+0x08C5C4	0x08C5C6	instrucao_remontada	LEA de destino indexado em $08C502; base $08C5DE, recuo em passos de 2
+0x08C5C6	0x08C5C8	instrucao_remontada	LEA de destino indexado em $08C502; base $08C5DE, recuo em passos de 2
+0x08C5C8	0x08C5CA	instrucao_remontada	BRA.W $08BB80
+0x08C5CA	0x08C5CC	instrucao_remontada	continuação de 0x08C5C8
+0x08C5CC	0x08C5CE	instrucao_remontada	continuação de 0x08C5CA
+0x08C5CE	0x08C5D0	instrucao_remontada	continuação de 0x08C5CC
+0x08C5D0	0x08C5D2	instrucao_remontada	continuação de 0x08C5CE
+0x08C5D2	0x08C5D4	instrucao_remontada	continuação de 0x08C5D0
+0x08C5D4	0x08C5D6	instrucao_remontada	continuação de 0x08C5D2
+0x08C5D6	0x08C5D8	instrucao_remontada	continuação de 0x08C5D4
+0x08C5D8	0x08C5DA	instrucao_remontada	continuação de 0x08C5D6
+0x08C5DA	0x08C5DC	instrucao_remontada	continuação de 0x08C5D8
+0x08C5DC	0x08C5DE	instrucao_remontada	continuação de 0x08C5DA
+0x08C5DE	0x08C5E0	instrucao_remontada	continuação de 0x08C5DC
+0x08C5E0	0x08C5E4	instrucao_remontada	continuação de 0x08C5DE
+0x08C5E4	0x08C5E6	instrucao_remontada	continuação de 0x08C5E0
+0x08C5E6	0x08C5E8	instrucao_remontada	LEA de destino indexado em $08C534; base $08C5EC, recuo em passos de 2
+0x08C5E8	0x08C5EA	instrucao_remontada	LEA de destino indexado em $08C534; base $08C5EC, recuo em passos de 2
+0x08C5EA	0x08C5EC	instrucao_remontada	LEA de destino indexado em $08C534; base $08C5EC, recuo em passos de 2
+0x08C5EC	0x08C5EE	instrucao_remontada	LEA de destino indexado em $08C534; base $08C5EC, recuo em passos de 2
+0x08C5EE	0x08C5F0	instrucao_remontada	continuação de 0x08C5EC
+0x08C5F0	0x08C5F2	instrucao_remontada	continuação de 0x08C5EE
+0x08C5F2	0x08C5F4	instrucao_remontada	continuação de 0x08C5F0
+0x08C5F4	0x08C5F6	instrucao_remontada	continuação de 0x08C5F2
+0x08C5F6	0x08C5F8	instrucao_remontada	continuação de 0x08C5F4
+0x08C5F8	0x08C5FA	instrucao_remontada	continuação de 0x08C5F6
+0x08C5FA	0x08C5FC	instrucao_remontada	continuação de 0x08C5F8
+0x08C5FC	0x08C5FE	instrucao_remontada	continuação de 0x08C5FA
+0x08C5FE	0x08C600	instrucao_remontada	continuação de 0x08C5FC
+0x08C600	0x08C602	instrucao_remontada	continuação de 0x08C5FE
+0x08C602	0x08C606	instrucao_remontada	continuação de 0x08C600
+0x08C606	0x08C608	instrucao_remontada	continuação de 0x08C602
+0x08C608	0x08C60A	instrucao_remontada	continuação de 0x08C606
+0x08C60A	0x08C60C	instrucao_remontada	continuação de 0x08C608
+0x08C60C	0x08C60E	instrucao_remontada	LEA de destino indexado em $08C534; base $08C612, recuo em passos de 2
+0x08C60E	0x08C610	instrucao_remontada	LEA de destino indexado em $08C534; base $08C612, recuo em passos de 2
+0x08C610	0x08C612	instrucao_remontada	LEA de destino indexado em $08C534; base $08C612, recuo em passos de 2
+0x08C612	0x08C614	instrucao_remontada	LEA de destino indexado em $08C534; base $08C612, recuo em passos de 2
+0x08C614	0x08C616	instrucao_remontada	continuação de 0x08C612
+0x08C616	0x08C618	instrucao_remontada	continuação de 0x08C614
+0x08C618	0x08C61A	instrucao_remontada	continuação de 0x08C616
+0x08C61A	0x08C61C	instrucao_remontada	continuação de 0x08C618
+0x08C61C	0x08C620	instrucao_remontada	continuação de 0x08C61A
+0x08C620	0x08C622	instrucao_remontada	continuação de 0x08C61C
+0x08C622	0x08C624	instrucao_remontada	continuação de 0x08C620
+0x08C624	0x08C626	instrucao_remontada	continuação de 0x08C622
+0x08C7A6	0x08C7A8	instrucao_remontada	fluxo direto de 0x08C7C0
+0x08C7A8	0x08C7AC	instrucao_remontada	LEA $08C7A0 e JMP (A1) em $08C7A4
+0x08C7AC	0x08C7AE	instrucao_remontada	continuação de 0x08C7A8
+0x08C7AE	0x08C7B0	instrucao_remontada	continuação de 0x08C7AC
+0x08C7B0	0x08C7B2	instrucao_remontada	continuação de 0x08C7AE
+0x08C7B2	0x08C7B4	instrucao_remontada	continuação de 0x08C7B0
+0x08C7B4	0x08C7B6	instrucao_remontada	continuação de 0x08C7B2
+0x08C7B6	0x08C7B8	instrucao_remontada	continuação de 0x08C7B4
+0x08C7B8	0x08C7BA	instrucao_remontada	continuação de 0x08C7B6
+0x08C7BA	0x08C7BC	instrucao_remontada	continuação de 0x08C7B8
+0x08C7BC	0x08C7BE	instrucao_remontada	continuação de 0x08C7BA
+0x08C7BE	0x08C7C0	instrucao_remontada	continuação de 0x08C7BC
+0x08C7C0	0x08C7C2	instrucao_remontada	continuação de 0x08C7BE
+0x08C7C2	0x08C7C6	instrucao_remontada	continuação de 0x08C7C0
+0x08C7C6	0x08C7CA	instrucao_remontada	continuação de 0x08C7C2
+0x08C7CA	0x08C7CC	instrucao_remontada	continuação de 0x08C7C6
+0x08C7CC	0x08C7CE	instrucao_remontada	continuação de 0x08C7CA
+0x08C7CE	0x08C7D0	instrucao_remontada	continuação de 0x08C7CC
+0x08C7D0	0x08C7D2	instrucao_remontada	continuação de 0x08C7CE
+0x08C7D2	0x08C7D4	instrucao_remontada	continuação de 0x08C7D0
+0x08C7D4	0x08C7D6	instrucao_remontada	continuação de 0x08C7D2
+0x08C7D6	0x08C7D8	instrucao_remontada	continuação de 0x08C7D4
+0x08C7D8	0x08C7DA	instrucao_remontada	continuação de 0x08C7D6
+0x08C7DA	0x08C7DC	instrucao_remontada	fluxo direto de 0x08C7F6
+0x08C7DC	0x08C7E0	instrucao_remontada	LEA $08C798 e JMP (A1) em $08C7A4
+0x08C7E0	0x08C7E2	instrucao_remontada	continuação de 0x08C7DC
+0x08C7E2	0x08C7E4	instrucao_remontada	continuação de 0x08C7E0
+0x08C7E4	0x08C7E6	instrucao_remontada	continuação de 0x08C7E2
+0x08C7E6	0x08C7E8	instrucao_remontada	continuação de 0x08C7E4
+0x08C7E8	0x08C7EA	instrucao_remontada	continuação de 0x08C7E6
+0x08C7EA	0x08C7EC	instrucao_remontada	continuação de 0x08C7E8
+0x08C7EC	0x08C7EE	instrucao_remontada	continuação de 0x08C7EA
+0x08C7EE	0x08C7F0	instrucao_remontada	continuação de 0x08C7EC
+0x08C7F0	0x08C7F2	instrucao_remontada	continuação de 0x08C7EE
+0x08C7F2	0x08C7F4	instrucao_remontada	continuação de 0x08C7F0
+0x08C7F4	0x08C7F6	instrucao_remontada	continuação de 0x08C7F2
+0x08C7F6	0x08C7F8	instrucao_remontada	continuação de 0x08C7F4
+0x08C7F8	0x08C7FC	instrucao_remontada	continuação de 0x08C7F6
+0x08C7FC	0x08C800	instrucao_remontada	continuação de 0x08C7F8
+0x08C800	0x08C802	instrucao_remontada	continuação de 0x08C7FC
+0x08C802	0x08C804	instrucao_remontada	continuação de 0x08C800
+0x08C804	0x08C806	instrucao_remontada	continuação de 0x08C802
+0x08C806	0x08C808	instrucao_remontada	continuação de 0x08C804
+0x08C808	0x08C80A	instrucao_remontada	continuação de 0x08C806
+0x08C80A	0x08C80C	instrucao_remontada	continuação de 0x08C808
+0x08C80C	0x08C80E	instrucao_remontada	continuação de 0x08C80A
+0x08C80E	0x08C810	instrucao_remontada	continuação de 0x08C80C
+0x08C810	0x08C812	instrucao_remontada	continuação de 0x08C80E
+0x08C812	0x08C814	instrucao_remontada	fluxo direto de 0x08C82C
+0x08C814	0x08C816	instrucao_remontada	LEA $08C790 e JMP (A1) em $08C7A4
+0x08C816	0x08C818	instrucao_remontada	continuação de 0x08C814
+0x08C818	0x08C81A	instrucao_remontada	continuação de 0x08C816
+0x08C81A	0x08C81C	instrucao_remontada	continuação de 0x08C818
+0x08C81C	0x08C81E	instrucao_remontada	continuação de 0x08C81A
+0x08C81E	0x08C820	instrucao_remontada	continuação de 0x08C81C
+0x08C820	0x08C822	instrucao_remontada	continuação de 0x08C81E
+0x08C822	0x08C824	instrucao_remontada	continuação de 0x08C820
+0x08C824	0x08C826	instrucao_remontada	continuação de 0x08C822
+0x08C826	0x08C828	instrucao_remontada	continuação de 0x08C824
+0x08C828	0x08C82A	instrucao_remontada	continuação de 0x08C826
+0x08C82A	0x08C82C	instrucao_remontada	continuação de 0x08C828
+0x08C82C	0x08C82E	instrucao_remontada	continuação de 0x08C82A
+0x08C82E	0x08C832	instrucao_remontada	continuação de 0x08C82C
+0x08C832	0x08C834	instrucao_remontada	continuação de 0x08C82E
+0x08C834	0x08C836	instrucao_remontada	continuação de 0x08C832
+0x08C836	0x08C838	instrucao_remontada	continuação de 0x08C834
+0x08C838	0x08C83A	instrucao_remontada	continuação de 0x08C836
+0x08C83A	0x08C83C	instrucao_remontada	continuação de 0x08C838
+0x08C83C	0x08C83E	instrucao_remontada	continuação de 0x08C83A
+0x08C83E	0x08C840	instrucao_remontada	continuação de 0x08C83C
+0x08C840	0x08C842	instrucao_remontada	continuação de 0x08C83E
+0x08C842	0x08C844	instrucao_remontada	continuação de 0x08C840
+0x08C844	0x08C846	instrucao_remontada	continuação de 0x08C842
+0x08CAD8	0x08CADA	instrucao_remontada	LEA de destino indexado em $08CA80; base $08CADE, recuo em passos de 2
+0x08CADA	0x08CADC	instrucao_remontada	LEA de destino indexado em $08CA80; base $08CADE, recuo em passos de 2
+0x08CADC	0x08CADE	instrucao_remontada	LEA de destino indexado em $08CA80; base $08CADE, recuo em passos de 2
+0x08CADE	0x08CAE0	instrucao_remontada	LEA de destino indexado em $08CA80; base $08CADE, recuo em passos de 2
+0x08CAE0	0x08CAE2	instrucao_remontada	continuação de 0x08CADE
+0x08CAE2	0x08CAE6	instrucao_remontada	fluxo direto de 0x08CAF4
+0x08CAE6	0x08CAEA	instrucao_remontada	LEA de destino indexado em $08CA9E; base $08CAF2, recuo em passos de 4
+0x08CAEA	0x08CAEE	instrucao_remontada	LEA de destino indexado em $08CA9E; base $08CAF2, recuo em passos de 4
+0x08CAEE	0x08CAF2	instrucao_remontada	LEA de destino indexado em $08CA9E; base $08CAF2, recuo em passos de 4
+0x08CAF2	0x08CAF4	instrucao_remontada	LEA de destino indexado em $08CA9E; base $08CAF2, recuo em passos de 4
+0x08CAF4	0x08CAF8	instrucao_remontada	continuação de 0x08CAF2
+0x08CAF8	0x08CAFA	instrucao_remontada	continuação de 0x08CAF4
+0x08CAFA	0x08CAFC	instrucao_remontada	LEA de destino indexado em $08CA8E; base $08CB00, recuo em passos de 2
+0x08CAFC	0x08CAFE	instrucao_remontada	LEA de destino indexado em $08CA8E; base $08CB00, recuo em passos de 2
+0x08CAFE	0x08CB00	instrucao_remontada	LEA de destino indexado em $08CA8E; base $08CB00, recuo em passos de 2
+0x08CB00	0x08CB02	instrucao_remontada	LEA de destino indexado em $08CA8E; base $08CB00, recuo em passos de 2
+0x08CB02	0x08CB04	instrucao_remontada	continuação de 0x08CB00
+0x08CB04	0x08CB06	instrucao_remontada	continuação de 0x08CB02
+0x08CB06	0x08CB08	instrucao_remontada	continuação de 0x08CB04
+0x08CB08	0x08CB0A	instrucao_remontada	continuação de 0x08CB06
+0x08CB0A	0x08CB0C	instrucao_remontada	continuação de 0x08CB08
+0x08CB0C	0x08CB0E	instrucao_remontada	continuação de 0x08CB0A
+0x08CB0E	0x08CB12	instrucao_remontada	continuação de 0x08CB0C
+0x08CB12	0x08CB14	instrucao_remontada	continuação de 0x08CB0E
+0x08CB14	0x08CB16	instrucao_remontada	continuação de 0x08CB12
+0x08CB16	0x08CB18	instrucao_remontada	continuação de 0x08CB14
+0x08EB08	0x08EB0C	instrucao_remontada	offset em $08F0B8 aponta para este kernel
+0x08EB0C	0x08EB10	instrucao_remontada	continuação de 0x08EB08
+0x08EB10	0x08EB12	instrucao_remontada	continuação de 0x08EB0C
+0x08EB12	0x08EB14	instrucao_remontada	continuação de 0x08EB10
+0x08EB14	0x08EB16	instrucao_remontada	continuação de 0x08EB12
+0x08EB16	0x08EB18	instrucao_remontada	continuação de 0x08EB14
+0x08EB18	0x08EB1A	instrucao_remontada	continuação de 0x08EB16
+0x08EB1A	0x08EB1C	instrucao_remontada	continuação de 0x08EB18
+0x08EB1C	0x08EB20	instrucao_remontada	continuação de 0x08EB1A
+0x08EB20	0x08EB24	instrucao_remontada	continuação de 0x08EB1C
+0x08EB24	0x08EB26	instrucao_remontada	continuação de 0x08EB20
+0x08EB26	0x08EB2A	instrucao_remontada	continuação de 0x08EB24
+0x08EB2A	0x08EB2E	instrucao_remontada	continuação de 0x08EB26
+0x08EB30	0x08EB32	instrucao_remontada	fluxo direto de 0x08EB14
+0x08EB32	0x08EB36	instrucao_remontada	continuação de 0x08EB30
+0x08EB36	0x08EB3A	instrucao_remontada	continuação de 0x08EB32
+0x08EB3A	0x08EB3C	instrucao_remontada	continuação de 0x08EB36
+0x08EB3C	0x08EB3E	instrucao_remontada	continuação de 0x08EB3A
+0x08EB3E	0x08EB40	instrucao_remontada	continuação de 0x08EB3C
+0x08EB40	0x08EB42	instrucao_remontada	continuação de 0x08EB3E
+0x08EB42	0x08EB44	instrucao_remontada	continuação de 0x08EB40
+0x088C40	0x088C70	tabela	LEA $088D1E, soma de longword indexada em $088D30/$088D3A e JMP A0 em $088D34/$088D3E. Segundo grupo inicia 24 bytes depois da base.
+0x088C70	0x088CA0	tabela	LEA $08902C, soma de longword indexada em $08903E/$089044 e JMP A0 em $089042/$089048. Segundo grupo inicia 24 bytes depois da base.

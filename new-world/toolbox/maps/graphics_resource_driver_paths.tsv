@@ -1,0 +1,59 @@
+start	end_exclusive	classification	evidence
+0x07971C	0x07971E	instrucao_remontada	rotina delimitada com uso de trap $A822 e loop local, idêntica ao G3 $07F79A; chegada New World não localizada
+0x07971E	0x079720	instrucao_remontada	continuação de 0x07971C
+0x079720	0x079722	instrucao_remontada	continuação de 0x07971E
+0x079722	0x079724	trap_line_a	Trap $A822 com seletor 6, no caminho de leitura do mapa de recursos.
+0x079724	0x079726	instrucao_remontada	continuação de 0x079722
+0x079726	0x07972A	instrucao_remontada	continuação de 0x079724
+0x07972A	0x07972C	instrucao_remontada	continuação de 0x079726
+0x07972C	0x07972E	instrucao_remontada	continuação de 0x07972A
+0x07972E	0x079730	instrucao_remontada	continuação de 0x07972C
+0x079730	0x079732	instrucao_remontada	fluxo direto de 0x07972A
+0x079732	0x079734	instrucao_remontada	continuação de 0x079730
+0x079734	0x079736	instrucao_remontada	continuação de 0x079732
+0x079736	0x079738	instrucao_remontada	continuação de 0x079734
+0x079738	0x07973C	instrucao_remontada	continuação de 0x079736
+0x07973C	0x07973E	instrucao_remontada	continuação de 0x079738
+0x07973E	0x079740	instrucao_remontada	continuação de 0x07973C
+0x079740	0x079744	instrucao_remontada	continuação de 0x07973E
+0x079744	0x079746	instrucao_remontada	continuação de 0x079740
+0x079746	0x079748	instrucao_remontada	continuação de 0x079744
+0x079748	0x07974A	instrucao_remontada	continuação de 0x079746
+0x07974A	0x07974C	instrucao_remontada	continuação de 0x079748
+0x07FA16	0x07FA18	instrucao_remontada	rotina de atualização horizontal do pen com saída RTS, idêntica ao G3 $085A96; chegada New World não localizada
+0x07FA18	0x07FA1A	instrucao_remontada	continuação de 0x07FA16
+0x07FA1A	0x07FA1E	instrucao_remontada	continuação de 0x07FA18
+0x07FA1E	0x07FA20	instrucao_remontada	continuação de 0x07FA1A
+0x07FA20	0x07FA24	instrucao_remontada	continuação de 0x07FA1E
+0x07FA24	0x07FA26	instrucao_remontada	continuação de 0x07FA20
+0x07FA26	0x07FA2A	instrucao_remontada	continuação de 0x07FA24
+0x07FA2A	0x07FA2C	instrucao_remontada	continuação de 0x07FA26
+0x07FA2C	0x07FA30	instrucao_remontada	continuação de 0x07FA2A
+0x07FA30	0x07FA32	instrucao_remontada	continuação de 0x07FA2C
+0x07FA32	0x07FA36	instrucao_remontada	fluxo direto de 0x07FA24
+0x07FA36	0x07FA38	instrucao_remontada	continuação de 0x07FA32
+0x07FA38	0x07FA3C	instrucao_remontada	continuação de 0x07FA36
+0x07FA3C	0x07FA3E	instrucao_remontada	continuação de 0x07FA38
+0x07FA3E	0x07FA42	instrucao_remontada	continuação de 0x07FA3C
+0x07FA42	0x07FA44	instrucao_remontada	continuação de 0x07FA3E
+0x0824D0	0x0824D2	instrucao_remontada	primeiro trecho de saída com pilha e JMP, idêntico ao G3 $088550
+0x0824D2	0x0824D4	instrucao_remontada	continuação de 0x0824D0
+0x0824D4	0x0824D6	instrucao_remontada	continuação de 0x0824D2
+0x0824D6	0x0824D8	instrucao_remontada	continuação de 0x0824D4
+0x0824D8	0x0824DA	instrucao_remontada	segundo trecho de saída com pilha e JMP, idêntico ao G3 $088558
+0x0824DA	0x0824DE	instrucao_remontada	continuação de 0x0824D8
+0x0824DE	0x0824E2	instrucao_remontada	continuação de 0x0824DA
+0x0824E2	0x0824E4	instrucao_remontada	continuação de 0x0824DE
+0x07D3A8	0x07D3BA	tabela	$07D172 carrega base. $07D1B6 multiplica grupo por 6; $07D1BC lê uma entrada de um byte.
+0x07D3BA	0x07D402	tabela	$07D1C8 multiplica D5 por 24 e $07D1CC/$07D1CE multiplicam o grupo por 4. $07D1D2/$07D1E0/$07D1EE lêem três bytes de cada grupo a partir de base+$12. Os dois primeiros tratam $FF como ausência de campo.
+0x07F780	0x07F7A0	tabela	$07F768 carrega A1. $07F76C lê offsets word até sentinela negativa e $07F770 copia cada campo de A0 para A2 usando o mesmo offset.
+0x078E80	0x078EA0	dados_estruturados	$079010 define 32 bytes e BlockMove $079018 copia de $078E80. $0794D2/$079520 passam os 16 bytes do cabeçalho à criação de resource fork. $07A0EA devolve endereço do modelo.
+0x074206	0x07421E	dados_estruturados	Nome de depuração GetDeviceDriverTypeInfo, comprimento codificado nos sete bits baixos de $97.
+0x074220	0x074232	dados_estruturados	String terminada em NUL referenciada por PEA em $0740F6, $0741A4 e $0741C8.
+0x074232	0x07423D	dados_estruturados	String terminada em NUL referenciada por PEA em $074142 e $074190.
+0x07423E	0x074258	dados_estruturados	String terminada em NUL referenciada por PEA em $07401A, $074124 e $074168.
+0x074258	0x07425D	dados_estruturados	String terminada em NUL referenciada por PEA em $073FE8.
+0x072280	0x0722A6	dados_estruturados	Nome de depuração Load_And_Install_CodeFragment_Driver após RTS. Prefixo $80 seguido do comprimento 36 e desse número de caracteres ASCII.
+0x074810	0x074835	dados_estruturados	Nome de depuração InstallFirstDriverFromFileForDevice após RTS. Prefixo $80 seguido do comprimento 35 e desse número de caracteres ASCII.
+0x0751F6	0x075219	dados_estruturados	Nome de depuração GetFixedNamedDriverDescFromFSSpec após RTS. Prefixo $80 seguido do comprimento 33 e desse número de caracteres ASCII.
+0x0756C0	0x0756E6	dados_estruturados	Nome de depuração GetCFragAndAddFileBasedDriversToList após RTS. Prefixo $80 seguido do comprimento 36 e desse número de caracteres ASCII.

@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x048916	0x04891E	tabela	TESTRBV usa A2 para ler offsets dos registradores. O primeiro $FF troca a fase em $0487EE e o segundo termina o laço em $048858. O último zero fica após o terminador.
+0x04891E	0x048930	tabela	TESTRBV escolhe uma de três listas de máscaras em $0487CC, $0487DA ou $0487E6. Os dois laços consomem cinco máscaras por lista via $0487F2 e $048860. Cada lista tem um zero final.

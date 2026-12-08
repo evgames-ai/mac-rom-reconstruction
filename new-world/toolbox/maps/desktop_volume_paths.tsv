@@ -1,0 +1,10 @@
+offset	operation	evidence
+0x02F60C	desktop_database_name	LEA Desktop DB; $02F612 lê o comprimento e $02F616 copia para o buffer.
+0x02F61E	desktop_database_probe	Envia o código root a $02F6E0; tentativas alternativas serv e macs em $02F626–$02F63E.
+0x02F68A	desktop_database_suffix	LEA " DDB"; soma seu comprimento ao nome e copia os bytes antes de sondar prev, serv e macs.
+0x044FE6	network_trash_folder	Carrega Network Trash Folder no caminho empt e chama $0458DE conforme a opção em +$14(A6).
+0x045090	desktop_folder	Carrega Desktop Folder, seguido do preenchimento do bloco de parâmetros de catálogo em $04509C–$0450AC.
+0x0450B2	catalog_lookup	Trap $A260, seletor 9 em D0. Caso de erro $FFD5 testa se pode criar a pasta.
+0x0450EC	directory_creation	Trap $A260, seletor 6. Sucesso prossegue com leitura e gravação de campos do catálogo.
+0x045100	catalog_read_for_update	Trap $A260, seletor 9. O caminho seguinte restaura nome e ajusta o campo +$28.
+0x045114	catalog_update	Trap $A260, seletor 10. Atualiza o registro com os campos preparados.

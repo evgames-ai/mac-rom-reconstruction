@@ -1,0 +1,138 @@
+instruction	destination	decoded_operand	status
+0x01CFAC	0x01CFBA	selector 0 via bound at 0x01CF96; indexed JMP at 0x01CFA8	novo destino
+0x01CFAE	0x01CFD2	selector 1 via bound at 0x01CF96; indexed JMP at 0x01CFA8	novo destino
+0x01CFB0	0x01CFEA	selector 2 via bound at 0x01CF96; indexed JMP at 0x01CFA8	novo destino
+0x01CFB2	0x01D0AE	selector 3 via bound at 0x01CF96; indexed JMP at 0x01CFA8	novo destino
+0x01CFB4	0x01D044	selector 4 via bound at 0x01CF96; indexed JMP at 0x01CFA8	novo destino
+0x01CFC2	0x01D11E	bhi.w $1d11e	novo destino
+0x01CFC6	0x01CFCA	bra.b $1cfca	novo destino
+0x01CFCC	0x01CFC8	bge.b $1cfc8	novo destino
+0x01CFCE	0x01D112	bra.w $1d112	destino já mapeado
+0x01CFDA	0x01D11E	bhi.w $1d11e	novo destino
+0x01CFDE	0x01CFE2	bra.b $1cfe2	novo destino
+0x01CFE4	0x01CFE0	bge.b $1cfe0	novo destino
+0x01CFE6	0x01D112	bra.w $1d112	destino já mapeado
+0x01CFF0	0x01CE50	jsr $1ce50(pc)	destino já mapeado
+0x01D002	0x01D03C	bne.b $1d03c	novo destino
+0x01D010	0x01D11E	bhi.w $1d11e	novo destino
+0x01D014	0x01D01A	bra.b $1d01a	novo destino
+0x01D01C	0x01D016	bge.b $1d016	novo destino
+0x01D01E	0x01D112	bra.w $1d112	destino já mapeado
+0x01D030	0x01D11E	bhi.w $1d11e	novo destino
+0x01D034	0x01D038	bra.b $1d038	novo destino
+0x01D03A	0x01D036	bge.b $1d036	novo destino
+0x01D03E	0x01D022	bge.b $1d022	novo destino
+0x01D040	0x01D112	bra.w $1d112	destino já mapeado
+0x01D04A	0x01CE50	jsr $1ce50(pc)	destino já mapeado
+0x01D05C	0x01CE50	jsr $1ce50(pc)	destino já mapeado
+0x01D06C	0x01D08C	bra.b $1d08c	novo destino
+0x01D07C	0x01D11E	bhi.w $1d11e	novo destino
+0x01D080	0x01D084	bra.b $1d084	novo destino
+0x01D086	0x01D082	bge.b $1d082	novo destino
+0x01D09A	0x01D11E	bhi.w $1d11e	novo destino
+0x01D09E	0x01D0A2	bra.b $1d0a2	novo destino
+0x01D0A4	0x01D0A0	bge.b $1d0a0	novo destino
+0x01D0A8	0x01D06E	bge.b $1d06e	novo destino
+0x01D0AC	0x01D112	bra.b $1d112	destino já mapeado
+0x01D0B4	0x01CE50	jsr $1ce50(pc)	destino já mapeado
+0x01D0C6	0x01CE50	jsr $1ce50(pc)	destino já mapeado
+0x01D0D6	0x01D0F4	bra.b $1d0f4	novo destino
+0x01D0E6	0x01D11E	bhi.b $1d11e	novo destino
+0x01D0E8	0x01D0EC	bra.b $1d0ec	novo destino
+0x01D0EE	0x01D0EA	bge.b $1d0ea	novo destino
+0x01D102	0x01D11E	bhi.b $1d11e	novo destino
+0x01D104	0x01D108	bra.b $1d108	novo destino
+0x01D10A	0x01D106	bge.b $1d106	novo destino
+0x01D10E	0x01D0D8	bge.b $1d0d8	novo destino
+0x02103E	0x021046	selector 0 via bound at 0x02102A; indexed JMP at 0x02103A	novo destino
+0x021040	0x021052	selector 1 via bound at 0x02102A; indexed JMP at 0x02103A	novo destino
+0x021042	0x02105E	selector 2 via bound at 0x02102A; indexed JMP at 0x02103A	novo destino
+0x021044	0x02106A	selector 3 via bound at 0x02102A; indexed JMP at 0x02103A	novo destino
+0x02104A	0x021090	jsr $21090(pc)	novo destino
+0x021050	0x021078	bra.b $21078	novo destino
+0x021056	0x0211C0	jsr $211c0(pc)	destino já mapeado
+0x02105C	0x021078	bra.b $21078	novo destino
+0x021062	0x021300	jsr $21300(pc)	destino já mapeado
+0x021068	0x021078	bra.b $21078	novo destino
+0x02106E	0x021850	jsr $21850(pc)	novo destino
+0x021074	0x021078	bra.b $21078	novo destino
+0x0210CA	0x0210D2	beq.b $210d2	novo destino
+0x0210D0	0x0210DC	bra.b $210dc	novo destino
+0x0210DE	0x021740	jsr $21740(pc)	destino já mapeado
+0x021DBA	0x021DC6	selector 0 via bound at 0x021DA6; indexed JMP at 0x021DB6	novo destino
+0x021DBC	0x021DD2	selector 1 via bound at 0x021DA6; indexed JMP at 0x021DB6	novo destino
+0x021DBE	0x021DE0	selector 2 via bound at 0x021DA6; indexed JMP at 0x021DB6	novo destino
+0x021DC0	0x021DEE	selector 3 via bound at 0x021DA6; indexed JMP at 0x021DB6	novo destino
+0x021DC2	0x021DFE	selector 4 via bound at 0x021DA6; indexed JMP at 0x021DB6	destino já mapeado
+0x021DC4	0x021DFE	selector 5 via bound at 0x021DA6; indexed JMP at 0x021DB6	destino já mapeado
+0x021DCA	0x021EA0	jsr $21ea0(pc)	destino já mapeado
+0x021DD0	0x021E02	bra.b $21e02	destino já mapeado
+0x021DDE	0x021E02	bra.b $21e02	destino já mapeado
+0x021DEC	0x021E02	bra.b $21e02	destino já mapeado
+0x021DF2	0x022460	jsr $22460(pc)	destino já mapeado
+0x021DFC	0x021E02	bra.b $21e02	destino já mapeado
+0x023D10	0x023D18	selector 0 via bound at 0x023CFC; indexed JMP at 0x023D0C	novo destino
+0x023D12	0x023D18	selector 1 via bound at 0x023CFC; indexed JMP at 0x023D0C	novo destino
+0x023D14	0x023D18	selector 2 via bound at 0x023CFC; indexed JMP at 0x023D0C	novo destino
+0x023D16	0x023D20	selector 3 via bound at 0x023CFC; indexed JMP at 0x023D0C	novo destino
+0x023D1E	0x023D34	bra.b $23d34	destino já mapeado
+0x023D22	0x023A90	jsr $23a90(pc)	destino já mapeado
+0x023D28	0x023D34	bra.b $23d34	destino já mapeado
+0x04F01A	0x04F084	selector 0 via bound at 0x04F008; indexed JMP at 0x04F016	destino já mapeado
+0x04F01C	0x04F06A	selector 1 via bound at 0x04F008; indexed JMP at 0x04F016	novo destino
+0x04F01E	0x04F026	selector 2 via bound at 0x04F008; indexed JMP at 0x04F016	novo destino
+0x04F020	0x04F03E	selector 3 via bound at 0x04F008; indexed JMP at 0x04F016	novo destino
+0x04F022	0x04F06A	selector 4 via bound at 0x04F008; indexed JMP at 0x04F016	novo destino
+0x04F024	0x04F03E	selector 5 via bound at 0x04F008; indexed JMP at 0x04F016	novo destino
+0x04F032	0x04EBF0	jsr $4ebf0(pc)	destino já mapeado
+0x04F03C	0x04F084	bra.b $4f084	destino já mapeado
+0x04F04E	0x04ECB0	jsr $4ecb0(pc)	destino já mapeado
+0x04F058	0x04F084	bne.b $4f084	destino já mapeado
+0x04F062	0x04F084	bne.b $4f084	destino já mapeado
+0x04F068	0x04F084	bra.b $4f084	destino já mapeado
+0x04F07A	0x04ED10	jsr $4ed10(pc)	destino já mapeado
+0x071702	0x071724	selector 0 via bound at 0x0716F2; indexed JMP at 0x0716FE	destino já mapeado
+0x071704	0x07170C	selector 1 via bound at 0x0716F2; indexed JMP at 0x0716FE	novo destino
+0x071706	0x071724	selector 2 via bound at 0x0716F2; indexed JMP at 0x0716FE	destino já mapeado
+0x071708	0x071714	selector 3 via bound at 0x0716F2; indexed JMP at 0x0716FE	novo destino
+0x071712	0x071724	bra.b $71724	destino já mapeado
+0x07171C	0x071724	bra.b $71724	destino já mapeado
+0x07180E	0x07182E	selector 0 via bound at 0x0717FE; indexed JMP at 0x07180A	destino já mapeado
+0x071810	0x071818	selector 1 via bound at 0x0717FE; indexed JMP at 0x07180A	novo destino
+0x071812	0x07182E	selector 2 via bound at 0x0717FE; indexed JMP at 0x07180A	destino já mapeado
+0x071814	0x071820	selector 3 via bound at 0x0717FE; indexed JMP at 0x07180A	novo destino
+0x07181E	0x07182E	bra.b $7182e	destino já mapeado
+0x071828	0x07182E	bra.b $7182e	destino já mapeado
+0x07DFB8	0x07DFD6	selector 0 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFBA	0x07E02C	selector 1 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFBC	0x07E040	selector 2 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFBE	0x07E13A	selector 3 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFC0	0x07E036	selector 4 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFC2	0x07E036	selector 5 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFC4	0x07E082	selector 6 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	novo destino
+0x07DFC6	0x07E12A	selector 7 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFC8	0x07E12A	selector 8 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFCA	0x07E12A	selector 9 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFCC	0x07E13A	selector 10 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFCE	0x07E0A8	selector 11 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFD0	0x07E13A	selector 12 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07DFD2	0x07E04C	selector 13 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	novo destino
+0x07DFD4	0x07E144	selector 14 via bound at 0x07DFA6; indexed JMP at 0x07DFB4	destino já mapeado
+0x07E93A	0x07E954	selector 0 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E93C	0x07E96C	selector 1 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E93E	0x07E954	selector 2 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E940	0x07E9AC	selector 3 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E942	0x07E9AC	selector 4 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E944	0x07E9AC	selector 5 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E946	0x07E9AC	selector 6 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E948	0x07E9DA	selector 7 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E94A	0x07E9DA	selector 8 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E94C	0x07E9DA	selector 9 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E94E	0x07E988	selector 10 via bound at 0x07E928; indexed JMP at 0x07E936	destino já mapeado
+0x07E950	0x07E9BC	selector 11 via bound at 0x07E928; indexed JMP at 0x07E936	novo destino
+0x07E952	0x07E9C6	selector 12 via bound at 0x07E928; indexed JMP at 0x07E936	novo destino
+0x07E9C0	0x07EA16	bsr.b $7ea16	destino já mapeado
+0x07E9C2	0x07EA2A	beq.b $7ea2a	destino já mapeado
+0x07E9C4	0x07E9D0	bra.b $7e9d0	destino já mapeado
+0x07E9CA	0x07EA16	jsr $7ea16(pc)	destino já mapeado
+0x07E9CE	0x07EA2A	beq.b $7ea2a	destino já mapeado

@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x09097C	0x090990	instrucao_remontada	Entradas por BRA $090962 e BEQ $09097A. FMOVEM.X de máscara estática carrega infinitos de $090928 e $090934. Macro codifica explicitamente EA PC relativa e máscara.
+0x090D0C	0x090D12	instrucao_remontada	Destino de BEQ $090D06 e continuidade de BSET $090D08. Grava $FE no quadro local.
+0x091432	0x09143C	instrucao_remontada	Destino de BRA $09142A e continuidade de FMOVE.B $09142C. FMOVEM.X carrega +1 em FP1 antes do desvio a $0923D4.
+0x0914B8	0x0914BE	instrucao_remontada	Destino dos desvios em $09116A e $0911B8 e das chamadas em $0915A6 e $09161C. Carrega -1 em FP0.

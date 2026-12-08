@@ -1,0 +1,4 @@
+offset	upper_boundary	preceding_instruction	assembly
+0x082D16	0x082D18	0x082D12	move.w %d1, -(%a7)
+0x0B2586	0x0B2588	0x0B2584	move.w (%a2)+, %d0
+0x0BD712	0x0BD716	0x0BD70E	move.w %d7, 0x40(%a0, %d0.l)

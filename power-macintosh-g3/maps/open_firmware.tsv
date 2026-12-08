@@ -1,0 +1,3 @@
+offset	value	field
+0x320000	0x1df	XCOFF32 header
+0x32003c	0x2adb0	.text region from section header

@@ -1,0 +1,3 @@
+start	end_exclusive	entries	symbol	evidence
+0x01335E	0x01345E	256	PMgr_CommandPreflight	$01316C escolhe a tabela e $01317E testa o sinal do byte; cópia do ponteiro em +$106 do estado por $0123E4.
+0x01345E	0x01355E	256	PMgr_CommandReplyLength	$0131A2 e $0131B4 obtêm o contador assinado; zero termina, em um dos modos valor negativo leva a ler a extensão em $0131E0. Ponteiro instalado em +$10A por $0123EC.

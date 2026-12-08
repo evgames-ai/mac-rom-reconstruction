@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x069140	0x06914B	string	PEA ou LEA PC-relativo em $0690F0 aponta para esta cadeia de propriedade terminada em NUL.
+0x073F5E	0x073F69	string	PEA ou LEA PC-relativo em $073E8A aponta para esta cadeia de propriedade terminada em NUL.
+0x074302	0x07430D	string	PEA ou LEA PC-relativo em $07429A aponta para esta cadeia de propriedade terminada em NUL.
+0x075A0E	0x075A13	string	PEA ou LEA PC-relativo em $0758D4 aponta para esta cadeia de propriedade terminada em NUL.
+0x07652C	0x076537	string	PEA ou LEA PC-relativo em $0764AA aponta para esta cadeia de propriedade terminada em NUL.
+0x0BDF86	0x0BDF96	tabela	LEA em $0BDF14 aponta para códigos ffil, tfil e FFIL. MOVE.L em $0BDF1C lê um código por vez e para no longword zero.

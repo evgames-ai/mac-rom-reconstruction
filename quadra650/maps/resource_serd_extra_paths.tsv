@@ -1,0 +1,443 @@
+start	end_exclusive	classification	evidence
+0x06ABE1	0x06ABE2	estrutura	Byte espaço após nome Pascal de descritor interno
+0x06AC11	0x06AC12	estrutura	Byte espaço após nome Pascal de descritor interno
+0x06ADBA	0x06ADBE	tabela	Quatro flags indexadas pelos bits de $0C00 em $06ADD4–$06ADDC
+0x06AE5C	0x06AE74	tabela	Oito tripletos de rotação, AND e OR lidos pelo laço em $06ADEC–$06ADF8
+0x06AE74	0x06AE98	tabela	Pares de registrador e valor SCC; bit 7 do valor seleciona byte dinâmico no laço $06AECA–$06AEDC
+0x06AEFE	0x06AF0E	tabela	Pares de registrador e valor SCC; bit 7 do valor seleciona byte dinâmico no laço $06AECA–$06AEDC
+0x06B076	0x06B078	instrucao_remontada	csCode 14 no despacho de $06B07C
+0x06B07C	0x06B0A2	tabela	19 deslocamentos relativos à base desta tabela; código limita csCode ao intervalo 7–25 antes do JSR indexado
+0x06B0A2	0x06B0A4	tabela	Offset extra aponta ao bloco $06B1CC; comparador em $06B04E rejeita o índice 19
+0x06B0A4	0x06B0A6	instrucao_remontada	csCode 7 no despacho de $06B07C
+0x06B0A6	0x06B0AA	instrucao_remontada	continuação de $06B0A4
+0x06B0AA	0x06B0AC	instrucao_remontada	continuação de $06B0A6
+0x06B0AC	0x06B0B0	instrucao_remontada	continuação de $06B0AA
+0x06B0B0	0x06B0B4	instrucao_remontada	csCode 8 no despacho de $06B07C
+0x06B0B4	0x06B0B6	instrucao_remontada	continuação de $06B0B0
+0x06B0B6	0x06B0B8	instrucao_remontada	continuação de $06B0B4
+0x06B0B8	0x06B0BA	instrucao_remontada	continuação de $06B0B6
+0x06B0D0	0x06B0D4	instrucao_remontada	csCode 13 no despacho de $06B07C
+0x06B0D4	0x06B0D6	instrucao_remontada	continuação de $06B0D0
+0x06B0D6	0x06B0DA	instrucao_remontada	csCode 9 no despacho de $06B07C
+0x06B0DA	0x06B0DE	instrucao_remontada	continuação de $06B0D6
+0x06B0DE	0x06B0E0	instrucao_remontada	continuação de $06B0DA
+0x06B0E0	0x06B0E4	instrucao_remontada	continuação de $06B0DE
+0x06B0E4	0x06B0E8	instrucao_remontada	continuação de $06B0E0
+0x06B0E8	0x06B0EC	instrucao_remontada	continuação de $06B0E4
+0x06B0EC	0x06B0EE	instrucao_remontada	continuação de $06B0E8
+0x06B0EE	0x06B0F2	instrucao_remontada	continuação de $06B0EC
+0x06B0F2	0x06B0F6	instrucao_remontada	continuação de $06B0EE
+0x06B0F6	0x06B0F8	instrucao_remontada	continuação de $06B0F2
+0x06B0F8	0x06B0FC	instrucao_remontada	continuação de $06B0F6
+0x06B0FC	0x06B100	instrucao_remontada	continuação de $06B0F8
+0x06B100	0x06B102	instrucao_remontada	continuação de $06B0FC
+0x06B102	0x06B106	instrucao_remontada	continuação de $06B100
+0x06B106	0x06B108	instrucao_remontada	continuação de $06B102
+0x06B108	0x06B10C	instrucao_remontada	continuação de $06B106
+0x06B10C	0x06B10E	instrucao_remontada	continuação de $06B108
+0x06B10E	0x06B110	instrucao_remontada	continuação de $06B10C
+0x06B110	0x06B114	instrucao_remontada	csCode 15 no despacho de $06B07C
+0x06B114	0x06B116	instrucao_remontada	continuação de $06B110
+0x06B116	0x06B11C	instrucao_remontada	csCode 17 no despacho de $06B07C
+0x06B11C	0x06B122	instrucao_remontada	continuação de $06B116
+0x06B122	0x06B124	instrucao_remontada	continuação de $06B11C
+0x06B136	0x06B13A	instrucao_remontada	csCode 11 no despacho de $06B07C
+0x06B13A	0x06B13E	instrucao_remontada	continuação de $06B136
+0x06B13E	0x06B142	instrucao_remontada	continuação de $06B13A
+0x06B142	0x06B146	instrucao_remontada	continuação de $06B13E
+0x06B146	0x06B14A	instrucao_remontada	continuação de $06B142
+0x06B156	0x06B15C	instrucao_remontada	csCode 12 no despacho de $06B07C
+0x06B15C	0x06B15E	instrucao_remontada	continuação de $06B156
+0x06B15E	0x06B160	instrucao_remontada	continuação de $06B15C
+0x06B160	0x06B162	instrucao_remontada	continuação de $06B15E
+0x06B162	0x06B164	instrucao_remontada	continuação de $06B160
+0x06B164	0x06B166	instrucao_remontada	continuação de $06B162
+0x06B166	0x06B168	instrucao_remontada	continuação de $06B164
+0x06B168	0x06B16A	instrucao_remontada	continuação de $06B166
+0x06B16A	0x06B16C	instrucao_remontada	continuação de $06B168
+0x06B16C	0x06B16E	instrucao_remontada	continuação de $06B16A
+0x06B16E	0x06B170	instrucao_remontada	continuação de $06B16C
+0x06B170	0x06B172	instrucao_remontada	continuação de $06B16E
+0x06B172	0x06B176	instrucao_remontada	continuação de $06B170
+0x06B176	0x06B178	instrucao_remontada	continuação de $06B172
+0x06B178	0x06B17A	instrucao_remontada	continuação de $06B176
+0x06B17A	0x06B17E	instrucao_remontada	continuação de $06B178
+0x06B17E	0x06B180	instrucao_remontada	continuação de $06B17A
+0x06B180	0x06B184	instrucao_remontada	transferência em $06B178
+0x06B184	0x06B186	instrucao_remontada	continuação de $06B180
+0x06B186	0x06B188	instrucao_remontada	continuação de $06B184
+0x06B188	0x06B18E	instrucao_remontada	continuação de $06B186
+0x06B18E	0x06B192	instrucao_remontada	continuação de $06B188
+0x06B192	0x06B196	instrucao_remontada	continuação de $06B18E
+0x06B196	0x06B198	instrucao_remontada	continuação de $06B192
+0x06B198	0x06B19C	instrucao_remontada	continuação de $06B196
+0x06B19C	0x06B1A0	instrucao_remontada	continuação de $06B198
+0x06B1A0	0x06B1A2	instrucao_remontada	continuação de $06B19C
+0x06B1A2	0x06B1A6	instrucao_remontada	csCode 20 no despacho de $06B07C
+0x06B1A6	0x06B1A8	instrucao_remontada	continuação de $06B1A2
+0x06B1A8	0x06B1AE	instrucao_remontada	csCode 23 no despacho de $06B07C
+0x06B1AE	0x06B1B4	instrucao_remontada	continuação de $06B1A8
+0x06B1B4	0x06B1B8	instrucao_remontada	continuação de $06B1AE
+0x06B1B8	0x06B1BC	instrucao_remontada	continuação de $06B1B4
+0x06B1BC	0x06B1C2	instrucao_remontada	csCode 25 no despacho de $06B07C
+0x06B1C2	0x06B1C6	instrucao_remontada	continuação de $06B1BC
+0x06B1C6	0x06B1CA	instrucao_remontada	continuação de $06B1C2
+0x06B1CA	0x06B1CC	instrucao_remontada	continuação de $06B1C6
+0x06B1CC	0x06B1D6	instrucao_remontada	Alvo do offset extra em $06B0A2; chamada dinâmica não comprovada
+0x06B1D6	0x06B1DA	instrucao_remontada	csCode 19 no despacho de $06B07C
+0x06B1DA	0x06B1DC	instrucao_remontada	continuação de $06B1D6
+0x06B1DC	0x06B1E0	instrucao_remontada	csCode 18 no despacho de $06B07C
+0x06B1E0	0x06B1E4	instrucao_remontada	continuação de $06B1DC
+0x06B1E4	0x06B1EA	instrucao_remontada	continuação de $06B1E0
+0x06B1EA	0x06B1EC	instrucao_remontada	continuação de $06B1E4
+0x06B26C	0x06B270	instrucao_remontada	callback empilhado em $06AD38
+0x06B270	0x06B274	instrucao_remontada	continuação de $06B26C
+0x06B274	0x06B276	instrucao_remontada	continuação de $06B270
+0x06B276	0x06B27A	instrucao_remontada	callback empilhado em $06AD06
+0x06B27A	0x06B27E	instrucao_remontada	continuação de $06B276
+0x06B27E	0x06B280	instrucao_remontada	continuação de $06B27A
+0x06B280	0x06B284	instrucao_remontada	continuação de $06B27E
+0x06B284	0x06B286	instrucao_remontada	continuação de $06B280
+0x06B286	0x06B288	instrucao_remontada	continuação de $06B284
+0x06B288	0x06B28A	instrucao_remontada	continuação de $06B286
+0x06B28A	0x06B28C	instrucao_remontada	transferência em $06B2A4
+0x06B28C	0x06B28E	instrucao_remontada	continuação de $06B28A
+0x06B28E	0x06B292	instrucao_remontada	continuação de $06B28C
+0x06B292	0x06B296	instrucao_remontada	transferência em $06B284
+0x06B296	0x06B298	instrucao_remontada	continuação de $06B292
+0x06B298	0x06B29C	instrucao_remontada	csCode 21 no despacho de $06B07C
+0x06B29C	0x06B29E	instrucao_remontada	continuação de $06B298
+0x06B29E	0x06B2A0	instrucao_remontada	continuação de $06B29C
+0x06B2A0	0x06B2A4	instrucao_remontada	continuação de $06B29E
+0x06B2A4	0x06B2A6	instrucao_remontada	continuação de $06B2A0
+0x06B2A6	0x06B2A8	instrucao_remontada	continuação de $06B2A4
+0x06B372	0x06B376	instrucao_remontada	callback empilhado em $06ACFA
+0x06B376	0x06B37A	instrucao_remontada	continuação de $06B372
+0x06B37A	0x06B37C	instrucao_remontada	continuação de $06B376
+0x06B37C	0x06B37E	instrucao_remontada	continuação de $06B37A
+0x06B37E	0x06B382	instrucao_remontada	continuação de $06B37C
+0x06B382	0x06B384	instrucao_remontada	continuação de $06B37E
+0x06B384	0x06B386	instrucao_remontada	continuação de $06B382
+0x06B386	0x06B388	instrucao_remontada	continuação de $06B384
+0x06B388	0x06B38A	instrucao_remontada	continuação de $06B386
+0x06B38A	0x06B38E	instrucao_remontada	continuação de $06B388
+0x06B38E	0x06B394	instrucao_remontada	continuação de $06B38A
+0x06B394	0x06B396	instrucao_remontada	continuação de $06B38E
+0x06B396	0x06B398	instrucao_remontada	continuação de $06B394
+0x06B398	0x06B39A	instrucao_remontada	continuação de $06B396
+0x06B39A	0x06B39C	instrucao_remontada	continuação de $06B398
+0x06B39C	0x06B3A0	instrucao_remontada	transferência em $06B384
+0x06B3A0	0x06B3A4	instrucao_remontada	continuação de $06B39C
+0x06B3A4	0x06B3A6	instrucao_remontada	continuação de $06B3A0
+0x06B3A6	0x06B3AA	instrucao_remontada	callback empilhado em $06AD34
+0x06B3AA	0x06B3AE	instrucao_remontada	continuação de $06B3A6
+0x06B3AE	0x06B3B0	instrucao_remontada	continuação de $06B3AA
+0x06B3B0	0x06B3B4	instrucao_remontada	callback empilhado em $06AD02
+0x06B3B4	0x06B3B8	instrucao_remontada	continuação de $06B3B0
+0x06B3B8	0x06B3BA	instrucao_remontada	continuação de $06B3B4
+0x06B3BA	0x06B3BE	instrucao_remontada	continuação de $06B3B8
+0x06B3BE	0x06B3C2	instrucao_remontada	continuação de $06B3BA
+0x06B3C2	0x06B3C6	instrucao_remontada	continuação de $06B3BE
+0x06B3C6	0x06B3C8	instrucao_remontada	continuação de $06B3C2
+0x06B3C8	0x06B3CA	instrucao_remontada	continuação de $06B3C6
+0x06B3CA	0x06B3CC	instrucao_remontada	continuação de $06B3C8
+0x06B3CC	0x06B3D0	instrucao_remontada	continuação de $06B3CA
+0x06B3D0	0x06B3D4	instrucao_remontada	continuação de $06B3CC
+0x06B3D4	0x06B3D6	instrucao_remontada	continuação de $06B3D0
+0x06B3D6	0x06B3DA	instrucao_remontada	continuação de $06B3D4
+0x06B3DA	0x06B3DE	instrucao_remontada	continuação de $06B3D6
+0x06B3DE	0x06B3E2	instrucao_remontada	continuação de $06B3DA
+0x06B3E2	0x06B3E4	instrucao_remontada	continuação de $06B3DE
+0x06B3E4	0x06B3E8	instrucao_remontada	continuação de $06B3E2
+0x06B3E8	0x06B3EA	instrucao_remontada	continuação de $06B3E4
+0x06B3EA	0x06B3EE	instrucao_remontada	transferência em $06B4AA
+0x06B3EE	0x06B3F0	instrucao_remontada	continuação de $06B3EA
+0x06B3F0	0x06B3F2	instrucao_remontada	continuação de $06B3EE
+0x06B3F2	0x06B3F6	instrucao_remontada	continuação de $06B3F0
+0x06B3F6	0x06B3F8	instrucao_remontada	continuação de $06B3F2
+0x06B3F8	0x06B3FC	instrucao_remontada	continuação de $06B3F6
+0x06B3FC	0x06B400	instrucao_remontada	continuação de $06B3F8
+0x06B400	0x06B404	instrucao_remontada	transferência em $06B3EE
+0x06B404	0x06B408	instrucao_remontada	continuação de $06B400
+0x06B408	0x06B40A	instrucao_remontada	continuação de $06B404
+0x06B40A	0x06B40C	instrucao_remontada	continuação de $06B408
+0x06B40C	0x06B40E	instrucao_remontada	continuação de $06B40A
+0x06B40E	0x06B410	instrucao_remontada	continuação de $06B40C
+0x06B410	0x06B412	instrucao_remontada	continuação de $06B40E
+0x06B412	0x06B414	instrucao_remontada	continuação de $06B410
+0x06B414	0x06B41A	instrucao_remontada	continuação de $06B412
+0x06B41A	0x06B41C	instrucao_remontada	continuação de $06B414
+0x06B41C	0x06B420	instrucao_remontada	transferência em $06B412
+0x06B420	0x06B424	instrucao_remontada	continuação de $06B41C
+0x06B424	0x06B426	instrucao_remontada	continuação de $06B420
+0x06B426	0x06B42A	instrucao_remontada	continuação de $06B424
+0x06B42A	0x06B42C	instrucao_remontada	continuação de $06B426
+0x06B42C	0x06B430	instrucao_remontada	continuação de $06B42A
+0x06B430	0x06B432	instrucao_remontada	continuação de $06B42C
+0x06B432	0x06B436	instrucao_remontada	continuação de $06B430
+0x06B436	0x06B438	instrucao_remontada	continuação de $06B432
+0x06B438	0x06B43E	instrucao_remontada	continuação de $06B436
+0x06B43E	0x06B440	instrucao_remontada	continuação de $06B438
+0x06B440	0x06B444	instrucao_remontada	continuação de $06B43E
+0x06B444	0x06B448	instrucao_remontada	continuação de $06B440
+0x06B448	0x06B44A	instrucao_remontada	continuação de $06B444
+0x06B44A	0x06B450	instrucao_remontada	csCode 24 no despacho de $06B07C
+0x06B450	0x06B452	instrucao_remontada	continuação de $06B44A
+0x06B452	0x06B456	instrucao_remontada	continuação de $06B450
+0x06B456	0x06B45A	instrucao_remontada	continuação de $06B452
+0x06B45A	0x06B45C	instrucao_remontada	continuação de $06B456
+0x06B45C	0x06B460	instrucao_remontada	callback empilhado em $06AD30
+0x06B460	0x06B464	instrucao_remontada	continuação de $06B45C
+0x06B464	0x06B466	instrucao_remontada	continuação de $06B460
+0x06B466	0x06B46A	instrucao_remontada	callback empilhado em $06ACFE
+0x06B46A	0x06B46E	instrucao_remontada	continuação de $06B466
+0x06B46E	0x06B470	instrucao_remontada	continuação de $06B46A
+0x06B470	0x06B474	instrucao_remontada	continuação de $06B46E
+0x06B474	0x06B476	instrucao_remontada	continuação de $06B470
+0x06B476	0x06B478	instrucao_remontada	continuação de $06B474
+0x06B478	0x06B47A	instrucao_remontada	continuação de $06B476
+0x06B47A	0x06B47E	instrucao_remontada	continuação de $06B478
+0x06B47E	0x06B482	instrucao_remontada	continuação de $06B47A
+0x06B482	0x06B486	instrucao_remontada	continuação de $06B47E
+0x06B486	0x06B48A	instrucao_remontada	continuação de $06B482
+0x06B48A	0x06B48C	instrucao_remontada	continuação de $06B486
+0x06B48C	0x06B490	instrucao_remontada	continuação de $06B48A
+0x06B490	0x06B492	instrucao_remontada	continuação de $06B48C
+0x06B492	0x06B494	instrucao_remontada	continuação de $06B490
+0x06B494	0x06B498	instrucao_remontada	continuação de $06B492
+0x06B498	0x06B49A	instrucao_remontada	continuação de $06B494
+0x06B49A	0x06B49C	instrucao_remontada	continuação de $06B498
+0x06B49C	0x06B49E	instrucao_remontada	continuação de $06B49A
+0x06B49E	0x06B4A2	instrucao_remontada	continuação de $06B49C
+0x06B4A2	0x06B4A6	instrucao_remontada	continuação de $06B49E
+0x06B4A6	0x06B4A8	instrucao_remontada	continuação de $06B4A2
+0x06B4A8	0x06B4AA	instrucao_remontada	continuação de $06B4A6
+0x06B4AA	0x06B4AE	instrucao_remontada	continuação de $06B4A8
+0x06B4AE	0x06B4B2	instrucao_remontada	transferência em $06B492
+0x06B4B2	0x06B4B4	instrucao_remontada	continuação de $06B4AE
+0x06B4B4	0x06B4B6	instrucao_remontada	continuação de $06B4B2
+0x06B4B6	0x06B4B8	instrucao_remontada	continuação de $06B4B4
+0x06B4B8	0x06B4BC	instrucao_remontada	continuação de $06B4B6
+0x06B4BC	0x06B4C0	instrucao_remontada	continuação de $06B4B8
+0x06B4C0	0x06B4C4	instrucao_remontada	callback empilhado em $06AD40
+0x06B4C4	0x06B4C8	instrucao_remontada	continuação de $06B4C0
+0x06B4C8	0x06B4CA	instrucao_remontada	continuação de $06B4C4
+0x06B4CA	0x06B4CE	instrucao_remontada	callback empilhado em $06AD0E
+0x06B4CE	0x06B4D0	instrucao_remontada	continuação de $06B4CA
+0x06B4D0	0x06B4D2	instrucao_remontada	continuação de $06B4CE
+0x06B4D2	0x06B4D4	instrucao_remontada	continuação de $06B4D0
+0x06B4D4	0x06B4D8	instrucao_remontada	continuação de $06B4D2
+0x06B4D8	0x06B4DA	instrucao_remontada	continuação de $06B4D4
+0x06B4DA	0x06B4DE	instrucao_remontada	continuação de $06B4D8
+0x06B4DE	0x06B4E2	instrucao_remontada	continuação de $06B4DA
+0x06B4E2	0x06B4E4	instrucao_remontada	continuação de $06B4DE
+0x06B4E4	0x06B4E6	instrucao_remontada	continuação de $06B4E2
+0x06B4E6	0x06B4E8	instrucao_remontada	continuação de $06B4E4
+0x06B4E8	0x06B4EC	instrucao_remontada	continuação de $06B4E6
+0x06B4EC	0x06B4EE	instrucao_remontada	continuação de $06B4E8
+0x06B4EE	0x06B4F0	trap_line_a	continuação de $06B4EC
+0x06B4F0	0x06B4F4	instrucao_remontada	continuação de $06B4EE
+0x06B4F4	0x06B4F6	instrucao_remontada	continuação de $06B4F0
+0x06B4F6	0x06B4F8	instrucao_remontada	continuação de $06B4F4
+0x06B4F8	0x06B4FA	instrucao_remontada	continuação de $06B4F6
+0x06B4FA	0x06B4FE	instrucao_remontada	continuação de $06B4F8
+0x06B4FE	0x06B504	instrucao_remontada	continuação de $06B4FA
+0x06B504	0x06B506	instrucao_remontada	continuação de $06B4FE
+0x06B506	0x06B508	instrucao_remontada	continuação de $06B504
+0x06B508	0x06B50A	instrucao_remontada	continuação de $06B506
+0x06B50A	0x06B50E	instrucao_remontada	continuação de $06B508
+0x06B50E	0x06B512	instrucao_remontada	continuação de $06B50A
+0x06B512	0x06B516	instrucao_remontada	continuação de $06B50E
+0x06B516	0x06B518	instrucao_remontada	continuação de $06B512
+0x06B518	0x06B51C	instrucao_remontada	continuação de $06B516
+0x06B51C	0x06B520	instrucao_remontada	continuação de $06B518
+0x06B520	0x06B524	instrucao_remontada	continuação de $06B51C
+0x06B524	0x06B528	instrucao_remontada	continuação de $06B520
+0x06B528	0x06B52A	instrucao_remontada	transferência em $06B4F6
+0x06B52A	0x06B52C	instrucao_remontada	continuação de $06B528
+0x06B52C	0x06B530	instrucao_remontada	continuação de $06B52A
+0x06B530	0x06B532	instrucao_remontada	continuação de $06B52C
+0x06B532	0x06B534	instrucao_remontada	transferência em $06B52A
+0x06B534	0x06B538	instrucao_remontada	continuação de $06B532
+0x06B538	0x06B53C	instrucao_remontada	continuação de $06B534
+0x06B53C	0x06B53E	instrucao_remontada	continuação de $06B538
+0x06B5B7	0x06B5B8	estrutura	Byte espaço após nome Pascal de descritor interno
+0x06B5E7	0x06B5E8	estrutura	Byte espaço após nome Pascal de descritor interno
+0x06B8E2	0x06B908	tabela	19 deslocamentos relativos à base desta tabela; código limita csCode ao intervalo 7–25 antes do JSR indexado
+0x06B908	0x06B90A	tabela	Offset extra em $06B908 tem destino $06B90C, mas índice 19 não é selecionado em $06B8B8
+0x06B90A	0x06B90C	instrucao_codificada	RTS isolado após offset extra, entrada dinâmica não comprovada
+0x06B90C	0x06B910	instrucao_remontada	csCode 9 no despacho de $06B8E2
+0x06B910	0x06B912	instrucao_remontada	continuação de $06B90C
+0x06B912	0x06B916	instrucao_remontada	continuação de $06B910
+0x06B916	0x06B91C	instrucao_remontada	continuação de $06B912
+0x06B91C	0x06B920	instrucao_remontada	continuação de $06B916
+0x06B920	0x06B924	instrucao_remontada	continuação de $06B91C
+0x06B924	0x06B928	instrucao_remontada	continuação de $06B920
+0x06B928	0x06B92A	instrucao_remontada	continuação de $06B924
+0x06B92A	0x06B92E	instrucao_remontada	continuação de $06B928
+0x06B92E	0x06B930	instrucao_remontada	continuação de $06B92A
+0x06B930	0x06B932	trap_line_a	continuação de $06B92E
+0x06B932	0x06B934	instrucao_remontada	continuação de $06B930
+0x06B934	0x06B936	instrucao_remontada	continuação de $06B932
+0x06B936	0x06B93A	instrucao_remontada	csCode 7 no despacho de $06B8E2
+0x06B93A	0x06B93C	instrucao_remontada	continuação de $06B936
+0x06B93C	0x06B940	instrucao_remontada	continuação de $06B93A
+0x06B940	0x06B946	instrucao_remontada	continuação de $06B93C
+0x06B946	0x06B94A	instrucao_remontada	continuação de $06B940
+0x06B94A	0x06B94E	instrucao_remontada	continuação de $06B946
+0x06B94E	0x06B952	instrucao_remontada	continuação de $06B94A
+0x06B952	0x06B956	instrucao_remontada	continuação de $06B94E
+0x06B956	0x06B958	instrucao_remontada	continuação de $06B952
+0x06B958	0x06B95A	trap_line_a	continuação de $06B956
+0x06B95A	0x06B95C	instrucao_remontada	continuação de $06B958
+0x06B95C	0x06B95E	instrucao_remontada	continuação de $06B95A
+0x06B95E	0x06B962	instrucao_remontada	csCode 8 no despacho de $06B8E2
+0x06B962	0x06B966	instrucao_remontada	continuação de $06B95E
+0x06B966	0x06B96A	instrucao_remontada	continuação de $06B962
+0x06B96A	0x06B96C	instrucao_remontada	continuação de $06B966
+0x06B96C	0x06B970	instrucao_remontada	continuação de $06B96A
+0x06B970	0x06B976	instrucao_remontada	continuação de $06B96C
+0x06B976	0x06B978	instrucao_remontada	continuação de $06B970
+0x06B978	0x06B97C	instrucao_remontada	transferência em $06B96A
+0x06B97C	0x06B980	instrucao_remontada	continuação de $06B978
+0x06B980	0x06B986	instrucao_remontada	continuação de $06B97C
+0x06B986	0x06B988	instrucao_remontada	continuação de $06B980
+0x06B988	0x06B98A	instrucao_remontada	continuação de $06B986
+0x06B98A	0x06B98E	instrucao_remontada	csCode 12 no despacho de $06B8E2
+0x06B98E	0x06B990	instrucao_remontada	continuação de $06B98A
+0x06B990	0x06B994	instrucao_remontada	continuação de $06B98E
+0x06B994	0x06B99A	instrucao_remontada	continuação de $06B990
+0x06B99A	0x06B99C	instrucao_remontada	continuação de $06B994
+0x06B99C	0x06B99E	instrucao_remontada	continuação de $06B99A
+0x06B99E	0x06B9A2	instrucao_remontada	continuação de $06B99C
+0x06B9A2	0x06B9A4	instrucao_remontada	continuação de $06B99E
+0x06B9A4	0x06B9A6	instrucao_remontada	continuação de $06B9A2
+0x06B9A6	0x06B9A8	instrucao_remontada	continuação de $06B9A4
+0x06B9A8	0x06B9AA	instrucao_remontada	continuação de $06B9A6
+0x06B9AA	0x06B9AC	instrucao_remontada	continuação de $06B9A8
+0x06B9AC	0x06B9AE	instrucao_remontada	continuação de $06B9AA
+0x06B9AE	0x06B9B2	instrucao_remontada	continuação de $06B9AC
+0x06B9B2	0x06B9B4	instrucao_remontada	continuação de $06B9AE
+0x06B9B4	0x06B9B8	instrucao_remontada	continuação de $06B9B2
+0x06B9B8	0x06B9BE	instrucao_remontada	continuação de $06B9B4
+0x06B9BE	0x06B9C0	instrucao_remontada	continuação de $06B9B8
+0x06B9C0	0x06B9C2	trap_line_a	continuação de $06B9BE
+0x06B9C2	0x06B9C4	instrucao_remontada	continuação de $06B9C0
+0x06B9C4	0x06B9C6	instrucao_remontada	continuação de $06B9C2
+0x06B9C6	0x06B9C8	instrucao_remontada	callback na tabela $06BCD4, leitor $06BBF0
+0x06B9C8	0x06B9CC	instrucao_remontada	continuação de $06B9C6
+0x06B9CC	0x06B9D0	instrucao_remontada	continuação de $06B9C8
+0x06B9D0	0x06B9D4	instrucao_remontada	continuação de $06B9CC
+0x06B9D4	0x06B9D8	instrucao_remontada	continuação de $06B9D0
+0x06B9D8	0x06B9DA	instrucao_remontada	continuação de $06B9D4
+0x06B9DA	0x06B9DC	instrucao_remontada	continuação de $06B9D8
+0x06BAA4	0x06BAA8	instrucao_remontada	callback na tabela $06BCB4, leitor $06BBF0
+0x06BAA8	0x06BAAA	instrucao_remontada	continuação de $06BAA4
+0x06BAAA	0x06BAAC	instrucao_remontada	continuação de $06BAA8
+0x06BAAC	0x06BAAE	instrucao_remontada	continuação de $06BAAA
+0x06BAAE	0x06BAB4	instrucao_remontada	transferência em $06BAAA
+0x06BAB4	0x06BAB8	instrucao_remontada	continuação de $06BAAE
+0x06BAB8	0x06BABA	instrucao_remontada	continuação de $06BAB4
+0x06BABA	0x06BABE	instrucao_remontada	continuação de $06BAB8
+0x06BABE	0x06BAC2	instrucao_remontada	continuação de $06BABA
+0x06BAC2	0x06BAC8	instrucao_remontada	continuação de $06BABE
+0x06BAC8	0x06BACC	instrucao_remontada	continuação de $06BAC2
+0x06BACC	0x06BACE	instrucao_remontada	continuação de $06BAC8
+0x06BACE	0x06BAD2	instrucao_remontada	continuação de $06BACC
+0x06BAD2	0x06BAD4	instrucao_remontada	continuação de $06BACE
+0x06BAD4	0x06BAD6	instrucao_remontada	continuação de $06BAD2
+0x06BAD6	0x06BADA	instrucao_remontada	continuação de $06BAD4
+0x06BADA	0x06BADE	instrucao_remontada	continuação de $06BAD6
+0x06BADE	0x06BAE0	instrucao_remontada	continuação de $06BADA
+0x06BAE0	0x06BAE4	instrucao_remontada	transferência em $06BAD4
+0x06BAE4	0x06BAE6	instrucao_remontada	continuação de $06BAE0
+0x06BAE6	0x06BAEA	instrucao_remontada	continuação de $06BAE4
+0x06BAEA	0x06BAEE	instrucao_remontada	continuação de $06BAE6
+0x06BAEE	0x06BAF2	instrucao_remontada	continuação de $06BAEA
+0x06BAF2	0x06BAF4	instrucao_remontada	continuação de $06BAEE
+0x06BAF4	0x06BAFA	instrucao_remontada	continuação de $06BAF2
+0x06BAFA	0x06BAFE	instrucao_remontada	continuação de $06BAF4
+0x06BAFE	0x06BB02	instrucao_remontada	transferência em $06BAB8
+0x06BB02	0x06BB06	instrucao_remontada	continuação de $06BAFE
+0x06BB06	0x06BB0A	instrucao_remontada	continuação de $06BB02
+0x06BB0A	0x06BB0E	instrucao_remontada	continuação de $06BB06
+0x06BB0E	0x06BB12	instrucao_remontada	callback na tabela $06BCC4, leitor $06BBF0
+0x06BB12	0x06BB14	instrucao_remontada	continuação de $06BB0E
+0x06BB14	0x06BB16	instrucao_remontada	continuação de $06BB12
+0x06BB16	0x06BB18	instrucao_remontada	continuação de $06BB14
+0x06BB18	0x06BB1C	instrucao_remontada	transferência em $06BB14
+0x06BB1C	0x06BB20	instrucao_remontada	continuação de $06BB18
+0x06BB20	0x06BB22	instrucao_remontada	continuação de $06BB1C
+0x06BB22	0x06BB26	instrucao_remontada	continuação de $06BB20
+0x06BB26	0x06BB28	instrucao_remontada	continuação de $06BB22
+0x06BB28	0x06BB2C	instrucao_remontada	continuação de $06BB26
+0x06BB2C	0x06BB2E	trap_line_a	continuação de $06BB28
+0x06BB2E	0x06BB32	instrucao_remontada	continuação de $06BB2C
+0x06BB32	0x06BB38	instrucao_remontada	continuação de $06BB2E
+0x06BB38	0x06BB3A	trap_line_a	continuação de $06BB32
+0x06BB3A	0x06BB3C	instrucao_remontada	continuação de $06BB38
+0x06BCAA	0x06BCEC	tabela	Oito descritores de oito bytes consumidos entre $06BBCA e $06BC0E; callback relativo a $06B600 se diferente de zero
+0x06BF8A	0x06BF8C	instrucao_remontada	transferência em $06B936
+0x06BF8C	0x06BF90	instrucao_remontada	continuação de $06BF8A
+0x06BF90	0x06BF94	instrucao_remontada	continuação de $06BF8C
+0x06BF94	0x06BF96	instrucao_remontada	continuação de $06BF90
+0x06BF96	0x06BF98	instrucao_remontada	continuação de $06BF94
+0x06BF98	0x06BF9C	instrucao_remontada	continuação de $06BF96
+0x06BF9C	0x06BFA0	instrucao_remontada	continuação de $06BF98
+0x06BFA0	0x06BFA2	instrucao_remontada	continuação de $06BF9C
+0x06BFA2	0x06BFA4	instrucao_remontada	continuação de $06BFA0
+0x06BFA4	0x06BFA6	instrucao_remontada	continuação de $06BFA2
+0x06BFA6	0x06BFA8	instrucao_remontada	transferência em $06B37E
+0x06BFA8	0x06BFAC	instrucao_remontada	continuação de $06BFA6
+0x06BFAC	0x06BFAE	instrucao_remontada	continuação de $06BFA8
+0x06BFAE	0x06BFB2	instrucao_remontada	continuação de $06BFAC
+0x06BFB2	0x06BFB4	instrucao_remontada	continuação de $06BFAE
+0x06BFB4	0x06BFB6	instrucao_remontada	continuação de $06BFB2
+0x06BFB6	0x06BFB8	instrucao_remontada	continuação de $06BFB4
+0x06BFB8	0x06BFBA	instrucao_remontada	transferência em $06BFB2
+0x06BFBA	0x06BFBC	instrucao_remontada	callback empilhado em $06C06C
+0x06BFBC	0x06BFBE	instrucao_remontada	continuação de $06BFBA
+0x06BFBE	0x06BFC0	instrucao_remontada	continuação de $06BFBC
+0x06BFC0	0x06BFC2	instrucao_remontada	callback empilhado em $06C082
+0x06BFC2	0x06BFC4	instrucao_remontada	continuação de $06BFC0
+0x06BFC4	0x06BFC8	instrucao_remontada	continuação de $06BFC2
+0x06BFC8	0x06BFCA	instrucao_remontada	continuação de $06BFC4
+0x06BFCA	0x06BFCC	instrucao_remontada	continuação de $06BFC8
+0x06BFCC	0x06BFD0	instrucao_remontada	continuação de $06BFCA
+0x06BFD0	0x06BFD2	instrucao_remontada	continuação de $06BFCC
+0x06BFD2	0x06BFD4	instrucao_remontada	continuação de $06BFD0
+0x06BFD4	0x06BFD8	instrucao_remontada	continuação de $06BFD2
+0x06BFD8	0x06BFDA	trap_line_a	continuação de $06BFD4
+0x06BFDA	0x06BFDC	instrucao_remontada	continuação de $06BFD8
+0x06BFDC	0x06BFE0	instrucao_remontada	transferência em $06BFD0
+0x06BFE0	0x06BFE2	instrucao_remontada	continuação de $06BFDC
+0x06BFE2	0x06BFE4	instrucao_remontada	continuação de $06BFE0
+0x06BFE4	0x06BFE6	trap_line_a	continuação de $06BFE2
+0x06BFE6	0x06BFE8	instrucao_remontada	continuação de $06BFE4
+0x06BFE8	0x06BFEA	instrucao_remontada	continuação de $06BFE6
+0x06BFEA	0x06BFEE	instrucao_remontada	transferência em $06BFCA
+0x06BFEE	0x06BFF2	instrucao_remontada	continuação de $06BFEA
+0x06BFF2	0x06BFF6	instrucao_remontada	continuação de $06BFEE
+0x06BFF6	0x06BFFA	instrucao_remontada	continuação de $06BFF2
+0x06BFFA	0x06BFFE	instrucao_remontada	continuação de $06BFF6
+0x06BFFE	0x06C000	instrucao_remontada	continuação de $06BFFA
+0x06C000	0x06C002	instrucao_remontada	continuação de $06BFFE
+0x06C002	0x06C006	instrucao_remontada	continuação de $06C000
+0x06C006	0x06C00A	instrucao_remontada	continuação de $06C002
+0x06C00A	0x06C00C	instrucao_remontada	continuação de $06C006
+0x06C00C	0x06C00E	instrucao_remontada	continuação de $06C00A
+0x06C00E	0x06C010	instrucao_remontada	continuação de $06C00C
+0x06C010	0x06C014	instrucao_remontada	continuação de $06C00E
+0x06C014	0x06C018	instrucao_remontada	continuação de $06C010
+0x06C018	0x06C01A	trap_line_a	continuação de $06C014
+0x06C01A	0x06C01E	instrucao_remontada	continuação de $06C018
+0x06C01E	0x06C020	instrucao_remontada	continuação de $06C01A
+0x06C020	0x06C024	instrucao_remontada	continuação de $06C01E
+0x06C024	0x06C028	instrucao_remontada	continuação de $06C020
+0x06C028	0x06C02A	instrucao_remontada	continuação de $06C024
+0x06C02A	0x06C02C	instrucao_remontada	continuação de $06C028
+0x06C02C	0x06C030	instrucao_remontada	continuação de $06C02A
+0x06C030	0x06C034	instrucao_remontada	continuação de $06C02C
+0x06C034	0x06C036	instrucao_remontada	continuação de $06C030
+0x06C0E2	0x06C0E6	instrucao_remontada	Continuação do teste condicional em $06C0DE, antes da trap em $06C0E6
+0x06C0EA	0x06C3B0	zeros	Cauda de 710 bytes zero após o RTS final do instalador

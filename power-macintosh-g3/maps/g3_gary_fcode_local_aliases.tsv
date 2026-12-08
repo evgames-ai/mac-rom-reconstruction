@@ -1,0 +1,25 @@
+token	alias	handler_name	handler_entry	cold_load_handler_call	cold_load_set_token_call	loop_index	evidence
+0x408	b(pushlocals)[1]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	0	cold-load instala base 0x408+i em laço de oito iterações
+0x409	b(pushlocals)[2]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	1	cold-load instala base 0x408+i em laço de oito iterações
+0x40A	b(pushlocals)[3]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	2	cold-load instala base 0x408+i em laço de oito iterações
+0x40B	b(pushlocals)[4]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	3	cold-load instala base 0x408+i em laço de oito iterações
+0x40C	b(pushlocals)[5]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	4	cold-load instala base 0x408+i em laço de oito iterações
+0x40D	b(pushlocals)[6]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	5	cold-load instala base 0x408+i em laço de oito iterações
+0x40E	b(pushlocals)[7]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	6	cold-load instala base 0x408+i em laço de oito iterações
+0x40F	b(pushlocals)[8]	b(pushlocals)	0x326AC4	0x3278C8	0x3278E0	7	cold-load instala base 0x408+i em laço de oito iterações
+0x410	b(local@)[0]	b(local@)	0x326B0C	0x3278E8	0x327900	0	cold-load instala base 0x410+i em laço de oito iterações
+0x411	b(local@)[1]	b(local@)	0x326B0C	0x3278E8	0x327900	1	cold-load instala base 0x410+i em laço de oito iterações
+0x412	b(local@)[2]	b(local@)	0x326B0C	0x3278E8	0x327900	2	cold-load instala base 0x410+i em laço de oito iterações
+0x413	b(local@)[3]	b(local@)	0x326B0C	0x3278E8	0x327900	3	cold-load instala base 0x410+i em laço de oito iterações
+0x414	b(local@)[4]	b(local@)	0x326B0C	0x3278E8	0x327900	4	cold-load instala base 0x410+i em laço de oito iterações
+0x415	b(local@)[5]	b(local@)	0x326B0C	0x3278E8	0x327900	5	cold-load instala base 0x410+i em laço de oito iterações
+0x416	b(local@)[6]	b(local@)	0x326B0C	0x3278E8	0x327900	6	cold-load instala base 0x410+i em laço de oito iterações
+0x417	b(local@)[7]	b(local@)	0x326B0C	0x3278E8	0x327900	7	cold-load instala base 0x410+i em laço de oito iterações
+0x418	b(local!)[0]	b(local!)	0x326B3C	0x327908	0x327920	0	cold-load instala base 0x418+i em laço de oito iterações
+0x419	b(local!)[1]	b(local!)	0x326B3C	0x327908	0x327920	1	cold-load instala base 0x418+i em laço de oito iterações
+0x41A	b(local!)[2]	b(local!)	0x326B3C	0x327908	0x327920	2	cold-load instala base 0x418+i em laço de oito iterações
+0x41B	b(local!)[3]	b(local!)	0x326B3C	0x327908	0x327920	3	cold-load instala base 0x418+i em laço de oito iterações
+0x41C	b(local!)[4]	b(local!)	0x326B3C	0x327908	0x327920	4	cold-load instala base 0x418+i em laço de oito iterações
+0x41D	b(local!)[5]	b(local!)	0x326B3C	0x327908	0x327920	5	cold-load instala base 0x418+i em laço de oito iterações
+0x41E	b(local!)[6]	b(local!)	0x326B3C	0x327908	0x327920	6	cold-load instala base 0x418+i em laço de oito iterações
+0x41F	b(local!)[7]	b(local!)	0x326B3C	0x327908	0x327920	7	cold-load instala base 0x418+i em laço de oito iterações

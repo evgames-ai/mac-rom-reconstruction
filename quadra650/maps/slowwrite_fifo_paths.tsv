@@ -1,0 +1,24 @@
+start	end_exclusive	classification	evidence
+0x0D20C8	0x0D20CA	instrucao_remontada	destino do laço DBRA em $0D20EC
+0x0D20CA	0x0D20CC	instrucao_remontada	continuação de $0D20C8
+0x0D20CC	0x0D20CE	instrucao_remontada	indice D5.W -3 no JMP em $0D20C4
+0x0D20CE	0x0D20D0	instrucao_remontada	continuação de $0D20CC
+0x0D20D0	0x0D20D2	instrucao_remontada	continuação de $0D20CE
+0x0D20D2	0x0D20D4	instrucao_remontada	continuação de $0D20D0
+0x0D20D4	0x0D20DA	instrucao_remontada	continuação de $0D20D2
+0x0D20DA	0x0D20DC	instrucao_remontada	continuação de $0D20D4
+0x0D20DC	0x0D20DE	instrucao_remontada	continuação de $0D20DA
+0x0D20DE	0x0D20E2	instrucao_remontada	continuação de $0D20DC
+0x0D20E2	0x0D20E4	instrucao_remontada	continuação de $0D20DE
+0x0D20E4	0x0D20E6	instrucao_remontada	continuação de $0D20E2
+0x0D20E6	0x0D20EA	instrucao_remontada	continuação de $0D20E4
+0x0D20EA	0x0D20EC	instrucao_remontada	continuação de $0D20E6
+0x0D20EC	0x0D20F0	instrucao_remontada	continuação de $0D20EA
+0x0D20F0	0x0D20F4	instrucao_remontada	continuação de $0D20EC
+0x0D20F4	0x0D20F6	instrucao_remontada	continuação de $0D20F0
+0x0D20F6	0x0D20FA	instrucao_remontada	continuação de $0D20F4
+0x0D20FA	0x0D20FE	instrucao_remontada	continuação de $0D20F6
+0x0D20FE	0x0D2100	instrucao_remontada	continuação de $0D20FA
+0x0D2100	0x0D2104	instrucao_remontada	continuação de $0D20FE
+0x0D2104	0x0D210A	instrucao_remontada	continuação de $0D2100
+0x0D210A	0x0D210C	instrucao_remontada	continuação de $0D2104

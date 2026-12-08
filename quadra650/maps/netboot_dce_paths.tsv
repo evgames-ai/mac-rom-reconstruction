@@ -1,0 +1,26 @@
+start	end_exclusive	classification	evidence
+0x052050	0x052054	instrucao_remontada	vetor gravado em $10(A0) em $051FCA antes de _Control
+0x052054	0x052056	instrucao_remontada	fallthrough from 0x052050
+0x052056	0x05205A	instrucao_remontada	fallthrough from 0x052054
+0x05205A	0x05205C	instrucao_remontada	fallthrough from 0x052056
+0x05205C	0x05205E	instrucao_remontada	fallthrough from 0x05205a
+0x05205E	0x052064	instrucao_remontada	fallthrough from 0x05205c
+0x052064	0x052068	instrucao_remontada	fallthrough from 0x05205e
+0x052068	0x05206A	instrucao_remontada	fallthrough from 0x052064
+0x05206A	0x05206E	instrucao_remontada	fallthrough from 0x052068
+0x05206E	0x052072	instrucao_remontada	fallthrough from 0x05206a
+0x052072	0x052074	instrucao_remontada	fallthrough from 0x05206e
+0x052074	0x052076	instrucao_remontada	fallthrough from 0x052072
+0x052076	0x052078	instrucao_remontada	fallthrough from 0x052074
+0x052078	0x05207A	instrucao_remontada	fallthrough from 0x052076
+0x05207A	0x05207C	instrucao_remontada	fallthrough from 0x052078
+0x05207C	0x05207E	trap_line_a	fallthrough from 0x05207a
+0x05207E	0x052082	instrucao_remontada	fallthrough from 0x05207c
+0x052082	0x052086	instrucao_remontada	fallthrough from 0x05207e
+0x052086	0x05208A	instrucao_remontada	fallthrough from 0x052082
+0x05208A	0x05208E	instrucao_remontada	fallthrough from 0x052086
+0x05208E	0x052090	instrucao_remontada	fallthrough from 0x05208a
+0x052090	0x052092	instrucao_remontada	fallthrough from 0x05208e
+0x052092	0x052094	instrucao_remontada	fallthrough from 0x052090
+0x052094	0x052096	instrucao_remontada	fallthrough from 0x052092
+0x052096	0x052098	instrucao_remontada	fallthrough from 0x052094

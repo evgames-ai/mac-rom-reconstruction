@@ -1,0 +1,98 @@
+start	end_exclusive	size	before	after	confirmed_references_into_range	unique_exact_counterparts	bytes
+0x00D70C	0x00D710	4	instrucao_remontada	instrucao_remontada			4d 63 00 00
+0x0115AD	0x0115AE	1	zeros	zeros			70
+0x0115DD	0x0115E0	3	zeros	instrucao_remontada			01 00 0a
+0x0149C0	0x0149C6	6	instrucao_remontada	instrucao_remontada			70 00 30 12 67 4e
+0x014A50	0x014A52	2	instrucao_remontada	instrucao_remontada			70 00
+0x014C52	0x014C68	22	zeros	zeros			00 24 00 00 00 00 00 00 30 35 00 00 01 90 00 00 30 41 00 00 01 f8
+0x0151DC	0x0151E4	8	dados_estruturados	zeros			10 58 10 10 22 1c 00 58
+0x01534A	0x015352	8	instrucao_remontada	instrucao_remontada			08 38 00 00 0b 22 67 42
+0x020F6C	0x020F70	4	instrucao_remontada	instrucao_remontada			70 00 4e 75
+0x029AF6	0x029AFA	4	instrucao_remontada	instrucao_remontada			42 68 00 18
+0x02A8C6	0x02A8CC	6	instrucao_remontada	instrucao_remontada			2f 38 07 ac 4e 75
+0x03166E	0x03167E	16	instrucao_remontada	instrucao_remontada			ef c8 f0 6e f2 b8 f2 e0 f3 ca f3 5a f5 e0 f4 68
+0x03F374	0x03F37E	10	instrucao_remontada	instrucao_remontada			a0 2c 4e ba ff 88 a0 2c 4e 75
+0x058EEE	0x058EF0	2	instrucao_remontada	instrucao_remontada			70 ce
+0x058F64	0x058F6E	10	instrucao_remontada	instrucao_remontada			70 00 30 38 01 5a 60 00 04 32
+0x058F7A	0x058F8E	20	instrucao_remontada	instrucao_remontada			08 38 00 01 0b 22 67 00 04 14 70 00 30 3c 01 10 60 00 04 12
+0x05915A	0x05915E	4	instrucao_remontada	instrucao_remontada			9e fc 00 16
+0x0591A6	0x0591AC	6	instrucao_remontada	instrucao_remontada			08 38 00 07 24 03
+0x059538	0x059544	12	instrucao_remontada	estrutura		Power-Macintosh-G3 0x05E21C	01 00 01 c0 04 06 50 8e a0 00 00 00
+0x059A64	0x059A6C	8	tabela	instrucao_remontada			00 00 00 00 ff ff f7 34
+0x05A35E	0x05A360	2	instrucao_remontada	instrucao_remontada			4e 75
+0x05A404	0x05A40A	6	instrucao_remontada	instrucao_remontada			4a 80 67 02 42 91
+0x063DD2	0x063DE4	18	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x068A32	00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 fa 00 0e
+0x06B322	0x06B332	16	instrucao_remontada	instrucao_remontada			00 00 00 00 00 00 00 00 00 00 00 00 00 00 70 00
+0x06BAB8	0x06BAC8	16	instrucao_remontada	instrucao_remontada			00 00 00 00 00 00 00 00 60 ff 00 03 2e 9c 00 00
+0x0710F4	0x07111C	40	instrucao_remontada	zeros			00 00 00 00 00 00 00 00 00 00 00 00 01 00 80 00 4e 75 00 00 00 00 00 00 00 00 00 00 00 30 00 70 00 b0 00 00 00 00 00 00
+0x071414	0x071420	12	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x076154	a9 ff 00 00 00 00 00 00 00 00 00 00
+0x07170A	0x07170C	2	tabela	instrucao_remontada			60 18
+0x071816	0x071818	2	tabela	instrucao_remontada			60 16
+0x07372B	0x07372E	3	metadados	string			00 00 16
+0x0739B1	0x0739B4	3	metadados	string			00 00 22
+0x073F5C	0x073F5E	2	metadados	string			00 0c
+0x07421E	0x074220	2	dados_estruturados	dados_estruturados			00 3e
+0x074300	0x074302	2	metadados	string			00 0c
+0x074372	0x074380	14	metadados	instrucao_remontada		Power-Macintosh-G3 0x07A542	00 04 64 69 64 00 00 00 00 00 00 00 00 00
+0x075A0B	0x075A0E	3	metadados	string			00 00 06
+0x076529	0x07652C	3	metadados	string			00 00 0c
+0x0776F0	0x0776FC	12	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x07D760	20 2c 00 8c 67 f2 2f 08 a9 55 60 ec
+0x078870	0x078874	4	instrucao_remontada	instrucao_remontada			01 14 00 00
+0x078EA0	0x078EA2	2	dados_estruturados	instrucao_remontada			00 01
+0x07BF84	0x07BFA0	28	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x082004	00 00 00 00 00 00 00 00 00 00 00 00 07 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x07C228	0x07C22A	2	instrucao_remontada	zeros	0x07C228 ← 0x0071EC slot 0x2060+0x007C		4e 56
+0x07CE02	0x07CE08	6	instrucao_remontada	instrucao_remontada			1d 7c 00 a0 ff da
+0x07DCE4	0x07DCE6	2	instrucao_remontada	zeros			ba 74
+0x07DF54	0x07DF5A	6	instrucao_remontada	instrucao_remontada			19 7c 00 d3 00 2c
+0x07E04C	0x07E052	6	instrucao_remontada	instrucao_remontada			08 2e 00 04 ff f0
+0x07E082	0x07E088	6	instrucao_remontada	instrucao_remontada			08 2e 00 03 ff f0
+0x07F0E2	0x07F0E6	4	instrucao_remontada	zeros			11 b1 10 00
+0x07F4A2	0x07F4A6	4	instrucao_remontada	zeros			11 b1 70 00
+0x0815E2	0x0815E6	4	instrucao_remontada	instrucao_remontada			2e 9f 4e 75
+0x083146	0x08314E	8	tabela	instrucao_remontada		Power-Macintosh-G3 0x0891C6	5a 01 6e 04 5c 02 5b 01
+0x083278	0x083288	16	tabela	instrucao_remontada		Power-Macintosh-G3 0x0892F8	48 04 4c 04 50 04 54 04 58 04 5c 04 62 01 63 01
+0x08442A	0x08442E	4	instrucao_remontada	instrucao_remontada			58 4f 60 e8
+0x086BDE	0x086BE2	4	instrucao_remontada	instrucao_remontada			4c 00 40 04
+0x087588	0x0875A0	24	instrucao_remontada	instrucao_remontada			00 00 00 00 00 00 00 00 60 ff 00 00 63 2e 00 00 00 00 00 00 00 00 00 00
+0x08830A	0x08830C	2	instrucao_remontada	instrucao_remontada			4e 71
+0x089FCC	0x089FD6	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A020	0x08A022	2	instrucao_remontada	instrucao_remontada			20 4b
+0x08A16E	0x08A174	6	instrucao_remontada	instrucao_remontada			00 00 41 fa 00 1c
+0x08A426	0x08A42C	6	instrucao_remontada	instrucao_remontada			00 00 41 fa 00 22
+0x08A544	0x08A54E	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A58C	0x08A596	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A67C	0x08A686	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A6C4	0x08A6CE	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A7C4	0x08A7CE	10	instrucao_remontada	instrucao_remontada			00 00 00 00 20 4b 22 6e ff f4
+0x08A80E	0x08A81E	16	instrucao_remontada	instrucao_remontada		Quadra-650 0x02BC6E, Power-Macintosh-G3 0x09087E	00 00 20 4b 22 6e ff f4 30 3c 3d ef 34 7c 04 21
+0x08A88E	0x08A890	2	instrucao_remontada	instrucao_remontada			20 4b
+0x08A924	0x08A92A	6	zeros	instrucao_remontada			00 00 00 00 20 4b
+0x08AB00	0x08AB04	4	instrucao_remontada	instrucao_remontada			41 fa 00 2c
+0x08AC08	0x08AC0E	6	instrucao_remontada	instrucao_remontada			20 4b 22 6e ff f4
+0x08AC32	0x08AC3E	12	instrucao_remontada	instrucao_remontada			00 00 00 00 00 00 20 4b 22 6e ff f4
+0x08B786	0x08B788	2	instrucao_remontada	instrucao_remontada			70 00
+0x08B7C2	0x08B7C4	2	instrucao_remontada	instrucao_remontada			70 00
+0x08B84A	0x08B84C	2	instrucao_remontada	instrucao_remontada			70 00
+0x08B886	0x08B888	2	instrucao_remontada	instrucao_remontada			70 00
+0x08E3DA	0x08E3DC	2	instrucao_remontada	instrucao_remontada			22 c6
+0x08EA94	0x08EA9C	8	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x094B04	00 00 00 00 61 00 fe ce
+0x08EAD0	0x08EAD4	4	instrucao_remontada	instrucao_remontada			61 00 fe 96
+0x08EBFA	0x08EC04	10	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x094C6A	00 00 00 00 00 00 61 00 fd 66
+0x08EF7E	0x08EF84	6	instrucao_remontada	instrucao_remontada			00 00 61 00 fc de
+0x08F714	0x08F720	12	instrucao_remontada	instrucao_remontada			4e 71 00 00 00 00 00 00 00 00 00 00
+0x08F760	0x08F770	16	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x0957D0	4e 71 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x091578	0x09157E	6	instrucao_remontada	instrucao_remontada			7c 08 60 00 0b 56
+0x09183A	0x091840	6	instrucao_remontada	instrucao_remontada			08 b8 00 07 09 38
+0x091ECE	0x091ED2	4	instrucao_remontada	instrucao_remontada			4c 03 40 04
+0x092050	0x092056	6	instrucao_remontada	instrucao_remontada			20 55 22 78 08 24
+0x098650	0x098654	4	instrucao_remontada	instrucao_remontada			61 00 fe f6
+0x098688	0x09868C	4	instrucao_remontada	instrucao_remontada			61 00 fe be
+0x0987B2	0x0987BC	10	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x09E822	00 00 00 00 00 00 61 00 fd 8e
+0x098938	0x09893C	4	instrucao_remontada	instrucao_remontada			61 00 fe de
+0x098986	0x09898C	6	instrucao_remontada	instrucao_remontada			00 00 61 00 fe 8e
+0x098AE6	0x098AEC	6	instrucao_remontada	instrucao_remontada			00 00 61 00 fd 2e
+0x0A2668	0x0A266E	6	instrucao_remontada	instrucao_remontada			3d 78 0d 6e 00 16
+0x0A6AF0	0x0A6AF4	4	instrucao_remontada	instrucao_remontada			70 00 60 f2
+0x0B3D8C	0x0B3D94	8	instrucao_remontada	instrucao_remontada			2d 7c 00 00 10 02 00 10
+0x0BFB3E	0x0BFB44	6	instrucao_remontada	instrucao_remontada			30 68 00 18 d0 c8
+0x0BFF9E	0x0BFFAE	16	instrucao_remontada	instrucao_remontada		Power-Macintosh-G3 0x0C61CE	00 00 9e fc 00 32 20 4f 43 fa 01 82 21 49 00 12

@@ -1,0 +1,4 @@
+encoding	header_tag_read	header_adjust	sample_address_relative_to_sound_record	playback_counter_expression	rate_field	compression_id_field
+0x00	0x0BD2DE	0x14	0x2A	long at header+4	header+8	
+0xFF	0x0BD2F6	0x14	0x54	long at header+22	header+8	
+0xFE	0x0BD30E	0x14	0x54	long at header+22 times (word at header+58 >> 3)	header+8	header+56

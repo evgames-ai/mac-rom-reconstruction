@@ -1,0 +1,9 @@
+address	operation	evidence
+0x006334	initialization	publishes base at $202C
+0x006470	slot $130	initial target $0B7080
+0x006474	slot $134	initial target $0B78F0
+0x0B78DA	transfer	reads slot $130 and transfers with RTS
+0x0B78F8	call	BSR to $0B78DA; argument in D0 from +$0C(A6)
+0x0B78FC	result pointer	stores returned A0 in +$0E(A6)
+0x0B7904	result selector	stores D0 through pointer from +$08(A6)
+0x0B790E	transfer	reads slot $134 and transfers with RTS

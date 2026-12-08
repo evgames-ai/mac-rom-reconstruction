@@ -1,0 +1,351 @@
+start	end_exclusive	classification	evidence
+0x0470AC	0x0470B0	instrucao_remontada	A6 carregado em STARTTEST1 $0470A4
+0x0470B0	0x0470B2	instrucao_remontada	fallthrough from 0x0470ac
+0x0470B2	0x0470B6	instrucao_remontada	fallthrough from 0x0470b0
+0x0470B6	0x0470BA	instrucao_remontada	fallthrough from 0x0470b2
+0x0470BA	0x0470BE	instrucao_remontada	fallthrough from 0x0470b6
+0x0470BE	0x0470C2	instrucao_remontada	fallthrough from 0x0470ba
+0x0470C2	0x0470C8	instrucao_remontada	fallthrough from 0x0470be
+0x0470C8	0x0470CA	instrucao_remontada	fallthrough from 0x0470c2
+0x0470CA	0x0470CE	instrucao_remontada	fallthrough from 0x0470c8
+0x0470CE	0x0470D4	instrucao_remontada	fallthrough from 0x0470ca
+0x0470D4	0x0470D8	instrucao_remontada	fallthrough from 0x0470ce
+0x0470D8	0x0470DA	instrucao_remontada	fallthrough from 0x0470d4
+0x0470DA	0x0470DC	instrucao_remontada	A1 carregado em $0470CA antes do salto por A0
+0x0470DC	0x0470E0	instrucao_remontada	fallthrough from 0x0470da
+0x0470E0	0x0470E4	instrucao_remontada	fallthrough from 0x0470dc
+0x0470E4	0x0470E8	instrucao_remontada	direct edge from 0x0470b0
+0x0470E8	0x0470EC	instrucao_remontada	fallthrough from 0x0470e4
+0x0470EC	0x0470EE	instrucao_remontada	fallthrough from 0x0470e8
+0x0470EE	0x0470F2	instrucao_remontada	fallthrough from 0x0470ec
+0x0470F2	0x0470F6	instrucao_remontada	fallthrough from 0x0470ee
+0x0470F6	0x0470FC	instrucao_remontada	fallthrough from 0x0470f2
+0x0470FC	0x047100	instrucao_remontada	fallthrough from 0x0470f6
+0x047100	0x047104	instrucao_remontada	continuacao carregada em $0470F2 antes do salto $0470FC
+0x047104	0x047108	instrucao_remontada	fallthrough from 0x047100
+0x047108	0x04710C	instrucao_remontada	continuacao carregada em $047100 antes do salto $047104
+0x04710C	0x04710E	instrucao_remontada	direct edge from 0x0470ec
+0x04710E	0x047112	instrucao_remontada	fallthrough from 0x04710c
+0x047112	0x047116	instrucao_remontada	fallthrough from 0x04710e
+0x047116	0x04711A	instrucao_remontada	continuacao carregada em $04710E antes do salto $047112
+0x04711A	0x04711E	instrucao_remontada	fallthrough from 0x047116
+0x04711E	0x047120	instrucao_remontada	fallthrough from 0x04711a
+0x047120	0x047124	instrucao_remontada	fallthrough from 0x04711e
+0x047124	0x04712A	instrucao_remontada	fallthrough from 0x047120
+0x04712A	0x04712E	instrucao_remontada	fallthrough from 0x047124
+0x04712E	0x047132	instrucao_remontada	fallthrough from 0x04712a
+0x047132	0x047134	instrucao_remontada	direct edge from 0x04711e
+0x047134	0x047138	instrucao_remontada	fallthrough from 0x047132
+0x047138	0x04713A	instrucao_remontada	fallthrough from 0x047134
+0x04713A	0x04713E	instrucao_remontada	fallthrough from 0x047138
+0x04713E	0x047140	instrucao_remontada	fallthrough from 0x04713a
+0x047140	0x047144	instrucao_remontada	comparação imediata com $FD
+0x047144	0x047146	instrucao_remontada	fallthrough from 0x047140
+0x047146	0x047148	instrucao_remontada	fallthrough from 0x047144
+0x047148	0x04714A	instrucao_remontada	fallthrough from 0x047146
+0x04714A	0x047150	instrucao_remontada	fallthrough from 0x047148
+0x047150	0x047156	instrucao_remontada	fallthrough from 0x04714a
+0x047156	0x04715C	instrucao_remontada	fallthrough from 0x047150
+0x04715C	0x047160	instrucao_remontada	fallthrough from 0x047156
+0x047160	0x047166	instrucao_remontada	fallthrough from 0x04715c
+0x047166	0x04716A	instrucao_remontada	fallthrough from 0x047160
+0x04716A	0x04716E	instrucao_remontada	fallthrough from 0x047166
+0x04716E	0x047174	instrucao_remontada	continuacao carregada em $047166 antes do salto $04716A
+0x047174	0x047176	instrucao_remontada	fallthrough from 0x04716e
+0x047176	0x047178	instrucao_remontada	fallthrough from 0x047174
+0x047178	0x04717A	instrucao_remontada	fallthrough from 0x047176
+0x04717A	0x04717C	instrucao_remontada	fallthrough from 0x047178
+0x04717C	0x047180	instrucao_remontada	fallthrough from 0x04717a
+0x047180	0x047182	instrucao_remontada	direct edge from 0x047174
+0x047182	0x047186	instrucao_remontada	fallthrough from 0x047180
+0x047186	0x04718A	instrucao_remontada	fallthrough from 0x047182
+0x04718A	0x04718E	instrucao_remontada	continuacao carregada em $047182 antes do salto $047186
+0x04718E	0x047192	instrucao_remontada	fallthrough from 0x04718a
+0x047192	0x047194	instrucao_remontada	fallthrough from 0x04718e
+0x047194	0x047198	instrucao_remontada	fallthrough from 0x047192
+0x047198	0x04719C	instrucao_remontada	fallthrough from 0x047194
+0x04719C	0x0471A0	instrucao_remontada	fallthrough from 0x047198
+0x0471A0	0x0471A4	instrucao_remontada	fallthrough from 0x04719c
+0x0471A4	0x0471A6	instrucao_remontada	fallthrough from 0x0471a0
+0x0471A6	0x0471A8	instrucao_remontada	fallthrough from 0x0471a4
+0x0471A8	0x0471AC	instrucao_remontada	direct edge from 0x047192
+0x0471AC	0x0471B0	instrucao_remontada	fallthrough from 0x0471a8
+0x0471B0	0x0471B2	instrucao_remontada	fallthrough from 0x0471ac
+0x0471B2	0x0471B6	instrucao_remontada	fallthrough from 0x0471b0
+0x0471B6	0x0471BA	instrucao_remontada	fallthrough from 0x0471b2
+0x0471BA	0x0471BE	instrucao_remontada	fallthrough from 0x0471b6
+0x0471BE	0x0471C2	instrucao_remontada	fallthrough from 0x0471ba
+0x0471C2	0x0471C4	instrucao_remontada	fallthrough from 0x0471be
+0x0471C4	0x0471C8	instrucao_remontada	fallthrough from 0x0471c2
+0x0471C8	0x0471CC	instrucao_remontada	fallthrough from 0x0471c4
+0x0471CC	0x0471D0	instrucao_remontada	continuacao carregada em $0471C4 antes do salto $0471C8
+0x0471D0	0x0471D2	instrucao_remontada	fallthrough from 0x0471cc
+0x0471D2	0x0471D4	instrucao_remontada	fallthrough from 0x0471d0
+0x0471D4	0x0471D8	instrucao_remontada	fallthrough from 0x0471d2
+0x0471D8	0x0471DC	instrucao_remontada	fallthrough from 0x0471d4
+0x0471DC	0x0471E0	instrucao_remontada	continuacao carregada em $0471D4 antes do salto $0471D8
+0x0471E0	0x0471E2	instrucao_remontada	fallthrough from 0x0471dc
+0x0471E2	0x0471E6	instrucao_remontada	direct edge from 0x04712e
+0x0471E6	0x0471EC	instrucao_remontada	fallthrough from 0x0471e2
+0x0471EC	0x0471F0	instrucao_remontada	fallthrough from 0x0471e6
+0x0471F0	0x0471F4	instrucao_remontada	fallthrough from 0x0471ec
+0x0471F4	0x0471FA	instrucao_remontada	continuacao carregada em $0471EC antes do salto $0471F0
+0x0471FA	0x0471FE	instrucao_remontada	fallthrough from 0x0471f4
+0x0471FE	0x047200	instrucao_remontada	fallthrough from 0x0471fa
+0x047200	0x047202	instrucao_remontada	fallthrough from 0x0471fe
+0x047202	0x047204	instrucao_remontada	fallthrough from 0x047200
+0x047204	0x047208	instrucao_remontada	direct edge from 0x04712a
+0x047208	0x04720C	instrucao_remontada	fallthrough from 0x047204
+0x04720C	0x047210	instrucao_remontada	fallthrough from 0x047208
+0x047210	0x047214	instrucao_remontada	fallthrough from 0x04720c
+0x047214	0x047218	instrucao_remontada	fallthrough from 0x047210
+0x047218	0x04721A	instrucao_remontada	fallthrough from 0x047214
+0x04721A	0x04721C	instrucao_remontada	invalidação de cache de instruções, após teste de CACR
+0x04721C	0x04721E	instrucao_remontada	fallthrough from 0x04721a
+0x04721E	0x047222	instrucao_remontada	direct edge from 0x047218
+0x047222	0x047226	instrucao_remontada	fallthrough from 0x04721e
+0x047226	0x04722A	instrucao_remontada	fallthrough from 0x047222
+0x04722A	0x04722E	instrucao_remontada	fallthrough from 0x047226
+0x04722E	0x047230	instrucao_remontada	fallthrough from 0x04722a
+0x047230	0x047234	instrucao_remontada	fallthrough from 0x04722e
+0x047234	0x047238	instrucao_remontada	fallthrough from 0x047230
+0x047238	0x04723A	instrucao_remontada	continuacao carregada em $047230 antes do salto $047234
+0x04723A	0x04723C	instrucao_remontada	fallthrough from 0x047238
+0x04723C	0x04723E	instrucao_remontada	fallthrough from 0x04723a
+0x04723E	0x047240	instrucao_remontada	fallthrough from 0x04723c
+0x047240	0x047242	instrucao_remontada	fallthrough from 0x04723e
+0x047242	0x047244	instrucao_remontada	fallthrough from 0x047240
+0x047244	0x047248	instrucao_remontada	fallthrough from 0x047242
+0x047248	0x04724A	instrucao_remontada	fallthrough from 0x047244
+0x04724A	0x04724E	instrucao_remontada	fallthrough from 0x047248
+0x04724E	0x047254	instrucao_remontada	fallthrough from 0x04724a
+0x047254	0x047258	instrucao_remontada	fallthrough from 0x04724e
+0x047258	0x04725E	instrucao_remontada	continuacao carregada em $04724A antes do salto $047254
+0x04725E	0x047260	instrucao_remontada	fallthrough from 0x047258
+0x047260	0x047262	instrucao_remontada	fallthrough from 0x04725e
+0x047262	0x047266	instrucao_remontada	fallthrough from 0x047260
+0x047266	0x04726C	instrucao_remontada	fallthrough from 0x047262
+0x04726C	0x047270	instrucao_remontada	fallthrough from 0x047266
+0x047270	0x047272	instrucao_remontada	continuacao carregada em $047262 antes do salto $04726C
+0x047272	0x047276	instrucao_remontada	direct edge from 0x04723e
+0x047276	0x04727C	instrucao_remontada	fallthrough from 0x047272
+0x04727C	0x047280	instrucao_remontada	fallthrough from 0x047276
+0x047280	0x047286	instrucao_remontada	continuacao carregada em $047272 antes do salto $04727C
+0x047286	0x047288	instrucao_remontada	fallthrough from 0x047280
+0x047288	0x04728A	instrucao_remontada	fallthrough from 0x047286
+0x04728A	0x04728E	instrucao_remontada	fallthrough from 0x047288
+0x04728E	0x047294	instrucao_remontada	fallthrough from 0x04728a
+0x047294	0x047298	instrucao_remontada	fallthrough from 0x04728e
+0x047298	0x04729A	instrucao_remontada	direct edge from 0x047248
+0x04729A	0x04729E	instrucao_remontada	fallthrough from 0x047298
+0x04729E	0x0472A2	instrucao_remontada	fallthrough from 0x04729a
+0x0472A2	0x0472A6	instrucao_remontada	continuacao carregada em $04729A antes do salto $04729E
+0x0472A6	0x0472A8	instrucao_remontada	fallthrough from 0x0472a2
+0x0472A8	0x0472AC	instrucao_remontada	fallthrough from 0x0472a6
+0x0472AC	0x0472AE	instrucao_remontada	fallthrough from 0x0472a8
+0x0472AE	0x0472B0	instrucao_remontada	fallthrough from 0x0472ac
+0x0472B0	0x0472B4	instrucao_remontada	fallthrough from 0x0472ae
+0x0472B4	0x0472B8	instrucao_remontada	fallthrough from 0x0472b0
+0x0472B8	0x0472BC	instrucao_remontada	direct edge from 0x0472a6
+0x0472BC	0x0472C0	instrucao_remontada	fallthrough from 0x0472b8
+0x0472C0	0x0472C4	instrucao_remontada	fallthrough from 0x0472bc
+0x0472C4	0x0472C6	instrucao_remontada	continuacao carregada em $0472BC antes do salto $0472C0
+0x0472C6	0x0472CA	instrucao_remontada	fallthrough from 0x0472c4
+0x0472CA	0x0472CC	instrucao_remontada	fallthrough from 0x0472c6
+0x0472CC	0x0472CE	instrucao_remontada	fallthrough from 0x0472ca
+0x0472CE	0x0472D2	instrucao_remontada	fallthrough from 0x0472cc
+0x0472D2	0x0472D6	instrucao_remontada	fallthrough from 0x0472ce
+0x0472D6	0x0472DA	instrucao_remontada	continuacao carregada em $0472CE antes do salto $0472D2
+0x0472DA	0x0472DC	instrucao_remontada	fallthrough from 0x0472d6
+0x0472DC	0x0472E0	instrucao_remontada	fallthrough from 0x0472da
+0x0472E0	0x0472E4	instrucao_remontada	fallthrough from 0x0472dc
+0x0472E4	0x0472E8	instrucao_remontada	direct edge from 0x0472da
+0x0472E8	0x0472EC	instrucao_remontada	fallthrough from 0x0472e4
+0x0472EC	0x0472F2	instrucao_remontada	fallthrough from 0x0472e8
+0x0472F2	0x0472F8	instrucao_remontada	fallthrough from 0x0472ec
+0x0472F8	0x0472FA	instrucao_remontada	fallthrough from 0x0472f2
+0x0472FA	0x0472FE	instrucao_remontada	fallthrough from 0x0472f8
+0x0472FE	0x047304	instrucao_remontada	deslocamento longo para BOOTBEEP6
+0x047304	0x047308	instrucao_remontada	fallthrough from 0x0472fe
+0x047308	0x04730C	instrucao_remontada	continuacao carregada em $0472FA antes do salto $047304
+0x04730C	0x04730E	instrucao_remontada	fallthrough from 0x047308
+0x04730E	0x047312	instrucao_remontada	fallthrough from 0x04730c
+0x047312	0x047316	instrucao_remontada	fallthrough from 0x04730e
+0x047316	0x04731A	instrucao_remontada	continuacao carregada em $04730E antes do salto $047312
+0x04731A	0x04731E	instrucao_remontada	fallthrough from 0x047316
+0x04731E	0x047322	instrucao_remontada	continuacao carregada em $047316 antes do salto $04731A
+0x047322	0x047326	instrucao_remontada	fallthrough from 0x04731e
+0x047326	0x04732A	instrucao_remontada	fallthrough from 0x047322
+0x04732A	0x04732E	instrucao_remontada	continuacao carregada em $047322 antes do salto $047326
+0x04732E	0x047332	instrucao_remontada	fallthrough from 0x04732a
+0x047332	0x047336	instrucao_remontada	fallthrough from 0x04732e
+0x047336	0x047338	instrucao_remontada	continuacao carregada em $04732E antes do salto $047332
+0x047338	0x04733A	instrucao_remontada	fallthrough from 0x047336
+0x04733A	0x04733C	instrucao_remontada	fallthrough from 0x047338
+0x04733C	0x047344	instrucao_remontada	fallthrough from 0x04733a
+0x047344	0x047346	instrucao_remontada	fallthrough from 0x04733c
+0x047346	0x047348	instrucao_remontada	fallthrough from 0x047344
+0x047348	0x04734C	instrucao_remontada	fallthrough from 0x047346
+0x04734C	0x047350	instrucao_remontada	direct edge from 0x047338
+0x047350	0x047354	instrucao_remontada	fallthrough from 0x04734c
+0x047354	0x047356	instrucao_remontada	fallthrough from 0x047350
+0x047356	0x047358	instrucao_remontada	fallthrough from 0x047354
+0x047358	0x04735A	instrucao_remontada	fallthrough from 0x047356
+0x04735A	0x04735E	instrucao_remontada	fallthrough from 0x047358
+0x04735E	0x047360	instrucao_remontada	fallthrough from 0x04735a
+0x047360	0x047362	instrucao_remontada	fallthrough from 0x04735e
+0x047362	0x047364	instrucao_remontada	fallthrough from 0x047360
+0x047364	0x047366	instrucao_remontada	fallthrough from 0x047362
+0x047366	0x047368	instrucao_remontada	fallthrough from 0x047364
+0x047368	0x04736A	instrucao_remontada	fallthrough from 0x047366
+0x04736A	0x04736C	instrucao_remontada	fallthrough from 0x047368
+0x04736C	0x04736E	instrucao_remontada	fallthrough from 0x04736a
+0x04736E	0x047370	instrucao_remontada	fallthrough from 0x04736c
+0x047370	0x047372	instrucao_remontada	fallthrough from 0x04736e
+0x047372	0x047376	instrucao_remontada	fallthrough from 0x047370
+0x047376	0x04737A	instrucao_remontada	fallthrough from 0x047372
+0x04737A	0x04737C	instrucao_remontada	continuacao carregada em $047372 antes do salto $047376
+0x04737C	0x04737E	instrucao_remontada	fallthrough from 0x04737a
+0x04737E	0x047382	instrucao_remontada	fallthrough from 0x04737c
+0x047382	0x047384	instrucao_remontada	fallthrough from 0x04737e
+0x047384	0x047386	instrucao_remontada	fallthrough from 0x047382
+0x047386	0x04738A	instrucao_remontada	direct edge from 0x04735e
+0x04738A	0x04738C	instrucao_remontada	fallthrough from 0x047386
+0x04738C	0x04738E	instrucao_remontada	fallthrough from 0x04738a
+0x04738E	0x047392	instrucao_remontada	fallthrough from 0x04738c
+0x047392	0x047396	instrucao_remontada	fallthrough from 0x04738e
+0x047396	0x047398	instrucao_remontada	continuacao carregada em $04738E antes do salto $047392
+0x047398	0x04739C	instrucao_remontada	fallthrough from 0x047396
+0x04739C	0x0473A0	instrucao_remontada	direct edge from 0x047348
+0x0473A0	0x0473A4	instrucao_remontada	fallthrough from 0x04739c
+0x0473A4	0x0473A8	instrucao_remontada	continuacao carregada em $04739C antes do salto $0473A0
+0x0473A8	0x0473AE	instrucao_remontada	fallthrough from 0x0473a4
+0x0473AE	0x0473B2	instrucao_remontada	fallthrough from 0x0473a8
+0x0473B2	0x0473B4	instrucao_remontada	fallthrough from 0x0473ae
+0x0473B4	0x0473B8	instrucao_remontada	fallthrough from 0x0473b2
+0x0473B8	0x0473BE	instrucao_remontada	fallthrough from 0x0473b4
+0x0473BE	0x0473C0	instrucao_remontada	fallthrough from 0x0473b8
+0x0473C0	0x0473C6	instrucao_remontada	fallthrough from 0x0473be
+0x0473C6	0x0473CA	instrucao_remontada	fallthrough from 0x0473c0
+0x0473CA	0x0473CC	instrucao_remontada	fallthrough from 0x0473c6
+0x0473CC	0x0473CE	instrucao_remontada	fallthrough from 0x0473ca
+0x0473CE	0x0473D0	instrucao_remontada	fallthrough from 0x0473cc
+0x0473D0	0x0473D8	instrucao_remontada	fallthrough from 0x0473ce
+0x0473D8	0x0473DA	instrucao_remontada	fallthrough from 0x0473d0
+0x0473DA	0x0473DE	instrucao_remontada	fallthrough from 0x0473d8
+0x0473DE	0x0473E2	instrucao_remontada	fallthrough from 0x0473da
+0x0473E2	0x0473E6	instrucao_remontada	fallthrough from 0x0473de
+0x0473E6	0x0473EA	instrucao_remontada	fallthrough from 0x0473e2
+0x0473EA	0x0473EC	instrucao_remontada	fallthrough from 0x0473e6
+0x0473EC	0x0473EE	instrucao_remontada	fallthrough from 0x0473ea
+0x0473EE	0x0473F2	instrucao_remontada	fallthrough from 0x0473ec
+0x0473F2	0x0473F8	instrucao_remontada	fallthrough from 0x0473ee
+0x0473F8	0x0473FA	instrucao_remontada	fallthrough from 0x0473f2
+0x0473FA	0x0473FE	instrucao_remontada	fallthrough from 0x0473f8
+0x0473FE	0x047402	instrucao_remontada	fallthrough from 0x0473fa
+0x047402	0x047406	instrucao_remontada	fallthrough from 0x0473fe
+0x047406	0x04740C	instrucao_remontada	fallthrough from 0x047402
+0x04740C	0x047410	instrucao_remontada	fallthrough from 0x047406
+0x047410	0x047414	instrucao_remontada	continuacao carregada em $047402 antes do salto $04740C
+0x047414	0x04741A	instrucao_remontada	fallthrough from 0x047410
+0x04741A	0x04741C	instrucao_remontada	fallthrough from 0x047414
+0x04741C	0x047420	instrucao_remontada	fallthrough from 0x04741a
+0x047420	0x047426	instrucao_remontada	fallthrough from 0x04741c
+0x047426	0x047428	instrucao_remontada	fallthrough from 0x047420
+0x047428	0x04742C	instrucao_remontada	fallthrough from 0x047426
+0x04742C	0x04742E	instrucao_remontada	fallthrough from 0x047428
+0x04742E	0x047432	instrucao_remontada	fallthrough from 0x04742c
+0x047432	0x047436	instrucao_remontada	fallthrough from 0x04742e
+0x047436	0x04743A	instrucao_remontada	fallthrough from 0x047432
+0x04743A	0x04743E	instrucao_remontada	fallthrough from 0x047436
+0x04743E	0x047440	instrucao_remontada	fallthrough from 0x04743a
+0x047440	0x047446	instrucao_remontada	fallthrough from 0x04743e
+0x047446	0x04744A	instrucao_remontada	fallthrough from 0x047440
+0x04744A	0x04744E	instrucao_remontada	fallthrough from 0x047446
+0x04744E	0x047450	instrucao_remontada	fallthrough from 0x04744a
+0x047450	0x047452	instrucao_remontada	fallthrough from 0x04744e
+0x047452	0x047454	instrucao_remontada	fallthrough from 0x047450
+0x047454	0x047458	instrucao_remontada	fallthrough from 0x047452
+0x047458	0x04745C	instrucao_remontada	fallthrough from 0x047454
+0x04745C	0x047460	instrucao_remontada	fallthrough from 0x047458
+0x047460	0x047462	instrucao_remontada	fallthrough from 0x04745c
+0x047462	0x047466	instrucao_remontada	fallthrough from 0x047460
+0x047466	0x04746A	instrucao_remontada	fallthrough from 0x047462
+0x04746A	0x04746E	instrucao_remontada	fallthrough from 0x047466
+0x04746E	0x047472	instrucao_remontada	fallthrough from 0x04746a
+0x047472	0x047476	instrucao_remontada	fallthrough from 0x04746e
+0x047476	0x04747A	instrucao_remontada	fallthrough from 0x047472
+0x04747A	0x047480	instrucao_remontada	direct edge from 0x0473f2
+0x047480	0x047482	instrucao_remontada	fallthrough from 0x04747a
+0x047482	0x047486	instrucao_remontada	fallthrough from 0x047480
+0x047486	0x04748A	instrucao_remontada	fallthrough from 0x047482
+0x04748A	0x04748E	instrucao_remontada	fallthrough from 0x047486
+0x04748E	0x047490	instrucao_remontada	fallthrough from 0x04748a
+0x047490	0x047494	instrucao_remontada	fallthrough from 0x04748e
+0x047494	0x047498	instrucao_remontada	fallthrough from 0x047490
+0x047498	0x04749A	instrucao_remontada	fallthrough from 0x047494
+0x04749A	0x04749E	instrucao_remontada	fallthrough from 0x047498
+0x04749E	0x0474A4	instrucao_remontada	fallthrough from 0x04749a
+0x0474A4	0x0474A6	instrucao_remontada	fallthrough from 0x04749e
+0x0474A6	0x0474A8	instrucao_remontada	fallthrough from 0x0474a4
+0x0474A8	0x0474AA	instrucao_remontada	fallthrough from 0x0474a6
+0x0474AA	0x0474AE	instrucao_remontada	fallthrough from 0x0474a8
+0x0474AE	0x0474B4	instrucao_remontada	fallthrough from 0x0474aa
+0x0474B4	0x0474B8	instrucao_remontada	fallthrough from 0x0474ae
+0x0474B8	0x0474BA	instrucao_remontada	continuacao carregada em $0474AA antes do salto $0474B4
+0x0474BA	0x0474BE	instrucao_remontada	direct edge from 0x047498
+0x0474BE	0x0474C4	instrucao_remontada	fallthrough from 0x0474ba
+0x0474C4	0x0474C8	instrucao_remontada	fallthrough from 0x0474be
+0x0474C8	0x0474CA	instrucao_remontada	direct edge from 0x047332
+0x0474CA	0x0474CC	instrucao_remontada	fallthrough from 0x0474c8
+0x0474CC	0x0474D0	instrucao_remontada	fallthrough from 0x0474ca
+0x0474D0	0x0474D4	instrucao_remontada	fallthrough from 0x0474cc
+0x0474D4	0x0474D8	instrucao_remontada	continuacao carregada em $0474CC antes do salto $0474D0
+0x0474D8	0x0474DC	instrucao_remontada	fallthrough from 0x0474d4
+0x0474DC	0x0474DE	instrucao_remontada	fallthrough from 0x0474d8
+0x0474DE	0x0474E2	instrucao_remontada	fallthrough from 0x0474dc
+0x0474E2	0x0474E4	instrucao_remontada	fallthrough from 0x0474de
+0x0474E4	0x0474EA	instrucao_remontada	fallthrough from 0x0474e2
+0x0474EA	0x0474EE	instrucao_remontada	fallthrough from 0x0474e4
+0x0474EE	0x0474F2	instrucao_remontada	fallthrough from 0x0474ea
+0x0474F2	0x0474F4	instrucao_remontada	fallthrough from 0x0474ee
+0x0474F4	0x0474F8	instrucao_remontada	fallthrough from 0x0474f2
+0x0474F8	0x0474FA	instrucao_remontada	fallthrough from 0x0474f4
+0x0474FA	0x0474FC	instrucao_remontada	fallthrough from 0x0474f8
+0x0474FC	0x047500	instrucao_remontada	fallthrough from 0x0474fa
+0x047500	0x047502	instrucao_remontada	fallthrough from 0x0474fc
+0x047502	0x047504	instrucao_remontada	fallthrough from 0x047500
+0x047504	0x04750A	instrucao_remontada	fallthrough from 0x047502
+0x04750A	0x04750C	instrucao_remontada	fallthrough from 0x047504
+0x04750C	0x04750E	instrucao_remontada	fallthrough from 0x04750a
+0x04750E	0x047510	instrucao_remontada	fallthrough from 0x04750c
+0x047510	0x047512	instrucao_remontada	fallthrough from 0x04750e
+0x047512	0x047516	instrucao_remontada	A6 carregado em $0474F4 antes das escritas de teste
+0x047516	0x047518	instrucao_remontada	fallthrough from 0x047512
+0x047518	0x04751C	instrucao_remontada	direct edge from 0x0474e2
+0x04751C	0x04751E	instrucao_remontada	fallthrough from 0x047518
+0x04751E	0x047524	instrucao_remontada	fallthrough from 0x04751c
+0x047524	0x047528	instrucao_remontada	fallthrough from 0x04751e
+0x047528	0x04752C	instrucao_remontada	fallthrough from 0x047524
+0x04752C	0x04752E	instrucao_remontada	fallthrough from 0x047528
+0x04752E	0x047530	instrucao_remontada	fallthrough from 0x04752c
+0x047530	0x047534	instrucao_remontada	fallthrough from 0x04752e
+0x047534	0x04753A	instrucao_remontada	fallthrough from 0x047530
+0x04753A	0x04753E	instrucao_remontada	fallthrough from 0x047534
+0x04753E	0x047540	instrucao_remontada	fallthrough from 0x04753a
+0x047540	0x047542	instrucao_remontada	fallthrough from 0x04753e
+0x047542	0x047546	instrucao_remontada	fallthrough from 0x047540
+0x047546	0x047548	instrucao_remontada	fallthrough from 0x047542
+0x047548	0x04754A	instrucao_remontada	fallthrough from 0x047546
+0x04754A	0x04754E	instrucao_remontada	fallthrough from 0x047548
+0x04754E	0x047550	instrucao_remontada	fallthrough from 0x04754a
+0x047550	0x047552	instrucao_remontada	fallthrough from 0x04754e
+0x047552	0x047554	instrucao_remontada	fallthrough from 0x047550
+0x047554	0x047556	instrucao_remontada	A6 carregado em $04753A antes das leituras de teste
+0x047556	0x047558	instrucao_remontada	fallthrough from 0x047554
+0x047558	0x04755C	instrucao_remontada	direct edge from 0x047516
+0x04755C	0x04755E	instrucao_remontada	fallthrough from 0x047558
+0x04755E	0x047562	instrucao_remontada	fallthrough from 0x04755c
+0x047562	0x047564	instrucao_remontada	fallthrough from 0x04755e
+0x047564	0x047566	instrucao_remontada	fallthrough from 0x047562
+0x047566	0x047568	instrucao_remontada	fallthrough from 0x047564

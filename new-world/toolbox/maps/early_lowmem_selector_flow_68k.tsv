@@ -1,0 +1,19 @@
+instruction	destination	decoded_operand	status
+0x02E12E	0x02E6C0	selector 1 via JMP at $0769EC	novo destino
+0x02E130	0x02E1E2	selector 2 via JMP at $0769EC	novo destino
+0x02E132	0x02E240	selector 3 via JMP at $0769EC	novo destino
+0x02E134	0x02E2D0	selector 4 via JMP at $0769EC	novo destino
+0x02E136	0x02E362	selector 5 via JMP at $0769EC	novo destino
+0x02E138	0x02E3A6	selector 6 via JMP at $0769EC	novo destino
+0x02E13A	0x02E400	selector 7 via JMP at $0769EC	novo destino
+0x02E13C	0x02E472	selector 8 via JMP at $0769EC	novo destino
+0x02E13E	0x02E4B6	selector 9 via JMP at $0769EC	novo destino
+0x02E140	0x02E4F6	selector 10 via JMP at $0769EC	novo destino
+0x02E142	0x02E53C	selector 11 via JMP at $0769EC	novo destino
+0x02E144	0x02E5A8	selector 12 via JMP at $0769EC	novo destino
+0x02E146	0x02E5EA	selector 13 via JMP at $0769EC	novo destino
+0x02E148	0x02E682	selector 14 via JMP at $0769EC	novo destino
+0x02E14A	0x02EAFC	selector 15 via JMP at $0769EC	novo destino
+0x02E14C	0x02E70C	selector 16 via JMP at $0769EC	novo destino
+0x02E14E	0x02E73C	selector 17 via JMP at $0769EC	novo destino
+0x02E150	0x02E76C	selector 18 via JMP at $0769EC	novo destino

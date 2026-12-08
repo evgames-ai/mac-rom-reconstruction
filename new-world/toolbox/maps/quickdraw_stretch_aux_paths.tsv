@@ -1,0 +1,4 @@
+start	end_exclusive	symbol	evidence
+0x097BBE	0x097C36	QDStretchAuxFirst	Primeiro deslocamento em $097BB2. Carregado pelo LEA $0976DC e salvo em −$2D0(A6) em $0976E4. A chamada por A0 usa o endereço recuperado em $09798E–$097994. Extrai bits de origem, pondera contribuições por componente e escreve uma longword por grupo.
+0x097C36	0x097CF8	QDStretchAuxSecond	Segundo deslocamento em $097BB6, mesmo caminho de despacho. Tem retornos antecipados sem dados e corpo de composição no meio.
+0x097CF8	0x097D7C	QDStretchAuxThird	Terceiro deslocamento em $097BBA, mesmo caminho de despacho. O laço repete até DBF em $097D76 e retorna em $097D7A.

@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x000366	0x000376	estrutura	LEA em $000326 carrega padrão de 16 bytes comparado em CMPM/DBNE em $000330–$000332
+0x000376	0x00037E	estrutura	A1 após as quatro comparações aponta para seletor de WriteXPRAM e payload Gone usados em $000346–$00034A
+0x000390	0x000397	estrutura	LEA em $000380 grava string Pascal .EDisk no campo ioNamePtr +18 em $000384 antes de OPEN
+0x000397	0x0003A8	preenchimento	17 zeros após nome Pascal
+0x00050A	0x000518	estrutura	SETUPSYSAPPZONE passa este bloco por A0 à trap INITZONE
+0x000518	0x000522	estrutura	quando os bits 2 e 4 de $1EFC estão ativos, LEA $0004CE fornece este bloco alternativo a INITZONE
+0x0010E6	0x0010EE	estrutura	INITCRSRMGR copia oito bytes de $0010E6 para a estrutura de movimento em $001090–$00109A
+0x0010EE	0x0010F0	preenchimento	dois zeros após os bytes copiados
+0x00B30A	0x00B30E	estrutura	LEA em $00B2C0 fornece assinatura de quatro bytes comparada com PRAM em $00B2C8
+0x00B30E	0x00B322	preenchimento	vinte zeros após a assinatura
+0x01C5A0	0x01C5AC	tabela	três coeficientes FRACMUL lidos por LEA $01C55E e D4 decrescente em $01C56C–$01C57E
+0x01C5AC	0x01C5BC	tabela	quatro coeficientes FRACMUL lidos por LEA $01C566 e D4 decrescente em $01C56C–$01C57E
+0x01C662	0x01C67A	tabela	seis coeficientes de FIXATAN2 carregados por LEA $01C60E e lidos em $01C612–$01C626
+0x021290	0x02129A	estrutura	PEA em $02124E fornece 100 em formato extended para PACK4 seletor 6
+0x02129A	0x0212A2	texto	string C nan(17) terminada em zero
+0x0212A2	0x0212A8	preenchimento	seis zeros após nan(17)

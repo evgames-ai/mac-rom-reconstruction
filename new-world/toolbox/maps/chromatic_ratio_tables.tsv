@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x058870	0x0588CC	tabela	23 longwords big-endian; fórmula round(2^(30+(i-11)/12)); $055DDE lê índice escalado por 4 e $055DE8 chama FracMul
+0x0588D0	0x058950	tabela	128 octetos não decrescentes de 128 a 255, após longword nula e antes do código em $058950; fórmula em aberto; leitores indexados em $055002 e $055024

@@ -1,0 +1,133 @@
+driver	entry	selector	encoding	table_word_or_branch	target	table_base	dispatch	bounds_or_comparison	assembly_symbol
+RBV1	Control	0	indexed_word_offset	0x0FA7D8	0x0FA7F8	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA7F8
+RBV1	Control	1	indexed_word_offset	0x0FA7DA	0x0FA7F0	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA7F0
+RBV1	Control	2	indexed_word_offset	0x0FA7DC	0x0FA81A	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA81A
+RBV1	Control	3	indexed_word_offset	0x0FA7DE	0x0FA88A	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA88A
+RBV1	Control	4	indexed_word_offset	0x0FA7E0	0x0FA9CE	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA9CE
+RBV1	Control	5	indexed_word_offset	0x0FA7E2	0x0FAA98	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FAA98
+RBV1	Control	6	indexed_word_offset	0x0FA7E4	0x0FAAB6	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FAAB6
+RBV1	Control	7	indexed_word_offset	0x0FA7E6	0x0FAAD4	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FAAD4
+RBV1	Control	8	indexed_word_offset	0x0FA7E8	0x0FA7EC	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FA7EC
+RBV1	Control	9	indexed_word_offset	0x0FA7EA	0x0FAB3A	0x0FA7D8	0x0FA7D4	0x0FA7CA	NuBus_RBV1_Selector_0FAB3A
+RBV1	Status	0	indexed_word_offset	0x0FABAC	0x0FABC0	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FABC0
+RBV1	Status	1	indexed_word_offset	0x0FABAE	0x0FABC0	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FABC0
+RBV1	Status	2	indexed_word_offset	0x0FABB0	0x0FABCC	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FABCC
+RBV1	Status	3	indexed_word_offset	0x0FABB2	0x0FABDA	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FABDA
+RBV1	Status	4	indexed_word_offset	0x0FABB4	0x0FAC6C	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FAC6C
+RBV1	Status	5	indexed_word_offset	0x0FABB6	0x0FAC80	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FAC80
+RBV1	Status	6	indexed_word_offset	0x0FABB8	0x0FAC9C	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FAC9C
+RBV1	Status	7	indexed_word_offset	0x0FABBA	0x0FACAA	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FACAA
+RBV1	Status	8	indexed_word_offset	0x0FABBC	0x0FACAE	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FACAE
+RBV1	Status	9	indexed_word_offset	0x0FABBE	0x0FACB6	0x0FABAC	0x0FABA8	0x0FAB9C	NuBus_RBV1_Selector_0FACB6
+V8	Control	0	indexed_word_offset	0x0FAF5C	0x0FAF7C	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FAF7C
+V8	Control	1	indexed_word_offset	0x0FAF5E	0x0FAF74	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FAF74
+V8	Control	2	indexed_word_offset	0x0FAF60	0x0FAF9E	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FAF9E
+V8	Control	3	indexed_word_offset	0x0FAF62	0x0FB008	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB008
+V8	Control	4	indexed_word_offset	0x0FAF64	0x0FB168	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB168
+V8	Control	5	indexed_word_offset	0x0FAF66	0x0FB23E	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB23E
+V8	Control	6	indexed_word_offset	0x0FAF68	0x0FB268	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB268
+V8	Control	7	indexed_word_offset	0x0FAF6A	0x0FB27A	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB27A
+V8	Control	8	indexed_word_offset	0x0FAF6C	0x0FB2F0	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB2F0
+V8	Control	9	indexed_word_offset	0x0FAF6E	0x0FB308	0x0FAF5C	0x0FAF58	0x0FAF4E	NuBus_V8_Selector_0FB308
+V8	Control	128	direct_equality_branch	0x0FAF40	0x0FB334		0x0FAF40	0x0FAF3A	NuBus_V8_Selector_0FB334
+V8	Status	0	indexed_word_offset	0x0FB3AA	0x0FB3BE	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB3BE
+V8	Status	1	indexed_word_offset	0x0FB3AC	0x0FB3BE	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB3BE
+V8	Status	2	indexed_word_offset	0x0FB3AE	0x0FB3CA	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB3CA
+V8	Status	3	indexed_word_offset	0x0FB3B0	0x0FB3D8	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB3D8
+V8	Status	4	indexed_word_offset	0x0FB3B2	0x0FB456	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB456
+V8	Status	5	indexed_word_offset	0x0FB3B4	0x0FB46A	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB46A
+V8	Status	6	indexed_word_offset	0x0FB3B6	0x0FB47A	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB47A
+V8	Status	7	indexed_word_offset	0x0FB3B8	0x0FB488	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB488
+V8	Status	8	indexed_word_offset	0x0FB3BA	0x0FB48C	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB48C
+V8	Status	9	indexed_word_offset	0x0FB3BC	0x0FB494	0x0FB3AA	0x0FB3A6	0x0FB39A	NuBus_V8_Selector_0FB494
+DAFB	Control	0	indexed_word_offset	0x0FBA90	0x0FBAB2	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBAB2
+DAFB	Control	1	indexed_word_offset	0x0FBA92	0x0FBAA8	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBAA8
+DAFB	Control	2	indexed_word_offset	0x0FBA94	0x0FBAD8	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBAD8
+DAFB	Control	3	indexed_word_offset	0x0FBA96	0x0FBBD0	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBBD0
+DAFB	Control	4	indexed_word_offset	0x0FBA98	0x0FBDD4	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBDD4
+DAFB	Control	5	indexed_word_offset	0x0FBA9A	0x0FBEB6	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBEB6
+DAFB	Control	6	indexed_word_offset	0x0FBA9C	0x0FBEDE	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBEDE
+DAFB	Control	7	indexed_word_offset	0x0FBA9E	0x0FBEFC	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBEFC
+DAFB	Control	8	indexed_word_offset	0x0FBAA0	0x0FBF7E	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBF7E
+DAFB	Control	9	indexed_word_offset	0x0FBAA2	0x0FBF8C	0x0FBA90	0x0FBA8C	0x0FBA82	NuBus_DAFB_Selector_0FBF8C
+DAFB	Control	128	direct_equality_branch	0x0FBA66	0x0FC018		0x0FBA66	0x0FBA62	NuBus_DAFB_Selector_0FC018
+DAFB	Control	129	direct_equality_branch	0x0FBA6E	0x0FC0B4		0x0FBA6E	0x0FBA6A	NuBus_DAFB_Selector_0FC0B4
+DAFB	Control	130	direct_equality_branch	0x0FBA76	0x0FC12C		0x0FBA76	0x0FBA72	NuBus_DAFB_Selector_0FC12C
+DAFB	Control	131	direct_equality_branch	0x0FBA7E	0x0FC198		0x0FBA7E	0x0FBA7A	NuBus_DAFB_Selector_0FC198
+DAFB	Status	0	indexed_word_offset	0x0FC30A	0x0FC31E	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC31E
+DAFB	Status	1	indexed_word_offset	0x0FC30C	0x0FC31E	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC31E
+DAFB	Status	2	indexed_word_offset	0x0FC30E	0x0FC32C	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC32C
+DAFB	Status	3	indexed_word_offset	0x0FC310	0x0FC33C	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC33C
+DAFB	Status	4	indexed_word_offset	0x0FC312	0x0FC40A	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC40A
+DAFB	Status	5	indexed_word_offset	0x0FC314	0x0FC420	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC420
+DAFB	Status	6	indexed_word_offset	0x0FC316	0x0FC432	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC432
+DAFB	Status	7	indexed_word_offset	0x0FC318	0x0FC440	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC440
+DAFB	Status	8	indexed_word_offset	0x0FC31A	0x0FC444	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC444
+DAFB	Status	9	indexed_word_offset	0x0FC31C	0x0FC44C	0x0FC30A	0x0FC306	0x0FC2FC	NuBus_DAFB_Selector_0FC44C
+DAFB	Status	128	direct_equality_branch	0x0FC2E0	0x0FC470		0x0FC2E0	0x0FC2DC	NuBus_DAFB_Selector_0FC470
+DAFB	Status	129	direct_equality_branch	0x0FC2E8	0x0FC486		0x0FC2E8	0x0FC2E4	NuBus_DAFB_Selector_0FC486
+DAFB	Status	130	direct_equality_branch	0x0FC2F0	0x0FC4C6		0x0FC2F0	0x0FC2EC	NuBus_DAFB_Selector_0FC4C6
+DAFB	Status	131	direct_equality_branch	0x0FC2F8	0x0FC4EA		0x0FC2F8	0x0FC2F4	NuBus_DAFB_Selector_0FC4EA
+TIM	Control	-1	indexed_word_offset	0x0FCD24	0x0FCD48	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD48
+TIM	Control	0	indexed_word_offset	0x0FCD26	0x0FCD4C	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD4C
+TIM	Control	1	indexed_word_offset	0x0FCD28	0x0FCD3E	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3E
+TIM	Control	2	indexed_word_offset	0x0FCD2A	0x0FCD64	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD64
+TIM	Control	3	indexed_word_offset	0x0FCD2C	0x0FCD3A	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3A
+TIM	Control	4	indexed_word_offset	0x0FCD2E	0x0FCD3A	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3A
+TIM	Control	5	indexed_word_offset	0x0FCD30	0x0FCD76	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD76
+TIM	Control	6	indexed_word_offset	0x0FCD32	0x0FCD3A	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3A
+TIM	Control	7	indexed_word_offset	0x0FCD34	0x0FCD82	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD82
+TIM	Control	8	indexed_word_offset	0x0FCD36	0x0FCD3A	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3A
+TIM	Control	9	indexed_word_offset	0x0FCD38	0x0FCD3A	0x0FCD24	0x0FCD20	0x0FCD16	NuBus_TIM_Selector_0FCD3A
+TIM	Status	0	indexed_word_offset	0x0FCE0C	0x0FCE20	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE20
+TIM	Status	1	indexed_word_offset	0x0FCE0E	0x0FCE20	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE20
+TIM	Status	2	indexed_word_offset	0x0FCE10	0x0FCE2E	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE2E
+TIM	Status	3	indexed_word_offset	0x0FCE12	0x0FCE3C	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE3C
+TIM	Status	4	indexed_word_offset	0x0FCE14	0x0FCE9C	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE9C
+TIM	Status	5	indexed_word_offset	0x0FCE16	0x0FCEAE	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCEAE
+TIM	Status	6	indexed_word_offset	0x0FCE18	0x0FCE20	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE20
+TIM	Status	7	indexed_word_offset	0x0FCE1A	0x0FCEBE	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCEBE
+TIM	Status	8	indexed_word_offset	0x0FCE1C	0x0FCE20	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCE20
+TIM	Status	9	indexed_word_offset	0x0FCE1E	0x0FCED2	0x0FCE0C	0x0FCE08	0x0FCDFE	NuBus_TIM_Selector_0FCED2
+DBLite	Control	0	indexed_word_offset	0x0FD056	0x0FD0DA	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0DA
+DBLite	Control	1	indexed_word_offset	0x0FD058	0x0FD0F4	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0F4
+DBLite	Control	2	indexed_word_offset	0x0FD05A	0x0FD0F8	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0F8
+DBLite	Control	3	indexed_word_offset	0x0FD05C	0x0FD0D8	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Control	4	indexed_word_offset	0x0FD05E	0x0FD0D8	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Control	5	indexed_word_offset	0x0FD060	0x0FD12C	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD12C
+DBLite	Control	6	indexed_word_offset	0x0FD062	0x0FD0D8	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Control	7	indexed_word_offset	0x0FD064	0x0FD144	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD144
+DBLite	Control	133	sparse_word_offset	0x0FD068	0x0FD35A	0x0FD056	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD35A
+DBLite	Status	0	indexed_word_offset	0x0FD076	0x0FD0D8	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Status	1	indexed_word_offset	0x0FD078	0x0FD0D8	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Status	2	indexed_word_offset	0x0FD07A	0x0FD176	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD176
+DBLite	Status	3	indexed_word_offset	0x0FD07C	0x0FD192	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD192
+DBLite	Status	4	indexed_word_offset	0x0FD07E	0x0FD24C	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD24C
+DBLite	Status	5	indexed_word_offset	0x0FD080	0x0FD25C	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD25C
+DBLite	Status	6	indexed_word_offset	0x0FD082	0x0FD0D8	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Status	7	indexed_word_offset	0x0FD084	0x0FD26A	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD26A
+DBLite	Status	8	indexed_word_offset	0x0FD086	0x0FD0D8	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD0D8
+DBLite	Status	9	indexed_word_offset	0x0FD088	0x0FD278	0x0FD076	0x0FD0C4	0x0FD094	NuBus_DBLite_Selector_0FD278
+Sonora	Control	0	indexed_word_offset	0x0FD5DE	0x0FD600	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD600
+Sonora	Control	1	indexed_word_offset	0x0FD5E0	0x0FD5F6	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD5F6
+Sonora	Control	2	indexed_word_offset	0x0FD5E2	0x0FD626	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD626
+Sonora	Control	3	indexed_word_offset	0x0FD5E4	0x0FD6D4	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD6D4
+Sonora	Control	4	indexed_word_offset	0x0FD5E6	0x0FD840	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD840
+Sonora	Control	5	indexed_word_offset	0x0FD5E8	0x0FD922	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD922
+Sonora	Control	6	indexed_word_offset	0x0FD5EA	0x0FD94A	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD94A
+Sonora	Control	7	indexed_word_offset	0x0FD5EC	0x0FD968	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD968
+Sonora	Control	8	indexed_word_offset	0x0FD5EE	0x0FD9D4	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD9D4
+Sonora	Control	9	indexed_word_offset	0x0FD5F0	0x0FD9E2	0x0FD5DE	0x0FD5DA	0x0FD5D0	NuBus_Sonora_Selector_0FD9E2
+Sonora	Control	129	direct_equality_branch	0x0FD5C4	0x0FDA52		0x0FD5C4	0x0FD5C0	NuBus_Sonora_Selector_0FDA52
+Sonora	Control	131	direct_equality_branch	0x0FD5CC	0x0FDB9C		0x0FD5CC	0x0FD5C8	NuBus_Sonora_Selector_0FDB9C
+Sonora	Status	0	indexed_word_offset	0x0FDC8E	0x0FDCA2	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDCA2
+Sonora	Status	1	indexed_word_offset	0x0FDC90	0x0FDCA2	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDCA2
+Sonora	Status	2	indexed_word_offset	0x0FDC92	0x0FDCB0	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDCB0
+Sonora	Status	3	indexed_word_offset	0x0FDC94	0x0FDCBE	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDCBE
+Sonora	Status	4	indexed_word_offset	0x0FDC96	0x0FDD66	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDD66
+Sonora	Status	5	indexed_word_offset	0x0FDC98	0x0FDD7C	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDD7C
+Sonora	Status	6	indexed_word_offset	0x0FDC9A	0x0FDD8C	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDD8C
+Sonora	Status	7	indexed_word_offset	0x0FDC9C	0x0FDD9A	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDD9A
+Sonora	Status	8	indexed_word_offset	0x0FDC9E	0x0FDD9E	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDD9E
+Sonora	Status	9	indexed_word_offset	0x0FDCA0	0x0FDDA6	0x0FDC8E	0x0FDC8A	0x0FDC80	NuBus_Sonora_Selector_0FDDA6
+Sonora	Status	131	direct_equality_branch	0x0FDC7C	0x0FDDCA		0x0FDC7C	0x0FDC78	NuBus_Sonora_Selector_0FDDCA

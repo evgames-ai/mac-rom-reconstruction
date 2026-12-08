@@ -1,0 +1,126 @@
+start	end_exclusive	bytes	source	source_annotation	objdump_68040_candidate	evidence
+0x000A80	0x000A88	4c 3c 30 03 00 00 00 03	boot.s:764	mulu.l #$3, d3	mulul #3,%d3	desmontagem anotada; codificação preservada por diretiva
+0x0049B2	0x0049B8	30 3b 33 20 00 20			movew %pc@(0x49d4,%d3:w:2),%d0	MOVE.W indexado com extensão completa lê tabela RPU já comprovada em $0049D4
+0x004DB4	0x004DBA	21 8c 35 a5 0c 28	hardware.s:2370	movel %a4,@(c28)@(0,%d3:w:4)	movel %a4,@(c28)@(0,%d3:w:4)	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a4,@(c28)@(0,%d3:w:4)
+0x00510C	0x005112	4e b0 81 e1 0d 9c	hardware.s:2713		jsr @(d9c)@(0)	JSR indireto via ponteiro em $0D9C no fluxo rastreado
+0x005144	0x00514A	4e f0 81 e1 06 1c	hardware.s:2733		jmp @(61c)@(0)	JMP indireto pelo ponteiro em $061C no fluxo rastreado
+0x006E40	0x006E48	43 f0 05 a6 0d 04 00 40	hardware.s:5044	lea.l ([$d04], d0.w * 4, $40), a1	lea @(d04)@(40,%d0:w:4),%a1	desmontagem anotada; codificação preservada por diretiva
+0x006EEC	0x006EF4	43 f0 05 a6 0d 04 00 40	hardware.s:5128	lea.l ([$d04], d0.w * 4, $40), a1	lea @(d04)@(40,%d0:w:4),%a1	desmontagem anotada; codificação preservada por diretiva
+0x009F7C	0x009F80	41 e8 00 00	dispatcher_io.s:578	lea.l $0(a0), a0	lea %a0@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x009FD2	0x009FD6	41 e8 00 00	dispatcher_io.s:605	lea.l $0(a0), a0	lea %a0@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x00AECC	0x00AED4	10 bc f8 00 00 00 eb 98	dispatcher_io.s:1853	move.b #$0, (a0)	moveb #0,%a0@ / orib #-104,%d0	desmontagem anotada; codificação preservada por diretiva
+0x016460	0x016464	f2 37 68 00	system.s:16753	fmove.x fp0, invalid	fmovex %fp0,%sp@(4)@(0)	desmontagem anotada; codificação preservada por diretiva
+0x016466	0x01646A	00 04 4e 75	system.s:16755	ori.b #$75, d4	orib #117,%d4	desmontagem anotada; codificação preservada por diretiva
+0x016472	0x01647A	f2 3c 44 00 7f c0 14 00	system.s:16762	fmove.s #nan, fp0	fmoves #0enan,%fp0	desmontagem anotada; codificação preservada por diretiva
+0x016678	0x01667C	f0 10 42 00	system.s:16951	pmove %tc,%a0@	pmove %tc,%a0@	sequencia de $016674; PMOVE 68030 em matriz montada para 68040
+0x0265BE	0x0265C2	20 75 81 51	fonts_quickdraw.s:201	movea.l ([a5]), a0	moveal %a5@(0)@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x026946	0x02694A	20 35 81 51	fonts_quickdraw.s:554	move.l ([a5]), d0	movel %a5@(0)@(0),%d0	desmontagem anotada; codificação preservada por diretiva
+0x028904	0x028908	4c 00 40 04	fonts_quickdraw.s:3530	mulu.l d0, d4	mulul %d0,%d4	desmontagem anotada; codificação preservada por diretiva
+0x029178	0x02917C	20 75 81 51	fonts_quickdraw.s:4293	movea.l ([a5]), a0	moveal %a5@(0)@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x029530	0x029534	20 75 81 51	fonts_quickdraw.s:4617	movea.l ([a5]), a0	moveal %a5@(0)@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x029566	0x02956A	20 75 81 51	fonts_quickdraw.s:4639	movea.l ([a5]), a0	moveal %a5@(0)@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x029BE4	0x029BE8	4c 06 58 05	fonts_quickdraw.s:5228	muls.l d6, d5	mulsl %d6,%d5	desmontagem anotada; codificação preservada por diretiva
+0x029C46	0x029C4A	4c 00 58 05	fonts_quickdraw.s:5266	muls.l d0, d5	mulsl %d0,%d5	desmontagem anotada; codificação preservada por diretiva
+0x029E1C	0x029E22	41 f6 69 25 ff 78	fonts_quickdraw.s:5406	lea.l ([$ff78, a6], d6.l), a0	lea %fp@(ffffffffffffff78)@(0,%d6:l),%a0	desmontagem anotada; codificação preservada por diretiva
+0x02A8A4	0x02A8AA	2c 36 75 25 ff 78	fonts_quickdraw.s:6320	move.l ([$ff78, a6], d7.w * 4), d6	movel %fp@(ffffffffffffff78)@(0,%d7:w:4),%d6	desmontagem anotada; codificação preservada por diretiva
+0x02AA42	0x02AA48	47 f6 75 25 ff 78	fonts_quickdraw.s:6461	lea.l ([$ff78, a6], d7.w * 4), a3	lea %fp@(ffffffffffffff78)@(0,%d7:w:4),%a3	desmontagem anotada; codificação preservada por diretiva
+0x02ABDE	0x02ABE4	47 f6 05 25 ff 78	fonts_quickdraw.s:6600	lea.l ([$ff78, a6], d0.w * 4), a3	lea %fp@(ffffffffffffff78)@(0,%d0:w:4),%a3	desmontagem anotada; codificação preservada por diretiva
+0x02B3D4	0x02B3DC	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:7419	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02B4FC	0x02B504	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:7531	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02B694	0x02B69C	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:7690	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02B7CC	0x02B7D4	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:7807	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02B974	0x02B97C	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:7978	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02BAB4	0x02BABC	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:8115	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02BBC0	0x02BBC6	45 f6 07 25 fe f8	fonts_quickdraw.s:8227	lea.l ([$fef8, a6], d0.w * 8), a2	lea %fp@(fffffffffffffef8)@(0,%d0:w:8),%a2	desmontagem anotada; codificação preservada por diretiva
+0x02BBCA	0x02BBD0	43 f6 07 25 fe f8	fonts_quickdraw.s:8229	lea.l ([$fef8, a6], d0.w * 8), a1	lea %fp@(fffffffffffffef8)@(0,%d0:w:8),%a1	desmontagem anotada; codificação preservada por diretiva
+0x02BC02	0x02BC0A	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:8248	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02C8CE	0x02C8D4	2c 36 75 25 ff 78	fonts_quickdraw.s:9480	move.l ([$ff78, a6], d7.w * 4), d6	movel %fp@(ffffffffffffff78)@(0,%d7:w:4),%d6	desmontagem anotada; codificação preservada por diretiva
+0x02CABA	0x02CAC0	49 f6 75 25 ff 78	fonts_quickdraw.s:9665	lea.l ([$ff78, a6], d7.w * 4), a4	lea %fp@(ffffffffffffff78)@(0,%d7:w:4),%a4	desmontagem anotada; codificação preservada por diretiva
+0x02CC68	0x02CC6E	2c 36 75 25 ff 78	fonts_quickdraw.s:9819	move.l ([$ff78, a6], d7.w * 4), d6	movel %fp@(ffffffffffffff78)@(0,%d7:w:4),%d6	desmontagem anotada; codificação preservada por diretiva
+0x02CCBE	0x02CCC4	49 f6 15 25 ff 78	fonts_quickdraw.s:9851	lea.l ([$ff78, a6], d1.w * 4), a4	lea %fp@(ffffffffffffff78)@(0,%d1:w:4),%a4	desmontagem anotada; codificação preservada por diretiva
+0x02F372	0x02F37A	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:13845	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F446	0x02F44E	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:13926	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F4B4	0x02F4BC	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:13969	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F548	0x02F550	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:14030	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F5C4	0x02F5CC	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:14084	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F644	0x02F64C	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:14138	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x02F6F2	0x02F6FA	10 36 01 26 fe f4 00 06	fonts_quickdraw.s:14205	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x030232	0x030236	4a 70 81 51	graphics_and_drivers.s:201	tst.w ([a0])	tstw %a0@(0)@(0)	desmontagem anotada; codificação preservada por diretiva
+0x0304B6	0x0304BA	00 00 01 00	graphics_and_drivers.s:450	ori.b #$0, d0	orib #0,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0304C4	0x0304C8	00 00 04 00	graphics_and_drivers.s:454	ori.b #$0, d0	orib #0,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0304D4	0x0304D8	00 00 05 00	graphics_and_drivers.s:458	ori.b #$0, d0	orib #0,%d0	desmontagem anotada; codificação preservada por diretiva
+0x030556	0x03055A	20 75 81 51	graphics_and_drivers.s:490	movea.l ([a5]), a0	moveal %a5@(0)@(0),%a0	desmontagem anotada; codificação preservada por diretiva
+0x030E86	0x030E92	38 32 81 52 00 06 36 32 81 52 00 04	graphics_and_drivers.s:1332	move.w ([a2], $6), d4	movew %a2@(0)@(6),%d4 / movew %a2@(0)@(4),%d3	desmontagem anotada; codificação preservada por diretiva
+0x032860	0x032864	4c 03 40 04	graphics_and_drivers.s:3548	mulul %d3,%d4	mulul %d3,%d4	desmontagem anotada; codificação preservada por diretiva
+0x0342F8	0x0342FE	41 f6 69 25 ff 78	graphics_and_drivers.s:5977	lea.l ([$ff78, a6], d6.l), a0	lea %fp@(ffffffffffffff78)@(0,%d6:l),%a0	desmontagem anotada; codificação preservada por diretiva
+0x034CBC	0x034CC2	41 f6 69 25 ff 78	graphics_and_drivers.s:6823	lea.l ([$ff78, a6], d6.l), a0	lea %fp@(ffffffffffffff78)@(0,%d6:l),%a0	desmontagem anotada; codificação preservada por diretiva
+0x036C40	0x036C48	4a 76 81 62 00 28 00 04	graphics_and_drivers.s:9846	tst.w ([$28, a6], $4)	tstw %fp@(28)@(4)	desmontagem anotada; codificação preservada por diretiva
+0x036F3E	0x036F42	22 30 81 51	graphics_and_drivers.s:10086	move.l ([a0]), d1	movel %a0@(0)@(0),%d1	desmontagem anotada; codificação preservada por diretiva
+0x037AAC	0x037AB4	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11101	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037B20	0x037B28	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11144	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037B6C	0x037B74	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11169	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037BE0	0x037BE8	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11212	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037C3C	0x037C44	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11248	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037C9C	0x037CA4	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11284	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x037D0A	0x037D12	10 36 01 26 fe f4 00 06	graphics_and_drivers.s:11317	move.b ([$fef4, a6], d0.w, $6), d0	moveb %fp@(fffffffffffffef4)@(6,%d0:w),%d0	desmontagem anotada; codificação preservada por diretiva
+0x039E32	0x039E36	22 30 81 51	graphics_and_drivers.s:14058	move.l ([a0]), d1	movel %a0@(0)@(0),%d1	desmontagem anotada; codificação preservada por diretiva
+0x03C26A	0x03C26E	22 30 81 51	graphics_and_drivers.s:17657	move.l ([a0]), d1	movel %a0@(0)@(0),%d1	desmontagem anotada; codificação preservada por diretiva
+0x03C680	0x03C68A	e9 f6 00 22 81 62 00 08 00 02	graphics_and_drivers.s:18029	bfextu ([$8, a6], $2){0:2}, d0	bfextu %fp@(8)@(2),0,%d2,%d0	desmontagem anotada; codificação preservada por diretiva
+0x03C694	0x03C69E	e9 f6 00 22 81 62 00 08 00 04	graphics_and_drivers.s:18033	bfextu ([$8, a6], $4){0:2}, d0	bfextu %fp@(8)@(4),0,%d2,%d0	desmontagem anotada; codificação preservada por diretiva
+0x049028	0x049038	f2 3a 48 00 04 2c f2 3a 48 25 04 32 f3 22 42 a2	graphics_and_drivers.s:33473	fmove.x invalid, fp0	fmovex %pc@(0x49458),%fp0 / fremx %pc@(0x49464),%fp0 / fsave %a2@- / clrl %a2@-	desmontagem anotada; codificação preservada por diretiva
+0x049062	0x049066	f2 3a 48 80	graphics_and_drivers.s:33489	fmove.x invalid, fp1	fmovex %pc@(0x4944c),%fp1	desmontagem anotada; codificação preservada por diretiva
+0x0490A0	0x0490A4	f2 3a 48 00	graphics_and_drivers.s:33510	fmove.x invalid, fp0	fmovex %pc@(0x49470),%fp0	desmontagem anotada; codificação preservada por diretiva
+0x049206	0x049216	f2 3c 48 a3 40 00 40 00 80 00 00 00 00 00 00 00	graphics_and_drivers.s:33614	fmulx #0e2,%fp1	fmulx #0e2,%fp1	fallthrough from 0x049202
+0x049238	0x049248	f2 3c 49 20 40 00 40 00 c0 00 00 00 00 00 00 00	graphics_and_drivers.s:33624	fdivx #0e3,%fp2	fdivx #0e3,%fp2	fallthrough from 0x049234
+0x049248	0x049258	f2 3c 49 a0 40 01 40 01 c0 00 00 00 00 00 00 00	graphics_and_drivers.s:33625	fdivx #0e6,%fp3	fdivx #0e6,%fp3	fallthrough from 0x049238
+0x049280	0x049290	f2 3c 4a 04 40 00 40 00 c0 00 00 00 00 00 00 00	graphics_and_drivers.s:33636	fsqrtx #0e3,%fp4	fsqrtx #0e3,%fp4	fallthrough from 0x04927c
+0x049290	0x0492A0	f2 3c 4a 20 40 00 40 00 80 00 00 00 00 00 00 00	graphics_and_drivers.s:33637	fdivx #0e2,%fp4	fdivx #0e2,%fp4	fallthrough from 0x049280
+0x0492C6	0x0492D6	f2 3c 4a a0 40 01 40 01 80 00 00 00 00 00 00 00	graphics_and_drivers.s:33648	fdivx #0e4,%fp5	fdivx #0e4,%fp5	fallthrough from 0x0492c2
+0x0492DE	0x0492EE	f2 3c 48 20 40 00 40 00 80 00 00 00 00 00 00 00	graphics_and_drivers.s:33651	fdivx #0e2,%fp0	fdivx #0e2,%fp0	fallthrough from 0x0492da
+0x049314	0x049324	f2 3c 48 00 3f f8 3f f8 a3 d7 0a 3d 70 a3 d7 0a	graphics_and_drivers.s:33663	fmovex #0e0.01,%fp0	fmovex #0e0.01,%fp0	fallthrough from 0x049312
+0x04AE0A	0x04AE0E	f0 10 40 00	graphics_and_drivers.s:35875	pmove %a0@,%tc (68030)	pmove %a0@,%tc	desmontagem anotada; codificação preservada por diretiva
+0x06B90A	0x06B90C	4e 75	main_resources.s:9257	Isolated return	rts	RTS isolado após offset extra, entrada dinâmica não comprovada
+0x06C5A6	0x06C5AC	2f 38 02 26 4e 75	main_resources.s:10067	Push low-memory vector	movel 0x226,%sp@- / rts	Trampolim MOVE.L/RTS para o slot baixo $0226; referência ao ponto de entrada ainda não demonstrada
+0x06C6CE	0x06C6D4	2f 38 02 42 4e 75	main_resources.s:10164	Push low-memory vector	movel 0x242,%sp@- / rts	Trampolim MOVE.L/RTS para o slot baixo $0242; referência ao ponto de entrada ainda não demonstrada
+0x06CB6A	0x06CB6E	4e 71 4e 71	main_resources.s:10547	NOP words	nop / nop	Palavras NOP em sequência; propósito temporal não presumido
+0x06CBB8	0x06CBBE	2f 38 02 42 4e 75	main_resources.s:10576	Push low-memory vector	movel 0x242,%sp@- / rts	Trampolim MOVE.L/RTS para o slot baixo $0242; referência ao ponto de entrada ainda não demonstrada
+0x06CD5A	0x06CD5C	4e 71	main_resources.s:10718	NOP words	nop	Palavras NOP em sequência; propósito temporal não presumido
+0x06CE92	0x06CE98	2f 38 02 26 4e 75	main_resources.s:10841	Push low-memory vector	movel 0x226,%sp@- / rts	Trampolim MOVE.L/RTS para o slot baixo $0226; referência ao ponto de entrada ainda não demonstrada
+0x06D7E8	0x06D7EE	2f 38 02 22 4e 75	main_resources.s:11640	Push low-memory vector	movel 0x222,%sp@- / rts	Trampolim MOVE.L/RTS para o slot baixo $0222; referência ao ponto de entrada ainda não demonstrada
+0x06D862	0x06D866	4e 71 4e 71	main_resources.s:11682	NOP words	nop / nop	Palavras NOP em sequência; propósito temporal não presumido
+0x06E066	0x06E06C	4e 71 4e 71 4e 71	main_resources.s:11909	NOP words	nop / nop / nop	Palavras NOP em sequência; propósito temporal não presumido
+0x06EE32	0x06EE6C	4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71 4e 71	main_resources.s:13056	NOP words	nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop / nop	Palavras NOP em sequência; propósito temporal não presumido
+0x06EF1A	0x06EF1C	4e 71	main_resources.s:13118	NOP words	nop	Palavras NOP em sequência; propósito temporal não presumido
+0x08154A	0x08154E	f0 00 24 00	extensions.s:604	pflusha (68030)	pflusha	desmontagem anotada; codificação preservada por diretiva
+0x08156C	0x081578	f0 2b 08 00 00 04 f0 2b 0c 00 00 08	extensions.s:615	pmove %a3@(4),%tt0 (68030)	.short 0xf02b / btst #4,%d0 / .short 0xf02b / cmpib #8,%d0	desmontagem anotada; codificação preservada por diretiva
+0x081592	0x081596	f0 16 4c 00	extensions.s:628	pmove %fp@,%crp (68030)	pmove %fp@,%crp	desmontagem anotada; codificação preservada por diretiva
+0x08159A	0x08159E	f0 13 40 00	extensions.s:632	pmove %a3@,%tc (68030)	pmove %a3@,%tc	desmontagem anotada; codificação preservada por diretiva
+0x08220C	0x082218	00 00 55 80 00 01 56 00 00 00 a6 00	extensions.s:1807	ori.b #$80, d0	orib #-128,%d0 / orib #0,%d1 / orib #0,%d0	desmontagem anotada; codificação preservada por diretiva
+0x08221C	0x082244	00 00 60 00 00 01 80 00 00 00 c0 00 00 04 b0 00 00 00 96 00 00 02 58 00 00 01 2c 00 00 04 3f 80 00 01 0f e0 00 02 1f c0	extensions.s:1811	ori.b #$0, d0	orib #0,%d0 / orib #0,%d1 / orib #0,%d0 / orib #0,%d4 / orib #0,%d0 / orib #0,%d2 / orib #0,%d1 / orib #-128,%d4 / orib #-32,%d1 / orib #-64,%d2	desmontagem anotada; codificação preservada por diretiva
+0x08643E	0x086442	f0 10 42 00	extensions.s:2982	fmove.l (a0), fp4	pmove %tc,%a0@	desmontagem anotada; codificação preservada por diretiva
+0x086D3C	0x086D40	f0 17 0a 00	extensions.s:3226	fmove fp2, fp4	.short 0xf017 / eorib #23,%d0	desmontagem anotada; codificação preservada por diretiva
+0x086D42	0x086D46	f0 17 0e 00	extensions.s:3228	fmove fp3, fp4	.short 0xf017 / .short 0x0e00	desmontagem anotada; codificação preservada por diretiva
+0x086F70	0x086F74	f0 00 24 00	extensions.s:3458	fmove fp0, fp1	pflusha	desmontagem anotada; codificação preservada por diretiva
+0x0870FC	0x087100	f5 69 4e 7a	extensions.s:3575	frestore $4e7a(a1)	ptestr %a1@ / movec %mmusr,%d3	desmontagem anotada; codificação preservada por diretiva
+0x0873E6	0x0873EA	f0 00 24 00	extensions.s:3881	fmove fp0, fp1	pflusha	desmontagem anotada; codificação preservada por diretiva
+0x08742A	0x087430	f0 2e 42 00 ff fc	extensions.s:3907	fmove.l -$4(a6), fp4	pmove %tc,%fp@(-4)	desmontagem anotada; codificação preservada por diretiva
+0x08930A	0x089322	f0 2a 08 00 00 de f0 2a 0c 00 00 da f0 2a 4c 00 00 d2 f0 2a 40 00 00 ce	extensions.s:5588	pmove %a2@(222),%tt0	.short 0xf02a / btst #-34,%d0 / .short 0xf02a / cmpib #-38,%d0 / pmove %a2@(210),%crp / pmove %a2@(206),%tc	desmontagem anotada; codificação preservada por diretiva
+0x08D244	0x08D248	f2 7f 00 00			.short 0xf27f	opcode F-line ilegal intencional de fpsp_fmt_error no FPSP040; JMP em $08DD26 e $08DE54
+0x08E526	0x08E52E	4c 3c 10 01 00 00 00 0a			mulul #10,%d1	O laço volta de DBRA $08E536. Multiplica o acumulador por 10 antes de somar o próximo dígito extraído por BFEXTU.
+0x0958E8	0x0958F0	f2 3c 44 b8 7f bf ff ff	extensions.s:15887	fcmp.s #nan, fp1	fcmps #0enan,%fp1	desmontagem anotada; codificação preservada por diretiva
+0x097202	0x09720A	4c 3c 40 04 00 00 00 03	extensions.s:17259	mulul #3,%d4; ignored low register field is 4	mulul #3,%d4	fallthrough from 0x097200; MULU.L de 32 bits mantém o campo baixo 4 no original, GNU as o emite como 0
+0x097380	0x097384	00 00 1a 20	extensions.s:17377	ori.b #$20, d0	orib #32,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0A036C	0x0A0374	4c 3c 10 01 00 00 00 06	extensions.s:23120	mulu.l #6,d1; original extension word $1001	mulul #6,%d1	MULU.L imediato no caminho do seletor 8; palavra de extensão original $1001
+0x0B4C3A	0x0B4C3E	4e 7a 18 02	extensions.s:27453	movec %caar,%d1	movec %caar,%d1	desmontagem anotada; codificação preservada por diretiva
+0x0B4C5A	0x0B4C72	f0 2a 42 00 00 ce f0 2a 4e 00 00 d2 f0 2a 0e 00 00 da f0 2a 0a 00 00 de	extensions.s:27463	pmove %tc,%a2@(206)	pmove %tc,%a2@(206) / pmove %crp,%a2@(210) / .short 0xf02a / .short 0x0e00 / .short 0x00da / .short 0xf02a / eorib #-34,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0B4E10	0x0B4E14	4e 7b 18 02	extensions.s:27599	movec %d1,%caar	movec %d1,%caar	desmontagem anotada; codificação preservada por diretiva
+0x0B9BDE	0x0B9BE2	f0 10 40 00	extensions.s:32176	pmove %a0@,%tc	pmove %a0@,%tc	desmontagem anotada; codificação preservada por diretiva
+0x0BD324	0x0BD328	4c 00 10 01	extensions.s:34106	mulu.l %d0,%d1 com a palavra de extensão original $1001	mulul %d0,%d1	fallthrough from 0x0bd320
+0x0CFAA0	0x0CFAA6	8c bc 00 00 00 01	extensions.s:39231	or.l #$1, d6	orl #1,%d6	desmontagem anotada; codificação preservada por diretiva
+0x0CFAA8	0x0CFAAE	cc bc 00 00 ff fe	extensions.s:39234	and.l #$fffe, d6	andl #65534,%d6	desmontagem anotada; codificação preservada por diretiva
+0x0D0824	0x0D0828	c0 3c 00 40	extensions.s:40359	and.b #$40, d0	andb #64,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0D2F80	0x0D2F84	00 21 20 02	extensions.s:42890	ori.b #$2, -(a1)	orib #2,%a1@-	desmontagem anotada; codificação preservada por diretiva
+0x0D3024	0x0D3028	00 00 20 00	extensions.s:42935	ori.b #$0, d0	orib #0,%d0	desmontagem anotada; codificação preservada por diretiva
+0x0E9B06	0x0E9B0A	f5 69 4e 7a	trap_data_and_resources.s:22558	frestore $4e7a(a1)	ptestr %a1@ / movec %mmusr,%d1	desmontagem anotada; codificação preservada por diretiva
+0x0F93C8	0x0F93CC	2e 28 00 00	trap_data_and_resources.s:29118	move.l $0(a0), d7	movel %a0@(0),%d7	desmontagem anotada; codificação preservada por diretiva
+0x0F9442	0x0F9446	2e 28 00 00	trap_data_and_resources.s:29152	move.l $0(a0), d7	movel %a0@(0),%d7	desmontagem anotada; codificação preservada por diretiva

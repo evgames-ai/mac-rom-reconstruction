@@ -1,0 +1,48 @@
+start	end_exclusive	classification	evidence
+0x0BA1E2	0x0BA1E6	instrucao_remontada	continuação A6 carregada em $0BA1DA e retomada por TM_WAIT
+0x0BA1E6	0x0BA1EA	instrucao_remontada	continuação de $0BA1E2
+0x0BA1EA	0x0BA1EC	instrucao_remontada	continuação de $0BA1E6
+0x0BA1F8	0x0BA1FA	instrucao_remontada	rotina local com espera baseada em A2 e retorno A6; chamada externa ainda indeterminada
+0x0BA1FA	0x0BA1FE	instrucao_remontada	continuação de $0BA1F8
+0x0BA1FE	0x0BA200	instrucao_remontada	continuação de $0BA1FA
+0x0BA200	0x0BA204	instrucao_remontada	continuação de $0BA1FE
+0x0BA204	0x0BA208	instrucao_remontada	continuação de $0BA200
+0x0BA208	0x0BA20C	instrucao_remontada	continuação A6 carregada em $0BA200
+0x0BA20C	0x0BA210	instrucao_remontada	continuação de $0BA208
+0x0BA210	0x0BA214	instrucao_remontada	continuação de $0BA20C
+0x0BA214	0x0BA216	instrucao_remontada	continuação A6 carregada em $0BA20C
+0x0BA216	0x0BA21A	instrucao_remontada	continuação de $0BA214
+0x0BA21A	0x0BA21E	instrucao_remontada	continuação de $0BA216
+0x0BA21E	0x0BA220	instrucao_remontada	continuação de $0BA21A
+0x0BA220	0x0BA224	instrucao_remontada	continuação de $0BA21E
+0x0BA224	0x0BA226	instrucao_remontada	adapter A6 para A5 com JMP; chamada externa ainda indeterminada
+0x0BA226	0x0BA228	instrucao_remontada	continuação de $0BA224
+0x0BA228	0x0BA22A	instrucao_remontada	seletor 0 do TestManagerMemoryOffsets em $0B97C0
+0x0BA22A	0x0BA22E	instrucao_remontada	continuação de $0BA228
+0x0BA22E	0x0BA234	instrucao_remontada	continuação de $0BA22A
+0x0BA234	0x0BA238	instrucao_remontada	continuação de $0BA22E
+0x0BA238	0x0BA23A	instrucao_remontada	continuação A6 de $04BAC0, carregada em $0BA22A
+0x0BA23A	0x0BA23C	instrucao_remontada	continuação de $0BA238
+0x0BA23C	0x0BA23E	instrucao_remontada	continuação de $0BA23A
+0x0BA23E	0x0BA240	instrucao_remontada	continuação de $0BA23C
+0x0BA242	0x0BA244	instrucao_remontada	seletor 8 do TestManagerMemoryOffsets em $0B97E0
+0x0BA244	0x0BA246	instrucao_remontada	continuação de $0BA242
+0x0BA246	0x0BA24A	instrucao_remontada	continuação de $0BA244
+0x0BA24A	0x0BA250	instrucao_remontada	continuação de $0BA246
+0x0BA250	0x0BA254	instrucao_remontada	continuação de $0BA24A
+0x0BA254	0x0BA256	instrucao_remontada	continuação A6 de JGETHARDWAREINFO, carregada em $0BA246
+0x0BA256	0x0BA25A	instrucao_remontada	continuação de $0BA254
+0x0BA25A	0x0BA260	instrucao_remontada	continuação de $0BA256
+0x0BA260	0x0BA264	instrucao_remontada	continuação de $0BA25A
+0x0BA264	0x0BA266	instrucao_remontada	continuação A6 de SIZEV8VRAM, carregada em $0BA256
+0x0BA266	0x0BA268	instrucao_remontada	continuação de $0BA264
+0x0BA268	0x0BA26A	instrucao_remontada	continuação de $0BA266
+0x0BA26A	0x0BA26C	instrucao_remontada	continuação de $0BA268
+0x0BA26C	0x0BA26E	instrucao_remontada	transferência em $0BA266
+0x0BA26E	0x0BA274	instrucao_remontada	continuação de $0BA26C
+0x0BA274	0x0BA276	instrucao_remontada	continuação de $0BA26E
+0x0BA276	0x0BA27C	instrucao_remontada	continuação de $0BA274
+0x0BA27C	0x0BA282	instrucao_remontada	continuação de $0BA276
+0x0BA282	0x0BA284	instrucao_remontada	continuação de $0BA27C
+0x0BA284	0x0BA286	instrucao_remontada	continuação de $0BA282
+0x0BA286	0x0BA288	instrucao_remontada	continuação de $0BA284

@@ -1,0 +1,137 @@
+start	end_exclusive	classification	evidence
+0x0C4946	0x0C4948	dados_estruturados	Word zero após os 28 offsets identificados em $0C490E–$0C4946. Mesma word no G3 em $0CA9E6, fora dos destinos confirmados.
+0x0C4948	0x0C494A	instrucao_remontada	início de bloco estruturado correspondente ao G3 $0CA9E8; entrada New World ainda não identificada
+0x0C494A	0x0C494C	instrucao_remontada	continuação de 0x0C4948
+0x0C494C	0x0C4950	instrucao_remontada	continuação de 0x0C494A
+0x0C4950	0x0C4956	instrucao_remontada	continuação de 0x0C494C
+0x0C4956	0x0C495A	instrucao_remontada	LEA em $0C494C carrega a continuação em A6 antes de BRA.L
+0x0C495A	0x0C495C	instrucao_remontada	continuação de 0x0C4956
+0x0C495C	0x0C495E	instrucao_remontada	continuação de 0x0C495A
+0x0C495E	0x0C4960	instrucao_remontada	continuação de 0x0C495C
+0x0C4960	0x0C4962	instrucao_remontada	continuação de 0x0C495E
+0x0C4962	0x0C4966	instrucao_remontada	continuação de 0x0C4960
+0x0C4966	0x0C496A	instrucao_remontada	continuação de 0x0C4962
+0x0C496A	0x0C4970	instrucao_remontada	continuação de 0x0C4966
+0x0C4970	0x0C4974	instrucao_remontada	LEA em $0C4966 carrega a continuação em A6 antes de BRA.L
+0x0C4974	0x0C4976	instrucao_remontada	continuação de 0x0C4970
+0x0C4976	0x0C497A	instrucao_remontada	continuação de 0x0C4974
+0x0C497A	0x0C497E	instrucao_remontada	continuação de 0x0C4976
+0x0C497E	0x0C4984	instrucao_remontada	continuação de 0x0C497A
+0x0C4984	0x0C4988	instrucao_remontada	LEA em $0C497A carrega a continuação em A6 antes de BRA.L
+0x0C4988	0x0C498A	instrucao_remontada	continuação de 0x0C4984
+0x0C498A	0x0C498E	instrucao_remontada	continuação de 0x0C4988
+0x0C498E	0x0C4992	instrucao_remontada	continuação de 0x0C498A
+0x0C4992	0x0C4998	instrucao_remontada	continuação de 0x0C498E
+0x0C4998	0x0C499C	instrucao_remontada	LEA em $0C498E carrega a continuação em A6 antes de BRA.L
+0x0C499C	0x0C499E	instrucao_remontada	continuação de 0x0C4998
+0x0C499E	0x0C49A2	instrucao_remontada	continuação de 0x0C499C
+0x0C49A2	0x0C49A6	instrucao_remontada	continuação de 0x0C499E
+0x0C49A6	0x0C49AC	instrucao_remontada	continuação de 0x0C49A2
+0x0C49AC	0x0C49B0	instrucao_remontada	LEA em $0C49A2 carrega a continuação em A6 antes de BRA.L
+0x0C49B0	0x0C49B2	instrucao_remontada	continuação de 0x0C49AC
+0x0C49B2	0x0C49B6	instrucao_remontada	continuação de 0x0C49B0
+0x0C49B6	0x0C49BA	instrucao_remontada	continuação de 0x0C49B2
+0x0C49BA	0x0C49C0	instrucao_remontada	continuação de 0x0C49B6
+0x0C49C0	0x0C49C2	instrucao_remontada	LEA em $0C49B6 carrega a continuação em A6 antes de BRA.L
+0x0C49C2	0x0C49C4	instrucao_remontada	fluxo direto de 0x0C4974
+0x0C49C4	0x0C49C6	instrucao_remontada	continuação de 0x0C49C2
+0x0C49C6	0x0C49C8	instrucao_remontada	continuação de 0x0C49C4
+0x0C49C8	0x0C49CA	instrucao_remontada	continuação de 0x0C49C6
+0x0C49CA	0x0C49D4	instrucao_remontada	continuação de 0x0C49C8
+0x0C49D4	0x0C49D8	instrucao_remontada	continuação de 0x0C49CA
+0x0C49D8	0x0C49DA	instrucao_remontada	continuação de 0x0C49D4
+0x0C49DA	0x0C49DE	instrucao_remontada	continuação de 0x0C49D8
+0x0C49DE	0x0C49E4	instrucao_remontada	continuação de 0x0C49DA
+0x0C49E4	0x0C49EA	instrucao_remontada	continuação de 0x0C49DE
+0x0C49EA	0x0C49EC	instrucao_remontada	continuação de 0x0C49E4
+0x0C49EC	0x0C49EE	instrucao_remontada	continuação de 0x0C49EA
+0x0C49EE	0x0C49F0	instrucao_remontada	continuação de 0x0C49EC
+0x0C49F0	0x0C49F4	instrucao_codificada	continuação de 0x0C49EE
+0x0C49F4	0x0C49FA	instrucao_remontada	continuação de 0x0C49F0
+0x0C49FA	0x0C49FE	instrucao_remontada	continuação de 0x0C49F4
+0x0C49FE	0x0C4A04	instrucao_remontada	continuação de 0x0C49FA
+0x0C4A04	0x0C4A06	instrucao_remontada	continuação de 0x0C49FE
+0x0C4A06	0x0C4A0C	instrucao_remontada	continuação de 0x0C4A04
+0x0C4A0C	0x0C4A12	instrucao_remontada	continuação de 0x0C4A06
+0x0C4A12	0x0C4A14	instrucao_remontada	continuação de 0x0C4A0C
+0x0C4A14	0x0C4A16	instrucao_remontada	continuação de 0x0C4A12
+0x0C4A16	0x0C4A1C	instrucao_remontada	continuação de 0x0C4A14
+0x0C4A1C	0x0C4A1E	instrucao_remontada	continuação de 0x0C4A16
+0x0C4A1E	0x0C4A20	instrucao_remontada	continuação de 0x0C4A1C
+0x0C4A20	0x0C4A22	instrucao_remontada	continuação de 0x0C4A1E
+0x0C4A22	0x0C4A24	instrucao_remontada	continuação de 0x0C4A20
+0x0C4A24	0x0C4A26	instrucao_remontada	continuação de 0x0C4A22
+0x0C4A26	0x0C4A2C	instrucao_remontada	continuação de 0x0C4A24
+0x0C4A2C	0x0C4A2E	instrucao_remontada	continuação de 0x0C4A26
+0x0C4A2E	0x0C4A30	instrucao_remontada	continuação de 0x0C4A2C
+0x0C4A30	0x0C4A32	instrucao_remontada	continuação de 0x0C4A2E
+0x0C4A32	0x0C4A34	instrucao_remontada	continuação de 0x0C4A30
+0x0C4A34	0x0C4A36	instrucao_remontada	continuação de 0x0C4A32
+0x0C4A36	0x0C4A38	instrucao_remontada	continuação de 0x0C4A34
+0x0C4A38	0x0C4A3A	trap_line_f	Opcode $FE0A de serviço do emulador 68k. continuação de 0x0C4A36
+0x0C4A3A	0x0C4A3C	instrucao_remontada	continuação de 0x0C4A38
+0x0C4A3C	0x0C4A3E	trap_line_f	Opcode $FE04 de serviço do emulador 68k. continuação de 0x0C4A3A
+0x0C4A3E	0x0C4A42	instrucao_remontada	continuação de 0x0C4A3C
+0x0C4A42	0x0C4A44	instrucao_remontada	continuação de 0x0C4A3E
+0x0C4A44	0x0C4A48	instrucao_remontada	continuação de 0x0C4A42
+0x0C4A48	0x0C4A4C	instrucao_remontada	continuação de 0x0C4A44
+0x0C4A4C	0x0C4A50	instrucao_remontada	continuação de 0x0C4A48
+0x0C4A50	0x0C4A52	instrucao_remontada	continuação de 0x0C4A4C
+0x0C4A52	0x0C4A54	instrucao_remontada	continuação de 0x0C4A50
+0x0C4A54	0x0C4A58	instrucao_remontada	continuação de 0x0C4A52
+0x0C4A58	0x0C4A5E	instrucao_remontada	continuação de 0x0C4A54
+0x0C4A5E	0x0C4A62	instrucao_remontada	LEA em $0C4A54 carrega a continuação em A6 antes de BRA.L
+0x0C4A62	0x0C4A66	instrucao_remontada	continuação de 0x0C4A5E
+0x0C4A66	0x0C4A68	instrucao_remontada	continuação de 0x0C4A62
+0x0C4A68	0x0C4A6C	instrucao_remontada	continuação de 0x0C4A66
+0x0C4A6C	0x0C4A70	instrucao_remontada	continuação de 0x0C4A68
+0x0C4A70	0x0C4A76	instrucao_remontada	continuação de 0x0C4A6C
+0x0C4A76	0x0C4A78	instrucao_remontada	LEA em $0C4A6C carrega a continuação em A6 antes de BRA.L
+0x0C4A78	0x0C4A7A	instrucao_remontada	fluxo direto de 0x0C4A66
+0x0C4A7A	0x0C4A7C	instrucao_remontada	continuação de 0x0C4A78
+0x0C4A7C	0x0C4A82	instrucao_remontada	continuação de 0x0C4A7A
+0x0C4A82	0x0C4A84	instrucao_remontada	continuação de 0x0C4A7C
+0x0C4A84	0x0C4A8E	instrucao_remontada	continuação de 0x0C4A82
+0x0C4A8E	0x0C4A92	instrucao_remontada	continuação de 0x0C4A84
+0x0C4A92	0x0C4A94	instrucao_remontada	continuação de 0x0C4A8E
+0x0C4A94	0x0C4A98	instrucao_remontada	continuação de 0x0C4A92
+0x0C4A98	0x0C4A9A	instrucao_remontada	continuação de 0x0C4A94
+0x0C4A9A	0x0C4A9E	instrucao_remontada	continuação de 0x0C4A98
+0x0C4A9E	0x0C4AA0	instrucao_remontada	continuação de 0x0C4A9A
+0x0C4AA0	0x0C4AA2	instrucao_remontada	continuação de 0x0C4A9E
+0x0C4AA2	0x0C4AA4	instrucao_remontada	continuação de 0x0C4AA0
+0x0C4AA4	0x0C4AA6	instrucao_remontada	continuação de 0x0C4AA2
+0x0C4AA6	0x0C4AA8	instrucao_remontada	continuação de 0x0C4AA4
+0x0C4AA8	0x0C4AAA	instrucao_remontada	continuação de 0x0C4AA6
+0x0C4AAA	0x0C4AAC	instrucao_remontada	continuação de 0x0C4AA8
+0x0C4AAC	0x0C4AAE	trap_line_f	Opcode $FE05 de serviço do emulador 68k. continuação de 0x0C4AAA
+0x0C4AAE	0x0C4AB4	instrucao_remontada	continuação de 0x0C4AAC
+0x0C4AB4	0x0C4AB6	instrucao_remontada	continuação de 0x0C4AAE
+0x0C4AB6	0x0C4AB8	trap_line_f	Opcode $FE05 de serviço do emulador 68k. continuação de 0x0C4AB4
+0x0C4AB8	0x0C4ABA	instrucao_remontada	continuação de 0x0C4AB6
+0x0C4ABA	0x0C4ABC	instrucao_remontada	continuação de 0x0C4AB8
+0x0C4ABC	0x0C4ABE	instrucao_remontada	continuação de 0x0C4ABA
+0x0C4ABE	0x0C4AC0	instrucao_remontada	continuação de 0x0C4ABC
+0x0C4AC0	0x0C4AC2	instrucao_remontada	continuação de 0x0C4ABE
+0x0C4AC2	0x0C4AC4	instrucao_remontada	continuação de 0x0C4AC0
+0x0C4AC4	0x0C4AC6	instrucao_remontada	continuação de 0x0C4AC2
+0x0C4AC6	0x0C4AC8	trap_line_f	Opcode $FE0A de serviço do emulador 68k. continuação de 0x0C4AC4
+0x0C4AC8	0x0C4ACA	instrucao_remontada	continuação de 0x0C4AC6
+0x0C4ACA	0x0C4ACC	trap_line_f	Opcode $FE04 de serviço do emulador 68k. continuação de 0x0C4AC8
+0x0C4ACC	0x0C4ACE	instrucao_remontada	continuação de 0x0C4ACA
+0x0C4ACE	0x0C4AD2	instrucao_remontada	continuação de 0x0C4ACC
+0x0C4AD2	0x0C4AD4	instrucao_remontada	continuação de 0x0C4ACE
+0x0C4AD4	0x0C4AD6	trap_line_f	Opcode $FE05 de serviço do emulador 68k. continuação de 0x0C4AD2
+0x0C4AD6	0x0C4ADA	instrucao_remontada	fluxo direto de 0x0C4A3E
+0x0C4ADA	0x0C4ADC	instrucao_remontada	continuação de 0x0C4AD6
+0x0C4ADC	0x0C4ADE	instrucao_remontada	continuação de 0x0C4ADA
+0x0C4ADE	0x0C4AE0	instrucao_remontada	continuação de 0x0C4ADC
+0x0C4AE0	0x0C4AE6	instrucao_remontada	continuação de 0x0C4ADE
+0x0C4AE6	0x0C4AEC	instrucao_remontada	continuação de 0x0C4AE0
+0x0C4AEC	0x0C4AF2	instrucao_remontada	continuação de 0x0C4AE6
+0x0C4AF2	0x0C4AF8	instrucao_remontada	continuação de 0x0C4AEC
+0x0C4AF8	0x0C4AFA	instrucao_remontada	continuação de 0x0C4AF2
+0x0C4AFA	0x0C4AFC	instrucao_remontada	continuação de 0x0C4AF8
+0x0C4AFC	0x0C4AFE	instrucao_remontada	continuação de 0x0C4AFA
+0x0C4AFE	0x0C4B00	instrucao_remontada	continuação de 0x0C4AFC
+0x0C4B00	0x0C4B04	instrucao_remontada	continuação de 0x0C4AFE

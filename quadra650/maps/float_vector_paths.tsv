@@ -1,0 +1,41 @@
+start	end_exclusive	classification	evidence
+0x0493E4	0x0493E6	instrucao_remontada	vetores escritos a partir de LEA em 048DEE
+0x0493E6	0x0493E8	instrucao_remontada	fallthrough from 0x0493e4
+0x0493E8	0x0493EA	instrucao_remontada	fallthrough from 0x0493e6
+0x0493EA	0x0493EE	instrucao_remontada	fallthrough from 0x0493e8
+0x0493EE	0x0493F0	instrucao_remontada	fallthrough from 0x0493ea
+0x0493F0	0x0493F4	instrucao_remontada	fallthrough from 0x0493ee
+0x0493F4	0x0493FA	instrucao_remontada	fallthrough from 0x0493f0
+0x0493FA	0x0493FC	instrucao_remontada	fallthrough from 0x0493f4
+0x0493FC	0x0493FE	instrucao_remontada	fallthrough from 0x0493fa
+0x0493FE	0x049400	instrucao_remontada	fallthrough from 0x0493fc
+0x049400	0x049402	instrucao_remontada	fallthrough from 0x0493fe
+0x049402	0x049406	instrucao_remontada	fallthrough from 0x049400
+0x049406	0x04940A	instrucao_remontada	fallthrough from 0x049402
+0x04940A	0x04940C	instrucao_remontada	fallthrough from 0x049406
+0x04940C	0x04940E	instrucao_remontada	fallthrough from 0x04940a
+0x04940E	0x049410	instrucao_remontada	fallthrough from 0x04940c
+0x049410	0x049412	instrucao_remontada	fallthrough from 0x04940e
+0x049412	0x049414	instrucao_remontada	fallthrough from 0x049410
+0x049414	0x049416	instrucao_remontada	fallthrough from 0x049412
+0x049416	0x049418	instrucao_remontada	vetores escritos a partir de LEA em 048E12
+0x049418	0x04941A	instrucao_remontada	fallthrough from 0x049416
+0x04941A	0x04941E	instrucao_remontada	fallthrough from 0x049418
+0x04941E	0x049420	instrucao_remontada	fallthrough from 0x04941a
+0x049420	0x049422	instrucao_remontada	fallthrough from 0x04941e
+0x049422	0x049424	instrucao_remontada	fallthrough from 0x049420
+0x049424	0x049426	instrucao_remontada	fallthrough from 0x049422
+0x049426	0x049428	instrucao_remontada	fallthrough from 0x049424
+0x049428	0x04942A	instrucao_remontada	fallthrough from 0x049426
+0x04942A	0x04942E	instrucao_remontada	fallthrough from 0x049428
+0x04942E	0x049430	instrucao_remontada	fallthrough from 0x04942a
+0x049430	0x049434	instrucao_remontada	direct edge from 0x049428
+0x049434	0x049436	instrucao_remontada	fallthrough from 0x049430
+0x049436	0x049438	instrucao_remontada	direct edge from 0x049422
+0x049438	0x04943A	instrucao_remontada	fallthrough from 0x049436
+0x04943A	0x04943C	instrucao_remontada	fallthrough from 0x049438
+0x04943C	0x04943E	instrucao_remontada	fallthrough from 0x04943a
+0x04943E	0x049440	instrucao_remontada	fallthrough from 0x04943c
+0x049440	0x049444	instrucao_remontada	direct edge from 0x04943a
+0x049444	0x049448	instrucao_remontada	fallthrough from 0x049440
+0x049448	0x04944C	instrucao_remontada	fallthrough from 0x049444

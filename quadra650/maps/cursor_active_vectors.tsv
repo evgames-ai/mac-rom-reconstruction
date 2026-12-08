@@ -1,0 +1,11 @@
+function	setup_or_reference	pointer_write	storage	entry	consumer_or_dependency	evidence
+draw	0x0B6FD2	0x0B6FD6	0x1FB8	0x0B700E	0x02E2BC	DRAWCURSOR empilha o endereço e despacha via RTS
+erase	0x0B6FDA	0x0B6FDE	0x1FBC	0x0B7036	0x02E27A	ERASECURSOR empilha o endereço e despacha via RTS
+draw blit	0x0B702A			0x02E6E0	BLITCURSOR	chamada condicional do vetor de desenho
+restore saved background	0x0B7042			0x02E9E0	UNBLITCURSOR	chamada condicional do vetor de apagar
+motion callback	0x0B6FAE	0x0B6FB2	estado+12	0x0B6C28	0x0B6C20	callback carregado do estado do dispositivo e chamado em A0
+motion update	0x0B6C46			0x02DF94	0x02E0C2	CRSRVBLTASK começa com BRA.W que pula $02DF98–$02E0C2
+device delay callback	0x0B6FA6	0x0B6FAA	estado+8	0x0B700C	0x0B7002	callback inicial de um RTS chamado por SETCRSRDELAY após checagem de ponteiro
+ADB completion	0x0B6F80		pilha	0x0B6F94	0x0B6F88	callback passado a _ADBOp
+cursor expansion data	0x02E6F0			0x0304B6	0x02E6FA	tabela SHFTTBL indexada pelo word em $0D60
+cursor expansion dispatch	0x02E780		0x1AAC	0x03852C	0x02E78A/0x02E7AA	entrada EXTBL do vetor AB2B é base da tabela de deslocamentos

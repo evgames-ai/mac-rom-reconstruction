@@ -1,0 +1,11 @@
+jump	callee	symbol	relative_base	saved_continuation	return_register	evidence
+0x0BD27A	0x002F34	GETHARDWAREINFO	0x0BD274	0x0BD27E	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0BD290	0x04B0BE	RDXBYTE	0x0BD28A	0x0BD294	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0BD2AC	0x04B0BE	RDXBYTE	0x0BD2A6	0x0BD2B0	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0BD2CA	0x004266	INITSNDNORAM	0x0BD2C4	0x0BD2CE	A5	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0BD3E4	0x004266	INITSNDNORAM	0x0BD3DE	0x0BD3E8	A5	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x004274	0x002F34	GETHARDWAREINFO	0x00426E	0x004278	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x00428A	0x04B0BE	RDXBYTE	0x004284	0x00428E	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0042A6	0x04B0BE	RDXBYTE	0x0042A0	0x0042AA	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0042CA	0x002F34	GETHARDWAREINFO	0x0042C4	0x0042CE	A6	LEA de deslocamento assinado e JMP PC indexado, continuação carregada por LEA anterior
+0x0042D4	0x0042DC	PC_0042DC		0x0042D8	A6	salto PC relativo e continuação que informa A5

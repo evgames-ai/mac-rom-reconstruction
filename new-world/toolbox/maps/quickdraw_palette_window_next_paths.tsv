@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x0A8434	0x0A8436	instrucao_remontada	PaletteSelectorOffsets seletor 13; $2078+$118
+0x0A8624	0x0A8626	instrucao_remontada	PaletteSelectorOffsets seletor 14; $2078+$11C
+0x0A865E	0x0A8662	instrucao_remontada	PaletteSelectorOffsets seletor 15, transferido por $0A655A
+0x0A8662	0x0A8666	instrucao_remontada	continuação de 0x0A865E
+0x0A8666	0x0A8668	instrucao_remontada	continuação de 0x0A8662
+0x0A8892	0x0A8894	instrucao_remontada	PaletteSelectorOffsets seletor 16; $2078+$124
+0x0A895A	0x0A895E	instrucao_remontada	PaletteSelectorOffsets seletor 17, transferido por $0A655A
+0x0A895E	0x0A8962	instrucao_remontada	continuação de 0x0A895A
+0x0A8962	0x0A8964	instrucao_remontada	continuação de 0x0A895E
+0x0A89CE	0x0A89D2	instrucao_remontada	PaletteSelectorOffsets seletor 18, transferido por $0A655A
+0x0A89D2	0x0A89D6	instrucao_remontada	continuação de 0x0A89CE
+0x0A89D6	0x0A89D8	instrucao_remontada	continuação de 0x0A89D2
+0x0A8A28	0x0A8A2C	instrucao_remontada	PaletteSelectorOffsets seletor 19, transferido por $0A655A
+0x0A8A2C	0x0A8A30	instrucao_remontada	continuação de 0x0A8A28
+0x0A8A30	0x0A8A32	instrucao_remontada	continuação de 0x0A8A2C
+0x0A8AAA	0x0A8AAE	instrucao_remontada	PaletteSelectorOffsets seletor 23, transferido por $0A655A
+0x0A8AAE	0x0A8AB2	instrucao_remontada	continuação de 0x0A8AAA
+0x0A8AB2	0x0A8AB4	instrucao_remontada	continuação de 0x0A8AAE

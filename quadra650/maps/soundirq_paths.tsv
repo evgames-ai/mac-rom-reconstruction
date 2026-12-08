@@ -1,0 +1,35 @@
+start	end_exclusive	classification	evidence
+0x049D80	0x049D84	instrucao_remontada	endereço carregado em $049AE0 e instalado em $049AE4
+0x049D84	0x049D88	instrucao_remontada	fallthrough from 0x049d80
+0x049D88	0x049D8A	instrucao_remontada	fallthrough from 0x049d84
+0x049D8A	0x049D8E	instrucao_remontada	fallthrough from 0x049d88
+0x049D8E	0x049D90	instrucao_remontada	fallthrough from 0x049d8a
+0x049D90	0x049D92	instrucao_remontada	fallthrough from 0x049d8e
+0x049D92	0x049D96	instrucao_remontada	direct edge from 0x049d88
+0x049D96	0x049D9A	instrucao_remontada	fallthrough from 0x049d92
+0x049D9A	0x049D9C	instrucao_remontada	fallthrough from 0x049d96
+0x049D9C	0x049DA0	instrucao_remontada	fallthrough from 0x049d9a
+0x049DA0	0x049DA2	instrucao_remontada	fallthrough from 0x049d9c
+0x049DA2	0x049DA4	instrucao_remontada	fallthrough from 0x049da0
+0x049DA4	0x049DAA	instrucao_remontada	direct edge from 0x049d9a
+0x049DAA	0x049DAC	instrucao_remontada	fallthrough from 0x049da4
+0x049DAC	0x049DB0	instrucao_remontada	fallthrough from 0x049daa
+0x049DB0	0x049DB2	instrucao_remontada	fallthrough from 0x049dac
+0x049DB2	0x049DB4	instrucao_remontada	fallthrough from 0x049db0
+0x049DB4	0x049DB8	instrucao_remontada	direct edge from 0x049daa
+0x049DB8	0x049DBA	instrucao_remontada	fallthrough from 0x049db4
+0x049DBA	0x049DBE	instrucao_remontada	fallthrough from 0x049db8
+0x049DBE	0x049DC0	instrucao_remontada	fallthrough from 0x049dba
+0x049DC0	0x049DC6	instrucao_remontada	fallthrough from 0x049dbe
+0x049DC6	0x049DCA	instrucao_remontada	fallthrough from 0x049dc0
+0x049DCA	0x049DCC	instrucao_remontada	fallthrough from 0x049dc6
+0x049DCC	0x049DD0	instrucao_remontada	fallthrough from 0x049dca
+0x049DD0	0x049DD2	instrucao_remontada	fallthrough from 0x049dcc
+0x049DD2	0x049DD6	instrucao_remontada	direct edge from 0x049db2
+0x049DD6	0x049DD8	instrucao_remontada	fallthrough from 0x049dd2
+0x049DD8	0x049DDA	instrucao_remontada	direct edge from 0x049dca
+0x049DDA	0x049DDC	instrucao_remontada	direct edge from 0x049d90
+0x049DDC	0x049DE2	instrucao_remontada	fallthrough from 0x049dda
+0x049DE2	0x049DE4	instrucao_remontada	fallthrough from 0x049ddc
+0x049DE4	0x049DEA	instrucao_remontada	fallthrough from 0x049de2
+0x049DEA	0x049DEC	instrucao_remontada	fallthrough from 0x049de4

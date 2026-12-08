@@ -1,0 +1,20 @@
+start	end_exclusive	classification	evidence
+0x013290	0x0132D8	instrucao_remontada	Chamadas em $0131CC/$0131E0/$0131F0 passam pelo prólogo $013288. JMP indexado D6 em $013290 usa base $013294. Offset 0 tem BRA para $0132C4 e offset 2 contém o caminho adjacente de leitura. Atribuição por plataforma permanece aberta.
+0x013B06	0x013B6A	instrucao_remontada	PEA $013B9A passa este filtro ao _Alert $013B9E. Aceita Return/Enter e Esc/Command-período, escolhe item e chama _GetDItem.
+0x013B76	0x013B86	instrucao_remontada	Queda do trap $013B74 e destino direto dos ramos em $013B10/$013B2C/$013B36. Retorno Pascal por salto ao endereço desempilhado.
+0x013B9A	0x013B9E	instrucao_remontada	PEA com alvo $013B06 fornece callback a A985 Alert em $013B9E.
+0x014080	0x0140B0	instrucao_remontada	LEA $014076 e $014098 gravam $014080/$0140A2 em A6. O auxiliar $0C246A retorna por JMP (A6) em $0C247A.
+0x0259C8	0x0259EA	instrucao_remontada	Sete destinos de quatro bytes selecionados por LSL.W #2 em $0259C0, com limite em $0259B2. Versão síncrona.
+0x0259F6	0x0259FE	instrucao_remontada	Continua após gravar A6. Prepara callback em $025A3C, copiado ao campo +$C do bloco em $0259FE.
+0x025A02	0x025A4A	instrucao_remontada	Mesma escala e limite do vetor síncrono. Os sete traps usam bit assíncrono 0x0400 e convergem à finalização. $025A3C é também callback em +$C(A0).
+0x025A4E	0x025A52	instrucao_remontada	PEA empilha o endereço de restauração de registradores $025A6A.
+0x025A6A	0x025A70	instrucao_remontada	Destino passado pelo PEA $025A4E. MOVEM e RTS restauram a execução.
+0x0276D0	0x0276D2	instrucao_remontada	Salto via A1 após empilhar continuação $0276E0 em $0276CA–$0276CE.
+0x0276D2	0x0276E0	zeros	Catorze bytes nulos entre JMP (A1) em $0276D0 e a continuação empilhada $0276E0.
+0x0276E0	0x027706	instrucao_remontada	Continuação passada pelo PEA $0276CA para a função em A1. Retira argumento e chama $027624.
+0x02AA32	0x02AA60	instrucao_remontada	Queda após trap $02AA30. Testa o resultado e executa seletores $3F e $3D por A88F nas duas tentativas.
+0x02D110	0x02D120	tabela	Oito palavras de deslocamento assinadas, relativas à base. $02D120 limita D0 a 0–7 e $02D12A–$02D134 usa as palavras para o salto.
+0x02D13A	0x02D152	instrucao_remontada	Seletores 0 e 1 de $02D110, com JSR compartilhado para $02B198.
+0x02D162	0x02D186	instrucao_remontada	Seletores 2 e 3 de $02D110. Leitura e escrita em +$20 do ponteiro de $0394.
+0x02D186	0x02D1C8	instrucao_remontada	Seletores 4 a 6 de $02D110. Leitura/escrita do campo +$18, checagem de limite +$56 e teste de estado.
+0x02D1DE	0x02D1FC	instrucao_remontada	Seletor 7 de $02D110. Altera bit 5 da memória baixa $020B e volta ao despacho comum.

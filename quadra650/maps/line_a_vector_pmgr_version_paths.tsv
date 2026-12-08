@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x009A88	0x009A96	instrucao_remontada	Ambos os LEA resolvem para DISPATCHER $0099B0. MOVE.L instala esse endereço no vetor Line-A $28 e a sequência continua em INITDISPATCHER. Entrada alternativa ainda sem confirmação.
+0x088C9C	0x088CAC	instrucao_remontada	Retorna $00010002 mais o byte em [$0D18]+$55. As leituras em $088C80 e $08A02A corroboram o campo. Entrada ainda sem confirmação.

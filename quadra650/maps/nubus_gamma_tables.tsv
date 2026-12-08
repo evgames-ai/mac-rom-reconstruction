@@ -1,0 +1,5 @@
+start	end_exclusive	gamma_header	sample_base	id	name	channels	samples_per_channel	bits_per_sample
+0x0F4CC8	0x0F4FEC	0x0F4CE0	0x0F4CEC	2000	Page-White Gamma	3	256	8
+0x0F4FEC	0x0F510C	0x0F5000	0x0F500C	2001	Mac Std Gamma	1	256	8
+0x0F510C	0x0F522E	0x0F5122	0x0F512E	2002	Mac Gray Gamma	1	256	8
+0x0F522E	0x0F534E	0x0F5242	0x0F524E	2003	Mac RGB Gamma	1	256	8

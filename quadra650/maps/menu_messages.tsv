@@ -1,0 +1,19 @@
+definition	message	dispatch	table_entry	handler	behavior	evidence
+MDEF_0	0	0x0776DC	0x0776F0	0x077BC6	desenha itens do menu	chama os percursos $077BE2 e $077C30; DrawChar $077DDE, PlotCIcon $077E6C e DrawString $077F6E
+MDEF_0	1	0x0776DC	0x0776F2	0x0776F8	seleciona item	lê e zera o índice de saída em $0776FC–$077702 e carrega o retângulo em $077704–$07770C
+MDEF_0	2	0x0776DC	0x0776F4	0x0780CA	mede o menu	consulta StringWidth em $078172 e $07817E
+MDEF_0	3	0x0776DC	0x0776F6	0x0781C2	posiciona o menu	soma alturas em $0781E2–$0781EA; ajusta a posição à área do GrafPort em $07820A–$078234
+MBDF_0	0	0x078552	0x07856A	0x078604	desenha a barra	constrói a região da barra em $0785E6 e consulta as cores em $078628
+MBDF_0	1	0x078552	0x07856C	0x078928	identifica posição na barra	compara a coordenada vertical com o topo e a altura em $078928–$07893C
+MBDF_0	2	0x078552	0x07856E	0x0789B0	recalcula posições dos títulos	StringWidth em $0789DA; soma largura mais 13 em $0789DC–$0789E8
+MBDF_0	3	0x078552	0x078570	0x078590	inicializa estado	NewHandle de 168 bytes em $0785A0; zera o comprimento em $0785AC
+MBDF_0	4	0x078552	0x078572	0x0785B0	retorna imediatamente	RTS em $0785B0
+MBDF_0	5	0x078552	0x078574	0x0789F4	processa atualização por índice	testa o índice em $0789F8–$078A08 e busca o handle em $078A1C
+MBDF_0	6	0x078552	0x078576	0x0785B2	atualiza altura da barra	GetFontInfo em $0785C6; escreve a altura em $0BAA, na instrução $0785BC
+MBDF_0	7	0x078552	0x078578	0x078B5C	prepara retângulo do menu	copia o retângulo para $09FA com ajuste de três pixels no topo em $078B70–$078B84
+MBDF_0	8	0x078552	0x07857A	0x078FAA	remove entrada do estado	busca a entrada em $078FAE e reduz o comprimento ocupado em 28 bytes em $078FC4
+MBDF_0	9	0x078552	0x07857C	0x079068	consulta entrada por ID	busca regressiva em passos de 28 bytes; retorna ponteiro em $079088
+MBDF_0	10	0x078552	0x07857E	0x0790A8	salva estado associado ao ID	grava as palavras de $0A0A e $0A0C em $0790C4 e $0790CA
+MBDF_0	11	0x078552	0x078580	0x0790D2	restaura estado associado ao ID	restaura as mesmas palavras em $0790EE e $0790F4
+MBDF_0	12	0x078552	0x078582	0x0790FC	constrói região da barra	SetRectRgn em $079116, com altura lida de $0BAA
+MBDF_0	13	0x078552	0x078584	0x079120	desenha pelo caminho especial	testa o ID 276 em $07913E; MoveTo em $0791EE e desenho em $079218 ou $07921C

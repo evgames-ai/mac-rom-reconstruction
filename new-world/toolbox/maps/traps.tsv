@@ -1,0 +1,1281 @@
+opcode	offset	name	evidence
+0xA800	0x014C2A	BadTrap	padrão
+0xA801	0x0527EC	SNDDISPOSECHANNEL	nome por opcode
+0xA802	0x05284A	SNDADDMODIFIER	nome por opcode
+0xA803	0x0529D0	SNDDOCOMMAND	nome por opcode
+0xA804	0x052A28	SNDDOIMMEDIATE	nome por opcode
+0xA805	0x052966	SNDPLAY	nome por opcode
+0xA806	0x052ADC	SNDCONTROL	nome por opcode
+0xA807	0x052684	SNDNEWCHANNEL	nome por opcode
+0xA808	0x06D970	INITPROCMENU	nome por opcode
+0xA809	0x05E290	GETCVARIANT	nome por opcode
+0xA80A	0x06A9F0	GETWVARIANT	nome por opcode
+0xA80B	0x06E290	POPUPMENUSELECT	nome por opcode
+0xA80C	0x07AD28	RGETRESOURCE	nome por opcode
+0xA80D	0x079AEA	COUNT1RESOURCES	nome por opcode
+0xA80E	0x079B16	GET1INDRESOURCE	nome por opcode
+0xA80F	0x079BEE	GET1INDTYPE	nome por opcode
+0xA810	0x079C14	UNIQUE1ID	nome por opcode
+0xA811	0x0382B2	TESELVIEW	nome por opcode
+0xA812	0x03822A	TEPINSCROLL	nome por opcode
+0xA813	0x03833C	TEAUTOVIEW	nome por opcode
+0xA814	0x0BF976	SETFRACTENABLE	nome por opcode
+0xA815	0x014C2A	BadTrap	padrão
+0xA816	0x033400	PACK8	nome por opcode
+0xA817	0x095282	COPYMASK	nome por opcode
+0xA818	0x03392E	FIXATAN2	nome por opcode
+0xA819	0x03344E	XMUNGER	nome por opcode
+0xA81A	0x07953C	Trap_A81A	nome por opcode
+0xA81B	0x079498	Trap_A81B	nome por opcode
+0xA81C	0x079BA4	COUNT1TYPES	nome por opcode
+0xA81D	0x06FEB0	Trap_A81D	nome por opcode
+0xA81E	0x06F7E0	Trap_A81E	nome por opcode
+0xA81F	0x079C58	GET1RESOURCE	nome por opcode
+0xA820	0x079D22	GET1NAMEDRESOURCE	nome por opcode
+0xA821	0x07AD0A	MAXSIZERSRC	nome por opcode
+0xA822	0x07B100	Trap_A822	nome por opcode
+0xA823	0x042BD0	Trap_A823	nome por opcode
+0xA824	0x014C2A	BadTrap	padrão
+0xA825	0x06F380	Trap_A825	nome por opcode
+0xA826	0x06F048	INSMENUITEM	nome por opcode
+0xA827	0x077392	HIDEDITEM	nome por opcode
+0xA828	0x0773F0	SHOWDITEM	nome por opcode
+0xA829	0x06BA00	Trap_A829	nome por opcode
+0xA82A	0x0458F0	Trap_A82A	nome por opcode
+0xA82B	0x014C2A	BadTrap	padrão
+0xA82C	0x032746	PACK10	nome por opcode
+0xA82D	0x0487F0	PACK11	nome por opcode
+0xA82E	0x03274A	PACK12	nome por opcode
+0xA82F	0x0487C0	PACK13	nome por opcode
+0xA830	0x051EA0	PACK14	nome por opcode
+0xA831	0x05DD40	PACK15	nome por opcode
+0xA832	0x014C2A	BadTrap	padrão
+0xA833	0x08D580	SCRNBITMAP	nome por opcode
+0xA834	0x0BF968	SETFSCALEDISABLE	nome por opcode
+0xA835	0x0BF97E	FONTMETRICS	nome por opcode
+0xA836	0x08D810	GETMASKTAB	nome por opcode
+0xA837	0x087F00	MEASURETEXT	nome por opcode
+0xA838	0x0954D8	CALCMASK	nome por opcode
+0xA839	0x0954D0	SEEDFILL	nome por opcode
+0xA83A	0x06B960	ZOOMWINDOW	nome por opcode
+0xA83B	0x06AC58	TRACKBOX	nome por opcode
+0xA83C	0x038A40	TEGETOFFSET	nome por opcode
+0xA83D	0x036708	TEDISPATCH	nome por opcode
+0xA83E	0x0348E2	TESTYLNEW	nome por opcode
+0xA83F	0x033AA0	LONG2FIX	nome por opcode
+0xA840	0x033A80	FIX2LONG	nome por opcode
+0xA841	0x033AA4	FIX2FRAC	nome por opcode
+0xA842	0x033A84	FRAC2FIX	nome por opcode
+0xA843	0x0339EC	FIX2X	nome por opcode
+0xA844	0x033A1E	X2FIX	nome por opcode
+0xA845	0x0339F2	FRAC2X	nome por opcode
+0xA846	0x033A24	X2FRAC	nome por opcode
+0xA847	0x033880	FRACCOS	nome por opcode
+0xA848	0x033888	FRACSIN	nome por opcode
+0xA849	0x0337C8	FRACSQRT	nome por opcode
+0xA84A	0x03367E	FRACMUL	nome por opcode
+0xA84B	0x033772	FRACDIV	nome por opcode
+0xA84C	0x05E920	Trap_A84C	nome por opcode
+0xA84D	0x033778	FIXDIV	nome por opcode
+0xA84E	0x06EAD0	GETITEMCMD	nome por opcode
+0xA84F	0x06EB10	SETITEMCMD	nome por opcode
+0xA850	0x084580	INITCURSOR	nome por opcode
+0xA851	0x0845A0	SETCURSOR	nome por opcode
+0xA852	0x0845F0	HIDECURSOR	nome por opcode
+0xA853	0x084610	SHOWCURSOR	nome por opcode
+0xA854	0x0B09F0	Trap_A854	nome por opcode
+0xA855	0x08D3B0	SHIELDCURSOR	nome por opcode
+0xA856	0x084630	OBSCURECURSOR	nome por opcode
+0xA857	0x014C2A	BadTrap	padrão
+0xA858	0x08D6D0	BITAND	nome por opcode
+0xA859	0x08D6D8	BITXOR	nome por opcode
+0xA85A	0x08D6C0	BITNOT	nome por opcode
+0xA85B	0x08D6E2	BITOR	nome por opcode
+0xA85C	0x08D6EA	BITSHIFT	nome por opcode
+0xA85D	0x08D700	BITTST	nome por opcode
+0xA85E	0x08D70E	BITSET	nome por opcode
+0xA85F	0x08D718	BITCLR	nome por opcode
+0xA860	0x05E030	WAITNEXTEVENT	nome por opcode
+0xA861	0x08D730	RANDOM	nome por opcode
+0xA862	0x08D790	FORECOLOR	nome por opcode
+0xA863	0x08D7DC	BACKCOLOR	nome por opcode
+0xA864	0x08D7EC	COLORBIT	nome por opcode
+0xA865	0x08DEFC	GETPIXEL	nome por opcode
+0xA866	0x08E040	STUFFHEX	nome por opcode
+0xA867	0x033660	LONGMUL	nome por opcode
+0xA868	0x033684	FIXMUL	nome por opcode
+0xA869	0x033802	FIXRATIO	nome por opcode
+0xA86A	0x03385C	HIWORD	nome por opcode
+0xA86B	0x033854	LOWORD	nome por opcode
+0xA86C	0x033866	FIXROUND	nome por opcode
+0xA86D	0x09099E	INITPORT	nome por opcode
+0xA86E	0x0907F0	INITGRAF	nome por opcode
+0xA86F	0x090990	OPENPORT	nome por opcode
+0xA870	0x090AD0	LOCALTOGLOBAL	nome por opcode
+0xA871	0x090AD8	GLOBALTOLOCAL	nome por opcode
+0xA872	0x090B50	GRAFDEVICE	nome por opcode
+0xA873	0x090B30	SETPORT	nome por opcode
+0xA874	0x090B3E	GETPORT	nome por opcode
+0xA875	0x090B60	SETPORTBITS	nome por opcode
+0xA876	0x090BB0	PORTSIZE	nome por opcode
+0xA877	0x090BD0	MOVEPORTTO	nome por opcode
+0xA878	0x090C00	SETORIGIN	nome por opcode
+0xA879	0x090C60	SETCLIP	nome por opcode
+0xA87A	0x090C6C	GETCLIP	nome por opcode
+0xA87B	0x090C40	CLIPRECT	nome por opcode
+0xA87C	0x090B7E	BACKPAT	nome por opcode
+0xA87D	0x08F370	CLOSECPORT	nome por opcode
+0xA87E	0x090B0A	ADDPT	nome por opcode
+0xA87F	0x090B12	SUBPT	nome por opcode
+0xA880	0x090C80	SETPT	nome por opcode
+0xA881	0x090C90	EQUALPT	nome por opcode
+0xA882	0x087600	STDTEXT	nome por opcode
+0xA883	0x087C2C	DRAWCHAR	nome por opcode
+0xA884	0x087C8C	DRAWSTRING	nome por opcode
+0xA885	0x087C9E	DRAWTEXT	nome por opcode
+0xA886	0x087CD0	TEXTWIDTH	nome por opcode
+0xA887	0x087C60	TEXTFONT	nome por opcode
+0xA888	0x087C20	TEXTFACE	nome por opcode
+0xA889	0x087C64	TEXTMODE	nome por opcode
+0xA88A	0x087C68	TEXTSIZE	nome por opcode
+0xA88B	0x088090	GETFONTINFO	nome por opcode
+0xA88C	0x087CC0	STRINGWIDTH	nome por opcode
+0xA88D	0x087C3A	CHARWIDTH	nome por opcode
+0xA88E	0x087C80	SPACEEXTRA	nome por opcode
+0xA88F	0x014C2A	BadTrap	padrão
+0xA890	0x088190	STDLINE	nome por opcode
+0xA891	0x088280	LINETO	nome por opcode
+0xA892	0x0882A0	LINE	nome por opcode
+0xA893	0x0882C0	MOVETO	nome por opcode
+0xA894	0x0882F0	MOOV	nome por opcode
+0xA895	0x032B52	SHUTDOWNDISP	nome por opcode
+0xA896	0x0883B0	HIDEPEN	nome por opcode
+0xA897	0x0883B4	SHOWPEN	nome por opcode
+0xA898	0x0883C0	GETPENSTATE	nome por opcode
+0xA899	0x0883FC	SETPENSTATE	nome por opcode
+0xA89A	0x088440	GETPEN	nome por opcode
+0xA89B	0x088450	PENSIZE	nome por opcode
+0xA89C	0x088460	PENMODE	nome por opcode
+0xA89D	0x088470	PENPAT	nome por opcode
+0xA89E	0x088498	PENNORMAL	nome por opcode
+0xA89F	0x014C2A	BadTrap	padrão
+0xA8A0	0x08ACB0	STDRECT	nome por opcode
+0xA8A1	0x08AFE8	FRAMERECT	nome por opcode
+0xA8A2	0x08AFEC	PAINTRECT	nome por opcode
+0xA8A3	0x08AFF0	ERASERECT	nome por opcode
+0xA8A4	0x08AFF4	INVERTRECT	nome por opcode
+0xA8A5	0x08AFD0	FILLRECT	nome por opcode
+0xA8A6	0x08B1C0	EQUALRECT	nome por opcode
+0xA8A7	0x08B1B0	SETRECT	nome por opcode
+0xA8A8	0x08B200	OFFSETRECT	nome por opcode
+0xA8A9	0x08B220	INSETRECT	nome por opcode
+0xA8AA	0x08B240	SECTRECT	nome por opcode
+0xA8AB	0x08B2E0	UNIONRECT	nome por opcode
+0xA8AC	0x08B31E	PT2RECT	nome por opcode
+0xA8AD	0x08B360	PTINRECT	nome por opcode
+0xA8AE	0x08B1E0	EMPTYRECT	nome por opcode
+0xA8AF	0x093D50	STDRRECT	nome por opcode
+0xA8B0	0x093E10	FRAMEROUNDRECT	nome por opcode
+0xA8B1	0x093E14	PAINTROUNDRECT	nome por opcode
+0xA8B2	0x093E18	ERASEROUNDRECT	nome por opcode
+0xA8B3	0x093E1C	INVERTROUNDRECT	nome por opcode
+0xA8B4	0x093E20	FILLROUNDRECT	nome por opcode
+0xA8B5	0x0832E0	XSCRIPTUTIL	nome por opcode
+0xA8B6	0x09C8D0	STDOVAL	nome por opcode
+0xA8B7	0x09C990	FRAMEOVAL	nome por opcode
+0xA8B8	0x09C994	PAINTOVAL	nome por opcode
+0xA8B9	0x09C998	ERASEOVAL	nome por opcode
+0xA8BA	0x09C99C	INVERTOVAL	nome por opcode
+0xA8BB	0x09C9A0	FILLOVAL	nome por opcode
+0xA8BC	0x09DD8E	SLOPEFROMANGLE	nome por opcode
+0xA8BD	0x09C9E0	STDARC	nome por opcode
+0xA8BE	0x09CA90	FRAMEARC	nome por opcode
+0xA8BF	0x09CA94	PAINTARC	nome por opcode
+0xA8C0	0x09CA98	ERASEARC	nome por opcode
+0xA8C1	0x09CA9C	INVERTARC	nome por opcode
+0xA8C2	0x09CAA0	FILLARC	nome por opcode
+0xA8C3	0x09DEC0	PTTOANGLE	nome por opcode
+0xA8C4	0x09DD50	ANGLEFROMSLOPE	nome por opcode
+0xA8C5	0x0932C0	STDPOLY	nome por opcode
+0xA8C6	0x093380	FRAMEPOLY	nome por opcode
+0xA8C7	0x093384	PAINTPOLY	nome por opcode
+0xA8C8	0x093388	ERASEPOLY	nome por opcode
+0xA8C9	0x09338C	INVERTPOLY	nome por opcode
+0xA8CA	0x093390	FILLPOLY	nome por opcode
+0xA8CB	0x0933D0	OPENPOLY	nome por opcode
+0xA8CC	0x093410	CLOSEPOLY	nome por opcode
+0xA8CD	0x093480	KILLPOLY	nome por opcode
+0xA8CE	0x093490	OFFSETPOLY	nome por opcode
+0xA8CF	0x0958E0	PACKBITS	nome por opcode
+0xA8D0	0x095994	UNPACKBITS	nome por opcode
+0xA8D1	0x095B00	STDRGN	nome por opcode
+0xA8D2	0x095BA0	FRAMERGN	nome por opcode
+0xA8D3	0x095BA4	PAINTRGN	nome por opcode
+0xA8D4	0x095BA8	ERASERGN	nome por opcode
+0xA8D5	0x095BAC	INVERTRGN	nome por opcode
+0xA8D6	0x095BB0	FILLRGN	nome por opcode
+0xA8D7	0x0963C0	BITMAPRGN	nome por opcode
+0xA8D8	0x095CF0	NEWRGN	nome por opcode
+0xA8D9	0x095D10	DISPOSERGN	nome por opcode
+0xA8DA	0x095D20	OPENRGN	nome por opcode
+0xA8DB	0x095D50	CLOSERGN	nome por opcode
+0xA8DC	0x095DC0	COPYRGN	nome por opcode
+0xA8DD	0x095E10	SETEMPTYRGN	nome por opcode
+0xA8DE	0x095E20	SETRECTRGN	nome por opcode
+0xA8DF	0x095E80	RECTRGN	nome por opcode
+0xA8E0	0x095E90	OFFSETRGN	nome por opcode
+0xA8E1	0x095ED0	INSETRGN	nome por opcode
+0xA8E2	0x095F80	EMPTYRGN	nome por opcode
+0xA8E3	0x095FA0	EQUALRGN	nome por opcode
+0xA8E4	0x095FE0	SECTRGN	nome por opcode
+0xA8E5	0x095FE4	UNIONRGN	nome por opcode
+0xA8E6	0x095FE8	DIFFRGN	nome por opcode
+0xA8E7	0x095FEC	XORRGN	nome por opcode
+0xA8E8	0x0960F0	PTINRGN	nome por opcode
+0xA8E9	0x096150	RECTINRGN	nome por opcode
+0xA8EA	0x090A70	SETSTDPROCS	nome por opcode
+0xA8EB	0x094690	STDBITS	nome por opcode
+0xA8EC	0x095010	COPYBITS	nome por opcode
+0xA8ED	0x087D40	STDTXMEAS	nome por opcode
+0xA8EE	0x090D90	STDGETPIC	nome por opcode
+0xA8EF	0x095630	SCROLLRECT	nome por opcode
+0xA8F0	0x090DB0	STDPUTPIC	nome por opcode
+0xA8F1	0x090D30	STDCOMMENT	nome por opcode
+0xA8F2	0x090EB0	PICCOMMENT	nome por opcode
+0xA8F3	0x090F80	OPENPICTURE	nome por opcode
+0xA8F4	0x091140	CLOSEPICTURE	nome por opcode
+0xA8F5	0x0911B0	KILLPICTURE	nome por opcode
+0xA8F6	0x0911C0	DRAWPICTURE	nome por opcode
+0xA8F7	0x014C2A	BadTrap	padrão
+0xA8F8	0x092E80	SCALEPT	nome por opcode
+0xA8F9	0x092EE0	MAPPT	nome por opcode
+0xA8FA	0x092FA0	MAPRECT	nome por opcode
+0xA8FB	0x0962F0	MAPRGN	nome por opcode
+0xA8FC	0x0934B0	MAPPOLY	nome por opcode
+0xA8FD	0x0392B0	PRGLUE	nome por opcode
+0xA8FE	0x0BDFA0	FONTMANAGER	nome por opcode
+0xA8FF	0x0BF760	GETFONTNAME	nome por opcode
+0xA900	0x0BF8C4	GETFNUM	nome por opcode
+0xA901	0x0BE150	FMSWAPFONT	nome por opcode
+0xA902	0x0BF7D4	REALFONT	nome por opcode
+0xA903	0x0BF908	SETFONTLOCK	nome por opcode
+0xA904	0x06B580	DRAWGROWICON	nome por opcode
+0xA905	0x06B048	DRAGGRAYRGN	nome por opcode
+0xA906	0x069D10	NEWSTRING	nome por opcode
+0xA907	0x069D40	SETSTRING	nome por opcode
+0xA908	0x06A060	SHOWHIDE	nome por opcode
+0xA909	0x06D510	CALCVIS	nome por opcode
+0xA90A	0x06D540	CALCVISBEHIND	nome por opcode
+0xA90B	0x06D000	CLIPABOVE	nome por opcode
+0xA90C	0x06D210	PAINTONE	nome por opcode
+0xA90D	0x06D280	PAINTBEHIND	nome por opcode
+0xA90E	0x069FB0	SAVEOLD	nome por opcode
+0xA90F	0x06B9F0	DRAWNEW	nome por opcode
+0xA910	0x06A130	GETWMGRPORT	nome por opcode
+0xA911	0x06CFA0	CHECKUPDATE	nome por opcode
+0xA912	0x06B810	INITWINDOWS	nome por opcode
+0xA913	0x06A4E0	NEWWINDOW	nome por opcode
+0xA914	0x06A650	DISPOSEWINDOW	nome por opcode
+0xA915	0x06B920	SHOWWINDOW	nome por opcode
+0xA916	0x06A690	HIDEWINDOW	nome por opcode
+0xA917	0x06A6C0	GETWREFCON	nome por opcode
+0xA918	0x06A6E0	SETWREFCON	nome por opcode
+0xA919	0x06A720	GETWTITLE	nome por opcode
+0xA91A	0x06A740	SETWTITLE	nome por opcode
+0xA91B	0x06B950	MOVEWINDOW	nome por opcode
+0xA91C	0x06AB00	HILITEWINDOW	nome por opcode
+0xA91D	0x06AB60	SIZEWINDOW	nome por opcode
+0xA91E	0x06AC50	TRACKGOAWAY	nome por opcode
+0xA91F	0x06B8F0	SELECTWINDOW	nome por opcode
+0xA920	0x06B900	BRINGTOFRONT	nome por opcode
+0xA921	0x06B910	SENDBEHIND	nome por opcode
+0xA922	0x06AEE0	BEGINUPDATE	nome por opcode
+0xA923	0x06AF30	ENDUPDATE	nome por opcode
+0xA924	0x06D630	FRONTWINDOW	nome por opcode
+0xA925	0x06B940	DRAGWINDOW	nome por opcode
+0xA926	0x06B054	DRAGTHERGN	nome por opcode
+0xA927	0x06B2C0	INVALRGN	nome por opcode
+0xA928	0x06BA64	INVALRECT	nome por opcode
+0xA929	0x06B360	VALIDRGN	nome por opcode
+0xA92A	0x06BA60	VALIDRECT	nome por opcode
+0xA92B	0x06B370	GROWWINDOW	nome por opcode
+0xA92C	0x06D580	FINDWINDOW	nome por opcode
+0xA92D	0x06D680	CLOSEWINDOW	nome por opcode
+0xA92E	0x06A700	SETWINDOWPIC	nome por opcode
+0xA92F	0x06A710	GETWINDOWPIC	nome por opcode
+0xA930	0x06D980	INITMENUS	nome por opcode
+0xA931	0x06EFE0	NEWMENU	nome por opcode
+0xA932	0x06EA60	DISPOSEMENU	nome por opcode
+0xA933	0x06F040	APPENDMENU	nome por opcode
+0xA934	0x06DA50	CLEARMENUBAR	nome por opcode
+0xA935	0x06DC00	INSERTMENU	nome por opcode
+0xA936	0x06DB10	DELETEMENU	nome por opcode
+0xA937	0x06DE20	DRAWMENUBAR	nome por opcode
+0xA938	0x06DF80	HILITEMENU	nome por opcode
+0xA939	0x06DFF0	ENABLEITEM	nome por opcode
+0xA93A	0x06E020	DISABLEITEM	nome por opcode
+0xA93B	0x06E9A0	GETMENUBAR	nome por opcode
+0xA93C	0x06EA10	SETMENUBAR	nome por opcode
+0xA93D	0x06E080	MENUSELECT	nome por opcode
+0xA93E	0x06EE2C	MENUKEY	nome por opcode
+0xA93F	0x06EAC0	GETITEMICON	nome por opcode
+0xA940	0x06EB00	SETITEMICON	nome por opcode
+0xA941	0x06EAE0	GETITEMSTYLE	nome por opcode
+0xA942	0x06EB20	SETITEMSTYLE	nome por opcode
+0xA943	0x06EAB0	GETITEMMARK	nome por opcode
+0xA944	0x06EAF0	SETITEMMARK	nome por opcode
+0xA945	0x06EA90	CHECKITEM	nome por opcode
+0xA946	0x06EFB0	GETITEM	nome por opcode
+0xA947	0x06F2B0	SETITEM	nome por opcode
+0xA948	0x06E460	CALCMENUSIZE	nome por opcode
+0xA949	0x06F230	GETMHANDLE	nome por opcode
+0xA94A	0x06F300	SETMENUFLASH	nome por opcode
+0xA94B	0x06F340	PLOTICON	nome por opcode
+0xA94C	0x06DF20	FLASHMENUBAR	nome por opcode
+0xA94D	0x06F310	ADDRESMENU	nome por opcode
+0xA94E	0x08D422	PINRECT	nome por opcode
+0xA94F	0x06A7E0	DELTAPOINT	nome por opcode
+0xA950	0x06F320	COUNTMITEMS	nome por opcode
+0xA951	0x06F7C0	INSRTRESMENU	nome por opcode
+0xA952	0x06F260	DELMENUITEM	nome por opcode
+0xA953	0x05E7E0	UPDTCONTROLS	nome por opcode
+0xA954	0x05E140	CMGR	nome por opcode
+0xA955	0x05E304	DISPOSECONTROL	nome por opcode
+0xA956	0x05E3AA	KILLCONTROLS	nome por opcode
+0xA957	0x05E3CC	SHOWCONTROL	nome por opcode
+0xA958	0x05E3EA	HIDECONTROL	nome por opcode
+0xA959	0x05E3FE	MOVECONTROL	nome por opcode
+0xA95A	0x05E43C	GETCREFCON	nome por opcode
+0xA95B	0x05E44A	SETCREFCON	nome por opcode
+0xA95C	0x05E462	SIZECONTROL	nome por opcode
+0xA95D	0x05E48A	HILITECONTROL	nome por opcode
+0xA95E	0x05E4B6	GETCTITLE	nome por opcode
+0xA95F	0x05E4CE	SETCTITLE	nome por opcode
+0xA960	0x05E516	GETCTLVALUE	nome por opcode
+0xA961	0x05E524	GETCTLMIN	nome por opcode
+0xA962	0x05E528	GETCTLMAX	nome por opcode
+0xA963	0x05E52C	SETCTLVALUE	nome por opcode
+0xA964	0x05E56E	SETCTLMIN	nome por opcode
+0xA965	0x05E572	SETCTLMAX	nome por opcode
+0xA966	0x05E576	TESTCONTROL	nome por opcode
+0xA967	0x05E5A4	DRAGCONTROL	nome por opcode
+0xA968	0x05E67E	TRACKCONTROL	nome por opcode
+0xA969	0x05E7F0	DRAWCONTROLS	nome por opcode
+0xA96A	0x05E45A	GETCTLACTION	nome por opcode
+0xA96B	0x05E45E	SETCTLACTION	nome por opcode
+0xA96C	0x05E878	FINDCONTROL	nome por opcode
+0xA96D	0x05E3BC	DRAWONECONTROL	nome por opcode
+0xA96E	0x010F20	DEQUEUE	nome por opcode
+0xA96F	0x010EF0	ENQUEUE	nome por opcode
+0xA970	0x05E0B0	GETNEXTEVENT	nome por opcode
+0xA971	0x05DE2C	EVENTAVAIL	nome por opcode
+0xA972	0x05DDD0	GETMOUSE	nome por opcode
+0xA973	0x05DDE6	STILLDOWN	nome por opcode
+0xA974	0x05DD7C	BUTTON	nome por opcode
+0xA975	0x05DD8E	TICKCOUNT	nome por opcode
+0xA976	0x05DD60	GETKEYS	nome por opcode
+0xA977	0x05DE0E	WAITMOUSEUP	nome por opcode
+0xA978	0x076FEC	UPDTDIALOG	nome por opcode
+0xA979	0x077110	COULDDIALOG	nome por opcode
+0xA97A	0x0771F6	FREEDIALOG	nome por opcode
+0xA97B	0x076A9A	INITDIALOGS	nome por opcode
+0xA97C	0x076C66	GETNEWDIALOG	nome por opcode
+0xA97D	0x076D10	NEWDIALOG	nome por opcode
+0xA97E	0x077336	SELITEXT	nome por opcode
+0xA97F	0x076DE2	ISDIALOGEVENT	nome por opcode
+0xA980	0x076E66	DIALOGSELECT	nome por opcode
+0xA981	0x076FD2	DRAWDIALOG	nome por opcode
+0xA982	0x077016	CLOSEDIALOG	nome por opcode
+0xA983	0x07709C	DISPOSDIALOG	nome por opcode
+0xA984	0x077464	FINDDITEM	nome por opcode
+0xA985	0x076AF2	ALERT	nome por opcode
+0xA986	0x076AE6	STOPALERT	nome por opcode
+0xA987	0x076AEA	NOTEALERT	nome por opcode
+0xA988	0x076AEE	CAUTIONALERT	nome por opcode
+0xA989	0x077114	COULDALERT	nome por opcode
+0xA98A	0x0771FA	FREEALERT	nome por opcode
+0xA98B	0x077200	PARAMTEXT	nome por opcode
+0xA98C	0x077224	ERRORSOUND	nome por opcode
+0xA98D	0x07722C	GETDITEM	nome por opcode
+0xA98E	0x077272	SETDITEM	nome por opcode
+0xA98F	0x0772CA	SETITEXT	nome por opcode
+0xA990	0x0772AA	GETITEXT	nome por opcode
+0xA991	0x076EF6	MODALDIALOG	nome por opcode
+0xA992	0x07A7E4	DETACHRESOURCE	nome por opcode
+0xA993	0x07A8B8	SETRESPURGE	nome por opcode
+0xA994	0x07A8E6	CURRESFILE	nome por opcode
+0xA995	0x078EC2	INITRESOURCES	nome por opcode
+0xA996	0x0793CA	RSRCZONEINIT	nome por opcode
+0xA997	0x079560	OPENRESFILE	nome por opcode
+0xA998	0x079602	USERESFILE	nome por opcode
+0xA999	0x0796EE	UPDATERESFILE	nome por opcode
+0xA99A	0x079A34	CLOSERESFILE	nome por opcode
+0xA99B	0x07A8DC	SETRESLOAD	nome por opcode
+0xA99C	0x079AEE	COUNTRESOURCES	nome por opcode
+0xA99D	0x079B1A	GETINDRESOURCE	nome por opcode
+0xA99E	0x079BA8	COUNTTYPES	nome por opcode
+0xA99F	0x079BF2	GETINDTYPE	nome por opcode
+0xA9A0	0x079C60	GETRESOURCE	nome por opcode
+0xA9A1	0x079D26	GETNAMEDRESOURCE	nome por opcode
+0xA9A2	0x07A75C	LOADRESOURCE	nome por opcode
+0xA9A3	0x07A7B4	RELEASERESOURCE	nome por opcode
+0xA9A4	0x07A886	HOMERESFILE	nome por opcode
+0xA9A5	0x07ACE8	SIZERESOURCE	nome por opcode
+0xA9A6	0x07A910	GETRESATTRS	nome por opcode
+0xA9A7	0x07A924	SETRESATTRS	nome por opcode
+0xA9A8	0x07A95A	GETRESINFO	nome por opcode
+0xA9A9	0x07A9A0	SETRESINFO	nome por opcode
+0xA9AA	0x07A804	CHANGEDRESOURCE	nome por opcode
+0xA9AB	0x07A9EE	ADDRESOURCE	nome por opcode
+0xA9AC	0x014C2A	BadTrap	padrão
+0xA9AD	0x07AAE6	RMVERESOURCE	nome por opcode
+0xA9AE	0x014C2A	BadTrap	padrão
+0xA9AF	0x07A8EE	RESERROR	nome por opcode
+0xA9B0	0x07A848	WRITERESOURCE	nome por opcode
+0xA9B1	0x0794EE	CREATERESFILE	nome por opcode
+0xA9B2	0x033AC0	DESKMGR	nome por opcode
+0xA9B3	0x033B9C	SYSTEMCLICK	nome por opcode
+0xA9B4	0x033C78	SYSTEMTASK	nome por opcode
+0xA9B5	0x033D08	SYSTEMMENU	nome por opcode
+0xA9B6	0x033DD4	OPENDESKACC	nome por opcode
+0xA9B7	0x033E22	CLOSEDESKACC	nome por opcode
+0xA9B8	0x033E90	GETPATTERN	nome por opcode
+0xA9B9	0x033EB0	GETCURSOR	nome por opcode
+0xA9BA	0x033EBE	GETSTRING	nome por opcode
+0xA9BB	0x033EC6	GETICON	nome por opcode
+0xA9BC	0x033ECE	GETPICTURE	nome por opcode
+0xA9BD	0x033EDA	GETNEWWINDOW	nome por opcode
+0xA9BE	0x03404A	GETNEWCONTROL	nome por opcode
+0xA9BF	0x0340CC	GETMENU	nome por opcode
+0xA9C0	0x034186	GETNEWMBAR	nome por opcode
+0xA9C1	0x079C18	UNIQUEID	nome por opcode
+0xA9C2	0x033DA6	SYSTEMEDIT	nome por opcode
+0xA9C3	0x03209A	KEYTRANS	nome por opcode
+0xA9C4	0x0795B8	OPENRFPERM	nome por opcode
+0xA9C5	0x07AD1E	RSRCMAPENTRY	nome por opcode
+0xA9C6	0x0395F0	SECS2DATE	nome por opcode
+0xA9C7	0x039668	DATE2SECS	nome por opcode
+0xA9C8	0x05243E	SYSTEMBEEP	nome por opcode
+0xA9C9	0x005630	SYSTEMERROR	nome por opcode
+0xA9CA	0x0054A8	PUTICON	nome por opcode
+0xA9CB	0x034358	TEGETTEXT	nome por opcode
+0xA9CC	0x0342BC	TEINIT	nome por opcode
+0xA9CD	0x034364	TEDISPOSE	nome por opcode
+0xA9CE	0x0343D6	TEXTBOX	nome por opcode
+0xA9CF	0x03455A	TESETTEXT	nome por opcode
+0xA9D0	0x034734	TECALTEXT	nome por opcode
+0xA9D1	0x034798	TESETSELECT	nome por opcode
+0xA9D2	0x0347F6	TENEW	nome por opcode
+0xA9D3	0x0349FC	TEUPDATE	nome por opcode
+0xA9D4	0x034A8C	TECLICK	nome por opcode
+0xA9D5	0x036720	TECOPY	nome por opcode
+0xA9D6	0x0367F8	TECUT	nome por opcode
+0xA9D7	0x036808	TEDELETE	nome por opcode
+0xA9D8	0x03732C	TEACTIVATE	nome por opcode
+0xA9D9	0x037366	TEDEACTIVATE	nome por opcode
+0xA9DA	0x037498	TEIDLE	nome por opcode
+0xA9DB	0x0374C2	TEPASTE	nome por opcode
+0xA9DC	0x037876	TEKEY	nome por opcode
+0xA9DD	0x0381D4	TESCROLL	nome por opcode
+0xA9DE	0x037848	TEINSERT	nome por opcode
+0xA9DF	0x0381AC	TESETJUST	nome por opcode
+0xA9E0	0x033420	BYTES	nome por opcode
+0xA9E1	0x033586	HANDTOHAND	nome por opcode
+0xA9E2	0x0335AE	PTRTOXHAND	nome por opcode
+0xA9E3	0x0335B6	PTRTOHAND	nome por opcode
+0xA9E4	0x0335D0	HANDANDHAND	nome por opcode
+0xA9E5	0x032690	INITPACK	nome por opcode
+0xA9E6	0x0326B2	INITALLPACKS	nome por opcode
+0xA9E7	0x032732	PACK0	nome por opcode
+0xA9E8	0x032734	PACK1	nome por opcode
+0xA9E9	0x032736	PACK2	nome por opcode
+0xA9EA	0x032738	PACK3	nome por opcode
+0xA9EB	0x014C2A	BadTrap	padrão
+0xA9EC	0x014C2A	BadTrap	padrão
+0xA9ED	0x03273E	PACK6	nome por opcode
+0xA9EE	0x032740	PACK7	nome por opcode
+0xA9EF	0x0335F4	PTRANDHAND	nome por opcode
+0xA9F0	0x032760	LOADER	nome por opcode
+0xA9F1	0x03280E	UNLOADSEG	nome por opcode
+0xA9F2	0x0328B0	LAUNCH	nome por opcode
+0xA9F3	0x0328AA	CHAIN	nome por opcode
+0xA9F4	0x0329FA	EXITTOSHELL	nome por opcode
+0xA9F5	0x032A68	GETAPPPARMS	nome por opcode
+0xA9F6	0x07962C	GETRESFILEATTRS	nome por opcode
+0xA9F7	0x079638	SETRESFILEATTRS	nome por opcode
+0xA9F8	0x033604	METHODDISPATCH	nome por opcode
+0xA9F9	0x0390A0	INFOSCRAP	nome por opcode
+0xA9FA	0x03911C	UNLOADSCRAP	nome por opcode
+0xA9FB	0x039152	LOADSCRAP	nome por opcode
+0xA9FC	0x039186	ZEROSCRAP	nome por opcode
+0xA9FD	0x0391D2	GETSCRAP	nome por opcode
+0xA9FE	0x039242	PUTSCRAP	nome por opcode
+0xA9FF	0x014C2A	BadTrap	padrão
+0xAA00	0x08F260	OPENCPORT	nome por opcode
+0xAA01	0x08F29E	INITCPORT	nome por opcode
+0xAA02	0x08F370	CLOSECPORT	nome por opcode
+0xAA03	0x08F4A0	NEWPIXMAP	nome por opcode
+0xAA04	0x08F4B0	DISPOSPIXMAP	nome por opcode
+0xAA05	0x08F530	COPYPIXMAP	nome por opcode
+0xAA06	0x08F3F0	SETCPORTPIX	nome por opcode
+0xAA07	0x08F890	NEWPIXPAT	nome por opcode
+0xAA08	0x08F900	DISPOSCCURSOR	nome por opcode
+0xAA09	0x08FA40	COPYPIXPAT	nome por opcode
+0xAA0A	0x08F9C0	PENPIXPAT	nome por opcode
+0xAA0B	0x08F9CC	BACKPIXPAT	nome por opcode
+0xAA0C	0x08F770	GETPIXPAT	nome por opcode
+0xAA0D	0x0903C0	MAKERGBPAT	nome por opcode
+0xAA0E	0x08AFD4	FILLCRECT	nome por opcode
+0xAA0F	0x09C9A4	FILLCOVAL	nome por opcode
+0xAA10	0x093E24	FILLCROUNDRECT	nome por opcode
+0xAA11	0x09CAA4	FILLCARC	nome por opcode
+0xAA12	0x095BB4	FILLCRGN	nome por opcode
+0xAA13	0x093394	FILLCPOLY	nome por opcode
+0xAA14	0x09D470	RGBFORECOLOR	nome por opcode
+0xAA15	0x09D506	RGBBACKCOLOR	nome por opcode
+0xAA16	0x08F6B0	SETCPIXEL	nome por opcode
+0xAA17	0x08DEF0	GETCPIXEL	nome por opcode
+0xAA18	0x09DCA6	GETCTABLE	nome por opcode
+0xAA19	0x09D520	GETFORECOLOR	nome por opcode
+0xAA1A	0x09D562	GETBACKCOLOR	nome por opcode
+0xAA1B	0x08F750	GETCCURSOR	nome por opcode
+0xAA1C	0x0845D0	SETCCURSOR	nome por opcode
+0xAA1D	0x084560	ALLOCCURSOR	nome por opcode
+0xAA1E	0x090480	GETCICON	nome por opcode
+0xAA1F	0x090530	PLOTCICON	nome por opcode
+0xAA20	0x090ED0	OPENCPICTURE	nome por opcode
+0xAA21	0x08F720	OPCOLOR	nome por opcode
+0xAA22	0x08F710	HILITECOLOR	nome por opcode
+0xAA23	0x088140	CHAREXTRA	nome por opcode
+0xAA24	0x08F430	DISPOSCTABLE	nome por opcode
+0xAA25	0x0906A0	DISPOSCICON	nome por opcode
+0xAA26	0x08F900	DISPOSCCURSOR	nome por opcode
+0xAA27	0x0844E0	GETMAXDEVICE	nome por opcode
+0xAA28	0x08F440	GETCTSEED	nome por opcode
+0xAA29	0x084470	GETDEVICELIST	nome por opcode
+0xAA2A	0x084480	GETMAINDEVICE	nome por opcode
+0xAA2B	0x084490	GETNEXTDEVICE	nome por opcode
+0xAA2C	0x0844A0	TESTDEVICEATTRIBUTE	nome por opcode
+0xAA2D	0x0844C0	SETDEVICEATTRIBUTE	nome por opcode
+0xAA2E	0x083CC0	INITGDEVICE	nome por opcode
+0xAA2F	0x083B80	BLOCKHEAD	nome por opcode
+0xAA30	0x083C60	DISPOSGDEVICE	nome por opcode
+0xAA31	0x084460	SETGDEVICE	nome por opcode
+0xAA32	0x084450	GETGDEVICE	nome por opcode
+0xAA33	0x09D2D8	COLOR2INDEX	nome por opcode
+0xAA34	0x09D370	INDEX2COLOR	nome por opcode
+0xAA35	0x09D420	INVERTCOLOR	nome por opcode
+0xAA36	0x09D570	REALCOLOR	nome por opcode
+0xAA37	0x09DA40	GETSUBTABLE	nome por opcode
+0xAA38	0x09CC70	UPDATEPIXMAP	nome por opcode
+0xAA39	0x09CC80	MAKEITABLE	nome por opcode
+0xAA3A	0x09D980	ADDSEARCH	nome por opcode
+0xAA3B	0x09D9B4	ADDCOMP	nome por opcode
+0xAA3C	0x09D970	SETCLIENTID	nome por opcode
+0xAA3D	0x09D8F0	PROTECTENTRY	nome por opcode
+0xAA3E	0x09D942	RESERVEENTRY	nome por opcode
+0xAA3F	0x09D5F0	SETENTRIES	nome por opcode
+0xAA40	0x09DB00	QDERROR	nome por opcode
+0xAA41	0x06B9A0	SETWINCOLOR	nome por opcode
+0xAA42	0x06B990	GETAUXWIN	nome por opcode
+0xAA43	0x06B9B0	SETCTLCOLOR	nome por opcode
+0xAA44	0x06B9C0	GETAUXCTL	nome por opcode
+0xAA45	0x06A4D0	NEWCWINDOW	nome por opcode
+0xAA46	0x033ED6	GETNEWCWINDOW	nome por opcode
+0xAA47	0x06B5A0	SETDESKCPAT	nome por opcode
+0xAA48	0x06A140	GETCWMGRPORT	nome por opcode
+0xAA49	0x09D850	SAVEENTRIES	nome por opcode
+0xAA4A	0x09D730	RESTOREENTRIES	nome por opcode
+0xAA4B	0x076D0C	NEWCDIALOG	nome por opcode
+0xAA4C	0x09D9E0	DELSEARCH	nome por opcode
+0xAA4D	0x09DA10	DELCOMP	nome por opcode
+0xAA4E	0x090AB0	SETSTDCPROCS	nome por opcode
+0xAA4F	0x09E4BA	CALCCMASK	nome por opcode
+0xAA50	0x09E4A0	SEEDCFILL	nome por opcode
+0xAA51	0x095310	Trap_AA51	nome por opcode
+0xAA52	0x02E120	Trap_AA52	nome por opcode
+0xAA53	0x014C2A	BadTrap	padrão
+0xAA54	0x0A6530	Trap_AA54	nome por opcode
+0xAA55	0x014C2A	BadTrap	padrão
+0xAA56	0x014C2A	BadTrap	padrão
+0xAA57	0x014C2A	BadTrap	padrão
+0xAA58	0x014C2A	BadTrap	padrão
+0xAA59	0x014C2A	BadTrap	padrão
+0xAA5A	0x014C2A	BadTrap	padrão
+0xAA5B	0x014C2A	BadTrap	padrão
+0xAA5C	0x014C2A	BadTrap	padrão
+0xAA5D	0x014C2A	BadTrap	padrão
+0xAA5E	0x014C2A	BadTrap	padrão
+0xAA5F	0x014C2A	BadTrap	padrão
+0xAA60	0x06EC00	DELMCENTRIES	nome por opcode
+0xAA61	0x06EA00	GETMCINFO	nome por opcode
+0xAA62	0x06EA40	SETMCINFO	nome por opcode
+0xAA63	0x06EA80	DISPMCINFO	nome por opcode
+0xAA64	0x06EBD0	GETMCENTRY	nome por opcode
+0xAA65	0x06EC80	SETMCENTRIES	nome por opcode
+0xAA66	0x06E990	MENUCHOICE	nome por opcode
+0xAA67	0x077FD0	Trap_AA67	nome por opcode
+0xAA68	0x078920	Trap_AA68	nome por opcode
+0xAA69	0x014C2A	BadTrap	padrão
+0xAA6A	0x00EE62	Trap_AA6A	nome por opcode
+0xAA6B	0x014C2A	BadTrap	padrão
+0xAA6C	0x014C2A	BadTrap	padrão
+0xAA6D	0x014C2A	BadTrap	padrão
+0xAA6E	0x014C2A	BadTrap	padrão
+0xAA6F	0x014C2A	BadTrap	padrão
+0xAA70	0x014C2A	BadTrap	padrão
+0xAA71	0x014C2A	BadTrap	padrão
+0xAA72	0x014C2A	BadTrap	padrão
+0xAA73	0x014C2A	BadTrap	padrão
+0xAA74	0x014C2A	BadTrap	padrão
+0xAA75	0x014C2A	BadTrap	padrão
+0xAA76	0x014C2A	BadTrap	padrão
+0xAA77	0x014C2A	BadTrap	padrão
+0xAA78	0x014C2A	BadTrap	padrão
+0xAA79	0x014C2A	BadTrap	padrão
+0xAA7A	0x014C2A	BadTrap	padrão
+0xAA7B	0x014C2A	BadTrap	padrão
+0xAA7C	0x014C2A	BadTrap	padrão
+0xAA7D	0x014C2A	BadTrap	padrão
+0xAA7E	0x014C2A	BadTrap	padrão
+0xAA7F	0x014C2A	BadTrap	padrão
+0xAA80	0x014C2A	BadTrap	padrão
+0xAA81	0x014C2A	BadTrap	padrão
+0xAA82	0x014C2A	BadTrap	padrão
+0xAA83	0x014C2A	BadTrap	padrão
+0xAA84	0x014C2A	BadTrap	padrão
+0xAA85	0x014C2A	BadTrap	padrão
+0xAA86	0x014C2A	BadTrap	padrão
+0xAA87	0x014C2A	BadTrap	padrão
+0xAA88	0x014C2A	BadTrap	padrão
+0xAA89	0x014C2A	BadTrap	padrão
+0xAA8A	0x014C2A	BadTrap	padrão
+0xAA8B	0x014C2A	BadTrap	padrão
+0xAA8C	0x014C2A	BadTrap	padrão
+0xAA8D	0x014C2A	BadTrap	padrão
+0xAA8E	0x014C2A	BadTrap	padrão
+0xAA8F	0x014C2A	BadTrap	padrão
+0xAA90	0x09F2C8	INITPALETTES	nome por opcode
+0xAA91	0x09EC30	NEWPALETTE	nome por opcode
+0xAA92	0x09ECE0	GETNEWPALETTE	nome por opcode
+0xAA93	0x09F190	DISPOSEPALETTE	nome por opcode
+0xAA94	0x06BAB0	ACTIVATEPALETTE	nome por opcode
+0xAA95	0x09F7C0	SETPALETTE	nome por opcode
+0xAA96	0x09F8B0	GETPALETTE	nome por opcode
+0xAA97	0x09FB70	PMFORECOLOR	nome por opcode
+0xAA98	0x09FB74	PMBACKCOLOR	nome por opcode
+0xAA99	0x09FBE0	ANIMATEENTRY	nome por opcode
+0xAA9A	0x09FD10	ANIMATEPALETTE	nome por opcode
+0xAA9B	0x09FEB0	GETENTRYCOLOR	nome por opcode
+0xAA9C	0x0A00E0	SETENTRYCOLOR	nome por opcode
+0xAA9D	0x0A0130	GETENTRYUSAGE	nome por opcode
+0xAA9E	0x0A0170	SETENTRYUSAGE	nome por opcode
+0xAA9F	0x0A0210	CTAB2PALETTE	nome por opcode
+0xAAA0	0x0A02B0	PALETTE2CTAB	nome por opcode
+0xAAA1	0x0A0390	COPYPALETTE	nome por opcode
+0xAAA2	0x0A0FE4	PMGRDISPATCH	nome por opcode
+0xAAA3	0x014C2A	BadTrap	padrão
+0xAAA4	0x014C2A	BadTrap	padrão
+0xAAA5	0x014C2A	BadTrap	padrão
+0xAAA6	0x014C2A	BadTrap	padrão
+0xAAA7	0x014C2A	BadTrap	padrão
+0xAAA8	0x014C2A	BadTrap	padrão
+0xAAA9	0x014C2A	BadTrap	padrão
+0xAAAA	0x014C2A	BadTrap	padrão
+0xAAAB	0x014C2A	BadTrap	padrão
+0xAAAC	0x014C2A	BadTrap	padrão
+0xAAAD	0x014C2A	BadTrap	padrão
+0xAAAE	0x014C2A	BadTrap	padrão
+0xAAAF	0x014C2A	BadTrap	padrão
+0xAAB0	0x014C2A	BadTrap	padrão
+0xAAB1	0x014C2A	BadTrap	padrão
+0xAAB2	0x014C2A	BadTrap	padrão
+0xAAB3	0x014C2A	BadTrap	padrão
+0xAAB4	0x014C2A	BadTrap	padrão
+0xAAB5	0x014C2A	BadTrap	padrão
+0xAAB6	0x014C2A	BadTrap	padrão
+0xAAB7	0x014C2A	BadTrap	padrão
+0xAAB8	0x014C2A	BadTrap	padrão
+0xAAB9	0x014C2A	BadTrap	padrão
+0xAABA	0x014C2A	BadTrap	padrão
+0xAABB	0x014C2A	BadTrap	padrão
+0xAABC	0x014C2A	BadTrap	padrão
+0xAABD	0x014C2A	BadTrap	padrão
+0xAABE	0x014C2A	BadTrap	padrão
+0xAABF	0x014C2A	BadTrap	padrão
+0xAAC0	0x014C2A	BadTrap	padrão
+0xAAC1	0x014C2A	BadTrap	padrão
+0xAAC2	0x014C2A	BadTrap	padrão
+0xAAC3	0x014C2A	BadTrap	padrão
+0xAAC4	0x014C2A	BadTrap	padrão
+0xAAC5	0x014C2A	BadTrap	padrão
+0xAAC6	0x014C2A	BadTrap	padrão
+0xAAC7	0x014C2A	BadTrap	padrão
+0xAAC8	0x014C2A	BadTrap	padrão
+0xAAC9	0x014C2A	BadTrap	padrão
+0xAACA	0x014C2A	BadTrap	padrão
+0xAACB	0x014C2A	BadTrap	padrão
+0xAACC	0x014C2A	BadTrap	padrão
+0xAACD	0x014C2A	BadTrap	padrão
+0xAACE	0x014C2A	BadTrap	padrão
+0xAACF	0x014C2A	BadTrap	padrão
+0xAAD0	0x014C2A	BadTrap	padrão
+0xAAD1	0x014C2A	BadTrap	padrão
+0xAAD2	0x014C2A	BadTrap	padrão
+0xAAD3	0x014C2A	BadTrap	padrão
+0xAAD4	0x014C2A	BadTrap	padrão
+0xAAD5	0x014C2A	BadTrap	padrão
+0xAAD6	0x014C2A	BadTrap	padrão
+0xAAD7	0x014C2A	BadTrap	padrão
+0xAAD8	0x014C2A	BadTrap	padrão
+0xAAD9	0x014C2A	BadTrap	padrão
+0xAADA	0x014C2A	BadTrap	padrão
+0xAADB	0x00D710	CRSRDEV	nome por opcode
+0xAADC	0x014C2A	BadTrap	padrão
+0xAADD	0x014C2A	BadTrap	padrão
+0xAADE	0x014C2A	BadTrap	padrão
+0xAADF	0x014C2A	BadTrap	padrão
+0xAAE0	0x014C2A	BadTrap	padrão
+0xAAE1	0x014C2A	BadTrap	padrão
+0xAAE2	0x014C2A	BadTrap	padrão
+0xAAE3	0x014C2A	BadTrap	padrão
+0xAAE4	0x014C2A	BadTrap	padrão
+0xAAE5	0x014C2A	BadTrap	padrão
+0xAAE6	0x014C2A	BadTrap	padrão
+0xAAE7	0x014C2A	BadTrap	padrão
+0xAAE8	0x014C2A	BadTrap	padrão
+0xAAE9	0x014C2A	BadTrap	padrão
+0xAAEA	0x014C2A	BadTrap	padrão
+0xAAEB	0x014C2A	BadTrap	padrão
+0xAAEC	0x014C2A	BadTrap	padrão
+0xAAED	0x014C2A	BadTrap	padrão
+0xAAEE	0x014C2A	BadTrap	padrão
+0xAAEF	0x014C2A	BadTrap	padrão
+0xAAF0	0x014C2A	BadTrap	padrão
+0xAAF1	0x070FC0	Trap_AAF1	nome por opcode
+0xAAF2	0x014C2A	BadTrap	padrão
+0xAAF3	0x04C5B0	Trap_AAF3	nome por opcode
+0xAAF4	0x014C2A	BadTrap	padrão
+0xAAF5	0x014C2A	BadTrap	padrão
+0xAAF6	0x014C2A	BadTrap	padrão
+0xAAF7	0x014C2A	BadTrap	padrão
+0xAAF8	0x014C2A	BadTrap	padrão
+0xAAF9	0x014C2A	BadTrap	padrão
+0xAAFA	0x011950	Trap_AAFA	nome por opcode
+0xAAFB	0x011960	Trap_AAFB	nome por opcode
+0xAAFC	0x014C2A	BadTrap	padrão
+0xAAFD	0x014C2A	BadTrap	padrão
+0xAAFE	0x014C2A	BadTrap	padrão
+0xAAFF	0x014C2A	BadTrap	padrão
+0xAB00	0x08BFC0	BITBLT	nome por opcode
+0xAB01	0x08F242	BITSTOMAP	nome por opcode
+0xAB02	0x08F560	BITSTOPIX	nome por opcode
+0xAB03	0x0906D6	JACKSONPOLLOCK	nome por opcode
+0xAB04	0x08D8D0	COLORMAP	nome por opcode
+0xAB05	0x08F1C0	COPYHANDLE	nome por opcode
+0xAB06	0x09CB80	CULLPOINTS	nome por opcode
+0xAB07	0x092280	DPUTPICBYTE	nome por opcode
+0xAB08	0x092340	DPUTPICOP	nome por opcode
+0xAB09	0x093E70	DRAWARC	nome por opcode
+0xAB0A	0x0885D0	DRAWLINE	nome por opcode
+0xAB0B	0x08E0D0	DRAWSLAB	nome por opcode
+0xAB0C	0x08F198	FASTSLABMODE	nome por opcode
+0xAB0D	0x09BE40	GETSEEK	nome por opcode
+0xAB0E	0x090040	MAKESCALETBL	nome por opcode
+0xAB0F	0x092C60	CHECKPIC	nome por opcode
+0xAB10	0x088320	DOLINE	nome por opcode
+0xAB11	0x08FA90	OLDPATTONEW	nome por opcode
+0xAB12	0x09E0B0	PACKRGN	nome por opcode
+0xAB13	0x08FE10	PATCONVERT	nome por opcode
+0xAB14	0x0902C0	PATDITHER	nome por opcode
+0xAB15	0x08FB20	PATEXPAND	nome por opcode
+0xAB16	0x08AF50	PINIT	nome por opcode
+0xAB17	0x08F240	PORTTOMAP	nome por opcode
+0xAB18	0x08AF70	PUSHVERB	nome por opcode
+0xAB19	0x0884C0	PUTLINE	nome por opcode
+0xAB1A	0x09DF60	PUTOVAL	nome por opcode
+0xAB1B	0x09CBD0	PUTRGN	nome por opcode
+0xAB1C	0x090760	NEWTEMPBUFFER	nome por opcode
+0xAB1D	0x0A108C	QDEXTDISPATCHER	nome por opcode
+0xAB1E	0x0907D0	DISPOSETEMPBUFFER	nome por opcode
+0xAB1F	0x089220	RGNBLT	nome por opcode
+0xAB20	0x09E180	RGNOP	nome por opcode
+0xAB21	0x08B264	RSECT	nome por opcode
+0xAB22	0x096700	SEEKRGN	nome por opcode
+0xAB23	0x08F980	SETFILLPAT	nome por opcode
+0xAB24	0x098B58	SETUPSTRETCH	nome por opcode
+0xAB25	0x08EFA8	SLABMODE	nome por opcode
+0xAB26	0x09CAF0	SORTPOINTS	nome por opcode
+0xAB27	0x096860	STRETCHBITS	nome por opcode
+0xAB28	0x08AD40	STDDEVLOOP	nome por opcode
+0xAB29	0x0961E0	TRIMRECT	nome por opcode
+0xAB2A	0x08E080	XORSLAB	nome por opcode
+0xAB2B	0x098C44	EXTBL	nome por opcode
+0xAB2C	0x014C2A	BadTrap	padrão
+0xAB2D	0x090720	NEWTEMPHANDLE	nome por opcode
+0xAB2E	0x098C84	PATEXTBL	nome por opcode
+0xAB2F	0x014C2A	BadTrap	padrão
+0xAB30	0x08C62E	BMAIN0	nome por opcode
+0xAB31	0x08C69E	BMAIN1	nome por opcode
+0xAB32	0x08C6EE	BMAIN2	nome por opcode
+0xAB33	0x08C73E	BMAIN3	nome por opcode
+0xAB34	0x08C938	BSETUP8	nome por opcode
+0xAB35	0x08CB1A	BMAIN9	nome por opcode
+0xAB36	0x08CB68	BSETUP10	nome por opcode
+0xAB37	0x08CBE2	BMAIN11	nome por opcode
+0xAB38	0x08CC52	BXMAIN8	nome por opcode
+0xAB39	0x08CD2A	BXMAIN9	nome por opcode
+0xAB3A	0x08CD82	BXMAIN10	nome por opcode
+0xAB3B	0x08CD9A	BXMAIN11	nome por opcode
+0xAB3C	0x08C78E	BCMAIN0	nome por opcode
+0xAB3D	0x08C854	BCMAIN1	nome por opcode
+0xAB3E	0x08D1F8	BHILITE	nome por opcode
+0xAB3F	0x08C852	BCMAIN3	nome por opcode
+0xAB40	0x08C628	BEND0	nome por opcode
+0xAB41	0x08C698	BEND1	nome por opcode
+0xAB42	0x08C6E8	BEND2	nome por opcode
+0xAB43	0x08C738	BEND3	nome por opcode
+0xAB44	0x08C8B0	BLONG8	nome por opcode
+0xAB45	0x08CB18	BEND9	nome por opcode
+0xAB46	0x08CB38	BEND10	nome por opcode
+0xAB47	0x08CBE0	BEND11	nome por opcode
+0xAB48	0x08CC00	BXLONG8	nome por opcode
+0xAB49	0x08CD28	BXEND9	nome por opcode
+0xAB4A	0x08CD50	BXEND10	nome por opcode
+0xAB4B	0x08CD98	BXEND11	nome por opcode
+0xAB4C	0x08C788	BCEND0	nome por opcode
+0xAB4D	0x08C84A	BCEND1	nome por opcode
+0xAB4E	0x08D288	BSLOHILITE	nome por opcode
+0xAB4F	0x08C848	BCEND3	nome por opcode
+0xAB50	0x08D150	BAVG	nome por opcode
+0xAB51	0x08CE48	BADDPIN	nome por opcode
+0xAB52	0x08CDC0	BADDOVER	nome por opcode
+0xAB53	0x08CF78	BSUBPIN	nome por opcode
+0xAB54	0x08D308	BTRANSPARENT	nome por opcode
+0xAB55	0x08D020	BMAX	nome por opcode
+0xAB56	0x08CEF0	BSUBOVER	nome por opcode
+0xAB57	0x08D0B8	BMIN	nome por opcode
+0xAB58	0x08C4A0	BSETUP0	nome por opcode
+0xAB59	0x08C450	BLEFT0	nome por opcode
+0xAB5A	0x089840	RMASK0	nome por opcode
+0xAB5B	0x0899D2	RMASK1	nome por opcode
+0xAB5C	0x089A2A	RMASK2	nome por opcode
+0xAB5D	0x089A82	RMASK3	nome por opcode
+0xAB5E	0x089BBE	RMASK8	nome por opcode
+0xAB5F	0x089CCE	RMASK9	nome por opcode
+0xAB60	0x089D34	RMASK10	nome por opcode
+0xAB61	0x089D86	RMASK11	nome por opcode
+0xAB62	0x089D96	RXMASK8	nome por opcode
+0xAB63	0x089EBA	RXMASK9	nome por opcode
+0xAB64	0x089F30	RXMASK10	nome por opcode
+0xAB65	0x089F70	RXMASK11	nome por opcode
+0xAB66	0x08A758	RAVG	nome por opcode
+0xAB67	0x08A0A0	RADDPIN	nome por opcode
+0xAB68	0x089F80	RADDOVER	nome por opcode
+0xAB69	0x08A358	RSUBPIN	nome por opcode
+0xAB6A	0x08ABC0	RTRANSPARENT	nome por opcode
+0xAB6B	0x08A4E8	RMAX	nome por opcode
+0xAB6C	0x08A230	RSUBOVER	nome por opcode
+0xAB6D	0x08A620	RMIN	nome por opcode
+0xAB6E	0x089AC8	RCMASK0	nome por opcode
+0xAB6F	0x089B62	RCMASK1	nome por opcode
+0xAB70	0x08AB60	RSLOWHILITE	nome por opcode
+0xAB71	0x089BB2	RCMASK3	nome por opcode
+0xAB72	0x08AA28	RHILITE	nome por opcode
+0xAB73	0x098118	STMASK0	nome por opcode
+0xAB74	0x0981C8	STMASK1	nome por opcode
+0xAB75	0x0981E8	STMASK2	nome por opcode
+0xAB76	0x098200	STMASK3	nome por opcode
+0xAB77	0x098430	STAVG	nome por opcode
+0xAB78	0x098268	STADDPIN	nome por opcode
+0xAB79	0x098220	STADDOVER	nome por opcode
+0xAB7A	0x098318	STSUBPIN	nome por opcode
+0xAB7B	0x098490	STTRANSPARENT	nome por opcode
+0xAB7C	0x098380	STMAX	nome por opcode
+0xAB7D	0x0982D0	STSUBOVER	nome por opcode
+0xAB7E	0x0983D8	STMIN	nome por opcode
+0xAB7F	0x0984C8	STHILITE	nome por opcode
+0xAB80	0x08E190	SLMASK8	nome por opcode
+0xAB81	0x08E270	SLMASK9	nome por opcode
+0xAB82	0x08E28C	SLMASK10	nome por opcode
+0xAB83	0x08E2AE	SLMASK11	nome por opcode
+0xAB84	0x08E2F4	SLXMASK8	nome por opcode
+0xAB85	0x08E3F0	SLXMASK9	nome por opcode
+0xAB86	0x08E430	SLXMASK10	nome por opcode
+0xAB87	0x08E468	SLXMASK11	nome por opcode
+0xAB88	0x08E7C0	SLAVG	nome por opcode
+0xAB89	0x08E548	SLADDPIN	nome por opcode
+0xAB8A	0x08E4A8	SLADDOVER	nome por opcode
+0xAB8B	0x08E640	SLSUBPIN	nome por opcode
+0xAB8C	0x08E8D8	SLTRANSPARENT	nome por opcode
+0xAB8D	0x08E6D0	SLMAX	nome por opcode
+0xAB8E	0x08E5D8	SLSUBOVER	nome por opcode
+0xAB8F	0x08E748	SLMIN	nome por opcode
+0xAB90	0x08E870	SLHILITE	nome por opcode
+0xAB91	0x09D160	ITABMATCH	nome por opcode
+0xAB92	0x09D2B0	COLORTHING2INDEX	nome por opcode
+0xAB93	0x014C2A	BadTrap	padrão
+0xAB94	0x09BE0A	ALLOCRUNBUF	nome por opcode
+0xAB95	0x0966C0	INITRGN	nome por opcode
+0xAB96	0x09ACA0	SCALEBLT	nome por opcode
+0xAB97	0x097B38	STNOSTACK	nome por opcode
+0xAB98	0x096D5E	BLITCASE	nome por opcode
+0xAB99	0x0977B4	STSCANLOOP	nome por opcode
+0xAB9A	0x091440	PICITEM1	nome por opcode
+0xAB9B	0x09D056	MAKEGRAYITAB	nome por opcode
+0xAB9C	0x088AC0	FASTLINE	nome por opcode
+0xAB9D	0x088CA0	FASTSLANT	nome por opcode
+0xAB9E	0x094AEA	BITSDEVLOOP	nome por opcode
+0xAB9F	0x014C2A	BadTrap	padrão
+0xABA0	0x0897E0	RARITH16TAB	nome por opcode
+0xABA1	0x089804	RARITH32TAB	nome por opcode
+0xABA2	0x089828	RHILITETAB	nome por opcode
+0xABA3	0x09BF84	GSRUNTBL	nome por opcode
+0xABA4	0x09BF9C	GSEXPTBL	nome por opcode
+0xABA5	0x09BFB4	GSSEEKTBL	nome por opcode
+0xABA6	0x098B0C	STARITH16TAB	nome por opcode
+0xABA7	0x098B30	STARITH32TAB	nome por opcode
+0xABA8	0x097230	STCOLORTAB	nome por opcode
+0xABA9	0x097250	STGRAYTAB	nome por opcode
+0xABAA	0x097270	STSEARCHTAB	nome por opcode
+0xABAB	0x099C50	SCALEINDEXEDTOINDEXED	nome por opcode
+0xABAC	0x09BD94	SCINDTAB1	nome por opcode
+0xABAD	0x09BDA4	SCINDTAB2	nome por opcode
+0xABAE	0x09BDB4	SCINDTAB4	nome por opcode
+0xABAF	0x09BDC4	SCINDTAB8	nome por opcode
+0xABB0	0x09BDD4	SCINDTAB16	nome por opcode
+0xABB1	0x09BDE4	SCINDTAB32	nome por opcode
+0xABB2	0x09BCD4	SCDIRTAB1	nome por opcode
+0xABB3	0x09BCF4	SCDIRTAB2	nome por opcode
+0xABB4	0x09BD14	SCDIRTAB4	nome por opcode
+0xABB5	0x09BD34	SCDIRTAB8	nome por opcode
+0xABB6	0x09BD54	SCDIRTAB16	nome por opcode
+0xABB7	0x09BD74	SCDIRTAB32	nome por opcode
+0xABB8	0x08C440	BARITH16TAB	nome por opcode
+0xABB9	0x08C440	BARITH32TAB	nome por opcode
+0xABBA	0x08C440	BHILITETAB	nome por opcode
+0xABBB	0x08CDBA	BARITH16SETUP	nome por opcode
+0xABBC	0x08CDBA	BARITH32SETUP	nome por opcode
+0xABBD	0x08F094	SLARITH16TAB	nome por opcode
+0xABBE	0x08F0B8	SLARITH32TAB	nome por opcode
+0xABBF	0x014C2A	BadTrap	padrão
+0xABC0	0x08DC50	Trap_ABC0	nome por opcode
+0xABC1	0x08DDC0	Trap_ABC1	nome por opcode
+0xABC2	0x014C2A	BadTrap	padrão
+0xABC3	0x014C2A	BadTrap	padrão
+0xABC4	0x0931B0	Trap_ABC4	nome por opcode
+0xABC5	0x014C2A	BadTrap	padrão
+0xABC6	0x014C2A	BadTrap	padrão
+0xABC7	0x014C2A	BadTrap	padrão
+0xABC8	0x014C2A	BadTrap	padrão
+0xABC9	0x05A040	Trap_ABC9	nome por opcode
+0xABCA	0x0A61A0	Trap_ABCA	nome por opcode
+0xABCB	0x014C2A	BadTrap	padrão
+0xABCC	0x014C2A	BadTrap	padrão
+0xABCD	0x014C2A	BadTrap	padrão
+0xABCE	0x014C2A	BadTrap	padrão
+0xABCF	0x014C2A	BadTrap	padrão
+0xABD0	0x014C2A	BadTrap	padrão
+0xABD1	0x014C2A	BadTrap	padrão
+0xABD2	0x014C2A	BadTrap	padrão
+0xABD3	0x014C2A	BadTrap	padrão
+0xABD4	0x014C2A	BadTrap	padrão
+0xABD5	0x014C2A	BadTrap	padrão
+0xABD6	0x014C2A	BadTrap	padrão
+0xABD7	0x014C2A	BadTrap	padrão
+0xABD8	0x014C2A	BadTrap	padrão
+0xABD9	0x014C2A	BadTrap	padrão
+0xABDA	0x014C2A	BadTrap	padrão
+0xABDB	0x014C2A	BadTrap	padrão
+0xABDC	0x014C2A	BadTrap	padrão
+0xABDD	0x014C2A	BadTrap	padrão
+0xABDE	0x014C2A	BadTrap	padrão
+0xABDF	0x014C2A	BadTrap	padrão
+0xABE0	0x08D5B0	Trap_ABE0	nome por opcode
+0xABE1	0x014C2A	BadTrap	padrão
+0xABE2	0x014C2A	BadTrap	padrão
+0xABE3	0x014C2A	BadTrap	padrão
+0xABE4	0x014C2A	BadTrap	padrão
+0xABE5	0x014C2A	BadTrap	padrão
+0xABE6	0x014C2A	BadTrap	padrão
+0xABE7	0x014C2A	BadTrap	padrão
+0xABE8	0x014C2A	BadTrap	padrão
+0xABE9	0x014C2A	BadTrap	padrão
+0xABEA	0x014C2A	BadTrap	padrão
+0xABEB	0x0639B0	Trap_ABEB	nome por opcode
+0xABEC	0x014C2A	BadTrap	padrão
+0xABED	0x014C2A	BadTrap	padrão
+0xABEE	0x014C2A	BadTrap	padrão
+0xABEF	0x014C2A	BadTrap	padrão
+0xABF0	0x014C2A	BadTrap	padrão
+0xABF1	0x058EF2	Trap_ABF1	nome por opcode
+0xABF2	0x014C2A	BadTrap	padrão
+0xABF3	0x014C2A	BadTrap	padrão
+0xABF4	0x014C2A	BadTrap	padrão
+0xABF5	0x014C2A	BadTrap	padrão
+0xABF6	0x014C2A	BadTrap	padrão
+0xABF7	0x011900	Trap_ABF7	nome por opcode
+0xABF8	0x090E30	STDOPCODEPROC	nome por opcode
+0xABF9	0x014C2A	BadTrap	padrão
+0xABFA	0x014C2A	BadTrap	padrão
+0xABFB	0x014C2A	BadTrap	padrão
+0xABFC	0x014C2A	BadTrap	padrão
+0xABFD	0x014C2A	BadTrap	padrão
+0xABFE	0x014C2A	BadTrap	padrão
+0xABFF	0x014C2A	BadTrap	padrão
+0xA000	0x0711E0	OPEN	nome por opcode
+0xA001	0x071220	CLOSE	nome por opcode
+0xA002	0x071230	READ	nome por opcode
+0xA003	0x071270	WRITE	nome por opcode
+0xA004	0x0712B0	CONTROL	nome por opcode
+0xA005	0x0712D0	STATUS	nome por opcode
+0xA006	0x0712E0	KILLIO	nome por opcode
+0xA007	0x028CD0	GETVOLINFO	nome por opcode
+0xA008	0x0299FC	FILECREATE	nome por opcode
+0xA009	0x029C26	FILEDELETE	nome por opcode
+0xA00A	0x0297F6	OPENRF	nome por opcode
+0xA00B	0x029CA6	RENAME	nome por opcode
+0xA00C	0x02A34E	GETFILEINFO	nome por opcode
+0xA00D	0x02A142	SETFILEINFO	nome por opcode
+0xA00E	0x0289D8	UNMOUNTVOL	nome por opcode
+0xA00F	0x02822A	MOUNTVOL	nome por opcode
+0xA010	0x02ADC8	FILEALLOC	nome por opcode
+0xA011	0x02AC72	GETEOF	nome por opcode
+0xA012	0x02ADF8	SETEOF	nome por opcode
+0xA013	0x028A74	FLUSHVOL	nome por opcode
+0xA014	0x029164	GETVOL	nome por opcode
+0xA015	0x0291AA	SETVOL	nome por opcode
+0xA016	0x027C6C	FINITQUEUE	nome por opcode
+0xA017	0x0288EA	EJECT	nome por opcode
+0xA018	0x02A782	GETFPOS	nome por opcode
+0xA019	0x039F38	INITZONE	nome por opcode
+0xA01A	0x039F6A	GETZONE	nome por opcode
+0xA01B	0x039F74	SETZONE	nome por opcode
+0xA01C	0x03A03E	FREEMEM	nome por opcode
+0xA01D	0x03A048	MAXMEM	nome por opcode
+0xA01E	0x039FF6	NEWPTR	nome por opcode
+0xA01F	0x03A00C	DISPOSEPTR	nome por opcode
+0xA020	0x03A020	SETPTRSIZE	nome por opcode
+0xA021	0x03A016	GETPTRSIZE	nome por opcode
+0xA022	0x039F7E	NWHANDLE	nome por opcode
+0xA023	0x039FA6	DSPOSEHANDLE	nome por opcode
+0xA024	0x039FBA	SETHANDLESIZE	nome por opcode
+0xA025	0x039FB0	GETHANDLESIZE	nome por opcode
+0xA026	0x039FC6	HANDLEZONE	nome por opcode
+0xA027	0x039FEA	REALLOCHANDLE	nome por opcode
+0xA028	0x039FD8	RECOVERHANDLE	nome por opcode
+0xA029	0x03A086	HLOCK	nome por opcode
+0xA02A	0x03A090	HUNLOCK	nome por opcode
+0xA02B	0x03A07C	EMPTYHANDLE	nome por opcode
+0xA02C	0x03F37E	INITAPPLZONE	nome por opcode
+0xA02D	0x039F54	SETAPPLLIMIT	nome por opcode
+0xA02E	0x039EE0	BLOCKMOVE	nome por opcode
+0xA02F	0x010D00	EVENTS	nome por opcode
+0xA030	0x010D8C	OSEVENTAVAIL	nome por opcode
+0xA031	0x010E5A	GETOSEVENT	nome por opcode
+0xA032	0x010E94	FLUSHEVENTS	nome por opcode
+0xA033	0x011780	VBLCORE	nome por opcode
+0xA034	0x0117E2	VREMOVE	nome por opcode
+0xA035	0x02B134	OFFLINE	nome por opcode
+0xA036	0x039F64	MOREMASTERS	nome por opcode
+0xA037	0x010F92	READPARAM	nome por opcode
+0xA038	0x010FAC	WRITEPARAM	nome por opcode
+0xA039	0x010FD4	READDATETIME	nome por opcode
+0xA03A	0x010FDE	SETDATETIME	nome por opcode
+0xA03B	0x010FE6	DELAY	nome por opcode
+0xA03C	0x01100E	CMPSTRING	nome por opcode
+0xA03D	0x071320	DRVRINSTALL	nome por opcode
+0xA03E	0x071360	DRVRREMOVE	nome por opcode
+0xA03F	0x0114C0	INITUTIL	nome por opcode
+0xA040	0x03A064	RESRVMEM	nome por opcode
+0xA041	0x02A0EA	SETFILLOCK	nome por opcode
+0xA042	0x02A0F4	RSTFILLOCK	nome por opcode
+0xA043	0x02A0B2	SETFILTYPE	nome por opcode
+0xA044	0x02A786	SETFPOS	nome por opcode
+0xA045	0x02A9E6	FLUSHFILE	nome por opcode
+0xA046	0x014B52	GETTRAPADDRESS	nome por opcode
+0xA047	0x014B6A	SETTRAPADDRESS	nome por opcode
+0xA048	0x03A02C	PTRZONE	nome por opcode
+0xA049	0x03A09A	HPURGE	nome por opcode
+0xA04A	0x03A0A4	HNOPURGE	nome por opcode
+0xA04B	0x03A0AE	SETGROWZONE	nome por opcode
+0xA04C	0x03A058	COMPACTMEM	nome por opcode
+0xA04D	0x03A070	PURGEMEM	nome por opcode
+0xA04E	0x0713A0	ADDDRIVE	nome por opcode
+0xA04F	0x032A84	INSTALLRDRIVERS	nome por opcode
+0xA050	0x011024	RELSTRING	nome por opcode
+0xA051	0x00D626	READXPRAM	nome por opcode
+0xA052	0x00D630	WRITEXPRAM	nome por opcode
+0xA053	0x00C78C	CLKNOMEM	nome por opcode
+0xA054	0x010FF8	UPRSTRING	nome por opcode
+0xA055	0x03F522	STRIPADDRESS	nome por opcode
+0xA056	0x0822E8	LWRSTRING	nome por opcode
+0xA057	0x03F300	SETAPPLBASE	nome por opcode
+0xA058	0x0322FC	INSTIME	nome por opcode
+0xA059	0x0322A0	RMVTIME	nome por opcode
+0xA05A	0x03232A	PRIMETIME	nome por opcode
+0xA05B	0x0152B8	POWEROFF	nome por opcode
+0xA05C	0x00FE80	MEMORYDISPATCH	nome por opcode
+0xA05D	0x014C2A	BadTrap	padrão
+0xA05E	0x05DCC0	__NMINSTALL	nome por opcode
+0xA05F	0x05DCE0	__NMREMOVE	nome por opcode
+0xA060	0x02798A	TFSDISPATCH	nome por opcode
+0xA061	0x03A0CC	MAXBLOCK	nome por opcode
+0xA062	0x03A0D6	PURGESPACE	nome por opcode
+0xA063	0x039F5E	MAXAPPLZONE	nome por opcode
+0xA064	0x03A0B8	MOVEHHI	nome por opcode
+0xA065	0x03A0E6	STACKSPACE	nome por opcode
+0xA066	0x039F94	NEWEMPTYHANDLE	nome por opcode
+0xA067	0x03A0F8	HRSRC	nome por opcode
+0xA068	0x03A102	HNORSRC	nome por opcode
+0xA069	0x03A10C	HGETFLAGS	nome por opcode
+0xA06A	0x03A116	HSETFLAGS	nome por opcode
+0xA06B	0x0C24A0	TESTMANAGER	nome por opcode
+0xA06C	0x02B950	INITFS	nome por opcode
+0xA06D	0x010CD0	INITEVENTS	nome por opcode
+0xA06E	0x01DBE0	SLOTMANAGER	nome por opcode
+0xA06F	0x0118B0	SLOTVINSTALL	nome por opcode
+0xA070	0x0118B6	SLOTVREMOVE	nome por opcode
+0xA071	0x0118C6	ATTACHVBL	nome por opcode
+0xA072	0x0118D0	DOVBLTASK	nome por opcode
+0xA073	0x014C2A	BadTrap	padrão
+0xA074	0x02D120	CACHETRAP	nome por opcode
+0xA075	0x01D2B6	SINTINSTALL	nome por opcode
+0xA076	0x01D2DA	SINTREMOVE	nome por opcode
+0xA077	0x031780	COUNTADBS	nome por opcode
+0xA078	0x03179A	GETINDADB	nome por opcode
+0xA079	0x0317C6	GETADBINFO	nome por opcode
+0xA07A	0x0317CC	SETADBINFO	nome por opcode
+0xA07B	0x0319AA	ADBREINIT	nome por opcode
+0xA07C	0x0317FC	ADBOP	nome por opcode
+0xA07D	0x0034A0	GETDEFAULTSTARTUP	nome por opcode
+0xA07E	0x0034B0	SETDEFAULTSTARTUP	nome por opcode
+0xA07F	0x0033D0	INTERNALWAIT	nome por opcode
+0xA080	0x0034F0	GETVIDEODEFAULT	nome por opcode
+0xA081	0x003500	SETVIDEODEFAULT	nome por opcode
+0xA082	0x00ED14	DTCORE	nome por opcode
+0xA083	0x0034D0	SETOSDEFAULT	nome por opcode
+0xA084	0x0034C0	GETOSDEFAULT	nome por opcode
+0xA085	0x013068	PMGROP	nome por opcode
+0xA086	0x014C2A	BadTrap	padrão
+0xA087	0x014C2A	BadTrap	padrão
+0xA088	0x014C2A	BadTrap	padrão
+0xA089	0x014C2A	BadTrap	padrão
+0xA08A	0x013696	GOTOSLEEP	nome por opcode
+0xA08B	0x039890	Trap_A08B	nome por opcode
+0xA08C	0x014C2A	BadTrap	padrão
+0xA08D	0x0152E0	DEBUGUTIL	nome por opcode
+0xA08E	0x024200	Trap_A08E	nome por opcode
+0xA08F	0x014A70	Trap_A08F	nome por opcode
+0xA090	0x011670	SYSENVIRONS	nome por opcode
+0xA091	0x08E022	TRANSLATE24TO32	nome por opcode
+0xA092	0x00EFFA	EGRETDISPATCH	nome por opcode
+0xA093	0x0324C0	Trap_A093	nome por opcode
+0xA094	0x014C2A	BadTrap	padrão
+0xA095	0x014C2A	BadTrap	padrão
+0xA096	0x014C2A	BadTrap	padrão
+0xA097	0x014C2A	BadTrap	padrão
+0xA098	0x00FCC0	HWPRIV	nome por opcode
+0xA099	0x014C2A	BadTrap	padrão
+0xA09A	0x076A10	Trap_A09A	nome por opcode
+0xA09B	0x014C2A	BadTrap	padrão
+0xA09C	0x014C2A	BadTrap	padrão
+0xA09D	0x03A0C2	Trap_A09D	nome por opcode
+0xA09E	0x0140B0	Trap_A09E	nome por opcode
+0xA09F	0x012A1C	POWERDISPATCH	nome por opcode
+0xA0A0	0x014C2A	BadTrap	padrão
+0xA0A1	0x014C2A	BadTrap	padrão
+0xA0A2	0x014C2A	BadTrap	padrão
+0xA0A3	0x014C2A	BadTrap	padrão
+0xA0A4	0x03A122	Trap_A0A4	nome por opcode
+0xA0A5	0x08D6B0	Trap_A0A5	nome por opcode
+0xA0A6	0x079E70	VRMGRSTDENTRY	nome por opcode
+0xA0A7	0x07A00A	VRMGRSTDEXIT	nome por opcode
+0xA0A8	0x014C2A	BadTrap	padrão
+0xA0A9	0x014C2A	BadTrap	padrão
+0xA0AA	0x014C2A	BadTrap	padrão
+0xA0AB	0x014C2A	BadTrap	padrão
+0xA0AC	0x014C2A	BadTrap	padrão
+0xA0AD	0x058EA2	GESTALTTRAP	nome por opcode
+0xA0AE	0x014C2A	BadTrap	padrão
+0xA0AF	0x02855C	VMTCHECK	nome por opcode
+0xA0B0	0x0284FE	VCHECKREMOUNT	nome por opcode
+0xA0B1	0x028C38	VDTRMV2	nome por opcode
+0xA0B2	0x028818	VFINDDRIVE	nome por opcode
+0xA0B3	0x02AA94	VFCLOSE	nome por opcode
+0xA0B4	0x028156	VFLUSHMDB	nome por opcode
+0xA0B5	0x071420	VGODRIVER	nome por opcode
+0xA0B6	0x071410	VWAITUNTIL	nome por opcode
+0xA0B7	0x071120	VSYNCWAIT	nome por opcode
+0xA0B8	0x052B7C	SNDAPPDEAD	nome por opcode
+0xA0B9	0x00ED4C	VDISPTCH	nome por opcode
+0xA0BA	0x03F418	VIAZINIT	nome por opcode
+0xA0BB	0x03F508	VIAZPOSTINIT	nome por opcode
+0xA0BC	0x032A36	VLAUNCHINIT	nome por opcode
+0xA0BD	0x014BB2	VCACHEFLUSH	nome por opcode
+0xA0BE	0x010F90	ASYNCPATCH	nome por opcode
+0xA0BF	0x02AF12	VLG2PHYS	nome por opcode
+0xA0C0	0x030636	VFLUSHCACHE	nome por opcode
+0xA0C1	0x0306DC	VGETBLOCK	nome por opcode
+0xA0C2	0x030926	VMARKBLOCK	nome por opcode
+0xA0C3	0x03094E	VRELBLOCK	nome por opcode
+0xA0C4	0x030A38	VTRASHBLOCKS	nome por opcode
+0xA0C5	0x0309C8	VTRASHVBLKS	nome por opcode
+0xA0C6	0x030C4E	VCACHEWRIP	nome por opcode
+0xA0C7	0x030AD6	VCACHERDIP	nome por opcode
+0xA0C8	0x02BB82	VBASICIO	nome por opcode
+0xA0C9	0x02BC3C	VRDBLOCKS	nome por opcode
+0xA0CA	0x02BCB0	VWRBLOCKS	nome por opcode
+0xA0CB	0x02BCC2	VSETUPTAGS	nome por opcode
+0xA0CC	0x026E36	VBTCLOSE	nome por opcode
+0xA0CD	0x026E76	VBTDELETE	nome por opcode
+0xA0CE	0x02702C	VBTFLUSH	nome por opcode
+0xA0CF	0x027092	VBTGETRECORD	nome por opcode
+0xA0D0	0x02714A	VBTINSERT	nome por opcode
+0xA0D1	0x0273EE	VBTOPEN	nome por opcode
+0xA0D2	0x0274AE	VBTSEARCH	nome por opcode
+0xA0D3	0x027538	VBTUPDATE	nome por opcode
+0xA0D4	0x026ABE	VGETNODE	nome por opcode
+0xA0D5	0x026C8A	VRELNODE	nome por opcode
+0xA0D6	0x0263A6	VALLOCNODE	nome por opcode
+0xA0D7	0x02652A	VFREENODE	nome por opcode
+0xA0D8	0x02643C	VEXTBTFILE	nome por opcode
+0xA0D9	0x02C4B6	VDEALLOCFILE	nome por opcode
+0xA0DA	0x02C58A	VEXTENDFILE	nome por opcode
+0xA0DB	0x02C80C	VTRUNCATEFILE	nome por opcode
+0xA0DC	0x02C42A	VCMSETUP	nome por opcode
+0xA0DD	0x014C2A	BadTrap	padrão
+0xA0DE	0x028B00	VDTRMV1	nome por opcode
+0xA0DF	0x02EC56	VBLKALLOC	nome por opcode
+0xA0E0	0x02EDB0	VBLKDEALLOC	nome por opcode
+0xA0E1	0x029806	VFILEOPEN	nome por opcode
+0xA0E2	0x02998C	VPERMSSNCHK	nome por opcode
+0xA0E3	0x02A202	VFNDFILNAME	nome por opcode
+0xA0E4	0x02AC8A	VRFNCALL	nome por opcode
+0xA0E5	0x02AE68	VADJEOF	nome por opcode
+0xA0E6	0x034CC0	VPIXEL2CHAR	nome por opcode
+0xA0E7	0x03633E	VCHAR2PIXEL	nome por opcode
+0xA0E8	0x014C2A	BadTrap	padrão
+0xA0E9	0x02A9F6	VFILECLOSE	nome por opcode
+0xA0EA	0x02A790	VFILEREAD	nome por opcode
+0xA0EB	0x02A8CC	VFILEWRITE	nome por opcode
+0xA0EC	0x0769C0	Trap_A0EC	nome por opcode
+0xA0ED	0x0265DC	VUPDALTMDB	nome por opcode
+0xA0EE	0x028ADA	VCKEXTFS	nome por opcode
+0xA0EF	0x028AEA	VDTRMV3	nome por opcode
+0xA0F0	0x028730	VBMCHK	nome por opcode
+0xA0F1	0x02ACD4	VTSTMOD	nome por opcode
+0xA0F2	0x02BE24	VLOCCREC	nome por opcode
+0xA0F3	0x026890	VTREESEARCH	nome por opcode
+0xA0F4	0x02C77C	VMAPFBLOCK	nome por opcode
+0xA0F5	0x02C984	VXFSEARCH	nome por opcode
+0xA0F6	0x02EE7E	VREADBM	nome por opcode
+0xA0F7	0x027DDA	DOEJECT	nome por opcode
+0xA0F8	0x0329AC	VSEGSTACK	nome por opcode
+0xA0F9	0x07918C	VSUPERLOAD	nome por opcode
+0xA0FA	0x079840	VCMPFRM	nome por opcode
+0xA0FB	0x0792CE	VNEWMAP	nome por opcode
+0xA0FC	0x07A14E	VCHECKLOAD	nome por opcode
+0xA0FD	0x036182	XTRIMMEASURE	nome por opcode
+0xA0FE	0x036A4C	XFINDWORD	nome por opcode
+0xA0FF	0x036BE4	XFINDLINE	nome por opcode

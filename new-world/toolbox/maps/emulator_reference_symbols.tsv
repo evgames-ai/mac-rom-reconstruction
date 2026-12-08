@@ -1,0 +1,7 @@
+xcoff_symbol	reference_emu_offset	actual_rom_offset	evidence
+EmTop	0x000000	0x360000	limite ou entrada verificável pelo ConfigInfo desta ROM
+EmEntry	0x00E8B0	0x36E708	limite ou entrada verificável pelo ConfigInfo desta ROM
+EmKernelTrapTable	0x00E8C0	0x36E740	limite ou entrada verificável pelo ConfigInfo desta ROM
+EmBtm	0x020000	0x380000	limite ou entrada verificável pelo ConfigInfo desta ROM
+OpcodeTblTop	0x020000	0x380000	limite ou entrada verificável pelo ConfigInfo desta ROM
+OpcodeTblBtm	0x0A0000	0x400000	limite ou entrada verificável pelo ConfigInfo desta ROM

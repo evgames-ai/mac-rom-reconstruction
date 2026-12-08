@@ -1,0 +1,182 @@
+start	end_exclusive	classification	evidence
+0x02DF80	0x02DF94	tabela	INITCRSRMGR resolve base em $0010B0–$0010B6 e instala 8 vetores a partir de $0800 e 2 vetores a partir de $088C em $0010C0 e $0010CA
+0x02E262	0x02E268	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $081C a partir do registro $02DF8E
+0x02E268	0x02E26E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E26E	0x02E270	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E270	0x02E276	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0800 a partir do registro $02DF80
+0x02E276	0x02E27A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E290	0x02E296	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0814 a partir do registro $02DF8A
+0x02E296	0x02E29A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E29A	0x02E29E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E29E	0x02E2A2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2A2	0x02E2A8	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0804 a partir do registro $02DF82
+0x02E2A8	0x02E2AC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2AC	0x02E2AE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2AE	0x02E2B2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2B2	0x02E2B4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2B4	0x02E2B8	instrucao_remontada	desvio direto em $02E2AC
+0x02E2B8	0x02E2BC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2E2	0x02E2E6	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0808 a partir do registro $02DF84
+0x02E2E6	0x02E2E8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2E8	0x02E2EC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2EC	0x02E2F0	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2F0	0x02E2F4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2F4	0x02E2F6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2F6	0x02E2F8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2F8	0x02E2FA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2FA	0x02E2FC	instrucao_remontada	desvio direto em $02E2F6
+0x02E2FC	0x02E2FE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E2FE	0x02E300	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E300	0x02E302	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E302	0x02E306	instrucao_remontada	desvio direto em $02E2FE
+0x02E306	0x02E308	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E308	0x02E30A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E30A	0x02E30C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E30C	0x02E30E	instrucao_remontada	desvio direto em $02E308
+0x02E30E	0x02E310	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E310	0x02E312	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E312	0x02E314	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E314	0x02E318	instrucao_remontada	desvio direto em $02E310
+0x02E318	0x02E31A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E31A	0x02E320	instrucao_remontada	desvio direto em $02E2E6
+0x02E320	0x02E326	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E326	0x02E32A	instrucao_remontada	desvio direto em $02E318
+0x02E32A	0x02E330	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E330	0x02E334	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E334	0x02E336	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E336	0x02E33A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E33A	0x02E33E	instrucao_remontada	desvio direto em $02E334
+0x02E33E	0x02E340	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E340	0x02E342	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E342	0x02E344	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E344	0x02E348	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0890 a partir do registro $02DF92
+0x02E348	0x02E34C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E34C	0x02E34E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E34E	0x02E350	trap_line_a	continuação estática dentro da rotina despachada
+0x02E350	0x02E352	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E352	0x02E354	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E354	0x02E356	trap_line_a	continuação estática dentro da rotina despachada
+0x02E356	0x02E358	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E358	0x02E35E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E35E	0x02E362	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E362	0x02E366	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E366	0x02E368	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E368	0x02E36C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E36C	0x02E370	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E370	0x02E376	instrucao_remontada	desvio direto em $02E366
+0x02E376	0x02E37A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E37A	0x02E37E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E37E	0x02E382	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E382	0x02E384	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E384	0x02E386	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E386	0x02E38A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E38A	0x02E38E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E38E	0x02E392	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E392	0x02E394	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E394	0x02E396	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E396	0x02E39A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E39A	0x02E39C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E39C	0x02E3A0	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3A0	0x02E3A4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3A4	0x02E3AA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3AA	0x02E3AE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3AE	0x02E3B2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3B2	0x02E3B8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3B8	0x02E3BC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3BC	0x02E3BE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3BE	0x02E3C0	instrucao_remontada	desvio direto em $02E462
+0x02E3C0	0x02E3C4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3C4	0x02E3C8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3C8	0x02E3CC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3CC	0x02E3CE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3CE	0x02E3D2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3D2	0x02E3D6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3D6	0x02E3DA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3DA	0x02E3DC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3DC	0x02E3DE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3DE	0x02E3E0	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3E0	0x02E3E4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3E4	0x02E3E8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3E8	0x02E3EC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3EC	0x02E3F2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3F2	0x02E3F4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3F4	0x02E3F8	instrucao_remontada	desvio direto em $02E3DA
+0x02E3F8	0x02E3FA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3FA	0x02E3FE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E3FE	0x02E400	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E400	0x02E404	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E404	0x02E40A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E40A	0x02E40E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E40E	0x02E412	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E412	0x02E416	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E416	0x02E41C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E41C	0x02E420	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E420	0x02E422	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E422	0x02E424	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E424	0x02E426	instrucao_remontada	desvio direto em $02E42A
+0x02E426	0x02E428	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E428	0x02E42A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E42A	0x02E42C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E42C	0x02E430	instrucao_remontada	desvio direto em $02E426
+0x02E430	0x02E436	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E436	0x02E438	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E438	0x02E43C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E43C	0x02E43E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E43E	0x02E440	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E440	0x02E444	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E444	0x02E448	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E448	0x02E44A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E44A	0x02E44C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E44C	0x02E452	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E452	0x02E456	instrucao_remontada	desvio direto em $02E3F8
+0x02E456	0x02E458	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E458	0x02E45C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E45C	0x02E460	instrucao_remontada	desvio direto em $02E3C4
+0x02E460	0x02E462	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E462	0x02E466	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E466	0x02E468	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E468	0x02E46C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E46C	0x02E470	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E470	0x02E474	instrucao_remontada	desvio direto em $02E36C
+0x02E474	0x02E476	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E476	0x02E47A	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E47A	0x02E47C	trap_line_a	continuação estática dentro da rotina despachada
+0x02E47C	0x02E480	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E480	0x02E482	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E482	0x02E484	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4AA	0x02E4B0	instrucao_remontada	JMPTBLINIT em $0010C0 ou JMPTBL2 em $0010CA instala vetor RAM $0818 a partir do registro $02DF8C
+0x02E4B0	0x02E4B6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4B6	0x02E4BA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4BA	0x02E4BE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4BE	0x02E4C2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4C2	0x02E4C4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4C4	0x02E4C6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4C6	0x02E4C8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4C8	0x02E4CA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4CA	0x02E4CC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4CC	0x02E4CE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4CE	0x02E4D0	instrucao_remontada	desvio direto em $02E4CA
+0x02E4D0	0x02E4D4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4D4	0x02E4D8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4D8	0x02E4DA	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4DA	0x02E4DC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4DC	0x02E4DE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4DE	0x02E4E0	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4E0	0x02E4E2	instrucao_remontada	desvio direto em $02E4DC
+0x02E4E2	0x02E4E4	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4E4	0x02E4E6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4E6	0x02E4E8	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4E8	0x02E4EA	instrucao_remontada	desvio direto em $02E4E4
+0x02E4EA	0x02E4EE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4EE	0x02E4F0	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4F0	0x02E4F2	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4F2	0x02E4F6	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4F6	0x02E4FA	instrucao_remontada	desvio direto em $02E4EE
+0x02E4FA	0x02E4FC	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4FC	0x02E4FE	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E4FE	0x02E502	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E502	0x02E506	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E506	0x02E508	instrucao_remontada	desvio direto em $02E4FC
+0x02E508	0x02E50C	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E50C	0x02E50E	instrucao_remontada	continuação estática dentro da rotina despachada
+0x02E50E	0x02E510	preenchimento	dois bytes zero entre JMP por A0 e SETCRSRDATA

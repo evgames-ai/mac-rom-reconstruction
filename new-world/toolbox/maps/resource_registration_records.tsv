@@ -1,0 +1,9 @@
+address	resource_type	resource_id	registration_type	registration_number
+0x0399F4	cmtb	-32507	tele	1
+0x039A02	cmtb	-32512	conn	15
+0x039A10	cmtb	-32511	fxfr	15
+0x039A1E	cmtb	-32510	term	5
+0x039A2C	cmtb	-32508	crm 	7
+0x039A3A	proc	-32511	ditl	1
+0x039A48	CDEF	63	pop!	1
+0x039A56	proc	-32510	nlup	3

@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x01BBD4	0x01BBDC	instrucao_remontada	LOADRESOURCE empilha $01BBD4 via PEA em $01BBA2; a entrada padrão em $01B72C devolve controle ao corpo e preserva a continuação, que é consumida pelo RTS da saída padrão em $01B7FE quando não há callback de erro
+0x01BCAC	0x01BCB0	instrucao_remontada	SETRESPURGE instala $01BCAC no vetor de expurgo da zona em $01BCC6–$01BCCE quando habilitado
+0x01BCB0	0x01BCB2	trap_line_a	HGETFLAGS lê os atributos do handle recebido no callback de expurgo
+0x01BCB2	0x01BCBA	instrucao_remontada	BTST #5 em $01BCB2 e BEQ em $01BCB6 controlam execução de WRITERESOURCE
+0x01BCBA	0x01BCBC	trap_line_a	WRITERESOURCE recebe o handle empilhado em $01BCB8
+0x01BCBC	0x01BCBE	instrucao_remontada	JMP por A1 devolve controle ao endereço retirado da pilha na entrada

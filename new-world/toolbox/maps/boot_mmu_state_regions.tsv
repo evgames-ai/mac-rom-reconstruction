@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x009C3E	0x009C62	instrucao_remontada	idêntico a G3 $007342; salva bloco de registradores em [$0D18]+$198 e retorna por A1
+0x009C62	0x009C6A	instrucao_remontada	idêntico a G3 $007366; ANDI.B absoluto longo antes do restaurador; entrada independente em aberto
+0x009C6A	0x009C90	instrucao_remontada	idêntico a G3 $00736E; carrega [$0D18]+$198 e restaura URP, SRP, VBR, USP, MSP e ISP
+0x009C90	0x009CD0	instrucao_remontada	idêntico a G3 $007394; bloco +$1C0 fornece D0–D5; PMOVE usa campos +$08, +$18, +$14 e +$1A8
+0x009CD0	0x009CD6	instrucao_remontada	idêntico a G3 $0073D4; BTST alimenta BEQ em $009CD6
+0x00993E	0x00997A	instrucao_remontada	idêntico a G3 $00704A; captura MMU 68030 em A2 e retorna por A1
+0x00997A	0x009988	instrucao_remontada	idêntico a G3 $007086; grava tag SARA em [$0D18]+$112 e retorna por A1
+0x00CE08	0x00CE3A	instrucao_remontada	Após mascarar interrupções, carrega TT0, TT1, CRP e TC da MMU 68030, atualiza CACR, limpa traduções e restaura SR.
+0x00CE4E	0x00CE60	instrucao_remontada	SwitchMMU carrega TC temporário e definitivo, limpa traduções e carrega CRP. Igual à G3 $00855E. Mnemônicos PMMU confirmados no modo 68030.

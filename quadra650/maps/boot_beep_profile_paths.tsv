@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x007158	0x007178	tabela	Rotina comum $007076 lê controle, $0070E0/$0070E4 inicializam contadores e $007126–$00712C gravam 4 grupos de quatro bytes
+0x007178	0x007198	tabela	Rotina comum $007076 lê controle, $0070E0/$0070E4 inicializam contadores e $007126–$00712C gravam 4 grupos de quatro bytes
+0x007198	0x0071AC	tabela	Rotina comum $007076 lê controle, $0070E0/$0070E4 inicializam contadores e $007126–$00712C gravam 1 grupos de quatro bytes
+0x0071AC	0x0071C4	tabela	Rotina comum $007076 lê controle, $0070E0/$0070E4 inicializam contadores e $007126–$00712C gravam 2 grupos de quatro bytes
+0x0071C4	0x0071E4	tabela	Rotina comum $007076 lê controle, $0070E0/$0070E4 inicializam contadores e $007126–$00712C gravam 4 grupos de quatro bytes
+0x0071E4	0x0071E8	zeros	Cauda de quatro zeros após o último perfil

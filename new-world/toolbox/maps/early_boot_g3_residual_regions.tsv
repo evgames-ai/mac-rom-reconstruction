@@ -1,0 +1,203 @@
+start	end_exclusive	classification	evidence
+0x000B26	0x000B2A	instrucao_remontada	Dois LEA selecionam strings Pascal de drivers de disquete. Os 14 bytes coincidem integralmente com a G3 em 0x000B82.
+0x000B2A	0x000B2C	instrucao_remontada	Dois LEA selecionam strings Pascal de drivers de disquete. Os 14 bytes coincidem integralmente com a G3 em 0x000B82.
+0x000B2C	0x000B30	instrucao_remontada	Dois LEA selecionam strings Pascal de drivers de disquete. Os 14 bytes coincidem integralmente com a G3 em 0x000B82.
+0x000B30	0x000B34	instrucao_remontada	Dois LEA selecionam strings Pascal de drivers de disquete. Os 14 bytes coincidem integralmente com a G3 em 0x000B82.
+0x000B46	0x000B4C	string	Nome do driver selecionado em $000B26.
+0x000B4C	0x000B57	string	Nome do driver selecionado em $000B2C.
+0x000B57	0x000B58	zeros	Byte zero após os nomes dos drivers.
+0x001102	0x001106	instrucao_sem_entrada_confirmada	Rotina verifica o ponteiro da lista de dispositivos de boot em $08A8. Os 16 bytes coincidem integralmente com a G3 em 0x0010E0.
+0x001106	0x001108	instrucao_sem_entrada_confirmada	Rotina verifica o ponteiro da lista de dispositivos de boot em $08A8. Os 16 bytes coincidem integralmente com a G3 em 0x0010E0.
+0x001108	0x00110E	instrucao_sem_entrada_confirmada	Rotina verifica o ponteiro da lista de dispositivos de boot em $08A8. Os 16 bytes coincidem integralmente com a G3 em 0x0010E0.
+0x00110E	0x001110	instrucao_sem_entrada_confirmada	Rotina verifica o ponteiro da lista de dispositivos de boot em $08A8. Os 16 bytes coincidem integralmente com a G3 em 0x0010E0.
+0x001110	0x001112	instrucao_sem_entrada_confirmada	Rotina verifica o ponteiro da lista de dispositivos de boot em $08A8. Os 16 bytes coincidem integralmente com a G3 em 0x0010E0.
+0x00248C	0x0024D5	string	Mensagem passada por PEA $002484 a DebugStr ABFF. String Pascal idêntica à G3 em $0018EC.
+0x0024F0	0x0024F2	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x0024F2	0x0024F6	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x0024F6	0x0024FA	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x0024FA	0x002500	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002500	0x002502	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002502	0x002504	instrucao_codificada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002504	0x002506	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002506	0x002508	instrucao_sem_entrada_confirmada	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002954	0x00295C	instrucao_codificada	Duas instruções PowerPC TW 28,r3,r3 e BLR no módulo misto, verificadas pelo objdump PowerPC e idênticas à G3 em $001DB4. Módulo 68k não aceita os mnemônicos PowerPC.
+0x00295C	0x002962	zeros	Seis zeros após o bloco PowerPC.
+0x003AEE	0x003AF3	string	Nome de propriedade usado em PEA $003AB4 e $003ACC.
+0x003AF3	0x003AF4	zeros	Alinhamento entre nomes de propriedade.
+0x003AF4	0x003B00	string	Nome de propriedade usado em PEA $003A84 e $003A9C.
+0x005034	0x005040	tabela	Dois trios com ID de recurso, opcode e endereço de memória baixa. LEA $005006, três leituras com pós-incremento e limite BMI em $00500C.
+0x005040	0x005042	tabela	Sentinela negativa encerra o loop $00500A–$00500C.
+0x008E82	0x008E8A	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E8A	0x008E8C	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E8C	0x008E8E	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E8E	0x008E90	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E90	0x008E92	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E92	0x008E94	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E94	0x008E9A	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008E9A	0x008E9C	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EA4	0x008EA6	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EA6	0x008EAA	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EAA	0x008EB0	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EB0	0x008EB2	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EB2	0x008EB6	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EB6	0x008EBC	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008EBC	0x008EBE	instrucao_sem_entrada_confirmada	A primeira rotina converte a frequência e retorna por RTS. Os auxiliares seguintes alteram estado e retornam por A1. Os 70 bytes coincidem integralmente com a G3 em 0x0066AE.
+0x008F14	0x008F1C	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F1C	0x008F1E	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F1E	0x008F20	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F20	0x008F22	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F22	0x008F24	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F24	0x008F28	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F28	0x008F2E	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F2E	0x008F30	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F30	0x008F34	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F34	0x008F3A	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x008F3A	0x008F3C	instrucao_sem_entrada_confirmada	Rotina PMgr com mesma sequência de leitura e divisão por clock. Os 50 bytes coincidem integralmente com a G3 em 0x00672A.
+0x009170	0x009176	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x009176	0x009178	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x009178	0x00917E	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x00917E	0x009180	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x009180	0x009186	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x009186	0x009188	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x009188	0x00918E	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x00918E	0x009190	instrucao_sem_entrada_confirmada	Ramo de classificação PMgr com validação de bytes de estado. Os 32 bytes coincidem integralmente com a G3 em 0x0068B4.
+0x0091A6	0x0091AC	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091AC	0x0091AE	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091AE	0x0091B2	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091B2	0x0091B4	trap_line_a	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091B4	0x0091B6	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091B6	0x0091B8	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091B8	0x0091BA	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091BA	0x0091C2	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x0091C2	0x0091C4	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags e prepara trap A895. Os 30 bytes coincidem integralmente com a G3 em 0x0068EA.
+0x009604	0x00960A	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x00960A	0x00960C	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x00960C	0x00960E	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x00960E	0x009610	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009610	0x009616	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009616	0x009618	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009618	0x00961A	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009622	0x009624	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009624	0x009626	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009626	0x009628	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009628	0x00962A	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x00962A	0x00962C	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x00962C	0x009632	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009632	0x009634	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x009634	0x009636	instrucao_sem_entrada_confirmada	Ramo PMgr testa flags do estado e termina em retorno. Os 50 bytes coincidem integralmente com a G3 em 0x006D10.
+0x0097EE	0x0097F0	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x0097F0	0x0097F4	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x0097F4	0x0097F6	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x0097F6	0x0097FA	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x0097FA	0x0097FE	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x0097FE	0x009802	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x009802	0x009804	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x009804	0x009806	instrucao_sem_entrada_confirmada	Restauração MMU e cache no final da rotina PMgr de retomada. Os 24 bytes coincidem integralmente com a G3 em 0x006EFA.
+0x00C098	0x00C09A	instrucao_remontada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C09A	0x00C09E	instrucao_sem_entrada_confirmada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C09E	0x00C0A4	instrucao_sem_entrada_confirmada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C0A4	0x00C0A6	instrucao_sem_entrada_confirmada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C0A6	0x00C0A8	instrucao_sem_entrada_confirmada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C0A8	0x00C0AC	instrucao_sem_entrada_confirmada	O LEA em $00C08E instala $00C098 em A5. $00C09A–$00C0A6 usam A6 para a sequência alternativa. Os 20 bytes coincidem integralmente com a G3 em 0x007BA0.
+0x00C0B6	0x00C0BA	instrucao_sem_entrada_confirmada	Alternativa do ramo $00C10A para Via, com limpeza dos bits 4 e 5. Os 18 bytes coincidem integralmente com a G3 em 0x007BBE.
+0x00C0BA	0x00C0BE	instrucao_sem_entrada_confirmada	Alternativa do ramo $00C10A para Via, com limpeza dos bits 4 e 5. Os 18 bytes coincidem integralmente com a G3 em 0x007BBE.
+0x00C0BE	0x00C0C4	instrucao_sem_entrada_confirmada	Alternativa do ramo $00C10A para Via, com limpeza dos bits 4 e 5. Os 18 bytes coincidem integralmente com a G3 em 0x007BBE.
+0x00C0C4	0x00C0C8	instrucao_sem_entrada_confirmada	Alternativa do ramo $00C10A para Via, com limpeza dos bits 4 e 5. Os 18 bytes coincidem integralmente com a G3 em 0x007BBE.
+0x00C0CE	0x00C0D0	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0D0	0x00C0D4	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0D4	0x00C0D8	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0D8	0x00C0DE	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0DE	0x00C0E2	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0E2	0x00C0E4	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0E4	0x00C0E8	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C0E8	0x00C0EE	instrucao_sem_entrada_confirmada	Caminho serial por A5/A6 e testes VIA. Os 32 bytes coincidem integralmente com a G3 em 0x007BD6.
+0x00C228	0x00C22A	instrucao_remontada	JMP (A5) de 0x00C228 confirma retorno indireto do auxiliar serial. Os 12 bytes coincidem integralmente com a G3 em 0x007D30.
+0x00C22A	0x00C22E	instrucao_sem_entrada_confirmada	JMP (A5) de 0x00C228 confirma retorno indireto do auxiliar serial. Os 12 bytes coincidem integralmente com a G3 em 0x007D30.
+0x00C22E	0x00C234	instrucao_sem_entrada_confirmada	JMP (A5) de 0x00C228 confirma retorno indireto do auxiliar serial. Os 12 bytes coincidem integralmente com a G3 em 0x007D30.
+0x00CA1E	0x00CA24	estrutura	Cabeçalho zero seguido de contagem 16; cabeçalho e 16 palavras longas idênticos à G3, leitor ainda não identificado.
+0x00CA24	0x00CA34	tabela	Dezesseis valores longos precedidos da contagem 16, idênticos à G3. A semântica dos valores permanece em aberto.
+0x00CA34	0x00CA44	tabela	Dezesseis valores longos precedidos da contagem 16, idênticos à G3. A semântica dos valores permanece em aberto.
+0x00CA44	0x00CA54	tabela	Dezesseis valores longos precedidos da contagem 16, idênticos à G3. A semântica dos valores permanece em aberto.
+0x00CA54	0x00CA64	tabela	Dezesseis valores longos precedidos da contagem 16, idênticos à G3. A semântica dos valores permanece em aberto.
+0x00CA64	0x00CA66	instrucao_sem_entrada_confirmada	JMP (A6) e RTS delimitam o fim do bloco de despacho. Faz parte do trecho de 74 bytes idêntico à G3 a partir de 0x00812E.
+0x00CA66	0x00CA68	instrucao_sem_entrada_confirmada	JMP (A6) e RTS delimitam o fim do bloco de despacho. Faz parte do trecho de 74 bytes idêntico à G3 a partir de 0x00812E.
+0x00CD72	0x00CD74	instrucao_sem_entrada_confirmada	JMP (A6) seguido de entrada curta MOVEQ/RTS. Os 6 bytes coincidem integralmente com a G3 em 0x008482.
+0x00CD74	0x00CD76	instrucao_sem_entrada_confirmada	JMP (A6) seguido de entrada curta MOVEQ/RTS. Os 6 bytes coincidem integralmente com a G3 em 0x008482.
+0x00CD76	0x00CD78	instrucao_sem_entrada_confirmada	JMP (A6) seguido de entrada curta MOVEQ/RTS. Os 6 bytes coincidem integralmente com a G3 em 0x008482.
+0x00CDC2	0x00CDC6	instrucao_remontada	Leitura indexada da tabela 0x00CDD0; escala de 2 no operando e codificação completa conferida.
+0x00CDC6	0x00CDCA	instrucao_remontada	LEA soma a palavra de deslocamento assinada à base 0x00CDD0. A instrução seguinte escreve o resultado em 0x0DBC.
+0x00CDD0	0x00CDE0	tabela	Tabela de oito offsets relativos: MOVE.W em $00CDC2 indexa, LEA em $00CDC6 resolve e MOVE.L em $00CDCA grava em $0DBC. Offset -2 vai a $00CDCE e +20 a $00CDE4.
+0x00CDE0	0x00CDE2	instrucao_remontada	Entrada padrão publicada em $0DBC pelo LEA em $00CDBC. Faz parte do trecho de 18 bytes idêntico à G3 a partir de 0x0084E0.
+0x00D12E	0x00D130	zeros	Dois zeros que precedem o bloco de inicialização do vetor $0D84.
+0x00D130	0x00D136	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00D136	0x00D138	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00D138	0x00D13C	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00D13C	0x00D140	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00D140	0x00D142	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00D142	0x00D148	instrucao_sem_entrada_confirmada	Testa flag de boot em $0DD4; se habilitada instala $00D21A em $0D84 antes de retornar. Os 24 bytes coincidem integralmente com a G3 em 0x008C40.
+0x00E074	0x00E084	tabela	Oito tamanhos selecionados pelo índice mascarado com 28 em $00E038; MOVE.L indexado em $00E040.
+0x00E084	0x00E094	tabela	Oito tamanhos selecionados pelo índice mascarado com 28 em $00E038; MOVE.L indexado em $00E040.
+0x00E094	0x00E0A4	tabela	Dezesseis constantes indexadas pelo D1.W mascarado com 15 em $00E04A e lidas em $00E054.
+0x00E372	0x00E374	instrucao_remontada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E374	0x00E378	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E378	0x00E37A	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E37A	0x00E37C	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E37C	0x00E37E	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E37E	0x00E380	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E380	0x00E382	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E382	0x00E386	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E386	0x00E388	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E388	0x00E38A	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E38A	0x00E38C	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00E38C	0x00E38E	instrucao_sem_entrada_confirmada	Callback confirmado pelo endereço instalado no campo +8 de A1 em $00E31A–$00E31E. Ramo seguinte percorre lista da memória baixa. Os 28 bytes coincidem integralmente com a G3 em 0x009E82.
+0x00F6DA	0x00F6DE	instrucao_sem_entrada_confirmada	Continuação VIA usa LEA para instalar endereço de retorno em A5. Os 16 bytes coincidem integralmente com a G3 em 0x00B2BA.
+0x00F6DE	0x00F6E0	instrucao_sem_entrada_confirmada	Continuação VIA usa LEA para instalar endereço de retorno em A5. Os 16 bytes coincidem integralmente com a G3 em 0x00B2BA.
+0x00F6E0	0x00F6E4	instrucao_sem_entrada_confirmada	Continuação VIA usa LEA para instalar endereço de retorno em A5. Os 16 bytes coincidem integralmente com a G3 em 0x00B2BA.
+0x00F6E4	0x00F6EA	instrucao_sem_entrada_confirmada	Continuação VIA usa LEA para instalar endereço de retorno em A5. Os 16 bytes coincidem integralmente com a G3 em 0x00B2BA.
+0x00FAE6	0x00FAE8	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAE8	0x00FAEE	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAEE	0x00FAF0	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAF0	0x00FAF6	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAF6	0x00FAF8	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAF8	0x00FAFA	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAFA	0x00FAFE	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FAFE	0x00FB02	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FB02	0x00FB06	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FB06	0x00FB08	instrucao_sem_entrada_confirmada	Retorno por A2 e caminho que testa os campos do descritor. Os 34 bytes coincidem integralmente com a G3 em 0x00B6C6.
+0x00FD30	0x00FD36	instrucao_sem_entrada_confirmada	Bloco testa o bit 2 no estado de plataforma $240A. Os 6 bytes coincidem integralmente com a G3 em 0x00B910.
+0x00FDBC	0x00FDC0	instrucao_sem_entrada_confirmada	Entrada que devolve erro -1 e o ponteiro de A0. Os 6 bytes coincidem integralmente com a G3 em 0x00B99C.
+0x00FDC0	0x00FDC2	instrucao_sem_entrada_confirmada	Entrada que devolve erro -1 e o ponteiro de A0. Os 6 bytes coincidem integralmente com a G3 em 0x00B99C.
+0x010740	0x010744	instrucao_sem_entrada_confirmada	Caminho de manipulação de bits das características da plataforma. Os 20 bytes coincidem integralmente com a G3 em 0x00EBFC.
+0x010744	0x010748	instrucao_sem_entrada_confirmada	Caminho de manipulação de bits das características da plataforma. Os 20 bytes coincidem integralmente com a G3 em 0x00EBFC.
+0x010748	0x01074C	instrucao_sem_entrada_confirmada	Caminho de manipulação de bits das características da plataforma. Os 20 bytes coincidem integralmente com a G3 em 0x00EBFC.
+0x01074C	0x010750	instrucao_sem_entrada_confirmada	Caminho de manipulação de bits das características da plataforma. Os 20 bytes coincidem integralmente com a G3 em 0x00EBFC.
+0x010750	0x010754	instrucao_sem_entrada_confirmada	Caminho de manipulação de bits das características da plataforma. Os 20 bytes coincidem integralmente com a G3 em 0x00EBFC.
+0x010768	0x01076C	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x01076C	0x010770	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x010770	0x010774	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x010774	0x010778	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x010778	0x01077C	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x01077C	0x010780	instrucao_sem_entrada_confirmada	Continuação de características da plataforma imediatamente depois do ramo em $010766. Os 24 bytes coincidem integralmente com a G3 em 0x00EC24.
+0x010BF0	0x010C00	tabela	Dez pares de valores de plataforma: MOVE.W e CMP.W com pós-incremento em $010BDC–$010BE4.
+0x010C00	0x010C10	tabela	Dez pares de valores de plataforma: MOVE.W e CMP.W com pós-incremento em $010BDC–$010BE4.
+0x010C10	0x010C18	tabela	Dez pares de valores de plataforma: MOVE.W e CMP.W com pós-incremento em $010BDC–$010BE4.
+0x010C18	0x010C1C	tabela	Sentinela zero e valor padrão consumidos em $010BDE/$010BEA.
+0x0117F8	0x0117FA	instrucao_sem_entrada_confirmada	Chama o vetor da memória baixa $0568 e desvia ao bloco seguinte. Os 16 bytes coincidem integralmente com a G3 em 0x010448.
+0x0117FA	0x011800	instrucao_sem_entrada_confirmada	Chama o vetor da memória baixa $0568 e desvia ao bloco seguinte. Os 16 bytes coincidem integralmente com a G3 em 0x010448.
+0x011800	0x011804	instrucao_sem_entrada_confirmada	Chama o vetor da memória baixa $0568 e desvia ao bloco seguinte. Os 16 bytes coincidem integralmente com a G3 em 0x010448.
+0x011804	0x011806	instrucao_sem_entrada_confirmada	Chama o vetor da memória baixa $0568 e desvia ao bloco seguinte. Os 16 bytes coincidem integralmente com a G3 em 0x010448.
+0x011806	0x011808	instrucao_sem_entrada_confirmada	Chama o vetor da memória baixa $0568 e desvia ao bloco seguinte. Os 16 bytes coincidem integralmente com a G3 em 0x010448.
+0x012362	0x01236E	tabela	Rotina $012348–$01235E lê os opcodes de traps A746/A247 até a sentinela zero.
+0x01271A	0x01271E	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x01271E	0x012722	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x012722	0x012728	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x012728	0x01272C	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x01272C	0x01272E	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x01272E	0x012730	instrucao_sem_entrada_confirmada	Inicialização do bloco PMgr por meio do descritor $0D18. Os 22 bytes coincidem integralmente com a G3 em 0x0111B2.
+0x012AD4	0x012AD6	zeros	Dois zeros de alinhamento antes do veneer PMgr.
+0x012AD6	0x012ADA	instrucao_sem_entrada_confirmada	Veneer PMgr e entrada interna: BRA alcança MOVEQ e a preparação de D1. Os 10 bytes coincidem integralmente com a G3 em 0x011396.
+0x012ADA	0x012ADC	instrucao_sem_entrada_confirmada	Veneer PMgr e entrada interna: BRA alcança MOVEQ e a preparação de D1. Os 10 bytes coincidem integralmente com a G3 em 0x011396.
+0x012ADC	0x012ADE	instrucao_sem_entrada_confirmada	Veneer PMgr e entrada interna: BRA alcança MOVEQ e a preparação de D1. Os 10 bytes coincidem integralmente com a G3 em 0x011396.
+0x012ADE	0x012AE0	instrucao_sem_entrada_confirmada	Veneer PMgr e entrada interna: BRA alcança MOVEQ e a preparação de D1. Os 10 bytes coincidem integralmente com a G3 em 0x011396.
+0x012D7A	0x012D80	instrucao_sem_entrada_confirmada	Define flags PMgr no registro +0x128. Os 12 bytes coincidem integralmente com a G3 em 0x01162E.
+0x012D80	0x012D86	instrucao_sem_entrada_confirmada	Define flags PMgr no registro +0x128. Os 12 bytes coincidem integralmente com a G3 em 0x01162E.

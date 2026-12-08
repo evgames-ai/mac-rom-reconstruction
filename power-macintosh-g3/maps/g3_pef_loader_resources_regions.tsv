@@ -1,0 +1,400 @@
+section	start	end_exclusive	classification	evidence
+238eb0-0	0x239A48	0x239A4C	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x239A4C	0x239A50	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x239A50	0x239A54	instrucao_remontada	Continuação de 0x239A4C.
+238eb0-0	0x239A54	0x239A58	instrucao_remontada	Continuação de 0x239A50.
+238eb0-0	0x239A58	0x239A5C	instrucao_remontada	Continuação de 0x239A54.
+238eb0-0	0x239A5C	0x239A60	instrucao_remontada	Continuação de 0x239A58.
+238eb0-0	0x239BF0	0x239BF4	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x239BF4	0x239BF8	instrucao_remontada	Continuação de 0x239BF0.
+238eb0-0	0x239BF8	0x239BFC	instrucao_remontada	Continuação de 0x239BF4.
+238eb0-0	0x239BFC	0x239C00	instrucao_remontada	Continuação de 0x239BF8.
+238eb0-0	0x239C00	0x239C04	instrucao_remontada	Continuação de 0x239BFC.
+238eb0-0	0x239C04	0x239C08	instrucao_remontada	Continuação de 0x239C00.
+238eb0-0	0x239C08	0x239C0C	instrucao_remontada	Continuação de 0x239C04.
+238eb0-0	0x23A1D4	0x23A1D8	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+238eb0-0	0x23A3CC	0x23A3D0	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23A3D0	0x23A3D4	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23A3D4	0x23A3D8	instrucao_remontada	Continuação de 0x23A3D0.
+238eb0-0	0x23A3D8	0x23A3DC	instrucao_remontada	Continuação de 0x23A3D4.
+238eb0-0	0x23A3DC	0x23A3E0	instrucao_remontada	Continuação de 0x23A3D8.
+238eb0-0	0x23A3E0	0x23A3E4	instrucao_remontada	Continuação de 0x23A3DC.
+238eb0-0	0x23A844	0x23A848	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23A848	0x23A84C	instrucao_remontada	Continuação de 0x23A844.
+238eb0-0	0x23A84C	0x23A850	instrucao_remontada	Continuação de 0x23A848.
+238eb0-0	0x23A850	0x23A854	instrucao_remontada	Continuação de 0x23A84C.
+238eb0-0	0x23A854	0x23A858	instrucao_remontada	Continuação de 0x23A850.
+238eb0-0	0x23A858	0x23A85C	instrucao_remontada	Continuação de 0x23A854.
+238eb0-0	0x23A85C	0x23A860	instrucao_remontada	Continuação de 0x23A858.
+238eb0-0	0x23AE84	0x23AE88	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23E36C	0x23E370	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23E370	0x23E374	instrucao_remontada	Continuação de 0x23E36C.
+238eb0-0	0x23E374	0x23E378	instrucao_remontada	Continuação de 0x23E370.
+238eb0-0	0x23E378	0x23E37C	instrucao_remontada	Continuação de 0x23E374.
+238eb0-0	0x23E37C	0x23E380	instrucao_remontada	Continuação de 0x23E378.
+238eb0-0	0x23E380	0x23E384	instrucao_remontada	Continuação de 0x23E37C.
+238eb0-0	0x23E384	0x23E388	instrucao_remontada	Continuação de 0x23E380.
+238eb0-0	0x23E388	0x23E38C	instrucao_remontada	Continuação de 0x23E384.
+238eb0-0	0x23E488	0x23E48C	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23E48C	0x23E490	instrucao_remontada	Continuação de 0x23E488.
+238eb0-0	0x23E490	0x23E494	instrucao_remontada	Continuação de 0x23E48C.
+238eb0-0	0x23E494	0x23E498	instrucao_remontada	Continuação de 0x23E490.
+238eb0-0	0x23E498	0x23E49C	instrucao_remontada	Continuação de 0x23E494.
+238eb0-0	0x23E49C	0x23E4A0	instrucao_remontada	Continuação de 0x23E498.
+238eb0-0	0x23E4A0	0x23E4A4	instrucao_remontada	Continuação de 0x23E49C.
+238eb0-0	0x23E4A4	0x23E4A8	instrucao_remontada	Continuação de 0x23E4A0.
+238eb0-0	0x23E590	0x23E594	instrucao_remontada	Despacho por LR em $23E58C, seletor 0 de 0 a 4, vetor em dados+0x0002F0, fixup ROM 0x23F406.
+238eb0-0	0x23E594	0x23E598	instrucao_remontada	Continuação de 0x23E590.
+238eb0-0	0x23E598	0x23E59C	instrucao_remontada	Continuação de 0x23E594.
+238eb0-0	0x23E59C	0x23E5A0	instrucao_remontada	Continuação de 0x23E598.
+238eb0-0	0x23E5A0	0x23E5A4	instrucao_remontada	Continuação de 0x23E59C.
+238eb0-0	0x23E5A4	0x23E5A8	instrucao_remontada	Continuação de 0x23E5A0.
+238eb0-0	0x23E5A8	0x23E5AC	instrucao_remontada	Continuação de 0x23E5A4.
+238eb0-0	0x23E5AC	0x23E5B0	instrucao_remontada	Continuação de 0x23E5A8.
+238eb0-0	0x23E5B0	0x23E5B4	instrucao_remontada	Continuação de 0x23E5AC.
+238eb0-0	0x23E5B4	0x23E5B8	instrucao_remontada	Continuação de 0x23E5B0.
+238eb0-0	0x23E5B8	0x23E5BC	instrucao_remontada	Desvio direto de 0x23E5A0.
+238eb0-0	0x23E5BC	0x23E5C0	instrucao_remontada	Continuação de 0x23E5B8.
+238eb0-0	0x23E5C0	0x23E5C4	instrucao_remontada	Despacho por LR em $23E58C, seletor 1 de 0 a 4, vetor em dados+0x0002F4, fixup ROM 0x23F406.
+238eb0-0	0x23E5C4	0x23E5C8	instrucao_remontada	Continuação de 0x23E5C0.
+238eb0-0	0x23E5C8	0x23E5CC	instrucao_remontada	Continuação de 0x23E5C4.
+238eb0-0	0x23E5CC	0x23E5D0	instrucao_remontada	Continuação de 0x23E5C8.
+238eb0-0	0x23E5D0	0x23E5D4	instrucao_remontada	Continuação de 0x23E5CC.
+238eb0-0	0x23E5D4	0x23E5D8	instrucao_remontada	Continuação de 0x23E5D0.
+238eb0-0	0x23E5D8	0x23E5DC	instrucao_remontada	Continuação de 0x23E5D4.
+238eb0-0	0x23E5DC	0x23E5E0	instrucao_remontada	Continuação de 0x23E5D8.
+238eb0-0	0x23E5E0	0x23E5E4	instrucao_remontada	Continuação de 0x23E5DC.
+238eb0-0	0x23E5E4	0x23E5E8	instrucao_remontada	Continuação de 0x23E5E0.
+238eb0-0	0x23E5E8	0x23E5EC	instrucao_remontada	Continuação de 0x23E5E4.
+238eb0-0	0x23E5EC	0x23E5F0	instrucao_remontada	Desvio direto de 0x23E5E4.
+238eb0-0	0x23E5F0	0x23E5F4	instrucao_remontada	Continuação de 0x23E5EC.
+238eb0-0	0x23E5F4	0x23E5F8	instrucao_remontada	Continuação de 0x23E5F0.
+238eb0-0	0x23E5F8	0x23E5FC	instrucao_remontada	Continuação de 0x23E5F4.
+238eb0-0	0x23E5FC	0x23E600	instrucao_remontada	Continuação de 0x23E5F8.
+238eb0-0	0x23E600	0x23E604	instrucao_remontada	Continuação de 0x23E5FC.
+238eb0-0	0x23E604	0x23E608	instrucao_remontada	Continuação de 0x23E600.
+238eb0-0	0x23E608	0x23E60C	instrucao_remontada	Continuação de 0x23E604.
+238eb0-0	0x23E60C	0x23E610	instrucao_remontada	Continuação de 0x23E608.
+238eb0-0	0x23E610	0x23E614	instrucao_remontada	Continuação de 0x23E60C.
+238eb0-0	0x23E614	0x23E618	instrucao_remontada	Continuação de 0x23E610.
+238eb0-0	0x23E618	0x23E61C	instrucao_remontada	Continuação de 0x23E614.
+238eb0-0	0x23E61C	0x23E620	instrucao_remontada	Despacho por LR em $23E58C, seletor 2 de 0 a 4, vetor em dados+0x0002F8, fixup ROM 0x23F406.
+238eb0-0	0x23E620	0x23E624	instrucao_remontada	Continuação de 0x23E61C.
+238eb0-0	0x23E624	0x23E628	instrucao_remontada	Continuação de 0x23E620.
+238eb0-0	0x23E628	0x23E62C	instrucao_remontada	Continuação de 0x23E624.
+238eb0-0	0x23E62C	0x23E630	instrucao_remontada	Continuação de 0x23E628.
+238eb0-0	0x23E630	0x23E634	instrucao_remontada	Continuação de 0x23E62C.
+238eb0-0	0x23E634	0x23E638	instrucao_remontada	Continuação de 0x23E630.
+238eb0-0	0x23E638	0x23E63C	instrucao_remontada	Continuação de 0x23E634.
+238eb0-0	0x23E63C	0x23E640	instrucao_remontada	Continuação de 0x23E638.
+238eb0-0	0x23E640	0x23E644	instrucao_remontada	Continuação de 0x23E63C.
+238eb0-0	0x23E644	0x23E648	instrucao_remontada	Continuação de 0x23E640.
+238eb0-0	0x23E648	0x23E64C	instrucao_remontada	Continuação de 0x23E644.
+238eb0-0	0x23E64C	0x23E650	instrucao_remontada	Continuação de 0x23E648.
+238eb0-0	0x23E650	0x23E654	instrucao_remontada	Continuação de 0x23E64C.
+238eb0-0	0x23E654	0x23E658	instrucao_remontada	Continuação de 0x23E650.
+238eb0-0	0x23E658	0x23E65C	instrucao_remontada	Continuação de 0x23E654.
+238eb0-0	0x23E65C	0x23E660	instrucao_remontada	Continuação de 0x23E658.
+238eb0-0	0x23E660	0x23E664	instrucao_remontada	Continuação de 0x23E65C.
+238eb0-0	0x23E664	0x23E668	instrucao_remontada	Continuação de 0x23E660.
+238eb0-0	0x23E668	0x23E66C	instrucao_remontada	Continuação de 0x23E664.
+238eb0-0	0x23E66C	0x23E670	instrucao_remontada	Continuação de 0x23E668.
+238eb0-0	0x23E670	0x23E674	instrucao_remontada	Continuação de 0x23E66C.
+238eb0-0	0x23E674	0x23E678	instrucao_remontada	Continuação de 0x23E670.
+238eb0-0	0x23E678	0x23E67C	instrucao_remontada	Continuação de 0x23E674.
+238eb0-0	0x23E67C	0x23E680	instrucao_remontada	Desvio direto de 0x23E668.
+238eb0-0	0x23E680	0x23E684	instrucao_remontada	Continuação de 0x23E67C.
+238eb0-0	0x23E684	0x23E688	instrucao_remontada	Desvio direto de 0x23E634.
+238eb0-0	0x23E688	0x23E68C	instrucao_remontada	Continuação de 0x23E684.
+238eb0-0	0x23E68C	0x23E690	instrucao_remontada	Continuação de 0x23E688.
+238eb0-0	0x23E690	0x23E694	instrucao_remontada	Continuação de 0x23E68C.
+238eb0-0	0x23E694	0x23E698	instrucao_remontada	Continuação de 0x23E690.
+238eb0-0	0x23E698	0x23E69C	instrucao_remontada	Continuação de 0x23E694.
+238eb0-0	0x23E69C	0x23E6A0	instrucao_remontada	Continuação de 0x23E698.
+238eb0-0	0x23E6A0	0x23E6A4	instrucao_remontada	Continuação de 0x23E69C.
+238eb0-0	0x23E6A4	0x23E6A8	instrucao_remontada	Continuação de 0x23E6A0.
+238eb0-0	0x23E6A8	0x23E6AC	instrucao_remontada	Continuação de 0x23E6A4.
+238eb0-0	0x23E6AC	0x23E6B0	instrucao_remontada	Continuação de 0x23E6A8.
+238eb0-0	0x23E6B0	0x23E6B4	instrucao_remontada	Continuação de 0x23E6AC.
+238eb0-0	0x23E6B4	0x23E6B8	instrucao_remontada	Continuação de 0x23E6B0.
+238eb0-0	0x23E6B8	0x23E6BC	instrucao_remontada	Continuação de 0x23E6B4.
+238eb0-0	0x23E6BC	0x23E6C0	instrucao_remontada	Continuação de 0x23E6B8.
+238eb0-0	0x23E6C0	0x23E6C4	instrucao_remontada	Continuação de 0x23E6BC.
+238eb0-0	0x23E6C4	0x23E6C8	instrucao_remontada	Continuação de 0x23E6C0.
+238eb0-0	0x23E6C8	0x23E6CC	instrucao_remontada	Continuação de 0x23E6C4.
+238eb0-0	0x23E6CC	0x23E6D0	instrucao_remontada	Continuação de 0x23E6C8.
+238eb0-0	0x23E6D0	0x23E6D4	instrucao_remontada	Continuação de 0x23E6CC.
+238eb0-0	0x23E6D4	0x23E6D8	instrucao_remontada	Continuação de 0x23E6D0.
+238eb0-0	0x23E6D8	0x23E6DC	instrucao_remontada	Continuação de 0x23E6D4.
+238eb0-0	0x23E6DC	0x23E6E0	instrucao_remontada	Continuação de 0x23E6D8.
+238eb0-0	0x23E6E0	0x23E6E4	instrucao_remontada	Continuação de 0x23E6DC.
+238eb0-0	0x23E6E4	0x23E6E8	instrucao_remontada	Continuação de 0x23E6E0.
+238eb0-0	0x23E6E8	0x23E6EC	instrucao_remontada	Desvio direto de 0x23E6B4.
+238eb0-0	0x23E6EC	0x23E6F0	instrucao_remontada	Continuação de 0x23E6E8.
+238eb0-0	0x23E6F0	0x23E6F4	instrucao_remontada	Continuação de 0x23E6EC.
+238eb0-0	0x23E6F4	0x23E6F8	instrucao_remontada	Continuação de 0x23E6F0.
+238eb0-0	0x23E6F8	0x23E6FC	instrucao_remontada	Despacho por LR em $23E58C, seletor 4 de 0 a 4, vetor em dados+0x000300, fixup ROM 0x23F406.
+238eb0-0	0x23E6FC	0x23E700	instrucao_remontada	Continuação de 0x23E6F8.
+238eb0-0	0x23E700	0x23E704	instrucao_remontada	Continuação de 0x23E6FC.
+238eb0-0	0x23E704	0x23E708	instrucao_remontada	Continuação de 0x23E700.
+238eb0-0	0x23E708	0x23E70C	instrucao_remontada	Continuação de 0x23E704.
+238eb0-0	0x23E70C	0x23E710	instrucao_remontada	Continuação de 0x23E708.
+238eb0-0	0x23E710	0x23E714	instrucao_remontada	Continuação de 0x23E70C.
+238eb0-0	0x23E714	0x23E718	instrucao_remontada	Continuação de 0x23E710.
+238eb0-0	0x23E718	0x23E71C	instrucao_remontada	Continuação de 0x23E714.
+238eb0-0	0x23E71C	0x23E720	instrucao_remontada	Continuação de 0x23E718.
+238eb0-0	0x23E720	0x23E724	instrucao_remontada	Continuação de 0x23E71C.
+238eb0-0	0x23E724	0x23E728	instrucao_remontada	Desvio direto de 0x23E790.
+238eb0-0	0x23E728	0x23E72C	instrucao_remontada	Continuação de 0x23E724.
+238eb0-0	0x23E72C	0x23E730	instrucao_remontada	Continuação de 0x23E728.
+238eb0-0	0x23E730	0x23E734	instrucao_remontada	Continuação de 0x23E72C.
+238eb0-0	0x23E734	0x23E738	instrucao_remontada	Continuação de 0x23E730.
+238eb0-0	0x23E738	0x23E73C	instrucao_remontada	Continuação de 0x23E734.
+238eb0-0	0x23E73C	0x23E740	instrucao_remontada	Continuação de 0x23E738.
+238eb0-0	0x23E740	0x23E744	instrucao_remontada	Continuação de 0x23E73C.
+238eb0-0	0x23E744	0x23E748	instrucao_remontada	Continuação de 0x23E740.
+238eb0-0	0x23E748	0x23E74C	instrucao_remontada	Continuação de 0x23E744.
+238eb0-0	0x23E74C	0x23E750	instrucao_remontada	Continuação de 0x23E748.
+238eb0-0	0x23E750	0x23E754	instrucao_remontada	Continuação de 0x23E74C.
+238eb0-0	0x23E754	0x23E758	instrucao_remontada	Continuação de 0x23E750.
+238eb0-0	0x23E758	0x23E75C	instrucao_remontada	Continuação de 0x23E754.
+238eb0-0	0x23E75C	0x23E760	instrucao_remontada	Continuação de 0x23E758.
+238eb0-0	0x23E760	0x23E764	instrucao_remontada	Continuação de 0x23E75C.
+238eb0-0	0x23E764	0x23E768	instrucao_remontada	Desvio direto de 0x23E720.
+238eb0-0	0x23E768	0x23E76C	instrucao_remontada	Continuação de 0x23E764.
+238eb0-0	0x23E76C	0x23E770	instrucao_remontada	Continuação de 0x23E768.
+238eb0-0	0x23E770	0x23E774	instrucao_remontada	Continuação de 0x23E76C.
+238eb0-0	0x23E774	0x23E778	instrucao_remontada	Continuação de 0x23E770.
+238eb0-0	0x23E778	0x23E77C	instrucao_remontada	Continuação de 0x23E774.
+238eb0-0	0x23E77C	0x23E780	instrucao_remontada	Continuação de 0x23E778.
+238eb0-0	0x23E780	0x23E784	instrucao_remontada	Continuação de 0x23E77C.
+238eb0-0	0x23E784	0x23E788	instrucao_remontada	Continuação de 0x23E780.
+238eb0-0	0x23E788	0x23E78C	instrucao_remontada	Continuação de 0x23E784.
+238eb0-0	0x23E78C	0x23E790	instrucao_remontada	Continuação de 0x23E788.
+238eb0-0	0x23E790	0x23E794	instrucao_remontada	Continuação de 0x23E78C.
+238eb0-0	0x23E794	0x23E798	instrucao_remontada	Continuação de 0x23E790.
+238eb0-0	0x23E798	0x23E79C	instrucao_remontada	Despacho por LR em $23E58C, seletor 3 de 0 a 4, vetor em dados+0x0002FC, fixup ROM 0x23F406.
+238eb0-0	0x23E79C	0x23E7A0	instrucao_remontada	Continuação de 0x23E798.
+238eb0-0	0x23E7A0	0x23E7A4	instrucao_remontada	Continuação de 0x23E79C.
+238eb0-0	0x23E7A4	0x23E7A8	instrucao_remontada	Continuação de 0x23E7A0.
+238eb0-0	0x23E7A8	0x23E7AC	instrucao_remontada	Continuação de 0x23E7A4.
+238eb0-0	0x23E7AC	0x23E7B0	instrucao_remontada	Continuação de 0x23E7A8.
+238eb0-0	0x23E7B0	0x23E7B4	instrucao_remontada	Continuação de 0x23E7AC.
+238eb0-0	0x23E7B4	0x23E7B8	instrucao_remontada	Continuação de 0x23E7B0.
+238eb0-0	0x23E7B8	0x23E7BC	instrucao_remontada	Continuação de 0x23E7B4.
+238eb0-0	0x23E7BC	0x23E7C0	instrucao_remontada	Continuação de 0x23E7B8.
+238eb0-0	0x23E7C0	0x23E7C4	instrucao_remontada	Continuação de 0x23E7BC.
+238eb0-0	0x23E7C4	0x23E7C8	instrucao_remontada	Continuação de 0x23E7C0.
+238eb0-0	0x23E7C8	0x23E7CC	instrucao_remontada	Continuação de 0x23E7C4.
+238eb0-0	0x23E7CC	0x23E7D0	instrucao_remontada	Continuação de 0x23E7C8.
+238eb0-0	0x23E7D0	0x23E7D4	instrucao_remontada	Continuação de 0x23E7CC.
+238eb0-0	0x23E7D4	0x23E7D8	instrucao_remontada	Continuação de 0x23E7D0.
+238eb0-0	0x23E7D8	0x23E7DC	instrucao_remontada	Desvio direto de 0x23E884.
+238eb0-0	0x23E7DC	0x23E7E0	instrucao_remontada	Continuação de 0x23E7D8.
+238eb0-0	0x23E7E0	0x23E7E4	instrucao_remontada	Continuação de 0x23E7DC.
+238eb0-0	0x23E7E4	0x23E7E8	instrucao_remontada	Continuação de 0x23E7E0.
+238eb0-0	0x23E7E8	0x23E7EC	instrucao_remontada	Continuação de 0x23E7E4.
+238eb0-0	0x23E7EC	0x23E7F0	instrucao_remontada	Continuação de 0x23E7E8.
+238eb0-0	0x23E7F0	0x23E7F4	instrucao_remontada	Continuação de 0x23E7EC.
+238eb0-0	0x23E7F4	0x23E7F8	instrucao_remontada	Continuação de 0x23E7F0.
+238eb0-0	0x23E7F8	0x23E7FC	instrucao_remontada	Continuação de 0x23E7F4.
+238eb0-0	0x23E7FC	0x23E800	instrucao_remontada	Continuação de 0x23E7F8.
+238eb0-0	0x23E800	0x23E804	instrucao_remontada	Continuação de 0x23E7FC.
+238eb0-0	0x23E804	0x23E808	instrucao_remontada	Continuação de 0x23E800.
+238eb0-0	0x23E808	0x23E80C	instrucao_remontada	Continuação de 0x23E804.
+238eb0-0	0x23E80C	0x23E810	instrucao_remontada	Continuação de 0x23E808.
+238eb0-0	0x23E810	0x23E814	instrucao_remontada	Continuação de 0x23E80C.
+238eb0-0	0x23E814	0x23E818	instrucao_remontada	Continuação de 0x23E810.
+238eb0-0	0x23E818	0x23E81C	instrucao_remontada	Continuação de 0x23E814.
+238eb0-0	0x23E81C	0x23E820	instrucao_remontada	Continuação de 0x23E818.
+238eb0-0	0x23E820	0x23E824	instrucao_remontada	Continuação de 0x23E81C.
+238eb0-0	0x23E824	0x23E828	instrucao_remontada	Continuação de 0x23E820.
+238eb0-0	0x23E828	0x23E82C	instrucao_remontada	Continuação de 0x23E824.
+238eb0-0	0x23E82C	0x23E830	instrucao_remontada	Continuação de 0x23E828.
+238eb0-0	0x23E830	0x23E834	instrucao_remontada	Desvio direto de 0x23E804.
+238eb0-0	0x23E834	0x23E838	instrucao_remontada	Continuação de 0x23E830.
+238eb0-0	0x23E838	0x23E83C	instrucao_remontada	Continuação de 0x23E834.
+238eb0-0	0x23E83C	0x23E840	instrucao_remontada	Desvio direto de 0x23E7D4.
+238eb0-0	0x23E840	0x23E844	instrucao_remontada	Continuação de 0x23E83C.
+238eb0-0	0x23E844	0x23E848	instrucao_remontada	Continuação de 0x23E840.
+238eb0-0	0x23E848	0x23E84C	instrucao_remontada	Continuação de 0x23E844.
+238eb0-0	0x23E84C	0x23E850	instrucao_remontada	Continuação de 0x23E848.
+238eb0-0	0x23E850	0x23E854	instrucao_remontada	Continuação de 0x23E84C.
+238eb0-0	0x23E854	0x23E858	instrucao_remontada	Continuação de 0x23E850.
+238eb0-0	0x23E858	0x23E85C	instrucao_remontada	Continuação de 0x23E854.
+238eb0-0	0x23E85C	0x23E860	instrucao_remontada	Continuação de 0x23E858.
+238eb0-0	0x23E860	0x23E864	instrucao_remontada	Continuação de 0x23E85C.
+238eb0-0	0x23E864	0x23E868	instrucao_remontada	Continuação de 0x23E860.
+238eb0-0	0x23E868	0x23E86C	instrucao_remontada	Continuação de 0x23E864.
+238eb0-0	0x23E86C	0x23E870	instrucao_remontada	Continuação de 0x23E868.
+238eb0-0	0x23E870	0x23E874	instrucao_remontada	Continuação de 0x23E86C.
+238eb0-0	0x23E874	0x23E878	instrucao_remontada	Continuação de 0x23E870.
+238eb0-0	0x23E878	0x23E87C	instrucao_remontada	Continuação de 0x23E874.
+238eb0-0	0x23E87C	0x23E880	instrucao_remontada	Desvio direto de 0x23E850.
+238eb0-0	0x23E880	0x23E884	instrucao_remontada	Continuação de 0x23E87C.
+238eb0-0	0x23E884	0x23E888	instrucao_remontada	Continuação de 0x23E880.
+238eb0-0	0x23E888	0x23E88C	instrucao_remontada	Continuação de 0x23E884.
+238eb0-0	0x23E88C	0x23E890	instrucao_remontada	Continuação de 0x23E888.
+238eb0-0	0x23E890	0x23E894	instrucao_remontada	Continuação de 0x23E88C.
+238eb0-0	0x23E894	0x23E898	instrucao_remontada	Continuação de 0x23E890.
+238eb0-0	0x23E898	0x23E89C	instrucao_remontada	Continuação de 0x23E894.
+238eb0-0	0x23E89C	0x23E8A0	instrucao_remontada	Continuação de 0x23E898.
+238eb0-0	0x23E8A0	0x23E8A4	instrucao_remontada	Desvio direto de 0x23E5D4.
+238eb0-0	0x23E8A4	0x23E8A8	instrucao_remontada	Continuação de 0x23E8A0.
+238eb0-0	0x23E8A8	0x23E8AC	instrucao_remontada	Continuação de 0x23E8A4.
+238eb0-0	0x23E8F8	0x23E8FC	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E8FC	0x23E900	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E900	0x23E904	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E904	0x23E908	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E908	0x23E90C	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E90C	0x23E910	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E910	0x23E914	instrucao_sem_entrada_confirmada	Um de sete saltos consecutivos para a mesma saída de erro em $23E8C8. Predecessor externo em aberto.
+238eb0-0	0x23E914	0x23E918	instrucao_sem_entrada_confirmada	Rotina folha ou hipotético caminho de saída identificado estruturalmente. Predecessor externo em aberto.
+238eb0-0	0x23E918	0x23E91C	instrucao_remontada	Continuação de 0x23E914.
+238eb0-0	0x23E91C	0x23E920	instrucao_remontada	Continuação de 0x23E918.
+238eb0-0	0x23E920	0x23E924	instrucao_remontada	Continuação de 0x23E91C.
+238eb0-0	0x23E924	0x23E928	instrucao_remontada	Continuação de 0x23E920.
+238eb0-0	0x23E928	0x23E930	codigo_m68k	Rotina 68k idêntica à de DriverServicesLib. Salva o SR e eleva a máscara de interrupção. Descritor em dados+0x000268 com fixup ROM 0x23F400.
+238eb0-0	0x23E930	0x23E940	codigo_m68k	Rotina 68k idêntica à de DriverServicesLib. Restaura a máscara de interrupção a partir de D1. Descritor em dados+0x000270 com fixup ROM 0x23F402.
+240060-0	0x242EB0	0x242EB4	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+240060-0	0x245E14	0x245E18	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+240060-0	0x246194	0x246198	instrucao_sem_entrada_confirmada	Prólogo com salvamento LR e quadro de 112 bytes, seguido por fluxo com saídas BLR. Chamador externo em aberto.
+240060-0	0x246198	0x24619C	instrucao_remontada	Continuação de 0x246194.
+240060-0	0x24619C	0x2461A0	instrucao_remontada	Continuação de 0x246198.
+240060-0	0x2461A0	0x2461A4	instrucao_remontada	Continuação de 0x24619C.
+240060-0	0x2461A4	0x2461A8	instrucao_remontada	Continuação de 0x2461A0.
+240060-0	0x2461A8	0x2461AC	instrucao_remontada	Continuação de 0x2461A4.
+240060-0	0x2461AC	0x2461B0	instrucao_remontada	Continuação de 0x2461A8.
+240060-0	0x2461B0	0x2461B4	instrucao_remontada	Continuação de 0x2461AC.
+240060-0	0x2461B4	0x2461B8	instrucao_remontada	Continuação de 0x2461B0.
+240060-0	0x2461B8	0x2461BC	instrucao_remontada	Continuação de 0x2461B4.
+240060-0	0x2461BC	0x2461C0	instrucao_remontada	Continuação de 0x2461B8.
+240060-0	0x2461C0	0x2461C4	instrucao_remontada	Continuação de 0x2461BC.
+240060-0	0x2461C4	0x2461C8	instrucao_remontada	Continuação de 0x2461C0.
+240060-0	0x2461C8	0x2461CC	instrucao_remontada	Continuação de 0x2461C4.
+240060-0	0x2461CC	0x2461D0	instrucao_remontada	Continuação de 0x2461C8.
+240060-0	0x2461D0	0x2461D4	instrucao_remontada	Desvio direto de 0x2461B4.
+240060-0	0x2461D4	0x2461D8	instrucao_remontada	Continuação de 0x2461D0.
+240060-0	0x2461D8	0x2461DC	instrucao_remontada	Continuação de 0x2461D4.
+240060-0	0x2461DC	0x2461E0	instrucao_remontada	Continuação de 0x2461D8.
+240060-0	0x2461E0	0x2461E4	instrucao_remontada	Continuação de 0x2461DC.
+240060-0	0x246E34	0x246E38	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+240060-0	0x247D50	0x247D54	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+240060-0	0x248F78	0x248F7C	instrucao_remontada	Instrução já identificada no inventário da seção; mnemônico local reconstruído a partir dos campos do opcode.
+240060-0	0x24AFE0	0x24AFEC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B004	0x24B010	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B028	0x24B034	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B04C	0x24B058	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B070	0x24B07C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B094	0x24B0A0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B0B8	0x24B0C4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B0DC	0x24B0E8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B100	0x24B10C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B124	0x24B130	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B148	0x24B154	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B16C	0x24B178	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B190	0x24B19C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B1B4	0x24B1C0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B1D8	0x24B1E4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B1FC	0x24B208	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B220	0x24B22C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B244	0x24B250	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B268	0x24B274	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B28C	0x24B298	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B2B0	0x24B2BC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B2D4	0x24B2E0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B2F8	0x24B304	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B31C	0x24B328	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B340	0x24B34C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B364	0x24B370	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B388	0x24B394	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B3AC	0x24B3B8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B3D0	0x24B3DC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B3F4	0x24B400	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B418	0x24B424	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B43C	0x24B448	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B464	0x24B468	instrucao_sem_entrada_confirmada	BLR isolado imediatamente antes do registro de traceback. Chamador externo em aberto.
+240060-0	0x24B468	0x24B48C	metadados	Cabeçalho de traceback compacto após BLR, seguido de preenchimento nulo.
+240060-0	0x24B4A4	0x24B4B0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B4C8	0x24B4D4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B4EC	0x24B4F8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B510	0x24B51C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B534	0x24B540	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B558	0x24B564	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B57C	0x24B588	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B5A0	0x24B5AC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B5C4	0x24B5D0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B5E8	0x24B5F4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B60C	0x24B618	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B630	0x24B63C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B654	0x24B660	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B678	0x24B684	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B69C	0x24B6A8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B6C0	0x24B6CC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B6E4	0x24B6F0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B708	0x24B714	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B72C	0x24B738	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B750	0x24B75C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B774	0x24B780	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B798	0x24B7A4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B7BC	0x24B7C8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B7E0	0x24B7EC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B804	0x24B810	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B828	0x24B834	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B84C	0x24B858	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B870	0x24B87C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B894	0x24B8A0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B8B8	0x24B8C4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B8DC	0x24B8E8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B900	0x24B90C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B924	0x24B930	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B948	0x24B954	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B96C	0x24B978	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B990	0x24B99C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B9B4	0x24B9C0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B9D8	0x24B9E4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24B9FC	0x24BA08	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BA20	0x24BA2C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BA44	0x24BA50	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BA68	0x24BA74	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BA8C	0x24BA98	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BAB0	0x24BABC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BABC	0x24BAC0	instrucao_remontada	Rotina de importação de InterfaceLib.PBFlushFileSync, reconhecida pela sequência de seis instruções e pelo fixup TOC em dados+0x00054C.
+240060-0	0x24BAC0	0x24BAC4	instrucao_remontada	Continuação de 0x24BABC.
+240060-0	0x24BAC4	0x24BAC8	instrucao_remontada	Continuação de 0x24BAC0.
+240060-0	0x24BAC8	0x24BACC	instrucao_remontada	Continuação de 0x24BAC4.
+240060-0	0x24BACC	0x24BAD0	instrucao_remontada	Continuação de 0x24BAC8.
+240060-0	0x24BAD0	0x24BAD4	instrucao_remontada	Continuação de 0x24BACC.
+240060-0	0x24BAD4	0x24BAE0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BAF8	0x24BB04	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BB1C	0x24BB28	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BB40	0x24BB4C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BB64	0x24BB70	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BB88	0x24BB94	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BBAC	0x24BBB8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BBD0	0x24BBDC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BBF4	0x24BC00	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BC18	0x24BC24	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BC3C	0x24BC48	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BC60	0x24BC6C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BC84	0x24BC90	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BCA8	0x24BCB4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BCCC	0x24BCD8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BCF0	0x24BCFC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BD14	0x24BD20	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BD38	0x24BD44	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BD5C	0x24BD68	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BD80	0x24BD8C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BDA4	0x24BDB0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BDC8	0x24BDD4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BDEC	0x24BDF8	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BE10	0x24BE1C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BE34	0x24BE40	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BE58	0x24BE64	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BE7C	0x24BE88	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BEA0	0x24BEAC	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BEC4	0x24BED0	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BEE8	0x24BEF4	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BF0C	0x24BF18	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BF30	0x24BF3C	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.
+240060-0	0x24BF54	0x24BF60	metadados	Registro de traceback compacto após a cauda BCTR de uma rotina de importação.

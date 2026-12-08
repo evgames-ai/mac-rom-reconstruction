@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x009626	0x009656	instrucao_sem_entrada_confirmada	pares LEA/MOVE.L instalam seis vetores OSS com destinos independentes confirmados; BRA em $009624 contorna o bloco, sem entrada demonstrada
+0x0100C6	0x0100F4	instrucao_remontada	seletor 12 em $00EF78; TFSDISPATCH soma deslocamento à base $00EF60 em $00EF5A e salta em $00EF5E

@@ -1,0 +1,4 @@
+start	end_exclusive	instructions_including_traps
+0x0B4F58	0x0B501E	76
+0x0B501E	0x0B50C2	67
+0x0B5108	0x0B51A6	67

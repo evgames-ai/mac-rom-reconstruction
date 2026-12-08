@@ -1,0 +1,10 @@
+offset	size	field	value	evidence
+0x000000	4	checksum	0xF1ACAD13	soma big-endian das palavras da ROM a partir de $000004 módulo 2^32
+0x000004	4	entrada de reset	0x00002A	offset para JMP STARTBOOT
+0x000008	2	versão	0x067C	palavra de versão do cabeçalho
+0x00000A	4	salto de cabeçalho	0x00008C	deslocamento PC-relativo para STARTBOOT
+0x00000E	4	salto de cabeçalho	0x00008C	deslocamento PC-relativo para STARTBOOT
+0x000012	8	indeterminado	23F2010000000044	sequência preservada com interpretação e uso ainda abertos
+0x00001A	4	cabeçalho de recursos	0x07EC10	o primeiro longword no destino aponta para o registro CURS 1; o encadeamento percorre o índice da ROM
+0x00001E	4	salto de cabeçalho	0x001240	deslocamento PC-relativo para GOOFYDOEJECT
+0x000022	4	DISPOFF	0x0D3370	offset da tabela compactada de traps DISPTABLE

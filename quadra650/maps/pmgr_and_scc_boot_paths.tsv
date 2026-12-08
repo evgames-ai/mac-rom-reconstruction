@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x03FA08	0x03FA10	zeros	Oito zeros após RTD e antes da tabela
+0x03FA10	0x03FA36	tabela_de_despacho	PMGRDISPATCH compara seletor com 19 em $03FA36, lê deslocamento em $03FA40 e usa erro se zero
+0x000A06	0x000A10	zeros	Dez zeros após RTS e antes dos valores SCC
+0x000A10	0x000A30	tabela	INITSCC chama o laço $000A54 duas vezes com contadores iniciais 18 e 14; $000A5C avança A2 e grava no registrador. As duas últimas leituras coincidem com $0838 no início de INITSCC

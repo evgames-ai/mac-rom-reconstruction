@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x01E750	0x01E784	tabela	Dias acumulados no início de cada mês para anos comuns e bissextos. As bases são carregadas em $01EC3E/$01EC48 e $01EE16/$01EE20. Cada lista termina com a word 1000.
+0x01E784	0x01E79C	estrutura	Dois registros que incluem números SANE Extended de dez bytes, 86400 e 4294967295. Cada número é precedido por uma word igual ao expoente. O uso dessas duas words adicionais permanece indeterminado.
+0x01E79C	0x01E7B0	tabela	TOGGLEDATE carrega MAXVAL em A4 em $01E86C para validar campos de data e hora.
+0x01E83E	0x01E847	string	Nome Pascal VALIDDAT após a saída de VALIDDATE.
+0x01E847	0x01E850	zeros	Preenchimento entre VALIDDAT e a entrada TOGGLEDATE.

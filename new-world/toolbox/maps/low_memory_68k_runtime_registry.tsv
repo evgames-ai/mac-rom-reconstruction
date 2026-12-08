@@ -1,0 +1,27 @@
+registry_record	ram_slot	symbol	installer_write	rom_target	evidence
+0x007F12	0x2010	LM_RuntimeTable2010	0x005DF4	0x005E00	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F16	0x2014	LM_RuntimeTable2014	0x005F24	0x005F30	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F1A	0x2018	LM_RuntimeTable2018	0x005F64	0x005F70	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F1E	0x201C	LM_RuntimeTable201C	0x0060B4	0x0060C0	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F22	0x2020	LM_RuntimeTable2020	0x006114	0x006120	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F26	0x2024	LM_RuntimeTable2024	0x006224	0x006230	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F2A	0x2028	LM_RuntimeTable2028	0x006244	0x006250	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F2E	0x202C	LM_RuntimeTable202C	0x006334	0x006340	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F32	0x2030	LM_RuntimeTable2030	0x006654	0x006660	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F36	0x2034	LM_RuntimeTable2034	0x0069E4	0x0069F0	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F3A	0x2038	LM_RuntimeTable2038	0x006A24	0x006A30	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F3E	0x2044	LM_RuntimeTable2044	0x006B84	0x006B90	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F42	0x2048	LM_RuntimeTable2048	0x006C24	0x006C30	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F46	0x204C	LM_RuntimeTable204C	0x006C44	0x006C50	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F4A	0x2054	LM_RuntimeTable2054	0x006CE4	0x006CF0	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F4E	0x2058	LM_RuntimeTable2058	0x0070B4	0x0070C0	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F52	0x2060	LM_RuntimeTable2060	0x007164	0x007170	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F56	0x2064	LM_RuntimeTable2064	0x007364	0x007370	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F5A	0x2068	LM_RuntimeTable2068	0x007384	0x007390	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F5E	0x206C	LM_RuntimeTable206C	0x0073C4	0x0073D0	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F62	0x2070	LM_RuntimeTable2070	0x0074F4	0x007500	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F66	0x2078	LM_RuntimeTable2078	0x0076F4	0x007700	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F6A	0x207C	LM_RuntimeTable207C	0x007844	0x007850	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F6E	0x2080	LM_RuntimeTable2080	0x007904	0x007910	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F72	0x2084	LM_RuntimeTable2084	0x007934	0x007940	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro
+0x007F76	0x208C	LM_RuntimeTable208C	0x007B24	0x007B30	lista apontada pelo slot $2000; inicializador usa LEA PC-relativo e MOVE.L para gravar o ponteiro

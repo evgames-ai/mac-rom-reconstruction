@@ -1,0 +1,76 @@
+section	start	end_exclusive	classification	evidence
+13be00-0	0x14DE14	0x14DE18	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x14EDEC	0x14EDF0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x14FA04	0x14FA08	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x14FE34	0x14FE38	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15087C	0x150880	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1509EC	0x1509F0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x151DAC	0x151DB0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x155CCC	0x155CD0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1560A4	0x1560A8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x157124	0x157128	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x158DFC	0x158E00	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15A004	0x15A008	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15A064	0x15A068	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15A80C	0x15A810	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15AF24	0x15AF28	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15C49C	0x15C4A0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x15EE2C	0x15EE30	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16105C	0x161060	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16108C	0x161090	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x161164	0x161168	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x162734	0x162738	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x162D8C	0x162D90	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x163B8C	0x163B90	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16459C	0x1645A0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1653E4	0x1653E8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1656C4	0x1656C8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x166334	0x166338	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1684B0	0x1684B4	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1699D8	0x1699DC	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x1699DC	0x1699E0	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x1699E0	0x1699E4	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x1699E4	0x1699E8	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x1699E8	0x1699EC	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x1699EC	0x1699F0	instrucao_sem_entrada_confirmada	Duas rotinas-ponte repetem o prólogo e a restauração de quadro de 0x1699C0 e 0x1699CC. A primeira desvia a 0x1698AC e a segunda tem desvio local a 0x1699E4.
+13be00-0	0x169A70	0x169A74	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x169AC0	0x169AC4	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x169D14	0x169D18	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x169DDC	0x169DE0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x169E24	0x169E28	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A034	0x16A038	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A254	0x16A258	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A4E4	0x16A4E8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A55C	0x16A560	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A75C	0x16A760	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16A8B4	0x16A8B8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16AFCC	0x16AFD0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16DE94	0x16DE98	instrucao_sem_entrada_confirmada	Salva r27–r31 e lê a versão do sistema em baixo endereço antes do prólogo mflr/ajuste de pilha; não há entrada externa comprovada.
+13be00-0	0x16DE98	0x16DE9C	instrucao_sem_entrada_confirmada	Salva r27–r31 e lê a versão do sistema em baixo endereço antes do prólogo mflr/ajuste de pilha; não há entrada externa comprovada.
+13be00-0	0x16E148	0x16E14C	instrucao_sem_entrada_confirmada	STMw salva r29–r31 imediatamente antes de prólogo PowerPC; chamador externo em aberto.
+13be00-0	0x16E3E4	0x16E3E8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16EE84	0x16EE88	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16F03C	0x16F040	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16F224	0x16F228	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16F58C	0x16F590	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16FDA4	0x16FDA8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16FFC4	0x16FFC8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x16FFEC	0x16FFF0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x170014	0x170018	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x17005C	0x170060	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x17040C	0x170410	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1706A4	0x1706A8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1712A4	0x1712A8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1712D4	0x1712D8	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x17203C	0x172040	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x1720CC	0x1720D0	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x172374	0x172378	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x172604	0x172608	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x17262C	0x172630	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+13be00-0	0x172690	0x1726AD	cadeia_pascal	Comprimento seguido por texto e terminador nulo. Dados+0x000050 é relocado a esta cadeia pelo fixup 0x13BF9C.
+13be00-0	0x1726AD	0x1726D7	cadeia_pascal	Comprimento seguido por texto e terminador nulo. Dados+0x000054 é relocado a esta cadeia pelo fixup 0x13BF9C.
+13be00-0	0x1726D7	0x1726F1	cadeia_pascal	Comprimento seguido por texto e terminador nulo. Dados+0x000058 é relocado a esta cadeia pelo fixup 0x13BF9C.
+13be00-0	0x1726F1	0x1726F8	preenchimento_nulo	Sete zeros entre identificação da biblioteca e a mensagem seguinte.
+13be00-0	0x1726F8	0x172733	cadeia_c	Mensagem de diagnóstico apontada por dados+0x0074B0 por fixup 0x13BFB4. Os primeiros 24 bytes haviam sido decodificados por engano como instruções.
+13be00-0	0x172733	0x172734	indeterminado_documentado	Byte entre terminador da cadeia e palavras alinhadas em quatro bytes; valor observado 0x49, sem leitor identificado.
+13be00-0	0x172734	0x172750	palavras_de_dados	Sete palavras alinhadas após cadeia C. Padrões têm interpretação IEEE 754 plausível (0x47800000 corresponde a 65536); consumidores e tipo exato em aberto.

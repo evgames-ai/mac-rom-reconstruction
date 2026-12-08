@@ -1,0 +1,9 @@
+start	end_exclusive	classification	evidence
+0x00063E	0x000688	instrucao_remontada	$000638–$000642 despacha por A0 e fixa retorno em A2; $000644–$000652 repete com outra máscara; $000654–$000676 grava resultado e testa fim da tabela
+0x000688	0x000694	instrucao_remontada	vetor $64 instalado em $00062C–$000630; restaura SP de A3 e retorna à continuação em A2
+0x000694	0x0006A6	tabela	quatro pares offset relativo/endereço baixo e word zero; base em A4 a partir de $000634; leitor $000638–$000656
+0x0006A6	0x0006B4	instrucao_remontada	entrada $000694 + $0012; resultado em $0D00
+0x0006B4	0x0006D8	instrucao_remontada	entrada $000698 + $001C; resultado em $0D02
+0x0006D8	0x00071A	instrucao_remontada	entrada $00069C + $003C; resultado em $0B24
+0x00071A	0x000730	instrucao_remontada	entrada $0006A0 + $007A; resultado em $0CEA
+0x000518	0x00063E	instrucao_remontada	continuação do setup antes de instalar vetor $64; bits 6 e 1 em $2400 determinam os caminhos em $00052E, $0005F8 ou $00060A; os caminhos convergem em $00060A

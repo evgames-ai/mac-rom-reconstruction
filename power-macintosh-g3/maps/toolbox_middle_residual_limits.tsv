@@ -1,0 +1,266 @@
+start	end_exclusive	size	references	exact_counterpart	observed_limit
+0x050000	0x05002E	46			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0502A8	0x0502B2	10	0x0502B0 ← 0x005E88 vetor		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x0506F1	0x0506F2	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x050BB8	0x050BBA	2	0x050BB8 ← 0x050B62 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x050BC5	0x050BC6	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x050BCB	0x050BD0	5	0x050BCC ← 0x050AE6 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x050D9C	0x050DA0	4	0x050D9C ← 0x050D58 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x050EA5	0x050EB0	11			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0513DB	0x0513DC	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0513ED	0x0513EE	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051407	0x051408	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051499	0x05149A	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0514A4	0x0514A6	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051622	0x051628	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051673	0x051680	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0516C5	0x0516D0	11			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051718	0x051720	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051853	0x051860	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051AC1	0x051ACE	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051B41	0x051B4E	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x051ED4	0x051EE0	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0524C2	0x0524DA	24	0x0524C2 ← 0x052452 PEA	New World 0x04AC34	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x05266F	0x052670	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0526E4	0x0526F0	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05275B	0x052760	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0527D3	0x0527E0	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x052831	0x052840	15			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x052892	0x0528A0	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x052915	0x052920	11			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x052B91	0x052B92	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x052B9E	0x052BA0	2	0x052B9E ← 0x052952 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x052D2C	0x052D32	6	0x052D30 ← 0x052DEE jsr		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x05302D	0x053030	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0530C6	0x0530D0	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05316F	0x053170	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x053286	0x053290	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0533A2	0x0533B0	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0534F1	0x0534F2	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x053501	0x053502	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05350E	0x053510	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0535BD	0x0535C0	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x053633	0x05363E	11			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0537E8	0x0537EC	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x053858	0x05385A	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x053A3A	0x053A40	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0546B2	0x0546B8	6	0x0546B2 ← 0x054684 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x05473A	0x054740	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x054AC3	0x054AD2	15			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x054B83	0x054B92	15			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x054C43	0x054C52	15			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x054CF3	0x054D02	15			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0550BA	0x0550C0	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05515A	0x055160	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0551FA	0x055200	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x055BD6	0x055BDA	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x055C5C	0x055C60	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x055CE1	0x055CF0	15			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x055EBF	0x055EC0	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x055EC5	0x055ED0	11			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x056127	0x056128	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05612D	0x05612E	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x056144	0x056148	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0561C0	0x0561C1	1	0x0561C0 ← 0x056174 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x056508	0x056509	1	0x056508 ← 0x056440 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x056774	0x056776	2	0x056774 ← 0x05653E PEA, 0x056774 ← 0x0565D8 PEA, 0x056774 ← 0x05663C PEA, 0x056774 ← 0x056692 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x05677B	0x05677C	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x056789	0x05678A	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05679B	0x05679C	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0567AA	0x0567B0	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0568D7	0x0568D8	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0568DD	0x0568DE	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0568E7	0x0568E8	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0568F4	0x056900	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x056CEE	0x056CF0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x058446	0x058448	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0585C0	0x0585C2	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x058656	0x058658	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x058662	0x058666	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x058DAC	0x058DB0	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0592E6	0x0592EA	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0594EC	0x059500	20	0x0594EC ← 0x0594A0 PEA	New World 0x0548D8	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x059627	0x059628	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x059654	0x059656	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x059667	0x059668	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05B4E4	0x05B4E6	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05B892	0x05B8A0	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05D626	0x05D630	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05D68C	0x05D690	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05D8AA	0x05D8B0	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05D8E4	0x05D914	48			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05D97A	0x05D9D0	86			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05E21C	0x05E228	12		New World 0x059538	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x05EA0C	0x05EA0E	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05ECE4	0x05ECF0	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x05EF8E	0x05EF90	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05F034	0x05F03A	6			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05F2B6	0x05F2BA	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x05FA16	0x05FA1A	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x060136	0x06013A	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x062D38	0x062D40	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06529A	0x0652A0	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0686BE	0x0686C0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0686CE	0x0686D0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x068A3A	0x068A40	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06953A	0x069540	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06CEF6	0x06CF0C	22			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x06D558	0x06D55A	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06DAEF	0x06DAF0	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06DC12	0x06DC1A	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06DC4A	0x06DC50	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06DCCB	0x06DCD0	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06DD52	0x06DD5A	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E053	0x06E056	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E211	0x06E212	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E226	0x06E230	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E4B6	0x06E4C0	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E6E1	0x06E6E2	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06E6F6	0x06E700	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06ECA6	0x06ECB0	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06F37C	0x06F380	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06F3CC	0x06F3E4	24	0x06F3D0 ← 0x0704F0 LEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x06F762	0x06F778	22	0x06F770 ← 0x070500 LEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x06F84C	0x06F850	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06F866	0x06F874	14	0x06F870 ← 0x070490 LEA	New World 0x06ACD6	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x06F9B4	0x06F9D2	30	0x06F9C0 ← 0x0704B0 LEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x06FBC6	0x06FBD0	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x06FEC2	0x06FED2	16			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0705DE	0x0705E0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x070658	0x070668	16	0x070660 ← 0x070650 LEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x072972	0x072980	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x073FAE	0x073FB0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07438A	0x07438C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x074396	0x07439A	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x075C6A	0x075C70	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x075DD8	0x075DE0	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x075E40	0x075E60	32	0x075E40 ← 0x075E74 LEA	New World 0x071100	Palavras entre o retorno em 0x075E3E e código em 0x075E60. O significado dos campos centrais ainda está em aberto.
+0x075EF4	0x075F20	44			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x076154	0x076160	12			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x076210	0x076212	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076327	0x07632C	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07644A	0x07644C	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0764AF	0x0764B2	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076556	0x076558	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x076626	0x076632	12	0x076630 ← 0x076A4A jsr, 0x076630 ← 0x076B7C jsr		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x076743	0x076752	15	0x076750 ← 0x076804 jsr, 0x076750 ← 0x076AAC jsr		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x076AE3	0x076AE8	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076C61	0x076C68	7			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076DD0	0x076DE0	16			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076E65	0x076E68	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076EE7	0x076EE8	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x076FC2	0x076FC8	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077036	0x077038	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0772A4	0x0772A8	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07743F	0x077448	9			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07777A	0x07777C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077827	0x07782A	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07786E	0x077870	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0778B9	0x0778BC	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077908	0x07790A	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0779D0	0x0779DE	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077A82	0x077A8E	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077B21	0x077B2E	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077D21	0x077D24	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077D6A	0x077D6C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077DE0	0x077DE2	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x077F08	0x077F18	16			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x077FBB	0x077FBE	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x078100	0x07810A	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0781B6	0x0781B8	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07824A	0x07824C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0782CD	0x0782D0	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x078353	0x078354	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0783EE	0x0783F0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07843D	0x078440	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0785BC	0x0785BE	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07863C	0x07863E	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07869E	0x0786A0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0786F8	0x0786FA	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x078785	0x078788	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07880F	0x078812	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07898B	0x07898E	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x078A23	0x078A26	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x078AB2	0x078AB4	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0791E8	0x0791EA	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0792A3	0x0792A6	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0792D3	0x0792D6	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0793A1	0x0793A8	7			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0794E0	0x0794EA	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0795A6	0x0795A8	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0796AE	0x0796B0	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0797A1	0x0797A4	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0798EB	0x0798EE	3			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x079A39	0x079A3A	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x079B7B	0x079B7E	3			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x079D3E	0x079D40	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x079E45	0x079E4A	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x079EF7	0x079F00	9			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x079FA5	0x079FAC	7			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A051	0x07A056	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A154	0x07A156	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07A161	0x07A16E	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A40E	0x07A410	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07A42D	0x07A42E	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A44D	0x07A450	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A4E0	0x07A4E2	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07A4ED	0x07A4F0	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A542	0x07A544	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07A548	0x07A54C	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A587	0x07A58C	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A671	0x07A676	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A85D	0x07A85E	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A8A6	0x07A8A8	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07A95A	0x07A95C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07AA05	0x07AA0A	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07AB25	0x07AB2A	5			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07AC90	0x07AC92	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07AD9F	0x07ADA6	7			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07AED8	0x07AEDA	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07B3E3	0x07B3F0	13			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07B614	0x07B618	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07BAF1	0x07BAF4	3			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07BAF9	0x07BAFA	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07BC3F	0x07BC42	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07BE33	0x07BE36	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C095	0x07C098	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C231	0x07C232	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C471	0x07C474	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C54F	0x07C552	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C639	0x07C63C	3			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x07C705	0x07C708	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C746	0x07C748	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C820	0x07C822	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C942	0x07C944	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C98E	0x07C990	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07C9DF	0x07C9E2	3			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07CA22	0x07CA24	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07CAF8	0x07CB00	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07CB09	0x07CB0A	1			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07D760	0x07D76C	12		New World 0x0776F0	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x07E0C6	0x07E0D0	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07E8E0	0x07E8E4	4	0x07E8E0 ← 0x07E8D4 PEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x07E9BA	0x07E9C0	6			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07EEE8	0x07EEF0	8			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x07EF10	0x07EF12	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x08200A	0x082020	22	0x082012 ← 0x08563A LEA		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x0822A8	0x0822AA	2	0x0822A8 ← 0x00528C vetor		Referência ao intervalo confirmada. Limites internos, consumidores ou alcance em aberto.
+0x082606	0x082610	10			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x083D64	0x083D66	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0840CC	0x0840D2	6			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x084102	0x084108	6			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x085162	0x085166	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x085522	0x085526	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x0858BC	0x0858C0	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0858CC	0x0858D0	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x085932	0x085940	14			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x08624C	0x086250	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x08750A	0x08750C	2			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x087662	0x087666	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x087B28	0x087B2C	4			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0891C6	0x0891CE	8		New World 0x083146	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x0891E2	0x0891EE	12			Sequência integral de zeros. Papel dos zeros e limites de eventual estrutura em aberto.
+0x0892F8	0x089308	16		New World 0x083278	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x08A4BA	0x08A4BE	4			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.
+0x08D5FC	0x08D610	20	0x08D600 ← 0x08A9C2 LEA	New World 0x08758C	Identidade binária do intervalo. Fronteira de objeto ou uso local ainda em aberto.
+0x08E37A	0x08E37C	2			Dados preservados. A busca por destino direto ou referência PC-relativa não encontrou âncora conclusiva.

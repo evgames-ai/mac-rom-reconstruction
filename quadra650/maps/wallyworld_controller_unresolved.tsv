@@ -1,0 +1,11 @@
+controller_address	reached_from	reason
+0x0041	$B8BA transfer	outside mapped code range
+0x0041	$B8BF transfer	outside mapped code range
+0x0041	$BC3A transfer	outside mapped code range
+0x0041	$BC5B transfer	outside mapped code range
+0x0041	$BC9F transfer	outside mapped code range
+0x0041	$BF8D transfer	outside mapped code range
+0x0041	$BFB5 transfer	outside mapped code range
+0xFE00	$CA0C transfer	long run of zero bytes
+0xFEC1	$CB18 transfer	long run of zero bytes
+0xFF22	$978B transfer	long run of zero bytes

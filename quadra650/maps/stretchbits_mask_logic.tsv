@@ -1,0 +1,5 @@
+mode_pair	symbol	rom_entry	output_expression	registers
+0/4	STMASK0	0x0379F0	(M & ((S & F) | (~S & B))) | (~M & D)	S=source XOR D7, M=(A2)+, F=D3, B=D4, D=old (A4)
+1/5	STMASK1	0x037A20	((M & S) & F) | (~(M & S) & D)	S=source XOR D7, M=(A2)+, F=D3, B=D4, D=old (A4)
+2/6	STMASK2	0x037A40	D ^ (M & S)	S=source XOR D7, M=(A2)+, F=D3, B=D4, D=old (A4)
+3/7	STMASK3	0x037A60	((M & S) & B) | (~(M & S) & D)	S=source XOR D7, M=(A2)+, F=D3, B=D4, D=old (A4)

@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x004182	0x004192	instrucao_remontada	SYSERRINITPATCH configura A6 em $00417A e SYSERRINIT faz JMP (A6) em $002642
+0x004A46	0x004A64	instrucao_remontada	LEA em $004A3E carrega continuação antes de TESTFORSCSI96
+0x00534E	0x005352	estrutura	SCCIOPHWINIT lê comprimento menos um em $005332 e endereço IOP $7FEE em $005334
+0x005352	0x00535E	instrucao_65c02_remontada	DBRA em $00533C copia bytes desde $005352 para $7FEE via SCC IOP; sequência 65C02 LDA/STA/LDA/STA/BRA
+0x00535E	0x005364	tabela	os últimos seis bytes chegam aos vetores $7FFA–$7FFF, todos apontando para $7FEE
+0x00548C	0x005492	instrucao_remontada	seletor 2 de HWPRIV em $005434 aponta para BRA.L SWAPDCACHEPATCH
+0x005492	0x0054AA	preenchimento	24 zeros entre BRA.L de seletor 2 e entrada do seletor 3 em $0054AA
+0x006C24	0x006C3C	instrucao_remontada	PEA em $006C16 empilha endereço de continuação antes de despacho indireto por RTS em $006C22
+0x0105CC	0x0105E2	instrucao_remontada	seletor 15 em $00EF7E aponta a $0105CC via TFSDISPATCH

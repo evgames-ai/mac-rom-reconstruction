@@ -1,0 +1,8 @@
+start	selector	opcode	emulator_handler	evidence
+0x008416	1	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; second wrapper for selector 1
+0x009712	0	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3
+0x009718	1	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3
+0x00971E	2	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3
+0x009724	3	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3
+0x00972A	6	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3
+0x009730	7	0xFE0F	0x36D94C	MOVEQ, FE0F, RTS; same wrapper in G3

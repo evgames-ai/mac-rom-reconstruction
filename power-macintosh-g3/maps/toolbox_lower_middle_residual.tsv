@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence	bytes
+0x032C3C	0x032C44	dados_ou_codigo_indeterminado	Oito bytes depois do identificador MacsBug OPENUGBT e antes do invólucro em 0x032C44. Nenhum leitor ou formato de campo foi confirmado.	07 00 01 06 01 03 01 00

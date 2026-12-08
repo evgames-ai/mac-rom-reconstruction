@@ -1,0 +1,11 @@
+offset_rom_hex	fase	evidência
+377860	Consulta	Indexação do cache de traduções a partir de R31+$B04 e do PC 68k em R24
+3778A4	Acerto	Carrega o endereço PowerPC da palavra +4 do slot, via ponteiro R23 já adiantado
+3778DC	Acerto	Salta via CTR para o endereço PowerPC obtido do slot
+377D50	Alocação	Guarda o endereço do slot selecionado em R31+$B30
+37001C	Geração	Registra o cursor de escrita como início da tradução em R31+$B2C
+370210–370228	Sincronização	Executa dcbst, sync, icbi, sync e isync antes de publicar a tradução
+377D60–377D64	Publicação	Lê o início da tradução e o endereço do slot
+377D70	Publicação	Escreve o endereço PowerPC na palavra +4 do slot
+377D74	Publicação	Escreve o PC 68k na palavra +0 do slot
+377D80–377D84	Primeira execução	Aplica o ajuste de R31+$B34 ao endereço PowerPC e carrega CTR

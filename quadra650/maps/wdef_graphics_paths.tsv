@@ -1,0 +1,14 @@
+start	end_exclusive	classification	evidence
+0x0768F2	0x0768FC	metadados	WDEF 0, BRA.B inicial pula word zero, assinatura WDEF, id e word final 0x000B
+0x076C9E	0x076CA6	dados_estruturados	WDEF 0, Pattern QuickDraw 8x8 passado a FillRect em $076BB8 e $076BDC
+0x076DD0	0x076DF0	dados_estruturados	WDEF 0, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x076DF0	0x076E10	dados_estruturados	WDEF 0, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x076E10	0x076E30	dados_estruturados	WDEF 0, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x076E30	0x076E50	dados_estruturados	WDEF 0, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x07710A	0x07712A	dados_estruturados	WDEF 0, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x07712A	0x077130	zeros	seis bytes zero após bitmap do indicador de redimensionamento
+0x077162	0x07716C	metadados	WDEF 1, BRA.B inicial pula word zero, assinatura WDEF, id e word final 0x000A
+0x077486	0x0774A6	tabela	WDEF 1, oito pares word de dimensões de cantos, leitura long em $077480 com índice de variante escalado por 4 em $07720C e passado a FrameRoundRect em $0774D0
+0x077616	0x077636	dados_estruturados	WDEF 1, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x077636	0x077656	dados_estruturados	WDEF 1, bitmap 16x16 de 1 bit, CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0x077656	0x077660	zeros	dez bytes zero após os dois bitmaps WDEF 1

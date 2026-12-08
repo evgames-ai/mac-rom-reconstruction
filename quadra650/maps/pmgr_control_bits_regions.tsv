@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x08985C	0x089868	instrucao_remontada	Seletor 11 do despacho $0888E2 resolve para $089850. Após elevar a máscara de interrupção, define bits 3 e 4 em A0+$128.
+0x08986C	0x089872	instrucao_remontada	Continuação de BNE $08986A quando D0.W é zero. Limpa bit 4 em A0+$128 antes de restaurar SR.

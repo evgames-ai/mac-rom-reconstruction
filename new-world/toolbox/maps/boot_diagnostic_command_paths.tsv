@@ -1,0 +1,77 @@
+start	end_exclusive	classification	evidence
+0x0C0E12	0x0C0E14	instrucao_remontada	LEA em $0C0E08 estabelece continuação da chamada
+0x0C0E14	0x0C0E18	instrucao_remontada	rotina delimitada por LINK/UNLK/RTS, busca tabela $0C07CA; entrada externa não identificada
+0x0C0E18	0x0C0E1C	instrucao_remontada	continuação de 0x0C0E14
+0x0C0E1C	0x0C0E20	instrucao_remontada	continuação de 0x0C0E18
+0x0C0E20	0x0C0E22	instrucao_remontada	continuação de 0x0C0E1C
+0x0C0E22	0x0C0E26	instrucao_remontada	continuação de 0x0C0E20
+0x0C0E26	0x0C0E28	instrucao_remontada	continuação de 0x0C0E22
+0x0C0E28	0x0C0E2A	instrucao_remontada	continuação de 0x0C0E26
+0x0C0E2A	0x0C0E2E	instrucao_remontada	continuação de 0x0C0E28
+0x0C0E2E	0x0C0E30	instrucao_remontada	continuação de 0x0C0E2A
+0x0C0E30	0x0C0E32	instrucao_remontada	fluxo direto de 0x0C0E28
+0x0C0E32	0x0C0E36	instrucao_remontada	continuação de 0x0C0E30
+0x0C0E36	0x0C0E38	instrucao_remontada	continuação de 0x0C0E32
+0x0C0E38	0x0C0E3C	instrucao_remontada	continuação de 0x0C0E36
+0x0C0E3C	0x0C0E40	instrucao_remontada	continuação de 0x0C0E38
+0x0C0E40	0x0C0E44	instrucao_remontada	continuação de 0x0C0E3C
+0x0C0E44	0x0C0E48	instrucao_remontada	continuação de 0x0C0E40
+0x0C0E48	0x0C0E4C	instrucao_remontada	continuação de 0x0C0E44
+0x0C0E4C	0x0C0E4E	instrucao_remontada	continuação de 0x0C0E48
+0x0C0E4E	0x0C0E50	instrucao_remontada	continuação de 0x0C0E4C
+0x0C0EA2	0x0C0EA4	instrucao_remontada	LEA em $0C0E98 instala continuação A5 antes de BRA.L a $0C0EE2
+0x0C0EA4	0x0C0EA6	instrucao_remontada	continuação de 0x0C0EA2
+0x0C0EA6	0x0C0EA8	instrucao_remontada	continuação de 0x0C0EA4
+0x0C0EA8	0x0C0EAA	instrucao_remontada	continuação de 0x0C0EA6
+0x0C0EAA	0x0C0EAC	instrucao_remontada	continuação de 0x0C0EA8
+0x0C0EAC	0x0C0EB0	instrucao_remontada	continuação de 0x0C0EAA
+0x0C0EB0	0x0C0EB6	instrucao_remontada	continuação de 0x0C0EAC
+0x0C0EB6	0x0C0EB8	instrucao_remontada	LEA em $0C0EAC carrega a continuação em A6 antes de BRA.L
+0x0C0EB8	0x0C0EBA	instrucao_remontada	fluxo direto de 0x0C0EAA
+0x0C0EBA	0x0C0EBC	instrucao_remontada	continuação de 0x0C0EB8
+0x0C0EBC	0x0C0EBE	instrucao_remontada	continuação de 0x0C0EBA
+0x0C0EBE	0x0C0EC2	instrucao_remontada	continuação de 0x0C0EBC
+0x0C0EC2	0x0C0EC8	instrucao_remontada	continuação de 0x0C0EBE
+0x0C0EC8	0x0C0ECA	instrucao_remontada	LEA em $0C0EBE carrega a continuação em A6 antes de BRA.L
+0x0C0ECA	0x0C0ECC	instrucao_remontada	continuação de 0x0C0EC8
+0x0C0ECC	0x0C0ECE	instrucao_remontada	continuação de 0x0C0ECA
+0x0C0ECE	0x0C0ED0	instrucao_remontada	continuação de 0x0C0ECC
+0x0C0ED0	0x0C0ED2	instrucao_remontada	continuação de 0x0C0ECE
+0x0C0ED2	0x0C0ED4	instrucao_remontada	continuação de 0x0C0ED0
+0x0C0ED4	0x0C0ED8	instrucao_remontada	continuação de 0x0C0ED2
+0x0C0ED8	0x0C0EDE	instrucao_remontada	continuação de 0x0C0ED4
+0x0C137A	0x0C137C	instrucao_remontada	saída de laço DBF em $0C1376
+0x0C137C	0x0C13F4	tabela	15 pares de longwords. $0C13FA instala A1, $0C1418/$0C144C/$0C147E avançam A1 e leem 5 pares cada para comparar escritas de 4, 2 e 1 bytes.
+0x0C27D8	0x0C27DA	instrucao_remontada	LEA em $0C27CE instala continuação A6 antes de BRA.L
+0x0C27DA	0x0C27E0	instrucao_remontada	continuação de 0x0C27D8
+0x0C27E0	0x0C27E2	instrucao_remontada	continuação de 0x0C27DA
+0x0C27E2	0x0C27E4	instrucao_remontada	continuação de 0x0C27E0
+0x0C27E4	0x0C27E6	instrucao_remontada	continuação de 0x0C27E2
+0x0C27E6	0x0C27E8	instrucao_remontada	continuação de 0x0C27E4
+0x0C27E8	0x0C27EA	instrucao_remontada	continuação de 0x0C27E6
+0x0C27EA	0x0C27EE	instrucao_remontada	continuação de 0x0C27E8
+0x0C27EE	0x0C27F4	instrucao_remontada	continuação de 0x0C27EA
+0x0C27F4	0x0C27F8	instrucao_remontada	LEA em $0C27EA carrega a continuação em A6 antes de BRA.L
+0x0C27F8	0x0C27FE	instrucao_remontada	continuação de 0x0C27F4
+0x0C27FE	0x0C2802	instrucao_remontada	LEA em $0C27F4 carrega a continuação em A6 antes de BRA.L
+0x0C2802	0x0C2808	instrucao_remontada	continuação de 0x0C27FE
+0x0C2808	0x0C280A	instrucao_remontada	LEA em $0C27FE carrega a continuação em A6 antes de BRA.L
+0x0C280A	0x0C280E	instrucao_remontada	continuação de 0x0C2808
+0x0C280E	0x0C2810	instrucao_remontada	continuação de 0x0C280A
+0x0C2810	0x0C2812	instrucao_remontada	continuação de 0x0C280E
+0x0C2812	0x0C2814	instrucao_remontada	continuação de 0x0C2810
+0x0C2814	0x0C2816	instrucao_remontada	continuação de 0x0C2812
+0x0C2816	0x0C281A	instrucao_remontada	continuação de 0x0C2814
+0x0C281A	0x0C2820	instrucao_remontada	continuação de 0x0C2816
+0x0C2820	0x0C2822	instrucao_remontada	LEA em $0C2816 carrega a continuação em A6 antes de BRA.L
+0x0C2822	0x0C2826	instrucao_remontada	continuação de 0x0C2820
+0x0C2826	0x0C2828	instrucao_remontada	continuação de 0x0C2822
+0x0C47A6	0x0C47AA	instrucao_remontada	fluxo de ADD.W em $0C47A4
+0x0C47AA	0x0C47AE	instrucao_remontada	continuação de 0x0C47A6
+0x0C47AE	0x0C47E6	tabela	$0C47A6 lê offsets com índice em D3.w. $0C47AA usa o offset com base nessa mesma tabela. Os 28 offsets apontam para três entradas de despacho. Os seletores 24 e 26 apontam à rotina $0C4948 através das words $0C47DE e $0C47E2.
+0x0C07CA	0x0C082A	dados_estruturados	$0C0E1C carrega base. $0C0E26 compara ID e $0C0E2A avança 24 bytes. $0C0E36 copia seis longwords. $0C0E40/$0C0E44 somam base aos offsets de rotina e nome.
+0x0C082A	0x0C082E	dados_estruturados	Identificador final $FFFFFFFF após quatro registros de 24 bytes.
+0x0C0878	0x0C087E	tabela	$0C0DE0 carrega base, $0C0DE8 compara ID $FD, $0C0DF6 carrega offset relativo e $0C0DFA soma base.
+0x0C087E	0x0C08A6	dados_estruturados	Destino do offset $0C087A. Quatro registros de dez bytes com os mesmos quatro IDs de $0C07CA–$0C082A. Função dos campos fixos ainda não estabelecida.
+0x0C34A6	0x0C34D2	tabela	Base selecionada em $0C353A/$0C3546 com mudança de namespace em $10000. $0C3556 lê longword e $0C355A soma offset e chama entrada.
+0x0C34D2	0x0C34F2	tabela	Base selecionada em $0C353A/$0C3546 com mudança de namespace em $10000. $0C3556 lê longword e $0C355A soma offset e chama entrada.

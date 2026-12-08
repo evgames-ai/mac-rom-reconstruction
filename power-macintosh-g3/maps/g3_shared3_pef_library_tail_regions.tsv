@@ -1,0 +1,177 @@
+section	start	end_exclusive	classification	evidence
+173ba0-0	0x17A8B4	0x17A8B8	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17AA70	0x17AA74	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17AA74	0x17AA78	instrucao_remontada	Continuação de 0x17AA70.
+173ba0-0	0x17AA78	0x17AA7C	instrucao_remontada	Continuação de 0x17AA74.
+173ba0-0	0x17AA7C	0x17AA80	instrucao_remontada	Continuação de 0x17AA78.
+173ba0-0	0x17AA80	0x17AA84	instrucao_remontada	Continuação de 0x17AA7C.
+173ba0-0	0x17AA84	0x17AA88	instrucao_remontada	Continuação de 0x17AA80.
+173ba0-0	0x17AA88	0x17AA8C	instrucao_remontada	Continuação de 0x17AA84.
+173ba0-0	0x17AA8C	0x17AA90	instrucao_remontada	Continuação de 0x17AA88.
+173ba0-0	0x17AA90	0x17AA94	instrucao_remontada	Continuação de 0x17AA8C.
+173ba0-0	0x17AA94	0x17AA98	instrucao_remontada	Continuação de 0x17AA90.
+173ba0-0	0x17AA98	0x17AA9C	instrucao_remontada	Continuação de 0x17AA94.
+173ba0-0	0x17AA9C	0x17AAA0	instrucao_remontada	Continuação de 0x17AA98.
+173ba0-0	0x17AAA0	0x17AAA4	instrucao_remontada	Continuação de 0x17AA9C.
+173ba0-0	0x17AAA4	0x17AAA8	instrucao_remontada	Continuação de 0x17AAA0.
+173ba0-0	0x17AAA8	0x17AAAC	instrucao_remontada	Continuação de 0x17AAA4.
+173ba0-0	0x17AAAC	0x17AAB0	instrucao_remontada	Continuação de 0x17AAA8.
+173ba0-0	0x17ABB8	0x17ABBC	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17ABBC	0x17ABC0	instrucao_remontada	Continuação de 0x17ABB8.
+173ba0-0	0x17ABC0	0x17ABC4	instrucao_remontada	Continuação de 0x17ABBC.
+173ba0-0	0x17ABC4	0x17ABC8	instrucao_remontada	Continuação de 0x17ABC0.
+173ba0-0	0x17ABC8	0x17ABCC	instrucao_remontada	Continuação de 0x17ABC4.
+173ba0-0	0x17ABCC	0x17ABD0	instrucao_remontada	Continuação de 0x17ABC8.
+173ba0-0	0x17ABD0	0x17ABD4	instrucao_remontada	Continuação de 0x17ABCC.
+173ba0-0	0x17ABD4	0x17ABD8	instrucao_remontada	Continuação de 0x17ABD0.
+173ba0-0	0x17ABD8	0x17ABDC	instrucao_remontada	Continuação de 0x17ABD4.
+173ba0-0	0x17ABDC	0x17ABE0	instrucao_remontada	Continuação de 0x17ABD8.
+173ba0-0	0x17ABE0	0x17ABE4	instrucao_remontada	Continuação de 0x17ABDC.
+173ba0-0	0x17ABE4	0x17ABE8	instrucao_remontada	Continuação de 0x17ABE0.
+173ba0-0	0x17ABE8	0x17ABEC	instrucao_remontada	Continuação de 0x17ABE4.
+173ba0-0	0x17ABEC	0x17ABF0	instrucao_remontada	Continuação de 0x17ABE8.
+173ba0-0	0x17ABF0	0x17ABF4	instrucao_remontada	Continuação de 0x17ABEC.
+173ba0-0	0x17AF20	0x17AF24	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17AF24	0x17AF28	instrucao_remontada	Continuação de 0x17AF20.
+173ba0-0	0x17AF28	0x17AF2C	instrucao_remontada	Continuação de 0x17AF24.
+173ba0-0	0x17AF2C	0x17AF30	instrucao_remontada	Continuação de 0x17AF28.
+173ba0-0	0x17AF30	0x17AF34	instrucao_remontada	Continuação de 0x17AF2C.
+173ba0-0	0x17AF34	0x17AF38	instrucao_remontada	Continuação de 0x17AF30.
+173ba0-0	0x17AF38	0x17AF3C	instrucao_remontada	Continuação de 0x17AF34.
+173ba0-0	0x17AF3C	0x17AF40	instrucao_remontada	Continuação de 0x17AF38.
+173ba0-0	0x17AF40	0x17AF44	instrucao_remontada	Continuação de 0x17AF3C.
+173ba0-0	0x17AF44	0x17AF48	instrucao_remontada	Continuação de 0x17AF40.
+173ba0-0	0x17AF48	0x17AF4C	instrucao_remontada	Continuação de 0x17AF44.
+173ba0-0	0x17AF4C	0x17AF50	instrucao_remontada	Continuação de 0x17AF48.
+173ba0-0	0x17AF50	0x17AF54	instrucao_remontada	Continuação de 0x17AF4C.
+173ba0-0	0x17AF54	0x17AF58	instrucao_remontada	Continuação de 0x17AF50.
+173ba0-0	0x17AF58	0x17AF5C	instrucao_remontada	Continuação de 0x17AF54.
+173ba0-0	0x17AF5C	0x17AF60	instrucao_remontada	Continuação de 0x17AF58.
+173ba0-0	0x17AF60	0x17AF64	instrucao_remontada	Continuação de 0x17AF5C.
+173ba0-0	0x17B170	0x17B174	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17B174	0x17B178	instrucao_remontada	Continuação de 0x17B170.
+173ba0-0	0x17B178	0x17B17C	instrucao_remontada	Continuação de 0x17B174.
+173ba0-0	0x17B17C	0x17B180	instrucao_remontada	Continuação de 0x17B178.
+173ba0-0	0x17B180	0x17B184	instrucao_remontada	Continuação de 0x17B17C.
+173ba0-0	0x17B184	0x17B188	instrucao_remontada	Continuação de 0x17B180.
+173ba0-0	0x17B188	0x17B18C	instrucao_remontada	Continuação de 0x17B184.
+173ba0-0	0x17B18C	0x17B190	instrucao_remontada	Continuação de 0x17B188.
+173ba0-0	0x17B190	0x17B194	instrucao_remontada	Continuação de 0x17B18C.
+173ba0-0	0x17B194	0x17B198	instrucao_remontada	Continuação de 0x17B190.
+173ba0-0	0x17B198	0x17B19C	instrucao_remontada	Continuação de 0x17B194.
+173ba0-0	0x17B19C	0x17B1A0	instrucao_remontada	Continuação de 0x17B198.
+173ba0-0	0x17B1A0	0x17B1A4	instrucao_remontada	Continuação de 0x17B19C.
+173ba0-0	0x17B1A4	0x17B1A8	instrucao_remontada	Continuação de 0x17B1A0.
+173ba0-0	0x17B1A8	0x17B1AC	instrucao_remontada	Continuação de 0x17B1A4.
+173ba0-0	0x17B1AC	0x17B1B0	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17BA54	0x17BA58	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17BDAC	0x17BDB0	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallOSTrapUniversalProc por glue 0x17AA18 e fixup TOC dados+0x2A04 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17BDB0	0x17BDB4	instrucao_remontada	Continuação de 0x17BDAC.
+173ba0-0	0x17BDB4	0x17BDB8	instrucao_remontada	Continuação de 0x17BDB0.
+173ba0-0	0x17BDB8	0x17BDBC	instrucao_remontada	Continuação de 0x17BDB4.
+173ba0-0	0x17BDBC	0x17BDC0	instrucao_remontada	Continuação de 0x17BDB8.
+173ba0-0	0x17BDC0	0x17BDC4	instrucao_remontada	Continuação de 0x17BDBC.
+173ba0-0	0x17BDC4	0x17BDC8	instrucao_remontada	Continuação de 0x17BDC0.
+173ba0-0	0x17BDC8	0x17BDCC	instrucao_remontada	Continuação de 0x17BDC4.
+173ba0-0	0x17BDCC	0x17BDD0	instrucao_remontada	Continuação de 0x17BDC8.
+173ba0-0	0x17BDD0	0x17BDD4	instrucao_remontada	Continuação de 0x17BDCC.
+173ba0-0	0x17BDD4	0x17BDD8	instrucao_remontada	Continuação de 0x17BDD0.
+173ba0-0	0x17BDD8	0x17BDDC	instrucao_remontada	Continuação de 0x17BDD4.
+173ba0-0	0x17BDDC	0x17BDE0	instrucao_remontada	Continuação de 0x17BDD8.
+173ba0-0	0x17BDE0	0x17BDE4	instrucao_remontada	Continuação de 0x17BDDC.
+173ba0-0	0x17BDE4	0x17BDE8	instrucao_remontada	Continuação de 0x17BDE0.
+173ba0-0	0x17BDE8	0x17BDEC	instrucao_remontada	Continuação de 0x17BDE4.
+173ba0-0	0x17BDEC	0x17BDF0	instrucao_remontada	Continuação de 0x17BDE8.
+173ba0-0	0x17BDF0	0x17BDF4	instrucao_remontada	Continuação de 0x17BDEC.
+173ba0-0	0x17C820	0x17C824	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17C824	0x17C828	instrucao_remontada	Continuação de 0x17C820.
+173ba0-0	0x17C828	0x17C82C	instrucao_remontada	Continuação de 0x17C824.
+173ba0-0	0x17C82C	0x17C830	instrucao_remontada	Continuação de 0x17C828.
+173ba0-0	0x17C830	0x17C834	instrucao_remontada	Continuação de 0x17C82C.
+173ba0-0	0x17C834	0x17C838	instrucao_remontada	Continuação de 0x17C830.
+173ba0-0	0x17C838	0x17C83C	instrucao_remontada	Continuação de 0x17C834.
+173ba0-0	0x17C83C	0x17C840	instrucao_remontada	Continuação de 0x17C838.
+173ba0-0	0x17C840	0x17C844	instrucao_remontada	Continuação de 0x17C83C.
+173ba0-0	0x17C844	0x17C848	instrucao_remontada	Continuação de 0x17C840.
+173ba0-0	0x17C848	0x17C84C	instrucao_remontada	Continuação de 0x17C844.
+173ba0-0	0x17C84C	0x17C850	instrucao_remontada	Continuação de 0x17C848.
+173ba0-0	0x17C850	0x17C854	instrucao_remontada	Continuação de 0x17C84C.
+173ba0-0	0x17C854	0x17C858	instrucao_remontada	Continuação de 0x17C850.
+173ba0-0	0x17C858	0x17C85C	instrucao_remontada	Continuação de 0x17C854.
+173ba0-0	0x17C85C	0x17C860	instrucao_remontada	Continuação de 0x17C858.
+173ba0-0	0x17C860	0x17C864	instrucao_remontada	Continuação de 0x17C85C.
+173ba0-0	0x17C864	0x17C868	instrucao_remontada	Continuação de 0x17C860.
+173ba0-0	0x17C868	0x17C86C	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17C86C	0x17C870	instrucao_remontada	Continuação de 0x17C868.
+173ba0-0	0x17C870	0x17C874	instrucao_remontada	Continuação de 0x17C86C.
+173ba0-0	0x17C874	0x17C878	instrucao_remontada	Continuação de 0x17C870.
+173ba0-0	0x17C878	0x17C87C	instrucao_remontada	Continuação de 0x17C874.
+173ba0-0	0x17C87C	0x17C880	instrucao_remontada	Continuação de 0x17C878.
+173ba0-0	0x17C880	0x17C884	instrucao_remontada	Continuação de 0x17C87C.
+173ba0-0	0x17C884	0x17C888	instrucao_remontada	Continuação de 0x17C880.
+173ba0-0	0x17C888	0x17C88C	instrucao_remontada	Continuação de 0x17C884.
+173ba0-0	0x17C88C	0x17C890	instrucao_remontada	Continuação de 0x17C888.
+173ba0-0	0x17C890	0x17C894	instrucao_remontada	Continuação de 0x17C88C.
+173ba0-0	0x17C894	0x17C898	instrucao_remontada	Continuação de 0x17C890.
+173ba0-0	0x17C898	0x17C89C	instrucao_remontada	Continuação de 0x17C894.
+173ba0-0	0x17C89C	0x17C8A0	instrucao_remontada	Continuação de 0x17C898.
+173ba0-0	0x17C8A0	0x17C8A4	instrucao_remontada	Continuação de 0x17C89C.
+173ba0-0	0x17C8A4	0x17C8A8	instrucao_remontada	Continuação de 0x17C8A0.
+173ba0-0	0x17C8A8	0x17C8AC	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17C8AC	0x17C8B0	instrucao_remontada	Continuação de 0x17C8A8.
+173ba0-0	0x17C8B0	0x17C8B4	instrucao_remontada	Continuação de 0x17C8AC.
+173ba0-0	0x17C8B4	0x17C8B8	instrucao_remontada	Continuação de 0x17C8B0.
+173ba0-0	0x17C8B8	0x17C8BC	instrucao_remontada	Continuação de 0x17C8B4.
+173ba0-0	0x17C8BC	0x17C8C0	instrucao_remontada	Continuação de 0x17C8B8.
+173ba0-0	0x17C8C0	0x17C8C4	instrucao_remontada	Continuação de 0x17C8BC.
+173ba0-0	0x17C8C4	0x17C8C8	instrucao_remontada	Continuação de 0x17C8C0.
+173ba0-0	0x17C8C8	0x17C8CC	instrucao_remontada	Continuação de 0x17C8C4.
+173ba0-0	0x17C8CC	0x17C8D0	instrucao_remontada	Continuação de 0x17C8C8.
+173ba0-0	0x17C8D0	0x17C8D4	instrucao_remontada	Continuação de 0x17C8CC.
+173ba0-0	0x17C8D4	0x17C8D8	instrucao_remontada	Continuação de 0x17C8D0.
+173ba0-0	0x17C8D8	0x17C8DC	instrucao_remontada	Continuação de 0x17C8D4.
+173ba0-0	0x17C8DC	0x17C8E0	instrucao_remontada	Continuação de 0x17C8D8.
+173ba0-0	0x17C8E0	0x17C8E4	instrucao_remontada	Continuação de 0x17C8DC.
+173ba0-0	0x17CD70	0x17CD74	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17CD74	0x17CD78	instrucao_remontada	Continuação de 0x17CD70.
+173ba0-0	0x17CD78	0x17CD7C	instrucao_remontada	Continuação de 0x17CD74.
+173ba0-0	0x17CD7C	0x17CD80	instrucao_remontada	Continuação de 0x17CD78.
+173ba0-0	0x17CD80	0x17CD84	instrucao_remontada	Continuação de 0x17CD7C.
+173ba0-0	0x17CD84	0x17CD88	instrucao_remontada	Continuação de 0x17CD80.
+173ba0-0	0x17CD88	0x17CD8C	instrucao_remontada	Continuação de 0x17CD84.
+173ba0-0	0x17CD8C	0x17CD90	instrucao_remontada	Continuação de 0x17CD88.
+173ba0-0	0x17CD90	0x17CD94	instrucao_remontada	Continuação de 0x17CD8C.
+173ba0-0	0x17CD94	0x17CD98	instrucao_remontada	Continuação de 0x17CD90.
+173ba0-0	0x17CD98	0x17CD9C	instrucao_remontada	Continuação de 0x17CD94.
+173ba0-0	0x17CD9C	0x17CDA0	instrucao_remontada	Continuação de 0x17CD98.
+173ba0-0	0x17CDA0	0x17CDA4	instrucao_remontada	Continuação de 0x17CD9C.
+173ba0-0	0x17CDA4	0x17CDA8	instrucao_remontada	Continuação de 0x17CDA0.
+173ba0-0	0x17CDA8	0x17CDAC	instrucao_remontada	Continuação de 0x17CDA4.
+173ba0-0	0x17CDAC	0x17CDB0	instrucao_remontada	Continuação de 0x17CDA8.
+173ba0-0	0x17CDB0	0x17CDB4	instrucao_remontada	Continuação de 0x17CDAC.
+173ba0-0	0x17CDB4	0x17CDB8	instrucao_remontada	Continuação de 0x17CDB0.
+173ba0-0	0x17CDB8	0x17CDBC	instrucao_remontada	Continuação de 0x17CDB4.
+173ba0-0	0x17CDBC	0x17CDC0	instrucao_remontada	Continuação de 0x17CDB8.
+173ba0-0	0x17CDC0	0x17CDC4	instrucao_remontada	Continuação de 0x17CDBC.
+173ba0-0	0x17CDC4	0x17CDC8	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x17A8B8 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+173ba0-0	0x17CDC8	0x17CDCC	instrucao_remontada	Continuação de 0x17CDC4.
+173ba0-0	0x17CDCC	0x17CDD0	instrucao_remontada	Continuação de 0x17CDC8.
+173ba0-0	0x17CDD0	0x17CDD4	instrucao_remontada	Continuação de 0x17CDCC.
+173ba0-0	0x17CDD4	0x17CDD8	instrucao_remontada	Continuação de 0x17CDD0.
+173ba0-0	0x17CDD8	0x17CDDC	instrucao_remontada	Continuação de 0x17CDD4.
+173ba0-0	0x17CDDC	0x17CDE0	instrucao_remontada	Continuação de 0x17CDD8.
+173ba0-0	0x17CDE0	0x17CDE4	instrucao_remontada	Continuação de 0x17CDDC.
+173ba0-0	0x17CDE4	0x17CDE8	instrucao_remontada	Continuação de 0x17CDE0.
+173ba0-0	0x17CDE8	0x17CDEC	instrucao_remontada	Continuação de 0x17CDE4.
+173ba0-0	0x17CDEC	0x17CDF0	instrucao_remontada	Continuação de 0x17CDE8.
+173ba0-0	0x17CDF0	0x17CDF4	instrucao_remontada	Continuação de 0x17CDEC.
+173ba0-0	0x17CDF4	0x17CDF8	instrucao_remontada	Continuação de 0x17CDF0.
+173ba0-0	0x17CDF8	0x17CDFC	instrucao_remontada	Continuação de 0x17CDF4.
+173ba0-0	0x17CDFC	0x17CE00	instrucao_remontada	Continuação de 0x17CDF8.
+173ba0-0	0x17CE00	0x17CE04	instrucao_remontada	Continuação de 0x17CDFC.
+173ba0-0	0x17CE04	0x17CE08	instrucao_remontada	Continuação de 0x17CE00.
+173ba0-0	0x17CE44	0x17CE48	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17D75C	0x17D760	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17D804	0x17D808	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17F414	0x17F418	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+173ba0-0	0x17F59C	0x17F5A0	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.

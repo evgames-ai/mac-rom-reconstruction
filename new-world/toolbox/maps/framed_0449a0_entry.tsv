@@ -1,0 +1,2 @@
+selector	entry	target	dispatcher
+frame	0x044AF8	0x0449A0	LINK A6 and MOVEM registers match restoration at 0x044AF2; UNLK A6 and RTD 12; external caller unproved

@@ -1,0 +1,11 @@
+instruction	destination	decoded_operand	status
+0x0099E2	0x0099E6	selector tail via fallthrough do MOVEM seguido de JMP por A1	novo destino
+0x0099F0	0x0099F0	selector board-a via sequência compartilhada com a G3 $0070F4; chamador em aberto	novo destino
+0x009A1E	0x009A80	bra.b $9a80	novo destino
+0x009A20	0x009A20	selector board-b via sequência compartilhada com a G3 $007124; chamador em aberto	novo destino
+0x009A68	0x009A62	beq.b $9a62	novo destino
+0x009A70	0x009A88	bge.b $9a88	novo destino
+0x009A72	0x009A5E	dbra d1, $9a5e	novo destino
+0x009A76	0x009A88	bra.b $9a88	novo destino
+0x009A78	0x009A78	selector board-c via sequência compartilhada com a G3 $00717C; chamador em aberto	novo destino
+0x009A84	0x009A8C	bra.w $9a8c	novo destino

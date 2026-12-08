@@ -1,0 +1,114 @@
+start	end_exclusive	classification	evidence
+0x0BA320	0x0BA324	instrucao_remontada	offset da tabela em $0BA2FC usada pelo JSR em $0BA2EE
+0x0BA324	0x0BA32A	instrucao_remontada	fallthrough from 0x0ba320
+0x0BA32A	0x0BA32C	instrucao_remontada	fallthrough from 0x0ba324
+0x0BA32C	0x0BA32E	instrucao_remontada	fallthrough from 0x0ba32a
+0x0BA32E	0x0BA332	instrucao_remontada	fallthrough from 0x0ba32c
+0x0BA332	0x0BA336	instrucao_remontada	direct edge from 0x0ba32a
+0x0BA336	0x0BA33C	instrucao_remontada	fallthrough from 0x0ba332
+0x0BA33C	0x0BA33E	instrucao_remontada	fallthrough from 0x0ba336
+0x0BA33E	0x0BA340	instrucao_remontada	fallthrough from 0x0ba33c
+0x0BA340	0x0BA344	instrucao_remontada	fallthrough from 0x0ba33e
+0x0BA344	0x0BA348	instrucao_remontada	direct edge from 0x0ba33c
+0x0BA348	0x0BA34C	instrucao_remontada	fallthrough from 0x0ba344
+0x0BA34C	0x0BA34E	instrucao_remontada	fallthrough from 0x0ba348
+0x0BA34E	0x0BA352	instrucao_remontada	fallthrough from 0x0ba34c
+0x0BA352	0x0BA356	instrucao_remontada	fallthrough from 0x0ba34e
+0x0BA356	0x0BA358	instrucao_remontada	fallthrough from 0x0ba352
+0x0BA358	0x0BA35C	instrucao_remontada	fallthrough from 0x0ba356
+0x0BA35C	0x0BA35E	instrucao_remontada	fallthrough from 0x0ba358
+0x0BA35E	0x0BA362	instrucao_remontada	fallthrough from 0x0ba35c
+0x0BA362	0x0BA366	instrucao_remontada	fallthrough from 0x0ba35e
+0x0BA366	0x0BA368	instrucao_remontada	fallthrough from 0x0ba362
+0x0BA368	0x0BA36A	instrucao_remontada	fallthrough from 0x0ba366
+0x0BA36A	0x0BA36C	instrucao_remontada	fallthrough from 0x0ba368
+0x0BA36C	0x0BA370	instrucao_remontada	direct edge from 0x0ba35c
+0x0BA370	0x0BA374	instrucao_remontada	fallthrough from 0x0ba36c
+0x0BA374	0x0BA376	instrucao_remontada	fallthrough from 0x0ba370
+0x0BA376	0x0BA378	instrucao_remontada	fallthrough from 0x0ba374
+0x0BA378	0x0BA37A	instrucao_remontada	fallthrough from 0x0ba376
+0x0BA37A	0x0BA380	instrucao_remontada	direct edge from 0x0ba374
+0x0BA380	0x0BA384	instrucao_remontada	fallthrough from 0x0ba37a
+0x0BA384	0x0BA386	instrucao_remontada	fallthrough from 0x0ba380
+0x0BA386	0x0BA38A	instrucao_remontada	fallthrough from 0x0ba384
+0x0BA38A	0x0BA38C	instrucao_remontada	fallthrough from 0x0ba386
+0x0BA38C	0x0BA38E	instrucao_remontada	fallthrough from 0x0ba38a
+0x0BA38E	0x0BA392	instrucao_remontada	fallthrough from 0x0ba38c
+0x0BA392	0x0BA394	instrucao_remontada	fallthrough from 0x0ba38e
+0x0BA394	0x0BA396	instrucao_remontada	direct edge from 0x0ba38c
+0x0BA396	0x0BA39A	instrucao_remontada	fallthrough from 0x0ba394
+0x0BA39A	0x0BA3A0	instrucao_remontada	fallthrough from 0x0ba396
+0x0BA3A0	0x0BA3A4	instrucao_remontada	fallthrough from 0x0ba39a
+0x0BA3A4	0x0BA3AA	instrucao_remontada	fallthrough from 0x0ba3a0
+0x0BA3AA	0x0BA3B0	instrucao_remontada	fallthrough from 0x0ba3a4
+0x0BA3B0	0x0BA3B4	instrucao_remontada	direct edge from 0x0ba356
+0x0BA3B4	0x0BA3B6	instrucao_remontada	fallthrough from 0x0ba3b0
+0x0BA3B6	0x0BA3BC	instrucao_remontada	fallthrough from 0x0ba3b4
+0x0BA3BC	0x0BA3C0	instrucao_remontada	fallthrough from 0x0ba3b6
+0x0BA3C0	0x0BA3C2	instrucao_remontada	fallthrough from 0x0ba3bc
+0x0BA3C2	0x0BA3C6	instrucao_remontada	fallthrough from 0x0ba3c0
+0x0BA3C6	0x0BA3C8	instrucao_remontada	fallthrough from 0x0ba3c2
+0x0BA3C8	0x0BA3CA	instrucao_remontada	fallthrough from 0x0ba3c6
+0x0BA3CA	0x0BA3CE	instrucao_remontada	fallthrough from 0x0ba3c8
+0x0BA3CE	0x0BA3D0	instrucao_remontada	fallthrough from 0x0ba3ca
+0x0BA3D0	0x0BA3D2	instrucao_remontada	direct edge from 0x0ba3c8
+0x0BA3D2	0x0BA3D6	instrucao_remontada	fallthrough from 0x0ba3d0
+0x0BA3D6	0x0BA3DC	instrucao_remontada	fallthrough from 0x0ba3d2
+0x0BA3DC	0x0BA3E0	instrucao_remontada	fallthrough from 0x0ba3d6
+0x0BA3E0	0x0BA3E4	instrucao_remontada	fallthrough from 0x0ba3dc
+0x0BA3E4	0x0BA3E8	instrucao_remontada	fallthrough from 0x0ba3e0
+0x0BA3E8	0x0BA3EA	instrucao_remontada	direct edge from 0x0ba3b4
+0x0BA3EA	0x0BA3EC	instrucao_remontada	direct edge from 0x0ba32e
+0x0BA3EC	0x0BA3F0	instrucao_remontada	offset da tabela em $0BA2FC usada pelo JSR em $0BA2EE
+0x0BA3F0	0x0BA3F4	instrucao_remontada	fallthrough from 0x0ba3ec
+0x0BA3F4	0x0BA3F6	instrucao_remontada	fallthrough from 0x0ba3f0
+0x0BA3F6	0x0BA3F8	instrucao_remontada	fallthrough from 0x0ba3f4
+0x0BA3F8	0x0BA3FE	instrucao_remontada	fallthrough from 0x0ba3f6
+0x0BA3FE	0x0BA402	instrucao_remontada	fallthrough from 0x0ba3f8
+0x0BA402	0x0BA404	instrucao_remontada	fallthrough from 0x0ba3fe
+0x0BA404	0x0BA408	instrucao_remontada	fallthrough from 0x0ba402
+0x0BA408	0x0BA40E	instrucao_remontada	fallthrough from 0x0ba404
+0x0BA40E	0x0BA410	instrucao_remontada	fallthrough from 0x0ba408
+0x0BA410	0x0BA412	instrucao_remontada	fallthrough from 0x0ba40e
+0x0BA412	0x0BA418	instrucao_remontada	fallthrough from 0x0ba410
+0x0BA418	0x0BA41C	instrucao_remontada	fallthrough from 0x0ba412
+0x0BA41C	0x0BA41E	instrucao_remontada	fallthrough from 0x0ba418
+0x0BA41E	0x0BA422	instrucao_remontada	fallthrough from 0x0ba41c
+0x0BA422	0x0BA426	instrucao_remontada	fallthrough from 0x0ba41e
+0x0BA426	0x0BA428	instrucao_remontada	fallthrough from 0x0ba422
+0x0BA428	0x0BA42A	instrucao_remontada	fallthrough from 0x0ba426
+0x0BA42A	0x0BA42E	instrucao_remontada	fallthrough from 0x0ba428
+0x0BA42E	0x0BA432	instrucao_remontada	fallthrough from 0x0ba42a
+0x0BA432	0x0BA438	instrucao_remontada	fallthrough from 0x0ba42e
+0x0BA43A	0x0BA43C	instrucao_remontada	continuação da trap Gestalt em $0BA438
+0x0BA43C	0x0BA43E	instrucao_remontada	fallthrough from 0x0ba43a
+0x0BA43E	0x0BA440	instrucao_remontada	fallthrough from 0x0ba43c
+0x0BA440	0x0BA442	instrucao_remontada	fallthrough from 0x0ba43e
+0x0BA442	0x0BA446	instrucao_remontada	fallthrough from 0x0ba440
+0x0BA446	0x0BA44A	instrucao_remontada	fallthrough from 0x0ba442
+0x0BA44A	0x0BA44E	instrucao_remontada	fallthrough from 0x0ba446
+0x0BA44E	0x0BA450	instrucao_remontada	fallthrough from 0x0ba44a
+0x0BA450	0x0BA454	instrucao_remontada	fallthrough from 0x0ba44e
+0x0BA454	0x0BA45A	instrucao_remontada	fallthrough from 0x0ba450
+0x0BA45A	0x0BA45E	instrucao_remontada	fallthrough from 0x0ba454
+0x0BA45E	0x0BA462	instrucao_remontada	fallthrough from 0x0ba45a
+0x0BA462	0x0BA466	instrucao_remontada	fallthrough from 0x0ba45e
+0x0BA466	0x0BA468	instrucao_remontada	fallthrough from 0x0ba462
+0x0BA468	0x0BA46A	instrucao_remontada	fallthrough from 0x0ba466
+0x0BA46A	0x0BA46E	instrucao_remontada	fallthrough from 0x0ba468
+0x0BA46E	0x0BA474	instrucao_remontada	fallthrough from 0x0ba46a
+0x0BA474	0x0BA47A	instrucao_remontada	fallthrough from 0x0ba46e
+0x0BA47A	0x0BA47E	instrucao_remontada	fallthrough from 0x0ba474
+0x0BA47E	0x0BA480	instrucao_remontada	fallthrough from 0x0ba47a
+0x0BA480	0x0BA482	instrucao_remontada	fallthrough from 0x0ba47e
+0x0BA482	0x0BA486	instrucao_remontada	fallthrough from 0x0ba480
+0x0BA486	0x0BA488	instrucao_remontada	fallthrough from 0x0ba482
+0x0BA488	0x0BA48A	instrucao_remontada	fallthrough from 0x0ba486
+0x0BA48A	0x0BA48C	instrucao_remontada	fallthrough from 0x0ba488
+0x0BA48C	0x0BA48E	instrucao_remontada	fallthrough from 0x0ba48a
+0x0BA48E	0x0BA490	instrucao_remontada	fallthrough from 0x0ba48c
+0x0BA490	0x0BA494	instrucao_remontada	direct edge from 0x0ba486
+0x0BA494	0x0BA498	instrucao_remontada	fallthrough from 0x0ba490
+0x0BA498	0x0BA49C	instrucao_remontada	fallthrough from 0x0ba494
+0x0BA49C	0x0BA49E	instrucao_remontada	fallthrough from 0x0ba498
+0x0BA49E	0x0BA4A0	instrucao_remontada	fallthrough from 0x0ba49c

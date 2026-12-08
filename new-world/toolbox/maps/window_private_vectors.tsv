@@ -1,0 +1,32 @@
+stub	symbol	ram_pointer	table_slot	rom_vector	virtual_destination	rom_destination	evidence
+0x069CAE		0x2084	0x0D0	0x007A10	0xFFC69CA0	0x069CA0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x069D2C	GETSPTR	0x2084	0x0D8	0x007A18	0xFFC69D20	0x069D20	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x069DC2	TWOPARMEXIT	0x2084	0x0E4	0x007A24	0xFFC69DB2	0x069DB2	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x069F8C	GETNEWRGN	0x2084	0x110	0x007A50	0xFFC69F80	0x069F80	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A048		0x2084	0x114	0x007A54	0xFFC6A042	0x06A042	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A10A	SETWPORT	0x2084	0x118	0x007A58	0xFFC6A100	0x06A100	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A126	RESTOREPORT	0x2084	0x11C	0x007A5C	0xFFC6A120	0x06A120	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A50A	CANCELACTIVATE	0x2084	0x134	0x007A74	0xFFC6A4F0	0x06A4F0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A612	CLOSEWINDOWGUTS	0x2084	0x138	0x007A78	0xFFC6A520	0x06A520	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A63E	MAKEDEACTIVE	0x2084	0x13C	0x007A7C	0xFFC6A620	0x06A620	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A6CE	GETWCOMMON	0x2084	0x140	0x007A80	0xFFC6A6C4	0x06A6C4	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A6F0	SETWCOMMON	0x2084	0x144	0x007A84	0xFFC6A6E4	0x06A6E4	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06A7CC	REMOVECONTENT	0x2084	0x148	0x007A88	0xFFC6A7C0	0x06A7C0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AA86	WindowDefinitionVector	0x2084	0x154	0x007A94	0xFFC6AA30	0x06AA30	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AA9E		0x2084	0x158	0x007A98	0xFFC6AA90	0x06AA90	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AAF6		0x2084	0x15C	0x007A9C	0xFFC6AAB0	0x06AAB0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AB42	CLIPVSTRUCT	0x2084	0x160	0x007AA0	0xFFC6AB30	0x06AB30	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AB4C	CLIPGABOVE	0x2084	0x164	0x007AA4	0xFFC6AB3C	0x06AB3C	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06ABA2		0x2084	0x168	0x007AA8	0xFFC6AB9A	0x06AB9A	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06ABC8		0x2084	0x16C	0x007AAC	0xFFC6ABB0	0x06ABB0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06ACCC		0x2084	0x170	0x007AB0	0xFFC6ACC0	0x06ACC0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06AE1A		0x2084	0x184	0x007AC4	0xFFC6AE10	0x06AE10	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B2B6		0x2084	0x188	0x007AC8	0xFFC6B226	0x06B226	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B318		0x2084	0x18C	0x007ACC	0xFFC6B2CA	0x06B2CA	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B44E	CALLGROW	0x2084	0x198	0x007AD8	0xFFC6B440	0x06B440	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B4B8	GETPINMOUSE	0x2084	0x19C	0x007ADC	0xFFC6B460	0x06B460	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B4E0	GWCALCSIZE	0x2084	0x1A0	0x007AE0	0xFFC6B4D0	0x06B4D0	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B92E		0x2084	0x1C0	0x007B00	0xFFC6B924	0x06B924	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B96E		0x2084	0x1C8	0x007B08	0xFFC6B966	0x06B966	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B978		0x2084	0x1C4	0x007B04	0xFFC6B964	0x06B964	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.
+0x06B9D8		0x2084	0x1CC	0x007B0C	0xFFC6B9C6	0x06B9C6	LEA em $007930 instala $007940 em $2084; MOVE.L seguido de RTS carrega o destino.

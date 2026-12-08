@@ -1,0 +1,93 @@
+start	end_exclusive	classification	evidence
+0x09722C	0x097230	instrucao_remontada	destino em STCOLORTAB e STSEARCHTAB
+0x098550	0x098552	instrucao_remontada	STARITH32TAB aponta em $098B34
+0x098552	0x098554	instrucao_remontada	continuação de 0x098550
+0x098554	0x098558	instrucao_remontada	continuação de 0x098552
+0x098558	0x09855A	instrucao_remontada	continuação de 0x098554
+0x09855A	0x09855E	instrucao_remontada	continuação de 0x098558
+0x09855E	0x098562	instrucao_remontada	continuação de 0x09855A
+0x098562	0x098566	instrucao_remontada	continuação de 0x09855E
+0x0985B0	0x0985B2	instrucao_remontada	STARITH32TAB aponta em $098B48
+0x0985B2	0x0985B8	instrucao_remontada	continuação de 0x0985B0
+0x0985B8	0x0985BE	instrucao_remontada	continuação de 0x0985B2
+0x0985F0	0x0985F4	instrucao_remontada	STARITH32TAB aponta em $098B3C
+0x0985F4	0x0985F6	instrucao_remontada	continuação de 0x0985F0
+0x0985F6	0x0985FA	instrucao_remontada	continuação de 0x0985F4
+0x0985FA	0x0985FC	instrucao_remontada	continuação de 0x0985F6
+0x0985FC	0x098600	instrucao_remontada	continuação de 0x0985FA
+0x098600	0x098604	instrucao_remontada	continuação de 0x0985FC
+0x098604	0x098608	instrucao_remontada	continuação de 0x098600
+0x098778	0x09877C	instrucao_remontada	LEA em $0986E2 carrega A0 e MOVE.L em $0986E6 instala continuação
+0x09877C	0x098782	instrucao_remontada	continuação de 0x098778
+0x098782	0x098788	instrucao_remontada	continuação de 0x09877C
+0x098CB0	0x098CB4	instrucao_remontada	EXTBL slot 8 em $098C64
+0x098CB4	0x098CB8	instrucao_remontada	continuação de 0x098CB0
+0x098CB8	0x098CBA	instrucao_remontada	continuação de 0x098CB4
+0x098CBA	0x098CBC	instrucao_remontada	continuação de 0x098CB8
+0x098CBC	0x098CBE	instrucao_remontada	continuação de 0x098CBA
+0x098CBE	0x098CC0	instrucao_remontada	continuação de 0x098CBC
+0x098CC0	0x098CC2	instrucao_remontada	continuação de 0x098CBE
+0x098CC2	0x098CC4	instrucao_remontada	continuação de 0x098CC0
+0x098CC4	0x098CC6	instrucao_remontada	continuação de 0x098CC2
+0x098CC6	0x098CC8	instrucao_remontada	continuação de 0x098CC4
+0x098CC8	0x098CCA	instrucao_remontada	continuação de 0x098CC6
+0x098CCA	0x098CCC	instrucao_remontada	continuação de 0x098CC8
+0x098CCC	0x098CCE	instrucao_remontada	continuação de 0x098CCA
+0x098CCE	0x098CD2	instrucao_remontada	continuação de 0x098CCC
+0x098CD2	0x098CD4	instrucao_remontada	continuação de 0x098CCE
+0x098F90	0x098F94	instrucao_remontada	EXTBL slot 9 em $098C68
+0x098F94	0x098F98	instrucao_remontada	continuação de 0x098F90
+0x098F98	0x098F9A	instrucao_remontada	continuação de 0x098F94
+0x098F9A	0x098F9C	instrucao_remontada	continuação de 0x098F98
+0x098F9C	0x098F9E	instrucao_remontada	continuação de 0x098F9A
+0x098F9E	0x098FA0	instrucao_remontada	continuação de 0x098F9C
+0x098FA0	0x098FA2	instrucao_remontada	continuação de 0x098F9E
+0x098FA2	0x098FA4	instrucao_remontada	continuação de 0x098FA0
+0x098FA4	0x098FA8	instrucao_remontada	continuação de 0x098FA2
+0x098FA8	0x098FAA	instrucao_remontada	continuação de 0x098FA4
+0x098FAA	0x098FAC	instrucao_remontada	continuação de 0x098FA8
+0x098FAC	0x098FAE	instrucao_remontada	continuação de 0x098FAA
+0x098FAE	0x098FB0	instrucao_remontada	continuação de 0x098FAC
+0x098FB0	0x098FB2	instrucao_remontada	continuação de 0x098FAE
+0x098FB2	0x098FB4	instrucao_remontada	continuação de 0x098FB0
+0x098FB4	0x098FB8	instrucao_remontada	continuação de 0x098FB2
+0x098FB8	0x098FBA	instrucao_remontada	continuação de 0x098FB4
+0x099958	0x09995C	instrucao_remontada	EXTBL slot 14 em $098C7C
+0x09995C	0x099960	instrucao_remontada	continuação de 0x099958
+0x099960	0x099962	instrucao_remontada	continuação de 0x09995C
+0x099962	0x099966	instrucao_remontada	EXTBL slot 12 em $098C74
+0x099966	0x09996A	instrucao_remontada	continuação de 0x099962
+0x099990	0x099994	instrucao_remontada	EXTBL slot 15 em $098C80
+0x099994	0x099998	instrucao_remontada	continuação de 0x099990
+0x099998	0x09999A	instrucao_remontada	continuação de 0x099994
+0x09999A	0x09999E	instrucao_remontada	EXTBL slot 13 em $098C78
+0x09999E	0x0999A2	instrucao_remontada	continuação de 0x09999A
+0x0999A2	0x0999A4	instrucao_remontada	continuação de 0x09999E
+0x0999A4	0x0999A6	instrucao_remontada	continuação de 0x0999A2
+0x0999A6	0x0999A8	instrucao_remontada	continuação de 0x0999A4
+0x0999A8	0x0999AA	instrucao_remontada	continuação de 0x0999A6
+0x0999AA	0x0999AC	instrucao_remontada	continuação de 0x0999A8
+0x0999AC	0x0999AE	instrucao_remontada	continuação de 0x0999AA
+0x0999AE	0x0999B0	instrucao_remontada	continuação de 0x0999AC
+0x0999B0	0x0999B2	instrucao_remontada	continuação de 0x0999AE
+0x0999B2	0x0999B4	instrucao_remontada	continuação de 0x0999B0
+0x0999B4	0x0999B6	instrucao_remontada	continuação de 0x0999B2
+0x0999B6	0x0999B8	instrucao_remontada	continuação de 0x0999B4
+0x0999B8	0x0999BC	instrucao_remontada	continuação de 0x0999B6
+0x0999BC	0x0999BE	instrucao_remontada	continuação de 0x0999B8
+0x0999BE	0x0999C0	instrucao_remontada	continuação de 0x0999BC
+0x09C22A	0x09C22C	instrucao_remontada	continuação de AND.L em $09C228
+0x09C22C	0x09C230	instrucao_remontada	LEA em $09C21E instala continuação A5
+0x09C230	0x09C234	instrucao_remontada	continuação de 0x09C22C
+0x09C234	0x09C236	instrucao_remontada	continuação de 0x09C230
+0x09C250	0x09C252	instrucao_remontada	continuação de AND.L em $09C24E
+0x09C252	0x09C256	instrucao_remontada	LEA em $09C238 instala continuação A5
+0x09C256	0x09C25A	instrucao_remontada	continuação de 0x09C252
+0x09C25A	0x09C25C	instrucao_remontada	continuação de 0x09C256
+0x09C25C	0x09C25E	instrucao_remontada	continuação de 0x09C25A
+0x097230	0x097250	tabela	Três bases de trap $ABA8–$ABAA. $097214 isola o grupo no vetor baixo $1CA0, $09721C restringe D5 a 0–7, $097220 soma longword ao início da subtabela.
+0x097250	0x097270	tabela	Três bases de trap $ABA8–$ABAA. $097214 isola o grupo no vetor baixo $1CA0, $09721C restringe D5 a 0–7, $097220 soma longword ao início da subtabela.
+0x097270	0x097290	tabela	Três bases de trap $ABA8–$ABAA. $097214 isola o grupo no vetor baixo $1CA0, $09721C restringe D5 a 0–7, $097220 soma longword ao início da subtabela.
+0x098C44	0x098C84	tabela	Offsets longword relativos à base nomeada pela entrada de trap. Os destinos caem nos inícios dos kernels de expansão. Layout da primeira metade EXTBL e da PATEXTBL corroborado pela Quadra.
+0x098C84	0x098C9C	tabela	Offsets longword relativos à base nomeada pela entrada de trap. Os destinos caem nos inícios dos kernels de expansão. Layout da primeira metade EXTBL e da PATEXTBL corroborado pela Quadra.
+0x09F2B0	0x09F2C8	dados_estruturados	$09F3B4 carrega A0, $09F3B8 carrega tamanho $18 e $09F3BA chama o vetor de cópia/alocação $158C. O resultado é usado na chamada de construção de tabela em $09F3CE.

@@ -1,0 +1,32 @@
+start	end_exclusive	classification	evidence
+0x0CE7E6	0x0CE7EA	instrucao_remontada	despacho de ExecuteDTM em $0CE7E6
+0x0CE7F0	0x0CE7F4	instrucao_remontada	tipos 0 e 1 da tabela de ExecuteDTM em $0CE7EA
+0x0CE7F4	0x0CE7F8	instrucao_remontada	continuação de $0CE7F0
+0x0CE7F8	0x0CE7FC	instrucao_remontada	continuação de $0CE7F4
+0x0CE7FC	0x0CE800	instrucao_remontada	continuação de $0CE7F8
+0x0CE800	0x0CE804	instrucao_remontada	continuação de $0CE7FC
+0x0CE804	0x0CE806	instrucao_remontada	continuação de $0CE800
+0x0CE806	0x0CE80A	instrucao_remontada	continuação de $0CE804
+0x0CE80A	0x0CE80E	instrucao_remontada	continuação de $0CE806
+0x0CE80E	0x0CE810	instrucao_remontada	continuação de $0CE80A
+0x0CE810	0x0CE812	instrucao_remontada	continuação de $0CE80E
+0x0CE812	0x0CE816	instrucao_remontada	continuação de $0CE810
+0x0CE816	0x0CE818	instrucao_remontada	continuação de $0CE812
+0x0CE818	0x0CE81A	instrucao_remontada	tipo 2 da tabela de ExecuteDTM em $0CE7EA
+0x0CE81A	0x0CE81C	instrucao_remontada	continuação de $0CE818
+0x0CE890	0x0CE894	instrucao_remontada	despacho de ExecuteSubtest em $0CE890
+0x0CE898	0x0CE89A	instrucao_remontada	tipo 1 da tabela de ExecuteSubtest em $0CE894
+0x0CE89A	0x0CE89C	instrucao_remontada	continuação de $0CE898
+0x0CE89C	0x0CE8A0	instrucao_remontada	tipo 0 da tabela de ExecuteSubtest em $0CE894
+0x0CE8A0	0x0CE8A4	instrucao_remontada	continuação de $0CE89C
+0x0CE8A4	0x0CE8A8	instrucao_remontada	continuação de $0CE8A0
+0x0CE8A8	0x0CE8AC	instrucao_remontada	continuação de $0CE8A4
+0x0CE8AC	0x0CE8AE	instrucao_remontada	continuação de $0CE8A8
+0x0CE8AE	0x0CE8B2	instrucao_remontada	continuação de $0CE8AC
+0x0CE8B2	0x0CE8B6	instrucao_remontada	continuação de $0CE8AE
+0x0CE8B6	0x0CE8B8	instrucao_remontada	continuação de $0CE8B2
+0x0CE8B8	0x0CE8BA	instrucao_remontada	continuação de $0CE8B6
+0x0CE8BA	0x0CE8BE	instrucao_remontada	continuação de $0CE8B8
+0x0CE8BE	0x0CE8C0	instrucao_remontada	continuação de $0CE8BA
+0x0CE7EA	0x0CE7F0	tabela	ExecuteDTM: seletores 0 e 1 chamam $0CE7F0, seletor 2 retorna -3 em $0CE818; base do JMP $0CE7E8.
+0x0CE894	0x0CE898	tabela	ExecuteSubtest: seletor 0 chama $0CE89C, seletor 1 retorna -2 em $0CE898; base do JMP $0CE892.

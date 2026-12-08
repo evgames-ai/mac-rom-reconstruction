@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x0976E2	0x097700	instrucao_remontada	Sequência de escritas no mesmo endereço indexado por A1+D1 usado em $097700–$097724. BRA $0976FE converge em $097724. O fluxo de $0976E0 pula esta sequência e sua entrada ainda não foi confirmada.

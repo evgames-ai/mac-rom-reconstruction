@@ -1,0 +1,53 @@
+start	end_exclusive	classification	evidence
+0x0005FE	0x000600	preenchimento	NOP após RTS e antes de INITGLOBALVARS
+0x000BE2	0x000BE4	instrucao_sem_entrada_confirmada	segundo RTS consecutivo de INITVIDGLOBALS sem entrada confirmada
+0x000BE4	0x000BF0	preenchimento	zeros entre RTS e RDVIDPARAM
+0x001191	0x001192	preenchimento	espaço após string Pascal .Sound de seis caracteres
+0x00329C	0x0032A0	estrutura	campo -8 do descriptor 0x0032A4, usado em $002F78 e $002F7C; destino 0x00307C
+0x003340	0x003344	estrutura	campo -8 do descriptor 0x003348, usado em $002F78 e $002F7C; destino 0x00309A
+0x0033DC	0x0033E0	estrutura	campo -16 no descritor 0x0033EC, lido em $003072
+0x0033E4	0x0033E8	estrutura	campo -8 do descriptor 0x0033EC, usado em $002F78 e $002F7C; destino 0x0030DA
+0x003480	0x003484	estrutura	campo -16 no descritor 0x003490, lido em $003072
+0x003488	0x00348C	estrutura	campo -8 do descriptor 0x003490, usado em $002F78 e $002F7C; destino 0x003136
+0x00352C	0x003530	estrutura	campo -8 do descriptor 0x003534, usado em $002F78 e $002F7C; destino 0x003170
+0x0035C8	0x0035CC	estrutura	campo -16 no descritor 0x0035D8, lido em $003072
+0x0035D0	0x0035D4	estrutura	campo -8 do descriptor 0x0035D8, usado em $002F78 e $002F7C; destino 0x00317E
+0x0049B2	0x0049B8	instrucao_codificada	MOVE.W indexado com extensão completa lê tabela RPU já comprovada em $0049D4
+0x0049B8	0x0049BE	instrucao_remontada	MOVE.L e desvio para JMP (A4) em $0049F8
+0x004AC2	0x004AC8	instrucao_remontada	continua de $004AC0 e condiciona TESTFORSONIC
+0x0052AE	0x0052B8	tabela	GETTRAPADDRESS em $0052A4 lê primeira palavra, SETTRAPADDRESS em $0052AA instala vetor nos três destinos e BEQ encerra no zero
+0x005320	0x005324	estrutura	PEA em $0052FA fornece dados do parâmetro usado por IOPMSGREQUEST
+0x0075A8	0x0075AC	instrucao_remontada	BRA.B em $0075E4 alcança este BSET
+0x0075B0	0x0075B2	instrucao_remontada	continuação do trecho alcançado em $0075E4
+0x0075B8	0x0075BC	instrucao_remontada	continuação do trecho alcançado em $0075E4
+0x009142	0x009144	instrucao_sem_entrada_confirmada	RTS entre BRA local e destino de outros desvios, sem entrada demonstrada
+0x009152	0x009156	preenchimento	dois NOPs entre RTS e VFASTREADOSS
+0x009FBA	0x009FC0	preenchimento	seis zeros após RTS em $009FB8
+0x009FC0	0x009FC6	instrucao_sem_entrada_confirmada	MOVEQ seguido de JMP absoluto ao PC, sem referência de entrada demonstrada
+0x00A08E	0x00A090	preenchimento	NOP após BRA.W
+0x00A090	0x00A094	instrucao_sem_entrada_confirmada	dois RTS contíguos sem entrada confirmada
+0x00A0C2	0x00A0C4	instrucao_sem_entrada_confirmada	segundo RTS antes de CLEARSCSIINT, sem entrada demonstrada
+0x00A0EA	0x00A0EC	instrucao_sem_entrada_confirmada	segundo RTS sem entrada demonstrada
+0x00A0EC	0x00A0F0	preenchimento	quatro zeros antes de DEBUGUTIL
+0x00AA82	0x00AA84	instrucao_remontada	LEA em $00A820 e instalação em $021A em $00A824
+0x00B75A	0x00B75C	preenchimento	NOP após JMP antes de OPENPATCHRTN
+0x00BBA0	0x00BBA4	preenchimento	dois NOPs após BRA.W e antes de WRITEUPDATERETURN
+0x00C100	0x00C108	tabela	MOVE.W em $00C0D6 usa D1 mascarado com 6 como índice par
+0x00C676	0x00C68A	estrutura	PRAMINIT copia cinco longwords em $00C5EA–$00C5F0
+0x00C68A	0x00C69E	estrutura	PRAMINITTBL fornece cinco longwords em $00C63C–$00C648, gravadas via WRITEXPRAM
+0x00ED74	0x00ED7C	estrutura	assinatura INIT e duas palavras no cabeçalho contornado pelo BRA de SHUTDOWN
+0x0198C0	0x0198C8	estrutura	PLOTCICON/PLOTICON recebem ponteiro DMGR em $019A40/$019A54
+0x0198C8	0x0198CA	estrutura	PEA em $0199FC fornece ponteiro à palavra zero para criação do diálogo
+0x01D910	0x01D912	estrutura	campo VERSIONADDRESS na entrada do bloco, referenciado em $021A1E
+0x01EB50	0x01EB59	texto	nome Pascal de depuração após o retorno da rotina
+0x01EB59	0x01EB60	preenchimento	zeros entre nome de depuração e próxima rotina
+0x01ECB6	0x01ECBF	texto	nome Pascal de depuração após o retorno da rotina
+0x01ECBF	0x01ECC0	preenchimento	zeros entre nome de depuração e próxima rotina
+0x01EE56	0x01EE5F	texto	nome Pascal de depuração após o retorno da rotina
+0x01EE5F	0x01EE60	preenchimento	zeros entre nome de depuração e próxima rotina
+0x0230FC	0x0230FE	instrucao_sem_entrada_confirmada	RTS depois de salto indireto sem referência de entrada demonstrada
+0x00AF24	0x00AF2C	estrutura	BSR em $00AF22 entrega o endereço de retorno a A2; MOVE.L em $00AF04 e $00AF0A leem os dois operandos inline antes de JMP (A2)
+0x00AF2C	0x00AF2E	instrucao_remontada	JMP (A2) em $00AF18 após duas leituras inline continua no BRA para $00AF3A
+0x00AF30	0x00AF38	estrutura	BSR em $00AF2E entrega endereço de retorno a A2; MOVE.L em $00AF04 e $00AF0A leem dois operandos inline
+0x00AF38	0x00AF3A	instrucao_remontada	JMP (A2) em $00AF18 após duas leituras inline continua no ROL.L
+0x022036	0x022038	instrucao_sem_entrada_confirmada	palavra A9C9 equivale à trap SYSTEMERROR; RTS em $022034 e nenhuma entrada demonstrada

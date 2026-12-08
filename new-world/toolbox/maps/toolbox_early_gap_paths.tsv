@@ -1,0 +1,69 @@
+start	end_exclusive	classification	evidence
+0x013866	0x013892	instrucao_remontada	BSR.L em $009BF2 e ponteiro de LEA em $011E6A. Usa callback indireto do campo +$34 em +$10E da estrutura PMgr, com caminho alternativo que testa SARA.
+0x01402C	0x014048	instrucao_remontada	BRA.L de $00011A e ramificação condicionada pelo bit 24 em D2. Grava endereço de continuação em A6 e testa assinatura SARA.
+0x014050	0x014052	instrucao_remontada	Queda de $01404C. Despacha pela função previamente carregada no slot +$12 em A2.
+0x014054	0x01406E	instrucao_remontada	LEA de $014036 fornece endereço de continuação. Recarrega A6 e testa bit 7 do estado em +$2B(A1). Segunda continuação em $01406E.
+0x018E1C	0x018E1E	dados_estruturados	PEA em $018DFE passa os dois caracteres ao copiador $01A130. $018E0A incrementa comprimento em dois.
+0x018E1E	0x018E20	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x018E20	0x018E23	string_pascal	PEA em $018DAC passa o endereço da cadeia de tamanho explícito ao copiador.
+0x018E23	0x018E30	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x01C000	0x01C046	instrucao_remontada	Laço em registros de 28 bytes, desvio para início em $01C028. Correspondência de 70 bytes no G3 em $019B50. Entrada externa em aberto. O desvio anterior em $01BFFE salta o laço.
+0x01E09C	0x01E0AE	dados_estruturados	LEA $01E07E: lê offset de quatro bytes para a área a testar, contador DBNE e seis palavras de assinatura. Só escreve valor em +$86(A2) quando as seis comparam iguais.
+0x01E4FE	0x01E50E	tabela	LEA em $01E49E. $01E4A4 e $01E4B0 consultam máscaras com escala quatro e aplicam a AND.L.
+0x01E76C	0x01E77E	instrucao_remontada	PEA em $01E75E empilha este endereço antes de transferir ao vetor de RAM. Atualiza contador e campo no bloco apontado por $0CBC.
+0x01EBF4	0x01EC0C	instrucao_remontada	PEA $01EBE6 empilha este endereço de retorno; testa estado em +$36(A0).
+0x01EE8E	0x01EEA6	instrucao_remontada	PEA $01EE80 registra continuação $01EE8E. Ramo $01EE56 chega a $01EE90, com indexação pós-indireta em $0CBC/$0D04.
+0x01F6D6	0x01F6D8	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x01F6D8	0x01F6DD	string_c	LEA em $01F3EA carrega esta cadeia ASCII.
+0x01F6DD	0x01F6DE	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x01F6DE	0x01F6E9	string_c	LEA em $01F3C8 carrega esta cadeia ASCII.
+0x01F6E9	0x01F6EA	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x01F6EA	0x01F704	string_c	LEA em $01F2C4 carrega esta cadeia ASCII.
+0x01F704	0x01F716	string_c	LEA em $01F234 carrega esta cadeia ASCII.
+0x01F716	0x01F722	string_c	LEA em $01F226 carrega esta cadeia ASCII.
+0x01F722	0x01F730	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x020E98	0x020EA0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x020EA0	0x020EAA	instrucao_remontada	LEA $021CEC aponta para o wrapper de $022730.
+0x020EAA	0x020EB0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x020EB0	0x020EBA	instrucao_remontada	LEA em $021262 e $0213A2 aponta para o wrapper de $021170. O ponteiro é armazenado no campo +$C.
+0x020EBA	0x020EC0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x020EEC	0x020EF8	instrucao_remontada	Queda após $020EEA. Quando presente, chama callback pelo campo +$C(A0). O ramo alternativo testa flag.
+0x020F70	0x020F8A	instrucao_remontada	BSR.L em $013956 prova a entrada. Testa resultado da chamada $020F50, manipula variáveis de memória baixa.
+0x020FE8	0x020FF0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x020FF0	0x020FF6	instrucao_remontada	BSR.W de $020F16. Testa bit 0 na memória baixa $0B22.
+0x021814	0x021819	string_c	Cadeia ASCII terminada em NUL junto às cadeias de identificação ATA. Referência específica em aberto.
+0x021819	0x02181A	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02181A	0x02182B	string_c	LEA em $0217D6 carrega esta cadeia ASCII.
+0x02182B	0x02182C	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02182C	0x021831	string_c	Cadeia ASCII terminada em NUL junto às cadeias de identificação ATA. Referência específica em aberto.
+0x021831	0x021832	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x021832	0x021843	string_c	Cadeia ASCII terminada em NUL junto às cadeias de identificação ATA. Referência específica em aberto.
+0x021843	0x021844	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x021844	0x02184D	string_c	LEA em $02177C carrega esta cadeia ASCII.
+0x02184D	0x021850	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x021B20	0x021B23	string_c	LEA em $021C88 carrega esta cadeia ASCII.
+0x0276A2	0x0276B0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x0276B0	0x0276B6	instrucao_remontada	JSR em $027686 e LEA em $027758 provam o alvo. Escreve bit de estado no campo +$C(A1).
+0x027764	0x027770	instrucao_remontada	BNE em $0276F8 chega à saída alternativa.
+0x027994	0x0279A0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x0279A0	0x0279A2	instrucao_remontada	Alvo de ramos $0279C4/$0279EC/$027A26. Define erro -58.
+0x02AA80	0x02AA8E	instrucao_remontada	BEQ em $02AA5E chega à saída alternativa que restaura registradores e posiciona erro -54 no bloco.
+0x02B332	0x02B33C	instrucao_remontada	LEA $02BAC2 grava endereço no campo +$188 da estrutura apontada por $02B6.
+0x02B756	0x02B760	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02B760	0x02B762	instrucao_remontada	BSR.W em $02B39A/$02B3FA/$02B7AC. Define erro -58.
+0x02B776	0x02B780	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02B780	0x02B798	instrucao_remontada	LEA em $02BAAE registra o endereço em $03E6. Trata os retornos -58 e -57.
+0x02BC30	0x02BC36	instrucao_remontada	PEA em $02BC08 fornece continuação que restaura registradores e retorna.
+0x02BD10	0x02BD36	instrucao_remontada	LEA em $02BADA grava entrada no campo +$194 da estrutura em $02B6. Salva registradores e retoma em $02BD30.
+0x02D22A	0x02D230	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02D230	0x02D238	instrucao_remontada	LEA $02D252 grava endereço no campo de callback +$6 e passa o bloco ao trap A058.
+0x02D238	0x02D240	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02D266	0x02D270	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02D270	0x02D276	instrucao_remontada	BSR.W em $02D7C2. Testa bit em +$5F(A3).
+0x02D3B2	0x02D3BE	instrucao_remontada	BEQ em $02D396 chega ao ajuste e teste de bits no campo +$5F(A3).
+0x02D646	0x02D656	instrucao_remontada	Ramos $02D620/$02D636/$02D63E convergem antes de ajustar D3 e limpar bit 4 de D2.
+0x02DBB4	0x02DBD6	instrucao_remontada	Continuação do trap A050 em $02DBB2. Testa estado e segue por caminhos de atualização de registro.
+0x02EF32	0x02EF40	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.
+0x02EF40	0x02EF50	dados_estruturados	PEA em $02F846 e $03044A fornece endereço do bloco, armazenado em +$34 do parâmetro da operação $25 do trap A08E. Campos internos em aberto.
+0x02F3A4	0x02F3A6	instrucao_remontada	Três ramos locais convergem em JMP (A1).
+0x02F3A6	0x02F3B0	zeros	Bytes nulos entre cadeias, rotinas ou estruturas delimitadas.

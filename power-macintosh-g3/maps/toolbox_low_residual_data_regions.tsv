@@ -1,0 +1,30 @@
+start	end_exclusive	classification	evidence
+0x0067D8	0x00684C	estrutura	Registro tipo 1 com 108 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x00684C	0x006864	estrutura	Registro tipo 1 com 16 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x006864	0x00687C	estrutura	Registro tipo 1 com 16 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x00687C	0x006894	estrutura	Registro tipo 1 com 16 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x006894	0x0068A4	estrutura	Registro tipo 1 com 8 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x0068A4	0x0068B4	estrutura	Registro tipo 1 com 8 bytes de payload, em longwords. Formato lido no carregador $010BE2 e no laço do caso 1 em $010C38–$010C4C. Pareamento da instância com um descritor de seleção segue em aberto.
+0x008580	0x008582	estrutura	Última word do segundo campo longword do primeiro registro de 28 bytes iniciado em $00857A.
+0x008582	0x008596	estrutura	Cinco longwords finais do primeiro registro de 28 bytes iniciado em $00857A.
+0x008596	0x0085B2	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0085B2	0x0085CE	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0085CE	0x0085EA	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0085EA	0x008606	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x008606	0x008622	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x008622	0x00863E	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x00863E	0x00865A	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x00865A	0x008676	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x008676	0x008692	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x008692	0x0086AE	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0086AE	0x0086CA	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0086CA	0x0086E6	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x0086E6	0x008702	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x008702	0x00871E	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x00871E	0x00873A	estrutura	Registro de 28 bytes com sete longwords. Tipos repetidos 2–5, pares de bases/comprimentos e campo final. Consumidor completo em aberto.
+0x00873A	0x008742	estrutura	Par longword 0x10 e 0xFFFF fecha a série de 16 registros. Seguido por LINK.W em $008742; leitor do marcador em aberto.
+0x00F1A8	0x00F1AC	tabela	Primeiros dois campos. CMP.B/BHI em $00F18A–$00F18E aceita seletores 0–2. O terceiro está documentado em toolbox_low_hnfo_iop_data_regions.tsv.
+0x00F3E0	0x00F3E6	tabela	Primeiros três campos. CMP.W/BHI em $00F3A4–$00F3A8 aceita seletores 0–3. O quarto está documentado em toolbox_low_hnfo_iop_data_regions.tsv.
+0x042572	0x042580	zeros	14 bytes zero entre o RTS do veneer $042570 e o início da tabela apontada em $0426EE.
+0x042580	0x0426C0	tabela	LEA $0426EE carrega a tabela. D1=39 controla 40 iterações de DBRA $042704. Cada iteração copia dois offsets longword, acrescidos do valor de $02AE, às listas $1E00 e $1F00.
+0x04C6D0	0x04C780	tabela	CMP.W $04C5C2 limita a seleção a 0–43. LEA $04C5C8 carrega a base e a sequência LSL/MOVEA/ADDA usa os offsets longword antes de JMP (A0) em $04C5D4.

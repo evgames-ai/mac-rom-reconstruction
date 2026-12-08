@@ -1,0 +1,13 @@
+start	end_exclusive	classification	evidence
+0x0D21D6	0x0D2216	instrucao_remontada	32 escritas long para A1 com avanço de A2; salto indexado em $0D21D2 entra no sufixo e DBF em $0D2216 repete o bloco
+0x0D2216	0x0D221A	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D221A	0x0D221C	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D221C	0x0D2220	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D2220	0x0D2222	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D2222	0x0D2226	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D2226	0x0D222A	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D222A	0x0D222C	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D222C	0x0D2230	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D2230	0x0D2236	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D2236	0x0D2238	instrucao_remontada	Continuação da cópia: DBF, escrita opcional de word/byte e testes de status
+0x0D3C28	0x0D3C80	preenchimento_repetido	Prefixo de 88 bytes idêntico ao padrão periódico de $98 bytes iniciado em $0F0000; fica após o terminador da tabela de traps

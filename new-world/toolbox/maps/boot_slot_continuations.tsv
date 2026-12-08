@@ -1,0 +1,20 @@
+start	end_exclusive	classification	evidence
+0x009DF6	0x009DF8	instrucao_remontada	G3 0x0074AA. continuação comprovada. $009DF2 restaura A0/A1 e cai em JMP (A1); no G3 o trecho anterior difere.
+0x009DF8	0x009E00	instrucao_remontada	G3 0x0074AC. vetor comprovado. $008362 na tabela filha $008346 do descritor $0081D2; BSR New World $009F52 e G3 $007638 altera só a palavra de deslocamento.
+0x009E00	0x009E0E	instrucao_remontada	G3 0x0074B4. vetor comprovado. $008366 na tabela filha $008346; preserva D0/A0–A2, JSR New World $00AD80 e G3 $007740, restaura e salta por A1.
+0x009E0E	0x009E20	instrucao_remontada	G3 0x0074C2. vetor comprovado. $00835E na tabela filha $008346; chama ponteiro não nulo +$02CA do estado de $0D18 com D0=3 e salta por A1. Bytes coincidem integralmente.
+0x009E20	0x009E2E	instrucao_remontada	G3 0x0074D4. fronteiras corroboradas, entrada em aberto. Após JMP (A1) precedente. MOVEM/BSR/MOVEM/RTS reassembla exatamente; BSR New World $009EE8 e G3 $0075CE. Origem de execução ainda indeterminada.
+0x009E2E	0x009E46	instrucao_remontada	G3 0x0074E2. chamadas comprovadas. $0098DE e $009CE4 chamam a partir dos destinos $0098DC/$009CE2 instalados pelos registros $00831E/$008356. Consulta bit 6 de $240B; se limpo, lê campo +$10 do bloco no campo +$08 do descritor em $0DD8. Bytes coincidem integralmente.
+0x009E76	0x009E7C	instrucao_remontada	BSET via continuação de $009E46, igual a G3 $00752A. Define bit 1 de A0+$1B antes de SlotManager com D0=$0C.
+0x009F56	0x009F5E	instrucao_remontada	BSR em $009DFA entra em $009F52. Carrega em A2 o ponteiro do campo +$0288 de [$02B6]. O laço seguinte percorre as entradas a partir de A2+$14.
+0x009FF6	0x009FFE	instrucao_remontada	LINK reserva $34 bytes e MOVEM preserva D1–D3 e A0–A4 antes da leitura de $0D18. Origem de execução do prólogo em aberto.
+0x00A034	0x00A074	instrucao_remontada	Continuação do trap $A085 em $00A032. Segunda consulta em $00A04C. Em caso de erro ambos os caminhos saltam para $00A1B4. Combina os três bits baixos das duas respostas e verifica se mudou o bit 0 em A4+$0F.
+0x0138E8	0x0138FA	instrucao_remontada	Após a chamada em $0138E0, atualiza bits em A2+$128 e A2+$54 antes de gravar LM_Ticks.
+0x01391A	0x013926	instrucao_remontada	Caminho que grava LM_Ticks em A2+$244 também define bits em A2+$129 e A2+$12A.
+0x013932	0x013952	instrucao_remontada	Mascara interrupções e percorre ponteiros em [[$0D18]+$10E]+$10. LEA em $013944 define A1=$01394E, usado para voltar ao laço após JMP (A2) em $01394C.
+0x013952	0x013966	instrucao_remontada	Após o zero final da tabela, restaura registradores sem desempilhar, chama $020F70, usa o trap $A039 e segue para $013966.
+0x01397A	0x013980	instrucao_remontada	Define bit 5 de A2+$12B antes do trap $A07B.
+0x013982	0x013988	instrucao_remontada	Limpa bit 5 de A2+$12B após o trap $A07B.
+0x0139C8	0x0139D4	instrucao_remontada	Atualiza bits 1 e 0 em A2+$128 antes das duas chamadas finais.
+0x012446	0x012484	instrucao_remontada	O trap $A085 em $012444 cai neste bloco. Se o byte +7 do objeto secundário estiver preenchido, envia comandos $11 e $E3 ao Power Manager.
+0x012484	0x0124B4	instrucao_remontada	Envia PMgrOp $6A e guarda resposta em A3+$22. JSR em $0124AC usa o campo +$34 de [A3+$10E] após desreferenciar o ponteiro desse campo +$10E. Destino efetivo em aberto.

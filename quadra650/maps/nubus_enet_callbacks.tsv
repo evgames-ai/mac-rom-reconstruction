@@ -1,0 +1,14 @@
+producer	consumer	target	evidence
+0x0FE24A	0x0FEE94	0x0FE416	Open fornece bloqueio de interrupções; $0FF030–$0FF034 grava em $0FEBC6, lido em $0FEE90
+0x0FE242	0x0FEED2	0x0FE41E	Open fornece restauração do SR; $0FF038–$0FF03C grava em $0FEBCA, lido em $0FEECE
+0x0FE268	0x0FEE20	0x0FE728	Open fornece callback de recepção; $0FF020–$0FF024 grava em $0FEBAE, lido em $0FEE1C
+0x0FE274	0x0FEF86	0x0FE8C4	Open fornece callback de processamento; $0FF010–$0FF014 grava em $0FEBA6, lido em $0FEF82
+0x0FE27C	0x0FF05C	0x0FE424	Open grava argumento +4 na pilha; rotina chamada em $0FE28E lê 12(A6) em $0FF058
+0x0FF054	0x0FE464	0x0FECDC	Rotina em $0FF05C passa endereço à função $0FE424, que o grava em $0FEB66; $0FE460–$0FE464 lê e chama
+0x0FE436	0x0FE44E	0x0FE452	PEA seguido de gravação do endereço na estrutura entregue ao trap $A075
+0x0FE374	0x0FE382	0x0FE474	PEA seguido de gravação do endereço na estrutura entregue ao trap $A033
+0x0FE73C	0x0FE740	0x0FE744	LEA em A0 imediatamente antes do trap $A08F
+0x0FE8F4	0x0FE8F8	0x0FE8FC	LEA em A0 imediatamente antes do trap $A08F
+0x0FE968	0x0FE974	0x0FE9DC	Entrada padrão via LEA em A5; pode ser substituída por registrador carregado da tabela de protocolos
+0x0FE964	0x0FEA06	0x0FE9BC	LEA carrega $0FE9BA em A4; JSR usa +2(A4)
+0x0FE964	0x0FEA24	0x0FE9BC	LEA carrega $0FE9BA em A4; JMP usa +2(A4)

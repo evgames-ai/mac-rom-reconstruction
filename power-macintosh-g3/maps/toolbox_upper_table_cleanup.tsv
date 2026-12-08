@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x0524C2	0x0524D3	string_pascal	A PEA em $052452 passa o endereço do texto Pascal ExpertEntryPoint. Os bytes coincidem com a New World $04AC34.
+0x0524D3	0x0524DA	zeros_sem_funcao_confirmada	Sete zeros entre a cadeia Pascal e o começo do preenchimento já reconhecido.
+0x05D8F0	0x05D914	instrucao_remontada	Tabela de saltos executáveis de quatro bytes usada pelo JMP indexado em 0x05D91E.
+0x05D980	0x05D9D0	instrucao_remontada	Tabela de saltos executáveis de quatro bytes usada pelo JMP indexado em 0x05D9F2.
+0x0C58F6	0x0C5944	residuo_sem_consumidor	Bytes idênticos à New World $0BF712 e Quadra $02744A. A faixa começa após o conjunto anterior de 28 bytes, excluída do BlockMove correspondente. Antes da rotina GetFontName. Leitor e formato em aberto.
+0x0C893E	0x0C897E	tabela	Longwords apontados pelas LEA em $0C85F0, $0C8666, $0C8E12, $0C9BDE e $0C9C34. $0C85F4 lê um deslocamento, e $0C85F8 forma o alvo com base no próprio endereço da tabela. Algumas palavras também fornecem limites.
+0x0C9352	0x0C937A	tabela	Longwords para chamada indexada em $0C9340–$0C9344. As LEA em $0C932E e $0C933C escolhem duas bases, separadas por oito bytes, conforme a palavra alta do seletor.

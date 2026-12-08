@@ -1,0 +1,13 @@
+start	end_exclusive	classification	evidence
+0x0276DA	0x0276DE	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x0276D6 (divu). GNU objdump: mulul %d0,%d4; GAS não reproduziu a variante de codificação nas formas testadas.
+0x0277F2	0x0277F8	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x0277EC (andi). GNU objdump: mulul %a2@(28),%d3; GAS não reproduziu a variante de codificação nas formas testadas.
+0x027892	0x027898	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x027890 (move). GNU objdump: mulul %a2@(28),%d2; GAS não reproduziu a variante de codificação nas formas testadas.
+0x0278CC	0x0278D0	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x0278CA (add). GNU objdump: mulul %d6,%d3; GAS não reproduziu a variante de codificação nas formas testadas.
+0x0278D8	0x0278DE	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x0278D6 (move). GNU objdump: mulul %a2@(28),%d6; GAS não reproduziu a variante de codificação nas formas testadas.
+0x02791A	0x02791E	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x027916 (divu). GNU objdump: mulul %d0,%d5; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03B9E8	0x03B9F0	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03B9E6 (beq). GNU objdump: fcmps #0enan,%fp1; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03CB50	0x03CB56	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03CB4C (move). GNU objdump: addl #-1426063360,%d0; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03CD16	0x03CD1C	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03CD12 (move). GNU objdump: addl #-1426063360,%d0; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03D540	0x03D546	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03D53C (move). GNU objdump: addl #-1426063360,%d0; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03D5FE	0x03D604	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03D5FA (move). GNU objdump: addl #1795162112,%d0; GAS não reproduziu a variante de codificação nas formas testadas.
+0x03FFFA	0x040000	instrucao_codificada	Fluxo e tamanho inferidos: Continuidade após instrução estabelecida 0x03FFF8 (lsl). GNU objdump: addl #1795162112,%d0; GAS não reproduziu a variante de codificação nas formas testadas.

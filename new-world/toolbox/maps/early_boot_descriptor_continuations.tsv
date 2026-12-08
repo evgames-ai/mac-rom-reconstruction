@@ -1,0 +1,18 @@
+site	destination	evidence
+0x00B494	0x00B552	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B498	0x00B564	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4A4	0x00B676	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x00B68A	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4D4	0x00B7BA	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4D8	0x00B7BE	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4DC	0x00B53E	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00ECAC	0x00EBE6	LEA 0x00EBDC carrega A5; BRA para 0x00ECA2; JMP (A5) em 0x00ECAC transfere ao endereço de retorno.
+0x01089E	0x010792	LEA 0x010788 carrega A6; BRA para 0x010894; JMP (A6) em 0x01089E transfere ao endereço de retorno.
+0x0C0F46	0x00BF96	LEA 0x00BF8C carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x0C0F46	0x00BFA4	LEA 0x00BF9A carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x0C0F46	0x00BFB2	LEA 0x00BFA8 carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x0C0FE8	0x00BFFA	LEA 0x00BFF0 carrega A5; BRA para 0x0C0F48; JMP (A5) em 0x0C0FE8 transfere ao endereço de retorno.
+0x0C0FE8	0x00C00C	LEA 0x00C002 carrega A5; BRA para 0x0C0F48; JMP (A5) em 0x0C0FE8 transfere ao endereço de retorno.
+0x0C0FE8	0x00C018	LEA 0x00C00E carrega A5; BRA para 0x0C0F48; JMP (A5) em 0x0C0FE8 transfere ao endereço de retorno.
+0x0C2468	0x00BE9C	LEA 0x00BE92 carrega A6; BRA para 0x0C2458; JMP (A6) em 0x0C2468 transfere ao endereço de retorno. Retorno direto quando o slot indicado do descritor Clock/PRAM é zero.
+0x0C248C	0x00BE8A	LEA 0x00BE80 carrega A6; BRA para 0x0C247C; JMP (A6) em 0x0C248C transfere ao endereço de retorno. Retorno direto quando o slot indicado do descritor Clock/PRAM é zero.

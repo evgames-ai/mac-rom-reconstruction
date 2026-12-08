@@ -1,0 +1,24 @@
+section	start	end_exclusive	classification	evidence
+185c20-0	0x186674	0x186678	instrucao_remontada	Desvio direto para 0x186658, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x186F84	0x186F88	instrucao_remontada	Desvio direto para 0x186F64, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x1879FC	0x187A00	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+185c20-0	0x18ADA8	0x18ADAC	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADAC	0x18ADB0	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADB0	0x18ADB4	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADB4	0x18ADB8	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADB8	0x18ADBC	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADBC	0x18ADC0	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+185c20-0	0x18ADC0	0x18ADC4	instrucao_remontada	Desvio direto para 0x18AD88, já estabelecido na mesma função. Entrada local em aberto.
+201870-0	0x205984	0x205988	instrucao_remontada	Desvio direto para 0x2059A8, já estabelecido na mesma função. Entrada local em aberto.
+201870-0	0x2060DC	0x2060E0	instrucao_remontada	Carrega o membro +0x1C de R26 em R30 e compara R30 com zero no campo CR6 antes de 0x2060E4. Entrada local em aberto.
+201870-0	0x2060E0	0x2060E4	instrucao_remontada	Carrega o membro +0x1C de R26 em R30 e compara R30 com zero no campo CR6 antes de 0x2060E4. Entrada local em aberto.
+21dd90-0	0x21F5F0	0x21F5F4	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x21F5F4	0x21F5F8	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x220164	0x220168	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x220168	0x22016C	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x222C98	0x222C9C	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x223C58	0x223C5C	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+21dd90-0	0x225CD4	0x225CD8	instrucao_remontada	Desvio direto para 0x225CF4, já estabelecido na mesma função. Entrada local em aberto.
+22b200-0	0x22B510	0x22B514	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+22b200-0	0x22B514	0x22B518	instrucao_remontada	NOP ou retorno BLR entre os blocos vizinhos. Entrada local em aberto.
+22b200-0	0x22FA7C	0x22FA80	instrucao_remontada	Desvio direto para 0x22FABC, já estabelecido na mesma função. Entrada local em aberto.

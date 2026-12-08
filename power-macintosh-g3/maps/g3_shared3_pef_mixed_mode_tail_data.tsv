@@ -1,0 +1,44 @@
+section	start	end_exclusive	classification	evidence
+136bb0-0	0x13B2B8	0x13B2C0	zeros	oito bytes nulos entre o stub e o primeiro diagnóstico
+136bb0-0	0x13B2C0	0x13B300	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+136bb0-0	0x13B300	0x13B341	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+136bb0-0	0x13B341	0x13B388	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+136bb0-0	0x13B388	0x13B3CE	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+136bb0-0	0x13B3CE	0x13B412	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+136bb0-0	0x13B412	0x13B418	zeros	bytes nulos entre o último diagnóstico e a tabela
+136bb0-0	0x13B418	0x13B41C	tabela	deslocamento de 32 bits para 0x13ACC8, base 0x13AC94
+136bb0-0	0x13B41C	0x13B420	tabela	deslocamento de 32 bits para 0x13AD38, base 0x13AC94
+136bb0-0	0x13B420	0x13B424	tabela	deslocamento de 32 bits para 0x13ACD0, base 0x13AC94
+136bb0-0	0x13B424	0x13B428	tabela	deslocamento de 32 bits para 0x13ACD8, base 0x13AC94
+136bb0-0	0x13B428	0x13B42C	tabela	deslocamento de 32 bits para 0x13AD00, base 0x13AC94
+136bb0-0	0x13B42C	0x13B430	tabela	deslocamento de 32 bits para 0x13AD08, base 0x13AC94
+136bb0-0	0x13B430	0x13B434	tabela	deslocamento de 32 bits para 0x13AD10, base 0x13AC94
+136bb0-0	0x13B434	0x13B438	tabela	deslocamento de 32 bits para 0x13AD18, base 0x13AC94
+136bb0-0	0x13B438	0x13B43C	tabela	deslocamento de 32 bits para 0x13ACE0, base 0x13AC94
+136bb0-0	0x13B43C	0x13B440	tabela	deslocamento de 32 bits para 0x13ACE8, base 0x13AC94
+136bb0-0	0x13B440	0x13B444	tabela	deslocamento de 32 bits para 0x13ACF0, base 0x13AC94
+136bb0-0	0x13B444	0x13B448	tabela	deslocamento de 32 bits para 0x13ACF8, base 0x13AC94
+136bb0-0	0x13B448	0x13B44C	tabela	deslocamento de 32 bits para 0x13AD20, base 0x13AC94
+136bb0-0	0x13B44C	0x13B450	tabela	deslocamento de 32 bits para 0x13AD28, base 0x13AC94
+136bb0-0	0x13B450	0x13B454	tabela	deslocamento de 32 bits para 0x13AD30, base 0x13AC94
+136bb0-0	0x13B454	0x13B458	tabela	deslocamento de 32 bits para 0x13ADB4, base 0x13AC94
+136bb0-0	0x13B458	0x13B45C	tabela	deslocamento de 32 bits para 0x13AFEC, base 0x13AC94
+136bb0-0	0x13B45C	0x13B460	tabela	deslocamento de 32 bits para 0x13ADD0, base 0x13AC94
+136bb0-0	0x13B460	0x13B464	tabela	deslocamento de 32 bits para 0x13ADEC, base 0x13AC94
+136bb0-0	0x13B464	0x13B468	tabela	deslocamento de 32 bits para 0x13AE78, base 0x13AC94
+136bb0-0	0x13B468	0x13B46C	tabela	deslocamento de 32 bits para 0x13AE94, base 0x13AC94
+136bb0-0	0x13B46C	0x13B470	tabela	deslocamento de 32 bits para 0x13AEB0, base 0x13AC94
+136bb0-0	0x13B470	0x13B474	tabela	deslocamento de 32 bits para 0x13AECC, base 0x13AC94
+136bb0-0	0x13B474	0x13B478	tabela	deslocamento de 32 bits para 0x13AE08, base 0x13AC94
+136bb0-0	0x13B478	0x13B47C	tabela	deslocamento de 32 bits para 0x13AE24, base 0x13AC94
+136bb0-0	0x13B47C	0x13B480	tabela	deslocamento de 32 bits para 0x13AE40, base 0x13AC94
+136bb0-0	0x13B480	0x13B484	tabela	deslocamento de 32 bits para 0x13AE5C, base 0x13AC94
+136bb0-0	0x13B484	0x13B488	tabela	deslocamento de 32 bits para 0x13AEE8, base 0x13AC94
+136bb0-0	0x13B488	0x13B48C	tabela	deslocamento de 32 bits para 0x13AF04, base 0x13AC94
+136bb0-0	0x13B48C	0x13B490	tabela	deslocamento de 32 bits para 0x13AF20, base 0x13AC94
+136bb0-0	0x13B490	0x13B494	tabela	deslocamento de 32 bits para 0x13B004, base 0x13AC94
+136bb0-0	0x13B494	0x13B498	tabela	deslocamento de 32 bits para 0x13AF3C, base 0x13AC94
+136bb0-0	0x13B498	0x13B49C	tabela	deslocamento de 32 bits para 0x13AF5C, base 0x13AC94
+136bb0-0	0x13B49C	0x13B4A0	tabela	deslocamento de 32 bits para 0x13AF80, base 0x13AC94
+136bb0-0	0x13B4A0	0x13B4A4	tabela	deslocamento de 32 bits para 0x13AFA4, base 0x13AC94
+136bb0-0	0x13B4A4	0x13B4A8	tabela	deslocamento de 32 bits para 0x13AFC8, base 0x13AC94

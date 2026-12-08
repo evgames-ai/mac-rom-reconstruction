@@ -1,0 +1,8 @@
+start	end_exclusive	owner	entry_evidence	role
+0x03BB88	0x03BB98	STDARC	PEA em $03BB74 antes de JSR pelo vetor AB28 em $03BB78. STDDEVLOOP chama o callback de limites em $02C25E.	Copia o Rect apontado por +12 no frame de STDARC.
+0x03BB98	0x03BBD8	STDARC	PEA em $03BB70 antes de JSR pelo vetor AB28 em $03BB78. STDDEVLOOP chama o callback desenhador em $02C38E.	Calcula largura e altura do Rect, usa PUSHVERB e chama DRAWARC via AB09 com início e extensão fornecidos no frame de STDARC.
+0x03BBD8	0x03BBE0	STDARC	RTS em $03BBD6 e FRAMEARC em $03BBE0.	Oito bytes zero.
+0x01D94C	0x01D96A	ROMANDISPTABLE	Inicialização em $021B48–$021B5C lê 15 palavras e converte cada deslocamento em ponteiro. $021B3C e $021B42 fixam limites 12 e 40. ROMANSCRIPT em $01D934–$01D94A calcula índice e chama o ponteiro.	Tabela do despachante Roman, 15 destinos dos seletores pares 12 a 40.
+0x01DDE4	0x01DDF2	ROMANSCRIPT	ROMANDISPTABLE em $01D966 contém $0498, que resolve em $01DDE4 para seletor 38 ($26).	Consome argumentos da pilha, grava longword do argumento no destino e zera word de resultado.
+0x01DDF2	0x01DE38	ROMANSCRIPT	ROMANDISPTABLE em $01D964 contém $04A6, que resolve em $01DDF2 para seletor 36 ($24).	Percorre o buffer indicado, acumula oito por byte ASCII $20, escolhe tamanho de texto do port, depois $0BA8 e o padrão 12, multiplica e desloca oito bits antes de devolver longword.
+0x01DE38	0x01DE40	ROMANSCRIPT	RTS em $01DE36 e XVISIBLELENGTH em $01DE40.	Oito bytes zero.

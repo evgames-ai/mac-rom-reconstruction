@@ -1,0 +1,15 @@
+source	destination	evidence
+0x012386–0x012390	0x0081D2	No ramo do bit 0 de $0B22, o inicializador aponta o campo +$4C da configuração para este descritor e passa seu endereço a $011D30.
+0x011D5E / 0x011D6C / 0x011DA2	[*$0D18+$10E]	O inicializador reserva o estado, grava a raiz dos grupos em +$10E, chama o relocador e publica o estado em $0D18.
+0x0081E2	0x008346	Campo +$10 do descritor $0081D2 leva à tabela filha tipo 1, cujos offsets viram ponteiros no laço $011FCC–$011FDC.
+0x008206 / 0x009158	0x013932	Campo +$34 do descritor $0081D2 seleciona a função que percorre a tabela filha +$10. O thunk $013866 consulta o primeiro ponteiro desse grupo +$34.
+0x013936–0x013944	0x01394E	Carrega estado de $0D18, raiz por +$10E, filho por +$10 e coloca em A1 a continuação. $01394E lê o próximo ponteiro com pós-incremento; $01394C salta pelo valor não nulo em A2. Zero em $008372 encerra o laço.
+0x00835E / 0x009E1E	0x01394E	Slot +$18 instala $009E0E; seu JMP (A1) retoma o laço, cuja próxima entrada é $009DF8.
+0x008362 / 0x009DFE	0x01394E	Slot +$1C instala $009DF8; seu JMP (A1) retoma o laço, cuja próxima entrada é $009E00.
+0x008366 / 0x009E0C	0x01394E	Slot +$20 instala $009E00; seu JMP (A1) retoma o laço, cuja próxima entrada é $009DA8.
+0x00806C / 0x009168 / 0x0138BE	0x0138C8	O descritor $008038 seleciona $01387E em seu grupo +$34 e usa a tabela filha $00819C. Nesse caminho, o retorno A1=$0138C8 serve aos vetores desse outro grupo.
+0x1D14D0–0x1D1510	[*$0D18+$02CA]	O init $1D123C do PEF $1D0AA0, recurso nlib -20157 com exports PC Card, aloca 16 bytes residentes; se o retorno é não nulo, escreve MOVEM.L D0–D7/A0–A6,-(SP), JSR absoluto longo, MOVEM.L inverso e RTS. Publica o endereço residente no campo +$02CA.
+0x1D14FC / data PEF +0x0007F0	data PEF +0x0003A0	O operando JSR do thunk aponta para TOC+$474, que é a seção compactada de dados já expandida +$7F0. O RoutineDescriptor $AAFE contém +$3A0 no campo +$14, realocado para a mesma seção em $1E7E40.
+data PEF +0x0003A0 / 0x1E7E3A	0x1D2180	O vetor de transição contém código+$1660 e TOC dados+$37C. A realocação do par em $1E7E3A confirma o destino PowerPC.
+0x009B7E / 0x009E1A	thunk em [*$0D18+$02CA]	Os consumidores testam o ponteiro por zero. $009B7E carrega D0=6 e $009E1A carrega D0=3 antes da chamada indireta.
+0x1D168C	[*$0D18+$02CA]	O term $1D161C do mesmo PEF zera o slot; R31 vem de $0D18 e R30 recebe zero em $1D1630.

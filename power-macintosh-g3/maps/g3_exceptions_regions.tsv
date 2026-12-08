@@ -1,0 +1,893 @@
+start	end_exclusive	classification	evidence
+0x300004	0x300008	instrucao_remontada	Entrada secundária do slot 300000.
+0x300020	0x300024	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300024	0x300028	tabela	Identificador de exceção junto a BLRL do slot 300000.
+0x300028	0x30002C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30002C	0x300030	instrucao_remontada	Destino da entrada secundária do slot 300000.
+0x300030	0x300034	instrucao_remontada	Continuação em $30002C.
+0x300034	0x300038	instrucao_remontada	Continuação em $300030.
+0x300038	0x30003C	instrucao_remontada	Continuação em $300034.
+0x30003C	0x300040	instrucao_remontada	Continuação em $300038.
+0x300040	0x300044	tabela	Identificador de exceção junto a BLRL do slot 300000.
+0x300044	0x300048	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300048	0x30004C	tabela	Identificador de exceção junto a BLRL do slot 300000.
+0x30004C	0x300050	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300050	0x300054	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300054	0x300058	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300058	0x30005C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30005C	0x300060	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300060	0x300064	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300064	0x300068	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300068	0x30006C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30006C	0x300070	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300070	0x300074	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300074	0x300078	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300078	0x30007C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30007C	0x300080	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300080	0x300084	tabela	Deslocamento $D000 de ConfigInfo a partir da base da tabela de exceções; LOAD/ADD em $304AF0–$304AF4.
+0x300104	0x300108	instrucao_remontada	Entrada secundária do slot 300100.
+0x300148	0x30014C	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x30014C	0x300150	tabela	Identificador de exceção junto a BLRL do slot 300100.
+0x300150	0x300154	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300154	0x300158	instrucao_remontada	Destino da entrada secundária do slot 300100.
+0x300158	0x30015C	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x30015C	0x300160	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x300160	0x300164	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x300164	0x300168	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x300168	0x30016C	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x30016C	0x300170	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300150.
+0x300170	0x300174	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300154.
+0x300174	0x300178	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300158.
+0x300178	0x30017C	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $30015C.
+0x30017C	0x300180	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300160.
+0x300180	0x300184	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300164.
+0x300184	0x300188	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300168.
+0x300188	0x30018C	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $30016C.
+0x30018C	0x300190	instrucao_remontada	Janela de 32 bytes idêntica ao código remontado na New World em $300170.
+0x300190	0x300194	tabela	Segundo identificador do slot de reset G3, antes de BLRL em $300194.
+0x300194	0x300198	instrucao_remontada	Chamada de segunda variante do slot de reset G3.
+0x300198	0x30019C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30019C	0x3001A0	zeros	Palavra zero preservada entre instruções PowerPC.
+0x3001A0	0x3001A4	zeros	Palavra zero preservada entre instruções PowerPC.
+0x3001A4	0x3001A8	zeros	Palavra zero preservada entre instruções PowerPC.
+0x3001A8	0x3001AC	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300204	0x300208	instrucao_remontada	Entrada secundária do slot 300200.
+0x300220	0x300224	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300224	0x300228	tabela	Identificador de exceção junto a BLRL do slot 300200.
+0x300240	0x300244	tabela	Identificador de exceção junto a BLRL do slot 300200.
+0x300244	0x300248	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300304	0x300308	instrucao_remontada	Entrada secundária do slot 300300.
+0x300320	0x300324	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300324	0x300328	tabela	Identificador de exceção junto a BLRL do slot 300300.
+0x300328	0x30032C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30032C	0x300330	instrucao_remontada	Destino da entrada secundária do slot 300300.
+0x300330	0x300334	instrucao_remontada	Continuação em $30032C.
+0x300334	0x300338	instrucao_remontada	Continuação em $300330.
+0x300338	0x30033C	instrucao_remontada	Continuação em $300334.
+0x30033C	0x300340	instrucao_remontada	Continuação em $300338.
+0x300340	0x300344	tabela	Identificador de exceção junto a BLRL do slot 300300.
+0x300344	0x300348	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300348	0x30034C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30034C	0x300350	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300350	0x300354	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300354	0x300358	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300358	0x30035C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30035C	0x300360	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300360	0x300364	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300404	0x300408	instrucao_remontada	Entrada secundária do slot 300400.
+0x300420	0x300424	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300424	0x300428	tabela	Identificador de exceção junto a BLRL do slot 300400.
+0x300428	0x30042C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30042C	0x300430	instrucao_remontada	Destino da entrada secundária do slot 300400.
+0x300430	0x300434	instrucao_remontada	Continuação em $30042C.
+0x300434	0x300438	instrucao_remontada	Continuação em $300430.
+0x300438	0x30043C	instrucao_remontada	Continuação em $300434.
+0x30043C	0x300440	instrucao_remontada	Continuação em $300438.
+0x300440	0x300444	tabela	Identificador de exceção junto a BLRL do slot 300400.
+0x300444	0x300448	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300448	0x30044C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30044C	0x300450	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300450	0x300454	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300454	0x300458	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300458	0x30045C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30045C	0x300460	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300460	0x300464	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300504	0x300508	instrucao_remontada	Entrada secundária do slot 300500.
+0x300524	0x300528	tabela	Identificador de exceção junto a BLRL do slot 300500.
+0x300528	0x30052C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30052C	0x300530	instrucao_remontada	Destino da entrada secundária do slot 300500.
+0x300530	0x300534	instrucao_remontada	Continuação em $30052C.
+0x300534	0x300538	instrucao_remontada	Continuação em $300530.
+0x300538	0x30053C	instrucao_remontada	Continuação em $300534.
+0x30053C	0x300540	instrucao_remontada	Continuação em $300538.
+0x300540	0x300544	tabela	Identificador de exceção junto a BLRL do slot 300500.
+0x300544	0x300548	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300548	0x30054C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30054C	0x300550	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300550	0x300554	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300554	0x300558	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300558	0x30055C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30055C	0x300560	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300560	0x300564	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300604	0x300608	instrucao_remontada	Entrada secundária do slot 300600.
+0x300620	0x300624	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300624	0x300628	tabela	Identificador de exceção junto a BLRL do slot 300600.
+0x300628	0x30062C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30062C	0x300630	instrucao_remontada	Destino da entrada secundária do slot 300600.
+0x300630	0x300634	instrucao_remontada	Continuação em $30062C.
+0x300634	0x300638	instrucao_remontada	Continuação em $300630.
+0x300638	0x30063C	instrucao_remontada	Continuação em $300634.
+0x30063C	0x300640	instrucao_remontada	Continuação em $300638.
+0x300640	0x300644	tabela	Identificador de exceção junto a BLRL do slot 300600.
+0x300644	0x300648	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300648	0x30064C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30064C	0x300650	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300650	0x300654	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300654	0x300658	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300658	0x30065C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30065C	0x300660	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300660	0x300664	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300704	0x300708	instrucao_remontada	Entrada secundária do slot 300700.
+0x300720	0x300724	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300724	0x300728	tabela	Identificador de exceção junto a BLRL do slot 300700.
+0x300728	0x30072C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30072C	0x300730	instrucao_remontada	Destino da entrada secundária do slot 300700.
+0x300730	0x300734	instrucao_remontada	Continuação em $30072C.
+0x300734	0x300738	instrucao_remontada	Continuação em $300730.
+0x300738	0x30073C	instrucao_remontada	Continuação em $300734.
+0x30073C	0x300740	instrucao_remontada	Continuação em $300738.
+0x300740	0x300744	tabela	Identificador de exceção junto a BLRL do slot 300700.
+0x300744	0x300748	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300748	0x30074C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30074C	0x300750	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300750	0x300754	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300754	0x300758	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300758	0x30075C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30075C	0x300760	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300760	0x300764	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300804	0x300808	instrucao_remontada	Entrada secundária do slot 300800.
+0x300820	0x300824	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300824	0x300828	tabela	Identificador de exceção junto a BLRL do slot 300800.
+0x300828	0x30082C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30082C	0x300830	instrucao_remontada	Destino da entrada secundária do slot 300800.
+0x300830	0x300834	instrucao_remontada	Continuação em $30082C.
+0x300834	0x300838	instrucao_remontada	Continuação em $300830.
+0x300838	0x30083C	instrucao_remontada	Continuação em $300834.
+0x30083C	0x300840	instrucao_remontada	Continuação em $300838.
+0x300840	0x300844	tabela	Identificador de exceção junto a BLRL do slot 300800.
+0x300844	0x300848	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300848	0x30084C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30084C	0x300850	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300850	0x300854	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300854	0x300858	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300858	0x30085C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30085C	0x300860	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300860	0x300864	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300904	0x300908	instrucao_remontada	Entrada secundária do slot 300900.
+0x300920	0x300924	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300924	0x300928	tabela	Identificador de exceção junto a BLRL do slot 300900.
+0x300928	0x30092C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30092C	0x300930	instrucao_remontada	Destino da entrada secundária do slot 300900.
+0x300930	0x300934	instrucao_remontada	Continuação em $30092C.
+0x300934	0x300938	instrucao_remontada	Continuação em $300930.
+0x300938	0x30093C	instrucao_remontada	Continuação em $300934.
+0x30093C	0x300940	instrucao_remontada	Continuação em $300938.
+0x300940	0x300944	tabela	Identificador de exceção junto a BLRL do slot 300900.
+0x300944	0x300948	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300948	0x30094C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30094C	0x300950	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300950	0x300954	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300954	0x300958	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300958	0x30095C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30095C	0x300960	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300960	0x300964	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300A04	0x300A08	instrucao_remontada	Entrada secundária do slot 300A00.
+0x300A20	0x300A24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300A24	0x300A28	tabela	Identificador de exceção junto a BLRL do slot 300A00.
+0x300A40	0x300A44	tabela	Identificador de exceção junto a BLRL do slot 300A00.
+0x300A44	0x300A48	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300B04	0x300B08	instrucao_remontada	Entrada secundária do slot 300B00.
+0x300B20	0x300B24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300B24	0x300B28	tabela	Identificador de exceção junto a BLRL do slot 300B00.
+0x300B28	0x300B2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300B2C	0x300B30	instrucao_remontada	Destino da entrada secundária do slot 300B00.
+0x300B30	0x300B34	instrucao_remontada	Continuação em $300B2C.
+0x300B34	0x300B38	instrucao_remontada	Continuação em $300B30.
+0x300B38	0x300B3C	instrucao_remontada	Continuação em $300B34.
+0x300B3C	0x300B40	instrucao_remontada	Continuação em $300B38.
+0x300B40	0x300B44	tabela	Identificador de exceção junto a BLRL do slot 300B00.
+0x300B44	0x300B48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300B48	0x300B4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B4C	0x300B50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B50	0x300B54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B54	0x300B58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B58	0x300B5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B5C	0x300B60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300B60	0x300B64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C04	0x300C08	instrucao_remontada	Entrada secundária do slot 300C00.
+0x300C20	0x300C24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300C24	0x300C28	tabela	Identificador de exceção junto a BLRL do slot 300C00.
+0x300C28	0x300C2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300C2C	0x300C30	instrucao_remontada	Destino da entrada secundária do slot 300C00.
+0x300C30	0x300C34	instrucao_remontada	Continuação em $300C2C.
+0x300C34	0x300C38	instrucao_remontada	Continuação em $300C30.
+0x300C38	0x300C3C	instrucao_remontada	Continuação em $300C34.
+0x300C3C	0x300C40	instrucao_remontada	Continuação em $300C38.
+0x300C40	0x300C44	tabela	Identificador de exceção junto a BLRL do slot 300C00.
+0x300C44	0x300C48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300C48	0x300C4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C4C	0x300C50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C50	0x300C54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C54	0x300C58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C58	0x300C5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C5C	0x300C60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300C60	0x300C64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D04	0x300D08	instrucao_remontada	Entrada secundária do slot 300D00.
+0x300D20	0x300D24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300D24	0x300D28	tabela	Identificador de exceção junto a BLRL do slot 300D00.
+0x300D28	0x300D2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300D2C	0x300D30	instrucao_remontada	Destino da entrada secundária do slot 300D00.
+0x300D30	0x300D34	instrucao_remontada	Continuação em $300D2C.
+0x300D34	0x300D38	instrucao_remontada	Continuação em $300D30.
+0x300D38	0x300D3C	instrucao_remontada	Continuação em $300D34.
+0x300D3C	0x300D40	instrucao_remontada	Continuação em $300D38.
+0x300D40	0x300D44	tabela	Identificador de exceção junto a BLRL do slot 300D00.
+0x300D44	0x300D48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300D48	0x300D4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D4C	0x300D50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D50	0x300D54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D54	0x300D58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D58	0x300D5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D5C	0x300D60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300D60	0x300D64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E04	0x300E08	instrucao_remontada	Entrada secundária do slot 300E00.
+0x300E20	0x300E24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300E24	0x300E28	tabela	Identificador de exceção junto a BLRL do slot 300E00.
+0x300E28	0x300E2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300E2C	0x300E30	instrucao_remontada	Destino da entrada secundária do slot 300E00.
+0x300E30	0x300E34	instrucao_remontada	Continuação em $300E2C.
+0x300E34	0x300E38	instrucao_remontada	Continuação em $300E30.
+0x300E38	0x300E3C	instrucao_remontada	Continuação em $300E34.
+0x300E3C	0x300E40	instrucao_remontada	Continuação em $300E38.
+0x300E40	0x300E44	tabela	Identificador de exceção junto a BLRL do slot 300E00.
+0x300E44	0x300E48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300E48	0x300E4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E4C	0x300E50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E50	0x300E54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E54	0x300E58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E58	0x300E5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E5C	0x300E60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300E60	0x300E64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F04	0x300F08	instrucao_remontada	Entrada secundária do slot 300F00.
+0x300F20	0x300F24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x300F24	0x300F28	tabela	Identificador de exceção junto a BLRL do slot 300F00.
+0x300F28	0x300F2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x300F2C	0x300F30	instrucao_remontada	Destino da entrada secundária do slot 300F00.
+0x300F30	0x300F34	instrucao_remontada	Continuação em $300F2C.
+0x300F34	0x300F38	instrucao_remontada	Continuação em $300F30.
+0x300F38	0x300F3C	instrucao_remontada	Continuação em $300F34.
+0x300F3C	0x300F40	instrucao_remontada	Continuação em $300F38.
+0x300F40	0x300F44	tabela	Identificador de exceção junto a BLRL do slot 300F00.
+0x300F44	0x300F48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x300F48	0x300F4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F4C	0x300F50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F50	0x300F54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F54	0x300F58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F58	0x300F5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F5C	0x300F60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x300F60	0x300F64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30100C	0x301010	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301040	0x301044	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301150	0x301154	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x30115C	0x301160	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30125C	0x301260	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301304	0x301308	instrucao_remontada	Entrada secundária do slot 301300.
+0x301320	0x301324	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301324	0x301328	tabela	Identificador de exceção junto a BLRL do slot 301300.
+0x301328	0x30132C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30132C	0x301330	instrucao_remontada	Destino da entrada secundária do slot 301300.
+0x301330	0x301334	instrucao_remontada	Continuação em $30132C.
+0x301334	0x301338	instrucao_remontada	Continuação em $301330.
+0x301338	0x30133C	instrucao_remontada	Continuação em $301334.
+0x30133C	0x301340	instrucao_remontada	Continuação em $301338.
+0x301340	0x301344	tabela	Identificador de exceção junto a BLRL do slot 301300.
+0x301344	0x301348	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301348	0x30134C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30134C	0x301350	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301350	0x301354	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301354	0x301358	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301358	0x30135C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30135C	0x301360	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301360	0x301364	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301404	0x301408	instrucao_remontada	Entrada secundária do slot 301400.
+0x301420	0x301424	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301424	0x301428	tabela	Identificador de exceção junto a BLRL do slot 301400.
+0x301428	0x30142C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30142C	0x301430	instrucao_remontada	Destino da entrada secundária do slot 301400.
+0x301430	0x301434	instrucao_remontada	Continuação em $30142C.
+0x301434	0x301438	instrucao_remontada	Continuação em $301430.
+0x301438	0x30143C	instrucao_remontada	Continuação em $301434.
+0x30143C	0x301440	instrucao_remontada	Continuação em $301438.
+0x301440	0x301444	tabela	Identificador de exceção junto a BLRL do slot 301400.
+0x301444	0x301448	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301448	0x30144C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30144C	0x301450	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301450	0x301454	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301454	0x301458	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301458	0x30145C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30145C	0x301460	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301460	0x301464	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301504	0x301508	instrucao_remontada	Entrada secundária do slot 301500.
+0x301520	0x301524	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301524	0x301528	tabela	Identificador de exceção junto a BLRL do slot 301500.
+0x301528	0x30152C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30152C	0x301530	instrucao_remontada	Destino da entrada secundária do slot 301500.
+0x301530	0x301534	instrucao_remontada	Continuação em $30152C.
+0x301534	0x301538	instrucao_remontada	Continuação em $301530.
+0x301538	0x30153C	instrucao_remontada	Continuação em $301534.
+0x30153C	0x301540	instrucao_remontada	Continuação em $301538.
+0x301540	0x301544	tabela	Identificador de exceção junto a BLRL do slot 301500.
+0x301544	0x301548	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301548	0x30154C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30154C	0x301550	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301550	0x301554	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301554	0x301558	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301558	0x30155C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30155C	0x301560	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301560	0x301564	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301604	0x301608	instrucao_remontada	Entrada secundária do slot 301600.
+0x301620	0x301624	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301624	0x301628	tabela	Identificador de exceção junto a BLRL do slot 301600.
+0x301628	0x30162C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30162C	0x301630	instrucao_remontada	Destino da entrada secundária do slot 301600.
+0x301630	0x301634	instrucao_remontada	Continuação em $30162C.
+0x301634	0x301638	instrucao_remontada	Continuação em $301630.
+0x301638	0x30163C	instrucao_remontada	Continuação em $301634.
+0x30163C	0x301640	instrucao_remontada	Continuação em $301638.
+0x301640	0x301644	tabela	Identificador de exceção junto a BLRL do slot 301600.
+0x301644	0x301648	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301648	0x30164C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30164C	0x301650	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301650	0x301654	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301654	0x301658	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301658	0x30165C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30165C	0x301660	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301660	0x301664	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301704	0x301708	instrucao_remontada	Entrada secundária do slot 301700.
+0x301720	0x301724	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301724	0x301728	tabela	Identificador de exceção junto a BLRL do slot 301700.
+0x301728	0x30172C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30172C	0x301730	instrucao_remontada	Destino da entrada secundária do slot 301700.
+0x301730	0x301734	instrucao_remontada	Continuação em $30172C.
+0x301734	0x301738	instrucao_remontada	Continuação em $301730.
+0x301738	0x30173C	instrucao_remontada	Continuação em $301734.
+0x30173C	0x301740	instrucao_remontada	Continuação em $301738.
+0x301740	0x301744	tabela	Identificador de exceção junto a BLRL do slot 301700.
+0x301744	0x301748	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301748	0x30174C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30174C	0x301750	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301750	0x301754	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301754	0x301758	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301758	0x30175C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30175C	0x301760	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301760	0x301764	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301804	0x301808	instrucao_remontada	Entrada secundária do slot 301800.
+0x301820	0x301824	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301824	0x301828	tabela	Identificador de exceção junto a BLRL do slot 301800.
+0x301828	0x30182C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30182C	0x301830	instrucao_remontada	Destino da entrada secundária do slot 301800.
+0x301830	0x301834	instrucao_remontada	Continuação em $30182C.
+0x301834	0x301838	instrucao_remontada	Continuação em $301830.
+0x301838	0x30183C	instrucao_remontada	Continuação em $301834.
+0x30183C	0x301840	instrucao_remontada	Continuação em $301838.
+0x301840	0x301844	tabela	Identificador de exceção junto a BLRL do slot 301800.
+0x301844	0x301848	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301848	0x30184C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30184C	0x301850	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301850	0x301854	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301854	0x301858	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301858	0x30185C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30185C	0x301860	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301860	0x301864	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301904	0x301908	instrucao_remontada	Entrada secundária do slot 301900.
+0x301920	0x301924	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301924	0x301928	tabela	Identificador de exceção junto a BLRL do slot 301900.
+0x301928	0x30192C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30192C	0x301930	instrucao_remontada	Destino da entrada secundária do slot 301900.
+0x301930	0x301934	instrucao_remontada	Continuação em $30192C.
+0x301934	0x301938	instrucao_remontada	Continuação em $301930.
+0x301938	0x30193C	instrucao_remontada	Continuação em $301934.
+0x30193C	0x301940	instrucao_remontada	Continuação em $301938.
+0x301940	0x301944	tabela	Identificador de exceção junto a BLRL do slot 301900.
+0x301944	0x301948	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301948	0x30194C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30194C	0x301950	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301950	0x301954	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301954	0x301958	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301958	0x30195C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30195C	0x301960	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301960	0x301964	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301A04	0x301A08	instrucao_remontada	Entrada secundária do slot 301A00.
+0x301A20	0x301A24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301A24	0x301A28	tabela	Identificador de exceção junto a BLRL do slot 301A00.
+0x301A40	0x301A44	tabela	Identificador de exceção junto a BLRL do slot 301A00.
+0x301A44	0x301A48	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301B04	0x301B08	instrucao_remontada	Entrada secundária do slot 301B00.
+0x301B20	0x301B24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301B24	0x301B28	tabela	Identificador de exceção junto a BLRL do slot 301B00.
+0x301B28	0x301B2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x301B2C	0x301B30	instrucao_remontada	Destino da entrada secundária do slot 301B00.
+0x301B30	0x301B34	instrucao_remontada	Continuação em $301B2C.
+0x301B34	0x301B38	instrucao_remontada	Continuação em $301B30.
+0x301B38	0x301B3C	instrucao_remontada	Continuação em $301B34.
+0x301B3C	0x301B40	instrucao_remontada	Continuação em $301B38.
+0x301B40	0x301B44	tabela	Identificador de exceção junto a BLRL do slot 301B00.
+0x301B44	0x301B48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301B48	0x301B4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B4C	0x301B50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B50	0x301B54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B54	0x301B58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B58	0x301B5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B5C	0x301B60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301B60	0x301B64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C04	0x301C08	instrucao_remontada	Entrada secundária do slot 301C00.
+0x301C20	0x301C24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301C24	0x301C28	tabela	Identificador de exceção junto a BLRL do slot 301C00.
+0x301C28	0x301C2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x301C2C	0x301C30	instrucao_remontada	Destino da entrada secundária do slot 301C00.
+0x301C30	0x301C34	instrucao_remontada	Continuação em $301C2C.
+0x301C34	0x301C38	instrucao_remontada	Continuação em $301C30.
+0x301C38	0x301C3C	instrucao_remontada	Continuação em $301C34.
+0x301C3C	0x301C40	instrucao_remontada	Continuação em $301C38.
+0x301C40	0x301C44	tabela	Identificador de exceção junto a BLRL do slot 301C00.
+0x301C44	0x301C48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301C48	0x301C4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C4C	0x301C50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C50	0x301C54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C54	0x301C58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C58	0x301C5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C5C	0x301C60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301C60	0x301C64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D04	0x301D08	instrucao_remontada	Entrada secundária do slot 301D00.
+0x301D20	0x301D24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301D24	0x301D28	tabela	Identificador de exceção junto a BLRL do slot 301D00.
+0x301D28	0x301D2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x301D2C	0x301D30	instrucao_remontada	Destino da entrada secundária do slot 301D00.
+0x301D30	0x301D34	instrucao_remontada	Continuação em $301D2C.
+0x301D34	0x301D38	instrucao_remontada	Continuação em $301D30.
+0x301D38	0x301D3C	instrucao_remontada	Continuação em $301D34.
+0x301D3C	0x301D40	instrucao_remontada	Continuação em $301D38.
+0x301D40	0x301D44	tabela	Identificador de exceção junto a BLRL do slot 301D00.
+0x301D44	0x301D48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301D48	0x301D4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D4C	0x301D50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D50	0x301D54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D54	0x301D58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D58	0x301D5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D5C	0x301D60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301D60	0x301D64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E04	0x301E08	instrucao_remontada	Entrada secundária do slot 301E00.
+0x301E20	0x301E24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301E24	0x301E28	tabela	Identificador de exceção junto a BLRL do slot 301E00.
+0x301E28	0x301E2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x301E2C	0x301E30	instrucao_remontada	Destino da entrada secundária do slot 301E00.
+0x301E30	0x301E34	instrucao_remontada	Continuação em $301E2C.
+0x301E34	0x301E38	instrucao_remontada	Continuação em $301E30.
+0x301E38	0x301E3C	instrucao_remontada	Continuação em $301E34.
+0x301E3C	0x301E40	instrucao_remontada	Continuação em $301E38.
+0x301E40	0x301E44	tabela	Identificador de exceção junto a BLRL do slot 301E00.
+0x301E44	0x301E48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301E48	0x301E4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E4C	0x301E50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E50	0x301E54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E54	0x301E58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E58	0x301E5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E5C	0x301E60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301E60	0x301E64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F04	0x301F08	instrucao_remontada	Entrada secundária do slot 301F00.
+0x301F20	0x301F24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x301F24	0x301F28	tabela	Identificador de exceção junto a BLRL do slot 301F00.
+0x301F28	0x301F2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x301F2C	0x301F30	instrucao_remontada	Destino da entrada secundária do slot 301F00.
+0x301F30	0x301F34	instrucao_remontada	Continuação em $301F2C.
+0x301F34	0x301F38	instrucao_remontada	Continuação em $301F30.
+0x301F38	0x301F3C	instrucao_remontada	Continuação em $301F34.
+0x301F3C	0x301F40	instrucao_remontada	Continuação em $301F38.
+0x301F40	0x301F44	tabela	Identificador de exceção junto a BLRL do slot 301F00.
+0x301F44	0x301F48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x301F48	0x301F4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F4C	0x301F50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F50	0x301F54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F54	0x301F58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F58	0x301F5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F5C	0x301F60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x301F60	0x301F64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302004	0x302008	instrucao_remontada	Entrada secundária do slot 302000.
+0x302020	0x302024	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302024	0x302028	tabela	Identificador de exceção junto a BLRL do slot 302000.
+0x302028	0x30202C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30202C	0x302030	instrucao_remontada	Destino da entrada secundária do slot 302000.
+0x302030	0x302034	instrucao_remontada	Continuação em $30202C.
+0x302034	0x302038	instrucao_remontada	Continuação em $302030.
+0x302038	0x30203C	instrucao_remontada	Continuação em $302034.
+0x30203C	0x302040	instrucao_remontada	Continuação em $302038.
+0x302040	0x302044	tabela	Identificador de exceção junto a BLRL do slot 302000.
+0x302044	0x302048	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302048	0x30204C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30204C	0x302050	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302050	0x302054	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302054	0x302058	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302058	0x30205C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30205C	0x302060	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302060	0x302064	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302104	0x302108	instrucao_remontada	Entrada secundária do slot 302100.
+0x302120	0x302124	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302124	0x302128	tabela	Identificador de exceção junto a BLRL do slot 302100.
+0x302128	0x30212C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30212C	0x302130	instrucao_remontada	Destino da entrada secundária do slot 302100.
+0x302130	0x302134	instrucao_remontada	Continuação em $30212C.
+0x302134	0x302138	instrucao_remontada	Continuação em $302130.
+0x302138	0x30213C	instrucao_remontada	Continuação em $302134.
+0x30213C	0x302140	instrucao_remontada	Continuação em $302138.
+0x302140	0x302144	tabela	Identificador de exceção junto a BLRL do slot 302100.
+0x302144	0x302148	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302148	0x30214C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30214C	0x302150	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302150	0x302154	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302154	0x302158	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302158	0x30215C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30215C	0x302160	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302160	0x302164	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302204	0x302208	instrucao_remontada	Entrada secundária do slot 302200.
+0x302220	0x302224	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302224	0x302228	tabela	Identificador de exceção junto a BLRL do slot 302200.
+0x302240	0x302244	tabela	Identificador de exceção junto a BLRL do slot 302200.
+0x302244	0x302248	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302304	0x302308	instrucao_remontada	Entrada secundária do slot 302300.
+0x302320	0x302324	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302324	0x302328	tabela	Identificador de exceção junto a BLRL do slot 302300.
+0x302328	0x30232C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30232C	0x302330	instrucao_remontada	Destino da entrada secundária do slot 302300.
+0x302330	0x302334	instrucao_remontada	Continuação em $30232C.
+0x302334	0x302338	instrucao_remontada	Continuação em $302330.
+0x302338	0x30233C	instrucao_remontada	Continuação em $302334.
+0x30233C	0x302340	instrucao_remontada	Continuação em $302338.
+0x302340	0x302344	tabela	Identificador de exceção junto a BLRL do slot 302300.
+0x302344	0x302348	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302348	0x30234C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30234C	0x302350	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302350	0x302354	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302354	0x302358	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302358	0x30235C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30235C	0x302360	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302360	0x302364	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302404	0x302408	instrucao_remontada	Entrada secundária do slot 302400.
+0x302420	0x302424	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302424	0x302428	tabela	Identificador de exceção junto a BLRL do slot 302400.
+0x302428	0x30242C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30242C	0x302430	instrucao_remontada	Destino da entrada secundária do slot 302400.
+0x302430	0x302434	instrucao_remontada	Continuação em $30242C.
+0x302434	0x302438	instrucao_remontada	Continuação em $302430.
+0x302438	0x30243C	instrucao_remontada	Continuação em $302434.
+0x30243C	0x302440	instrucao_remontada	Continuação em $302438.
+0x302440	0x302444	tabela	Identificador de exceção junto a BLRL do slot 302400.
+0x302444	0x302448	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302448	0x30244C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30244C	0x302450	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302450	0x302454	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302454	0x302458	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302458	0x30245C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30245C	0x302460	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302460	0x302464	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302504	0x302508	instrucao_remontada	Entrada secundária do slot 302500.
+0x302520	0x302524	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302524	0x302528	tabela	Identificador de exceção junto a BLRL do slot 302500.
+0x302528	0x30252C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30252C	0x302530	instrucao_remontada	Destino da entrada secundária do slot 302500.
+0x302530	0x302534	instrucao_remontada	Continuação em $30252C.
+0x302534	0x302538	instrucao_remontada	Continuação em $302530.
+0x302538	0x30253C	instrucao_remontada	Continuação em $302534.
+0x30253C	0x302540	instrucao_remontada	Continuação em $302538.
+0x302540	0x302544	tabela	Identificador de exceção junto a BLRL do slot 302500.
+0x302544	0x302548	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302548	0x30254C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30254C	0x302550	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302550	0x302554	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302554	0x302558	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302558	0x30255C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30255C	0x302560	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302560	0x302564	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302604	0x302608	instrucao_remontada	Entrada secundária do slot 302600.
+0x302620	0x302624	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302624	0x302628	tabela	Identificador de exceção junto a BLRL do slot 302600.
+0x302628	0x30262C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30262C	0x302630	instrucao_remontada	Destino da entrada secundária do slot 302600.
+0x302630	0x302634	instrucao_remontada	Continuação em $30262C.
+0x302634	0x302638	instrucao_remontada	Continuação em $302630.
+0x302638	0x30263C	instrucao_remontada	Continuação em $302634.
+0x30263C	0x302640	instrucao_remontada	Continuação em $302638.
+0x302640	0x302644	tabela	Identificador de exceção junto a BLRL do slot 302600.
+0x302644	0x302648	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302648	0x30264C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30264C	0x302650	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302650	0x302654	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302654	0x302658	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302658	0x30265C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30265C	0x302660	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302660	0x302664	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302704	0x302708	instrucao_remontada	Entrada secundária do slot 302700.
+0x302720	0x302724	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302724	0x302728	tabela	Identificador de exceção junto a BLRL do slot 302700.
+0x302728	0x30272C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30272C	0x302730	instrucao_remontada	Destino da entrada secundária do slot 302700.
+0x302730	0x302734	instrucao_remontada	Continuação em $30272C.
+0x302734	0x302738	instrucao_remontada	Continuação em $302730.
+0x302738	0x30273C	instrucao_remontada	Continuação em $302734.
+0x30273C	0x302740	instrucao_remontada	Continuação em $302738.
+0x302740	0x302744	tabela	Identificador de exceção junto a BLRL do slot 302700.
+0x302744	0x302748	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302748	0x30274C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30274C	0x302750	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302750	0x302754	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302754	0x302758	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302758	0x30275C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30275C	0x302760	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302760	0x302764	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302804	0x302808	instrucao_remontada	Entrada secundária do slot 302800.
+0x302820	0x302824	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302824	0x302828	tabela	Identificador de exceção junto a BLRL do slot 302800.
+0x302828	0x30282C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30282C	0x302830	instrucao_remontada	Destino da entrada secundária do slot 302800.
+0x302830	0x302834	instrucao_remontada	Continuação em $30282C.
+0x302834	0x302838	instrucao_remontada	Continuação em $302830.
+0x302838	0x30283C	instrucao_remontada	Continuação em $302834.
+0x30283C	0x302840	instrucao_remontada	Continuação em $302838.
+0x302840	0x302844	tabela	Identificador de exceção junto a BLRL do slot 302800.
+0x302844	0x302848	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302848	0x30284C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30284C	0x302850	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302850	0x302854	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302854	0x302858	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302858	0x30285C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30285C	0x302860	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302860	0x302864	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302904	0x302908	instrucao_remontada	Entrada secundária do slot 302900.
+0x302920	0x302924	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302924	0x302928	tabela	Identificador de exceção junto a BLRL do slot 302900.
+0x302928	0x30292C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x30292C	0x302930	instrucao_remontada	Destino da entrada secundária do slot 302900.
+0x302930	0x302934	instrucao_remontada	Continuação em $30292C.
+0x302934	0x302938	instrucao_remontada	Continuação em $302930.
+0x302938	0x30293C	instrucao_remontada	Continuação em $302934.
+0x30293C	0x302940	instrucao_remontada	Continuação em $302938.
+0x302940	0x302944	tabela	Identificador de exceção junto a BLRL do slot 302900.
+0x302944	0x302948	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302948	0x30294C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30294C	0x302950	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302950	0x302954	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302954	0x302958	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302958	0x30295C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x30295C	0x302960	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302960	0x302964	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302A04	0x302A08	instrucao_remontada	Entrada secundária do slot 302A00.
+0x302A20	0x302A24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302A24	0x302A28	tabela	Identificador de exceção junto a BLRL do slot 302A00.
+0x302A40	0x302A44	tabela	Identificador de exceção junto a BLRL do slot 302A00.
+0x302A44	0x302A48	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302B04	0x302B08	instrucao_remontada	Entrada secundária do slot 302B00.
+0x302B20	0x302B24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302B24	0x302B28	tabela	Identificador de exceção junto a BLRL do slot 302B00.
+0x302B28	0x302B2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x302B2C	0x302B30	instrucao_remontada	Destino da entrada secundária do slot 302B00.
+0x302B30	0x302B34	instrucao_remontada	Continuação em $302B2C.
+0x302B34	0x302B38	instrucao_remontada	Continuação em $302B30.
+0x302B38	0x302B3C	instrucao_remontada	Continuação em $302B34.
+0x302B3C	0x302B40	instrucao_remontada	Continuação em $302B38.
+0x302B40	0x302B44	tabela	Identificador de exceção junto a BLRL do slot 302B00.
+0x302B44	0x302B48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302B48	0x302B4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B4C	0x302B50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B50	0x302B54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B54	0x302B58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B58	0x302B5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B5C	0x302B60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302B60	0x302B64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C04	0x302C08	instrucao_remontada	Entrada secundária do slot 302C00.
+0x302C20	0x302C24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302C24	0x302C28	tabela	Identificador de exceção junto a BLRL do slot 302C00.
+0x302C28	0x302C2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x302C2C	0x302C30	instrucao_remontada	Destino da entrada secundária do slot 302C00.
+0x302C30	0x302C34	instrucao_remontada	Continuação em $302C2C.
+0x302C34	0x302C38	instrucao_remontada	Continuação em $302C30.
+0x302C38	0x302C3C	instrucao_remontada	Continuação em $302C34.
+0x302C3C	0x302C40	instrucao_remontada	Continuação em $302C38.
+0x302C40	0x302C44	tabela	Identificador de exceção junto a BLRL do slot 302C00.
+0x302C44	0x302C48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302C48	0x302C4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C4C	0x302C50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C50	0x302C54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C54	0x302C58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C58	0x302C5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C5C	0x302C60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302C60	0x302C64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D04	0x302D08	instrucao_remontada	Entrada secundária do slot 302D00.
+0x302D20	0x302D24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302D24	0x302D28	tabela	Identificador de exceção junto a BLRL do slot 302D00.
+0x302D28	0x302D2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x302D2C	0x302D30	instrucao_remontada	Destino da entrada secundária do slot 302D00.
+0x302D30	0x302D34	instrucao_remontada	Continuação em $302D2C.
+0x302D34	0x302D38	instrucao_remontada	Continuação em $302D30.
+0x302D38	0x302D3C	instrucao_remontada	Continuação em $302D34.
+0x302D3C	0x302D40	instrucao_remontada	Continuação em $302D38.
+0x302D40	0x302D44	tabela	Identificador de exceção junto a BLRL do slot 302D00.
+0x302D44	0x302D48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302D48	0x302D4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D4C	0x302D50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D50	0x302D54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D54	0x302D58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D58	0x302D5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D5C	0x302D60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302D60	0x302D64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E04	0x302E08	instrucao_remontada	Entrada secundária do slot 302E00.
+0x302E20	0x302E24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302E24	0x302E28	tabela	Identificador de exceção junto a BLRL do slot 302E00.
+0x302E28	0x302E2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x302E2C	0x302E30	instrucao_remontada	Destino da entrada secundária do slot 302E00.
+0x302E30	0x302E34	instrucao_remontada	Continuação em $302E2C.
+0x302E34	0x302E38	instrucao_remontada	Continuação em $302E30.
+0x302E38	0x302E3C	instrucao_remontada	Continuação em $302E34.
+0x302E3C	0x302E40	instrucao_remontada	Continuação em $302E38.
+0x302E40	0x302E44	tabela	Identificador de exceção junto a BLRL do slot 302E00.
+0x302E44	0x302E48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302E48	0x302E4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E4C	0x302E50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E50	0x302E54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E54	0x302E58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E58	0x302E5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E5C	0x302E60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302E60	0x302E64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F04	0x302F08	instrucao_remontada	Entrada secundária do slot 302F00.
+0x302F20	0x302F24	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x302F24	0x302F28	tabela	Identificador de exceção junto a BLRL do slot 302F00.
+0x302F28	0x302F2C	instrucao_remontada	Continuação depois do identificador da exceção.
+0x302F2C	0x302F30	instrucao_remontada	Destino da entrada secundária do slot 302F00.
+0x302F30	0x302F34	instrucao_remontada	Continuação em $302F2C.
+0x302F34	0x302F38	instrucao_remontada	Continuação em $302F30.
+0x302F38	0x302F3C	instrucao_remontada	Continuação em $302F34.
+0x302F3C	0x302F40	instrucao_remontada	Continuação em $302F38.
+0x302F40	0x302F44	tabela	Identificador de exceção junto a BLRL do slot 302F00.
+0x302F44	0x302F48	instrucao_remontada	Chamada que segue o identificador embutido da exceção.
+0x302F48	0x302F4C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F4C	0x302F50	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F50	0x302F54	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F54	0x302F58	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F58	0x302F5C	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F5C	0x302F60	zeros	Palavra zero preservada entre instruções PowerPC.
+0x302F60	0x302F64	zeros	Palavra zero preservada entre instruções PowerPC.
+0x3033B4	0x303714	tabela	Tabela de frequência lida em $303754–$30376C. BL em $3033B0 coloca base em LR; índice de modelo vezes 72.
+0x303DB0	0x303F90	tabela	Configuração por modelo: registro de 20 bytes indexado a partir de LR em $303F90–$304000.
+0x3040F0	0x304180	tabela	Registros de três campos; BL em $3040EC fornece início em LR a partir de $304180.
+0x30466C	0x304670	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304778	0x30477C	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304780	0x304784	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304788	0x30478C	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304790	0x304794	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304798	0x30479C	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304B98	0x304B9C	tabela	Palavra não executada após o desvio em $304B94; função em aberto.
+0x304D10	0x304D14	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D14	0x304D18	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D18	0x304D1C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D1C	0x304D20	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D20	0x304D24	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D24	0x304D28	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D28	0x304D2C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x304D4C	0x304D50	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x304D88	0x304D8C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30527C	0x30528C	tabela	Tabela de pares de bytes indexada em $305290–$305298.
+0x305328	0x305348	tabela	Duas séries iguais à tabela lida em $3077E8.
+0x3053C4	0x3053C8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053C8	0x3053CC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053CC	0x3053D0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053D0	0x3053D4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053D4	0x3053D8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053D8	0x3053DC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053DC	0x3053E0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053E0	0x3053E4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053E4	0x3053E8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053E8	0x3053EC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053EC	0x3053F0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053F0	0x3053F4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3053F4	0x3053F8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305448	0x30544C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30544C	0x305450	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305450	0x305454	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305454	0x305458	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305458	0x30545C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30545C	0x305460	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305460	0x305464	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3055D0	0x3055F0	tabela	Oito pares de halfwords lidos como longwords em $3055F8.
+0x305B40	0x305B44	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B44	0x305B48	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B48	0x305B4C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B4C	0x305B50	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B50	0x305B54	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B54	0x305B58	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B58	0x305B5C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B5C	0x305B60	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B60	0x305B64	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B64	0x305B68	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B68	0x305B6C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B6C	0x305B70	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B70	0x305B74	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B74	0x305B78	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B78	0x305B7C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B7C	0x305B80	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B80	0x305B84	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B84	0x305B88	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B88	0x305B8C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B8C	0x305B90	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B90	0x305B94	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B94	0x305B98	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B98	0x305B9C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305B9C	0x305BA0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BA0	0x305BA4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BA4	0x305BA8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BA8	0x305BAC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BAC	0x305BB0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BB0	0x305BB4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x305BBC	0x305BC0	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x305FD8	0x305FDC	instrucao_remontada	Desmontagem anotada já conhecida, montada byte a byte com o mnemônico.
+0x306EE4	0x306EE8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EE8	0x306EEC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EEC	0x306EF0	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EF0	0x306EF4	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EF4	0x306EF8	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EF8	0x306EFC	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306EFC	0x306F00	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F64	0x306F68	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F68	0x306F6C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F6C	0x306F70	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F70	0x306F74	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F74	0x306F78	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F78	0x306F7C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F7C	0x306F80	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F80	0x306F84	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F84	0x306F88	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F88	0x306F8C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F8C	0x306F90	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F90	0x306F94	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F94	0x306F98	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x306F98	0x306F9C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307730	0x307734	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307734	0x307738	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307738	0x30773C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30773C	0x307740	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307740	0x307744	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307744	0x307748	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307748	0x30774C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30774C	0x307750	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307750	0x307754	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307754	0x307758	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307758	0x30775C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30775C	0x307760	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307760	0x307764	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307764	0x307768	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307768	0x30776C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30776C	0x307770	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307770	0x307774	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307774	0x307778	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307778	0x30777C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30777C	0x307780	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307780	0x307784	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307784	0x307788	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307788	0x30778C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x30778C	0x307790	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307790	0x307794	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307794	0x307798	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x307798	0x30779C	instrucao_sem_entrada_confirmada	Instrução PowerPC em bloco de código, codificação exata; entrada externa não comprovada.
+0x3077C0	0x3077E0	tabela	Tabela de duas séries de quatro palavras, primeira série indexada em $3077E8.
+0x307CD8	0x307CE8	tabela	Oito halfwords imediatamente antes das mensagens; consumidor em aberto.
+0x307CE8	0x307EE4	texto	Mensagens terminadas em NUL do Serial Test Manager, incluindo banner e menu.
+0x307EE4	0x307EE8	zeros	Palavra zero preservada entre instruções PowerPC.
+0x307EE8	0x307EEC	zeros	Palavra zero preservada entre instruções PowerPC.
+0x307EEC	0x307EF0	zeros	Palavra zero preservada entre instruções PowerPC.

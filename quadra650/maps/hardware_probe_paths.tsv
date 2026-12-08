@@ -1,0 +1,101 @@
+start	end_exclusive	classification	evidence
+0x00307C	0x003080	instrucao_remontada	deslocamento de sondagem do registro 0x0032A4
+0x003080	0x003084	instrucao_remontada	fallthrough from 0x00307c
+0x003084	0x00308A	instrucao_remontada	fallthrough from 0x003080
+0x00308A	0x00308E	instrucao_remontada	fallthrough from 0x003084
+0x00308E	0x003092	instrucao_remontada	fallthrough from 0x00308a
+0x003092	0x003096	instrucao_remontada	continuacao carregada em $00308A antes do salto $00308E
+0x003096	0x00309A	instrucao_remontada	fallthrough from 0x003092
+0x00309A	0x00309E	instrucao_remontada	deslocamento de sondagem do registro 0x003348
+0x00309E	0x0030A2	instrucao_remontada	fallthrough from 0x00309a
+0x0030A2	0x0030A8	instrucao_remontada	fallthrough from 0x00309e
+0x0030A8	0x0030AC	instrucao_remontada	fallthrough from 0x0030a2
+0x0030AC	0x0030B0	instrucao_remontada	fallthrough from 0x0030a8
+0x0030B0	0x0030B4	instrucao_remontada	continuacao carregada em $0030A8 antes do salto $0030AC
+0x0030B4	0x0030BA	instrucao_remontada	fallthrough from 0x0030b0
+0x0030BA	0x0030BE	instrucao_remontada	fallthrough from 0x0030b4
+0x0030BE	0x0030C2	instrucao_remontada	fallthrough from 0x0030ba
+0x0030C2	0x0030C6	instrucao_remontada	continuacao carregada em $0030BA antes do salto $0030BE
+0x0030C6	0x0030CA	instrucao_remontada	fallthrough from 0x0030c2
+0x0030CA	0x0030CE	instrucao_remontada	fallthrough from 0x0030c6
+0x0030CE	0x0030D0	instrucao_remontada	fallthrough from 0x0030ca
+0x0030D0	0x0030D4	instrucao_remontada	fallthrough from 0x0030ce
+0x0030D4	0x0030D6	instrucao_remontada	fallthrough from 0x0030d0
+0x0030D6	0x0030DA	instrucao_remontada	fallthrough from 0x0030d4
+0x0030DA	0x0030DE	instrucao_remontada	deslocamento de sondagem do registro 0x0033EC
+0x0030DE	0x0030E2	instrucao_remontada	fallthrough from 0x0030da
+0x0030E2	0x0030E8	instrucao_remontada	fallthrough from 0x0030de
+0x0030E8	0x0030EC	instrucao_remontada	fallthrough from 0x0030e2
+0x0030EC	0x0030F0	instrucao_remontada	fallthrough from 0x0030e8
+0x0030F0	0x0030F4	instrucao_remontada	continuacao carregada em $0030E8 antes do salto $0030EC
+0x0030F4	0x0030FA	instrucao_remontada	fallthrough from 0x0030f0
+0x0030FA	0x0030FE	instrucao_remontada	fallthrough from 0x0030f4
+0x0030FE	0x003102	instrucao_remontada	fallthrough from 0x0030fa
+0x003102	0x003106	instrucao_remontada	continuacao carregada em $0030FA antes do salto $0030FE
+0x003106	0x00310A	instrucao_remontada	fallthrough from 0x003102
+0x00310A	0x00310E	instrucao_remontada	fallthrough from 0x003106
+0x00310E	0x003110	instrucao_remontada	fallthrough from 0x00310a
+0x003110	0x003112	instrucao_remontada	fallthrough from 0x00310e
+0x003112	0x003114	instrucao_remontada	fallthrough from 0x003110
+0x003114	0x003116	instrucao_remontada	fallthrough from 0x003112
+0x003116	0x00311A	instrucao_remontada	fallthrough from 0x003114
+0x00311A	0x00311C	instrucao_remontada	fallthrough from 0x003116
+0x00311C	0x00311E	instrucao_remontada	fallthrough from 0x00311a
+0x00311E	0x003122	instrucao_remontada	fallthrough from 0x00311c
+0x003122	0x003124	instrucao_remontada	fallthrough from 0x00311e
+0x003124	0x003128	instrucao_remontada	fallthrough from 0x003122
+0x003128	0x00312A	instrucao_remontada	fallthrough from 0x003124
+0x00312A	0x00312C	instrucao_remontada	fallthrough from 0x003128
+0x00312C	0x00312E	instrucao_remontada	fallthrough from 0x00312a
+0x00312E	0x003132	instrucao_remontada	fallthrough from 0x00312c
+0x003132	0x003136	instrucao_remontada	fallthrough from 0x00312e
+0x003136	0x00313A	instrucao_remontada	deslocamento de sondagem do registro 0x003490
+0x00313A	0x00313E	instrucao_remontada	fallthrough from 0x003136
+0x00313E	0x003142	instrucao_remontada	fallthrough from 0x00313a
+0x003142	0x003146	instrucao_remontada	fallthrough from 0x00313e
+0x003146	0x00314A	instrucao_remontada	continuacao carregada em $00313E antes do salto $003142
+0x00314A	0x003150	instrucao_remontada	fallthrough from 0x003146
+0x003150	0x003154	instrucao_remontada	fallthrough from 0x00314a
+0x003154	0x003158	instrucao_remontada	fallthrough from 0x003150
+0x003158	0x00315C	instrucao_remontada	continuacao carregada em $003150 antes do salto $003154
+0x00315C	0x003160	instrucao_remontada	fallthrough from 0x003158
+0x003160	0x003164	instrucao_remontada	fallthrough from 0x00315c
+0x003164	0x003166	instrucao_remontada	fallthrough from 0x003160
+0x003166	0x00316A	instrucao_remontada	fallthrough from 0x003164
+0x00316A	0x00316C	instrucao_remontada	fallthrough from 0x003166
+0x00316C	0x003170	instrucao_remontada	fallthrough from 0x00316a
+0x003170	0x003174	instrucao_remontada	deslocamento de sondagem do registro 0x003534
+0x003174	0x003178	instrucao_remontada	fallthrough from 0x003170
+0x003178	0x00317A	instrucao_remontada	fallthrough from 0x003174
+0x00317A	0x00317E	instrucao_remontada	fallthrough from 0x003178
+0x00317E	0x003182	instrucao_remontada	deslocamento de sondagem do registro 0x0035D8
+0x003182	0x003186	instrucao_remontada	fallthrough from 0x00317e
+0x003186	0x00318C	instrucao_remontada	fallthrough from 0x003182
+0x00318C	0x003190	instrucao_remontada	fallthrough from 0x003186
+0x003190	0x003194	instrucao_remontada	fallthrough from 0x00318c
+0x003194	0x003198	instrucao_remontada	continuacao carregada em $00318C antes do salto $003190
+0x003198	0x00319A	instrucao_remontada	fallthrough from 0x003194
+0x00319A	0x00319E	instrucao_remontada	fallthrough from 0x003198
+0x00319E	0x0031A2	instrucao_remontada	fallthrough from 0x00319a
+0x0031A2	0x0031A6	instrucao_remontada	continuacao carregada em $00319A antes do salto $00319E
+0x0031A6	0x0031A8	instrucao_remontada	fallthrough from 0x0031a2
+0x0031A8	0x0031AC	instrucao_remontada	fallthrough from 0x0031a6
+0x0031AC	0x0031B0	instrucao_remontada	fallthrough from 0x0031a8
+0x0031B0	0x0031B4	instrucao_remontada	continuacao carregada em $0031A8 antes do salto $0031AC
+0x0031B4	0x0031B8	instrucao_remontada	fallthrough from 0x0031b0
+0x0031B8	0x0031BC	instrucao_remontada	fallthrough from 0x0031b4
+0x0031BC	0x0031BE	instrucao_remontada	fallthrough from 0x0031b8
+0x0031BE	0x0031C2	instrucao_remontada	fallthrough from 0x0031bc
+0x0031D8	0x0031DC	instrucao_remontada	continuacao carregada em $0031D0 antes do salto $0031D4
+0x0031DC	0x0031E2	instrucao_remontada	fallthrough from 0x0031d8
+0x0031E2	0x0031E6	instrucao_remontada	fallthrough from 0x0031dc
+0x0031E6	0x0031EA	instrucao_remontada	fallthrough from 0x0031e2
+0x0031EA	0x0031EE	instrucao_remontada	continuacao carregada em $0031E2 antes do salto $0031E6
+0x0031EE	0x0031F0	instrucao_remontada	fallthrough from 0x0031ea
+0x0031F0	0x0031F4	instrucao_remontada	fallthrough from 0x0031ee
+0x0031F4	0x0031F8	instrucao_remontada	fallthrough from 0x0031f0
+0x0031F8	0x0031FC	instrucao_remontada	continuacao carregada em $0031F0 antes do salto $0031F4
+0x0031FC	0x003200	instrucao_remontada	fallthrough from 0x0031f8
+0x003200	0x003204	instrucao_remontada	fallthrough from 0x0031fc
+0x003204	0x003206	instrucao_remontada	fallthrough from 0x003200
+0x003206	0x00320A	instrucao_remontada	fallthrough from 0x003204

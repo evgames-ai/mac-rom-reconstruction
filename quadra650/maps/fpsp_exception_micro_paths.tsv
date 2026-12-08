@@ -1,0 +1,18 @@
+start	end_exclusive	classification	evidence
+0x08D6C0	0x08D6C6	instrucao_remontada	continuação de BEQ $08D6BE quando há exceção habilitada.
+0x08D85A	0x08D85C	instrucao_remontada	prólogo antes de salvar os registradores em $08D85C.
+0x08D872	0x08D878	instrucao_remontada	testa o bit que seleciona o caminho em BEQ $08D878.
+0x08D87A	0x08D880	instrucao_remontada	testa o bit que seleciona o epílogo em BEQ $08D880.
+0x08D882	0x08D88C	instrucao_remontada	extrai o índice e limpa o bit antes de $08D88C.
+0x08D8C8	0x08D8CE	instrucao_remontada	testa o bit consultado por BEQ $08D8CE.
+0x08D8D0	0x08D8DA	instrucao_remontada	repete a sequência de $08D882 antes de $08D8DA.
+0x08D916	0x08D920	instrucao_remontada	repete a sequência de $08D882 antes de $08D920.
+0x08DA0A	0x08DA10	instrucao_remontada	o vetor 11 aloca o quadro e salva o estado da FPU.
+0x08DA1C	0x08DA20	instrucao_remontada	extrai campo comparado em $08DA20.
+0x08DA26	0x08DA2A	instrucao_remontada	extrai campo após passar o teste em $08DA24.
+0x08EB64	0x08EB6A	instrucao_remontada	opera sobre o byte local do quadro FPSP.
+0x08F02A	0x08F030	instrucao_remontada	compara o byte local antes de BEQ $08F030.
+0x08FC3E	0x08FC44	instrucao_remontada	limpa o bit baixo do campo A0+11.
+0x091CE0	0x091CE8	instrucao_remontada	soma o mínimo positivo normal de precisão simples a FP0.
+0x092EF4	0x092EF8	instrucao_remontada	desvio por resultado de FCMPS $092EEC para $0909B6.
+0x092FFA	0x093004	instrucao_remontada	compara o valor compacto com $3FFF8000 e salta a $093082.

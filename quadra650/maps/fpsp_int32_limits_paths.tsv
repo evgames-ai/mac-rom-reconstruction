@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x08F620	0x08F640	instrucao_remontada	Continuação direta de FMOVEMX em $08F61A. FCMPD testa os limites de int32 e FBGE e FBLE chegam às atribuições nos offsets $08F660 e $08F680.

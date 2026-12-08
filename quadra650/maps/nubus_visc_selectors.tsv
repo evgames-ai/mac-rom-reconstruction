@@ -1,0 +1,24 @@
+entry	selector	table_word_or_branch	target	assembly_symbol	observed_effect
+Control	0	0x09BECC	0x09BEFE	ViSC_ControlHandler_09BEFE	
+Control	1	0x09BECE	0x09BEF4	ViSC_ControlHandler_09BEF4	Returns success immediately through the shared completion path.
+Control	2	0x09BED0	0x09BF26	ViSC_Control_SetMode	Validates the requested mode via $09C69C, compares it with the current mode and updates it when necessary.
+Control	3	0x09BED2	0x09BFD6	ViSC_ControlHandler_09BFD6	
+Control	4	0x09BED4	0x09C142	ViSC_Control_SetGamma	Validates the incoming table header and updates the pointer at driver state +$0C.
+Control	5	0x09BED6	0x09C222	ViSC_ControlHandler_09C222	
+Control	6	0x09BED8	0x09C24A	ViSC_ControlHandler_09C24A	Uses bitfield offset 0 to update the flag word at driver state +$30.
+Control	7	0x09BEDA	0x09C268	ViSC_ControlHandler_09C268	Uses bitfield offset 1 in the same flag word.
+Control	8	0x09BEDC	0x09C2D0	ViSC_ControlHandler_09C2D0	
+Control	9	0x09BEDE	0x09C2DE	ViSC_ControlHandler_09C2DE	
+Status	0	0x09C4EE	0x09C502	ViSC_Status_Unsupported	Returns statusErr (-18).
+Status	1	0x09C4F0	0x09C502	ViSC_Status_Unsupported	Returns statusErr (-18).
+Status	2	0x09C4F2	0x09C510	ViSC_Status_GetMode	Returns the current mode, page zero and the stored base address.
+Status	3	0x09C4F4	0x09C520	ViSC_StatusHandler_09C520	
+Status	4	0x09C4F6	0x09C5CC	ViSC_Status_GetPages	Validates the mode and returns one page at output +6.
+Status	5	0x09C4F8	0x09C5E2	ViSC_Status_GetBaseAddress	Requires page zero and returns the stored base address at output +8.
+Status	6	0x09C4FA	0x09C5F4	ViSC_StatusHandler_09C5F4	Returns bitfield offset 0 from the flag word at state +$30.
+Status	7	0x09C4FC	0x09C602	ViSC_StatusHandler_09C602	Returns bitfield offset 1 from the same flag word.
+Status	8	0x09C4FE	0x09C606	ViSC_Status_GetGamma	Returns the table pointer at driver state +$0C.
+Status	9	0x09C500	0x09C60E	ViSC_StatusHandler_09C60E	Calls Slot Manager selector $11 and copies byte 3 of its eight-byte result.
+Control	131	0x09BEE4	0x09C34E	ViSC_ControlHandler_09C34E	
+Control	132	0x09BEEC	0x09C3CA	ViSC_ControlHandler_09C3CA	
+Status	131	0x09C4DC	0x09C632	ViSC_StatusHandler_09C632	Calls Slot Manager selector $11 and derives the output byte from result byte 7.

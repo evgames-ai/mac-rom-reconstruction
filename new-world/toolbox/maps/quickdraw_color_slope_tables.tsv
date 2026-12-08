@@ -1,0 +1,6 @@
+start	end_exclusive	symbol	evidence
+0x098D96	0x098E96	QDStretchPackedNibblePairs	256 bytes idênticos à tabela em $03864E da Quadra 650. MOVE.B PC-relativos em $098D82 e $098D8A indexam essa tabela para transformar pares de nibbles no caminho Stretch.
+0x098E96	0x098E98	padding	Dois bytes zero entre a tabela e a instrução seguinte.
+0x09DDE0	0x09DDFC	QDSlopeHighBytes	28 bytes para ângulos 63–90. $09DDC2 lê com base ajustada para que o índice 63 selecione a primeira entrada.
+0x09DDFC	0x09DEB2	QDSlopeLowWords	91 words para ângulos 0–90. $09DDD0 lê com índice em bytes duplicado a partir do ângulo normalizado. Bloco idêntico à Quadra 650.
+0x09DEB2	0x09DEC0	padding	14 zeros entre a tabela de inclinação e o código seguinte.

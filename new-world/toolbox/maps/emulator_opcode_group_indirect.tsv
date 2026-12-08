@@ -1,0 +1,11 @@
+branch_rom	register	origin	known_target_or_constraint
+0x37007C	LR	opcode 68k seleciona ponteiro em R31+0xA1C	16 destinos em emulator_opcode_group_dispatch.tsv
+0x3701C0	LR	MTLR em 0x3701B4 usa R7 mais o deslocamento do registro decodificado	destino depende do registro de trabalho
+0x3701D8	LR	MTLR em 0x3701D4 usa o valor de R31+0xB1C menos a meia palavra em R29+4	destino depende do bloco de dados e da entrada
+0x37023C	LR	continuação das chamadas diretas a 0x370234 observadas no mapa	0x37003C,0x370100,0x37017C,0x370190 para os chamadores identificados
+0x37076C	LR	LR recebido na entrada do bloco que testa o opcode seguinte	destino depende do chamador
+0x370A40	LR	o ramo com link em 0x370A28 chama 0x370A38	0x370A2C para esse chamador
+0x37102C	LR	LR recebido na entrada do bloco que lê palavra de extensão	destino depende do chamador
+0x377840	LR	MTLR em 0x377834 usa R29 com bits do opcode inseridos em 0x377830	entrada de opcode selecionada em execução
+0x37785C	LR	MTLR em 0x37784C usa ponteiro de inicialização de R31+0x814	0x36D0F0 para a tabela de inicialização observada
+0x3778DC	CTR	MTCTR em 0x3778AC usa o ponteiro da entrada que corresponde ao PC 68k	código selecionado do cache em execução

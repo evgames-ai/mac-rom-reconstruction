@@ -1,0 +1,7 @@
+save	restore	evidence
+0x0B4B4A	0x0B4D38	Seven byte registers at the same offsets from the base in $01D4; MOVEM.W pushes and pops D0-D6
+0x0B4B6E	0x0B4D68	Seven byte registers at the same offsets from the base in $0CEC; MOVEM.W pushes and pops D0-D6
+0x0B4BAA	0x0B4D8C	Three common registers and extra groups when the byte at +$0800 equals $B0; opposite stack order
+0x0B4C10	0x0B4DF6	FP0-FP7 and FP control registers saved and restored when the same bit test at $0B22 succeeds
+0x0B4C22	0x0B4E08	USP, MSP, VBR, CACR and CAAR pushed and popped in reverse order; saved CACR ORs $0808
+0x0B4C4E	0x089300	When $0CB1 equals 4, save TC/CRP/TT1/TT0 at A2+206/+210/+218/+222 and set the word at A2+194; restore tests the word and reloads the same fields in reverse order

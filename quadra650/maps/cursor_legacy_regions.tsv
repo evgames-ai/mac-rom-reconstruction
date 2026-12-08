@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x02DF98	0x02E0C2	instrucao_sem_entrada_confirmada	CRSRVBLTASK contorna o corpo legado; o despacho interno é demonstrado em cursor_legacy_evidence.tsv
+0x02E0F0	0x02E10C	instrucao_sem_entrada_confirmada	Destinos internos do corpo legado; referências externas ainda indeterminadas

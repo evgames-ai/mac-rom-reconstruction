@@ -1,0 +1,7 @@
+platform_mask	publish_site	slot_or_trap	installed_entry	initial_destination	evidence
+$01000000 ou $02000000	0x00F9B0	$A092	0x00EFFA	0x00EFFA	SetTrapAddress recebe selector $92 e LEA PC-relative de $00F9A6
+$01000000 ou $02000000	0x00EFD6	$019A	0x00F1C8	0x00F1C8	A0 devolvido por $00F9B2
+$01000000 ou $02000000	0x00EFDA	[$0DE0]+$28	0x00F4DA	0x00F4DA	A1 devolvido por $00F9B6
+demais	0x00F98E	$A092	0x00ECF0	0x00E3D0	trampolim usa [$2010]+$18 instalado de $005E18
+demais	0x00EFD6	$019A	0x00ECDC	0x00E5CA	trampolim usa [$2010]+$20 instalado de $005E20
+demais	0x00EFDA	[$0DE0]+$28	0x00ECE6	0x00E9A6	trampolim usa [$2010]+$24 instalado de $005E24

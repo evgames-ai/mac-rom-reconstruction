@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x08548C	0x0854AC	tabela	Chamador em $014B0A recebe A1 de SETTRANSFERPARMSPATCH e D0 limitado a quatro bits. $014B38 multiplica o seletor por dois, $014B3A lê a word correspondente e $014B3E gira seus bytes antes de interpretar os parâmetros.

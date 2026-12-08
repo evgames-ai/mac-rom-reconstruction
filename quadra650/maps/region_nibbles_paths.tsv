@@ -1,0 +1,78 @@
+start	end_exclusive	classification	evidence
+0x036804	0x036806	instrucao_remontada	direct edge from 0x03687a
+0x036806	0x036808	instrucao_remontada	fallthrough from 0x036804
+0x036808	0x03680A	instrucao_remontada	fallthrough from 0x036806
+0x03680A	0x03680C	instrucao_remontada	fallthrough from 0x036808
+0x03680C	0x03680E	instrucao_remontada	fallthrough from 0x03680a
+0x03680E	0x036810	instrucao_remontada	direct edge from 0x03687c
+0x036810	0x036812	instrucao_remontada	fallthrough from 0x03680e
+0x036812	0x036814	instrucao_remontada	fallthrough from 0x036810
+0x036814	0x036816	instrucao_remontada	fallthrough from 0x036812
+0x036816	0x036818	instrucao_remontada	fallthrough from 0x036814
+0x036818	0x03681A	instrucao_remontada	direct edge from 0x03687e
+0x03681A	0x03681C	instrucao_remontada	fallthrough from 0x036818
+0x03681C	0x03681E	instrucao_remontada	fallthrough from 0x03681a
+0x03681E	0x036820	instrucao_remontada	fallthrough from 0x03681c
+0x036820	0x036822	instrucao_remontada	direct edge from 0x036880
+0x036822	0x036824	instrucao_remontada	fallthrough from 0x036820
+0x036824	0x036826	instrucao_remontada	fallthrough from 0x036822
+0x036826	0x036828	instrucao_remontada	fallthrough from 0x036824
+0x036828	0x03682A	instrucao_remontada	direct edge from 0x036882
+0x03682A	0x03682C	instrucao_remontada	fallthrough from 0x036828
+0x03682C	0x03682E	instrucao_remontada	fallthrough from 0x03682a
+0x03682E	0x036830	instrucao_remontada	direct edge from 0x036884
+0x036830	0x036832	instrucao_remontada	fallthrough from 0x03682e
+0x036832	0x036834	instrucao_remontada	fallthrough from 0x036830
+0x036834	0x036836	instrucao_remontada	direct edge from 0x036886
+0x036836	0x036838	instrucao_remontada	fallthrough from 0x036834
+0x036838	0x03683A	instrucao_remontada	fallthrough from 0x036836
+0x03683A	0x03683C	instrucao_remontada	direct edge from 0x036812
+0x03683C	0x03683E	instrucao_remontada	fallthrough from 0x03683a
+0x03683E	0x036840	instrucao_remontada	fallthrough from 0x03683c
+0x036840	0x036842	instrucao_remontada	direct edge from 0x036888
+0x036842	0x036844	instrucao_remontada	fallthrough from 0x036840
+0x036844	0x036846	instrucao_remontada	fallthrough from 0x036842
+0x036846	0x036848	instrucao_remontada	fallthrough from 0x036844
+0x036848	0x03684A	instrucao_remontada	direct edge from 0x03688a
+0x03684A	0x03684C	instrucao_remontada	fallthrough from 0x036848
+0x03684C	0x03684E	instrucao_remontada	fallthrough from 0x03684a
+0x03684E	0x036850	instrucao_remontada	fallthrough from 0x03684c
+0x036850	0x036852	instrucao_remontada	direct edge from 0x03688c
+0x036852	0x036854	instrucao_remontada	fallthrough from 0x036850
+0x036854	0x036856	instrucao_remontada	fallthrough from 0x036852
+0x036856	0x036858	instrucao_remontada	fallthrough from 0x036854
+0x036858	0x03685A	instrucao_remontada	direct edge from 0x03688e
+0x03685A	0x03685C	instrucao_remontada	fallthrough from 0x036858
+0x03685C	0x03685E	instrucao_remontada	fallthrough from 0x03685a
+0x03685E	0x036860	instrucao_remontada	fallthrough from 0x03685c
+0x036860	0x036862	instrucao_remontada	fallthrough from 0x03685e
+0x036862	0x036864	instrucao_remontada	direct edge from 0x036890
+0x036864	0x036866	instrucao_remontada	fallthrough from 0x036862
+0x036866	0x036868	instrucao_remontada	fallthrough from 0x036864
+0x036868	0x03686A	instrucao_remontada	fallthrough from 0x036866
+0x03686A	0x03686C	instrucao_remontada	direct edge from 0x036892
+0x03686C	0x03686E	instrucao_remontada	fallthrough from 0x03686a
+0x03686E	0x036870	instrucao_remontada	fallthrough from 0x03686c
+0x036870	0x036872	instrucao_remontada	direct edge from 0x036894
+0x036872	0x036874	instrucao_remontada	fallthrough from 0x036870
+0x036874	0x036876	instrucao_remontada	fallthrough from 0x036872
+0x036876	0x036878	instrucao_remontada	fallthrough from 0x036874
+0x036878	0x03687A	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03687A	0x03687C	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03687C	0x03687E	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03687E	0x036880	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036880	0x036882	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036882	0x036884	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036884	0x036886	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036886	0x036888	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036888	0x03688A	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03688A	0x03688C	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03688C	0x03688E	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x03688E	0x036890	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036890	0x036892	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036892	0x036894	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036894	0x036896	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036896	0x036898	instrucao_remontada	entrada de dois bytes do despacho por nibble em $0368D2
+0x036898	0x03689A	instrucao_remontada	fallthrough from 0x036896
+0x03689A	0x03689C	instrucao_remontada	fallthrough from 0x036898
+0x03689C	0x03689E	instrucao_remontada	fallthrough from 0x03689a

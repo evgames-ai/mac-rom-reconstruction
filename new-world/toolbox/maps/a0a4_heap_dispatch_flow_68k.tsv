@@ -1,0 +1,58 @@
+instruction	destination	decoded_operand	status
+0x039EF4	0x03A202	selector 0 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039EF6	0x03A206	selector 1 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039EF8	0x03A20A	selector 2 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039EFA	0x03A20E	selector 3 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039EFC	0x03A212	selector 4 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039EFE	0x03A216	selector 5 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F00	0x03A21C	selector 6 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F02	0x03A226	selector 7 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F04	0x03A228	selector 8 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F06	0x03A232	selector 9 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F08	0x03A234	selector 10 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F0A	0x03A23E	selector 11 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F0C	0x03A24A	selector 12 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F0E	0x03A254	selector 13 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F10	0x03A260	selector 14 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F12	0x03A266	selector 15 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F14	0x03A13A	selector 16 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F16	0x03A144	selector 17 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F18	0x03A14E	selector 18 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F1A	0x03A15A	selector 19 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F1C	0x03A166	selector 20 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F1E	0x03A170	selector 21 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F20	0x03A17C	selector 22 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F22	0x03A198	selector 23 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F24	0x03A1A2	selector 24 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F26	0x03A1AE	selector 25 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F28	0x03A1C0	selector 26 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F2A	0x03A1D6	selector 27 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F2C	0x03A1B4	selector 28 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F2E	0x03A1E2	selector 29 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F30	0x03A1EC	selector 30 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x039F32	0x03A1F8	selector 31 via A0A4 in 0x03A122, JSR A2 in 0x03A130	novo destino
+0x03A13C	0x03EB20	jsr $3eb20(pc)	destino já mapeado
+0x03A146	0x03EC70	jsr $3ec70(pc)	destino já mapeado
+0x03A152	0x03ED00	jsr $3ed00(pc)	destino já mapeado
+0x03A15E	0x03EDC0	jsr $3edc0(pc)	destino já mapeado
+0x03A168	0x03EE90	jsr $3ee90(pc)	destino já mapeado
+0x03A174	0x03EED0	jsr $3eed0(pc)	destino já mapeado
+0x03A18E	0x03EF90	jsr $3ef90(pc)	destino já mapeado
+0x03A19A	0x03F0A0	jsr $3f0a0(pc)	destino já mapeado
+0x03A1A6	0x03F100	jsr $3f100(pc)	destino já mapeado
+0x03A1AE	0x03F180	jsr $3f180(pc)	destino já mapeado
+0x03A1B8	0x03C2F0	jsr $3c2f0(pc)	destino já mapeado
+0x03A1CA	0x03A820	jsr $3a820(pc)	destino já mapeado
+0x03A1DA	0x03C200	jsr $3c200(pc)	destino já mapeado
+0x03A1E4	0x03C260	jsr $3c260(pc)	destino já mapeado
+0x03A1F0	0x03C2C0	jsr $3c2c0(pc)	destino já mapeado
+0x03A1FA	0x03C2E0	jsr $3c2e0(pc)	destino já mapeado
+0x03A21E	0x03F650	jsr $3f650(pc)	destino já mapeado
+0x03A22A	0x03F680	jsr $3f680(pc)	novo destino
+0x03A236	0x03F690	jsr $3f690(pc)	destino já mapeado
+0x03A242	0x03F7A0	jsr $3f7a0(pc)	destino já mapeado
+0x03A24C	0x03F6B0	jsr $3f6b0(pc)	destino já mapeado
+0x03A256	0x03F830	jsr $3f830(pc)	destino já mapeado
+0x03A260	0x03F8B0	jsr $3f8b0(pc)	destino já mapeado
+0x03A268	0x03F870	jsr $3f870(pc)	destino já mapeado
+0x03F688	0x03F5E0	jsr $3f5e0(pc)	destino já mapeado

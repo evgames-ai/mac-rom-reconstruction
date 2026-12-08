@@ -1,0 +1,88 @@
+instruction	destination	decoded_operand	status
+0x005E34	0x0769EE	initial pointer read by thunk 0x0769FC	destino já mapeado
+0x00620C	0x0459E6	initial pointer read by thunk 0x045ACC	destino já mapeado
+0x006214	0x047F40	initial pointer read by thunk 0x047F4C	destino já mapeado
+0x006268	0x0789A0	initial pointer read by thunk 0x0789B8	novo destino
+0x006270	0x078A70	initial pointer read by thunk 0x078A88	destino já mapeado
+0x006284	0x078DC0	initial pointer read by thunk 0x078E06	destino já mapeado
+0x006288	0x078E10	initial pointer read by thunk 0x078E6E	destino já mapeado
+0x006870	0x02E190	initial pointer read by thunk 0x02E1E2	novo destino
+0x006878	0x02E250	initial pointer read by thunk 0x02E2D0	destino já mapeado
+0x00687C	0x02E2E0	initial pointer read by thunk 0x02E362	destino já mapeado
+0x006894	0x02E500	initial pointer read by thunk 0x02E53C	destino já mapeado
+0x006898	0x02E550	initial pointer read by thunk 0x02E5A8	destino já mapeado
+0x00689C	0x02E5C0	initial pointer read by thunk 0x02E5EA	destino já mapeado
+0x0068A0	0x02E600	initial pointer read by thunk 0x02E682	destino já mapeado
+0x0068A4	0x02E690	initial pointer read by thunk 0x02E6C0	destino já mapeado
+0x0068A8	0x02E6D0	initial pointer read by thunk 0x02E70C	destino já mapeado
+0x0068AC	0x02E720	initial pointer read by thunk 0x02E73C	destino já mapeado
+0x0068B0	0x02E750	initial pointer read by thunk 0x02E76C	destino já mapeado
+0x0068BC	0x02E880	initial pointer read by thunk 0x02EAFC	destino já mapeado
+0x006A40	0x05A130	initial pointer read by thunk 0x05A182	novo destino
+0x006A48	0x05A144	initial pointer read by thunk 0x05A178	novo destino
+0x006A4C	0x05A190	initial pointer read by thunk 0x05A1B4	novo destino
+0x006A54	0x05A1C0	initial pointer read by thunk 0x05A1F2	novo destino
+0x006A58	0x05A1C4	initial pointer read by thunk 0x05A206	novo destino
+0x006A60	0x05A1D8	initial pointer read by thunk 0x05A1FC	novo destino
+0x006A74	0x05A2A4	initial pointer read by thunk 0x05A2D8	novo destino
+0x006A78	0x05A2F0	initial pointer read by thunk 0x05A30A	novo destino
+0x006A84	0x05A370	initial pointer read by thunk 0x05A3CC	novo destino
+0x006A88	0x05A374	initial pointer read by thunk 0x05A3C2	novo destino
+0x006A8C	0x05A378	initial pointer read by thunk 0x05A3B8	novo destino
+0x006A98	0x05A3E4	initial pointer read by thunk 0x05A41A	novo destino
+0x006BE0	0x06F9F0	initial pointer read by thunk 0x06FA84	destino já mapeado
+0x006BE4	0x06FB70	initial pointer read by thunk 0x06FBCA	destino já mapeado
+0x006BEC	0x06FC60	initial pointer read by thunk 0x06FC84	destino já mapeado
+0x006BF0	0x06FC90	initial pointer read by thunk 0x06FD52	novo destino
+0x006BF4	0x06FD60	initial pointer read by thunk 0x06FDE0	destino já mapeado
+0x006BF8	0x06FDF0	initial pointer read by thunk 0x06FE60	destino já mapeado
+0x006BFC	0x06FE70	initial pointer read by thunk 0x06FEA6	destino já mapeado
+0x00713C	0x07BC00	initial pointer read by thunk 0x07BD00	novo destino
+0x007144	0x07BE30	initial pointer read by thunk 0x07BE48	novo destino
+0x007150	0x07BEE0	initial pointer read by thunk 0x07BF7A	destino já mapeado
+0x007AE4	0x06B4F0	initial pointer read by thunk 0x06B574	destino já mapeado
+0x007B54	0x048DB0	initial pointer read by thunk 0x048E76	destino já mapeado
+0x007B58	0x048E80	initial pointer read by thunk 0x048F1E	destino já mapeado
+0x007B64	0x049660	initial pointer read by thunk 0x04968E	destino já mapeado
+0x007B68	0x0496A0	initial pointer read by thunk 0x0496D4	destino já mapeado
+0x007B74	0x0499D0	initial pointer read by thunk 0x049A36	novo destino
+0x007B7C	0x049B00	initial pointer read by thunk 0x049B4E	destino já mapeado
+0x007B80	0x049B60	initial pointer read by thunk 0x049BB6	destino já mapeado
+0x007BC8	0x04A3E0	initial pointer read by thunk 0x04A460	destino já mapeado
+0x007C30	0x04ADC0	initial pointer read by thunk 0x04ADD6	destino já mapeado
+0x0499E0	0x048A40	jsr $48a40(pc)	destino já mapeado
+0x0499EA	0x049A22	beq.b $49a22	novo destino
+0x0499F4	0x048950	jsr $48950(pc)	destino já mapeado
+0x049A00	0x048970	jsr $48970(pc)	destino já mapeado
+0x049A16	0x049450	jsr $49450(pc)	destino já mapeado
+0x049A20	0x049A26	bra.b $49a26	destino já mapeado
+0x05A13E	0x05A166	bra.b $5a166	novo destino
+0x05A14C	0x05A15E	bne.b $5a15e	novo destino
+0x05A158	0x05A15E	beq.b $5a15e	novo destino
+0x05A16A	0x05B9C2	jmp $5b9c2(pc)	destino já mapeado
+0x05A19C	0x05A1A4	bra.b $5a1a4	novo destino
+0x05A1A6	0x05BA6C	jmp $5ba6c(pc)	destino já mapeado
+0x05A1C2	0x05A1C6	bra.b $5a1c6	novo destino
+0x05A1D2	0x05A1E0	bra.b $5a1e0	novo destino
+0x05A1E4	0x05BCB0	jmp $5bcb0(pc)	novo destino
+0x05A2BE	0x05BCB0	jsr $5bcb0(pc)	novo destino
+0x05A2F2	0x05A2F6	bra.b $5a2f6	novo destino
+0x05A2FC	0x05AA06	jmp $5aa06(pc)	novo destino
+0x05A372	0x05A382	bra.b $5a382	novo destino
+0x05A376	0x05A382	bra.b $5a382	novo destino
+0x05A37A	0x05A37E	bra.b $5a37e	novo destino
+0x05A380	0x05A384	bra.b $5a384	novo destino
+0x05A38C	0x05A392	bne.b $5a392	novo destino
+0x05A390	0x05A3A6	bra.b $5a3a6	novo destino
+0x05A396	0x05A39E	beq.b $5a39e	novo destino
+0x05A39C	0x05A3A4	bra.b $5a3a4	novo destino
+0x05A3F6	0x05A3FE	beq.b $5a3fe	novo destino
+0x05A3FC	0x05A40A	bra.b $5a40a	novo destino
+0x05A402	0x05A40A	bra.b $5a40a	novo destino
+0x06FCB4	0x06FD0E	bne.b $6fd0e	novo destino
+0x06FCDC	0x06FD26	bsr.b $6fd26	novo destino
+0x06FCDE	0x06FCF0	beq.b $6fcf0	novo destino
+0x06FCE2	0x06FD26	bsr.b $6fd26	novo destino
+0x06FCE4	0x06FCF0	beq.b $6fcf0	novo destino
+0x06FCEE	0x06FD0E	bra.b $6fd0e	novo destino
+0x07BC00	0x07B0D2	jsr $7b0d2(pc)	novo destino

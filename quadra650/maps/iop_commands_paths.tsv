@@ -1,0 +1,55 @@
+start	end_exclusive	classification	evidence
+0x004E40	0x004E42	instrucao_remontada	destino da tabela em $004E38, índice limitado em $004E10
+0x004E42	0x004E46	instrucao_remontada	fallthrough from 0x004e40
+0x004E46	0x004E48	instrucao_remontada	fallthrough from 0x004e42
+0x004E48	0x004E4C	instrucao_remontada	fallthrough from 0x004e46
+0x004E4C	0x004E50	instrucao_remontada	fallthrough from 0x004e48
+0x004E50	0x004E52	instrucao_remontada	fallthrough from 0x004e4c
+0x004E52	0x004E56	instrucao_remontada	fallthrough from 0x004e50
+0x004E56	0x004E5A	instrucao_remontada	fallthrough from 0x004e52
+0x004E5A	0x004E5C	instrucao_remontada	fallthrough from 0x004e56
+0x004E5C	0x004E5E	instrucao_remontada	fallthrough from 0x004e5a
+0x004E5E	0x004E60	instrucao_remontada	fallthrough from 0x004e5c
+0x004E60	0x004E64	instrucao_remontada	fallthrough from 0x004e5e
+0x004E64	0x004E68	instrucao_remontada	fallthrough from 0x004e60
+0x004E68	0x004E6C	instrucao_remontada	fallthrough from 0x004e64
+0x004E6C	0x004E70	instrucao_remontada	fallthrough from 0x004e68
+0x004E70	0x004E72	instrucao_remontada	fallthrough from 0x004e6c
+0x004E72	0x004E74	instrucao_remontada	fallthrough from 0x004e70
+0x004E74	0x004E78	instrucao_remontada	fallthrough from 0x004e72
+0x004E78	0x004E7C	instrucao_remontada	fallthrough from 0x004e74
+0x004E7C	0x004E7E	instrucao_remontada	fallthrough from 0x004e78
+0x004E7E	0x004E80	instrucao_remontada	fallthrough from 0x004e7c
+0x004E80	0x004E82	instrucao_remontada	fallthrough from 0x004e7e
+0x004E82	0x004E86	instrucao_remontada	fallthrough from 0x004e80
+0x004E86	0x004E88	instrucao_remontada	fallthrough from 0x004e82
+0x004E88	0x004E8A	instrucao_remontada	fallthrough from 0x004e86
+0x004E8A	0x004E8C	instrucao_remontada	fallthrough from 0x004e88
+0x004E8C	0x004E8E	instrucao_remontada	fallthrough from 0x004e8a
+0x004E8E	0x004E90	instrucao_remontada	fallthrough from 0x004e8c
+0x004E90	0x004E94	instrucao_remontada	fallthrough from 0x004e8e
+0x004E94	0x004E96	instrucao_remontada	fallthrough from 0x004e90
+0x004E9C	0x004E9E	instrucao_remontada	direct edge from 0x004e5a
+0x004E9E	0x004EA0	instrucao_remontada	fallthrough from 0x004e9c
+0x004EA0	0x004EA2	instrucao_remontada	destino da tabela em $004E38, índice limitado em $004E10
+0x004EA2	0x004EA4	instrucao_remontada	fallthrough from 0x004ea0
+0x004EA4	0x004EA6	instrucao_remontada	fallthrough from 0x004ea2
+0x004EA6	0x004EA8	instrucao_remontada	fallthrough from 0x004ea4
+0x004EA8	0x004EAA	instrucao_remontada	fallthrough from 0x004ea6
+0x004EAA	0x004EAC	instrucao_remontada	fallthrough from 0x004ea8
+0x004EAC	0x004EB0	instrucao_remontada	fallthrough from 0x004eaa
+0x004EB0	0x004EB4	instrucao_remontada	fallthrough from 0x004eac
+0x004EB4	0x004EB8	instrucao_remontada	fallthrough from 0x004eb0
+0x004EB8	0x004EBC	instrucao_remontada	fallthrough from 0x004eb4
+0x004EBC	0x004EBE	instrucao_remontada	fallthrough from 0x004eb8
+0x004EBE	0x004EC0	instrucao_remontada	destino da tabela em $004E38, índice limitado em $004E10
+0x004EC0	0x004EC2	instrucao_remontada	fallthrough from 0x004ebe
+0x004EC2	0x004EC4	instrucao_remontada	fallthrough from 0x004ec0
+0x004EC4	0x004EC6	instrucao_remontada	fallthrough from 0x004ec2
+0x004EC6	0x004EC8	instrucao_remontada	fallthrough from 0x004ec4
+0x004EC8	0x004ECA	instrucao_remontada	destino da tabela em $004E38, índice limitado em $004E10
+0x004ECA	0x004ECC	instrucao_remontada	fallthrough from 0x004ec8
+0x004ECC	0x004ECE	instrucao_remontada	fallthrough from 0x004eca
+0x004ECE	0x004ED0	instrucao_remontada	fallthrough from 0x004ecc
+0x004ED0	0x004ED2	instrucao_remontada	fallthrough from 0x004ece
+0x004E38	0x004E40	tabela_de_despacho	Quatro offsets limitados por CMP #3 em $004E10; leitura $004E16 e salto $004E34

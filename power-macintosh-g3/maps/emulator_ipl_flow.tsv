@@ -1,0 +1,22 @@
+rom_offset	effect
+0x36E790	R31 recebe a base de dados do emulador do argumento R3
+0x36C47C	lê o byte baixo do IPL publicado em R31+0x71
+0x36C480	extrai a máscara de interrupção de três bits do SR 68k em R4
+0x36C488	se o nível for menor ou igual à máscara salta para a atualização normal de estado
+0x36C48C	lê o byte alto do IPL publicado em R31+0x70
+0x36C494	compara o byte alto com 0x80
+0x36C4B0	chama o trap do nanokernel PrioritizeInterrupts quando o bit alto está setado
+0x36C4B8	relê o nível após o trap
+0x36D20C	lê o nível no caminho que prepara a exceção 68k
+0x36D218	aceita nível maior que a máscara
+0x36D21C	testa nível 7 quando o nível não ultrapassou a máscara
+0x36D224	computa o deslocamento 0x60+4*nível por meio das instruções até 0x36D230
+0x36D24C–0x36D254	empilha SR, PC e palavra de formato/vetor no quadro 68k
+0x36D244	atualiza os três bits do nível na representação do SR em R25
+0x36D6E8	ajusta PC 68k em R24 e prepara SR salvo e pilha de supervisor
+0x36D72C–0x36D73C	caminho comum empilha SR e PC, lê o destino do autovetor e grava formato/vetor
+0x36D734	extrai de R6 o deslocamento alinhado do vetor
+0x36D738	carrega PC 68k a partir da base de vetores em R28 mais deslocamento
+0x36D740–0x36D74C	lê o opcode no novo PC e constrói em CTR o destino na tabela do emulador
+0x36D75C	salto indireto para o tratador PowerPC do opcode 68k no caminho rápido
+0x36D760	transfere para o caminho comum do emulador quando não segue pelo salto rápido

@@ -1,0 +1,4 @@
+record	start	entry	end_exclusive	relative_entry_offset	decoded_instructions	remounted_mnemonics	remounted_bytes	assembly_symbol
+Primary	0x0F867A	0x0F8686	0x0F9E4C	0x000004	1379	1171	3824	NuBus_ExecPrimary
+Secondary	0x0FA504	0x0FA562	0x0FA6A8	0x000056	126	113	378	NuBus_ExecSecondary
+PrimaryJ	0x0F9E4C	0x0F9FA4	0x0FA504	0x000150	411	374	1212	NuBus_ExecPrimaryJ

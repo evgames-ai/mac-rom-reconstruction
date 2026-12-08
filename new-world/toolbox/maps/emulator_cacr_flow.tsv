@@ -1,0 +1,12 @@
+rom_offset	instruction_or_sequence	evidence
+0x36E7A0	clrrwi r30,r30,16	alinha para baixo a base obtida em LR
+0x36DAF4 ou 0x36DAF0	addis r4,r30,1	forma a base usada para os tratadores do segundo bloco de 64 KiB
+0x37824C	lwz r4,0xB00(r31)	lê a base guardada na inicialização
+0x378258	ori r3,r4,0x7FA0	forma o endereço correspondente ao offset ROM 0x377FA0
+0x37825C	stw r3,0xA04(r31)	instala o ponteiro lido pela escrita do CACR
+0x36C7C8	beqctrl cr1	chama condicionalmente o ponteiro carregado em CTR
+0x377FA0–0x377FB8	Emulator_RequestCacheClear	guarda 32 em +0xB70, copia +0xB94 para +0xB74 e ativa +0xB6C
+0x377968–0x37798C	teste de +0xB6C	o despacho pode entrar no caminho de limpeza pendente
+0x377A20	dcbz	limpa blocos na área apontada por +0xB04
+0x377A74	dcbz	limpa blocos na área calculada a partir de +0xB90, se presente
+0x377A9C	stw r0,0xB6C(r31)	limpa o estado pendente antes de retomar a busca de código

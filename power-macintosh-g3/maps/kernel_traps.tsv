@@ -1,0 +1,17 @@
+slot	rom_offset	reference_name	verified_instruction
+0	0x36E740	ReturnFromException	TWUI r31,0
+1	0x36E744	RunAlternateContext	TWUI r31,1
+2	0x36E748	ResetSystem	TWUI r31,2
+3	0x36E74C	VMDispatch	TWUI r31,3
+4	0x36E750	PrioritizeInterrupts	TWUI r31,4
+5	0x36E754	PowerDispatch	TWUI r31,5
+6	0x36E758	RTASDispatch	TWUI r31,6
+7	0x36E75C	CacheDispatch	TWUI r31,7
+8	0x36E760	MPDispatch	TWUI r31,8
+9	0x36E764	unused	TWUI r31,9
+10	0x36E768	unused	TWUI r31,10
+11	0x36E76C	unused	TWUI r31,11
+12	0x36E770	CallAdapterProcPPC	TWUI r31,12
+13	0x36E774	unused	TWUI r31,13
+14	0x36E778	CallAdapterProc68k	TWUI r31,14
+15	0x36E77C	Thud	TWUI r31,15

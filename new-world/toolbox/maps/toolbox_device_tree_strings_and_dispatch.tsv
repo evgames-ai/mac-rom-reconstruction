@@ -1,0 +1,113 @@
+start	end_exclusive	classification	evidence
+0x02FFFA	0x030000	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x030000	0x03004E	instrucao_remontada	Callback obtido por LEA $0300B2, passado ao BSR $0300B6. Atualiza campos do estado +$14A/+$14C em A2 e retorna flag em D0.
+0x03004E	0x030050	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x0315C8	0x0315CA	instrucao_remontada	JMP (A0) conclui a restauração da pilha e a devolução da chamada que o precede.
+0x0315CA	0x031604	instrucao_remontada	LEA $0315A0 grava este callback na memória baixa $03E6. Compara bloco em $0362 e usa campos +$2C/+$30 do bloco em $0394.
+0x032E22	0x032E3A	instrucao_remontada	PEA $032B2C/$032B38 passam callbacks com seletores $8001/$8002. Wrappers preservam D3 e delegam à rotina comum em $032E46.
+0x033AE4	0x033AFC	tabela	CMP #12 em $033AD2 limita o índice. $033ADA carrega a base, $033ADE soma a palavra com sinal e $033AE2 salta pelo endereço.
+0x0341E6	0x0341F0	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x0341F0	0x034210	tabela	$036620–$03662E usa o índice da pilha para calcular o endereço relativo e guarda o resultado em D3. Dezesseis palavras terminam na próxima entrada de código em $034210.
+0x037520	0x03752A	instrucao_remontada	Primeiro handler no vetor de palavras $0341F0 lido em $036620–$03662E.
+0x03883C	0x038840	instrucao_remontada	Handler índice 3 no vetor $0341F0.
+0x038B92	0x038BA2	instrucao_remontada	Handler índice 11 no vetor $0341F0.
+0x038C5A	0x038C62	instrucao_remontada	Handler índice 7 no vetor $0341F0.
+0x0425DC	0x0425E2	instrucao_remontada	Continua desde $0425D8. Despacha pelo slot +$A4 da tabela em $2018.
+0x0425E2	0x0425F0	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x042DFE	0x042E04	instrucao_remontada	Continua desde $042DFA. Despacha pelo slot +$D0 da tabela em $2018.
+0x042E04	0x042E10	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x044CC0	0x044CC6	string_pascal	Prefixo de comprimento e cadeia ASCII encaixam exatamente entre as cadeias Desktop Folder e Network Trash Folder. Partida de referência para esta variante em aberto.
+0x044CC6	0x044CD6	string_pascal	Prefixo de comprimento e cadeia ASCII encaixam exatamente entre as cadeias Desktop Folder e Network Trash Folder. Partida de referência para esta variante em aberto.
+0x044CEC	0x044CF8	string_pascal	Endereço carregado por LEA/PEA em $04570C, $045726; cadeia Pascal com comprimento explícito.
+0x0475FC	0x047602	instrucao_remontada	Continua desde $0475F8. Despacha pelo slot +$A0 da tabela em $2020.
+0x047602	0x047610	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x04764C	0x047652	instrucao_remontada	Continua desde $047648. Despacha pelo slot +$A4 da tabela em $2020.
+0x047652	0x047660	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x047E2C	0x047E32	instrucao_remontada	Continua desde $047E28. Despacha pelo slot +$D4 da tabela em $2020.
+0x047E32	0x047E40	zeros	Bytes nulos entre estruturas, rotinas ou entradas com limites identificados.
+0x049116	0x04911B	string_c	Endereço carregado por LEA/PEA em $0490C0; cadeia ASCII terminada em NUL.
+0x04943E	0x049443	string_c	Endereço carregado por LEA/PEA em $04934A, $049356; cadeia ASCII terminada em NUL.
+0x049AE4	0x049AE9	string_c	Endereço carregado por LEA/PEA em $049A96; cadeia ASCII terminada em NUL.
+0x049FAC	0x049FB7	string_c	Endereço carregado por LEA/PEA em $049F32; cadeia ASCII terminada em NUL.
+0x049FB8	0x049FBD	string_c	Endereço carregado por LEA/PEA em $049EFE; cadeia ASCII terminada em NUL.
+0x04A282	0x04A287	string_c	Endereço carregado por LEA/PEA em $04A252; cadeia ASCII terminada em NUL.
+0x04A750	0x04A755	string_c	Endereço carregado por LEA/PEA em $04A70E; cadeia ASCII terminada em NUL.
+0x04A756	0x04A770	string_c	Endereço carregado por LEA/PEA em $04A6CE; cadeia ASCII terminada em NUL.
+0x04A7DC	0x04A7E7	string_c	Endereço carregado por LEA/PEA em $04A7A2; cadeia ASCII terminada em NUL.
+0x04A900	0x04A912	string_c	Endereço carregado por LEA/PEA em $04A894, $04A8B6; cadeia ASCII terminada em NUL.
+0x04A984	0x04A98F	string_c	Endereço carregado por LEA/PEA em $04A930, $04A952; cadeia ASCII terminada em NUL.
+0x04A9F4	0x04A9FF	string_c	Endereço carregado por LEA/PEA em $04A9A0, $04A9C2; cadeia ASCII terminada em NUL.
+0x04AB1C	0x04AB27	string_c	Endereço carregado por LEA/PEA em $04AA7A; cadeia ASCII terminada em NUL.
+0x04AB28	0x04AB3A	string_c	Endereço carregado por LEA/PEA em $04AA4A; cadeia ASCII terminada em NUL.
+0x04B058	0x04B060	string_c	Endereço carregado por LEA/PEA em $04B03E; cadeia ASCII terminada em NUL.
+0x04B060	0x04B065	string_c	Endereço carregado por LEA/PEA em $04B014; cadeia ASCII terminada em NUL.
+0x04B2A6	0x04B2C0	string_c	Endereço carregado por LEA/PEA em $04B1C8; cadeia ASCII terminada em NUL.
+0x04B2C0	0x04B2C8	string_c	Endereço carregado por LEA/PEA em $04B1B6; cadeia ASCII terminada em NUL.
+0x04B2C8	0x04B2CD	string_c	Endereço carregado por LEA/PEA em $04B0C4, $04B194; cadeia ASCII terminada em NUL.
+0x04B2CE	0x04B2E1	string_c	Endereço carregado por LEA/PEA em $04B136; cadeia ASCII terminada em NUL.
+0x04B2E2	0x04B2EE	string_c	Endereço carregado por LEA/PEA em $04B102; cadeia ASCII terminada em NUL.
+0x04B446	0x04B455	string_c	Endereço carregado por LEA/PEA em $04B408; cadeia ASCII terminada em NUL.
+0x04B456	0x04B462	string_c	Endereço carregado por LEA/PEA em $04B3D0; cadeia ASCII terminada em NUL.
+0x04B462	0x04B467	string_c	Endereço carregado por LEA/PEA em $04B3A8; cadeia ASCII terminada em NUL.
+0x04B468	0x04B46C	string_c	Endereço carregado por LEA/PEA em $04B398; cadeia ASCII terminada em NUL.
+0x04B46C	0x04B470	string_c	Endereço carregado por LEA/PEA em $04B36E; cadeia ASCII terminada em NUL.
+0x04B470	0x04B47C	string_c	Endereço carregado por LEA/PEA em $04B340; cadeia ASCII terminada em NUL.
+0x04B776	0x04B77D	string_c	Endereço carregado por LEA/PEA em $04B612; cadeia ASCII terminada em NUL.
+0x04B948	0x04B95B	string_c	Endereço carregado por LEA/PEA em $04B86A; cadeia ASCII terminada em NUL.
+0x04B9C2	0x04B9DC	string_c	Endereço carregado por LEA/PEA em $04B992; cadeia ASCII terminada em NUL.
+0x04BA6A	0x04BA7D	string_c	Endereço carregado por LEA/PEA em $04B9F6; cadeia ASCII terminada em NUL.
+0x04BB7C	0x04BB96	string_c	Endereço carregado por LEA/PEA em $04BB50; cadeia ASCII terminada em NUL.
+0x04BC94	0x04BCB2	string_c	Endereço carregado por LEA/PEA em $04BC58; cadeia ASCII terminada em NUL.
+0x04BD1E	0x04BD2D	string_c	Endereço carregado por LEA/PEA em $04BCF8; cadeia ASCII terminada em NUL.
+0x04BD2E	0x04BD3A	string_c	Endereço carregado por LEA/PEA em $04BCD8; cadeia ASCII terminada em NUL.
+0x04BDDA	0x04BDED	string_c	Endereço carregado por LEA/PEA em $04BD5A; cadeia ASCII terminada em NUL.
+0x04BFC4	0x04BFD7	string_c	Endereço carregado por LEA/PEA em $04BF94; cadeia ASCII terminada em NUL.
+0x04C154	0x04C161	string_c	Endereço carregado por LEA/PEA em $04C090; cadeia ASCII terminada em NUL.
+0x04C162	0x04C166	string_c	Endereço carregado por LEA/PEA em $04C076; cadeia ASCII terminada em NUL.
+0x04C2E8	0x04C2F5	string_c	Endereço carregado por LEA/PEA em $04C1DC, $04C232; cadeia ASCII terminada em NUL.
+0x04C2F6	0x04C2FA	string_c	Endereço carregado por LEA/PEA em $04C200; cadeia ASCII terminada em NUL.
+0x04C4B6	0x04C4C5	string_c	Endereço carregado por LEA/PEA em $04C408, $04C42C; cadeia ASCII terminada em NUL.
+0x04C4C6	0x04C4CA	string_c	Endereço carregado por LEA/PEA em $04C3C0; cadeia ASCII terminada em NUL.
+0x04C4CA	0x04C4D5	string_c	Endereço carregado por LEA/PEA em $04C344; cadeia ASCII terminada em NUL.
+0x04C544	0x04C550	string_c	Endereço carregado por LEA/PEA em $04C526; cadeia ASCII terminada em NUL.
+0x04C550	0x04C558	string_c	Endereço carregado por LEA/PEA em $04C502; cadeia ASCII terminada em NUL.
+0x04CC20	0x04CC24	string_c	Endereço carregado por LEA/PEA em $04C9D0, $04CAE0; cadeia ASCII terminada em NUL.
+0x04CEFE	0x04CF02	string_c	Endereço carregado por LEA/PEA em $04CEE0; cadeia ASCII terminada em NUL.
+0x04CFC0	0x04CFC4	string_c	Endereço carregado por LEA/PEA em $04CF22; cadeia ASCII terminada em NUL.
+0x04D536	0x04D542	string_c	Endereço carregado por LEA/PEA em $04D504; cadeia ASCII terminada em NUL.
+0x04D542	0x04D54A	string_c	Endereço carregado por LEA/PEA em $04D4EC; cadeia ASCII terminada em NUL.
+0x04D9BC	0x04D9C5	string_c	Endereço carregado por LEA/PEA em $04D720; cadeia ASCII terminada em NUL.
+0x04DC12	0x04DC1B	string_c	Endereço carregado por LEA/PEA em $04DA90; cadeia ASCII terminada em NUL.
+0x04E190	0x04E195	string_c	Endereço carregado por LEA/PEA em $04E162; cadeia ASCII terminada em NUL.
+0x04E196	0x04E19F	string_c	Endereço carregado por LEA/PEA em $04E098; cadeia ASCII terminada em NUL.
+0x04E608	0x04E60F	string_c	Endereço carregado por LEA/PEA em $04E3B8; cadeia ASCII terminada em NUL.
+0x04E70E	0x04E71A	string_c	Endereço carregado por LEA/PEA em $04E6DA; cadeia ASCII terminada em NUL.
+0x04E75E	0x04E76A	string_c	Endereço carregado por LEA/PEA em $04E72A; cadeia ASCII terminada em NUL.
+0x04E80C	0x04E826	instrucao_remontada	Queda direta após $04E80A. Chamadas F-line $FE0C e $FE20 e propagação condicional de campo.
+0x04E89E	0x04E8AA	string_c	Endereço carregado por LEA/PEA em $04E85A; cadeia ASCII terminada em NUL.
+0x04E8FE	0x04E90A	string_c	Endereço carregado por LEA/PEA em $04E8BA; cadeia ASCII terminada em NUL.
+0x04E9A6	0x04E9AB	string_c	Endereço carregado por LEA/PEA em $04E970; cadeia ASCII terminada em NUL.
+0x04FF60	0x04FF63	string_c	Endereço carregado por LEA/PEA em $0516F0; cadeia ASCII terminada em NUL.
+0x050020	0x050023	string_c	Endereço carregado por LEA/PEA em $051708; cadeia ASCII terminada em NUL.
+0x0500E0	0x0500E3	string_c	Endereço carregado por LEA/PEA em $0516F8; cadeia ASCII terminada em NUL.
+0x050190	0x050193	string_c	Endereço carregado por LEA/PEA em $051700; cadeia ASCII terminada em NUL.
+0x051008	0x05100C	string_c	Endereço carregado por LEA/PEA em $050FD0; cadeia ASCII terminada em NUL.
+0x05105A	0x051064	string_c	Endereço carregado por LEA/PEA em $05102C; cadeia ASCII terminada em NUL.
+0x0510E0	0x0510F1	string_c	Endereço carregado por LEA/PEA em $0510C0; cadeia ASCII terminada em NUL.
+0x0510F2	0x051102	string_c	Endereço carregado por LEA/PEA em $0510A8; cadeia ASCII terminada em NUL.
+0x051102	0x051107	string_c	Endereço carregado por LEA/PEA em $051084; cadeia ASCII terminada em NUL.
+0x0512E6	0x0512EA	string_c	Endereço carregado por LEA/PEA em $0512B8; cadeia ASCII terminada em NUL.
+0x0512EA	0x0512F1	string_c	Endereço carregado por LEA/PEA em $0512A8; cadeia ASCII terminada em NUL.
+0x0512F2	0x0512F7	string_c	Endereço carregado por LEA/PEA em $05128C; cadeia ASCII terminada em NUL.
+0x051562	0x051566	string_c	Endereço carregado por LEA/PEA em $051396, $051496, $0514E8; cadeia ASCII terminada em NUL.
+0x051566	0x05156A	string_c	Endereço carregado por LEA/PEA em $0513CC; cadeia ASCII terminada em NUL.
+0x05156A	0x051571	string_c	Endereço carregado por LEA/PEA em $05137A; cadeia ASCII terminada em NUL.
+0x05184E	0x051852	string_c	Endereço carregado por LEA/PEA em $051786, $0517AA; cadeia ASCII terminada em NUL.
+0x0518FC	0x05190B	string_c	Endereço carregado por LEA/PEA em $0518A8, $0518D0; cadeia ASCII terminada em NUL.
+0x05190C	0x051918	string_c	Endereço carregado por LEA/PEA em $051888; cadeia ASCII terminada em NUL.
+0x051A10	0x051A17	string_c	Endereço carregado por LEA/PEA em $051956; cadeia ASCII terminada em NUL.
+0x051E1C	0x051E20	string_c	Endereço carregado por LEA/PEA em $051DD2; cadeia ASCII terminada em NUL.
+0x051E20	0x051E24	string_c	Endereço carregado por LEA/PEA em $051DC2; cadeia ASCII terminada em NUL.
+0x051E24	0x051E30	string_c	Endereço carregado por LEA/PEA em $051DA6; cadeia ASCII terminada em NUL.
+0x051E36	0x051E42	string_c	Endereço carregado por LEA/PEA em $051D32; cadeia ASCII terminada em NUL.
+0x054E02	0x054E14	instrucao_remontada	Queda após $054DFC. Inicializa campos contíguos em +$A4/+$A6/+$A0 de A4.

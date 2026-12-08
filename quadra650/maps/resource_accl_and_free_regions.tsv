@@ -1,0 +1,77 @@
+start	end_exclusive	classification	evidence
+0x056920	0x056BA0	zeros	Payload do tipo free; todos os bytes são zero e o tamanho coincide com o descritor do bloco
+0x059530	0x05A760	zeros	Payload do tipo free; todos os bytes são zero e o tamanho coincide com o descritor do bloco
+0x0600B0	0x06AB58	zeros	Payload do tipo free; todos os bytes são zero e o tamanho coincide com o descritor do bloco
+0x0764F0	0x0764F6	dados_estruturados	accl 7: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x0764F6	0x0764FC	dados_estruturados	accl 7: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0764FC	0x076504	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076504	0x07650A	dados_estruturados	accl 7: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07650A	0x076512	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076512	0x07651A	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07651A	0x076522	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076522	0x07652A	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07652A	0x076532	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076532	0x07653A	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07653A	0x076542	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076542	0x07654A	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07654A	0x076552	dados_estruturados	accl 7: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076590	0x076596	dados_estruturados	accl 6: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x076596	0x07659C	dados_estruturados	accl 6: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07659C	0x0765A4	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765A4	0x0765AA	dados_estruturados	accl 6: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0765AA	0x0765B2	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765B2	0x0765BA	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765BA	0x0765C2	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765C2	0x0765CA	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765CA	0x0765D2	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765D2	0x0765DA	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765DA	0x0765E2	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765E2	0x0765EA	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0765EA	0x0765F2	dados_estruturados	accl 6: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076630	0x076636	dados_estruturados	accl 5: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x076636	0x07663C	dados_estruturados	accl 5: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07663C	0x076644	dados_estruturados	accl 5: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076644	0x07664A	dados_estruturados	accl 5: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07664A	0x076652	dados_estruturados	accl 5: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076690	0x076696	dados_estruturados	accl 4: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x076696	0x07669C	dados_estruturados	accl 4: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07669C	0x0766A4	dados_estruturados	accl 4: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0766A4	0x0766AA	dados_estruturados	accl 4: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0766AA	0x0766B2	dados_estruturados	accl 4: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0766F0	0x0766F6	dados_estruturados	accl 3: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x0766F6	0x0766FC	dados_estruturados	accl 3: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0766FC	0x076704	dados_estruturados	accl 3: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076704	0x07670A	dados_estruturados	accl 3: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07670A	0x076712	dados_estruturados	accl 3: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076750	0x076756	dados_estruturados	accl 2: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x076756	0x07675C	dados_estruturados	accl 2: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07675C	0x076764	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076764	0x07676A	dados_estruturados	accl 2: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07676A	0x076772	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076772	0x07677A	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07677A	0x076782	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076782	0x07678A	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07678A	0x076792	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076792	0x07679A	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07679A	0x0767A2	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0767A2	0x0767AA	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0767AA	0x0767B2	dados_estruturados	accl 2: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0767F0	0x0767F6	dados_estruturados	accl 1: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x0767F6	0x0767FC	dados_estruturados	accl 1: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0767FC	0x076804	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076804	0x07680A	dados_estruturados	accl 1: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07680A	0x076812	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076812	0x07681A	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07681A	0x076822	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076822	0x07682A	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07682A	0x076832	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076832	0x07683A	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07683A	0x076842	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076842	0x07684A	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x07684A	0x076852	dados_estruturados	accl 1: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x076890	0x076896	dados_estruturados	accl 0: seletor comparado em $0B6A18 e quantidade de curvas lida em $0B688E
+0x076896	0x07689C	dados_estruturados	accl 0: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x07689C	0x0768A4	dados_estruturados	accl 0: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0768A4	0x0768AA	dados_estruturados	accl 0: seletor de curva e quantidade de pares; $0B6892 compara o seletor e $0B689A–$0B689E pula oito bytes por par
+0x0768AA	0x0768B2	dados_estruturados	accl 0: par de coordenadas 16.16 usado para calcular inclinação e intercepto a partir de $0B69A2
+0x0E63A0	0x0E74D0	zeros	Payload do tipo free; todos os bytes são zero e o tamanho coincide com o descritor do bloco

@@ -1,0 +1,10 @@
+class	record	target	count	evidence
+0	0x01290A	0x0128DC	1	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+1	0x01290C	0x0128D2	2	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+2	0x01290E	0x0128C8	4	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+3	0x012910	0x0128C2	8	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+4	0x012912	0x0128E6	128	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+5	0x012914	0x0128BC	64	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+6	0x012916	0x0128B6	16	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+7	0x012918	0x0128A8	32	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.
+8	0x01291A	0x012904	1	$01289C converte byte da resposta em classe por tabela $01291C; $0128A0 lê offset de 16 bits da classe e $0128A4 salta. Entrada $01287E instalada em $0123D2.

@@ -1,0 +1,953 @@
+start	end_exclusive	classification	evidence
+0x0232D4	0x0232E4	estrutura	LEA em $02328E carrega o registro usado por $A02E. A última longword ajusta A6 em $023272/$0232CC e é lida como limite em $0232B6.
+0x0232E4	0x0232EC	estrutura	LEA em $02328E carrega o registro usado por $A02E. A última longword ajusta A6 em $023272/$0232CC e é lida como limite em $0232B6.
+0x0249B2	0x0249B6	instrucao_remontada	Bloco após RTS com BSR, seleção por campo 28(A0) e realimentação do laço pelos próprios desvios. Entrada externa em aberto.
+0x0249B6	0x0249BA	instrucao_remontada	Queda do fluxo de 0x0249B2 (bsr).
+0x0249BA	0x0249BC	instrucao_remontada	Queda do fluxo de 0x0249B6 (move).
+0x0249BC	0x0249BE	instrucao_remontada	Queda do fluxo de 0x0249BA (bgt).
+0x0249BE	0x0249C2	instrucao_remontada	Queda do fluxo de 0x0249BC (beq).
+0x0249C2	0x0249C4	instrucao_remontada	Queda do fluxo de 0x0249BE (bsr).
+0x0249C4	0x0249C8	instrucao_remontada	Destino direto de 0x0249BC (beq).
+0x0249C8	0x0249CA	instrucao_remontada	Queda do fluxo de 0x0249C4 (bsr).
+0x0249CA	0x0249CC	instrucao_remontada	Queda do fluxo de 0x0249C8 (bne).
+0x0249CC	0x0249D0	instrucao_remontada	Destino direto de 0x0249BA (bgt).
+0x0249D0	0x0249D4	instrucao_remontada	Queda do fluxo de 0x0249CC (move).
+0x0249D4	0x0249D6	instrucao_remontada	Queda do fluxo de 0x0249D0 (beq).
+0x0249D6	0x0249D8	instrucao_remontada	Queda do fluxo de 0x0249D4 (subq).
+0x0249D8	0x0249DA	instrucao_remontada	Queda do fluxo de 0x0249D6 (movea).
+0x0249DA	0x0249DC	instrucao_remontada	Queda do fluxo de 0x0249D8 (beq).
+0x0249DC	0x0249DE	instrucao_remontada	Queda do fluxo de 0x0249DA (move).
+0x0249DE	0x0249E4	instrucao_remontada	Destino direto de 0x0249CA (bra).
+0x0249E4	0x0249E8	instrucao_remontada	Queda do fluxo de 0x0249DE (bset).
+0x0249E8	0x0249EC	instrucao_remontada	Queda do fluxo de 0x0249E4 (bsr).
+0x0249EC	0x0249EE	instrucao_remontada	Queda do fluxo de 0x0249E8 (cmpa).
+0x0249EE	0x0249F2	instrucao_remontada	Queda do fluxo de 0x0249EC (beq).
+0x0249F2	0x0249F4	instrucao_remontada	Queda do fluxo de 0x0249EE (bsr).
+0x0249F4	0x0249FA	instrucao_remontada	Queda do fluxo de 0x0249F2 (bcs).
+0x0249FA	0x0249FC	instrucao_remontada	Destino direto de 0x0249EC (beq).
+0x0249FC	0x024A02	instrucao_remontada	Queda do fluxo de 0x0249FA (moveq).
+0x024A02	0x024A04	instrucao_remontada	Queda do fluxo de 0x0249FC (move).
+0x024A04	0x024A06	instrucao_remontada	Queda do fluxo de 0x024A02 (subq).
+0x024A06	0x024A0A	instrucao_remontada	Queda do fluxo de 0x024A04 (bpl).
+0x024A0A	0x024A0E	instrucao_remontada	Destino direto de 0x0249C8 (bne).
+0x025CA2	0x025CA6	instrucao_remontada	Bloco associado ao fechamento de arquivo, adjacente a VFileClose $025C9A. Lê 24(A0), chama auxiliares e converge no epílogo estabelecido. Entrada externa em aberto.
+0x025CA6	0x025CAA	instrucao_remontada	Queda do fluxo de 0x025CA2 (move).
+0x025CAA	0x025CAC	instrucao_remontada	Queda do fluxo de 0x025CA6 (bsr).
+0x025CAC	0x025CB0	instrucao_remontada	Queda do fluxo de 0x025CAA (bne).
+0x025CB0	0x025CB4	instrucao_remontada	Queda do fluxo de 0x025CAC (move).
+0x025CB4	0x025CB8	instrucao_remontada	Queda do fluxo de 0x025CB0 (bsr).
+0x025CB8	0x025CBA	instrucao_remontada	Queda do fluxo de 0x025CB4 (tst).
+0x025CBA	0x025CBC	instrucao_remontada	Queda do fluxo de 0x025CB8 (bne).
+0x025CBC	0x025CBE	instrucao_remontada	Queda do fluxo de 0x025CBA (tst).
+0x025CBE	0x025CC2	instrucao_remontada	Destino direto de 0x025CB8 (bne).
+0x025CC2	0x025CC4	instrucao_remontada	Queda do fluxo de 0x025CBE (pea).
+0x025CC4	0x025CC6	instrucao_remontada	Queda do fluxo de 0x025CC2 (clr).
+0x025CC6	0x025CCA	instrucao_remontada	Queda do fluxo de 0x025CC4 (clr).
+0x025CCA	0x025CCC	instrucao_remontada	Queda do fluxo de 0x025CC6 (pea).
+0x02921A	0x02922A	tabela	LEA em $029210 passa a tabela em A0 e empilha o vetor de baixo endereço $07B0. A interpretação dos valores pelo consumidor instalado depende da execução.
+0x02922A	0x02923A	tabela	LEA em $029210 passa a tabela em A0 e empilha o vetor de baixo endereço $07B0. A interpretação dos valores pelo consumidor instalado depende da execução.
+0x02923A	0x029242	tabela	LEA em $029210 passa a tabela em A0 e empilha o vetor de baixo endereço $07B0. A interpretação dos valores pelo consumidor instalado depende da execução.
+0x02C876	0x02C880	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02C880	0x02C884	instrucao_remontada	Invólucro chama rotina local, carrega endereços PC-relativos, publica chave ppc pela trap $A3AD e usa trap $A895 antes de RTS.
+0x02C884	0x02C888	instrucao_remontada	Queda do fluxo de 0x02C880 (jsr).
+0x02C888	0x02C88E	instrucao_remontada	Queda do fluxo de 0x02C884 (lea).
+0x02C88E	0x02C890	trap_line_a	Queda do fluxo de 0x02C888 (move).
+0x02C890	0x02C894	instrucao_remontada	Queda do fluxo de 0x02C88E (trap).
+0x02C894	0x02C898	instrucao_remontada	Queda do fluxo de 0x02C890 (pea).
+0x02C898	0x02C89C	instrucao_remontada	Queda do fluxo de 0x02C894 (move).
+0x02C89C	0x02C89E	trap_line_a	Queda do fluxo de 0x02C898 (move).
+0x02C89E	0x02C8A0	instrucao_remontada	Queda do fluxo de 0x02C89C (trap).
+0x02C8AA	0x02C8B0	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02C8B0	0x02C8B4	instrucao_remontada	Invólucro de baixo endereço $02B6, aloca e grava ponteiros nos campos 0x148 e 0x7C, retorna A0 em D0.
+0x02C8B4	0x02C8B6	instrucao_remontada	Queda do fluxo de 0x02C8B0 (movea).
+0x02C8B6	0x02C8B8	trap_line_a	Queda do fluxo de 0x02C8B4 (moveq).
+0x02C8B8	0x02C8BC	instrucao_remontada	Queda do fluxo de 0x02C8B6 (trap).
+0x02C8BC	0x02C8C0	instrucao_remontada	Queda do fluxo de 0x02C8B8 (move).
+0x02C8C0	0x02C8C2	trap_line_a	Queda do fluxo de 0x02C8BC (move).
+0x02C8C2	0x02C8C6	instrucao_remontada	Queda do fluxo de 0x02C8C0 (trap).
+0x02C8C6	0x02C8C8	instrucao_remontada	Queda do fluxo de 0x02C8C2 (move).
+0x02C8C8	0x02C8CA	instrucao_remontada	Queda do fluxo de 0x02C8C6 (move).
+0x02C8D4	0x02C8E0	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02C8E0	0x02C8E4	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02C8E4	0x02C8E6	instrucao_remontada	Queda do fluxo de 0x02C8E0 (link).
+0x02C8E6	0x02C8EA	instrucao_remontada	Queda do fluxo de 0x02C8E4 (move).
+0x02C8EA	0x02C8EE	instrucao_remontada	Queda do fluxo de 0x02C8E6 (move).
+0x02C8EE	0x02C8F0	instrucao_remontada	Queda do fluxo de 0x02C8EA (cmp).
+0x02C8F0	0x02C8F2	instrucao_remontada	Queda do fluxo de 0x02C8EE (seq).
+0x02C8F2	0x02C8F4	instrucao_remontada	Queda do fluxo de 0x02C8F0 (neg).
+0x02C8F4	0x02C8F8	instrucao_remontada	Queda do fluxo de 0x02C8F2 (move).
+0x02C8F8	0x02C8FA	instrucao_remontada	Queda do fluxo de 0x02C8F4 (move).
+0x02C8FA	0x02C8FC	instrucao_remontada	Queda do fluxo de 0x02C8F8 (unlk).
+0x02C8FC	0x02C900	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02C900	0x02C904	instrucao_remontada	Queda do fluxo de 0x02C8FC (movea).
+0x02C904	0x02C906	instrucao_remontada	Queda do fluxo de 0x02C900 (movea).
+0x02CB1A	0x02CB20	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02CB20	0x02CB24	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02CB24	0x02CB28	instrucao_remontada	Queda do fluxo de 0x02CB20 (link).
+0x02CB28	0x02CB2A	trap_line_a	Queda do fluxo de 0x02CB24 (move).
+0x02CB2A	0x02CB2C	instrucao_remontada	Queda do fluxo de 0x02CB28 (trap).
+0x02CB2C	0x02CB2E	instrucao_remontada	Queda do fluxo de 0x02CB2A (move).
+0x02CB2E	0x02CB30	instrucao_remontada	Queda do fluxo de 0x02CB2C (unlk).
+0x02CD9A	0x02CD9C	tabela	Seletor -7 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D72A.
+0x02CD9C	0x02CD9E	tabela	Seletor -6 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D68E.
+0x02CD9E	0x02CDA0	tabela	Seletor -5 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D716.
+0x02CDA0	0x02CDA2	tabela	Seletor -4 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D282.
+0x02CDA2	0x02CDA4	tabela	Seletor -3 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D22E.
+0x02CDA4	0x02CDA6	tabela	Seletor -2 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D890.
+0x02CDA6	0x02CDA8	tabela	Seletor -1 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DAF6.
+0x02CDA8	0x02CDAA	tabela	Seletor 0 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02CFF0.
+0x02CDAA	0x02CDAC	tabela	Seletor 1 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DDA0.
+0x02CDAC	0x02CDAE	tabela	Seletor 2 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DE78.
+0x02CDAE	0x02CDB0	tabela	Seletor 3 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DEFA.
+0x02CDB0	0x02CDB2	tabela	Seletor 4 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DFE6.
+0x02CDB2	0x02CDB4	tabela	Seletor 5 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E0C6.
+0x02CDB4	0x02CDB6	tabela	Seletor 6 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E1AC.
+0x02CDB6	0x02CDB8	tabela	Seletor 7 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E29C.
+0x02CDB8	0x02CDBA	tabela	Seletor 8 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E38A.
+0x02CDBA	0x02CDBC	tabela	Seletor 9 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E410.
+0x02CDBC	0x02CDBE	tabela	Seletor 10 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E4A4.
+0x02CDBE	0x02CDC0	tabela	Seletor 11 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02CDDA.
+0x02CDC0	0x02CDC2	tabela	Seletor 12 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x032254.
+0x02CDC2	0x02CDC4	tabela	Seletor 13 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x03234E.
+0x02CDC4	0x02CDC6	tabela	Seletor 14 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x032090.
+0x02CE88	0x02CE8C	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02CE8C	0x02CE90	instrucao_remontada	Queda do fluxo de 0x02CE88 (movea).
+0x02CE90	0x02CE92	instrucao_remontada	Queda do fluxo de 0x02CE8C (movea).
+0x02CFF0	0x02CFF4	instrucao_remontada	Seletor 0 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02CFF0.
+0x02CFF4	0x02CFF8	instrucao_remontada	Queda do fluxo de 0x02CFF0 (movea).
+0x02CFF8	0x02CFFA	instrucao_remontada	Queda do fluxo de 0x02CFF4 (movea).
+0x02D190	0x02D194	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02D194	0x02D198	instrucao_remontada	Queda do fluxo de 0x02D190 (movea).
+0x02D198	0x02D19A	instrucao_remontada	Queda do fluxo de 0x02D194 (movea).
+0x02D626	0x02D62A	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02D62A	0x02D62E	instrucao_remontada	Queda do fluxo de 0x02D626 (movea).
+0x02D62E	0x02D630	instrucao_remontada	Queda do fluxo de 0x02D62A (movea).
+0x02D716	0x02D71A	instrucao_remontada	Seletor -5 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D716.
+0x02D71A	0x02D71E	instrucao_remontada	Queda do fluxo de 0x02D716 (movea).
+0x02D71E	0x02D720	instrucao_remontada	Queda do fluxo de 0x02D71A (movea).
+0x02D72A	0x02D72E	instrucao_remontada	Seletor -7 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D72A.
+0x02D72E	0x02D732	instrucao_remontada	Queda do fluxo de 0x02D72A (movea).
+0x02D732	0x02D734	instrucao_remontada	Queda do fluxo de 0x02D72E (movea).
+0x02D798	0x02D79C	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02D79C	0x02D7A0	instrucao_remontada	Queda do fluxo de 0x02D798 (movea).
+0x02D7A0	0x02D7A2	instrucao_remontada	Queda do fluxo de 0x02D79C (movea).
+0x02D87A	0x02D87E	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02D87E	0x02D882	instrucao_remontada	Queda do fluxo de 0x02D87A (movea).
+0x02D882	0x02D884	instrucao_remontada	Queda do fluxo de 0x02D87E (movea).
+0x02D890	0x02D894	instrucao_remontada	Seletor -2 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02D890.
+0x02D894	0x02D896	instrucao_remontada	Queda do fluxo de 0x02D890 (link).
+0x02D896	0x02D89A	instrucao_remontada	Queda do fluxo de 0x02D894 (move).
+0x02D89A	0x02D89C	instrucao_remontada	Queda do fluxo de 0x02D896 (jsr).
+0x02D89C	0x02D89E	instrucao_remontada	Queda do fluxo de 0x02D89A (movea).
+0x02D89E	0x02D8A0	instrucao_remontada	Queda do fluxo de 0x02D89C (move).
+0x02D8A0	0x02D8A4	instrucao_remontada	Queda do fluxo de 0x02D89E (bne).
+0x02D8A4	0x02D8A6	instrucao_remontada	Queda do fluxo de 0x02D8A0 (move).
+0x02D8A6	0x02D8A8	instrucao_remontada	Destino direto de 0x02D89E (bne).
+0x02D8A8	0x02D8AC	instrucao_remontada	Queda do fluxo de 0x02D8A6 (move).
+0x02D8AC	0x02D8AE	instrucao_remontada	Queda do fluxo de 0x02D8A8 (jsr).
+0x02D8AE	0x02D8B2	instrucao_remontada	Queda do fluxo de 0x02D8AC (move).
+0x02D8B2	0x02D8B4	instrucao_remontada	Queda do fluxo de 0x02D8AE (jsr).
+0x02D8B4	0x02D8B8	instrucao_remontada	Destino direto de 0x02D8A4 (bra).
+0x02D8B8	0x02D8BA	instrucao_remontada	Queda do fluxo de 0x02D8B4 (movea).
+0x02D8BA	0x02D8BC	instrucao_remontada	Queda do fluxo de 0x02D8B8 (unlk).
+0x02D996	0x02D99A	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02D99A	0x02D99E	instrucao_remontada	Queda do fluxo de 0x02D996 (movea).
+0x02D99E	0x02D9A0	instrucao_remontada	Queda do fluxo de 0x02D99A (movea).
+0x02DAF6	0x02DAFA	instrucao_remontada	Seletor -1 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DAF6.
+0x02DAFA	0x02DAFE	instrucao_remontada	Queda do fluxo de 0x02DAF6 (movea).
+0x02DAFE	0x02DB00	instrucao_remontada	Queda do fluxo de 0x02DAFA (movea).
+0x02DB0C	0x02DB10	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02DB10	0x02DB14	instrucao_remontada	Início após palavra nula, acessa dois argumentos, atualiza 16(A0) e faz BSR de teste antes do LINK. Entrada externa em aberto.
+0x02DB14	0x02DB18	instrucao_remontada	Queda do fluxo de 0x02DB10 (movea).
+0x02DB18	0x02DB1C	instrucao_remontada	Queda do fluxo de 0x02DB14 (move).
+0x02DB1C	0x02DB20	instrucao_remontada	Queda do fluxo de 0x02DB18 (move).
+0x02DB20	0x02DB22	instrucao_remontada	Queda do fluxo de 0x02DB1C (move).
+0x02DB22	0x02DB24	instrucao_remontada	Queda do fluxo de 0x02DB20 (beq).
+0x02DB24	0x02DB28	instrucao_remontada	Queda do fluxo de 0x02DB22 (move).
+0x02DB28	0x02DB2C	instrucao_remontada	Queda do fluxo de 0x02DB24 (movea).
+0x02DB2C	0x02DB2E	instrucao_remontada	Queda do fluxo de 0x02DB28 (link).
+0x02DB2E	0x02DB30	instrucao_remontada	Queda do fluxo de 0x02DB2C (move).
+0x02DB30	0x02DB32	instrucao_remontada	Queda do fluxo de 0x02DB2E (movea).
+0x02DB32	0x02DB34	instrucao_remontada	Queda do fluxo de 0x02DB30 (tst).
+0x02DB34	0x02DB36	instrucao_remontada	Queda do fluxo de 0x02DB32 (jsr).
+0x02DB36	0x02DB38	instrucao_remontada	Queda do fluxo de 0x02DB34 (unlk).
+0x02DB38	0x02DB3A	instrucao_remontada	Destino direto de 0x02DB20 (beq).
+0x02DB44	0x02DB50	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02DB50	0x02DB54	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02DB54	0x02DB56	instrucao_remontada	Queda do fluxo de 0x02DB50 (link).
+0x02DB56	0x02DB5A	instrucao_remontada	Queda do fluxo de 0x02DB54 (moveq).
+0x02DB5A	0x02DB5E	instrucao_remontada	Queda do fluxo de 0x02DB56 (movea).
+0x02DB5E	0x02DB62	instrucao_remontada	Queda do fluxo de 0x02DB5A (movea).
+0x02DB62	0x02DB66	instrucao_remontada	Queda do fluxo de 0x02DB5E (cmpa).
+0x02DB66	0x02DB6A	instrucao_remontada	Queda do fluxo de 0x02DB62 (beq).
+0x02DB6A	0x02DB6C	instrucao_remontada	Destino direto de 0x02DB62 (beq).
+0x02DB6C	0x02DB6E	instrucao_remontada	Queda do fluxo de 0x02DB6A (unlk).
+0x02DB78	0x02DB80	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02DB80	0x02DB84	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02DB84	0x02DB86	instrucao_remontada	Queda do fluxo de 0x02DB80 (link).
+0x02DB86	0x02DB8A	instrucao_remontada	Queda do fluxo de 0x02DB84 (moveq).
+0x02DB8A	0x02DB8E	instrucao_remontada	Queda do fluxo de 0x02DB86 (movea).
+0x02DB8E	0x02DB92	instrucao_remontada	Queda do fluxo de 0x02DB8A (movea).
+0x02DB92	0x02DB96	instrucao_remontada	Queda do fluxo de 0x02DB8E (cmpa).
+0x02DB96	0x02DB9A	instrucao_remontada	Queda do fluxo de 0x02DB92 (beq).
+0x02DB9A	0x02DB9C	instrucao_remontada	Destino direto de 0x02DB92 (beq).
+0x02DB9C	0x02DB9E	instrucao_remontada	Queda do fluxo de 0x02DB9A (unlk).
+0x02DBA8	0x02DBB0	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02DBB0	0x02DBB4	instrucao_remontada	Invólucro lê primeiro argumento na pilha, carrega callback do campo +12 e usa JMP A1.
+0x02DBB4	0x02DBB8	instrucao_remontada	Queda do fluxo de 0x02DBB0 (movea).
+0x02DBB8	0x02DBBC	instrucao_remontada	Queda do fluxo de 0x02DBB4 (movea).
+0x02DBBC	0x02DBBE	instrucao_remontada	Queda do fluxo de 0x02DBB8 (move).
+0x02DDA0	0x02DDA4	instrucao_remontada	Seletor 1 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DDA0.
+0x02DDA4	0x02DDA8	instrucao_remontada	Queda do fluxo de 0x02DDA0 (movea).
+0x02DDA8	0x02DDAA	instrucao_remontada	Queda do fluxo de 0x02DDA4 (movea).
+0x02DE78	0x02DE7C	instrucao_remontada	Seletor 2 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DE78.
+0x02DE7C	0x02DE80	instrucao_remontada	Queda do fluxo de 0x02DE78 (movea).
+0x02DE80	0x02DE82	instrucao_remontada	Queda do fluxo de 0x02DE7C (movea).
+0x02DEFA	0x02DEFE	instrucao_remontada	Seletor 3 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DEFA.
+0x02DEFE	0x02DF02	instrucao_remontada	Queda do fluxo de 0x02DEFA (movea).
+0x02DF02	0x02DF04	instrucao_remontada	Queda do fluxo de 0x02DEFE (movea).
+0x02DFE6	0x02DFEA	instrucao_remontada	Seletor 4 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02DFE6.
+0x02DFEA	0x02DFEE	instrucao_remontada	Queda do fluxo de 0x02DFE6 (movea).
+0x02DFEE	0x02DFF0	instrucao_remontada	Queda do fluxo de 0x02DFEA (movea).
+0x02E0C6	0x02E0CA	instrucao_remontada	Seletor 5 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E0C6.
+0x02E0CA	0x02E0CE	instrucao_remontada	Queda do fluxo de 0x02E0C6 (movea).
+0x02E0CE	0x02E0D0	instrucao_remontada	Queda do fluxo de 0x02E0CA (movea).
+0x02E1AC	0x02E1B0	instrucao_remontada	Seletor 6 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E1AC.
+0x02E1B0	0x02E1B4	instrucao_remontada	Queda do fluxo de 0x02E1AC (movea).
+0x02E1B4	0x02E1B6	instrucao_remontada	Queda do fluxo de 0x02E1B0 (movea).
+0x02E29C	0x02E2A0	instrucao_remontada	Seletor 7 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E29C.
+0x02E2A0	0x02E2A4	instrucao_remontada	Queda do fluxo de 0x02E29C (movea).
+0x02E2A4	0x02E2A6	instrucao_remontada	Queda do fluxo de 0x02E2A0 (movea).
+0x02E38A	0x02E38E	instrucao_remontada	Seletor 8 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E38A.
+0x02E38E	0x02E392	instrucao_remontada	Queda do fluxo de 0x02E38A (movea).
+0x02E392	0x02E394	instrucao_remontada	Queda do fluxo de 0x02E38E (movea).
+0x02E410	0x02E414	instrucao_remontada	Seletor 9 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E410.
+0x02E414	0x02E418	instrucao_remontada	Queda do fluxo de 0x02E410 (movea).
+0x02E418	0x02E41A	instrucao_remontada	Queda do fluxo de 0x02E414 (movea).
+0x02E4A4	0x02E4A8	instrucao_remontada	Seletor 10 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x02E4A4.
+0x02E4A8	0x02E4AC	instrucao_remontada	Queda do fluxo de 0x02E4A4 (movea).
+0x02E4AC	0x02E4AE	instrucao_remontada	Queda do fluxo de 0x02E4A8 (movea).
+0x02E650	0x02E654	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02E654	0x02E658	instrucao_remontada	Queda do fluxo de 0x02E650 (movea).
+0x02E658	0x02E65A	instrucao_remontada	Queda do fluxo de 0x02E654 (movea).
+0x02EA4A	0x02EA4E	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02EA4E	0x02EA52	instrucao_remontada	Queda do fluxo de 0x02EA4A (movea).
+0x02EA52	0x02EA54	instrucao_remontada	Queda do fluxo de 0x02EA4E (movea).
+0x02EC04	0x02EC08	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02EC08	0x02EC0C	instrucao_remontada	Queda do fluxo de 0x02EC04 (movea).
+0x02EC0C	0x02EC0E	instrucao_remontada	Queda do fluxo de 0x02EC08 (movea).
+0x02EE4A	0x02EE50	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02EE50	0x02EE54	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02EE54	0x02EE56	instrucao_remontada	Queda do fluxo de 0x02EE50 (link).
+0x02EE56	0x02EE5A	instrucao_remontada	Queda do fluxo de 0x02EE54 (move).
+0x02EE5A	0x02EE5E	instrucao_remontada	Queda do fluxo de 0x02EE56 (movea).
+0x02EE5E	0x02EE62	instrucao_remontada	Queda do fluxo de 0x02EE5A (move).
+0x02EE62	0x02EE64	instrucao_remontada	Queda do fluxo de 0x02EE5E (cmp).
+0x02EE64	0x02EE66	instrucao_remontada	Queda do fluxo de 0x02EE62 (seq).
+0x02EE66	0x02EE68	instrucao_remontada	Queda do fluxo de 0x02EE64 (neg).
+0x02EE68	0x02EE6C	instrucao_remontada	Queda do fluxo de 0x02EE66 (move).
+0x02EE6C	0x02EE6E	instrucao_remontada	Queda do fluxo de 0x02EE68 (move).
+0x02EE6E	0x02EE70	instrucao_remontada	Queda do fluxo de 0x02EE6C (unlk).
+0x02EE70	0x02EE74	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02EE74	0x02EE78	instrucao_remontada	Queda do fluxo de 0x02EE70 (movea).
+0x02EE78	0x02EE7A	instrucao_remontada	Queda do fluxo de 0x02EE74 (movea).
+0x02EE80	0x02EE84	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02EE84	0x02EE88	instrucao_remontada	Queda do fluxo de 0x02EE80 (link).
+0x02EE88	0x02EE8A	instrucao_remontada	Queda do fluxo de 0x02EE84 (pea).
+0x02EE8A	0x02EE8E	instrucao_remontada	Queda do fluxo de 0x02EE88 (moveq).
+0x02EE8E	0x02EE90	instrucao_remontada	Queda do fluxo de 0x02EE8A (move).
+0x02EE90	0x02EE94	instrucao_remontada	Queda do fluxo de 0x02EE8E (move).
+0x02EE94	0x02EE98	instrucao_remontada	Queda do fluxo de 0x02EE90 (movea).
+0x02EE98	0x02EE9C	instrucao_remontada	Queda do fluxo de 0x02EE94 (pea).
+0x02EE9C	0x02EE9E	instrucao_remontada	Queda do fluxo de 0x02EE98 (jsr).
+0x02EE9E	0x02EEA0	instrucao_remontada	Queda do fluxo de 0x02EE9C (unlk).
+0x02EEAA	0x02EEB0	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02EEB0	0x02EEB4	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02EEB4	0x02EEB6	instrucao_remontada	Queda do fluxo de 0x02EEB0 (link).
+0x02EEB6	0x02EEB8	instrucao_remontada	Queda do fluxo de 0x02EEB4 (moveq).
+0x02EEB8	0x02EEBC	instrucao_remontada	Queda do fluxo de 0x02EEB6 (move).
+0x02EEBC	0x02EEBE	instrucao_remontada	Queda do fluxo de 0x02EEB8 (pea).
+0x02EEBE	0x02EEC2	instrucao_remontada	Queda do fluxo de 0x02EEBC (moveq).
+0x02EEC2	0x02EEC4	instrucao_remontada	Queda do fluxo de 0x02EEBE (move).
+0x02EEC4	0x02EEC8	instrucao_remontada	Queda do fluxo de 0x02EEC2 (move).
+0x02EEC8	0x02EECC	instrucao_remontada	Queda do fluxo de 0x02EEC4 (movea).
+0x02EECC	0x02EED0	instrucao_remontada	Queda do fluxo de 0x02EEC8 (pea).
+0x02EED0	0x02EED2	instrucao_remontada	Queda do fluxo de 0x02EECC (jsr).
+0x02EED2	0x02EED4	instrucao_remontada	Queda do fluxo de 0x02EED0 (unlk).
+0x02F2FA	0x02F300	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02F300	0x02F304	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02F304	0x02F306	instrucao_remontada	Queda do fluxo de 0x02F300 (link).
+0x02F306	0x02F30A	instrucao_remontada	Queda do fluxo de 0x02F304 (move).
+0x02F30A	0x02F30E	instrucao_remontada	Queda do fluxo de 0x02F306 (movea).
+0x02F30E	0x02F312	instrucao_remontada	Queda do fluxo de 0x02F30A (move).
+0x02F312	0x02F314	instrucao_remontada	Queda do fluxo de 0x02F30E (cmp).
+0x02F314	0x02F316	instrucao_remontada	Queda do fluxo de 0x02F312 (seq).
+0x02F316	0x02F318	instrucao_remontada	Queda do fluxo de 0x02F314 (neg).
+0x02F318	0x02F31C	instrucao_remontada	Queda do fluxo de 0x02F316 (move).
+0x02F31C	0x02F31E	instrucao_remontada	Queda do fluxo de 0x02F318 (move).
+0x02F31E	0x02F320	instrucao_remontada	Queda do fluxo de 0x02F31C (unlk).
+0x02F320	0x02F324	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02F324	0x02F328	instrucao_remontada	Queda do fluxo de 0x02F320 (movea).
+0x02F328	0x02F32A	instrucao_remontada	Queda do fluxo de 0x02F324 (movea).
+0x02F4A8	0x02F4B0	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x02F4B0	0x02F4B4	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x02F4B4	0x02F4B6	instrucao_remontada	Queda do fluxo de 0x02F4B0 (link).
+0x02F4B6	0x02F4BA	instrucao_remontada	Queda do fluxo de 0x02F4B4 (move).
+0x02F4BA	0x02F4BE	instrucao_remontada	Queda do fluxo de 0x02F4B6 (movea).
+0x02F4BE	0x02F4C2	instrucao_remontada	Queda do fluxo de 0x02F4BA (move).
+0x02F4C2	0x02F4C4	instrucao_remontada	Queda do fluxo de 0x02F4BE (cmp).
+0x02F4C4	0x02F4C6	instrucao_remontada	Queda do fluxo de 0x02F4C2 (seq).
+0x02F4C6	0x02F4C8	instrucao_remontada	Queda do fluxo de 0x02F4C4 (neg).
+0x02F4C8	0x02F4CC	instrucao_remontada	Queda do fluxo de 0x02F4C6 (move).
+0x02F4CC	0x02F4CE	instrucao_remontada	Queda do fluxo de 0x02F4C8 (move).
+0x02F4CE	0x02F4D0	instrucao_remontada	Queda do fluxo de 0x02F4CC (unlk).
+0x02F4D0	0x02F4D4	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02F4D4	0x02F4D8	instrucao_remontada	Queda do fluxo de 0x02F4D0 (movea).
+0x02F4D8	0x02F4DA	instrucao_remontada	Queda do fluxo de 0x02F4D4 (movea).
+0x02FF2C	0x02FF30	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x02FF30	0x02FF34	instrucao_remontada	Queda do fluxo de 0x02FF2C (movea).
+0x02FF34	0x02FF36	instrucao_remontada	Queda do fluxo de 0x02FF30 (movea).
+0x030348	0x03034C	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x03034C	0x030350	instrucao_remontada	Queda do fluxo de 0x030348 (movea).
+0x030350	0x030352	instrucao_remontada	Queda do fluxo de 0x03034C (movea).
+0x0303D4	0x0303D8	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x0303D8	0x0303DC	instrucao_remontada	Queda do fluxo de 0x0303D4 (movea).
+0x0303DC	0x0303DE	instrucao_remontada	Queda do fluxo de 0x0303D8 (movea).
+0x0305AC	0x0305B0	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x0305B0	0x0305B4	instrucao_remontada	Queda do fluxo de 0x0305AC (movea).
+0x0305B4	0x0305B6	instrucao_remontada	Queda do fluxo de 0x0305B0 (movea).
+0x030644	0x030648	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030648	0x03064C	instrucao_remontada	Queda do fluxo de 0x030644 (movea).
+0x03064C	0x03064E	instrucao_remontada	Queda do fluxo de 0x030648 (movea).
+0x0307A4	0x0307A6	tabela	Seletor 0 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307B2.
+0x0307A6	0x0307A8	tabela	Seletor 1 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307B2.
+0x0307A8	0x0307AA	tabela	Seletor 2 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307D2.
+0x0307AA	0x0307AC	tabela	Seletor 3 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307DA.
+0x0307AC	0x0307AE	tabela	Seletor 4 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307BA.
+0x0307AE	0x0307B0	tabela	Seletor 5 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307C2.
+0x0307B0	0x0307B2	tabela	Seletor 6 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307CA.
+0x0307B2	0x0307B8	instrucao_remontada	Seletor 0 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307B2.
+0x0307B8	0x0307BA	instrucao_remontada	Queda do fluxo de 0x0307B2 (move).
+0x0307BA	0x0307C0	instrucao_remontada	Seletor 4 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307BA.
+0x0307C0	0x0307C2	instrucao_remontada	Queda do fluxo de 0x0307BA (move).
+0x0307C2	0x0307C8	instrucao_remontada	Seletor 5 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307C2.
+0x0307C8	0x0307CA	instrucao_remontada	Queda do fluxo de 0x0307C2 (move).
+0x0307CA	0x0307D0	instrucao_remontada	Seletor 6 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307CA.
+0x0307D0	0x0307D2	instrucao_remontada	Queda do fluxo de 0x0307CA (move).
+0x0307D2	0x0307D8	instrucao_remontada	Seletor 2 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307D2.
+0x0307D8	0x0307DA	instrucao_remontada	Queda do fluxo de 0x0307D2 (move).
+0x0307DA	0x0307E0	instrucao_remontada	Seletor 3 em seleção por 4(A0)-1. Word assinada relativa à base 0x0307A2 aponta a 0x0307DA.
+0x03082C	0x030830	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030830	0x030834	instrucao_remontada	Queda do fluxo de 0x03082C (movea).
+0x030834	0x030836	instrucao_remontada	Queda do fluxo de 0x030830 (movea).
+0x0308B6	0x0308BA	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x0308BA	0x0308BE	instrucao_remontada	Queda do fluxo de 0x0308B6 (movea).
+0x0308BE	0x0308C0	instrucao_remontada	Queda do fluxo de 0x0308BA (movea).
+0x03092C	0x030930	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030930	0x030934	instrucao_remontada	Queda do fluxo de 0x03092C (movea).
+0x030934	0x030936	instrucao_remontada	Queda do fluxo de 0x030930 (movea).
+0x0309C4	0x0309C8	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x0309C8	0x0309CC	instrucao_remontada	Queda do fluxo de 0x0309C4 (movea).
+0x0309CC	0x0309CE	instrucao_remontada	Queda do fluxo de 0x0309C8 (movea).
+0x030AD6	0x030ADA	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030ADA	0x030ADE	instrucao_remontada	Queda do fluxo de 0x030AD6 (movea).
+0x030ADE	0x030AE0	instrucao_remontada	Queda do fluxo de 0x030ADA (movea).
+0x030B5A	0x030B5E	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030B5E	0x030B62	instrucao_remontada	Queda do fluxo de 0x030B5A (movea).
+0x030B62	0x030B64	instrucao_remontada	Queda do fluxo de 0x030B5E (movea).
+0x030BC2	0x030BC6	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030BC6	0x030BCA	instrucao_remontada	Queda do fluxo de 0x030BC2 (movea).
+0x030BCA	0x030BCC	instrucao_remontada	Queda do fluxo de 0x030BC6 (movea).
+0x030E12	0x030E16	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030E16	0x030E1A	instrucao_remontada	Queda do fluxo de 0x030E12 (movea).
+0x030E1A	0x030E1C	instrucao_remontada	Queda do fluxo de 0x030E16 (movea).
+0x030E6E	0x030E72	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030E72	0x030E76	instrucao_remontada	Queda do fluxo de 0x030E6E (movea).
+0x030E76	0x030E78	instrucao_remontada	Queda do fluxo de 0x030E72 (movea).
+0x030F84	0x030F88	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030F88	0x030F8C	instrucao_remontada	Queda do fluxo de 0x030F84 (movea).
+0x030F8C	0x030F8E	instrucao_remontada	Queda do fluxo de 0x030F88 (movea).
+0x030FEE	0x030FF2	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x030FF2	0x030FF6	instrucao_remontada	Queda do fluxo de 0x030FEE (movea).
+0x030FF6	0x030FF8	instrucao_remontada	Queda do fluxo de 0x030FF2 (movea).
+0x03109A	0x03109E	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x03109E	0x0310A2	instrucao_remontada	Queda do fluxo de 0x03109A (movea).
+0x0310A2	0x0310A4	instrucao_remontada	Queda do fluxo de 0x03109E (movea).
+0x031308	0x03130C	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x03130C	0x031310	instrucao_remontada	Queda do fluxo de 0x031308 (movea).
+0x031310	0x031312	instrucao_remontada	Queda do fluxo de 0x03130C (movea).
+0x031320	0x031324	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x031324	0x031326	instrucao_remontada	Queda do fluxo de 0x031320 (link).
+0x031326	0x031328	instrucao_remontada	Queda do fluxo de 0x031324 (move).
+0x031328	0x03132C	instrucao_remontada	Queda do fluxo de 0x031326 (move).
+0x03132C	0x03132E	instrucao_remontada	Queda do fluxo de 0x031328 (jsr).
+0x03132E	0x031330	instrucao_remontada	Queda do fluxo de 0x03132C (unlk).
+0x031330	0x031334	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031334	0x031338	instrucao_remontada	Queda do fluxo de 0x031330 (movea).
+0x031338	0x03133A	instrucao_remontada	Queda do fluxo de 0x031334 (movea).
+0x031568	0x03156C	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x03156C	0x031570	instrucao_remontada	Queda do fluxo de 0x031568 (movea).
+0x031570	0x031572	instrucao_remontada	Queda do fluxo de 0x03156C (movea).
+0x03161E	0x031622	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031622	0x031626	instrucao_remontada	Queda do fluxo de 0x03161E (movea).
+0x031626	0x031628	instrucao_remontada	Queda do fluxo de 0x031622 (movea).
+0x031740	0x031744	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031744	0x031748	instrucao_remontada	Queda do fluxo de 0x031740 (movea).
+0x031748	0x03174A	instrucao_remontada	Queda do fluxo de 0x031744 (movea).
+0x03185E	0x031862	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031862	0x031866	instrucao_remontada	Queda do fluxo de 0x03185E (movea).
+0x031866	0x031868	instrucao_remontada	Queda do fluxo de 0x031862 (movea).
+0x031A1E	0x031A22	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031A22	0x031A26	instrucao_remontada	Queda do fluxo de 0x031A1E (movea).
+0x031A26	0x031A28	instrucao_remontada	Queda do fluxo de 0x031A22 (movea).
+0x031B7C	0x031B80	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031B80	0x031B84	instrucao_remontada	Queda do fluxo de 0x031B7C (movea).
+0x031B84	0x031B86	instrucao_remontada	Queda do fluxo de 0x031B80 (movea).
+0x031DAA	0x031DAE	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x031DAE	0x031DB2	instrucao_remontada	Queda do fluxo de 0x031DAA (movea).
+0x031DB2	0x031DB4	instrucao_remontada	Queda do fluxo de 0x031DAE (movea).
+0x032090	0x032094	instrucao_remontada	Seletor 14 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x032090.
+0x032094	0x032098	instrucao_remontada	Queda do fluxo de 0x032090 (movea).
+0x032098	0x03209A	instrucao_remontada	Queda do fluxo de 0x032094 (movea).
+0x0321CA	0x0321CE	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x0321CE	0x0321D2	instrucao_remontada	Queda do fluxo de 0x0321CA (movea).
+0x0321D2	0x0321D4	instrucao_remontada	Queda do fluxo de 0x0321CE (movea).
+0x0321E0	0x0321E4	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x0321E4	0x0321E6	instrucao_remontada	Queda do fluxo de 0x0321E0 (link).
+0x0321E6	0x0321EA	instrucao_remontada	Queda do fluxo de 0x0321E4 (move).
+0x0321EA	0x0321EE	instrucao_remontada	Queda do fluxo de 0x0321E6 (movea).
+0x0321EE	0x0321F2	instrucao_remontada	Queda do fluxo de 0x0321EA (move).
+0x0321F2	0x0321F4	instrucao_remontada	Queda do fluxo de 0x0321EE (cmp).
+0x0321F4	0x0321F6	instrucao_remontada	Queda do fluxo de 0x0321F2 (seq).
+0x0321F6	0x0321F8	instrucao_remontada	Queda do fluxo de 0x0321F4 (neg).
+0x0321F8	0x0321FC	instrucao_remontada	Queda do fluxo de 0x0321F6 (move).
+0x0321FC	0x0321FE	instrucao_remontada	Queda do fluxo de 0x0321F8 (move).
+0x0321FE	0x032200	instrucao_remontada	Queda do fluxo de 0x0321FC (unlk).
+0x032200	0x032204	instrucao_remontada	Invólucro de despacho carrega ponteiro de baixo endereço $2050, lê slot em A1 e usa JMP A1.
+0x032204	0x032208	instrucao_remontada	Queda do fluxo de 0x032200 (movea).
+0x032208	0x03220A	instrucao_remontada	Queda do fluxo de 0x032204 (movea).
+0x03234E	0x032352	instrucao_remontada	Seletor 13 em Trap A0DD. Word assinada relativa à base 0x02CDA8 aponta a 0x03234E.
+0x032352	0x032356	instrucao_remontada	Queda do fluxo de 0x03234E (movea).
+0x032356	0x032358	instrucao_remontada	Queda do fluxo de 0x032352 (movea).
+0x0324F2	0x032500	zeros	Prefixo nulo antes de entrada com prólogo ou invólucro de chamada comprovado.
+0x032500	0x032504	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x032504	0x032506	instrucao_remontada	Queda do fluxo de 0x032500 (link).
+0x032506	0x03250A	instrucao_remontada	Queda do fluxo de 0x032504 (subq).
+0x03250A	0x03250E	instrucao_remontada	Queda do fluxo de 0x032506 (pea).
+0x03250E	0x032512	instrucao_remontada	Queda do fluxo de 0x03250A (move).
+0x032512	0x032514	instrucao_remontada	Queda do fluxo de 0x03250E (jsr).
+0x032514	0x032516	instrucao_remontada	Queda do fluxo de 0x032512 (move).
+0x032516	0x032518	instrucao_remontada	Queda do fluxo de 0x032514 (unlk).
+0x032530	0x032536	instrucao_remontada	Destino direto de 0x03250E (jsr).
+0x032FB6	0x032FBA	instrucao_remontada	Prólogo LINK/MOVEM e parâmetros na pilha após RTS. A rotina lê globais de Toolbox em $02B6 e chama auxiliares por BSR e traps. Chamador externo em aberto.
+0x032FBA	0x032FBE	instrucao_remontada	Queda do fluxo de 0x032FB6 (link).
+0x032FBE	0x032FC2	instrucao_remontada	Queda do fluxo de 0x032FBA (movem).
+0x032FC2	0x032FC6	instrucao_remontada	Queda do fluxo de 0x032FBE (movea).
+0x032FC6	0x032FCA	instrucao_remontada	Queda do fluxo de 0x032FC2 (movea).
+0x032FCA	0x032FCE	instrucao_remontada	Queda do fluxo de 0x032FC6 (movea).
+0x032FCE	0x032FD0	instrucao_remontada	Queda do fluxo de 0x032FCA (movea).
+0x032FD0	0x032FD4	instrucao_remontada	Queda do fluxo de 0x032FCE (clr).
+0x032FD4	0x032FD8	instrucao_remontada	Queda do fluxo de 0x032FD0 (clr).
+0x032FD8	0x032FDC	instrucao_remontada	Queda do fluxo de 0x032FD4 (movea).
+0x032FDC	0x032FDE	instrucao_remontada	Queda do fluxo de 0x032FD8 (bsr).
+0x032FDE	0x032FE2	instrucao_remontada	Queda do fluxo de 0x032FDC (move).
+0x032FE2	0x032FE6	instrucao_remontada	Queda do fluxo de 0x032FDE (cmpi).
+0x032FE6	0x032FEA	instrucao_remontada	Queda do fluxo de 0x032FE2 (beq).
+0x032FEA	0x032FEE	instrucao_remontada	Queda do fluxo de 0x032FE6 (cmpi).
+0x032FEE	0x032FF2	instrucao_remontada	Queda do fluxo de 0x032FEA (beq).
+0x032FF2	0x032FF4	instrucao_remontada	Queda do fluxo de 0x032FEE (cmpi).
+0x032FF4	0x032FF8	instrucao_remontada	Queda do fluxo de 0x032FF2 (beq).
+0x032FF8	0x032FFC	instrucao_remontada	Destino direto de 0x032FF2 (beq).
+0x032FFC	0x033000	instrucao_remontada	Queda do fluxo de 0x032FF8 (movea).
+0x033000	0x033004	instrucao_remontada	Queda do fluxo de 0x032FFC (cmpa).
+0x033004	0x033008	instrucao_remontada	Queda do fluxo de 0x033000 (bne).
+0x033008	0x03300C	instrucao_remontada	Queda do fluxo de 0x033004 (move).
+0x03300C	0x033010	instrucao_remontada	Queda do fluxo de 0x033008 (bsr).
+0x033010	0x033014	instrucao_remontada	Queda do fluxo de 0x03300C (movea).
+0x033014	0x033018	instrucao_remontada	Queda do fluxo de 0x033010 (bsr).
+0x033018	0x03301C	instrucao_remontada	Queda do fluxo de 0x033014 (movea).
+0x03301C	0x033020	instrucao_remontada	Destino direto de 0x032FE2 (beq).
+0x033020	0x033024	instrucao_remontada	Queda do fluxo de 0x03301C (move).
+0x033024	0x033028	instrucao_remontada	Queda do fluxo de 0x033020 (andi).
+0x033028	0x03302C	instrucao_remontada	Queda do fluxo de 0x033024 (move).
+0x03302C	0x033030	instrucao_remontada	Queda do fluxo de 0x033028 (andi).
+0x033030	0x033032	instrucao_remontada	Queda do fluxo de 0x03302C (beq).
+0x033032	0x033036	instrucao_remontada	Queda do fluxo de 0x033030 (clr).
+0x033036	0x03303A	instrucao_remontada	Queda do fluxo de 0x033032 (cmpi).
+0x03303A	0x03303E	instrucao_remontada	Queda do fluxo de 0x033036 (beq).
+0x03303E	0x033042	instrucao_remontada	Queda do fluxo de 0x03303A (cmpi).
+0x033042	0x033046	instrucao_remontada	Queda do fluxo de 0x03303E (beq).
+0x033046	0x03304A	instrucao_remontada	Queda do fluxo de 0x033042 (cmpi).
+0x03304A	0x03304E	instrucao_remontada	Queda do fluxo de 0x033046 (beq).
+0x03304E	0x033052	instrucao_remontada	Queda do fluxo de 0x03304A (cmpi).
+0x033052	0x033056	instrucao_remontada	Queda do fluxo de 0x03304E (beq).
+0x033056	0x03305A	instrucao_remontada	Queda do fluxo de 0x033052 (cmpi).
+0x03305A	0x03305E	instrucao_remontada	Queda do fluxo de 0x033056 (beq).
+0x03305E	0x033062	instrucao_remontada	Queda do fluxo de 0x03305A (cmpi).
+0x033062	0x033066	instrucao_remontada	Queda do fluxo de 0x03305E (beq).
+0x033066	0x03306A	instrucao_remontada	Destino direto de 0x033036 (beq).
+0x03306A	0x03306E	instrucao_remontada	Queda do fluxo de 0x033066 (move).
+0x03306E	0x033072	instrucao_remontada	Destino direto de 0x03303E (beq).
+0x033072	0x033076	instrucao_remontada	Queda do fluxo de 0x03306E (tst).
+0x033076	0x03307A	instrucao_remontada	Queda do fluxo de 0x033072 (beq).
+0x03307A	0x03307E	instrucao_remontada	Queda do fluxo de 0x033076 (move).
+0x03307E	0x033080	instrucao_remontada	Destino direto de 0x033046 (beq).
+0x033080	0x033084	instrucao_remontada	Queda do fluxo de 0x03307E (clr).
+0x033084	0x033088	instrucao_remontada	Queda do fluxo de 0x033080 (move).
+0x033088	0x03308C	instrucao_remontada	Queda do fluxo de 0x033084 (bsr).
+0x03308C	0x033090	instrucao_remontada	Destino direto de 0x03304E (beq).
+0x033090	0x033094	instrucao_remontada	Queda do fluxo de 0x03308C (movea).
+0x033094	0x033096	instrucao_remontada	Queda do fluxo de 0x033090 (move).
+0x033096	0x03309A	instrucao_remontada	Queda do fluxo de 0x033094 (addq).
+0x03309A	0x03309E	instrucao_remontada	Queda do fluxo de 0x033096 (cmpi).
+0x03309E	0x0330A2	instrucao_remontada	Queda do fluxo de 0x03309A (bne).
+0x0330A2	0x0330A4	trap_line_a	Queda do fluxo de 0x03309E (move).
+0x0330A4	0x0330A6	instrucao_remontada	Destino direto de 0x03306A (bra).
+0x0330A6	0x0330AA	instrucao_remontada	Queda do fluxo de 0x0330A4 (move).
+0x0330AA	0x0330AE	instrucao_remontada	Destino direto de 0x03302C (beq).
+0x0330AE	0x0330B2	instrucao_remontada	Queda do fluxo de 0x0330AA (movea).
+0x0330B2	0x0330B4	instrucao_remontada	Queda do fluxo de 0x0330AE (move).
+0x0330B4	0x0330B8	instrucao_remontada	Queda do fluxo de 0x0330B2 (addq).
+0x0330B8	0x0330BC	instrucao_remontada	Queda do fluxo de 0x0330B4 (cmpi).
+0x0330BC	0x0330C0	instrucao_remontada	Queda do fluxo de 0x0330B8 (beq).
+0x0330C0	0x0330C4	instrucao_remontada	Queda do fluxo de 0x0330BC (cmpi).
+0x0330C4	0x0330C8	instrucao_remontada	Queda do fluxo de 0x0330C0 (beq).
+0x0330C8	0x0330CA	instrucao_remontada	Queda do fluxo de 0x0330C4 (cmpi).
+0x0330CA	0x0330CE	instrucao_remontada	Queda do fluxo de 0x0330C8 (bne).
+0x0330CE	0x0330D2	instrucao_remontada	Destino direto de 0x0330C8 (bne).
+0x0330D2	0x0330D6	instrucao_remontada	Queda do fluxo de 0x0330CE (cmpi).
+0x0330D6	0x0330DA	instrucao_remontada	Queda do fluxo de 0x0330D2 (beq).
+0x0330DA	0x0330DC	instrucao_remontada	Queda do fluxo de 0x0330D6 (cmpi).
+0x0330DC	0x0330E0	instrucao_remontada	Queda do fluxo de 0x0330DA (bne).
+0x0330E0	0x0330E4	instrucao_remontada	Queda do fluxo de 0x0330DC (move).
+0x0330E4	0x0330E6	instrucao_remontada	Queda do fluxo de 0x0330E0 (andi).
+0x0330E6	0x0330EA	instrucao_remontada	Queda do fluxo de 0x0330E4 (lsr).
+0x0330EA	0x0330EC	instrucao_remontada	Queda do fluxo de 0x0330E6 (cmpi).
+0x0330EC	0x0330F0	instrucao_remontada	Queda do fluxo de 0x0330EA (bne).
+0x0330F0	0x0330F4	instrucao_remontada	Queda do fluxo de 0x0330EC (move).
+0x0330F4	0x0330F8	instrucao_remontada	Destino direto de 0x0330DA (bne).
+0x0330F8	0x0330FC	instrucao_remontada	Queda do fluxo de 0x0330F4 (cmpi).
+0x0330FC	0x033100	instrucao_remontada	Queda do fluxo de 0x0330F8 (bne).
+0x033100	0x033104	instrucao_remontada	Queda do fluxo de 0x0330FC (movea).
+0x033104	0x033108	instrucao_remontada	Queda do fluxo de 0x033100 (bsr).
+0x033108	0x03310A	instrucao_remontada	Queda do fluxo de 0x033104 (cmpi).
+0x03310A	0x03310E	instrucao_remontada	Queda do fluxo de 0x033108 (beq).
+0x03310E	0x033110	instrucao_remontada	Queda do fluxo de 0x03310A (cmpi).
+0x033110	0x033114	instrucao_remontada	Queda do fluxo de 0x03310E (beq).
+0x033114	0x033118	instrucao_remontada	Queda do fluxo de 0x033110 (cmpi).
+0x033118	0x03311C	instrucao_remontada	Queda do fluxo de 0x033114 (beq).
+0x03311C	0x033120	instrucao_remontada	Queda do fluxo de 0x033118 (cmpi).
+0x033120	0x033124	instrucao_remontada	Queda do fluxo de 0x03311C (beq).
+0x033124	0x033128	instrucao_remontada	Queda do fluxo de 0x033120 (cmpi).
+0x033128	0x03312C	instrucao_remontada	Queda do fluxo de 0x033124 (beq).
+0x03312C	0x033130	instrucao_remontada	Queda do fluxo de 0x033128 (cmpi).
+0x033130	0x033134	instrucao_remontada	Queda do fluxo de 0x03312C (beq).
+0x033134	0x033136	instrucao_remontada	Queda do fluxo de 0x033130 (movea).
+0x033136	0x03313A	instrucao_remontada	Queda do fluxo de 0x033134 (movea).
+0x03313A	0x03313E	instrucao_remontada	Queda do fluxo de 0x033136 (move).
+0x03313E	0x033142	instrucao_remontada	Queda do fluxo de 0x03313A (sub).
+0x033142	0x033144	instrucao_remontada	Queda do fluxo de 0x03313E (bne).
+0x033144	0x033148	instrucao_remontada	Queda do fluxo de 0x033142 (move).
+0x033148	0x03314C	instrucao_remontada	Queda do fluxo de 0x033144 (cmpi).
+0x03314C	0x033150	instrucao_remontada	Queda do fluxo de 0x033148 (beq).
+0x033150	0x033154	instrucao_remontada	Queda do fluxo de 0x03314C (move).
+0x033154	0x033158	instrucao_remontada	Queda do fluxo de 0x033150 (bsr).
+0x033158	0x03315A	instrucao_remontada	Destino direto de 0x03313E (bne).
+0x03315A	0x03315C	instrucao_remontada	Queda do fluxo de 0x033158 (move).
+0x03315C	0x033160	instrucao_remontada	Queda do fluxo de 0x03315A (move).
+0x033160	0x033164	instrucao_remontada	Queda do fluxo de 0x03315C (move).
+0x033164	0x033168	instrucao_remontada	Queda do fluxo de 0x033160 (bne).
+0x033168	0x03316C	instrucao_remontada	Queda do fluxo de 0x033164 (move).
+0x03316C	0x033170	instrucao_remontada	Queda do fluxo de 0x033168 (cmp).
+0x033170	0x033172	instrucao_remontada	Queda do fluxo de 0x03316C (bne).
+0x033172	0x033178	instrucao_remontada	Queda do fluxo de 0x033170 (clr).
+0x033178	0x03317C	instrucao_remontada	Queda do fluxo de 0x033172 (move).
+0x03317C	0x03317E	trap_line_a	Queda do fluxo de 0x033178 (move).
+0x03317E	0x033180	instrucao_remontada	Queda do fluxo de 0x03317C (trap).
+0x033180	0x033182	instrucao_remontada	Queda do fluxo de 0x03317E (movea).
+0x033182	0x033184	instrucao_remontada	Queda do fluxo de 0x033180 (addq).
+0x033184	0x033186	instrucao_remontada	Queda do fluxo de 0x033182 (subq).
+0x033186	0x033188	instrucao_remontada	Queda do fluxo de 0x033184 (move).
+0x033188	0x03318E	instrucao_remontada	Queda do fluxo de 0x033186 (clr).
+0x03318E	0x033190	trap_line_a	Queda do fluxo de 0x033188 (move).
+0x033190	0x033192	instrucao_remontada	Queda do fluxo de 0x03318E (trap).
+0x033192	0x033196	instrucao_remontada	Queda do fluxo de 0x033190 (move).
+0x033196	0x03319A	instrucao_remontada	Queda do fluxo de 0x033192 (cmpi).
+0x03319A	0x03319E	instrucao_remontada	Queda do fluxo de 0x033196 (bne).
+0x03319E	0x0331A0	trap_line_a	Queda do fluxo de 0x03319A (move).
+0x0331A0	0x0331A2	instrucao_remontada	Destino direto de 0x033160 (bne).
+0x0331A2	0x0331A4	instrucao_remontada	Queda do fluxo de 0x0331A0 (move).
+0x0331A4	0x0331A8	instrucao_remontada	Queda do fluxo de 0x0331A2 (move).
+0x0331A8	0x0331AA	trap_line_a	Queda do fluxo de 0x0331A4 (move).
+0x0331AA	0x0331AC	instrucao_remontada	Queda do fluxo de 0x0331A8 (trap).
+0x0331AC	0x0331B0	instrucao_remontada	Queda do fluxo de 0x0331AA (move).
+0x0331B0	0x0331B2	instrucao_remontada	Queda do fluxo de 0x0331AC (cmpi).
+0x0331B2	0x0331B6	instrucao_remontada	Queda do fluxo de 0x0331B0 (beq).
+0x0331B6	0x0331BA	instrucao_remontada	Queda do fluxo de 0x0331B2 (movea).
+0x0331BA	0x0331BE	instrucao_remontada	Queda do fluxo de 0x0331B6 (move).
+0x0331BE	0x0331C0	instrucao_remontada	Queda do fluxo de 0x0331BA (move).
+0x0331C0	0x0331C4	instrucao_remontada	Destino direto de 0x0330F8 (bne).
+0x0331C4	0x0331C6	instrucao_remontada	Queda do fluxo de 0x0331C0 (cmpi).
+0x0331C6	0x0331CA	instrucao_remontada	Queda do fluxo de 0x0331C4 (beq).
+0x0331CA	0x0331CE	instrucao_remontada	Queda do fluxo de 0x0331C6 (move).
+0x0331CE	0x0331D0	instrucao_remontada	Queda do fluxo de 0x0331CA (bsr).
+0x0331D0	0x0331D2	instrucao_remontada	Queda do fluxo de 0x0331CE (bne).
+0x0331D2	0x0331D4	instrucao_remontada	Destino direto de 0x0330B8 (beq).
+0x0331D4	0x0331D8	instrucao_remontada	Queda do fluxo de 0x0331D2 (clr).
+0x0331D8	0x0331DC	instrucao_remontada	Queda do fluxo de 0x0331D4 (move).
+0x0331DC	0x0331DE	instrucao_remontada	Queda do fluxo de 0x0331D8 (bsr).
+0x0331DE	0x0331E4	instrucao_remontada	Destino direto de 0x0330A6 (bra).
+0x0331E4	0x0331E8	instrucao_remontada	Destino direto de 0x032FF4 (bra).
+0x0331E8	0x0331EA	instrucao_remontada	Queda do fluxo de 0x0331E4 (movem).
+0x0331EA	0x0331EC	instrucao_remontada	Queda do fluxo de 0x0331E8 (unlk).
+0x0331EC	0x0331F0	instrucao_remontada	Queda do fluxo de 0x0331EA (movea).
+0x0331F0	0x0331F2	instrucao_remontada	Queda do fluxo de 0x0331EC (adda).
+0x0331F2	0x0331F6	instrucao_remontada	Rotina que salva registradores após saída indireta da função anterior. Mede string Pascal com trap $A886 e compara largura, depois aplica o sufixo de elipse carregado em $03322E.
+0x0331F6	0x0331F8	instrucao_remontada	Queda do fluxo de 0x0331F2 (movem).
+0x0331F8	0x0331FA	instrucao_remontada	Queda do fluxo de 0x0331F6 (sf).
+0x0331FA	0x0331FC	instrucao_remontada	Queda do fluxo de 0x0331F8 (move).
+0x0331FC	0x0331FE	instrucao_remontada	Queda do fluxo de 0x0331FA (move).
+0x0331FE	0x033200	instrucao_remontada	Queda do fluxo de 0x0331FC (addq).
+0x033200	0x033202	instrucao_remontada	Queda do fluxo de 0x0331FE (clr).
+0x033202	0x033206	instrucao_remontada	Queda do fluxo de 0x033200 (move).
+0x033206	0x03320A	instrucao_remontada	Queda do fluxo de 0x033202 (bsr).
+0x03320A	0x03320C	instrucao_remontada	Queda do fluxo de 0x033206 (movem).
+0x03320C	0x03320E	instrucao_remontada	Queda do fluxo de 0x03320A (subq).
+0x03320E	0x033210	instrucao_remontada	Queda do fluxo de 0x03320C (move).
+0x033210	0x033212	instrucao_remontada	Queda do fluxo de 0x03320E (clr).
+0x033212	0x033214	trap_line_a	Queda do fluxo de 0x033210 (move).
+0x033214	0x033216	instrucao_remontada	Queda do fluxo de 0x033212 (trap).
+0x033216	0x03321A	instrucao_remontada	Queda do fluxo de 0x033214 (move).
+0x03321A	0x03321C	instrucao_remontada	Queda do fluxo de 0x033216 (movem).
+0x03321C	0x03321E	instrucao_remontada	Queda do fluxo de 0x03321A (cmp).
+0x03321E	0x033220	instrucao_remontada	Queda do fluxo de 0x03321C (bge).
+0x033220	0x033222	instrucao_remontada	Queda do fluxo de 0x03321E (st).
+0x033222	0x033224	instrucao_remontada	Queda do fluxo de 0x033220 (subq).
+0x033224	0x033226	instrucao_remontada	Destino direto de 0x03321C (bge).
+0x033226	0x033228	instrucao_remontada	Queda do fluxo de 0x033224 (tst).
+0x033228	0x03322A	instrucao_remontada	Queda do fluxo de 0x033226 (beq).
+0x03322A	0x03322C	instrucao_remontada	Queda do fluxo de 0x033228 (movea).
+0x03322C	0x03322E	instrucao_remontada	Queda do fluxo de 0x03322A (subq).
+0x03322E	0x033232	instrucao_remontada	Queda do fluxo de 0x03322C (move).
+0x033232	0x033234	instrucao_remontada	Queda do fluxo de 0x03322E (lea).
+0x033234	0x033238	instrucao_remontada	Destino direto de 0x033226 (beq).
+0x033238	0x03323A	instrucao_remontada	Queda do fluxo de 0x033234 (movem).
+0x03323A	0x03323E	instrucao_remontada	Destino direto de 0x033232 (bsr).
+0x03323E	0x033240	instrucao_remontada	Queda do fluxo de 0x03323A (movem).
+0x033240	0x033242	instrucao_remontada	Queda do fluxo de 0x03323E (movea).
+0x033242	0x033244	instrucao_remontada	Queda do fluxo de 0x033240 (clr).
+0x033244	0x033246	instrucao_remontada	Queda do fluxo de 0x033242 (move).
+0x033246	0x03324A	instrucao_remontada	Queda do fluxo de 0x033244 (beq).
+0x03324A	0x03324C	instrucao_remontada	Destino direto de 0x033244 (beq).
+0x03324C	0x03324E	instrucao_remontada	Queda do fluxo de 0x03324A (move).
+0x03324E	0x033252	instrucao_remontada	Queda do fluxo de 0x03324C (move).
+0x033252	0x033254	instrucao_remontada	Queda do fluxo de 0x03324E (bsr).
+0x033254	0x033256	instrucao_remontada	Queda do fluxo de 0x033252 (movea).
+0x033256	0x033258	instrucao_remontada	Queda do fluxo de 0x033254 (tst).
+0x033258	0x03325A	instrucao_remontada	Queda do fluxo de 0x033256 (beq).
+0x03325A	0x03325C	instrucao_remontada	Queda do fluxo de 0x033258 (move).
+0x03325C	0x03325E	instrucao_remontada	Queda do fluxo de 0x03325A (add).
+0x03325E	0x033262	instrucao_remontada	Destino direto de 0x033256 (beq).
+0x033262	0x033264	instrucao_remontada	Queda do fluxo de 0x03325E (movem).
+0x033264	0x033268	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x033268	0x03326C	instrucao_remontada	Queda do fluxo de 0x033264 (link).
+0x03326C	0x03326E	instrucao_remontada	Queda do fluxo de 0x033268 (movem).
+0x03326E	0x033270	instrucao_remontada	Queda do fluxo de 0x03326C (move).
+0x033270	0x033274	instrucao_remontada	Queda do fluxo de 0x03326E (move).
+0x033274	0x033278	instrucao_remontada	Queda do fluxo de 0x033270 (pea).
+0x033278	0x03327C	instrucao_remontada	Queda do fluxo de 0x033274 (pea).
+0x03327C	0x03327E	trap_line_a	Queda do fluxo de 0x033278 (pea).
+0x03327E	0x033282	instrucao_remontada	Queda do fluxo de 0x03327C (trap).
+0x033282	0x033284	instrucao_remontada	Queda do fluxo de 0x03327E (movea).
+0x033284	0x03328A	instrucao_remontada	Queda do fluxo de 0x033282 (movea).
+0x03328A	0x03328C	instrucao_remontada	Queda do fluxo de 0x033284 (cmpi).
+0x03328C	0x033290	instrucao_remontada	Queda do fluxo de 0x03328A (blt).
+0x033290	0x033292	instrucao_remontada	Queda do fluxo de 0x03328C (lea).
+0x033292	0x033294	instrucao_remontada	Queda do fluxo de 0x033290 (moveq).
+0x033294	0x033296	instrucao_remontada	Queda do fluxo de 0x033292 (moveq).
+0x0332C0	0x0332C2	instrucao_remontada	Rotina folha após RTS. Compara o byte de D1 aos códigos 28–31 e retorna D0 por RTS. Chamador externo em aberto.
+0x0332C2	0x0332C6	instrucao_remontada	Queda do fluxo de 0x0332C0 (moveq).
+0x0332C6	0x0332C8	instrucao_remontada	Queda do fluxo de 0x0332C2 (cmpi).
+0x0332C8	0x0332CC	instrucao_remontada	Queda do fluxo de 0x0332C6 (blt).
+0x0332CC	0x0332CE	instrucao_remontada	Queda do fluxo de 0x0332C8 (cmpi).
+0x0332CE	0x0332D0	instrucao_remontada	Queda do fluxo de 0x0332CC (bgt).
+0x0332D0	0x0332D2	instrucao_remontada	Destino direto de 0x0332C6 (blt).
+0x0332D2	0x0332D6	instrucao_remontada	MOVEM antes de prólogo de quadro ou de acesso a registro. Chamador externo em aberto.
+0x0332D6	0x0332DA	instrucao_remontada	Queda do fluxo de 0x0332D2 (movem).
+0x0332DA	0x0332DC	instrucao_remontada	Queda do fluxo de 0x0332D6 (movea).
+0x0332DC	0x0332E0	instrucao_remontada	Queda do fluxo de 0x0332DA (movea).
+0x0332E0	0x0332E2	instrucao_remontada	Queda do fluxo de 0x0332DC (move).
+0x0332E2	0x0332E4	instrucao_remontada	Queda do fluxo de 0x0332E0 (cmp).
+0x0332E4	0x0332E8	instrucao_remontada	Queda do fluxo de 0x0332E2 (blt).
+0x0332E8	0x0332EC	instrucao_remontada	Queda do fluxo de 0x0332E4 (move).
+0x0332EC	0x0332EE	instrucao_remontada	Queda do fluxo de 0x0332E8 (sub).
+0x0332EE	0x0332F0	instrucao_remontada	Destino direto de 0x0332E2 (blt).
+0x0332F0	0x0332F2	instrucao_remontada	Queda do fluxo de 0x0332EE (clr).
+0x0332F2	0x0332F6	instrucao_remontada	Destino direto de 0x0332EC (ble).
+0x0332F6	0x0332F8	trap_line_a	Queda do fluxo de 0x0332F2 (move).
+0x0332F8	0x0332FA	instrucao_remontada	Queda do fluxo de 0x0332F6 (trap).
+0x0332FA	0x0332FE	instrucao_remontada	Destino direto de 0x0332F0 (bra).
+0x0332FE	0x033300	instrucao_remontada	Queda do fluxo de 0x0332FA (movem).
+0x03338C	0x033390	instrucao_remontada	MOVEM antes de prólogo de quadro ou de acesso a registro. Chamador externo em aberto.
+0x033390	0x033394	instrucao_remontada	Queda do fluxo de 0x03338C (movem).
+0x033394	0x033398	instrucao_remontada	Queda do fluxo de 0x033390 (link).
+0x033398	0x03339A	trap_line_a	Queda do fluxo de 0x033394 (pea).
+0x03339A	0x03339C	instrucao_remontada	Queda do fluxo de 0x033398 (trap).
+0x03339C	0x0333A0	instrucao_remontada	Queda do fluxo de 0x03339A (move).
+0x0333A0	0x0333A2	trap_line_a	Queda do fluxo de 0x03339C (move).
+0x0333A2	0x0333A4	instrucao_remontada	Queda do fluxo de 0x0333A0 (trap).
+0x0333A4	0x0333A8	instrucao_remontada	Queda do fluxo de 0x0333A2 (move).
+0x0333A8	0x0333AC	instrucao_remontada	Queda do fluxo de 0x0333A4 (cmpi).
+0x0333AC	0x0333B0	instrucao_remontada	Queda do fluxo de 0x0333A8 (beq).
+0x0333B0	0x0333B4	instrucao_remontada	Queda do fluxo de 0x0333AC (cmpi).
+0x0333B4	0x0333B6	trap_line_a	Queda do fluxo de 0x0333B0 (beq).
+0x0333B6	0x0333B8	instrucao_remontada	Queda do fluxo de 0x0333B4 (trap).
+0x0333B8	0x0333BA	instrucao_remontada	Destino direto de 0x0333A8 (beq).
+0x0333BA	0x0333BE	instrucao_remontada	Queda do fluxo de 0x0333B8 (subq).
+0x0333BE	0x0333C0	trap_line_a	Queda do fluxo de 0x0333BA (move).
+0x0333C0	0x0333C2	instrucao_remontada	Queda do fluxo de 0x0333BE (trap).
+0x0333C2	0x0333C4	instrucao_remontada	Queda do fluxo de 0x0333C0 (movea).
+0x0333C4	0x0333C6	instrucao_remontada	Queda do fluxo de 0x0333C2 (movea).
+0x0333C6	0x0333C8	trap_line_a	Queda do fluxo de 0x0333C4 (move).
+0x0333C8	0x0333CA	instrucao_remontada	Destino direto de 0x0333B6 (bra).
+0x0333CA	0x0333CE	instrucao_remontada	Queda do fluxo de 0x0333C8 (unlk).
+0x0333CE	0x0333D0	instrucao_remontada	Queda do fluxo de 0x0333CA (movem).
+0x0333D0	0x0333D4	instrucao_remontada	Destino direto de 0x033010 (bsr).
+0x0333D4	0x0333D8	instrucao_remontada	Queda do fluxo de 0x0333D0 (movem).
+0x0333D8	0x0333DA	instrucao_remontada	Queda do fluxo de 0x0333D4 (pea).
+0x0333DA	0x0333DC	trap_line_a	Queda do fluxo de 0x0333D8 (move).
+0x0333DC	0x0333E0	instrucao_remontada	Queda do fluxo de 0x0333DA (trap).
+0x0333E0	0x0333E2	instrucao_remontada	Queda do fluxo de 0x0333DC (movem).
+0x0333E2	0x0333E6	instrucao_remontada	Rotina auxiliar salva/restaura MOVEM e chama traps de recursos usando parâmetros do quadro; retorna por RTS. Chamador externo em aberto.
+0x0333E6	0x0333E8	instrucao_remontada	Queda do fluxo de 0x0333E2 (movem).
+0x0333E8	0x0333EA	instrucao_remontada	Queda do fluxo de 0x0333E6 (move).
+0x0333EA	0x0333EE	instrucao_remontada	Queda do fluxo de 0x0333E8 (move).
+0x0333EE	0x0333F2	instrucao_remontada	Queda do fluxo de 0x0333EA (pea).
+0x0333F2	0x0333F6	instrucao_remontada	Queda do fluxo de 0x0333EE (pea).
+0x0333F6	0x0333F8	trap_line_a	Queda do fluxo de 0x0333F2 (pea).
+0x0333F8	0x0333FC	instrucao_remontada	Queda do fluxo de 0x0333F6 (trap).
+0x0333FC	0x0333FE	trap_line_a	Queda do fluxo de 0x0333F8 (move).
+0x0333FE	0x033402	instrucao_remontada	Queda do fluxo de 0x0333FC (trap).
+0x033402	0x033404	instrucao_remontada	Queda do fluxo de 0x0333FE (movem).
+0x033454	0x033458	instrucao_remontada	Prólogo LINK A6 com alocação de quadro e acesso a argumentos ou salvamento de registradores. Chamador externo em aberto.
+0x033458	0x03345C	instrucao_remontada	Queda do fluxo de 0x033454 (link).
+0x03345C	0x03345E	instrucao_remontada	Queda do fluxo de 0x033458 (movem).
+0x03345E	0x033460	instrucao_remontada	Queda do fluxo de 0x03345C (move).
+0x033460	0x033464	instrucao_remontada	Queda do fluxo de 0x03345E (move).
+0x033464	0x033468	instrucao_remontada	Queda do fluxo de 0x033460 (pea).
+0x033468	0x03346C	instrucao_remontada	Queda do fluxo de 0x033464 (pea).
+0x03346C	0x03346E	trap_line_a	Queda do fluxo de 0x033468 (pea).
+0x03346E	0x033472	instrucao_remontada	Queda do fluxo de 0x03346C (trap).
+0x033472	0x033476	instrucao_remontada	Queda do fluxo de 0x03346E (move).
+0x033476	0x033478	trap_line_a	Queda do fluxo de 0x033472 (move).
+0x033478	0x03347C	instrucao_remontada	Queda do fluxo de 0x033476 (trap).
+0x03347C	0x03347E	trap_line_a	Queda do fluxo de 0x033478 (movea).
+0x03347E	0x033482	instrucao_remontada	Queda do fluxo de 0x03347C (trap).
+0x033482	0x033484	instrucao_remontada	Queda do fluxo de 0x03347E (move).
+0x033484	0x033486	trap_line_a	Queda do fluxo de 0x033482 (clr).
+0x033486	0x03348A	instrucao_remontada	Queda do fluxo de 0x033484 (trap).
+0x03348A	0x03348C	instrucao_remontada	Queda do fluxo de 0x033486 (movem).
+0x03348C	0x03348E	instrucao_remontada	Queda do fluxo de 0x03348A (unlk).
+0x0335BC	0x0335C0	instrucao_remontada	Destino direto do BSR em $033100 e rotina com MOVEM e trap $A9D1.
+0x0335C0	0x0335C4	instrucao_remontada	Queda do fluxo de 0x0335BC (movem).
+0x0335C4	0x0335C6	instrucao_remontada	Queda do fluxo de 0x0335C0 (movea).
+0x0335C6	0x0335CA	instrucao_remontada	Queda do fluxo de 0x0335C4 (movea).
+0x0335CA	0x0335CC	instrucao_remontada	Queda do fluxo de 0x0335C6 (move).
+0x0335CC	0x0335CE	instrucao_remontada	Queda do fluxo de 0x0335CA (ext).
+0x0335CE	0x0335D2	instrucao_remontada	Queda do fluxo de 0x0335CC (move).
+0x0335D2	0x0335D4	instrucao_remontada	Queda do fluxo de 0x0335CE (move).
+0x0335D4	0x0335D6	instrucao_remontada	Queda do fluxo de 0x0335D2 (ext).
+0x0335D6	0x0335D8	instrucao_remontada	Queda do fluxo de 0x0335D4 (move).
+0x0335D8	0x0335DA	trap_line_a	Queda do fluxo de 0x0335D6 (move).
+0x0335DA	0x0335DE	instrucao_remontada	Queda do fluxo de 0x0335D8 (trap).
+0x0335DE	0x0335E0	instrucao_remontada	Queda do fluxo de 0x0335DA (movem).
+0x0335E0	0x0335F0	tabela	Constantes de quatro words por registro. PEA em $032D9C/$032DA0 aponta $0335E0 e PEA $032D6A/$0333D4 aponta $0335E8. Tipos individuais em aberto.
+0x0335F0	0x0335F4	string_pascal	Texto Pascal carregado por LEA em $03322E e passado ao processamento de texto.
+0x0337C4	0x0337D4	tabela	Caixa de substituição 1 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0337D4	0x0337E4	tabela	Caixa de substituição 1 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0337E4	0x0337F4	tabela	Caixa de substituição 1 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0337F4	0x033804	tabela	Caixa de substituição 1 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033804	0x033814	tabela	Caixa de substituição 2 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033814	0x033824	tabela	Caixa de substituição 2 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033824	0x033834	tabela	Caixa de substituição 2 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033834	0x033844	tabela	Caixa de substituição 2 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033844	0x033854	tabela	Caixa de substituição 3 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033854	0x033864	tabela	Caixa de substituição 3 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033864	0x033874	tabela	Caixa de substituição 3 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033874	0x033884	tabela	Caixa de substituição 3 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033884	0x033894	tabela	Caixa de substituição 4 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033894	0x0338A4	tabela	Caixa de substituição 4 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338A4	0x0338B4	tabela	Caixa de substituição 4 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338B4	0x0338C4	tabela	Caixa de substituição 4 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338C4	0x0338D4	tabela	Caixa de substituição 5 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338D4	0x0338E4	tabela	Caixa de substituição 5 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338E4	0x0338F4	tabela	Caixa de substituição 5 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0338F4	0x033904	tabela	Caixa de substituição 5 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033904	0x033914	tabela	Caixa de substituição 6 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033914	0x033924	tabela	Caixa de substituição 6 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033924	0x033934	tabela	Caixa de substituição 6 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033934	0x033944	tabela	Caixa de substituição 6 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033944	0x033954	tabela	Caixa de substituição 7 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033954	0x033964	tabela	Caixa de substituição 7 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033964	0x033974	tabela	Caixa de substituição 7 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033974	0x033984	tabela	Caixa de substituição 7 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033984	0x033994	tabela	Caixa de substituição 8 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033994	0x0339A4	tabela	Caixa de substituição 8 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0339A4	0x0339B4	tabela	Caixa de substituição 8 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x0339B4	0x0339C4	tabela	Caixa de substituição 8 de 8. Cada uma tem 64 entradas de 4 bits. LEA $033784, máscara de seis bits em $03378E, leitura indexada em $033794, avanço de 64 bytes em $0337A2.
+0x033A04	0x033A14	tabela	Permutação descrita por índices de bits. LEA $033718. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A14	0x033A24	tabela	Permutação descrita por índices de bits. LEA $033718. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A24	0x033A34	tabela	Permutação descrita por índices de bits. LEA $033718. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A34	0x033A44	tabela	Permutação descrita por índices de bits. LEA $033718. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A44	0x033A46	tabela	Permutação descrita por índices de bits. LEA $033718. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A46	0x033A56	tabela	Permutação descrita por índices de bits. LEA $033AF6. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A56	0x033A66	tabela	Permutação descrita por índices de bits. LEA $033AF6. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A66	0x033A76	tabela	Permutação descrita por índices de bits. LEA $033AF6. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A76	0x033A80	tabela	Permutação descrita por índices de bits. LEA $033AF6. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A80	0x033A90	tabela	Permutação descrita por índices de bits. sequência adjacente de seleção de bits. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033A90	0x033AA0	tabela	Permutação descrita por índices de bits. sequência adjacente de seleção de bits. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AA0	0x033AB0	tabela	Permutação descrita por índices de bits. sequência adjacente de seleção de bits. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AB0	0x033AB2	tabela	Permutação descrita por índices de bits. sequência adjacente de seleção de bits. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AB2	0x033AC2	tabela	Permutação descrita por índices de bits. LEA $0337B2. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AC2	0x033AD2	tabela	Permutação descrita por índices de bits. LEA $0337B2. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AD2	0x033AD3	tabela	Permutação descrita por índices de bits. LEA $0337B2. Consumidor $0339D0 lê o índice, intercala os registradores com 0xFF e termina com 0xFE.
+0x033AD3	0x033ADC	zeros	Alinhamento nulo depois do marcador 0xFE da última tabela de permutação.
+0x03B59E	0x03B5A0	tabela	Seletor 0 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B622.
+0x03B5A0	0x03B5A2	tabela	Seletor 1 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B62A.
+0x03B5A2	0x03B5A4	tabela	Seletor 2 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B62E.
+0x03B5A4	0x03B5A6	tabela	Seletor 3 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B638.
+0x03B5A6	0x03B5A8	tabela	Seletor 4 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B64A.
+0x03B5A8	0x03B5AA	tabela	Seletor 5 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B666.
+0x03B5AA	0x03B5AC	tabela	Seletor 6 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B678.
+0x03B5AC	0x03B5AE	tabela	Seletor 7 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B698.
+0x03B5AE	0x03B5B0	tabela	Seletor 8 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B6A2.
+0x03B5B0	0x03B5B2	tabela	Seletor 9 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5EA.
+0x03B5B2	0x03B5B4	tabela	Seletor 10 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5FC.
+0x03B5B4	0x03B5B6	tabela	Seletor 11 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5CE.
+0x03B5B6	0x03B5B8	tabela	Seletor 12 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5BE.
+0x03B5B8	0x03B5BA	tabela	Seletor 13 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5BE.
+0x03B5BA	0x03B5BC	tabela	Seletor 14 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5BE.
+0x03B5BC	0x03B5BE	tabela	Seletor 15 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B5BE.
+0x03B62A	0x03B62C	trap_line_a	Seletor 1 em despacho serial. Word assinada relativa à base 0x03B59E aponta a 0x03B62A.
+0x03C074	0x03C076	tabela	Seletor 0 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C382. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C076	0x03C078	tabela	Seletor 1 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C386. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C078	0x03C07A	tabela	Seletor 2 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C38A. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C07A	0x03C07C	tabela	Seletor 3 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C38E. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C07C	0x03C07E	tabela	Seletor 4 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C392. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C07E	0x03C080	tabela	Seletor 5 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C396. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C080	0x03C082	tabela	Seletor 6 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C39C. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C082	0x03C084	tabela	Seletor 7 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3A6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C084	0x03C086	tabela	Seletor 8 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3A8. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C086	0x03C088	tabela	Seletor 9 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3B2. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C088	0x03C08A	tabela	Seletor 10 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3B4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C08A	0x03C08C	tabela	Seletor 11 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3BE. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C08C	0x03C08E	tabela	Seletor 12 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3CA. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C08E	0x03C090	tabela	Seletor 13 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3D4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C090	0x03C092	tabela	Seletor 14 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3E0. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C092	0x03C094	tabela	Seletor 15 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3E6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C094	0x03C096	tabela	Seletor 16 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2BA. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C096	0x03C098	tabela	Seletor 17 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2C4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C098	0x03C09A	tabela	Seletor 18 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2CE. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C09A	0x03C09C	tabela	Seletor 19 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2DA. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C09C	0x03C09E	tabela	Seletor 20 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2E6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C09E	0x03C0A0	tabela	Seletor 21 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2F0. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0A0	0x03C0A2	tabela	Seletor 22 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2FC. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0A2	0x03C0A4	tabela	Seletor 23 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C318. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0A4	0x03C0A6	tabela	Seletor 24 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C322. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0A6	0x03C0A8	tabela	Seletor 25 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C32E. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0A8	0x03C0AA	tabela	Seletor 26 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C340. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0AA	0x03C0AC	tabela	Seletor 27 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C356. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0AC	0x03C0AE	tabela	Seletor 28 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C334. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0AE	0x03C0B0	tabela	Seletor 29 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C362. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0B0	0x03C0B2	tabela	Seletor 30 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C36C. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C0B2	0x03C0B4	tabela	Seletor 31 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C378. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2C4	0x03C2C6	instrucao_remontada	Seletor 17 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2C4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2C6	0x03C2CA	instrucao_remontada	Queda do fluxo de 0x03C2C4 (move).
+0x03C2CA	0x03C2CC	instrucao_remontada	Queda do fluxo de 0x03C2C6 (jsr).
+0x03C2CC	0x03C2CE	instrucao_remontada	Queda do fluxo de 0x03C2CA (addq).
+0x03C2CE	0x03C2D0	instrucao_remontada	Seletor 18 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2CE. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2D0	0x03C2D2	instrucao_remontada	Queda do fluxo de 0x03C2CE (move).
+0x03C2D2	0x03C2D6	instrucao_remontada	Queda do fluxo de 0x03C2D0 (move).
+0x03C2D6	0x03C2D8	instrucao_remontada	Queda do fluxo de 0x03C2D2 (jsr).
+0x03C2D8	0x03C2DA	instrucao_remontada	Queda do fluxo de 0x03C2D6 (addq).
+0x03C2DA	0x03C2DC	instrucao_remontada	Seletor 19 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2DA. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2DC	0x03C2DE	instrucao_remontada	Queda do fluxo de 0x03C2DA (move).
+0x03C2DE	0x03C2E2	instrucao_remontada	Queda do fluxo de 0x03C2DC (move).
+0x03C2E2	0x03C2E4	instrucao_remontada	Queda do fluxo de 0x03C2DE (jsr).
+0x03C2E4	0x03C2E6	instrucao_remontada	Queda do fluxo de 0x03C2E2 (addq).
+0x03C2E6	0x03C2E8	instrucao_remontada	Seletor 20 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2E6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2E8	0x03C2EC	instrucao_remontada	Queda do fluxo de 0x03C2E6 (move).
+0x03C2EC	0x03C2EE	instrucao_remontada	Queda do fluxo de 0x03C2E8 (jsr).
+0x03C2EE	0x03C2F0	instrucao_remontada	Queda do fluxo de 0x03C2EC (addq).
+0x03C2F0	0x03C2F2	instrucao_remontada	Seletor 21 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C2F0. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C2F2	0x03C2F4	instrucao_remontada	Queda do fluxo de 0x03C2F0 (move).
+0x03C2F4	0x03C2F8	instrucao_remontada	Queda do fluxo de 0x03C2F2 (move).
+0x03C318	0x03C31A	instrucao_remontada	Seletor 23 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C318. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C31A	0x03C31E	instrucao_remontada	Queda do fluxo de 0x03C318 (move).
+0x03C31E	0x03C320	instrucao_remontada	Queda do fluxo de 0x03C31A (jsr).
+0x03C320	0x03C322	instrucao_remontada	Queda do fluxo de 0x03C31E (addq).
+0x03C322	0x03C324	instrucao_remontada	Seletor 24 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C322. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C324	0x03C326	instrucao_remontada	Queda do fluxo de 0x03C322 (move).
+0x03C326	0x03C32A	instrucao_remontada	Queda do fluxo de 0x03C324 (move).
+0x03C32A	0x03C32C	instrucao_remontada	Queda do fluxo de 0x03C326 (jsr).
+0x03C32C	0x03C32E	instrucao_remontada	Queda do fluxo de 0x03C32A (addq).
+0x03C32E	0x03C332	instrucao_remontada	Seletor 25 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C32E. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C332	0x03C334	instrucao_remontada	Queda do fluxo de 0x03C32E (jsr).
+0x03C334	0x03C336	instrucao_remontada	Seletor 28 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C334. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C336	0x03C338	instrucao_remontada	Queda do fluxo de 0x03C334 (move).
+0x03C338	0x03C33C	instrucao_remontada	Queda do fluxo de 0x03C336 (move).
+0x03C362	0x03C364	instrucao_remontada	Seletor 29 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C362. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C364	0x03C368	instrucao_remontada	Queda do fluxo de 0x03C362 (move).
+0x03C368	0x03C36A	instrucao_remontada	Queda do fluxo de 0x03C364 (jsr).
+0x03C36A	0x03C36C	instrucao_remontada	Queda do fluxo de 0x03C368 (addq).
+0x03C36C	0x03C36E	instrucao_remontada	Seletor 30 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C36C. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C36E	0x03C370	instrucao_remontada	Queda do fluxo de 0x03C36C (move).
+0x03C370	0x03C374	instrucao_remontada	Queda do fluxo de 0x03C36E (move).
+0x03C374	0x03C376	instrucao_remontada	Queda do fluxo de 0x03C370 (jsr).
+0x03C376	0x03C378	instrucao_remontada	Queda do fluxo de 0x03C374 (addq).
+0x03C378	0x03C37A	instrucao_remontada	Seletor 31 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C378. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C37A	0x03C37E	instrucao_remontada	Queda do fluxo de 0x03C378 (move).
+0x03C382	0x03C384	trap_line_a	Seletor 0 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C382. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C386	0x03C388	trap_line_a	Seletor 1 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C386. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C38A	0x03C38C	trap_line_a	Seletor 2 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C38A. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C38E	0x03C390	trap_line_a	Seletor 3 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C38E. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C392	0x03C394	trap_line_a	Seletor 4 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C392. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3A6	0x03C3A8	instrucao_remontada	Seletor 7 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3A6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3A8	0x03C3AA	instrucao_remontada	Seletor 8 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3A8. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3AA	0x03C3AE	instrucao_remontada	Queda do fluxo de 0x03C3A8 (move).
+0x03C3AE	0x03C3B0	instrucao_remontada	Queda do fluxo de 0x03C3AA (jsr).
+0x03C3B0	0x03C3B2	instrucao_remontada	Queda do fluxo de 0x03C3AE (addq).
+0x03C3B2	0x03C3B4	instrucao_remontada	Seletor 9 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3B2. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3B4	0x03C3B6	instrucao_remontada	Seletor 10 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3B4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3B6	0x03C3BA	instrucao_remontada	Queda do fluxo de 0x03C3B4 (move).
+0x03C3BA	0x03C3BC	instrucao_remontada	Queda do fluxo de 0x03C3B6 (jsr).
+0x03C3BC	0x03C3BE	instrucao_remontada	Queda do fluxo de 0x03C3BA (addq).
+0x03C3BE	0x03C3C0	instrucao_remontada	Seletor 11 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3BE. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3C0	0x03C3C2	instrucao_remontada	Queda do fluxo de 0x03C3BE (move).
+0x03C3C2	0x03C3C6	instrucao_remontada	Queda do fluxo de 0x03C3C0 (move).
+0x03C3C6	0x03C3C8	instrucao_remontada	Queda do fluxo de 0x03C3C2 (jsr).
+0x03C3C8	0x03C3CA	instrucao_remontada	Queda do fluxo de 0x03C3C6 (addq).
+0x03C3CA	0x03C3CC	instrucao_remontada	Seletor 12 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3CA. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3CC	0x03C3D0	instrucao_remontada	Queda do fluxo de 0x03C3CA (move).
+0x03C3D0	0x03C3D2	instrucao_remontada	Queda do fluxo de 0x03C3CC (jsr).
+0x03C3D2	0x03C3D4	instrucao_remontada	Queda do fluxo de 0x03C3D0 (addq).
+0x03C3D4	0x03C3D6	instrucao_remontada	Seletor 13 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3D4. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3D6	0x03C3DA	instrucao_remontada	Queda do fluxo de 0x03C3D4 (move).
+0x03C3DA	0x03C3DC	instrucao_remontada	Queda do fluxo de 0x03C3D6 (jsr).
+0x03C3DC	0x03C3DE	instrucao_remontada	Queda do fluxo de 0x03C3DA (addq).
+0x03C3DE	0x03C3E0	instrucao_remontada	Queda do fluxo de 0x03C3DC (movea).
+0x03C3E0	0x03C3E4	instrucao_remontada	Seletor 14 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3E0. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3E4	0x03C3E6	instrucao_remontada	Queda do fluxo de 0x03C3E0 (jsr).
+0x03C3E6	0x03C3E8	instrucao_remontada	Seletor 15 em despacho Heap. Word assinada relativa à base 0x03C074 aponta a 0x03C3E6. A tabela é idêntica à New World $039EF4, usada no trap A0A4. Na G3 os destinos começam por traps embutidos e invólucros de chamadas.
+0x03C3E8	0x03C3EC	instrucao_remontada	Queda do fluxo de 0x03C3E6 (move).
+0x03C3EC	0x03C3EE	instrucao_remontada	Queda do fluxo de 0x03C3E8 (jsr).
+0x03C3EE	0x03C3F0	instrucao_remontada	Queda do fluxo de 0x03C3EC (addq).
+0x03C3F0	0x03C3F2	instrucao_remontada	Queda do fluxo de 0x03C3EE (movea).
+0x03CB78	0x03CB7E	instrucao_remontada	Continuidade após instrução estabelecida 0x03CB74 (pea).
+0x03CD3E	0x03CD44	instrucao_remontada	Continuidade após instrução estabelecida 0x03CD3A (pea).
+0x03D63A	0x03D640	instrucao_remontada	Continuidade após instrução estabelecida 0x03D636 (pea).
+0x03FA7A	0x03FA7C	tabela	Seletor 0 em seletor-1. Word assinada relativa à base 0x03FA78 aponta a 0x03FA84.
+0x03FA7C	0x03FA7E	tabela	Seletor 1 em seletor-1. Word assinada relativa à base 0x03FA78 aponta a 0x03FA8A.
+0x03FA7E	0x03FA80	tabela	Seletor 2 em seletor-1. Word assinada relativa à base 0x03FA78 aponta a 0x03FA1C.
+0x03FA80	0x03FA82	tabela	Seletor 3 em seletor-1. Word assinada relativa à base 0x03FA78 aponta a 0x03FA9E.
+0x03FA82	0x03FA84	tabela	Seletor 4 em seletor-1. Word assinada relativa à base 0x03FA78 aponta a 0x03FA9E.

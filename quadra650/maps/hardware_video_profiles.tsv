@@ -1,0 +1,6 @@
+profile	long_at_0	slot_base_bit2_set_at_4	slot_base_fallback_at_8	byte_at_12	byte_at_13	byte_at_14	byte_at_15	evidence
+0x003B9C	0x00000000	0xFBB08000	0xFBB08000	0x0B	0x56	0x7F	0x00	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BAC	0x00000000	0xFEE08000	0xFEE08000	0x0E	0x6E	0x7F	0x00	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BBC	0x50F40000	0x50F40000	0x50F40000	0x0B	0x56	0x7F	0x00	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BDC	0xFEE08000	0xFEE08000	0xFEE08000	0x0B	0x56	0x7F	0x00	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BEC	0xF9000000	0xF9000000	0x00000000	0x09	0x46	0x7F	0x00	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8

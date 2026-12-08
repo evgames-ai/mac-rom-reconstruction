@@ -1,0 +1,148 @@
+start	end_exclusive	classification	evidence
+0x031496	0x03149A	instrucao_remontada	Destinos estáticos em 0x03148E→0x031496.
+0x03150E	0x031514	instrucao_remontada	Destinos estáticos em 0x031506→0x03150E.
+0x031984	0x03198A	instrucao_remontada	Destinos estáticos em 0x031974→0x031984.
+0x0319D0	0x0319DA	instrucao_remontada	LEA $031AA8, gravado em $06B8 por $031AAC e chamado em $0319CC.
+0x0319DA	0x0319DC	trap_line_a	Continuação do fluxo identificado por 0x031AA8→0x0319D0.
+0x031E4E	0x031E54	instrucao_remontada	LEA $031E20 e MOVEL em $031E24 registram callback para A07C.
+0x031ECC	0x031ED4	instrucao_remontada	Destinos estáticos em 0x031EC4→0x031ECC.
+0x031F76	0x031F7A	instrucao_remontada	Destinos estáticos em 0x031F6E→0x031F76.
+0x0323F0	0x0323F4	instrucao_remontada	LEA $032624 e MOVEL em $032628 publicam callback em $01A6.
+0x032C1C	0x032C22	instrucao_remontada	Destinos estáticos em 0x032C16→0x032C1C.
+0x032C44	0x032C4A	instrucao_remontada	Destinos estáticos em 0x032C22→0x032C44, 0x032C2A→0x032C44.
+0x032C7C	0x032C82	instrucao_remontada	Destinos estáticos em 0x032C4C→0x032C7C, 0x032C5E→0x032C7C.
+0x032D24	0x032D2A	instrucao_remontada	Destinos estáticos em 0x032D1E→0x032D24.
+0x032EA6	0x032EAC	instrucao_remontada	Destinos estáticos em 0x032EB8→0x032EA6.
+0x0331D0	0x0331D6	instrucao_remontada	Destinos estáticos em 0x0331BA→0x0331D0.
+0x033912	0x03391E	tabela	LEA em 0x0338D0. $0338DE aplica offset 4 ou 8, $0338E8 lê o coeficiente e $0338EE ajusta o índice. Blocos idênticos no Quadra $01C5A0–$01C5BC.
+0x03391E	0x03392E	tabela	LEA em 0x0338D8. $0338DE aplica offset 4 ou 8, $0338E8 lê o coeficiente e $0338EE ajusta o índice. Blocos idênticos no Quadra $01C5A0–$01C5BC.
+0x0373E2	0x0373E4	trap_line_a	LEA $0373D0, publicado nos campos +$56/+$5A por $0373D4/$0373D8.
+0x0373E4	0x0373E6	instrucao_remontada	Continuação do fluxo identificado por 0x0373D0→0x0373E2.
+0x03872A	0x03872E	instrucao_remontada	Destinos estáticos em 0x038716→0x03872A.
+0x038760	0x038764	instrucao_remontada	Destinos estáticos em 0x03872E→0x038760, 0x038740→0x038760, 0x038752→0x038760.
+0x038770	0x038774	instrucao_remontada	Destinos estáticos em 0x038764→0x038770, 0x03876A→0x038770.
+0x038782	0x038786	instrucao_remontada	Destinos estáticos em 0x038774→0x038782.
+0x0389B2	0x0389B6	instrucao_remontada	Destinos estáticos em 0x0389A8→0x0389B2.
+0x0389C2	0x0389C6	instrucao_remontada	Destinos estáticos em 0x0389B6→0x0389C2.
+0x0389D2	0x0389D6	instrucao_remontada	Destinos estáticos em 0x0389C6→0x0389D2.
+0x038E06	0x038E0A	instrucao_remontada	Destinos estáticos em 0x038DF8→0x038E06, 0x038E00→0x038E06.
+0x038E1A	0x038E1E	instrucao_remontada	Destinos estáticos em 0x038E0A→0x038E1A, 0x038E14→0x038E1A.
+0x038E34	0x038E3C	instrucao_remontada	Destinos estáticos em 0x038E1E→0x038E38, 0x038E32→0x038E38, 0x038E28→0x038E34.
+0x038E4E	0x038E52	instrucao_remontada	Destinos estáticos em 0x038DE0→0x038E4E, 0x038DE4→0x038E4E, 0x038DEA→0x038E4E.
+0x038E5C	0x038E60	instrucao_remontada	Destinos estáticos em 0x038E64→0x038E5C.
+0x0396D4	0x0396E0	zeros	Preenchimento nulo entre retornos e destinos de código confirmados.
+0x0396E0	0x0396E6	instrucao_remontada	Destinos estáticos em 0x0002A4→0x0396E0.
+0x03971A	0x03971E	instrucao_remontada	Destinos estáticos em 0x039704→0x03971A.
+0x039752	0x039754	instrucao_remontada	Destinos estáticos em 0x03973C→0x039752.
+0x0397D6	0x0397DA	instrucao_remontada	Destinos estáticos em 0x039784→0x0397D6.
+0x0397FA	0x0397FE	instrucao_remontada	Destinos estáticos em 0x0397F6→0x0397FA.
+0x039812	0x039816	instrucao_remontada	Destinos estáticos em 0x0397FE→0x039812.
+0x039822	0x039826	instrucao_remontada	Destinos estáticos em 0x039816→0x039822.
+0x039836	0x03983A	instrucao_remontada	Destinos estáticos em 0x039826→0x039836.
+0x03983C	0x039848	instrucao_remontada	Queda do BEQ em $03983A. Carrega 2^127 e multiplica FP1 por ele mesmo.
+0x039848	0x03984C	instrucao_remontada	Ramos $039820/$039834/$039860. FNOP inclui a palavra zero em $03984A.
+0x03984E	0x039852	instrucao_remontada	Destinos estáticos em 0x03983A→0x03984E.
+0x039854	0x039860	instrucao_remontada	Queda do BEQ em $039852. Carrega 2^-65 e multiplica FP1 por ele mesmo.
+0x039862	0x039866	instrucao_remontada	Destinos estáticos em 0x039852→0x039862.
+0x039868	0x039874	instrucao_remontada	Queda do BEQ em $039866. Carrega 1 e divide por zero.
+0x039876	0x039884	instrucao_remontada	BEQ em $039866. Carrega 1 e soma a menor magnitude normal positiva em precisão simples.
+0x03A54A	0x03A550	zeros	Preenchimento nulo entre retornos e destinos de código confirmados.
+0x03A550	0x03A556	instrucao_remontada	LEA $03A534 grava endereço em +$28(A2) por $03A538.
+0x03A556	0x03A55A	zeros	Preenchimento nulo entre retornos e destinos de código confirmados.
+0x03A5BE	0x03A5C4	instrucao_remontada	Destinos estáticos em 0x03A5B2→0x03A5BE.
+0x03A600	0x03A606	instrucao_remontada	Destinos estáticos em 0x03A5F4→0x03A600.
+0x03A97A	0x03A980	instrucao_remontada	Destinos estáticos em 0x03A96C→0x03A97A.
+0x03AA0E	0x03AA14	instrucao_remontada	Destinos estáticos em 0x03AA02→0x03AA0E.
+0x03AA5C	0x03AA62	instrucao_remontada	Destinos estáticos em 0x03AA4A→0x03AA5C, 0x03AA50→0x03AA5C, 0x03AA56→0x03AA5C.
+0x03AA78	0x03AA7E	instrucao_remontada	Destinos estáticos em 0x03AA62→0x03AA78, 0x03AA68→0x03AA78, 0x03AA6E→0x03AA78.
+0x03AC7C	0x03AC82	instrucao_remontada	Destinos estáticos em 0x03AC68→0x03AC7C, 0x03AC6E→0x03AC7C.
+0x03ACD8	0x03ACDE	instrucao_remontada	Destinos estáticos em 0x03ACC4→0x03ACD8, 0x03ACCA→0x03ACD8.
+0x03AD0A	0x03AD10	instrucao_remontada	Destinos estáticos em 0x03ACF6→0x03AD0A, 0x03ACFC→0x03AD0A.
+0x03AF90	0x03AF96	instrucao_remontada	Destinos estáticos em 0x03AF84→0x03AF90.
+0x03B18A	0x03B190	instrucao_remontada	Destinos estáticos em 0x03B17E→0x03B18A.
+0x03B19C	0x03B1A2	instrucao_remontada	Destinos estáticos em 0x03B190→0x03B19C.
+0x03B2CC	0x03B2D2	instrucao_remontada	Destinos estáticos em 0x03B2B2→0x03B2CC.
+0x03B6EE	0x03B6F4	instrucao_remontada	Destinos estáticos em 0x03B6E2→0x03B6EE.
+0x03B7BA	0x03B7C0	instrucao_remontada	Destinos estáticos em 0x03B7B0→0x03B7BA.
+0x03B7D0	0x03B7D6	instrucao_remontada	Destinos estáticos em 0x03B7C0→0x03B7D0, 0x03B7C6→0x03B7D0.
+0x03B7E6	0x03B7EC	instrucao_remontada	Destinos estáticos em 0x03B7D6→0x03B7E6, 0x03B7DC→0x03B7E6.
+0x03B8A8	0x03B8AE	instrucao_remontada	Destinos estáticos em 0x03B89E→0x03B8A8.
+0x03B8B8	0x03B8BE	instrucao_remontada	Destinos estáticos em 0x03B8AE→0x03B8B8.
+0x03B8CE	0x03B8D4	instrucao_remontada	Destinos estáticos em 0x03B8BE→0x03B8CE, 0x03B8C4→0x03B8CE.
+0x03B988	0x03B98E	instrucao_remontada	Destinos estáticos em 0x03B97E→0x03B988.
+0x03B998	0x03B99E	instrucao_remontada	Destinos estáticos em 0x03B98E→0x03B998.
+0x03B9AE	0x03B9B4	instrucao_remontada	Destinos estáticos em 0x03B99E→0x03B9AE, 0x03B9A4→0x03B9AE.
+0x03BA58	0x03BA5E	instrucao_remontada	Destinos estáticos em 0x03BA4E→0x03BA58.
+0x03BA68	0x03BA6E	instrucao_remontada	Destinos estáticos em 0x03BA5E→0x03BA68.
+0x03BA7E	0x03BA84	instrucao_remontada	Destinos estáticos em 0x03BA6E→0x03BA7E, 0x03BA74→0x03BA7E.
+0x03BBA2	0x03BBA8	instrucao_remontada	Destinos estáticos em 0x03BB8E→0x03BBA2, 0x03BB94→0x03BBA2.
+0x03BC02	0x03BC08	instrucao_remontada	Destinos estáticos em 0x03BBEE→0x03BC02, 0x03BBF4→0x03BC02.
+0x03BCF8	0x03BCFE	instrucao_remontada	Destinos estáticos em 0x03BCE4→0x03BCF8, 0x03BCEA→0x03BCF8.
+0x03BD3E	0x03BD44	instrucao_remontada	Destinos estáticos em 0x03BD2A→0x03BD3E, 0x03BD30→0x03BD3E.
+0x03BED2	0x03BED8	instrucao_remontada	Destinos estáticos em 0x03BEC8→0x03BED2.
+0x03BF84	0x03BF8A	instrucao_remontada	Destinos estáticos em 0x03BF7A→0x03BF84.
+0x03BF94	0x03BF9A	instrucao_remontada	Destinos estáticos em 0x03BF8A→0x03BF94.
+0x03C112	0x03C118	instrucao_remontada	Destinos estáticos em 0x03C106→0x03C112.
+0x03C232	0x03C238	instrucao_remontada	Destinos estáticos em 0x03C22C→0x03C232.
+0x03C3EE	0x03C3F4	instrucao_remontada	Destinos estáticos em 0x03C3E2→0x03C3EE.
+0x03C742	0x03C748	instrucao_remontada	Destinos estáticos em 0x03C758→0x03C742.
+0x03C882	0x03C888	instrucao_remontada	Destinos estáticos em 0x03C87C→0x03C882.
+0x03CE82	0x03CE88	instrucao_remontada	Destinos estáticos em 0x03CF24→0x03CE82.
+0x03D336	0x03D33C	instrucao_remontada	Destinos estáticos em 0x03D3D6→0x03D336.
+0x03DEC2	0x03DEC8	instrucao_remontada	Destinos estáticos em 0x03DEB8→0x03DEC2.
+0x03E0E6	0x03E0EC	instrucao_remontada	Destinos estáticos em 0x03E0D0→0x03E0E6.
+0x03E27C	0x03E282	instrucao_remontada	Destinos estáticos em 0x03E228→0x03E27C, 0x03E264→0x03E27C, 0x03E2F0→0x03E27C.
+0x03E402	0x03E408	instrucao_remontada	Destinos estáticos em 0x03E496→0x03E402.
+0x03E42A	0x03E430	instrucao_remontada	Destinos estáticos em 0x03E41E→0x03E42A.
+0x03E4B6	0x03E4BC	instrucao_remontada	Destinos estáticos em 0x03E4AC→0x03E4B6.
+0x03EC24	0x03EC2A	instrucao_remontada	Destinos estáticos em 0x03EC1E→0x03EC24.
+0x03EC4A	0x03EC50	instrucao_remontada	Destinos estáticos em 0x03EC42→0x03EC4A.
+0x03F038	0x03F03E	instrucao_remontada	Destinos estáticos em 0x03F026→0x03F038.
+0x03F04E	0x03F054	instrucao_remontada	Destinos estáticos em 0x03F014→0x03F04E.
+0x03F1BA	0x03F1C0	instrucao_remontada	Destinos estáticos em 0x03F1B4→0x03F1BA.
+0x03F1D2	0x03F1D8	instrucao_remontada	Destinos estáticos em 0x03F1A2→0x03F1D2.
+0x03F23A	0x03F240	instrucao_remontada	Destinos estáticos em 0x03F234→0x03F23A.
+0x03F252	0x03F258	instrucao_remontada	Destinos estáticos em 0x03F222→0x03F252.
+0x03F2FC	0x03F2FE	trap_line_a	LEA $03F2D0 publica callback em $1E00 em $03F2D4.
+0x03F2FE	0x03F300	instrucao_remontada	Continuação do fluxo identificado por 0x03F2D0→0x03F2FC.
+0x044BB8	0x044BBC	instrucao_remontada	Destinos estáticos em 0x044BF2→0x044BB8.
+0x044DCC	0x044DD0	instrucao_remontada	Destinos estáticos em 0x044DAE→0x044DCC.
+0x044DD2	0x044DD6	instrucao_remontada	Destinos estáticos em 0x044DB6→0x044DD2.
+0x044DD8	0x044DDC	instrucao_remontada	Destinos estáticos em 0x044DBE→0x044DD8.
+0x044DDE	0x044DE2	instrucao_remontada	Destinos estáticos em 0x044DC6→0x044DDE.
+0x044E96	0x044E9A	instrucao_remontada	Destinos estáticos em 0x044E80→0x044E96, 0x044E8E→0x044E96.
+0x044FCA	0x044FD2	instrucao_remontada	Destinos estáticos em 0x044ED6→0x044FCA, 0x044EE0→0x044FCA.
+0x045088	0x04508C	instrucao_remontada	Destinos estáticos em 0x044ECC→0x045088.
+0x045096	0x04509A	instrucao_remontada	Destinos estáticos em 0x044EEA→0x045096.
+0x045132	0x045136	instrucao_remontada	Destinos estáticos em 0x045120→0x045132, 0x045128→0x045132.
+0x04579A	0x04579E	instrucao_remontada	Destinos estáticos em 0x04577E→0x04579A.
+0x046AC6	0x046ACA	instrucao_remontada	Destinos estáticos em 0x046ABE→0x046AC6.
+0x046D54	0x046D5A	instrucao_remontada	Destinos estáticos em 0x046C4E→0x046D54, 0x046C68→0x046D54, 0x046CC2→0x046D54.
+0x049ED4	0x049ED8	instrucao_remontada	Destinos estáticos em 0x049F9A→0x049ED4.
+0x049F54	0x049F58	instrucao_remontada	Destinos estáticos em 0x049F4E→0x049F54.
+0x04A17C	0x04A17E	string_c	PEA em 0x04A138 passa a cadeia ASCII terminada em NUL.
+0x04A17E	0x04A180	zeros	Zeros entre a última cadeia e o prólogo seguinte.
+0x04A204	0x04A206	string_c	PEA em 0x04A1C2 passa a cadeia ASCII terminada em NUL.
+0x04A206	0x04A208	string_c	PEA em 0x04A1A8 passa a cadeia ASCII terminada em NUL.
+0x04A208	0x04A210	zeros	Zeros entre a última cadeia e o prólogo seguinte.
+0x04AE1A	0x04AE1C	string_c	PEA em 0x04ADEE passa a cadeia ASCII terminada em NUL.
+0x04AE1C	0x04AE20	zeros	Zeros entre a última cadeia e o prólogo seguinte.
+0x04BE54	0x04BE61	string_c	PEA em 0x04BE00 passa a cadeia ASCII terminada em NUL.
+0x04BE61	0x04BE70	zeros	Zeros entre a última cadeia e o prólogo seguinte.
+0x04C65C	0x04C660	instrucao_remontada	Destinos estáticos em 0x04C692→0x04C65C, 0x04C6A2→0x04C65C.
+0x04D012	0x04D016	instrucao_remontada	Destinos estáticos em 0x04D00A→0x04D012.
+0x04D06E	0x04D072	instrucao_remontada	Destinos estáticos em 0x04D150→0x04D06E.
+0x04D166	0x04D168	string_c	PEA em 0x04D0C0 passa a cadeia ASCII terminada em NUL.
+0x04D168	0x04D16A	string_c	PEA em 0x04D08A passa a cadeia ASCII terminada em NUL.
+0x04D16A	0x04D176	string_c	Cadeia ASCII terminada em NUL ao lado de duas cadeias de caminho da árvore de dispositivos. Referência individual em aberto.
+0x04D176	0x04D180	zeros	Zeros entre a última cadeia e o prólogo seguinte.
+0x05133C	0x051340	instrucao_remontada	Destinos estáticos em 0x051544→0x05133C.
+0x0516E0	0x0516E4	instrucao_remontada	Destinos estáticos em 0x05167C→0x0516E0.
+0x051AEC	0x051AF0	instrucao_remontada	Destinos estáticos em 0x051AC6→0x051AEC.
+0x051B42	0x051B46	instrucao_remontada	Destinos estáticos em 0x051AFA→0x051B42, 0x051B1E→0x051B42.
+0x051B82	0x051B86	instrucao_remontada	Destinos estáticos em 0x051B60→0x051B82, 0x051B72→0x051B82.
+0x051C9A	0x051CA0	instrucao_remontada	Destinos estáticos em 0x051BB4→0x051C9A.
+0x054D6A	0x054D72	instrucao_remontada	Destinos estáticos em 0x054D62→0x054D6A.
+0x054D88	0x054D8C	instrucao_remontada	Destinos estáticos em 0x054D68→0x054D88.
+0x054D94	0x054D9C	instrucao_remontada	Destinos estáticos em 0x054D8C→0x054D94.
+0x055876	0x05587C	instrucao_remontada	Destinos estáticos em 0x05586C→0x055876.

@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x009D30	0x009D32	instrucao_remontada	Retorno por A1 após as escritas iniciadas em $009D24
+0x009D32	0x009D38	instrucao_remontada	Deriva A0 por ponteiro em $0DD8 antes dos ajustes em $009D38 e $009D3C
+0x009D42	0x009D54	instrucao_remontada	Igual a G3 $007446; alterna o bit 2, limpa bits 5 e 4 e salta por A1
+0x009D54	0x009D84	instrucao_remontada	Igual a G3 $007458; recupera sete valores da pilha e escreve na VIA em [$01D4]
+0x009D84	0x009DA8	instrucao_remontada	Igual a G3 $007488; recupera sete valores da pilha e escreve na VIA em [$0CEC]
+0x009DA8	0x009DD4	instrucao_remontada	Escreve $90 em VIA+$1A00, prepara buffer na pilha, chama $013E56 e salta por A1
+0x009DD4	0x009DD8	instrucao_remontada	Prólogo MOVEM.L continua em $009DD8

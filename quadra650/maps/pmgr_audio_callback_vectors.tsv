@@ -1,0 +1,9 @@
+writer	field_or_vector	value	consumer_or_evidence
+0x0885B6	Power Manager state +258	0x088DF8	LEA $0885B2, read at $0B52E0
+0x0B52E0	$019E	0x088DF8	PMGR_Vector_0B52B8 installs callback from the state
+0x088E46	$019E	0x088E4C	LEA $088E42 writes alternate interrupt callback
+0x088E98	$019E	0x088DF8	LEA $088E94 restores first callback
+0x088E1A	sound control +36	runtime address	root pointer at $02B6, sound controls at +426
+0x088E34	sound control +24	runtime address	root pointer at $02B6, sound controls at +426
+0x088E6C	sound control +36	runtime address	root pointer at $02B6, sound controls at +426
+0x088E86	sound control +24	runtime address	root pointer at $02B6, sound controls at +426

@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x004AD8	0x004ADA	instrucao_remontada	LEA em $004AD0 arma A6 antes de TESTFORSONIC
+0x004ADA	0x004ADC	instrucao_remontada	fallthrough from 0x004ad8
+0x004ADC	0x004ADE	instrucao_remontada	fallthrough from 0x004ada
+0x004ADE	0x004AE2	instrucao_remontada	fallthrough from 0x004adc
+0x004AE2	0x004AE6	instrucao_remontada	fallthrough from 0x004ade
+0x004AE6	0x004AE8	instrucao_remontada	fallthrough from 0x004ae2
+0x004AE8	0x004AEA	instrucao_remontada	fallthrough from 0x004ae6
+0x004AEA	0x004AEE	instrucao_remontada	fallthrough from 0x004ae8
+0x004AEE	0x004AF0	instrucao_remontada	fallthrough from 0x004aea
+0x004AF0	0x004AF4	instrucao_remontada	fallthrough from 0x004aee
+0x004AF4	0x004AF8	instrucao_remontada	fallthrough from 0x004af0
+0x004AF8	0x004AFA	instrucao_remontada	continuacao carregada em $004AF0 antes do salto $004AF4
+0x004AFA	0x004AFC	instrucao_remontada	fallthrough from 0x004af8
+0x004AFC	0x004AFE	instrucao_remontada	fallthrough from 0x004afa
+0x004AFE	0x004B02	instrucao_remontada	fallthrough from 0x004afc
+0x004B02	0x004B08	instrucao_remontada	direct edge from 0x004ae6

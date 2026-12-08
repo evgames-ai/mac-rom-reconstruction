@@ -1,0 +1,35 @@
+start	end_exclusive	classification	evidence
+0x072D90	0x072D94	dados_estruturados	mitq 0: tamanho de alocação 4768 indexado por resolução 3; $03BEA0 carrega o long e $03BEA6 chama _NewPtr
+0x072D94	0x072D98	dados_estruturados	mitq 0: tamanho de alocação 8704 indexado por resolução 4; $03BEA0 carrega o long e $03BEA6 chama _NewPtr
+0x072D98	0x072D9C	dados_estruturados	mitq 0: tamanho de alocação 15360 indexado por resolução 5; $03BEA0 carrega o long e $03BEA6 chama _NewPtr
+0x0E2752	0x0E2758	estrutura	Prefixo pulado pelo BRA em $0E2750; dois campos preservados sem interpretar o significado
+0x0E2758	0x0E275E	metadados	Versão 57.0.4 e estágio 0x80, seguidos pelo código de região
+0x0E275E	0x0E2768	dados_textuais	Versão curta Pascal com um byte separador após o texto
+0x0E2768	0x0E279C	dados_textuais	Legenda Pascal INIT 18 de 51 bytes, antes da entrada principal
+0x0E2880	0x0E2884	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E2884	0x0E2886	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E2886	0x0E288A	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E288A	0x0E288C	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E288C	0x0E288E	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E288E	0x0E2894	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E2894	0x0E2898	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E2898	0x0E289A	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E289A	0x0E289E	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E289E	0x0E28A2	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28A2	0x0E28A4	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28A4	0x0E28A6	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28A6	0x0E28A8	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28A8	0x0E28AA	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28AA	0x0E28AC	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28AC	0x0E28AE	trap_line_a	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28AE	0x0E28B0	trap_line_a	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28B0	0x0E28B4	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28B4	0x0E28B8	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28B8	0x0E28BC	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28BC	0x0E28C0	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28C0	0x0E28C2	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28C2	0x0E28C4	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28C4	0x0E28C6	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28C6	0x0E28C8	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28C8	0x0E28CA	instrucao_remontada	Callback temporário instalado em 16(A0) do System Zone em $0E27D6
+0x0E28CA	0x0E28D4	dados_textuais	AppleTalk, nome Pascal entregue a _OpenResFile em $0E2876

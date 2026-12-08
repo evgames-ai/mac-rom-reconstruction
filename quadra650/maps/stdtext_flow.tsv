@@ -1,0 +1,7 @@
+call	dispatch	target	initial_rom_offset	evidence
+0x028E5A	RAM 0x1A3C	CheckPic	0x033780	Toolbox slot for trap 0xAB0F
+0x02905E	RAM 0x1AA0	StdDevLoop	0x02C1E0	Toolbox slot for trap 0xAB28
+0x02C25E	A0 from 8(A6)	StdText_MeasureCallback	0x029098	Caller pushes callback immediately before calling StdDevLoop from StdText
+0x02C38E	A0 from 12(A6)	StdText_DrawCallback	0x0290F4	Caller pushes callback before the measurement callback
+0x0290D2	RAM 0x11B4	StdTxMeas	0x029250	Toolbox slot for trap 0xA8ED
+0x029102	PC-relative	DRTEXT	0x028150	Direct JSR from drawing callback

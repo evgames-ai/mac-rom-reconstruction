@@ -1,0 +1,43 @@
+table	selector	rom_entry	signed_displacement	initial_rom_target	assembly_symbol	operation_evidence
+STCOLORTAB	0	0x037030	-6	0x03702A	StretchBits_Target_03702A	
+STCOLORTAB	1	0x037034	10128	0x0397C0	SCALE32TOINDEXED	
+STCOLORTAB	2	0x037038	10800	0x039A60	SCALE32TO16	
+STCOLORTAB	3	0x03703C	9104	0x0393C0	DITHER32TOINDEXED	
+STCOLORTAB	4	0x037040	11344	0x039C80	SCALE16TO32	
+STCOLORTAB	5	0x037044	11008	0x039B30	SCALE16TOINDEXED	
+STCOLORTAB	6	0x037048	-6	0x03702A	StretchBits_Target_03702A	
+STCOLORTAB	7	0x03704C	9376	0x0394D0	DITHER16TOINDEXED	
+STGRAYTAB	0	0x037050	10288	0x039880	SCALE32TOBITMAP	
+STGRAYTAB	1	0x037054	10192	0x039820	SCALE32TOGRAY	
+STGRAYTAB	2	0x037058	-38	0x03702A	StretchBits_Target_03702A	
+STGRAYTAB	3	0x03705C	9616	0x0395E0	DITHER32TOGRAY	
+STGRAYTAB	4	0x037060	10480	0x039940	SCALE16TOBITMAP	
+STGRAYTAB	5	0x037064	10368	0x0398D0	SCALE16TOGRAY	
+STGRAYTAB	6	0x037068	-38	0x03702A	StretchBits_Target_03702A	
+STGRAYTAB	7	0x03706C	9840	0x0396C0	DITHER16TOGRAY	
+STSEARCHTAB	0	0x037070	-70	0x03702A	StretchBits_Target_03702A	
+STSEARCHTAB	1	0x037074	10560	0x0399B0	SEARCH32TOINDEXED	
+STSEARCHTAB	2	0x037078	10784	0x039A90	SEARCH32TO16	
+STSEARCHTAB	3	0x03707C	-70	0x03702A	StretchBits_Target_03702A	
+STSEARCHTAB	4	0x037080	11440	0x039D20	SEARCH16TO32	
+STSEARCHTAB	5	0x037084	11056	0x039BA0	SEARCH16TOINDEXED	
+STSEARCHTAB	6	0x037088	-70	0x03702A	StretchBits_Target_03702A	
+STSEARCHTAB	7	0x03708C	-70	0x03702A	StretchBits_Target_03702A	
+STARITH16TAB	0	0x0383F4	-324	0x0382B0	StretchBits_Blend16	Uses the same weighted operations with 16-bit pixel loads and stores
+STARITH16TAB	1	0x0383F8	-772	0x0380F0	StretchBits_AddPin16	Unpacks 5-bit components and clamps sums to the supplied upper bound
+STARITH16TAB	2	0x0383FC	-852	0x0380A0	StretchBits_AddOver16	Adds packed 5-bit components with masks and XOR to isolate carries
+STARITH16TAB	3	0x038400	-596	0x0381A0	StretchBits_SubPin16	Unpacks 5-bit components and clamps differences to the supplied lower bound
+STARITH16TAB	4	0x038404	-36	0x0383D0	StretchBits_Transparent16	Skips the store when the source word equals the transparent key
+STARITH16TAB	5	0x038408	-484	0x038210	StretchBits_ComponentMax16	Unpacks the 16-bit components and chooses the higher values
+STARITH16TAB	6	0x03840C	-660	0x038160	StretchBits_SubOver16	Subtracts packed 5-bit components with masks and XOR to isolate borrows
+STARITH16TAB	7	0x038410	-404	0x038260	StretchBits_ComponentMin16	Unpacks the 16-bit components and chooses the lower values
+STARITH16TAB	8	0x038414	-1684	0x037D60	STHILITE	
+STARITH32TAB	0	0x038418	-1192	0x037F70	StretchBits_Blend32	Uses component multiplications and sums in the weighted blend loop
+STARITH32TAB	1	0x03841C	-1576	0x037DF0	StretchBits_AddPin32	Adds components and clamps to the supplied upper bound on overflow or excess
+STARITH32TAB	2	0x038420	-1656	0x037DA0	StretchBits_AddOver32	Adds packed components with masks and XOR to isolate carries
+STARITH32TAB	3	0x038424	-1416	0x037E90	StretchBits_SubPin32	Subtracts components and clamps to the supplied lower bound on borrow or undershoot
+STARITH32TAB	4	0x038428	-936	0x038070	StretchBits_Transparent32	Skips the store when the source longword equals the transparent key
+STARITH32TAB	5	0x03842C	-1320	0x037EF0	StretchBits_ComponentMax32	Unsigned comparisons choose the higher source or destination component
+STARITH32TAB	6	0x038430	-1480	0x037E50	StretchBits_SubOver32	Subtracts packed components with masks and XOR to isolate borrows
+STARITH32TAB	7	0x038434	-1256	0x037F30	StretchBits_ComponentMin32	Unsigned comparisons choose the lower source or destination component
+STARITH32TAB	8	0x038438	-1720	0x037D60	STHILITE	

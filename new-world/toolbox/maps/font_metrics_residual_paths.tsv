@@ -1,0 +1,60 @@
+start	end_exclusive	classification	evidence
+0x087012	0x087018	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087018	0x08701E	instrucao_remontada	continuação de 0x087012
+0x08702A	0x08702E	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x08702E	0x087032	instrucao_remontada	continuação de 0x08702A
+0x08704C	0x087052	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087054	0x087058	instrucao_remontada	BEQ em $087034
+0x087058	0x08705C	instrucao_remontada	continuação de 0x087054
+0x0870A2	0x0870A8	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087246	0x08724C	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0872F0	0x0872F6	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087412	0x087418	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087454	0x08745A	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0874CE	0x0874D4	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087566	0x08756C	instrucao_remontada	BEQ em $08754A e BRA em $087554
+0x0875B6	0x0875BC	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0875C6	0x0875CC	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0875D6	0x0875DC	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0875DC	0x0875E2	instrucao_remontada	continuação de 0x0875D6
+0x0875E2	0x0875E8	instrucao_remontada	continuação de 0x0875DC
+0x08772E	0x087732	instrucao_remontada	PEA em $0876DA passa callback para o vetor $1D28 de StdText
+0x087732	0x087736	instrucao_remontada	continuação de 0x08772E
+0x087736	0x087738	instrucao_remontada	continuação de 0x087732
+0x087738	0x08773A	instrucao_remontada	continuação de 0x087736
+0x08773A	0x08773E	instrucao_remontada	continuação de 0x087738
+0x08773E	0x087740	instrucao_remontada	continuação de 0x08773A
+0x087740	0x087742	instrucao_remontada	continuação de 0x08773E
+0x087742	0x087746	instrucao_remontada	continuação de 0x087740
+0x087746	0x08774A	instrucao_remontada	continuação de 0x087742
+0x08774A	0x08774E	instrucao_remontada	continuação de 0x087746
+0x08774E	0x087750	trap_line_a	Opcode $AAA2 no fluxo QuickDraw.
+0x087750	0x087752	instrucao_remontada	continuação de 0x08774E
+0x087752	0x087754	instrucao_remontada	continuação de 0x087750
+0x087754	0x087756	instrucao_remontada	continuação de 0x087752
+0x087756	0x087758	instrucao_remontada	continuação de 0x087754
+0x087758	0x08775C	instrucao_remontada	fluxo direto de 0x087752
+0x08775C	0x087762	instrucao_remontada	continuação de 0x087758
+0x087762	0x087766	instrucao_remontada	continuação de 0x08775C
+0x087766	0x08776A	instrucao_remontada	continuação de 0x087762
+0x08777A	0x087780	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x08779E	0x0877A4	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0877A8	0x0877AE	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0877B2	0x0877B8	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087842	0x087848	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087988	0x08798E	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087992	0x087998	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087ABA	0x087ABE	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x087ABE	0x087AC2	instrucao_remontada	continuação de 0x087ABA
+0x087AC2	0x087AC8	instrucao_remontada	continuação de 0x087ABE
+0x087AEC	0x087AF2	instrucao_remontada	BLE em $0877CC e $087ADC
+0x087B36	0x087B3C	instrucao_remontada	continuação da instrução imediatamente anterior dentro do fluxo QuickDraw de texto
+0x0BEFA0	0x0BEFA4	instrucao_remontada	offset $0056 no slot $0BEF4E da tabela de callbacks Font Manager
+0x0BEFA4	0x0BEFA6	instrucao_remontada	continuação de 0x0BEFA0
+0x087C10	0x087C18	instrucao_remontada	CALLTEXT histórico. MOVE.L empilha o vetor $2054+$328 e RTS em $087C18 transfere o controle.
+0x0878D4	0x0878D8	instrucao_remontada	$0878D0 aplica &7 a D7 e $0878D4 usa o resultado para carregar um byte.
+0x0878F6	0x0878FE	tabela	Oito bytes selecionados por $0878D4 com índice de 3 bits. $0878F0 grava o modo mapeado em $1C(A4).
+0x0BEF4A	0x0BEF54	tabela	$0BEF1E lê estado de $15E. $0BEF2E incrementa estado em dois. $0BEF32 lê offset e $0BEF36 chama destino relativo à base da tabela.
+0x0BF5F0	0x0BF5F8	tabela	$0BF620 soma o peso do bit usando D7 de 7 a 0. A rotina usa D5 como pontuação para comparar alternativas de estilo da fonte.
+0x0BF6EA	0x0BF6F2	tabela	$0BF6C0 soma o peso do bit usando D7 de 7 a 0. A rotina usa D5 como pontuação para comparar alternativas de estilo da fonte.
+0x0BF712	0x0BF760	residuo_sem_consumidor	78 bytes idênticos à Quadra $02744A e G3 $0C58F6. BlockMove em $0BEFFC copia 28 bytes a partir de $0BF6F6 e termina exatamente antes da faixa. A próxima rotina é GetFontName. Formato e consumidor em aberto.

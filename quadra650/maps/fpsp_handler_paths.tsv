@@ -1,0 +1,471 @@
+start	end_exclusive	classification	evidence
+0x090454	0x09045A	instrucao_remontada	fallthrough from 0x090450
+0x090464	0x09046A	instrucao_remontada	fallthrough from 0x090462
+0x09046E	0x090474	instrucao_remontada	fallthrough from 0x09046c
+0x09047A	0x090480	instrucao_remontada	direct edge from 0x090462
+0x0904E4	0x0904EA	instrucao_remontada	fallthrough from 0x0904e2
+0x0904EC	0x0904F0	instrucao_remontada	fallthrough from 0x0904ea
+0x0904F4	0x0904F6	instrucao_remontada	fallthrough from 0x0904f0
+0x090722	0x090728	instrucao_remontada	fallthrough from 0x090720
+0x09072A	0x09072E	instrucao_remontada	fallthrough from 0x090728
+0x090732	0x090734	instrucao_remontada	fallthrough from 0x09072e
+0x090960	0x090962	instrucao_remontada	fallthrough from 0x09095a
+0x090962	0x090964	instrucao_remontada	fallthrough from 0x090960
+0x090964	0x09096C	instrucao_remontada	direct edge from 0x091cd0
+0x09096C	0x090972	instrucao_remontada	fallthrough from 0x090964
+0x090972	0x090974	instrucao_remontada	fallthrough from 0x09096c
+0x090974	0x09097A	instrucao_remontada	fallthrough from 0x090972
+0x09097A	0x09097C	instrucao_remontada	fallthrough from 0x090974
+0x0909C4	0x0909C6	instrucao_remontada	fallthrough from 0x0909be
+0x090A24	0x090A28	instrucao_remontada	fallthrough from 0x090a20
+0x090A28	0x090A2E	instrucao_remontada	fallthrough from 0x090a24
+0x090A2E	0x090A30	instrucao_remontada	fallthrough from 0x090a28
+0x090A30	0x090A34	instrucao_remontada	fallthrough from 0x090a2e
+0x090A34	0x090A3A	instrucao_remontada	fallthrough from 0x090a30
+0x090A3A	0x090A3C	instrucao_remontada	direct edge from 0x090c98
+0x090A3C	0x090A40	instrucao_remontada	fallthrough from 0x090a3a
+0x090A40	0x090A42	instrucao_remontada	fallthrough from 0x090a3c
+0x090A42	0x090A46	instrucao_remontada	fallthrough from 0x090a40
+0x090A46	0x090A48	instrucao_remontada	fallthrough from 0x090a42
+0x090A48	0x090A4A	instrucao_remontada	fallthrough from 0x090a46
+0x090A4A	0x090A4E	instrucao_remontada	fallthrough from 0x090a48
+0x090A4E	0x090A50	instrucao_remontada	fallthrough from 0x090a4a
+0x090A50	0x090A54	instrucao_remontada	fallthrough from 0x090a4e
+0x090A54	0x090A56	instrucao_remontada	fallthrough from 0x090a50
+0x090A56	0x090A5A	instrucao_remontada	direct edge from 0x090a48
+0x090BC8	0x090BCA	instrucao_remontada	fallthrough from 0x090bc2
+0x090C34	0x090C38	instrucao_remontada	fallthrough from 0x090c32
+0x090C6E	0x090C70	instrucao_remontada	fallthrough from 0x090c6a
+0x090C70	0x090C76	instrucao_remontada	fallthrough from 0x090c6e
+0x090C76	0x090C78	instrucao_remontada	fallthrough from 0x090c70
+0x090C78	0x090C80	instrucao_remontada	direct edge from 0x090c68
+0x090C80	0x090C84	instrucao_remontada	fallthrough from 0x090c78
+0x090C84	0x090C88	instrucao_remontada	fallthrough from 0x090c80
+0x090C88	0x090C8C	instrucao_remontada	fallthrough from 0x090c84
+0x090C8C	0x090C92	instrucao_remontada	fallthrough from 0x090c88
+0x090C92	0x090C94	instrucao_remontada	fallthrough from 0x090c8c
+0x090C94	0x090C98	instrucao_remontada	fallthrough from 0x090c92
+0x090C98	0x090C9C	instrucao_remontada	fallthrough from 0x090c94
+0x09113E	0x091142	instrucao_remontada	fallthrough from 0x09113c
+0x091142	0x091146	instrucao_remontada	fallthrough from 0x09113e
+0x091146	0x09114A	instrucao_remontada	direct edge from 0x09113c
+0x09114A	0x09114E	instrucao_remontada	fallthrough from 0x091146
+0x09114E	0x091152	instrucao_remontada	FPSPMonoDispatch: szero
+0x091152	0x091156	instrucao_remontada	fallthrough from 0x09114e
+0x091156	0x09115A	instrucao_remontada	fallthrough from 0x091152
+0x09115A	0x09115E	instrucao_remontada	FPSPMonoDispatch: sinf
+0x09115E	0x091162	instrucao_remontada	fallthrough from 0x09115a
+0x091162	0x091166	instrucao_remontada	fallthrough from 0x09115e
+0x091166	0x09116A	instrucao_remontada	FPSPMonoDispatch: sone
+0x09116A	0x09116E	instrucao_remontada	fallthrough from 0x091166
+0x09116E	0x091172	instrucao_remontada	fallthrough from 0x09116a
+0x091172	0x091176	instrucao_remontada	FPSPMonoDispatch: spi_2
+0x091176	0x09117A	instrucao_remontada	fallthrough from 0x091172
+0x09117A	0x09117E	instrucao_remontada	fallthrough from 0x091176
+0x09117E	0x091182	instrucao_remontada	FPSPMonoDispatch: szr_inf
+0x091182	0x091186	instrucao_remontada	fallthrough from 0x09117e
+0x091186	0x09118A	instrucao_remontada	fallthrough from 0x091182
+0x09118A	0x09118E	instrucao_remontada	FPSPMonoDispatch: sopr_inf
+0x09118E	0x091192	instrucao_remontada	fallthrough from 0x09118a
+0x091192	0x091196	instrucao_remontada	fallthrough from 0x09118e
+0x091196	0x09119A	instrucao_remontada	FPSPMonoDispatch: sslognp1
+0x0911A8	0x0911B0	instrucao_remontada	fallthrough from 0x0911a4
+0x0911B0	0x0911B4	instrucao_remontada	fallthrough from 0x0911a8
+0x0911B4	0x0911B8	instrucao_remontada	FPSPMonoDispatch: setoxm1i
+0x0911B8	0x0911BC	instrucao_remontada	fallthrough from 0x0911b4
+0x0911BC	0x0911C0	instrucao_remontada	fallthrough from 0x0911b8
+0x0911C0	0x0911C4	instrucao_remontada	FPSPMonoDispatch: sslogn
+0x0911C4	0x0911C8	instrucao_remontada	fallthrough from 0x0911c0
+0x0911C8	0x0911CC	instrucao_remontada	fallthrough from 0x0911c4
+0x0911CC	0x0911D0	instrucao_remontada	fallthrough from 0x0911c8
+0x0911D0	0x0911D8	instrucao_remontada	fallthrough from 0x0911cc
+0x0911D8	0x0911DC	instrucao_remontada	fallthrough from 0x0911d0
+0x0911DC	0x0911E0	instrucao_remontada	fallthrough from 0x0911d8
+0x0911E0	0x0911E4	instrucao_remontada	fallthrough from 0x0911dc
+0x0911E4	0x0911EA	instrucao_remontada	fallthrough from 0x0911e0
+0x0911EA	0x0911EC	instrucao_remontada	fallthrough from 0x0911e4
+0x0911EC	0x0911F0	instrucao_remontada	FPSPMonoDispatch: sslognd
+0x0911F0	0x0911F4	instrucao_remontada	fallthrough from 0x0911ec
+0x0911F4	0x0911F8	instrucao_remontada	fallthrough from 0x0911f0
+0x0911F8	0x0911FC	instrucao_remontada	FPSPMonoDispatch: sslog10
+0x0911FC	0x091200	instrucao_remontada	fallthrough from 0x0911f8
+0x091200	0x091204	instrucao_remontada	fallthrough from 0x0911fc
+0x091204	0x091208	instrucao_remontada	fallthrough from 0x091200
+0x091208	0x091210	instrucao_remontada	fallthrough from 0x091204
+0x091210	0x091214	instrucao_remontada	fallthrough from 0x091208
+0x091214	0x091218	instrucao_remontada	fallthrough from 0x091210
+0x091218	0x09121C	instrucao_remontada	fallthrough from 0x091214
+0x09121C	0x091222	instrucao_remontada	fallthrough from 0x091218
+0x091222	0x091224	instrucao_remontada	fallthrough from 0x09121c
+0x091224	0x091228	instrucao_remontada	FPSPMonoDispatch: sslog10d
+0x091228	0x09122C	instrucao_remontada	fallthrough from 0x091224
+0x09122C	0x091230	instrucao_remontada	fallthrough from 0x091228
+0x091230	0x091234	instrucao_remontada	FPSPMonoDispatch: sslog2
+0x091234	0x091238	instrucao_remontada	fallthrough from 0x091230
+0x091238	0x09123C	instrucao_remontada	fallthrough from 0x091234
+0x09123C	0x091240	instrucao_remontada	fallthrough from 0x091238
+0x091240	0x091248	instrucao_remontada	fallthrough from 0x09123c
+0x091248	0x09124C	instrucao_remontada	fallthrough from 0x091240
+0x09124C	0x091250	instrucao_remontada	fallthrough from 0x091248
+0x091250	0x091254	instrucao_remontada	fallthrough from 0x09124c
+0x091254	0x09125A	instrucao_remontada	fallthrough from 0x091250
+0x09125A	0x09125C	instrucao_remontada	fallthrough from 0x091254
+0x09125C	0x091260	instrucao_remontada	FPSPMonoDispatch: sslog2d
+0x091260	0x091264	instrucao_remontada	fallthrough from 0x09125c
+0x091264	0x091268	instrucao_remontada	fallthrough from 0x091260
+0x091288	0x09128C	instrucao_remontada	FPSPMonoDispatch: pmod
+0x09128C	0x091292	instrucao_remontada	fallthrough from 0x091288
+0x091292	0x091298	instrucao_remontada	fallthrough from 0x09128c
+0x091298	0x09129C	instrucao_remontada	fallthrough from 0x091292
+0x09129C	0x0912A0	instrucao_remontada	fallthrough from 0x091298
+0x0912A0	0x0912A2	instrucao_remontada	fallthrough from 0x09129c
+0x0912A2	0x0912A4	instrucao_remontada	fallthrough from 0x0912a0
+0x0912A4	0x0912A8	instrucao_remontada	fallthrough from 0x0912a2
+0x0912A8	0x0912AC	instrucao_remontada	fallthrough from 0x0912a4
+0x0912AC	0x0912AE	instrucao_remontada	fallthrough from 0x0912a8
+0x09132E	0x091332	instrucao_remontada	FPSPMonoDispatch: prem
+0x091332	0x091338	instrucao_remontada	fallthrough from 0x09132e
+0x091338	0x09133E	instrucao_remontada	fallthrough from 0x091332
+0x09133E	0x091342	instrucao_remontada	fallthrough from 0x091338
+0x091342	0x091346	instrucao_remontada	fallthrough from 0x09133e
+0x091346	0x091348	instrucao_remontada	fallthrough from 0x091342
+0x091348	0x09134A	instrucao_remontada	fallthrough from 0x091346
+0x09134A	0x09134E	instrucao_remontada	fallthrough from 0x091348
+0x09134E	0x091352	instrucao_remontada	fallthrough from 0x09134a
+0x091352	0x091354	instrucao_remontada	fallthrough from 0x09134e
+0x0913D4	0x0913DA	instrucao_remontada	FPSPMonoDispatch: pscale
+0x0913DA	0x0913E0	instrucao_remontada	fallthrough from 0x0913d4
+0x0913E0	0x0913E4	instrucao_remontada	fallthrough from 0x0913da
+0x0913E4	0x0913E8	instrucao_remontada	fallthrough from 0x0913e0
+0x0913E8	0x0913EA	instrucao_remontada	fallthrough from 0x0913e4
+0x0913EA	0x0913EC	instrucao_remontada	fallthrough from 0x0913e8
+0x0913EC	0x0913F0	instrucao_remontada	fallthrough from 0x0913ea
+0x0913F0	0x0913F4	instrucao_remontada	fallthrough from 0x0913ec
+0x0913F4	0x0913F6	instrucao_remontada	fallthrough from 0x0913f0
+0x09141C	0x091422	instrucao_remontada	FPSPMonoDispatch: ssincosz
+0x091422	0x091424	instrucao_remontada	fallthrough from 0x09141c
+0x091424	0x09142A	instrucao_remontada	fallthrough from 0x091422
+0x09142A	0x09142C	instrucao_remontada	fallthrough from 0x091424
+0x09142C	0x091432	instrucao_remontada	direct edge from 0x091422
+0x09143C	0x091442	instrucao_remontada	FPSPMonoDispatch: ssincosi
+0x091442	0x091446	instrucao_remontada	fallthrough from 0x09143c
+0x091446	0x09144A	instrucao_remontada	fallthrough from 0x091442
+0x091468	0x09146C	instrucao_remontada	fallthrough from 0x091462
+0x09146C	0x091470	instrucao_remontada	fallthrough from 0x091468
+0x091470	0x091476	instrucao_remontada	FPSPMonoDispatch: ld_ppi2
+0x091476	0x09147A	instrucao_remontada	fallthrough from 0x091470
+0x09147A	0x091480	instrucao_remontada	direct edge from 0x091176
+0x091480	0x091488	instrucao_remontada	fallthrough from 0x09147a
+0x091488	0x09148C	instrucao_remontada	fallthrough from 0x091480
+0x09148C	0x091494	instrucao_remontada	FPSPMonoDispatch: ld_pinf
+0x091494	0x09149C	instrucao_remontada	fallthrough from 0x09148c
+0x09149C	0x09149E	instrucao_remontada	fallthrough from 0x091494
+0x09149E	0x0914A6	instrucao_remontada	direct edge from 0x09115e
+0x0914A6	0x0914AE	instrucao_remontada	fallthrough from 0x09149e
+0x0914AE	0x0914B0	instrucao_remontada	fallthrough from 0x0914a6
+0x0914B0	0x0914B6	instrucao_remontada	FPSPMonoDispatch: ld_pone
+0x0914B6	0x0914B8	instrucao_remontada	fallthrough from 0x0914b0
+0x0914BE	0x0914C6	instrucao_remontada	fallthrough from 0x0914b8
+0x0914C6	0x0914C8	instrucao_remontada	fallthrough from 0x0914be
+0x0914C8	0x0914CE	instrucao_remontada	direct edge from 0x091156
+0x0914CE	0x0914D6	instrucao_remontada	fallthrough from 0x0914c8
+0x0914D6	0x0914D8	instrucao_remontada	fallthrough from 0x0914ce
+0x0914D8	0x0914DE	instrucao_remontada	direct edge from 0x091152
+0x0914DE	0x0914E6	instrucao_remontada	fallthrough from 0x0914d8
+0x0914E6	0x0914E8	instrucao_remontada	fallthrough from 0x0914de
+0x0914E8	0x0914EA	instrucao_remontada	FPSPMonoDispatch: sgetexp
+0x0914EA	0x0914EE	instrucao_remontada	fallthrough from 0x0914e8
+0x0914EE	0x0914F2	instrucao_remontada	fallthrough from 0x0914ea
+0x0914F2	0x0914F6	instrucao_remontada	fallthrough from 0x0914ee
+0x0914F6	0x0914F8	instrucao_remontada	fallthrough from 0x0914f2
+0x0914F8	0x0914FC	instrucao_remontada	FPSPMonoDispatch: sgetexpd
+0x0914FC	0x091500	instrucao_remontada	fallthrough from 0x0914f8
+0x091534	0x091536	instrucao_remontada	fallthrough from 0x091530
+0x091536	0x09153A	instrucao_remontada	fallthrough from 0x091534
+0x09153A	0x09153E	instrucao_remontada	fallthrough from 0x091536
+0x09153E	0x091540	instrucao_remontada	fallthrough from 0x09153a
+0x091574	0x09157A	instrucao_remontada	FPSPMonoDispatch: sint
+0x09157A	0x09157E	instrucao_remontada	fallthrough from 0x091574
+0x09157E	0x091580	instrucao_remontada	fallthrough from 0x09157a
+0x091580	0x091586	instrucao_remontada	FPSPMonoDispatch: sintd
+0x091586	0x09158A	instrucao_remontada	fallthrough from 0x091580
+0x09158A	0x091590	instrucao_remontada	fallthrough from 0x091586
+0x091590	0x091592	instrucao_remontada	fallthrough from 0x09158a
+0x091592	0x091596	instrucao_remontada	fallthrough from 0x091590
+0x091596	0x091598	instrucao_remontada	fallthrough from 0x091592
+0x091598	0x09159C	instrucao_remontada	fallthrough from 0x091596
+0x09159C	0x0915A0	instrucao_remontada	fallthrough from 0x091598
+0x0915A0	0x0915A4	instrucao_remontada	direct edge from 0x091590
+0x0915A4	0x0915A6	instrucao_remontada	fallthrough from 0x0915a0
+0x0915A6	0x0915AA	instrucao_remontada	fallthrough from 0x0915a4
+0x0915AA	0x0915AE	instrucao_remontada	fallthrough from 0x0915a6
+0x0915AE	0x0915B2	instrucao_remontada	direct edge from 0x0915a4
+0x0915B2	0x0915B6	instrucao_remontada	fallthrough from 0x0915ae
+0x0915B6	0x0915BA	instrucao_remontada	direct edge from 0x091596
+0x0915BA	0x0915BE	instrucao_remontada	fallthrough from 0x0915b6
+0x0915DE	0x0915E0	instrucao_remontada	fallthrough from 0x0915da
+0x0915E0	0x0915E4	instrucao_remontada	fallthrough from 0x0915de
+0x0915E4	0x0915E6	instrucao_remontada	fallthrough from 0x0915e0
+0x0915FC	0x091600	instrucao_remontada	fallthrough from 0x0915fa
+0x091600	0x091604	instrucao_remontada	fallthrough from 0x0915fc
+0x091604	0x091608	instrucao_remontada	direct edge from 0x0915fa
+0x091608	0x09160C	instrucao_remontada	fallthrough from 0x091604
+0x09160C	0x091612	instrucao_remontada	direct edge from 0x0915f2
+0x091612	0x091614	instrucao_remontada	fallthrough from 0x09160c
+0x091614	0x091618	instrucao_remontada	fallthrough from 0x091612
+0x091618	0x09161C	instrucao_remontada	fallthrough from 0x091614
+0x09161C	0x091620	instrucao_remontada	direct edge from 0x091612
+0x091620	0x091624	instrucao_remontada	fallthrough from 0x09161c
+0x091624	0x091628	instrucao_remontada	direct edge from 0x0915ec
+0x091628	0x09162A	instrucao_remontada	fallthrough from 0x091624
+0x09162A	0x09162E	instrucao_remontada	fallthrough from 0x091628
+0x09162E	0x091632	instrucao_remontada	fallthrough from 0x09162a
+0x091632	0x091636	instrucao_remontada	direct edge from 0x091628
+0x091636	0x09163A	instrucao_remontada	fallthrough from 0x091632
+0x09163A	0x091640	instrucao_remontada	direct edge from 0x0915de
+0x091640	0x091642	instrucao_remontada	fallthrough from 0x09163a
+0x091642	0x091646	instrucao_remontada	fallthrough from 0x091640
+0x091646	0x09164A	instrucao_remontada	fallthrough from 0x091642
+0x09164A	0x091652	instrucao_remontada	fallthrough from 0x091646
+0x091652	0x091656	instrucao_remontada	fallthrough from 0x09164a
+0x091656	0x09165A	instrucao_remontada	fallthrough from 0x091652
+0x09165A	0x09165C	instrucao_remontada	fallthrough from 0x091656
+0x09165C	0x09165E	instrucao_remontada	direct edge from 0x0915e4
+0x09165E	0x091664	instrucao_remontada	fallthrough from 0x09165c
+0x091664	0x091668	instrucao_remontada	fallthrough from 0x09165e
+0x091668	0x09166C	instrucao_remontada	fallthrough from 0x091664
+0x09166C	0x091670	instrucao_remontada	fallthrough from 0x091668
+0x091670	0x091674	instrucao_remontada	fallthrough from 0x09166c
+0x091674	0x09167A	instrucao_remontada	fallthrough from 0x091670
+0x09167A	0x09167C	instrucao_remontada	fallthrough from 0x091674
+0x09167C	0x091680	instrucao_remontada	fallthrough from 0x09167a
+0x091680	0x091684	instrucao_remontada	fallthrough from 0x09167c
+0x091684	0x09168C	instrucao_remontada	fallthrough from 0x091680
+0x09168C	0x091690	instrucao_remontada	fallthrough from 0x091684
+0x091690	0x091694	instrucao_remontada	fallthrough from 0x09168c
+0x091694	0x091696	instrucao_remontada	fallthrough from 0x091690
+0x091696	0x09169C	instrucao_remontada	FPSPMonoDispatch: smovcr
+0x09169C	0x0916A2	instrucao_remontada	fallthrough from 0x091696
+0x0916BE	0x0916C4	instrucao_remontada	fallthrough from 0x0916bc
+0x0916D0	0x0916D4	instrucao_remontada	fallthrough from 0x0916ce
+0x0916D8	0x0916DC	instrucao_remontada	direct edge from 0x0916c8
+0x0916E0	0x0916E4	instrucao_remontada	direct edge from 0x0916ce
+0x0916F6	0x0916FA	instrucao_remontada	fallthrough from 0x0916f4
+0x091702	0x091706	instrucao_remontada	direct edge from 0x0916ee
+0x09170E	0x091712	instrucao_remontada	direct edge from 0x0916f4
+0x09172A	0x09172E	instrucao_remontada	fallthrough from 0x091728
+0x09173C	0x091740	instrucao_remontada	direct edge from 0x091722
+0x09174E	0x091752	instrucao_remontada	direct edge from 0x091728
+0x09177C	0x091782	instrucao_remontada	fallthrough from 0x09177a
+0x09178A	0x091790	instrucao_remontada	fallthrough from 0x091786
+0x0917A2	0x0917A6	instrucao_remontada	fallthrough from 0x09179e
+0x0917AE	0x0917B4	instrucao_remontada	fallthrough from 0x0917aa
+0x0917B6	0x0917BA	instrucao_remontada	fallthrough from 0x0917b4
+0x0917BA	0x0917BE	instrucao_remontada	fallthrough from 0x0917b6
+0x091C64	0x091C68	instrucao_remontada	FPSPMonoDispatch: satanhd
+0x091CD4	0x091CDC	instrucao_remontada	FPSPMonoDispatch: scoshd
+0x091CDC	0x091CE0	instrucao_remontada	fallthrough from 0x091cd4
+0x091CE8	0x091CEC	instrucao_remontada	fallthrough from 0x091ce0
+0x091D7C	0x091D80	instrucao_remontada	FPSPMonoDispatch: ssinhd
+0x091E3E	0x091E42	instrucao_remontada	FPSPMonoDispatch: stanhd
+0x091F7C	0x091F80	instrucao_remontada	FPSPMonoDispatch: ssind
+0x091F80	0x091F88	instrucao_remontada	FPSPMonoDispatch: scosd
+0x091F88	0x091F90	instrucao_remontada	fallthrough from 0x091f80
+0x091F90	0x091F94	instrucao_remontada	fallthrough from 0x091f88
+0x091F94	0x091F98	instrucao_remontada	FPSPMonoDispatch: ssin
+0x092140	0x092148	instrucao_remontada	FPSPMonoDispatch: ssincosd
+0x092148	0x09214C	instrucao_remontada	fallthrough from 0x092140
+0x09214C	0x092150	instrucao_remontada	fallthrough from 0x092148
+0x092424	0x092428	instrucao_remontada	FPSPMonoDispatch: stand
+0x0928B0	0x0928B4	instrucao_remontada	FPSPMonoDispatch: setoxm1d
+0x092B50	0x092B54	instrucao_remontada	FPSPMonoDispatch: stwotoxd
+0x092B54	0x092B5C	instrucao_remontada	fallthrough from 0x092b50
+0x092B5C	0x092B5E	instrucao_remontada	fallthrough from 0x092b54
+0x092B5E	0x092B64	instrucao_remontada	fallthrough from 0x092b5c
+0x092B64	0x092B68	instrucao_remontada	fallthrough from 0x092b5e
+0x092B68	0x092B6C	instrucao_remontada	fallthrough from 0x092b64
+0x092B6C	0x092B70	instrucao_remontada	FPSPMonoDispatch: stwotox
+0x092B70	0x092B72	instrucao_remontada	fallthrough from 0x092b6c
+0x092B72	0x092B76	instrucao_remontada	fallthrough from 0x092b70
+0x092B76	0x092B7C	instrucao_remontada	fallthrough from 0x092b72
+0x092B7C	0x092B82	instrucao_remontada	fallthrough from 0x092b76
+0x092B82	0x092B88	instrucao_remontada	fallthrough from 0x092b7c
+0x092B88	0x092B8A	instrucao_remontada	fallthrough from 0x092b82
+0x092B8A	0x092B8E	instrucao_remontada	fallthrough from 0x092b88
+0x092B8E	0x092B94	instrucao_remontada	direct edge from 0x092b88
+0x092B94	0x092B96	instrucao_remontada	fallthrough from 0x092b8e
+0x092B96	0x092B9A	instrucao_remontada	fallthrough from 0x092b94
+0x092B9A	0x092B9E	instrucao_remontada	direct edge from 0x092b94
+0x092B9E	0x092BA6	instrucao_remontada	fallthrough from 0x092b9a
+0x092BA6	0x092BAC	instrucao_remontada	fallthrough from 0x092b9e
+0x092BAC	0x092BB0	instrucao_remontada	fallthrough from 0x092ba6
+0x092BB0	0x092BB4	instrucao_remontada	fallthrough from 0x092bac
+0x092BB4	0x092BB6	instrucao_remontada	fallthrough from 0x092bb0
+0x092BB6	0x092BBA	instrucao_remontada	fallthrough from 0x092bb4
+0x092BBA	0x092BBE	instrucao_remontada	fallthrough from 0x092bb6
+0x092BBE	0x092BC0	instrucao_remontada	fallthrough from 0x092bba
+0x092BC0	0x092BC2	instrucao_remontada	fallthrough from 0x092bbe
+0x092BC2	0x092BC8	instrucao_remontada	fallthrough from 0x092bc0
+0x092BC8	0x092BCA	instrucao_remontada	fallthrough from 0x092bc2
+0x092BCA	0x092BD0	instrucao_remontada	fallthrough from 0x092bc8
+0x092BD0	0x092BD2	instrucao_remontada	fallthrough from 0x092bca
+0x092BD2	0x092BD6	instrucao_remontada	fallthrough from 0x092bd0
+0x092BD6	0x092BDC	instrucao_remontada	fallthrough from 0x092bd2
+0x092BDC	0x092BDE	instrucao_remontada	fallthrough from 0x092bd6
+0x092BDE	0x092BE4	instrucao_remontada	direct edge from 0x092bc8
+0x092BE4	0x092BE8	instrucao_remontada	fallthrough from 0x092bde
+0x092BE8	0x092BEC	instrucao_remontada	fallthrough from 0x092be4
+0x092BEC	0x092BF4	instrucao_remontada	fallthrough from 0x092be8
+0x092BF4	0x092BF8	instrucao_remontada	fallthrough from 0x092bec
+0x092BF8	0x092BFE	instrucao_remontada	fallthrough from 0x092bf4
+0x092BFE	0x092C06	instrucao_remontada	fallthrough from 0x092bf8
+0x092C06	0x092C0A	instrucao_remontada	fallthrough from 0x092bfe
+0x092C0A	0x092C0E	instrucao_remontada	fallthrough from 0x092c06
+0x092C0E	0x092C14	instrucao_remontada	fallthrough from 0x092c0a
+0x092C14	0x092C16	instrucao_remontada	fallthrough from 0x092c0e
+0x092C16	0x092C18	instrucao_remontada	direct edge from 0x092bb4
+0x092C18	0x092C1C	instrucao_remontada	fallthrough from 0x092c16
+0x092C84	0x092C8A	instrucao_remontada	direct edge from 0x092b8a
+0x092C8A	0x092C8C	instrucao_remontada	fallthrough from 0x092c84
+0x092C8C	0x092C90	instrucao_remontada	fallthrough from 0x092c8a
+0x092C90	0x092C98	instrucao_remontada	fallthrough from 0x092c8c
+0x092C98	0x092C9C	instrucao_remontada	fallthrough from 0x092c90
+0x092C9C	0x092CA0	instrucao_remontada	direct edge from 0x092c8a
+0x092CA0	0x092CA2	instrucao_remontada	fallthrough from 0x092c9c
+0x092CA2	0x092CA4	instrucao_remontada	fallthrough from 0x092ca0
+0x092CA4	0x092CA8	instrucao_remontada	fallthrough from 0x092ca2
+0x092CA8	0x092CAC	instrucao_remontada	fallthrough from 0x092ca4
+0x092CAC	0x092CB0	instrucao_remontada	direct edge from 0x092ca2
+0x092CB0	0x092CB4	instrucao_remontada	fallthrough from 0x092cac
+0x092CB4	0x092CB8	instrucao_remontada	FPSPMonoDispatch: stentoxd
+0x092CB8	0x092CC0	instrucao_remontada	fallthrough from 0x092cb4
+0x092CC0	0x092CC2	instrucao_remontada	fallthrough from 0x092cb8
+0x092CC2	0x092CC8	instrucao_remontada	fallthrough from 0x092cc0
+0x092CC8	0x092CCC	instrucao_remontada	fallthrough from 0x092cc2
+0x092CCC	0x092CD0	instrucao_remontada	fallthrough from 0x092cc8
+0x092CD0	0x092CD4	instrucao_remontada	FPSPMonoDispatch: stentox
+0x092CD4	0x092CD6	instrucao_remontada	fallthrough from 0x092cd0
+0x092CD6	0x092CDA	instrucao_remontada	fallthrough from 0x092cd4
+0x092CDA	0x092CE0	instrucao_remontada	fallthrough from 0x092cd6
+0x092CE0	0x092CE6	instrucao_remontada	fallthrough from 0x092cda
+0x092CE6	0x092CEC	instrucao_remontada	fallthrough from 0x092ce0
+0x092CEC	0x092CEE	instrucao_remontada	fallthrough from 0x092ce6
+0x092CEE	0x092CF0	instrucao_remontada	fallthrough from 0x092cec
+0x092CF0	0x092CF6	instrucao_remontada	direct edge from 0x092cec
+0x092CF6	0x092CF8	instrucao_remontada	fallthrough from 0x092cf0
+0x092CF8	0x092CFA	instrucao_remontada	fallthrough from 0x092cf6
+0x092CFA	0x092CFE	instrucao_remontada	direct edge from 0x092cf6
+0x092CFE	0x092D04	instrucao_remontada	fallthrough from 0x092cfa
+0x092D04	0x092D0A	instrucao_remontada	fallthrough from 0x092cfe
+0x092D0A	0x092D0C	instrucao_remontada	fallthrough from 0x092d04
+0x092D0C	0x092D10	instrucao_remontada	fallthrough from 0x092d0a
+0x092DF6	0x092DFA	instrucao_remontada	FPSPMonoDispatch: sacosd
+0x092DFA	0x092E00	instrucao_remontada	fallthrough from 0x092df6
+0x092E00	0x092E04	instrucao_remontada	fallthrough from 0x092dfa
+0x092E96	0x092E9A	instrucao_remontada	FPSPMonoDispatch: sasind
+0x092E9A	0x092E9E	instrucao_remontada	FPSPMonoDispatch: sasin
+0x092E9E	0x092EA0	instrucao_remontada	fallthrough from 0x092e9a
+0x092EA0	0x092EA4	instrucao_remontada	fallthrough from 0x092e9e
+0x092EA4	0x092EAA	instrucao_remontada	fallthrough from 0x092ea0
+0x092EAA	0x092EB0	instrucao_remontada	fallthrough from 0x092ea4
+0x092EB0	0x092EB2	instrucao_remontada	fallthrough from 0x092eaa
+0x092EE8	0x092EEC	instrucao_remontada	direct edge from 0x092eb0
+0x092EEC	0x092EF4	instrucao_remontada	fallthrough from 0x092ee8
+0x092EF8	0x092EFE	instrucao_remontada	fallthrough from 0x092ef4
+0x092F1A	0x092F1E	instrucao_remontada	FPSPMonoDispatch: satand
+0x09313C	0x09313E	instrucao_remontada	direct edge from 0x0911f0
+0x09313E	0x093142	instrucao_remontada	fallthrough from 0x09313c
+0x093142	0x093144	instrucao_remontada	fallthrough from 0x09313e
+0x093144	0x093146	instrucao_remontada	fallthrough from 0x093142
+0x093146	0x09314A	instrucao_remontada	direct edge from 0x093142
+0x09314A	0x09314E	instrucao_remontada	fallthrough from 0x093146
+0x09314E	0x093152	instrucao_remontada	fallthrough from 0x09314a
+0x093152	0x093154	instrucao_remontada	fallthrough from 0x09314e
+0x093154	0x093158	instrucao_remontada	fallthrough from 0x093152
+0x093158	0x09315A	instrucao_remontada	fallthrough from 0x093154
+0x09315A	0x09315C	instrucao_remontada	fallthrough from 0x093158
+0x09315C	0x09315E	instrucao_remontada	fallthrough from 0x09315a
+0x09315E	0x093160	instrucao_remontada	fallthrough from 0x09315c
+0x093160	0x093164	instrucao_remontada	fallthrough from 0x09315e
+0x093164	0x093166	instrucao_remontada	fallthrough from 0x093160
+0x093166	0x093168	instrucao_remontada	fallthrough from 0x093164
+0x093168	0x09316A	instrucao_remontada	fallthrough from 0x093166
+0x09316A	0x09316C	instrucao_remontada	fallthrough from 0x093168
+0x09316C	0x09316E	instrucao_remontada	fallthrough from 0x09316a
+0x09316E	0x093172	instrucao_remontada	fallthrough from 0x09316c
+0x093172	0x093174	instrucao_remontada	fallthrough from 0x09316e
+0x093174	0x093176	instrucao_remontada	fallthrough from 0x093172
+0x093176	0x093178	instrucao_remontada	fallthrough from 0x093174
+0x093178	0x09317C	instrucao_remontada	fallthrough from 0x093176
+0x09317C	0x093180	instrucao_remontada	fallthrough from 0x093178
+0x093180	0x093184	instrucao_remontada	fallthrough from 0x09317c
+0x093184	0x093188	instrucao_remontada	fallthrough from 0x093180
+0x093188	0x09318C	instrucao_remontada	fallthrough from 0x093184
+0x09318C	0x093190	instrucao_remontada	fallthrough from 0x093188
+0x093190	0x093192	instrucao_remontada	fallthrough from 0x09318c
+0x093192	0x093194	instrucao_remontada	direct edge from 0x0911cc
+0x093194	0x093198	instrucao_remontada	fallthrough from 0x093192
+0x093198	0x09319C	instrucao_remontada	fallthrough from 0x093194
+0x09319C	0x0931A0	instrucao_remontada	fallthrough from 0x093198
+0x0931A0	0x0931A6	instrucao_remontada	fallthrough from 0x09319c
+0x0931A6	0x0931AC	instrucao_remontada	fallthrough from 0x0931a0
+0x0931AC	0x0931B0	instrucao_remontada	fallthrough from 0x0931a6
+0x0931B0	0x0931B2	instrucao_remontada	fallthrough from 0x0931ac
+0x0931B2	0x0931B6	instrucao_remontada	fallthrough from 0x0931b0
+0x0931B6	0x0931BA	instrucao_remontada	fallthrough from 0x0931b2
+0x0931BA	0x0931C0	instrucao_remontada	fallthrough from 0x0931b6
+0x0931C0	0x0931C4	instrucao_remontada	fallthrough from 0x0931ba
+0x0932A0	0x0932A4	instrucao_remontada	direct edge from 0x0931c0
+0x0932A4	0x0932AA	instrucao_remontada	fallthrough from 0x0932a0
+0x0932AA	0x0932B0	instrucao_remontada	fallthrough from 0x0932a4
+0x093322	0x093326	instrucao_remontada	FPSPMonoDispatch: slognp1d
+0x093456	0x093458	instrucao_remontada	direct edge from 0x091228
+0x093458	0x09345C	instrucao_remontada	fallthrough from 0x093456
+0x09345C	0x09345E	instrucao_remontada	fallthrough from 0x093458
+0x09345E	0x093460	instrucao_remontada	fallthrough from 0x09345c
+0x093460	0x093464	instrucao_remontada	fallthrough from 0x09345e
+0x093464	0x093468	instrucao_remontada	fallthrough from 0x093460
+0x093468	0x09346E	instrucao_remontada	fallthrough from 0x093464
+0x09346E	0x093472	instrucao_remontada	fallthrough from 0x093468
+0x093472	0x093474	instrucao_remontada	direct edge from 0x091204
+0x093474	0x093478	instrucao_remontada	fallthrough from 0x093472
+0x093478	0x09347A	instrucao_remontada	fallthrough from 0x093474
+0x09347A	0x09347C	instrucao_remontada	fallthrough from 0x093478
+0x09347C	0x093480	instrucao_remontada	fallthrough from 0x09347a
+0x093480	0x093484	instrucao_remontada	fallthrough from 0x09347c
+0x093484	0x09348A	instrucao_remontada	fallthrough from 0x093480
+0x09348A	0x09348E	instrucao_remontada	fallthrough from 0x093484
+0x09348E	0x093490	instrucao_remontada	direct edge from 0x091260
+0x093490	0x093494	instrucao_remontada	fallthrough from 0x09348e
+0x093494	0x093498	instrucao_remontada	fallthrough from 0x093490
+0x093498	0x09349C	instrucao_remontada	fallthrough from 0x093494
+0x09349C	0x09349E	instrucao_remontada	fallthrough from 0x093498
+0x09349E	0x0934A2	instrucao_remontada	fallthrough from 0x09349c
+0x0934A2	0x0934A4	instrucao_remontada	fallthrough from 0x09349e
+0x0934A4	0x0934A6	instrucao_remontada	fallthrough from 0x0934a2
+0x0934A6	0x0934AA	instrucao_remontada	fallthrough from 0x0934a4
+0x0934AA	0x0934AC	instrucao_remontada	fallthrough from 0x0934a6
+0x0934AC	0x0934AE	instrucao_remontada	direct edge from 0x09349c
+0x0934AE	0x0934B0	instrucao_remontada	fallthrough from 0x0934ac
+0x0934B0	0x0934B4	instrucao_remontada	fallthrough from 0x0934ae
+0x0934B4	0x0934B8	instrucao_remontada	fallthrough from 0x0934b0
+0x0934B8	0x0934BE	instrucao_remontada	fallthrough from 0x0934b4
+0x0934BE	0x0934C2	instrucao_remontada	fallthrough from 0x0934b8
+0x0934C2	0x0934C4	instrucao_remontada	direct edge from 0x09123c
+0x0934C4	0x0934C8	instrucao_remontada	fallthrough from 0x0934c2
+0x0934C8	0x0934CC	instrucao_remontada	fallthrough from 0x0934c4
+0x0934CC	0x0934CE	instrucao_remontada	fallthrough from 0x0934c8
+0x0934CE	0x0934D2	instrucao_remontada	fallthrough from 0x0934cc
+0x0934D2	0x0934D8	instrucao_remontada	fallthrough from 0x0934ce
+0x0934D8	0x0934DA	instrucao_remontada	fallthrough from 0x0934d2
+0x0934DA	0x0934DC	instrucao_remontada	fallthrough from 0x0934d8
+0x0934DC	0x0934E0	instrucao_remontada	fallthrough from 0x0934da
+0x0934E0	0x0934E4	instrucao_remontada	fallthrough from 0x0934dc
+0x0934E4	0x0934E8	instrucao_remontada	fallthrough from 0x0934e0
+0x0934E8	0x0934EA	instrucao_remontada	fallthrough from 0x0934e4
+0x0934EA	0x0934EC	instrucao_remontada	direct edge from 0x0934cc
+0x0934EC	0x0934EE	instrucao_remontada	fallthrough from 0x0934ea
+0x0934EE	0x0934F2	instrucao_remontada	fallthrough from 0x0934ec
+0x0934F2	0x0934F6	instrucao_remontada	fallthrough from 0x0934ee
+0x0934F6	0x0934FC	instrucao_remontada	fallthrough from 0x0934f2
+0x0934FC	0x093500	instrucao_remontada	fallthrough from 0x0934f6

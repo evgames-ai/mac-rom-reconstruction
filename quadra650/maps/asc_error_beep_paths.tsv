@@ -1,0 +1,43 @@
+start	end_exclusive	classification	evidence
+0x045D82	0x045D86	instrucao_remontada	LEA em $045D7A para A1 e JMP em $045D7E; BEEPERLOOP termina em JMP (A1)
+0x045D86	0x045D8A	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D8A	0x045D8C	instrucao_remontada	LEA em 0x045D82 instala continuação em A1, consumida por JMP (A1)
+0x045D8C	0x045D8E	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D8E	0x045D90	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D90	0x045D92	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D92	0x045D96	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D96	0x045D98	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D98	0x045D9C	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D9C	0x045D9E	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045D9E	0x045DA2	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DA2	0x045DA6	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DA6	0x045DAA	instrucao_remontada	LEA em 0x045D9E instala continuação em A1, consumida por JMP (A1)
+0x045DAA	0x045DAE	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DAE	0x045DB0	instrucao_remontada	LEA em 0x045DA6 instala continuação em A1, consumida por JMP (A1)
+0x045DB0	0x045DB2	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DB2	0x045DB4	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DB4	0x045DB8	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DB8	0x045DBC	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DBC	0x045DBE	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DBE	0x045DC2	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DC2	0x045DC6	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DC6	0x045DCA	instrucao_remontada	LEA em 0x045DBE instala continuação em A1, consumida por JMP (A1)
+0x045DCA	0x045DCE	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DCE	0x045DD0	instrucao_remontada	LEA em 0x045DC6 instala continuação em A1, consumida por JMP (A1)
+0x045DD0	0x045DD2	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DD2	0x045DD4	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DD4	0x045DD6	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DD6	0x045DDA	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DDA	0x045DDC	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DDC	0x045DDE	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DEE	0x045DF2	instrucao_remontada	LEA em $045DE6 para A1 e JMP em $045DEA; BEEPERLOOP termina em JMP (A1)
+0x045DF2	0x045DF6	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DF6	0x045DFA	instrucao_remontada	LEA em 0x045DEE instala continuação em A1, consumida por JMP (A1)
+0x045DFA	0x045DFC	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045DFC	0x045E02	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045E02	0x045E04	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045E04	0x045E06	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045E06	0x045E08	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045E08	0x045E0E	instrucao_remontada	continuação no fluxo de repetição do bipe
+0x045E48	0x045E52	tabela	DOBEEP carrega base em $045C68 e lê offset em $045C6E; LEA $045C72 seleciona perfil
+0x045E52	0x045EA2	estrutura	cinco perfis de 16 bytes usados como words em $045D54–$045D6A e $045D74–$045DD6

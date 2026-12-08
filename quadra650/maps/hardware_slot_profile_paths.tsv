@@ -1,0 +1,12 @@
+start	end_exclusive	classification	evidence
+0x003C5C	0x003C6C	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003C6C	0x003C7C	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003C7C	0x003C8C	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003C8C	0x003C9C	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003C9C	0x003CAC	tabela	perfil de 16 bytes pelo passo entre registros adjacentes, sem referência na lista atual de descritores
+0x003CAC	0x003CBC	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003CBC	0x003CCC	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003CCC	0x003CDC	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003CDC	0x003CEC	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003CEC	0x003CFC	tabela	perfil de 16 slots, relativo ao descritor +12 e consumido por INITSINFO, Gestalt slot/nubs/slt1 e INITDOCKING
+0x003CFC	0x003D00	zeros	quatro zeros entre o último perfil e a tabela de vetores UNIVERSAL

@@ -1,0 +1,2 @@
+jump	lea	continuation	register
+0x046F8A	0x046F86	0x046F8E	A6

@@ -1,0 +1,12 @@
+layer	selector	entry	implementation	evidence
+DoDriverIO	4	0x0E7584	0x0E73EC	TOC-$34 aponta tabela de 11 offsets realocados; BL em $0E7588
+DoDriverIO	5	0x0E7594	0x0E7468	TOC-$34 aponta tabela de 11 offsets realocados; BL em $0E7598
+Control	0x4307	0x0E7440	0x0E6F88	csCode em bloco +$1A; lê csParam +$1C; limita valor por TOC+$114 e TOC+$116
+Status	0x5307	0x0E74BC	0x0E74BC	índice 6 de TOC-$38; devolve em csParam +$1C a word lida de TOC+$112
+Control setter	variant 7	0x0E6FE4	0x0E6FF0	grava byte em +$32 do objeto via [$02B6]+$0210
+Control setter	variant 8	0x0E6FF8	0x0E70C0	verifica intervalo de tempo e chama $0E6D3C com seletor $12 e valor de 8 bits no caminho aceito
+Control setter	shared result	0x0E70E0	0x0E70E4	grava word pelo ponteiro em TOC-$04 que realoca para a mesma variável lida por Status
+Control	0x4301	0x0E7424	0x0E6E14	caminho variante 8 envia seletor de pacote $10
+Platform packet	0x10 / 0x12	0x0E6D3C	0x0E66B8	bytes incluem seletor, valor e XOR com $D7; rotina testa campo de plataforma em $0DD4
+Mixed Mode import	14	0x0E7790	InterfaceLib.CallOSTrapUniversalProc	TOC-$5C corresponde ao offset $38 realocado para import 14
+OS trap	0xA092	0x0E66DC	0x00EFFA	r3 vem de $0648; r4 recebe $00133822, r5 recebe $0000A092 e r6 aponta ao bloco de parâmetros

@@ -1,0 +1,169 @@
+start	end_exclusive	classification	evidence
+0x058D3E	0x058D72	tabela	$058D20 carrega base, $058D28 multiplica por 8, $058D2C lê FourCC, $058D30 termina no zero e $058D38 devolve word inferior do status. Entradas de 48 bytes iguais no G3 $05DAFE.
+0x059396	0x05939C	instrucao_remontada	BEQ/BRA em $05921C/$059250. Faixa idêntica à versão Power Macintosh G3 em $05E070.
+0x05939C	0x05939E	instrucao_remontada	BEQ/BRA em $05921C/$059250. Faixa idêntica à versão Power Macintosh G3 em $05E070.
+0x05A090	0x05A0B4	tabela	Nove FourCCs de ícones, três tamanhos e três profundidades. $05A10C/$05A110 lêem o tag e $05A11C chama GetResource. Cópia exata G3 $05ECC0.
+0x06274C	0x062750	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0673AC.
+0x062750	0x062754	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0673AC.
+0x0627D8	0x0627DC	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $067438.
+0x0627DC	0x0627E0	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $067438.
+0x062868	0x06286C	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0674C8.
+0x06286C	0x062870	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0674C8.
+0x06297C	0x062980	instrucao_remontada	fluxo de MOVEQ em $06297A. Faixa idêntica à versão Power Macintosh G3 em $0675DC.
+0x062980	0x062984	instrucao_remontada	fluxo de MOVEQ em $06297A. Faixa idêntica à versão Power Macintosh G3 em $0675DC.
+0x062984	0x062988	instrucao_remontada	fluxo de MOVEQ em $06297A. Faixa idêntica à versão Power Macintosh G3 em $0675DC.
+0x062A3A	0x062A3E	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06769A.
+0x062A3E	0x062A42	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06769A.
+0x063A82	0x063A86	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0686E2.
+0x063A86	0x063A8A	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0686E2.
+0x063AA0	0x063AA8	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $068700.
+0x06405A	0x064062	instrucao_remontada	fluxo de CLR.B anterior. Faixa idêntica à versão Power Macintosh G3 em $068CCA.
+0x068F1C	0x068F20	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06DA9C.
+0x068F20	0x068F24	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06DA9C.
+0x068F50	0x068F5C	dados_estruturados	String de registro referenciada em $068EFA, idêntica à versão Power Macintosh G3 em $06DAD0.
+0x068F5C	0x068F64	dados_estruturados	String de registro referenciada em $068F0E, idêntica à versão Power Macintosh G3 em $06DAD0.
+0x068F64	0x068F6F	dados_estruturados	String de registro referenciada em $068E9A/068ECE, idêntica à versão Power Macintosh G3 em $06DAD0.
+0x0690BC	0x0690CA	dados_estruturados	String de registro referenciada em $0690A6, idêntica à versão Power Macintosh G3 em $06DC3C.
+0x0695C0	0x0695C4	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E170.
+0x0695C4	0x0695C8	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E170.
+0x069946	0x06994A	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E4F6.
+0x06994A	0x06994E	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E4F6.
+0x069A92	0x069A96	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E63E.
+0x069A96	0x069A9A	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $06E63E.
+0x06A19A	0x06A19E	instrucao_remontada	fluxo de MOVEQ anterior. Faixa idêntica à versão Power Macintosh G3 em $06ED4A, Quadra 650 em $018692.
+0x06A19E	0x06A1A2	instrucao_remontada	fluxo de MOVEQ anterior. Faixa idêntica à versão Power Macintosh G3 em $06ED4A, Quadra 650 em $018692.
+0x07099C	0x0709A4	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $0755BC.
+0x070F9A	0x070F9E	dados_estruturados	String de registro referenciada em $070F76, idêntica à versão Power Macintosh G3 em $075C5A.
+0x070F9E	0x070FAA	dados_estruturados	String de registro referenciada em $070EE2, idêntica à versão Power Macintosh G3 em $075C5A.
+0x076A60	0x076A62	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A62	0x076A64	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A64	0x076A66	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A66	0x076A68	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A68	0x076A6A	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A6A	0x076A6C	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A6C	0x076A6E	trap_line_a	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A6E	0x076A70	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x076A70	0x076A72	instrucao_remontada	LEA em $076A36 prepara destino. Faixa idêntica à versão Power Macintosh G3 em $07CAD0.
+0x077C44	0x077C48	instrucao_remontada	salto em $077C36. Faixa idêntica à versão Power Macintosh G3 em $07DCB4.
+0x077C48	0x077C4C	instrucao_remontada	salto em $077C36. Faixa idêntica à versão Power Macintosh G3 em $07DCB4.
+0x078AEC	0x078AF2	instrucao_remontada	fluxo de CLR.W anterior. Faixa idêntica à versão Power Macintosh G3 em $07EB5C.
+0x078AF2	0x078AF8	instrucao_remontada	fluxo de CLR.W anterior. Faixa idêntica à versão Power Macintosh G3 em $07EB5C.
+0x07B698	0x07B6A8	tabela	A rotina em $07B676–$07B68A tenta GetResource sucessivamente para sfnt, NFNT e FONT e termina na longword zero. Igual ao G3 $081718.
+0x07B8EA	0x07B8EC	instrucao_remontada	fluxo de ADDQ.W anterior. Faixa idêntica à versão Power Macintosh G3 em $08196A.
+0x07B8EC	0x07B8FC	tabela	Três FourCCs para arquivos de fontes e terminador zero. LEA em $07B8A8 fornece base. Igual ao G3 $08196C.
+0x07BC6C	0x07BC72	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $081CEC.
+0x07BC72	0x07BC78	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $081CEC.
+0x07EDBA	0x07EDC4	dados_estruturados	Constante estendida de 80 bits que representa 100. $07ED78 passa endereço à operação SANE $A9EB em $07ED84. Mesmo valor Quadra $021290 e G3 $084E3A.
+0x07F424	0x07F428	instrucao_remontada	fluxo de PEA anterior. Faixa idêntica à versão Power Macintosh G3 em $0854A4.
+0x07F428	0x07F42C	instrucao_remontada	fluxo de PEA anterior. Faixa idêntica à versão Power Macintosh G3 em $0854A4.
+0x07F5A2	0x07F5A6	instrucao_remontada	fluxo de MOVE.W anterior. Faixa idêntica à versão Power Macintosh G3 em $085622.
+0x07F5A6	0x07F5AA	instrucao_remontada	fluxo de MOVE.W anterior. Faixa idêntica à versão Power Macintosh G3 em $085622.
+0x07F5BA	0x07F5BE	instrucao_remontada	saída do DBRA anterior. Faixa idêntica à versão Power Macintosh G3 em $08563A.
+0x07F5BE	0x07F5C2	instrucao_remontada	saída do DBRA anterior. Faixa idêntica à versão Power Macintosh G3 em $08563A.
+0x07F840	0x07F84C	tabela	$07F6DC lê pares de words, $07F6E0 soma low word a A3 e $07F6E6 grava o ponteiro em A2+high word. Longword zero em $07F84C encerra. Igual ao G3 $0858C0.
+0x081470	0x081476	dados_estruturados	String Pascal com cinco caracteres; endereço referenciado em $080C0C. Bytes iguais ao G3.
+0x0819B6	0x0819B8	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $087A36.
+0x0819B8	0x0819BE	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $087A36.
+0x081A82	0x081A9E	tabela	$081A42 lê FourCC; $081A46 lê descritor. $081A56/$081A5A somam a word inferior à base em $0BA0 e $081A5E–$081A6E escolhem leitura de 1, 2 ou 4 bytes pela word superior. Igual ao G3 $087B02.
+0x082F3C	0x082F3E	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $088FBC.
+0x082F3E	0x082F44	instrucao_remontada	fluxo de MOVEA.L anterior. Faixa idêntica à versão Power Macintosh G3 em $088FBC.
+0x0839CC	0x0839CE	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839CE	0x0839D2	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839D2	0x0839D6	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839D6	0x0839D8	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839D8	0x0839DA	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839DA	0x0839DE	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839DE	0x0839E0	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839E0	0x0839E2	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839E2	0x0839E6	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839E6	0x0839EA	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839EA	0x0839EC	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x0839EC	0x0839EE	instrucao_remontada	BRA.W em $0839FE e $083A30. Faixa idêntica à versão Power Macintosh G3 em $089A4C.
+0x083A4A	0x083A4C	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A4C	0x083A50	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A50	0x083A52	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A52	0x083A54	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A54	0x083A58	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A58	0x083A5A	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A5A	0x083A60	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A60	0x083A62	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x083A62	0x083A64	instrucao_remontada	destinos em $083A70, $083A10 e $083A7C. Faixa idêntica à versão Power Macintosh G3 em $089ACA.
+0x0843A4	0x0843AA	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $08A434, Quadra 650 em $027B20.
+0x0843AA	0x0843B0	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $08A434, Quadra 650 em $027B20.
+0x086F10	0x086F14	instrucao_remontada	fluxo de BNE anterior e alvo em $086F7C. Faixa idêntica à versão Power Macintosh G3 em $08CF84, Quadra 650 em $0289C4.
+0x086F14	0x086F18	instrucao_remontada	fluxo de BNE anterior e alvo em $086F7C. Faixa idêntica à versão Power Macintosh G3 em $08CF84, Quadra 650 em $0289C4.
+0x086F18	0x086F1A	instrucao_remontada	fluxo de BNE anterior e alvo em $086F7C. Faixa idêntica à versão Power Macintosh G3 em $08CF84, Quadra 650 em $0289C4.
+0x086F42	0x086F46	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $08CFB6, Quadra 650 em $0289F6.
+0x086F46	0x086F4A	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $08CFB6, Quadra 650 em $0289F6.
+0x088D40	0x088D42	instrucao_remontada	slot em tabela $088C40. Faixa idêntica à versão Power Macintosh G3 em $08EDB0.
+0x088D42	0x088D44	instrucao_remontada	slot em tabela $088C40. Faixa idêntica à versão Power Macintosh G3 em $08EDB0.
+0x088D44	0x088D48	instrucao_remontada	slot em tabela $088C40. Faixa idêntica à versão Power Macintosh G3 em $08EDB0.
+0x088D90	0x088D94	instrucao_remontada	alvo da condição em $088D72. Faixa idêntica à versão Power Macintosh G3 em $08EDFC, Quadra 650 em $02A16C.
+0x088DC8	0x088DCC	instrucao_remontada	alvo da condição em $088DAA. Faixa idêntica à versão Power Macintosh G3 em $08EE34, Quadra 650 em $02A1AC.
+0x088EC0	0x088EC4	instrucao_remontada	alvo da condição em $088EA2. Faixa idêntica à versão Power Macintosh G3 em $08EF2C, Quadra 650 em $02A2EC.
+0x088EF8	0x088EFC	instrucao_remontada	alvo da condição em $088EDA. Faixa idêntica à versão Power Macintosh G3 em $08EF64, Quadra 650 em $02A32C.
+0x08B48A	0x08B48C	instrucao_remontada	fluxo de LEA anterior no despacho de aritmética de cor. Faixa idêntica à versão Power Macintosh G3 em $0914FA.
+0x08B48C	0x08B494	instrucao_remontada	fluxo de LEA anterior no despacho de aritmética de cor. Faixa idêntica à versão Power Macintosh G3 em $0914FA.
+0x08B5C2	0x08B5C4	instrucao_remontada	fluxo de MOVEA.L no despacho de aritmética de cor. Faixa idêntica à versão Power Macintosh G3 em $091632.
+0x08B5C4	0x08B5CC	instrucao_remontada	fluxo de MOVEA.L no despacho de aritmética de cor. Faixa idêntica à versão Power Macintosh G3 em $091632.
+0x08EDC0	0x08EDC2	instrucao_remontada	slot relativo em $08F0A8. Faixa idêntica à versão Power Macintosh G3 em $094E2C.
+0x08EDC2	0x08EDC6	instrucao_remontada	slot relativo em $08F0A8. Faixa idêntica à versão Power Macintosh G3 em $094E2C.
+0x08EE18	0x08EE1A	instrucao_remontada	slot relativo em $08F0B0. Faixa idêntica à versão Power Macintosh G3 em $094E82.
+0x08EE1A	0x08EE1E	instrucao_remontada	slot relativo em $08F0B0. Faixa idêntica à versão Power Macintosh G3 em $094E82.
+0x08F0E0	0x08F0E2	instrucao_remontada	slot relativo em $08F1B2. Faixa idêntica à versão Power Macintosh G3 em $09514C.
+0x08F0E2	0x08F0E4	instrucao_remontada	slot relativo em $08F1B2. Faixa idêntica à versão Power Macintosh G3 em $09514C.
+0x091FEE	0x091FF4	instrucao_remontada	fluxo de CLR.L e alvo em $091FDA. Faixa idêntica à versão Power Macintosh G3 em $09805E, Quadra 650 em $032980.
+0x091FF4	0x091FF6	instrucao_remontada	fluxo de CLR.L e alvo em $091FDA. Faixa idêntica à versão Power Macintosh G3 em $09805E, Quadra 650 em $032980.
+0x0936A0	0x0936A4	instrucao_remontada	fluxo de MOVE.B anterior. Faixa idêntica à versão Power Macintosh G3 em $099710.
+0x0936A4	0x0936A8	instrucao_remontada	fluxo de MOVE.B anterior. Faixa idêntica à versão Power Macintosh G3 em $099710.
+0x094FAA	0x094FB2	tabela	$094BB4 carrega a base. $094BB8 soma índice em D2.w à base via word de deslocamento. Quatro entradas iguais à Quadra $035658 e ao G3 $09B01A.
+0x099220	0x099224	instrucao_remontada	slot EXTBL em $098C6C. Faixa idêntica à versão Power Macintosh G3 em $09F28C.
+0x099224	0x099228	instrucao_remontada	slot EXTBL em $098C6C. Faixa idêntica à versão Power Macintosh G3 em $09F28C.
+0x09981C	0x099820	instrucao_remontada	slot EXTBL em $098C70. Faixa idêntica à versão Power Macintosh G3 em $09F88C.
+0x099820	0x099824	instrucao_remontada	slot EXTBL em $098C70. Faixa idêntica à versão Power Macintosh G3 em $09F88C.
+0x099824	0x099826	instrucao_remontada	slot EXTBL em $098C70. Faixa idêntica à versão Power Macintosh G3 em $09F88C.
+0x099C14	0x099C18	instrucao_remontada	alvos em $099C30/$099C2A e fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $09FC84, Quadra 650 em $039354.
+0x099C18	0x099C1C	instrucao_remontada	alvos em $099C30/$099C2A e fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $09FC84, Quadra 650 em $039354.
+0x09C07A	0x09C07C	instrucao_remontada	fluxo de MOVE.L anterior e continuação em $09C072. Faixa idêntica à versão Power Macintosh G3 em $0A20EA, Quadra 650 em $03B17A.
+0x09C07C	0x09C080	instrucao_remontada	fluxo de MOVE.L anterior e continuação em $09C072. Faixa idêntica à versão Power Macintosh G3 em $0A20EA, Quadra 650 em $03B17A.
+0x09C080	0x09C084	instrucao_remontada	fluxo de MOVE.L anterior e continuação em $09C072. Faixa idêntica à versão Power Macintosh G3 em $0A20EA, Quadra 650 em $03B17A.
+0x09C084	0x09C086	instrucao_remontada	fluxo de MOVE.L anterior e continuação em $09C072. Faixa idêntica à versão Power Macintosh G3 em $0A20EA, Quadra 650 em $03B17A.
+0x09C158	0x09C15A	instrucao_remontada	fluxo de AND.L e continuação em $09C14E. Faixa idêntica à versão Power Macintosh G3 em $0A21C8, Quadra 650 em $03B260.
+0x09C15A	0x09C15E	instrucao_remontada	fluxo de AND.L e continuação em $09C14E. Faixa idêntica à versão Power Macintosh G3 em $0A21C8, Quadra 650 em $03B260.
+0x09C15E	0x09C162	instrucao_remontada	fluxo de AND.L e continuação em $09C14E. Faixa idêntica à versão Power Macintosh G3 em $0A21C8, Quadra 650 em $03B260.
+0x09C162	0x09C164	instrucao_remontada	fluxo de AND.L e continuação em $09C14E. Faixa idêntica à versão Power Macintosh G3 em $0A21C8, Quadra 650 em $03B260.
+0x09C4E8	0x09C4EC	instrucao_remontada	vetor GSRUNTBL em $09BF90. Faixa idêntica à versão Power Macintosh G3 em $0A2556.
+0x09C4EC	0x09C4F0	instrucao_remontada	vetor GSRUNTBL em $09BF90. Faixa idêntica à versão Power Macintosh G3 em $0A2556.
+0x09EDAC	0x09EDB0	instrucao_remontada	fluxo de MOVE.W anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4E1C, Quadra 650 em $03DD4C.
+0x09EDB0	0x09EDB4	instrucao_remontada	fluxo de MOVE.W anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4E1C, Quadra 650 em $03DD4C.
+0x09EE1E	0x09EE22	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4E8E, Quadra 650 em $03DDAE.
+0x09EE22	0x09EE26	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4E8E, Quadra 650 em $03DDAE.
+0x09EEB2	0x09EEB8	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4F22, Quadra 650 em $03DE32.
+0x09EEB8	0x09EEBA	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0A4F22, Quadra 650 em $03DE32.
+0x09F0B4	0x09F0B8	instrucao_remontada	fluxo de ADDQ.W e alvo em $09F072. Faixa idêntica à versão Power Macintosh G3 em $0A5124, Quadra 650 em $03E014.
+0x09F0B8	0x09F0BE	instrucao_remontada	fluxo de ADDQ.W e alvo em $09F072. Faixa idêntica à versão Power Macintosh G3 em $0A5124, Quadra 650 em $03E014.
+0x09F6A4	0x09F6AA	instrucao_remontada	saída do DBRA anterior. Faixa idêntica à versão Power Macintosh G3 em $0A5714, Quadra 650 em $03E5C4.
+0x09F6AA	0x09F6B0	instrucao_remontada	saída do DBRA anterior. Faixa idêntica à versão Power Macintosh G3 em $0A5714, Quadra 650 em $03E5C4.
+0x0A082E	0x0A0832	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $0A689E, Quadra 650 em $03F678.
+0x0A0832	0x0A0836	instrucao_remontada	fluxo de MOVE.L anterior. Faixa idêntica à versão Power Macintosh G3 em $0A689E, Quadra 650 em $03F678.
+0x0A92FA	0x0A92FE	instrucao_remontada	retorno do trap $A88F. Faixa idêntica à versão Power Macintosh G3 em $0AF4DA.
+0x0A92FE	0x0A9300	instrucao_remontada	retorno do trap $A88F. Faixa idêntica à versão Power Macintosh G3 em $0AF4DA.
+0x0A9300	0x0A9302	instrucao_remontada	retorno do trap $A88F. Faixa idêntica à versão Power Macintosh G3 em $0AF4DA.
+0x0A9302	0x0A9304	instrucao_remontada	retorno do trap $A88F. Faixa idêntica à versão Power Macintosh G3 em $0AF4DA.
+0x0A9304	0x0A9306	instrucao_remontada	retorno do trap $A88F. Faixa idêntica à versão Power Macintosh G3 em $0AF4DA.
+0x0ACDA2	0x0ACDA6	instrucao_remontada	fluxo de MOVE.B anterior. Faixa idêntica à versão Power Macintosh G3 em $0B2F7E.
+0x0ACF70	0x0ACF74	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0ACF74	0x0ACF78	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0ACF78	0x0ACF7C	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0ACF7C	0x0ACF80	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0ACF80	0x0ACF82	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0ACF82	0x0ACF84	instrucao_remontada	chamada em $0AE4A4. Faixa idêntica à versão Power Macintosh G3 em $0B3144.
+0x0B09B0	0x0B09B6	instrucao_remontada	alvos em $0B09A6 e $0B09AE. Faixa idêntica à versão Power Macintosh G3 em $0B6B90.
+0x0B09B6	0x0B09B8	instrucao_remontada	alvos em $0B09A6 e $0B09AE. Faixa idêntica à versão Power Macintosh G3 em $0B6B90.
+0x0B0B80	0x0B0B86	instrucao_remontada	Destino em $0B0AC6; mesma instrução no G3 $0B6D60.
+0x0B0B90	0x0B0B96	instrucao_remontada	Destino em $0B0ACC; mesma instrução no G3 $0B6D70.
+0x0B10F0	0x0B10F4	instrucao_remontada	referências em $0B12B8/$0B131C. Faixa idêntica à versão Power Macintosh G3 em $0B72CE.
+0x0B10F4	0x0B10F6	instrucao_remontada	referências em $0B12B8/$0B131C. Faixa idêntica à versão Power Macintosh G3 em $0B72CE.
+0x0B10F6	0x0B10F8	instrucao_remontada	referências em $0B12B8/$0B131C. Faixa idêntica à versão Power Macintosh G3 em $0B72CE.
+0x0B10F8	0x0B10FA	instrucao_remontada	referências em $0B12B8/$0B131C. Faixa idêntica à versão Power Macintosh G3 em $0B72CE.
+0x0B6B40	0x0B6B48	instrucao_remontada	fluxo da condição anterior. Faixa idêntica à versão Power Macintosh G3 em $0BCD20.

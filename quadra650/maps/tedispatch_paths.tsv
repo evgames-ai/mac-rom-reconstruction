@@ -1,0 +1,269 @@
+start	end_exclusive	classification	evidence
+0x021EE0	0x021EFE	tabela	$023B2C–$023B3A usa o seletor para ler uma palavra relativa a TEXTEDIT; $023C06 salta por A0
+0x025968	0x02596A	instrucao_remontada	seletor TEDISPATCH 4 no campo $021EE8
+0x02596A	0x02596E	instrucao_remontada	continuação de $025968
+0x02596E	0x025970	instrucao_remontada	continuação de $02596A
+0x025970	0x025974	instrucao_remontada	continuação de $02596E
+0x025974	0x025976	instrucao_remontada	destino direto de $02596E
+0x025976	0x02597A	instrucao_remontada	continuação de $025974
+0x02597A	0x02597E	instrucao_remontada	seletor TEDISPATCH 5 no campo $021EEA
+0x02597E	0x025980	instrucao_remontada	continuação de $02597A
+0x025980	0x025984	instrucao_remontada	continuação de $02597E
+0x025984	0x025986	trap_line_a	continuação de $025980
+0x025986	0x02598A	instrucao_remontada	continuação de $025984
+0x02598A	0x02598C	instrucao_remontada	destino direto de $02597E
+0x02598C	0x025990	instrucao_remontada	continuação de $02598A
+0x025990	0x025992	instrucao_remontada	seletor TEDISPATCH 8 no campo $021EF0
+0x025992	0x025994	instrucao_remontada	continuação de $025990
+0x025994	0x025996	instrucao_remontada	continuação de $025992
+0x025996	0x02599A	instrucao_remontada	continuação de $025994
+0x02599A	0x02599C	instrucao_remontada	continuação de $025996
+0x02599C	0x0259A0	instrucao_remontada	continuação de $02599A
+0x0259A0	0x0259A2	instrucao_remontada	continuação de $02599C
+0x0259A2	0x0259A4	instrucao_remontada	continuação de $0259A0
+0x0259A4	0x0259A8	instrucao_remontada	destino direto de $02599A
+0x0259A8	0x0259AC	instrucao_remontada	continuação de $0259A4
+0x0259AC	0x0259B0	instrucao_remontada	continuação de $0259A8
+0x0259B0	0x0259B4	instrucao_remontada	continuação de $0259AC
+0x0259B4	0x0259B8	instrucao_remontada	continuação de $0259B0
+0x0259B8	0x0259BA	instrucao_remontada	continuação de $0259B4
+0x0259BA	0x0259BC	instrucao_remontada	continuação de $0259B8
+0x0259BC	0x0259C0	instrucao_remontada	continuação de $0259BA
+0x0259C0	0x0259C2	instrucao_remontada	continuação de $0259BC
+0x0259C2	0x0259C6	instrucao_remontada	continuação de $0259C0
+0x0259C6	0x0259C8	instrucao_remontada	continuação de $0259C2
+0x0259C8	0x0259CE	instrucao_remontada	continuação de $0259C6
+0x0259CE	0x0259D0	instrucao_remontada	continuação de $0259C8
+0x0259D0	0x0259D4	instrucao_remontada	continuação de $0259CE
+0x0259D4	0x0259D8	instrucao_remontada	continuação de $0259D0
+0x0259D8	0x0259DA	instrucao_remontada	continuação de $0259D4
+0x0259DA	0x0259DE	instrucao_remontada	continuação de $0259D8
+0x0259DE	0x0259E0	instrucao_remontada	continuação de $0259DA
+0x0259E0	0x0259E4	instrucao_remontada	continuação de $0259DE
+0x0259E4	0x0259E6	instrucao_remontada	continuação de $0259E0
+0x0259E6	0x0259EA	instrucao_remontada	destino direto de $0259D8
+0x0259EA	0x0259EC	instrucao_remontada	continuação de $0259E6
+0x0259EC	0x0259EE	instrucao_remontada	continuação de $0259EA
+0x0259EE	0x0259F0	instrucao_remontada	continuação de $0259EC
+0x0259F0	0x0259F4	instrucao_remontada	continuação de $0259EE
+0x0259F4	0x0259F6	instrucao_remontada	continuação de $0259F0
+0x0259F6	0x0259FA	instrucao_remontada	continuação de $0259F4
+0x0259FA	0x0259FC	instrucao_remontada	continuação de $0259F6
+0x0259FC	0x025A00	instrucao_remontada	destino direto de $0259C0
+0x025A00	0x025A04	instrucao_remontada	continuação de $0259FC
+0x025A04	0x025A06	instrucao_remontada	continuação de $025A00
+0x025A06	0x025A0A	instrucao_remontada	continuação de $025A04
+0x025A0A	0x025A0C	instrucao_remontada	continuação de $025A06
+0x025A0C	0x025A0E	instrucao_remontada	continuação de $025A0A
+0x025A0E	0x025A12	instrucao_remontada	continuação de $025A0C
+0x025A12	0x025A14	instrucao_remontada	seletor TEDISPATCH 6 no campo $021EEC
+0x025A14	0x025A18	instrucao_remontada	continuação de $025A12
+0x025A18	0x025A1A	instrucao_remontada	continuação de $025A14
+0x025A1A	0x025A1E	instrucao_remontada	continuação de $025A18
+0x025A1E	0x025A22	instrucao_remontada	continuação de $025A1A
+0x025A22	0x025A24	instrucao_remontada	continuação de $025A1E
+0x025A24	0x025A26	instrucao_remontada	continuação de $025A22
+0x025A26	0x025A28	instrucao_remontada	continuação de $025A24
+0x025A28	0x025A2C	instrucao_remontada	continuação de $025A26
+0x025A2C	0x025A2E	instrucao_remontada	continuação de $025A28
+0x025A2E	0x025A30	instrucao_remontada	continuação de $025A2C
+0x025A30	0x025A34	instrucao_remontada	continuação de $025A2E
+0x025A34	0x025A36	instrucao_remontada	continuação de $025A30
+0x025A36	0x025A3A	instrucao_remontada	continuação de $025A34
+0x025A3A	0x025A3E	instrucao_remontada	continuação de $025A36
+0x025A3E	0x025A42	instrucao_remontada	continuação de $025A3A
+0x025A42	0x025A44	instrucao_remontada	continuação de $025A3E
+0x025A44	0x025A46	trap_line_a	continuação de $025A42
+0x025A46	0x025A48	instrucao_remontada	continuação de $025A44
+0x025A48	0x025A4A	instrucao_remontada	destino direto de $025A24
+0x025A4A	0x025A4C	instrucao_remontada	continuação de $025A48
+0x025A4C	0x025A50	instrucao_remontada	destino direto de $025A48
+0x025A50	0x025A54	instrucao_remontada	continuação de $025A4C
+0x025A54	0x025A58	instrucao_remontada	continuação de $025A50
+0x025A58	0x025A5A	instrucao_remontada	continuação de $025A54
+0x025A5A	0x025A5C	instrucao_remontada	destino direto de $025A18
+0x025A5C	0x025A60	instrucao_remontada	continuação de $025A5A
+0x025A60	0x025A64	instrucao_remontada	seletor TEDISPATCH 11 no campo $021EF6
+0x025A64	0x025A68	instrucao_remontada	continuação de $025A60
+0x025A68	0x025A6A	instrucao_remontada	continuação de $025A64
+0x025A6A	0x025A6E	instrucao_remontada	continuação de $025A68
+0x025A6E	0x025A70	instrucao_remontada	continuação de $025A6A
+0x025A70	0x025A72	instrucao_remontada	continuação de $025A6E
+0x025A72	0x025A76	instrucao_remontada	continuação de $025A70
+0x025A76	0x025A7A	instrucao_remontada	continuação de $025A72
+0x025A7A	0x025A7C	instrucao_remontada	destino direto de $025A70
+0x025A7C	0x025A7E	instrucao_remontada	continuação de $025A7A
+0x025A7E	0x025A80	instrucao_remontada	continuação de $025A7C
+0x025A80	0x025A82	trap_line_a	continuação de $025A7E
+0x025A82	0x025A84	instrucao_remontada	continuação de $025A80
+0x025A84	0x025A86	instrucao_remontada	continuação de $025A82
+0x025A86	0x025A88	trap_line_a	continuação de $025A84
+0x025A88	0x025A8A	instrucao_remontada	continuação de $025A86
+0x025A8A	0x025A8C	instrucao_remontada	continuação de $025A88
+0x025A8C	0x025A8E	instrucao_remontada	continuação de $025A8A
+0x025A8E	0x025A90	instrucao_remontada	continuação de $025A8C
+0x025A90	0x025A92	instrucao_remontada	continuação de $025A8E
+0x025A92	0x025A94	instrucao_remontada	continuação de $025A90
+0x025A94	0x025A96	instrucao_remontada	destino direto de $025A90
+0x025A96	0x025A9A	instrucao_remontada	continuação de $025A94
+0x025A9A	0x025A9C	instrucao_remontada	continuação de $025A96
+0x025A9C	0x025A9E	instrucao_remontada	continuação de $025A9A
+0x025A9E	0x025AA0	instrucao_remontada	continuação de $025A9C
+0x025AA0	0x025AA2	instrucao_remontada	destino direto de $025A9C
+0x025AA2	0x025AA4	instrucao_remontada	continuação de $025AA0
+0x025AA4	0x025AA6	instrucao_remontada	continuação de $025AA2
+0x025AA6	0x025AA8	instrucao_remontada	destino direto de $025AA2
+0x025AA8	0x025AAC	instrucao_remontada	continuação de $025AA6
+0x025AAC	0x025AAE	instrucao_remontada	continuação de $025AA8
+0x025AAE	0x025AB0	instrucao_remontada	continuação de $025AAC
+0x025AB0	0x025AB2	instrucao_remontada	destino direto de $025AF6
+0x025AB2	0x025AB4	instrucao_remontada	continuação de $025AB0
+0x025AB4	0x025AB8	instrucao_remontada	continuação de $025AB2
+0x025AB8	0x025ABA	instrucao_remontada	continuação de $025AB4
+0x025ABA	0x025ABC	instrucao_remontada	continuação de $025AB8
+0x025ABC	0x025ABE	instrucao_remontada	continuação de $025ABA
+0x025ABE	0x025AC0	instrucao_remontada	continuação de $025ABC
+0x025AC0	0x025AC2	instrucao_remontada	destino direto de $025ABA
+0x025AC2	0x025AC6	instrucao_remontada	continuação de $025AC0
+0x025AC6	0x025AC8	instrucao_remontada	continuação de $025AC2
+0x025AC8	0x025ACA	instrucao_remontada	continuação de $025AC6
+0x025ACA	0x025ACC	instrucao_remontada	destino direto de $025ABE
+0x025ACC	0x025AD0	instrucao_remontada	continuação de $025ACA
+0x025AD0	0x025AD2	instrucao_remontada	continuação de $025ACC
+0x025AD2	0x025AD6	instrucao_remontada	continuação de $025AD0
+0x025AD6	0x025ADA	instrucao_remontada	continuação de $025AD2
+0x025ADA	0x025ADE	instrucao_remontada	continuação de $025AD6
+0x025ADE	0x025AE2	instrucao_remontada	continuação de $025ADA
+0x025AE2	0x025AE6	instrucao_remontada	continuação de $025ADE
+0x025AE6	0x025AEA	instrucao_remontada	continuação de $025AE2
+0x025AEA	0x025AEE	instrucao_remontada	continuação de $025AE6
+0x025AEE	0x025AF2	instrucao_remontada	continuação de $025AEA
+0x025AF2	0x025AF6	instrucao_remontada	continuação de $025AEE
+0x025AF6	0x025AFA	instrucao_remontada	destino direto de $025AAE
+0x025AFA	0x025AFE	instrucao_remontada	continuação de $025AF6
+0x025AFE	0x025B00	instrucao_remontada	continuação de $025AFA
+0x025B00	0x025B02	instrucao_remontada	continuação de $025AFE
+0x025B02	0x025B04	trap_line_a	continuação de $025B00
+0x025B04	0x025B06	instrucao_remontada	continuação de $025B02
+0x025B06	0x025B08	instrucao_remontada	continuação de $025B04
+0x025B08	0x025B0A	instrucao_remontada	continuação de $025B06
+0x025B0A	0x025B0E	instrucao_remontada	continuação de $025B08
+0x025B0E	0x025B12	instrucao_remontada	continuação de $025B0A
+0x025B12	0x025B16	instrucao_remontada	continuação de $025B0E
+0x025B16	0x025B1A	instrucao_remontada	continuação de $025B12
+0x025B1A	0x025B1C	instrucao_remontada	destino direto de $025A64
+0x025B1C	0x025B20	instrucao_remontada	continuação de $025B1A
+0x025B20	0x025B24	instrucao_remontada	seletor TEDISPATCH 7 no campo $021EEE
+0x025B24	0x025B28	instrucao_remontada	continuação de $025B20
+0x025B28	0x025B2A	instrucao_remontada	continuação de $025B24
+0x025B2A	0x025B2C	instrucao_remontada	continuação de $025B28
+0x025B2C	0x025B30	instrucao_remontada	continuação de $025B2A
+0x025B30	0x025B32	instrucao_remontada	continuação de $025B2C
+0x025B32	0x025B34	instrucao_remontada	continuação de $025B30
+0x025B34	0x025B36	instrucao_remontada	continuação de $025B32
+0x025B36	0x025B38	instrucao_remontada	continuação de $025B34
+0x025B38	0x025B3A	instrucao_remontada	continuação de $025B36
+0x025B3A	0x025B3E	instrucao_remontada	continuação de $025B38
+0x025B3E	0x025B40	instrucao_remontada	continuação de $025B3A
+0x025B40	0x025B44	instrucao_remontada	continuação de $025B3E
+0x025B44	0x025B46	instrucao_remontada	continuação de $025B40
+0x025B46	0x025B48	instrucao_remontada	continuação de $025B44
+0x025B48	0x025B4A	instrucao_remontada	continuação de $025B46
+0x025B4A	0x025B4C	trap_line_a	continuação de $025B48
+0x025B4C	0x025B4E	instrucao_remontada	continuação de $025B4A
+0x025B4E	0x025B52	instrucao_remontada	continuação de $025B4C
+0x025B52	0x025B56	instrucao_remontada	continuação de $025B4E
+0x025B56	0x025B58	trap_line_a	continuação de $025B52
+0x025B58	0x025B5A	instrucao_remontada	continuação de $025B56
+0x025B5A	0x025B5C	trap_line_a	continuação de $025B58
+0x025B5C	0x025B5E	instrucao_remontada	continuação de $025B5A
+0x025B5E	0x025B60	trap_line_a	continuação de $025B5C
+0x025B60	0x025B64	instrucao_remontada	continuação de $025B5E
+0x025B64	0x025B66	instrucao_remontada	continuação de $025B60
+0x025B66	0x025B68	instrucao_remontada	continuação de $025B64
+0x025B68	0x025B6C	instrucao_remontada	continuação de $025B66
+0x025B6C	0x025B70	instrucao_remontada	continuação de $025B68
+0x025B70	0x025B74	instrucao_remontada	continuação de $025B6C
+0x025B74	0x025B76	instrucao_remontada	continuação de $025B70
+0x025B76	0x025B78	instrucao_remontada	continuação de $025B74
+0x025B78	0x025B7A	trap_line_a	continuação de $025B76
+0x025B7A	0x025B7E	instrucao_remontada	continuação de $025B78
+0x025B7E	0x025B80	instrucao_remontada	continuação de $025B7A
+0x025B80	0x025B82	instrucao_remontada	continuação de $025B7E
+0x025B82	0x025B86	instrucao_remontada	destino direto de $025B36
+0x025B86	0x025B8A	instrucao_remontada	continuação de $025B82
+0x025B8A	0x025B8E	instrucao_remontada	continuação de $025B86
+0x025B8E	0x025B92	instrucao_remontada	continuação de $025B8A
+0x025B92	0x025B96	instrucao_remontada	destino direto de $025B32
+0x025B96	0x025B9A	instrucao_remontada	continuação de $025B92
+0x025B9A	0x025B9C	instrucao_remontada	continuação de $025B96
+0x025B9C	0x025BA0	instrucao_remontada	continuação de $025B9A
+0x025BA0	0x025BA4	instrucao_remontada	seletor TEDISPATCH 9 no campo $021EF2
+0x025BA4	0x025BA6	instrucao_remontada	continuação de $025BA0
+0x025BA6	0x025BA8	instrucao_remontada	continuação de $025BA4
+0x025BA8	0x025BAA	instrucao_remontada	continuação de $025BA6
+0x025BAA	0x025BAC	instrucao_remontada	destino direto de $025BA6
+0x025BAC	0x025BAE	instrucao_remontada	continuação de $025BAA
+0x025BAE	0x025BB0	instrucao_remontada	continuação de $025BAC
+0x025BB0	0x025BB2	instrucao_remontada	destino direto de $025BAC
+0x025BB2	0x025BB4	instrucao_remontada	continuação de $025BB0
+0x025BB4	0x025BB6	instrucao_remontada	continuação de $025BB2
+0x025BB6	0x025BB8	instrucao_remontada	continuação de $025BB4
+0x025BB8	0x025BBA	instrucao_remontada	destino direto de $025BB4
+0x025BBA	0x025BBE	instrucao_remontada	continuação de $025BB8
+0x025BBE	0x025BC0	instrucao_remontada	continuação de $025BBA
+0x025BC0	0x025BC2	instrucao_remontada	continuação de $025BBE
+0x025BC2	0x025BC4	instrucao_remontada	destino direto de $025BBE
+0x025BC4	0x025BC6	instrucao_remontada	continuação de $025BC2
+0x025BC6	0x025BC8	instrucao_remontada	continuação de $025BC4
+0x025BC8	0x025BCA	instrucao_remontada	destino direto de $025BC4
+0x025BCA	0x025BCC	instrucao_remontada	continuação de $025BC8
+0x025BCC	0x025BCE	instrucao_remontada	continuação de $025BCA
+0x025BCE	0x025BD2	instrucao_remontada	destino direto de $025BCA
+0x025BD2	0x025BD4	instrucao_remontada	continuação de $025BCE
+0x025BD4	0x025BD6	instrucao_remontada	continuação de $025BD2
+0x025BD6	0x025BDA	instrucao_remontada	continuação de $025BD4
+0x025BDA	0x025BDC	instrucao_remontada	seletor TEDISPATCH 12 no campo $021EF8
+0x025BDC	0x025BDE	instrucao_remontada	continuação de $025BDA
+0x025BDE	0x025BE0	instrucao_remontada	continuação de $025BDC
+0x025BE0	0x025BE4	instrucao_remontada	continuação de $025BDE
+0x025BE4	0x025BE6	instrucao_remontada	continuação de $025BE0
+0x025BE6	0x025BE8	instrucao_remontada	continuação de $025BE4
+0x025BE8	0x025BEA	instrucao_remontada	continuação de $025BE6
+0x025BEA	0x025BEC	instrucao_remontada	continuação de $025BE8
+0x025BEC	0x025BEE	instrucao_remontada	continuação de $025BEA
+0x025BEE	0x025BF0	instrucao_remontada	continuação de $025BEC
+0x025BF0	0x025BF4	instrucao_remontada	continuação de $025BEE
+0x025BF4	0x025BF6	instrucao_remontada	seletor TEDISPATCH 13 no campo $021EFA
+0x025BF6	0x025BF8	instrucao_remontada	continuação de $025BF4
+0x025BF8	0x025BFA	instrucao_remontada	continuação de $025BF6
+0x025BFA	0x025BFC	instrucao_remontada	continuação de $025BF8
+0x025BFC	0x025BFE	instrucao_remontada	continuação de $025BFA
+0x025BFE	0x025C00	instrucao_remontada	continuação de $025BFC
+0x025C00	0x025C04	instrucao_remontada	destino direto de $025BFA
+0x025C04	0x025C06	instrucao_remontada	continuação de $025C00
+0x025C06	0x025C08	instrucao_remontada	destino direto de $025BFC
+0x025C08	0x025C0A	instrucao_remontada	continuação de $025C06
+0x025C0A	0x025C0C	instrucao_remontada	destino direto de $025C04
+0x025C0C	0x025C10	instrucao_remontada	continuação de $025C0A
+0x025C10	0x025C12	instrucao_remontada	continuação de $025C0C
+0x025C12	0x025C14	instrucao_remontada	continuação de $025C10
+0x025C14	0x025C16	instrucao_remontada	continuação de $025C12
+0x025C16	0x025C1A	instrucao_remontada	destino direto de $025C12
+0x025C1A	0x025C1E	instrucao_remontada	continuação de $025C16
+0x025C1E	0x025C20	instrucao_remontada	destino direto de $025C08
+0x025C20	0x025C22	instrucao_remontada	continuação de $025C1E
+0x025C22	0x025C26	instrucao_remontada	continuação de $025C20
+0x025C26	0x025C2A	instrucao_remontada	seletor TEDISPATCH 10 no campo $021EF4
+0x025C2A	0x025C2C	instrucao_remontada	continuação de $025C26
+0x025C2C	0x025C2E	instrucao_remontada	continuação de $025C2A
+0x025C2E	0x025C32	instrucao_remontada	continuação de $025C2C
+0x025C32	0x025C36	instrucao_remontada	continuação de $025C2E
+0x025C36	0x025C3A	instrucao_remontada	continuação de $025C32
+0x025C3A	0x025C3C	instrucao_remontada	continuação de $025C36
+0x025C3C	0x025C3E	trap_line_a	continuação de $025C3A
+0x025C3E	0x025C42	instrucao_remontada	continuação de $025C3C
+0x025C42	0x025C44	instrucao_remontada	continuação de $025C3E
+0x025C44	0x025C46	instrucao_remontada	destino direto de $025C2A
+0x025C46	0x025C48	instrucao_remontada	continuação de $025C44
+0x025C48	0x025C4C	instrucao_remontada	continuação de $025C46

@@ -1,0 +1,61 @@
+start	end_exclusive	classification	evidence
+0x051F70	0x051F74	instrucao_remontada	callback instalado em $03F2 pelo fluxo $052452–$052456
+0x051F74	0x051F7A	instrucao_remontada	fallthrough from 0x051f70
+0x051F7A	0x051F7E	instrucao_remontada	fallthrough from 0x051f74
+0x051F7E	0x051F82	instrucao_remontada	fallthrough from 0x051f7a
+0x051F82	0x051F86	instrucao_remontada	fallthrough from 0x051f7e
+0x051F86	0x051F8A	instrucao_remontada	fallthrough from 0x051f82
+0x051F8A	0x051F8E	instrucao_remontada	fallthrough from 0x051f86
+0x051F8E	0x051F92	instrucao_remontada	fallthrough from 0x051f8a
+0x051F92	0x051F96	instrucao_remontada	fallthrough from 0x051f8e
+0x051F96	0x051F98	instrucao_remontada	fallthrough from 0x051f92
+0x051F98	0x051F9C	instrucao_remontada	fallthrough from 0x051f96
+0x051F9C	0x051FA0	instrucao_remontada	fallthrough from 0x051f98
+0x051FA0	0x051FA2	instrucao_remontada	fallthrough from 0x051f9c
+0x051FA2	0x051FA4	instrucao_remontada	fallthrough from 0x051fa0
+0x051FA4	0x051FAA	instrucao_remontada	direct edge from 0x051f96
+0x051FAA	0x051FAE	instrucao_remontada	fallthrough from 0x051fa4
+0x051FAE	0x051FB2	instrucao_remontada	fallthrough from 0x051faa
+0x051FB2	0x051FB4	instrucao_remontada	fallthrough from 0x051fae
+0x051FB4	0x051FB8	instrucao_remontada	fallthrough from 0x051fb2
+0x051FB8	0x051FBA	instrucao_remontada	fallthrough from 0x051fb4
+0x051FBA	0x051FBE	instrucao_remontada	fallthrough from 0x051fb8
+0x051FBE	0x051FC2	instrucao_remontada	fallthrough from 0x051fba
+0x051FC2	0x051FC6	instrucao_remontada	fallthrough from 0x051fbe
+0x051FC6	0x051FCA	instrucao_remontada	fallthrough from 0x051fc2
+0x051FCA	0x051FCE	instrucao_remontada	fallthrough from 0x051fc6
+0x051FCE	0x051FD2	instrucao_remontada	fallthrough from 0x051fca
+0x051FD2	0x051FD4	instrucao_remontada	fallthrough from 0x051fce
+0x051FD4	0x051FDA	instrucao_remontada	fallthrough from 0x051fd2
+0x051FDA	0x051FE0	instrucao_remontada	fallthrough from 0x051fd4
+0x051FE0	0x051FE2	trap_line_a	fallthrough from 0x051fda
+0x051FE2	0x051FE4	instrucao_remontada	fallthrough from 0x051fe0
+0x051FE4	0x051FE8	instrucao_remontada	fallthrough from 0x051fe2
+0x051FE8	0x051FEC	instrucao_remontada	fallthrough from 0x051fe4
+0x051FEC	0x051FF0	instrucao_remontada	fallthrough from 0x051fe8
+0x051FF0	0x051FF4	instrucao_remontada	fallthrough from 0x051fec
+0x051FF4	0x051FF8	instrucao_remontada	direct edge from 0x051fe2
+0x051FF8	0x051FFC	instrucao_remontada	fallthrough from 0x051ff4
+0x051FFC	0x052000	instrucao_remontada	fallthrough from 0x051ff8
+0x052000	0x052004	instrucao_remontada	fallthrough from 0x051ffc
+0x052004	0x052006	instrucao_remontada	fallthrough from 0x052000
+0x052006	0x05200A	instrucao_remontada	fallthrough from 0x052004
+0x05200A	0x05200E	instrucao_remontada	fallthrough from 0x052006
+0x05200E	0x052012	instrucao_remontada	fallthrough from 0x05200a
+0x052012	0x052016	instrucao_remontada	fallthrough from 0x05200e
+0x052016	0x05201C	instrucao_remontada	fallthrough from 0x052012
+0x05201C	0x052022	instrucao_remontada	fallthrough from 0x052016
+0x052022	0x052028	instrucao_remontada	fallthrough from 0x05201c
+0x052028	0x05202A	instrucao_remontada	fallthrough from 0x052022
+0x05202A	0x05202C	instrucao_remontada	fallthrough from 0x052028
+0x05202C	0x05202E	trap_line_a	fallthrough from 0x05202a
+0x05202E	0x052032	instrucao_remontada	fallthrough from 0x05202c
+0x052032	0x052038	instrucao_remontada	fallthrough from 0x05202e
+0x052038	0x05203C	instrucao_remontada	fallthrough from 0x052032
+0x05203C	0x052040	instrucao_remontada	fallthrough from 0x052038
+0x052040	0x052044	instrucao_remontada	fallthrough from 0x05203c
+0x052044	0x052046	instrucao_remontada	fallthrough from 0x052040
+0x052046	0x052048	instrucao_remontada	fallthrough from 0x052044
+0x052048	0x05204A	instrucao_remontada	direct edge from 0x051f9c
+0x05204A	0x05204E	instrucao_remontada	direct edge from 0x051f7a
+0x05204E	0x052050	instrucao_remontada	fallthrough from 0x05204a

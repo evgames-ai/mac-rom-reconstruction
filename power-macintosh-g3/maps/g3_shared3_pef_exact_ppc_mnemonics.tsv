@@ -1,0 +1,26 @@
+section	rom_offset	original_word	gas_assembly	prior_decode
+136bb0-0	0x138AAC	0x4E800021	bclrl 20,0,0	blrl
+136bb0-0	0x138C10	0x4D294A42	creqv 9,9,9	crset cr2gt
+136bb0-0	0x138C1C	0x4D294982	crxor 9,9,9	crclr cr2gt
+136bb0-0	0x13A364	0x4E800021	bclrl 20,0,0	blrl
+136bb0-0	0x13B030	0x4D820020	bclr 12,2,0	beqlr
+136bb0-0	0x13B12C	0x4FFFFB82	cror 31,31,31	crmove cr7un, cr7un
+136bb0-0	0x13B254	0x4FFFFB82	cror 31,31,31	crmove cr7un, cr7un
+1f97e0-0	0x1F992C	0x4F18C042	crnor 24,24,24	crnot cr6lt, cr6lt
+1f97e0-0	0x1F996C	0x4D820020	bclr 12,2,0	beqlr
+1f97e0-0	0x1F9CD4	0xFC630828	fsub f3,f3,f1	fsub f3, f3, f1
+1f97e0-0	0x1F9CD8	0xFC841028	fsub f4,f4,f2	fsub f4, f4, f2
+1f97e0-0	0x1F9CDC	0xFC23202A	fadd f1,f3,f4	fadd f1, f3, f4
+1f97e0-0	0x1F9CE0	0xFC611828	fsub f3,f1,f3	fsub f3, f1, f3
+1f97e0-0	0x1F9CE4	0xFC441828	fsub f2,f4,f3	fsub f2, f4, f3
+1f97e0-0	0x1F9CFC	0xFC600A10	fabs f3,f1	fabs f3, f1
+1f97e0-0	0x1F9D04	0xFC801210	fabs f4,f2	fabs f4, f2
+1f97e0-0	0x1F9D0C	0xFC032000	fcmpu cr0,f3,f4	fcmpu cr0, f3, f4
+1f97e0-0	0x1F9D24	0xFCA1102A	fadd f5,f1,f2	fadd f5, f1, f2
+1f97e0-0	0x1F9D28	0xFC801890	fmr f4,f3	fmr f4, f3
+1f97e0-0	0x1F9D2C	0xFC050000	fcmpu cr0,f5,f0	fcmpu cr0, f5, f0
+1f97e0-0	0x1F9D48	0xFC840000	fcmpu cr1,f4,f0	fcmpu cr1, f4, f0
+1f97e0-0	0x1F9D4C	0x4D820020	bclr 12,2,0	beqlr
+1f97e0-0	0x1F9E1C	0x4DA20020	bclr 13,2,0	beqlr
+1f97e0-0	0x1F9E60	0x4D9E0020	bclr 12,30,0	beqlr cr7
+1f97e0-0	0x1F9E98	0x4D9E0020	bclr 12,30,0	beqlr cr7

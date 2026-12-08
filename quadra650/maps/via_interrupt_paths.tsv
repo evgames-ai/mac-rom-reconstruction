@@ -1,0 +1,72 @@
+start	end_exclusive	classification	evidence
+0x009B02	0x009B10	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B10	0x009B14	instrucao_remontada	LEA em $009F1E instala vetor de interrupção
+0x009B14	0x009B18	instrucao_remontada	continuação de $009B10
+0x009B18	0x009B1A	instrucao_remontada	continuação de $009B14
+0x009B1A	0x009B20	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B20	0x009B24	instrucao_remontada	LEA em $009F2C instala vetor de interrupção
+0x009B24	0x009B28	instrucao_remontada	continuação de $009B20
+0x009B28	0x009B2A	instrucao_remontada	continuação de $009B24
+0x009B2A	0x009B30	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B30	0x009B34	instrucao_remontada	LEA em $009EE6 instala vetor de interrupção
+0x009B34	0x009B38	instrucao_remontada	continuação de $009B30
+0x009B38	0x009B3A	instrucao_remontada	continuação de $009B34
+0x009B3A	0x009B40	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B40	0x009B44	instrucao_remontada	LEA em $009EFA instala vetor de interrupção
+0x009B44	0x009B48	instrucao_remontada	continuação de $009B40
+0x009B48	0x009B4A	instrucao_remontada	continuação de $009B44
+0x009B4A	0x009B50	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B50	0x009B54	instrucao_remontada	LEA em $009EE0 instala vetor de interrupção
+0x009B54	0x009B58	instrucao_remontada	continuação de $009B50
+0x009B58	0x009B5A	instrucao_remontada	continuação de $009B54
+0x009B5A	0x009B60	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009B60	0x009B64	instrucao_remontada	LEA em $009EF4 instala vetor de interrupção
+0x009B64	0x009B68	instrucao_remontada	continuação de $009B60
+0x009B68	0x009B6C	instrucao_remontada	destino de desvio em $009B18
+0x009B6C	0x009B6E	instrucao_remontada	continuação de $009B68
+0x009B6E	0x009B70	instrucao_remontada	destino de desvio em $009B90
+0x009B70	0x009B74	instrucao_remontada	continuação de $009B6E
+0x009B74	0x009B76	instrucao_remontada	continuação de $009B70
+0x009B76	0x009B78	instrucao_remontada	continuação de $009B74
+0x009B78	0x009B7C	instrucao_remontada	continuação de $009B76
+0x009B7C	0x009B7E	instrucao_remontada	continuação de $009B78
+0x009B7E	0x009B82	instrucao_remontada	continuação de $009B7C
+0x009B82	0x009B84	instrucao_remontada	continuação de $009B7E
+0x009B84	0x009B88	instrucao_remontada	destino de desvio em $009B74
+0x009B88	0x009B8A	instrucao_remontada	continuação de $009B84
+0x009B8A	0x009B90	instrucao_remontada	destino de desvio em $009B6C
+0x009B90	0x009B92	instrucao_remontada	continuação de $009B8A
+0x009B92	0x009B94	instrucao_remontada	continuação de $009B90
+0x009B94	0x009B98	instrucao_remontada	continuação de $009B92
+0x009B98	0x009B9A	instrucao_remontada	continuação de $009B94
+0x009B9A	0x009B9C	instrucao_remontada	continuação de $009B98
+0x009B9C	0x009BA0	instrucao_remontada	continuação de $009B9A
+0x009BA0	0x009BA2	instrucao_remontada	continuação de $009B9C
+0x009BA2	0x009BA4	instrucao_remontada	continuação de $009BA0
+0x009BA4	0x009BA8	instrucao_remontada	continuação de $009BA2
+0x009BA8	0x009BAA	instrucao_remontada	continuação de $009BA4
+0x009BAA	0x009BAE	instrucao_remontada	continuação de $009BA8
+0x009BAE	0x009BB0	instrucao_remontada	continuação de $009BAA
+0x009BB0	0x009BB2	instrucao_remontada	destino de desvio em $009BA0
+0x009BB2	0x009BB6	instrucao_remontada	continuação de $009BB0
+0x009BB6	0x009BB8	instrucao_remontada	continuação de $009BB2
+0x009BB8	0x009BBC	instrucao_remontada	continuação de $009BB6
+0x009BBC	0x009BBE	instrucao_remontada	continuação de $009BB8
+0x009BBE	0x009BC0	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009BC0	0x009BC4	instrucao_remontada	LEA em $009B64 carrega A3, JSR em $009B6E ou $009B9A
+0x009BC4	0x009BC6	instrucao_remontada	continuação de $009BC0
+0x009BC6	0x009BCA	instrucao_remontada	continuação de $009BC4
+0x009BCA	0x009BCE	instrucao_remontada	continuação de $009BC6
+0x009BCE	0x009BD2	instrucao_remontada	continuação de $009BCA
+0x009BD2	0x009BD4	instrucao_remontada	continuação de $009BCE
+0x009BD4	0x009BD6	instrucao_remontada	continuação de $009BD2
+0x009BD6	0x009BE0	preenchimento	zero entre pontos de entrada e após retorno ou salto
+0x009BE0	0x009BE4	instrucao_remontada	LEA em $009B44 carrega A3, JSR em $009B6E ou $009B9A
+0x009BE4	0x009BE6	instrucao_remontada	continuação de $009BE0
+0x009BE6	0x009BEA	instrucao_remontada	continuação de $009BE4
+0x009BEA	0x009BEE	instrucao_remontada	continuação de $009BE6
+0x009BEE	0x009BF2	instrucao_remontada	continuação de $009BEA
+0x009BF2	0x009BF6	instrucao_remontada	continuação de $009BEE
+0x009BF6	0x009BF8	instrucao_remontada	continuação de $009BF2
+0x009BF8	0x009BFA	instrucao_remontada	continuação de $009BF6
+0x009BFA	0x009CFA	tabela	MOVEA.W em $009BCE e ADDA.W em $009BF2 indexam 128 palavras com D0 de sete bits; o resultado aponta para vetor RAM

@@ -1,0 +1,32 @@
+instruction	destination	decoded_operand	status
+0x058FC4	0x058FD6	blt.b $58fd6	novo destino
+0x058FCC	0x058FD6	bgt.b $58fd6	novo destino
+0x05901A	0x059028	beq.b $59028	novo destino
+0x059020	0x059026	bne.b $59026	novo destino
+0x059024	0x059028	bra.b $59028	novo destino
+0x059190	0x059196	beq.w $59196	novo destino
+0x05919C	0x0591A4	beq.w $591a4	novo destino
+0x0591AC	0x0591C8	beq.w $591c8	novo destino
+0x0591B6	0x0591C0	beq.b $591c0	novo destino
+0x0591DA	0x05920C	beq.b $5920c	novo destino
+0x0591E2	0x0591FC	beq.b $591fc	novo destino
+0x0591EA	0x0591F4	beq.b $591f4	novo destino
+0x059202	0x05920C	beq.b $5920c	novo destino
+0x05976C	0x0593AE	selector mach via JSR (A0) em $0596AC	novo destino
+0x059778	0x0593C6	selector fpu  via JSR (A0) em $0596AC	novo destino
+0x059784	0x05940E	selector mmu  via JSR (A0) em $0596AC	novo destino
+0x059790	0x05937E	selector lram via JSR (A0) em $0596AC	novo destino
+0x05979C	0x059370	selector ram  via JSR (A0) em $0596AC	novo destino
+0x0597D8	0x058F8E	selector proc via JSR (A0) em $0596AC	novo destino
+0x059808	0x0590A6	selector rom  via JSR (A0) em $0596AC	novo destino
+0x05982C	0x058F6E	selector romv via JSR (A0) em $0596AC	destino já mapeado
+0x059868	0x059146	selector addr via JSR (A0) em $0596AC	destino já mapeado
+0x059880	0x059080	selector lmem via JSR (A0) em $0596AC	novo destino
+0x059940	0x0591A6	selector snhw via JSR (A0) em $0596AC	novo destino
+0x05994C	0x058F98	selector cput via JSR (A0) em $0596AC	novo destino
+0x059958	0x058FAC	selector cpuf via JSR (A0) em $0596EC	novo destino
+0x059964	0x059008	selector ppcf via JSR (A0) em $0596AC	novo destino
+0x059A18	0x059354	selector bclk via JSR (A0) em $0596EC	novo destino
+0x059A24	0x059362	selector pclk via JSR (A0) em $0596EC	novo destino
+0x059A30	0x0591D0	selector serh via JSR (A0) em $0596AC	novo destino
+0x059A3C	0x059188	selector flpy via JSR (A0) em $0596AC	novo destino

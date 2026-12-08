@@ -1,0 +1,7 @@
+site	selector	pointer_source	initial_target	evidence
+0x00EE7E	0	DeviceDispatchGlobals+$04	0x00EEF8	$000372 chama inicializador $00ED9C; leitura de tabela e instalação em $00EDE2–$00EDEE
+0x00EE7E	1	DeviceDispatchGlobals+$08	0x00EF86	mesmo inicializador; índice multiplicado por 4 em $00EE7A
+0x00EE7E	2	DeviceDispatchGlobals+$0C	0x00EF9C	mesmo inicializador; índice multiplicado por 4 em $00EE7A
+0x071408		$06DC	0x00EEE0	$00EDF2 chama inicializador $00EE90; LEA em $00EEA8 e publicação em $00EEAC
+0x00EF62		IntPollGlobals+$04, entrada +$08		$00EF52 lê a cabeça; próxima entrada é lida em $00EF6C; rotina depende do registro enfileirado
+0x00ED74		DeferredTaskQueue, entrada +$08		$00ED64 retira a entrada, $00ED68 lê o callback e $00ED6C lê o argumento

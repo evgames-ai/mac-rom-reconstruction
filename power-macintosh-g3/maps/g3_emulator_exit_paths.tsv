@@ -1,0 +1,38 @@
+start	end_exclusive	classification	evidence
+0x366534	0x366540	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x3665D8	0x3665E0	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x366754	0x366760	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x3667F8	0x366800	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x366B14	0x366B20	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x368FF4	0x369000	preenchimento	Desvios repetidos para a próxima instrução entre blocos.
+0x369000	0x369008	preenchimento	Dois NOPs após sequência de desvios para a instrução seguinte.
+0x36DDF8	0x36DDFC	instrucao_sem_entrada_confirmada	Retorno condicional e ramo para rotina anterior, entre blocos do interpretador. Entrada externa em aberto.
+0x36DDFC	0x36DE00	instrucao_sem_entrada_confirmada	Retorno condicional e ramo para rotina anterior, entre blocos do interpretador. Entrada externa em aberto.
+0x36E244	0x36E248	instrucao_sem_entrada_confirmada	Retorno condicional e ramo para rotina anterior, entre blocos do interpretador. Entrada externa em aberto.
+0x36E248	0x36E24C	instrucao_sem_entrada_confirmada	Retorno condicional e ramo para rotina anterior, entre blocos do interpretador. Entrada externa em aberto.
+0x36E300	0x36E304	instrucao_sem_entrada_confirmada	Ramo alinhado para rotina do interpretador em região já desmontada. Entrada externa em aberto.
+0x36E510	0x36E514	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E514	0x36E518	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E518	0x36E51C	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E51C	0x36E520	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E520	0x36E524	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E524	0x36E528	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E528	0x36E52C	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E52C	0x36E530	instrucao_sem_entrada_confirmada	Continuações que ajustam SP ou o PC 68k e transferem controle dentro do interpretador. Entrada externa em aberto.
+0x36E5B0	0x36E5B4	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5B4	0x36E5B8	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5B8	0x36E5BC	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5BC	0x36E5C0	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5C0	0x36E5C4	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5C4	0x36E5C8	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5C8	0x36E5CC	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5CC	0x36E5D0	instrucao_sem_entrada_confirmada	Chamadas condicionais a $36CA38 e continuação para $36E5D8, mais preparação de CTR para despacho. Entrada externa em aberto.
+0x36E5D4	0x36E5D8	instrucao_sem_entrada_confirmada	Cópia entre registradores imediatamente antes da continuação em $36E5D8. Entrada externa em aberto.
+0x36E5F8	0x36E5FC	instrucao_sem_entrada_confirmada	Publica $36E510 no estado +$840 e forma $36E622 em R5 para LHZU em $36E610, seguido de 40 leituras. Entrada externa em aberto.
+0x36E5FC	0x36E600	instrucao_sem_entrada_confirmada	Publica $36E510 no estado +$840 e forma $36E622 em R5 para LHZU em $36E610, seguido de 40 leituras. Entrada externa em aberto.
+0x36E600	0x36E604	instrucao_sem_entrada_confirmada	Publica $36E510 no estado +$840 e forma $36E622 em R5 para LHZU em $36E610, seguido de 40 leituras. Entrada externa em aberto.
+0x36E8C0	0x36E8C4	instrucao_sem_entrada_confirmada	Sequência PowerPC após a margem do crédito, com ramo para $36E940. Entrada externa em aberto.
+0x36E8C4	0x36E8C8	instrucao_sem_entrada_confirmada	Sequência PowerPC após a margem do crédito, com ramo para $36E940. Entrada externa em aberto.
+0x36E8C8	0x36E8CC	instrucao_sem_entrada_confirmada	Sequência PowerPC após a margem do crédito, com ramo para $36E940. Entrada externa em aberto.
+0x36E8CC	0x36E8D0	instrucao_sem_entrada_confirmada	Sequência PowerPC após a margem do crédito, com ramo para $36E940. Entrada externa em aberto.
+0x36E8D0	0x36E8D4	instrucao_sem_entrada_confirmada	Sequência PowerPC após a margem do crédito, com ramo para $36E940. Entrada externa em aberto.

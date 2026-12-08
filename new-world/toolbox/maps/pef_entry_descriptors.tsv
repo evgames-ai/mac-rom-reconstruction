@@ -1,0 +1,28 @@
+pef_container	entry	section	section_offset	file_offset_if_materialized	section_type
+0x0D71C0	main	1	0x000260	0x0DDCF0	unpacked_data
+0x0DE3F0	main	1	0x0001CC		pattern_initialized_data
+0x0DE3F0	init	1	0x0001D4		pattern_initialized_data
+0x0DE3F0	term	1	0x0001C4		pattern_initialized_data
+0x0E9420	main	1	0x000A7C		pattern_initialized_data
+0x0FDED0	main	1	0x0000E8		pattern_initialized_data
+0x165E70	init	1	0x00139C		pattern_initialized_data
+0x165E70	term	1	0x0013A8		pattern_initialized_data
+0x17A110	init	1	0x0001D8		pattern_initialized_data
+0x17E3D0	init	1	0x0001B8		pattern_initialized_data
+0x18C1C0	init	1	0x000100		pattern_initialized_data
+0x18FB40	init	1	0x000010		pattern_initialized_data
+0x18FF10	init	1	0x000110		pattern_initialized_data
+0x192A20	init	1	0x000090		pattern_initialized_data
+0x192A20	term	1	0x000098		pattern_initialized_data
+0x19BC80	main	0	0x01A01C	0x1B63DC	code
+0x1B7540	main	1	0x0006FC		pattern_initialized_data
+0x1D0AA0	init	1	0x0003B8		pattern_initialized_data
+0x1D0AA0	term	1	0x0003C0		pattern_initialized_data
+0x1F1230	init	1	0x000110		pattern_initialized_data
+0x1F1230	term	1	0x000118		pattern_initialized_data
+0x20DD10	main	1	0x000070		pattern_initialized_data
+0x20E960	main	1	0x0001F4		pattern_initialized_data
+0x21DD90	init	1	0x000268		pattern_initialized_data
+0x21DD90	term	1	0x000278		pattern_initialized_data
+0x245BA0	term	1	0x00007C		pattern_initialized_data
+0x247140	term	1	0x000058		pattern_initialized_data

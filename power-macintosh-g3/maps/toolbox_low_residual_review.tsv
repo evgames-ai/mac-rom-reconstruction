@@ -1,0 +1,37 @@
+start	end_exclusive	bytes	evidence_limit	prefix_hex
+0x0064B8	0x006538	128	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 00 01 00 00 00 30 00 00 00 00 00 00 04 3e 00 00 04 f0 00 00 05 82
+0x007A00	0x007A90	144	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 00 0b 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 7e 00 00 01 74
+0x008A3E	0x008BF4	438	Tipo da faixa e entradas independentes ainda não demonstrados.	42 ae ff ec 4e 75 0c 38 00 05 0c b1 67 12 59 4f f0 17 0a 00 20 17 f0 17
+0x00B602	0x00B696	148	Tipo da faixa e entradas independentes ainda não demonstrados.	26 4d 28 4e 4d fa 00 08 60 ff 00 00 34 b2 2c 4c 2a 4b 70 0e c0 81 5d 80
+0x00C06E	0x00CB7E	2832	Início tem MOVEM e testes de estrutura em A1/A2. As referências externas aos pontos não remontados precisam ser confirmadas.	48 e7 40 60 22 70 81 e2 02 b6 02 14 4a 89 67 1c 24 51 4a 8a 67 1c b0 6a
+0x00CBA0	0x00D7C0	3104	Sequência inicial tem preservação MOVEM e inicializações em frame A5. Falta uma referência confirmada a esta entrada e um limite de bloco demonstrável.	48 e7 40 f0 20 3c 00 00 01 00 2b 40 fd ca 2b 40 fd 72 2b 40 fd 56 70 06
+0x00D802	0x00E6E0	3806	Prefixo de cinco bytes compatível com string Pascal mdr seguida de espaço. Em $00D810 há operações com offsets em A2, porém ainda falta ligação entre o prefixo, o chamador e seus limites.	04 6d 64 72 20 00 00 00 00 00 00 06 00 0c 35 7c f0 80 00 a4 35 7c 02 fa
+0x00F4FE	0x00F6C2	452	Uma referência ao intervalo não determina os limites nem a classe de todos os bytes.	20 78 0c 28 4e f0 81 61 ff fc 22 30 04 00 67 28 20 41 24 58 26 58 40 c2
+0x00F6CE	0x00F838	362	Uma referência ao intervalo não determina os limites nem a classe de todos os bytes.	4e b0 81 e1 06 20 20 4a 11 7c 00 01 00 07 4e f0 81 e1 06 1c 48 e7 80 f0
+0x012244	0x0122F8	180	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 00 b4 00 00 00 c4 00 00 00 d4 00 00 00 dc 00 00 01 00 00 00 01 08
+0x012D06	0x012DDE	216	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 00 00 00 00 00 00 00 00 00 00 00 0c 00 00 00 00 00 00 00 00 00 00
+0x012E18	0x012F18	256	Tipo da faixa e entradas independentes ainda não demonstrados.	f3 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x012F3C	0x01301C	224	Tipo da faixa e entradas independentes ainda não demonstrados.	f3 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x013064	0x013320	700	Valores F301/F300 e zeros intercalados são compatíveis com registros de configuração, mas o tamanho dos registros e a interpretação pelo consumidor não foram demonstrados.	f3 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x013330	0x0133B4	132	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 00 03 80 00 00 1f c0 00 00 ff c0 00 07 ff e0 00 3f ff e0 00 ff ff
+0x013572	0x0138B0	830	Tipo da faixa e entradas independentes ainda não demonstrados.	20 3c 00 00 08 48 a7 1e 21 88 81 e2 02 b6 02 10 67 00 00 d8 22 78 0d d8
+0x013A8E	0x013B16	136	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 01 92 ff ff 56 5a ff ff c9 be ff ff fe 3a ff ff fe 36 ff ff fe 32
+0x032FB6	0x033296	736	Tipo da faixa e entradas independentes ainda não demonstrados.	4e 56 ff fc 48 e7 f8 f8 22 6e 00 0c 24 6e 00 08 28 78 02 b6 28 6c 01 48
+0x0337C4	0x0339C4	512	Tipo da faixa e entradas independentes ainda não demonstrados.	0d 01 02 0f 08 0d 04 08 06 0a 0f 03 0b 07 01 04 0a 0c 09 05 03 06 0e 0b
+0x033A04	0x033ADC	216	Tipo da faixa e entradas independentes ainda não demonstrados.	18 38 10 30 08 28 00 20 19 39 11 31 09 29 01 21 1a 3a 12 32 0a 2a 02 22
+0x04039A	0x040428	142	Tipo da faixa e entradas independentes ainda não demonstrados.	4e fb 00 00 00 0c 00 5c 01 92 00 b2 00 b2 70 20 b0 87 63 02 7e 20 2f 0b
+0x04044E	0x040504	182	Tipo da faixa e entradas independentes ainda não demonstrados.	18 2c 00 04 08 ec 00 06 00 04 2f 0b 70 00 2f 00 2f 2e ff f4 2f 2e ff f0
+0x04298E	0x042B68	474	Tipo da faixa e entradas independentes ainda não demonstrados.	48 e7 00 32 22 48 2c 59 21 ce 01 18 20 4e 24 4e 72 0c 42 98 51 c9 ff fc
+0x042BB4	0x042C34	128	Tipo da faixa e entradas independentes ainda não demonstrados.	72 01 60 02 72 00 61 00 21 e4 43 ee 00 16 14 11 4a 01 66 06 08 d1 00 04
+0x042E76	0x042F0E	152	Tipo da faixa e entradas independentes ainda não demonstrados.	20 38 01 30 0c 38 00 04 01 2f 6d 0e 4a b8 0b 78 6a 08 02 40 ff f0 51 80
+0x0431DC	0x04327E	162	Tipo da faixa e entradas independentes ainda não demonstrados.	67 22 bd f8 02 a6 67 06 08 01 00 0a 67 04 42 ae 00 30 08 2e 00 00 00 16
+0x0433C8	0x0437C4	1020	Tipo da faixa e entradas independentes ainda não demonstrados.	66 06 70 93 60 00 02 f8 bd f8 02 a6 66 06 70 00 60 00 02 ec 28 49 4a 14
+0x04399A	0x043C8E	756	O catálogo original de vetores fornece alvos isolados dentro da faixa antiga. Os resíduos depois das remontagens não herdam automaticamente o tipo dos alvos confirmados.	00 00 00 00 00 00 70 00 36 57 0c 6f 70 08 00 06 67 06 4f ef 00 54 60 04
+0x044510	0x0448AE	926	O catálogo original de vetores fornece alvos isolados dentro da faixa antiga. Os resíduos depois das remontagens não herdam automaticamente o tipo dos alvos confirmados.	48 e7 7e f0 1f 11 22 00 45 ee 00 3c b5 c8 66 28 0c 38 00 04 01 2f 6d 20
+0x044E54	0x044F00	172	O catálogo original de vetores fornece alvos isolados dentro da faixa antiga. Os resíduos depois das remontagens não herdam automaticamente o tipo dos alvos confirmados.	00 00 00 00 00 00 00 00 00 00 00 00 f6 20 90 00 90 82 f6 20 90 00 6c f4
+0x044F7E	0x04506E	240	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 74 f4 d4 80 6f c8 08 01 00 09 66 10 2f 00 2f 09 61 0a 20 5f 22 5f
+0x049580	0x049680	256	Tipo da faixa e entradas independentes ainda não demonstrados.	4e 56 ff 60 48 e7 11 18 47 ee ff 60 42 47 70 03 b0 6e 00 12 66 10 20 6e
+0x049D0E	0x049DF6	232	Tipo da faixa e entradas independentes ainda não demonstrados.	00 00 4e 56 fe ec 48 e7 07 38 26 6e 00 08 49 ee fe ee 42 46 20 6e 00 0c
+0x049E00	0x049E90	144	Tipo da faixa e entradas independentes ainda não demonstrados.	4e 56 ff fc 48 e7 03 38 24 6e 00 08 26 6e 00 0c 28 6e 00 10 42 47 a8 50
+0x04AF70	0x04B030	192	Tipo da faixa e entradas independentes ainda não demonstrados.	18 bc ff ff 48 6e ff e4 2f 2e 00 0c 4e ba fe 42 41 ee ff e4 2d 48 ff f8
+0x04B482	0x04B6E8	614	Uma referência ao intervalo não determina os limites nem a classe de todos os bytes.	00 00 00 00 00 00 00 00 00 00 00 00 00 00 4e 56 ff 2e 48 e7 01 18 47 ee

@@ -1,0 +1,16 @@
+image	start	end_exclusive	enclosing_boundary	boundary_type	initial_branch_width_bits	stop_rule	tokens	unresolved_branches	evidence
+0x327954	0x32795C	0x33D728	0x33D72C	checksum	8	end-token	32570	80	imagem carregada com largura inicial indicada no cabeçalho
+0x33D73C	0x33D73C	0x33DF98	0x33DF9C	linked_descriptor	8	end-token	686	0	domínio sem cabeçalho; offsets de 8 bits consistentes com a duração e as fronteiras de tokens
+0x33DFAC	0x33DFAC	0x33E84F	0x33E854	linked_descriptor	8	end-token	611	0	domínio sem cabeçalho; offsets de 8 bits consistentes com a duração e as fronteiras de tokens
+0x33E864	0x33E864	0x33F4F4	0x33F4F4	linked_descriptor	8	descriptor-boundary-without-end-token	1014	0	domínio sem cabeçalho; offsets de 8 bits consistentes com a duração e as fronteiras de tokens
+0x33F504	0x33F50C	0x33FAE9	0x33FAEC	checksum	8	end-token	511	0	imagem carregada com largura inicial indicada no cabeçalho
+0x33FAFC	0x33FB04	0x34093E	0x340944	checksum	8	end-token	1208	4	imagem carregada com largura inicial indicada no cabeçalho
+0x340954	0x34095C	0x340BCC	0x340BCC	checksum	8	end-token	257	0	imagem carregada com largura inicial indicada no cabeçalho
+0x340BDC	0x340BE4	0x3411B7	0x3411BC	checksum	8	end-token	585	0	imagem carregada com largura inicial indicada no cabeçalho
+0x3411CC	0x3411D4	0x3417F2	0x3417F4	checksum	8	end-token	504	0	imagem carregada com largura inicial indicada no cabeçalho
+0x341804	0x34180C	0x342299	0x34229C	checksum	8	end-token	893	2	imagem carregada com largura inicial indicada no cabeçalho
+0x3422AC	0x3422AC	0x34323A	0x34323C	linked_descriptor	8	end-token	1310	0	domínio sem cabeçalho; offsets de 8 bits consistentes com a duração e as fronteiras de tokens
+0x34324C	0x34324C	0x344286	0x34428C	linked_descriptor	8	end-token	1197	1	domínio sem cabeçalho; offsets de 8 bits consistentes com a duração e as fronteiras de tokens
+0x34429C	0x3442A4	0x3469CC	0x3469CC	checksum	8	end-token	2948	3	imagem carregada com largura inicial indicada no cabeçalho
+0x3469DC	0x3469E4	0x348C84	0x348C84	checksum	16	end-token	3899	0	imagem carregada com largura inicial indicada no cabeçalho
+0x348C94	0x348C9C	0x34ADE5	0x34ADEC	checksum	16	end-token	3791	0	imagem carregada com largura inicial indicada no cabeçalho

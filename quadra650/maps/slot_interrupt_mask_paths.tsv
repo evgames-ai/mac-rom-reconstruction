@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x006F14	0x006F94	tabela	VIA2SLOTINT/OSSSLOTINT limitam a máscara a seis bits e RBVSLOTINT a sete; MOVE.B em $006ECE lê uma entrada, BCLR em $006ED2 remove o bit pendente e LSR.B em $006ED4 extrai o slot para RUNSLOTHANDLERS; máscara zero não entra no laço

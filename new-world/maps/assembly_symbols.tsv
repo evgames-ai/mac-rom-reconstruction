@@ -1,0 +1,16 @@
+offset	module	symbol
+0x000000	elf_header	ELF32_HEADER
+0x000034	elf_header	PROGRAM_HEADERS
+0x000100	elf_text	ELF_TEXT
+0x000BD0	elf_text	LOADER_MAIN
+0x004B08	elf_text	ProcessNodeInterrupts
+0x005760	elf_text	SelectInterruptDefaults
+0x005954	elf_text	ApplyInterruptPriority
+0x008880	elf_text	ELF_ENTRY
+0x008888	elf_text	START_DESCRIPTOR_ADDRESS
+0x0091B0	elf_text	CALL_DESCRIPTOR
+0x009200	elf_data	ELF_DATA
+0x009258	elf_data	SpecialNodeDispatchTablePointer
+0x0092E8	elf_data	LoaderFunctionDescriptors
+0x00AA68	elf_data	SpecialNodeHandlers
+0x00B598	elf_data	SpecialNodeDescriptors

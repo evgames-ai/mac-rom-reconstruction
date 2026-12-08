@@ -1,0 +1,76 @@
+start	end_exclusive	classification	evidence
+0x08B9EE	0x08B9F2	instrucao_remontada	primeiro seletor em $08B9E8
+0x08B9F2	0x08B9F4	instrucao_remontada	continuação de 0x08B9EE
+0x08B9F4	0x08B9F6	instrucao_remontada	continuação de 0x08B9F2
+0x08B9E8	0x08B9EE	tabela	$08B9E0 instala o endereço. $08B474 e $08B5A0 somam word relativa indexada e $08B48A chama o destino.
+0x08BA42	0x08BA46	instrucao_remontada	terceiro seletor em $08B9EC
+0x08BA46	0x08BA48	instrucao_remontada	continuação de 0x08BA42
+0x08BA48	0x08BA4A	instrucao_remontada	continuação de 0x08BA46
+0x08ED08	0x08ED0A	instrucao_remontada	slot relativo em $08F0AC
+0x08ED0A	0x08ED0E	instrucao_remontada	continuação de 0x08ED08
+0x08ED0E	0x08ED12	instrucao_remontada	continuação de 0x08ED0A
+0x08ED12	0x08ED16	instrucao_remontada	continuação de 0x08ED0E
+0x093AB8	0x093ABC	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x093ABC	0x093AC0	instrucao_remontada	continuação de 0x093AB8
+0x093AC0	0x093AC6	instrucao_remontada	continuação de 0x093ABC
+0x0987E0	0x0987E2	instrucao_remontada	slot relativo STARITH16TAB em $098B14
+0x0987E2	0x0987E6	instrucao_remontada	continuação de 0x0987E0
+0x0987E6	0x0987EA	instrucao_remontada	continuação de 0x0987E2
+0x098890	0x098892	instrucao_remontada	slot relativo STARITH16TAB em $098B24
+0x098892	0x098896	instrucao_remontada	continuação de 0x098890
+0x098896	0x09889A	instrucao_remontada	continuação de 0x098892
+0x09ED50	0x09ED56	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x09ED56	0x09ED5A	instrucao_remontada	continuação de 0x09ED50
+0x09ED5A	0x09ED60	instrucao_remontada	continuação de 0x09ED56
+0x0A118A	0x0A1190	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1190	0x0A1196	instrucao_remontada	continuação de 0x0A118A
+0x0A12A6	0x0A12AC	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A12AC	0x0A12B2	instrucao_remontada	continuação de 0x0A12A6
+0x0A131C	0x0A1322	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1322	0x0A1328	instrucao_remontada	continuação de 0x0A131C
+0x0A1B78	0x0A1B7E	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1B7E	0x0A1B84	instrucao_remontada	continuação de 0x0A1B78
+0x0A1C3A	0x0A1C40	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1C40	0x0A1C46	instrucao_remontada	continuação de 0x0A1C3A
+0x0A1DA6	0x0A1DAC	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1DAC	0x0A1DB2	instrucao_remontada	continuação de 0x0A1DA6
+0x0A1E86	0x0A1E8C	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1E8C	0x0A1E92	instrucao_remontada	continuação de 0x0A1E86
+0x0A1F06	0x0A1F0C	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1F0C	0x0A1F12	instrucao_remontada	continuação de 0x0A1F06
+0x0A1FDE	0x0A1FE4	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A1FE4	0x0A1FEA	instrucao_remontada	continuação de 0x0A1FDE
+0x0A2514	0x0A251A	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A251A	0x0A2520	instrucao_remontada	continuação de 0x0A2514
+0x0A261C	0x0A2622	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A2622	0x0A2628	instrucao_remontada	continuação de 0x0A261C
+0x0A6AA2	0x0A6AA4	instrucao_remontada	continuação da PEA em $0A6A90
+0x0A6AA4	0x0A6AA8	instrucao_remontada	continuação de 0x0A6AA2
+0x0A6AA8	0x0A6AAC	instrucao_remontada	continuação de 0x0A6AA4
+0x0A6AAC	0x0A6AB0	instrucao_remontada	continuação de 0x0A6AA8
+0x0A6AB0	0x0A6AB2	instrucao_remontada	continuação de 0x0A6AAC
+0x0A6AB2	0x0A6AB4	instrucao_remontada	continuação de 0x0A6AB0
+0x0A6DD2	0x0A6DD4	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A6E08	0x0A6E0C	instrucao_remontada	PaletteSelectorOffsets seletor 24, transferido por $0A655A
+0x0A6E0C	0x0A6E10	instrucao_remontada	continuação de 0x0A6E08
+0x0A6E10	0x0A6E12	instrucao_remontada	continuação de 0x0A6E0C
+0x0A6E4A	0x0A6E4E	instrucao_remontada	PaletteSelectorOffsets seletor 0, transferido por $0A655A
+0x0A6E4E	0x0A6E52	instrucao_remontada	continuação de 0x0A6E4A
+0x0A6E52	0x0A6E54	instrucao_remontada	continuação de 0x0A6E4E
+0x0A6FE2	0x0A6FE4	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo
+0x0A75A4	0x0A75A8	instrucao_remontada	PaletteSelectorOffsets seletor 25, transferido por $0A655A
+0x0A75A8	0x0A75AC	instrucao_remontada	continuação de 0x0A75A4
+0x0A75AC	0x0A75AE	instrucao_remontada	continuação de 0x0A75A8
+0x0A76B0	0x0A76B4	instrucao_remontada	PaletteSelectorOffsets seletor 4, transferido por $0A655A
+0x0A76B4	0x0A76B8	instrucao_remontada	continuação de 0x0A76B0
+0x0A76B8	0x0A76BA	instrucao_remontada	continuação de 0x0A76B4
+0x0A77F2	0x0A77F6	instrucao_remontada	PaletteSelectorOffsets seletor 5, transferido por $0A655A
+0x0A77F6	0x0A77FA	instrucao_remontada	continuação de 0x0A77F2
+0x0A77FA	0x0A77FC	instrucao_remontada	continuação de 0x0A77F6
+0x0A79DE	0x0A79E2	instrucao_remontada	PaletteSelectorOffsets seletor 6, transferido por $0A655A
+0x0A79E2	0x0A79E6	instrucao_remontada	continuação de 0x0A79DE
+0x0A79E6	0x0A79E8	instrucao_remontada	continuação de 0x0A79E2
+0x0A7DCE	0x0A7DD2	instrucao_remontada	PaletteSelectorOffsets seletor 10, transferido por $0A655A
+0x0A7DD2	0x0A7DD6	instrucao_remontada	continuação de 0x0A7DCE
+0x0A7DD6	0x0A7DD8	instrucao_remontada	continuação de 0x0A7DD2
+0x0A7EC2	0x0A7EC4	instrucao_remontada	continuação da instrução mnemônica imediatamente anterior no mesmo fluxo

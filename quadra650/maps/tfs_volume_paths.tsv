@@ -1,0 +1,26 @@
+start	end_exclusive	classification	evidence
+0x00EF60	0x00EF84	tabela	limite 0–17 em $00EF44–$00EF48, base $00EF60 carregada em $00EF54, offset em $00EF5A e JMP em $00EF5E
+0x010634	0x010638	instrucao_remontada	JMP indexado em $00EF5E, seletor 13 da tabela $00EF60
+0x010638	0x01063C	instrucao_remontada	continuação do fluxo
+0x01063C	0x010640	instrucao_remontada	continuação do fluxo
+0x010640	0x010642	instrucao_remontada	continuação do fluxo
+0x010642	0x010646	instrucao_remontada	continuação do fluxo
+0x010646	0x010648	instrucao_remontada	continuação do fluxo
+0x010648	0x01064C	instrucao_remontada	continuação do fluxo
+0x01064C	0x01064E	instrucao_remontada	continuação do fluxo
+0x01064E	0x010652	instrucao_remontada	continuação do fluxo
+0x010652	0x010654	instrucao_remontada	continuação do fluxo
+0x010654	0x010658	instrucao_remontada	continuação do fluxo
+0x010658	0x01065C	instrucao_remontada	continuação do fluxo
+0x01065C	0x01065E	instrucao_remontada	continuação do fluxo
+0x01065E	0x010662	instrucao_remontada	JMP indexado em $00EF5E, seletor 14 da tabela $00EF60
+0x010662	0x010666	instrucao_remontada	continuação do fluxo
+0x010666	0x01066A	instrucao_remontada	continuação do fluxo
+0x01066A	0x01066C	instrucao_remontada	continuação do fluxo
+0x01066C	0x010672	instrucao_remontada	continuação do fluxo
+0x010672	0x010676	instrucao_remontada	continuação do fluxo
+0x010676	0x010678	instrucao_remontada	continuação do fluxo
+0x010678	0x01067C	instrucao_remontada	continuação do fluxo
+0x01067C	0x01067E	instrucao_remontada	continuação do fluxo
+0x01086E	0x0108C6	instrucao_sem_entrada_confirmada	RTS anterior em $01086C e nenhuma entrada demonstrada; fluxo análogo a GETVOLINFO $0100F4, fora dos seletores de TFSDISPATCH
+0x00EF84	0x00EF94	instrucao_remontada	seletor zero de TFSDISPATCH grava versão 1.2A no campo a0+32 e salta para CMDDONE

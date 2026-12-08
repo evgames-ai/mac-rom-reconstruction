@@ -1,0 +1,5 @@
+selector	entry	target	dispatcher
+tail	0x0099E2	0x0099E6	fallthrough do MOVEM seguido de JMP por A1
+board-a	0x0099F0	0x0099F0	sequência compartilhada com a G3 $0070F4; chamador em aberto
+board-b	0x009A20	0x009A20	sequência compartilhada com a G3 $007124; chamador em aberto
+board-c	0x009A78	0x009A78	sequência compartilhada com a G3 $00717C; chamador em aberto

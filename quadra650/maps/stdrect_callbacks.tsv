@@ -1,0 +1,3 @@
+push_instruction	target	consumer	evidence
+0x02C17C	0x02C190	0x02C25E	STDDEVLOOP lê argumento 8(A6) e passa endereço do retângulo de saída
+0x02C178	0x02C1A0	0x02C38E	STDDEVLOOP lê argumento 12(A6) e chama rotina de desenho

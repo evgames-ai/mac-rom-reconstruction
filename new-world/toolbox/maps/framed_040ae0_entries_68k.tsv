@@ -1,0 +1,2 @@
+new_world_entry	table_entry	evidence
+0x040AE0	0x040EBE	selector frame via LINK A6 and matching MOVEM save/restore, UNLK A6, RTD #32

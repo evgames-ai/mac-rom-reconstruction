@@ -1,0 +1,12 @@
+selector	entry	target	dispatcher
+default	0x0244AE	0x024A64	PC-relative default callback supplied to the routine allocating the descriptor; exact G3 copy
+callback	0x024AA0	0x024AE8	LEA into A5 then JSR in helper
+callback	0x024AB0	0x024ADE	LEA into A5 then JSR in helper
+1	0x024AF8	0x024B4E	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+2	0x024AFA	0x024B76	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+3	0x024AFC	0x024B08	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+4	0x024AFE	0x024B66	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+5	0x024B00	0x024B8E	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+6	0x024B02	0x024B6E	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+7	0x024B04	0x024B96	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy
+8	0x024B06	0x024B08	indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy

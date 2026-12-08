@@ -1,0 +1,4 @@
+pointer_load	pointer_store	record_field	installed_target	evidence
+0x0A3FC2	0x0A3FC6	+0x04	0x0A2A90	LEA PC-relative seguido de MOVE.L para o registro recebido em A3
+0x0A3FCA	0x0A3FCE	+0x08	0x0A3D50	LEA PC-relative seguido de MOVE.L para o registro recebido em A3
+0x0A3FD2	0x0A3FD6	+0x0C	0x0A3DD0	LEA PC-relative seguido de MOVE.L para o registro recebido em A3

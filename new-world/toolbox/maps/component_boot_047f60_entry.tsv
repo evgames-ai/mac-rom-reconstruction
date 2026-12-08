@@ -1,0 +1,2 @@
+selector	entry	target	dispatcher
+0x24	0x006144	0x047F60	Initial boot pointer for slot +0x24 at base published in low memory $2020

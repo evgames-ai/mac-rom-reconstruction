@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x058AF0	0x058B04	tabela	Cinco ponteiros inicializados em -1; AA5A seletor 5 resolve símbolos SoundLib e grava em A4+$00/$04/$08/$0C/$10
+0x058B22	0x058B24	estrutura	Comprimento de 50 bytes carregado em $0547B8 e $0547D4 para alocação e cópia do modelo

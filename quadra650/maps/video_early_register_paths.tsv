@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x04A1CC	0x04A236	tabela	$04A0FE–$04A106 leem pares de palavras offset/valor e encerram no offset negativo
+0x04A236	0x04A247	tabela	$04A124–$04A12E gravam os bytes nos registradores separados por 16 bytes e encerram em $FF
+0x04A247	0x04A248	zeros	Um zero entre sentinela e instrução alinhada

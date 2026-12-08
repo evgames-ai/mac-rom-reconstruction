@@ -1,0 +1,313 @@
+start	end_exclusive	classification	evidence
+0x02ABEE	0x02ABF0	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02ABF0	0x02ABF2	instrucao_remontada	destino de BMI.W em $02B546 no caminho de RARITH32TAB[1]
+0x02ABF2	0x02ABF6	instrucao_remontada	fallthrough from 0x02abf0
+0x02ABF6	0x02ABFA	instrucao_remontada	fallthrough from 0x02abf2
+0x02ABFA	0x02ABFC	instrucao_remontada	fallthrough from 0x02abf6
+0x02ABFC	0x02ABFE	instrucao_remontada	fallthrough from 0x02abfa
+0x02ABFE	0x02AC00	instrucao_remontada	fallthrough from 0x02abfc
+0x02AC00	0x02AC04	instrucao_remontada	fallthrough from 0x02abfe
+0x02AC04	0x02AC06	instrucao_remontada	fallthrough from 0x02ac00
+0x02AC06	0x02AC0A	instrucao_remontada	fallthrough from 0x02ac04
+0x02AC0A	0x02AC0E	instrucao_remontada	fallthrough from 0x02ac06
+0x02AC0E	0x02AC10	instrucao_remontada	fallthrough from 0x02ac0a
+0x02AC10	0x02AC14	instrucao_remontada	fallthrough from 0x02ac0e
+0x02AC14	0x02AC16	instrucao_remontada	fallthrough from 0x02ac10
+0x02AC16	0x02AC1A	instrucao_remontada	direct edge from 0x02abfa
+0x02AC1A	0x02AC1C	instrucao_remontada	fallthrough from 0x02ac16
+0x02AC1C	0x02AC20	instrucao_remontada	fallthrough from 0x02ac1a
+0x02AC20	0x02AC26	instrucao_remontada	fallthrough from 0x02ac1c
+0x02AC26	0x02AC2A	instrucao_remontada	fallthrough from 0x02ac20
+0x02AC2A	0x02AC2C	instrucao_remontada	fallthrough from 0x02ac26
+0x02AC2C	0x02AC30	instrucao_remontada	direct edge from 0x02abfc
+0x02AC30	0x02AC34	instrucao_remontada	fallthrough from 0x02ac2c
+0x02AC34	0x02AC38	instrucao_remontada	fallthrough from 0x02ac30
+0x02AC38	0x02AC3C	instrucao_remontada	fallthrough from 0x02ac34
+0x02AC3C	0x02AC40	instrucao_remontada	fallthrough from 0x02ac38
+0x02AC40	0x02AC44	instrucao_remontada	fallthrough from 0x02ac3c
+0x02AC44	0x02AC48	instrucao_remontada	fallthrough from 0x02ac40
+0x02AC48	0x02AC4C	instrucao_remontada	fallthrough from 0x02ac44
+0x02AC4C	0x02AC4E	instrucao_remontada	fallthrough from 0x02ac48
+0x02AC4E	0x02AC52	instrucao_remontada	fallthrough from 0x02ac4c
+0x02AC52	0x02AC56	instrucao_remontada	fallthrough from 0x02ac4e
+0x02AC56	0x02AC5A	instrucao_remontada	fallthrough from 0x02ac52
+0x02AC5A	0x02AC5C	instrucao_remontada	fallthrough from 0x02ac56
+0x02AC5C	0x02AC60	tabela	RARITH16TAB[0], deslocamento assinado da base para $02BD90
+0x02AC60	0x02AC64	tabela	RARITH16TAB[1], deslocamento assinado da base para $02B5A0
+0x02AC64	0x02AC68	tabela	RARITH16TAB[2], deslocamento assinado da base para $02B440
+0x02AC68	0x02AC6C	tabela	RARITH16TAB[3], deslocamento assinado da base para $02B870
+0x02AC6C	0x02AC70	tabela	RARITH16TAB[4], deslocamento assinado da base para $02C0E0
+0x02AC70	0x02AC74	tabela	RARITH16TAB[5], deslocamento assinado da base para $02B9E0
+0x02AC74	0x02AC78	tabela	RARITH16TAB[6], deslocamento assinado da base para $02B700
+0x02AC78	0x02AC7C	tabela	RARITH16TAB[7], deslocamento assinado da base para $02BB20
+0x02AC7C	0x02AC80	tabela	RARITH16TAB[8], deslocamento assinado da base para $02BC70
+0x02AC80	0x02AC84	tabela	RARITH32TAB[0], deslocamento assinado da base para $02BCF6
+0x02AC84	0x02AC88	tabela	RARITH32TAB[1], deslocamento assinado da base para $02B520
+0x02AC88	0x02AC8C	tabela	RARITH32TAB[2], deslocamento assinado da base para $02B3F0
+0x02AC8C	0x02AC90	tabela	RARITH32TAB[3], deslocamento assinado da base para $02B7F0
+0x02AC90	0x02AC94	tabela	RARITH32TAB[4], deslocamento assinado da base para $02C0B0
+0x02AC94	0x02AC98	tabela	RARITH32TAB[5], deslocamento assinado da base para $02B990
+0x02AC98	0x02AC9C	tabela	RARITH32TAB[6], deslocamento assinado da base para $02B6B0
+0x02AC9C	0x02ACA0	tabela	RARITH32TAB[7], deslocamento assinado da base para $02BAD0
+0x02ACA0	0x02ACA4	tabela	RARITH32TAB[8], deslocamento assinado da base para $02BC20
+0x02BC1C	0x02BC20	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02BC20	0x02BC22	instrucao_remontada	destino de RARITH32TAB[8] em $02ACA0
+0x02BC22	0x02BC26	instrucao_remontada	fallthrough from 0x02bc20
+0x02BC26	0x02BC2C	instrucao_remontada	fallthrough from 0x02bc22
+0x02BC2C	0x02BC32	instrucao_remontada	fallthrough from 0x02bc26
+0x02BC32	0x02BC34	instrucao_remontada	fallthrough from 0x02bc2c
+0x02BC34	0x02BC38	instrucao_remontada	fallthrough from 0x02bc32
+0x02BC38	0x02BC3A	instrucao_remontada	fallthrough from 0x02bc34
+0x02BC3A	0x02BC3C	instrucao_remontada	fallthrough from 0x02bc38
+0x02BC3C	0x02BC3E	instrucao_remontada	fallthrough from 0x02bc3a
+0x02BC3E	0x02BC40	instrucao_remontada	fallthrough from 0x02bc3c
+0x02BC40	0x02BC44	instrucao_remontada	fallthrough from 0x02bc3e
+0x02BC44	0x02BC46	instrucao_remontada	fallthrough from 0x02bc40
+0x02BC46	0x02BC48	instrucao_remontada	fallthrough from 0x02bc44
+0x02BC48	0x02BC4A	instrucao_remontada	fallthrough from 0x02bc46
+0x02BC4A	0x02BC4C	instrucao_remontada	fallthrough from 0x02bc48
+0x02BC4C	0x02BC4E	instrucao_remontada	fallthrough from 0x02bc4a
+0x02BC4E	0x02BC50	instrucao_remontada	fallthrough from 0x02bc4c
+0x02BC50	0x02BC52	instrucao_remontada	fallthrough from 0x02bc4e
+0x02BC52	0x02BC54	instrucao_remontada	fallthrough from 0x02bc50
+0x02BC54	0x02BC56	instrucao_remontada	fallthrough from 0x02bc52
+0x02BC56	0x02BC58	instrucao_remontada	fallthrough from 0x02bc54
+0x02BC58	0x02BC5A	instrucao_remontada	fallthrough from 0x02bc56
+0x02BC5A	0x02BC5C	instrucao_remontada	fallthrough from 0x02bc58
+0x02BC5C	0x02BC5E	instrucao_remontada	fallthrough from 0x02bc5a
+0x02BC5E	0x02BC60	instrucao_remontada	fallthrough from 0x02bc5c
+0x02BC60	0x02BC64	instrucao_remontada	fallthrough from 0x02bc5e
+0x02BC64	0x02BC66	instrucao_remontada	fallthrough from 0x02bc60
+0x02BC66	0x02BC70	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02BC70	0x02BC72	instrucao_remontada	destino de RARITH16TAB[8] em $02AC7C
+0x02BC72	0x02BC76	instrucao_remontada	fallthrough from 0x02bc70
+0x02BC76	0x02BC7A	instrucao_remontada	fallthrough from 0x02bc72
+0x02BC7A	0x02BC7E	instrucao_remontada	fallthrough from 0x02bc76
+0x02BC7E	0x02BC80	instrucao_remontada	fallthrough from 0x02bc7a
+0x02BC80	0x02BC84	instrucao_remontada	fallthrough from 0x02bc7e
+0x02BC84	0x02BC86	instrucao_remontada	fallthrough from 0x02bc80
+0x02BC86	0x02BC88	instrucao_remontada	fallthrough from 0x02bc84
+0x02BC88	0x02BC8A	instrucao_remontada	fallthrough from 0x02bc86
+0x02BC8A	0x02BC8C	instrucao_remontada	fallthrough from 0x02bc88
+0x02BC8C	0x02BC90	instrucao_remontada	fallthrough from 0x02bc8a
+0x02BC90	0x02BC92	instrucao_remontada	fallthrough from 0x02bc8c
+0x02BC92	0x02BC94	instrucao_remontada	fallthrough from 0x02bc90
+0x02BC94	0x02BC96	instrucao_remontada	fallthrough from 0x02bc92
+0x02BC96	0x02BC98	instrucao_remontada	fallthrough from 0x02bc94
+0x02BC98	0x02BC9A	instrucao_remontada	fallthrough from 0x02bc96
+0x02BC9A	0x02BC9C	instrucao_remontada	fallthrough from 0x02bc98
+0x02BC9C	0x02BC9E	instrucao_remontada	fallthrough from 0x02bc9a
+0x02BC9E	0x02BCA0	instrucao_remontada	fallthrough from 0x02bc9c
+0x02BCA0	0x02BCA2	instrucao_remontada	fallthrough from 0x02bc9e
+0x02BCA2	0x02BCA6	instrucao_remontada	fallthrough from 0x02bca0
+0x02BCA6	0x02BCA8	instrucao_remontada	fallthrough from 0x02bca2
+0x02BCA8	0x02BCAA	instrucao_remontada	direct edge from 0x02bc94
+0x02BCAA	0x02BCAC	instrucao_remontada	fallthrough from 0x02bca8
+0x02BCAC	0x02BCAE	instrucao_remontada	fallthrough from 0x02bcaa
+0x02BCAE	0x02BCB0	instrucao_remontada	fallthrough from 0x02bcac
+0x02BCB0	0x02BCB4	instrucao_remontada	fallthrough from 0x02bcae
+0x02BCB4	0x02BCB6	instrucao_remontada	fallthrough from 0x02bcb0
+0x02BCB6	0x02BCB8	instrucao_remontada	direct edge from 0x02bc9a
+0x02BCB8	0x02BCBC	instrucao_remontada	fallthrough from 0x02bcb6
+0x02BCBC	0x02BCBE	instrucao_remontada	fallthrough from 0x02bcb8
+0x02BCBE	0x02BCC0	instrucao_remontada	fallthrough from 0x02bcbc
+0x02BCC0	0x02BCC2	instrucao_remontada	fallthrough from 0x02bcbe
+0x02BCC2	0x02BCC4	instrucao_remontada	fallthrough from 0x02bcc0
+0x02BCC4	0x02BCC6	instrucao_remontada	fallthrough from 0x02bcc2
+0x02BCC6	0x02BCC8	instrucao_remontada	fallthrough from 0x02bcc4
+0x02BCC8	0x02BCCA	instrucao_remontada	fallthrough from 0x02bcc6
+0x02BCCA	0x02BCCC	instrucao_remontada	fallthrough from 0x02bcc8
+0x02BCCC	0x02BCCE	instrucao_remontada	fallthrough from 0x02bcca
+0x02BCCE	0x02BCD0	instrucao_remontada	fallthrough from 0x02bccc
+0x02BCD0	0x02BCD2	instrucao_remontada	fallthrough from 0x02bcce
+0x02BCD2	0x02BCD4	instrucao_remontada	direct edge from 0x02bc90
+0x02BCD4	0x02BCD6	instrucao_remontada	fallthrough from 0x02bcd2
+0x02BCD6	0x02BCD8	instrucao_remontada	fallthrough from 0x02bcd4
+0x02BCD8	0x02BCDA	instrucao_remontada	fallthrough from 0x02bcd6
+0x02BCDA	0x02BCDC	instrucao_remontada	fallthrough from 0x02bcd8
+0x02BCDC	0x02BCDE	instrucao_remontada	fallthrough from 0x02bcda
+0x02BCDE	0x02BCE0	instrucao_remontada	fallthrough from 0x02bcdc
+0x02BCE0	0x02BCE4	instrucao_remontada	fallthrough from 0x02bcde
+0x02BCE4	0x02BCE6	instrucao_remontada	fallthrough from 0x02bce0
+0x02BCE6	0x02BCF0	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02BCF0	0x02BCF2	instrucao_remontada	direct edge from 0x02bda8
+0x02BCF2	0x02BCF6	instrucao_remontada	fallthrough from 0x02bcf0
+0x02BCF6	0x02BCF8	instrucao_remontada	destino de RARITH32TAB[0] em $02AC80
+0x02BCF8	0x02BCFC	instrucao_remontada	fallthrough from 0x02bcf6
+0x02BCFC	0x02BCFE	instrucao_remontada	fallthrough from 0x02bcf8
+0x02BCFE	0x02BD02	instrucao_remontada	fallthrough from 0x02bcfc
+0x02BD02	0x02BD04	instrucao_remontada	fallthrough from 0x02bcfe
+0x02BD04	0x02BD06	instrucao_remontada	fallthrough from 0x02bd02
+0x02BD06	0x02BD08	instrucao_remontada	fallthrough from 0x02bd04
+0x02BD08	0x02BD0A	instrucao_remontada	fallthrough from 0x02bd06
+0x02BD0A	0x02BD0C	instrucao_remontada	fallthrough from 0x02bd08
+0x02BD0C	0x02BD0E	instrucao_remontada	fallthrough from 0x02bd0a
+0x02BD0E	0x02BD10	instrucao_remontada	fallthrough from 0x02bd0c
+0x02BD10	0x02BD12	instrucao_remontada	fallthrough from 0x02bd0e
+0x02BD12	0x02BD14	instrucao_remontada	fallthrough from 0x02bd10
+0x02BD14	0x02BD18	instrucao_remontada	fallthrough from 0x02bd12
+0x02BD18	0x02BD1A	instrucao_remontada	fallthrough from 0x02bd14
+0x02BD1A	0x02BD1E	instrucao_remontada	fallthrough from 0x02bd18
+0x02BD1E	0x02BD20	instrucao_remontada	fallthrough from 0x02bd1a
+0x02BD20	0x02BD24	instrucao_remontada	fallthrough from 0x02bd1e
+0x02BD24	0x02BD26	instrucao_remontada	fallthrough from 0x02bd20
+0x02BD26	0x02BD28	instrucao_remontada	fallthrough from 0x02bd24
+0x02BD28	0x02BD2A	instrucao_remontada	fallthrough from 0x02bd26
+0x02BD2A	0x02BD2C	instrucao_remontada	fallthrough from 0x02bd28
+0x02BD2C	0x02BD2E	instrucao_remontada	fallthrough from 0x02bd2a
+0x02BD2E	0x02BD30	instrucao_remontada	fallthrough from 0x02bd2c
+0x02BD30	0x02BD32	instrucao_remontada	fallthrough from 0x02bd2e
+0x02BD32	0x02BD34	instrucao_remontada	fallthrough from 0x02bd30
+0x02BD34	0x02BD36	instrucao_remontada	fallthrough from 0x02bd32
+0x02BD36	0x02BD38	instrucao_remontada	fallthrough from 0x02bd34
+0x02BD38	0x02BD3A	instrucao_remontada	fallthrough from 0x02bd36
+0x02BD3A	0x02BD3C	instrucao_remontada	fallthrough from 0x02bd38
+0x02BD3C	0x02BD3E	instrucao_remontada	fallthrough from 0x02bd3a
+0x02BD3E	0x02BD40	instrucao_remontada	fallthrough from 0x02bd3c
+0x02BD40	0x02BD42	instrucao_remontada	fallthrough from 0x02bd3e
+0x02BD42	0x02BD44	instrucao_remontada	fallthrough from 0x02bd40
+0x02BD44	0x02BD46	instrucao_remontada	fallthrough from 0x02bd42
+0x02BD46	0x02BD48	instrucao_remontada	fallthrough from 0x02bd44
+0x02BD48	0x02BD4A	instrucao_remontada	fallthrough from 0x02bd46
+0x02BD4A	0x02BD4C	instrucao_remontada	fallthrough from 0x02bd48
+0x02BD4C	0x02BD4E	instrucao_remontada	fallthrough from 0x02bd4a
+0x02BD4E	0x02BD50	instrucao_remontada	fallthrough from 0x02bd4c
+0x02BD50	0x02BD52	instrucao_remontada	fallthrough from 0x02bd4e
+0x02BD52	0x02BD54	instrucao_remontada	fallthrough from 0x02bd50
+0x02BD54	0x02BD56	instrucao_remontada	fallthrough from 0x02bd52
+0x02BD56	0x02BD58	instrucao_remontada	fallthrough from 0x02bd54
+0x02BD58	0x02BD5A	instrucao_remontada	fallthrough from 0x02bd56
+0x02BD5A	0x02BD5C	instrucao_remontada	fallthrough from 0x02bd58
+0x02BD5C	0x02BD5E	instrucao_remontada	fallthrough from 0x02bd5a
+0x02BD5E	0x02BD60	instrucao_remontada	fallthrough from 0x02bd5c
+0x02BD60	0x02BD62	instrucao_remontada	fallthrough from 0x02bd5e
+0x02BD62	0x02BD64	instrucao_remontada	fallthrough from 0x02bd60
+0x02BD64	0x02BD66	instrucao_remontada	fallthrough from 0x02bd62
+0x02BD66	0x02BD68	instrucao_remontada	fallthrough from 0x02bd64
+0x02BD68	0x02BD6A	instrucao_remontada	fallthrough from 0x02bd66
+0x02BD6A	0x02BD6C	instrucao_remontada	fallthrough from 0x02bd68
+0x02BD6C	0x02BD6E	instrucao_remontada	fallthrough from 0x02bd6a
+0x02BD6E	0x02BD70	instrucao_remontada	fallthrough from 0x02bd6c
+0x02BD70	0x02BD72	instrucao_remontada	fallthrough from 0x02bd6e
+0x02BD72	0x02BD74	instrucao_remontada	fallthrough from 0x02bd70
+0x02BD74	0x02BD76	instrucao_remontada	fallthrough from 0x02bd72
+0x02BD76	0x02BD78	instrucao_remontada	fallthrough from 0x02bd74
+0x02BD78	0x02BD7A	instrucao_remontada	fallthrough from 0x02bd76
+0x02BD7A	0x02BD7C	instrucao_remontada	fallthrough from 0x02bd78
+0x02BD7C	0x02BD7E	instrucao_remontada	fallthrough from 0x02bd7a
+0x02BD7E	0x02BD80	instrucao_remontada	fallthrough from 0x02bd7c
+0x02BD80	0x02BD82	instrucao_remontada	fallthrough from 0x02bd7e
+0x02BD82	0x02BD84	instrucao_remontada	fallthrough from 0x02bd80
+0x02BD84	0x02BD88	instrucao_remontada	fallthrough from 0x02bd82
+0x02BD88	0x02BD8A	instrucao_remontada	fallthrough from 0x02bd84
+0x02BD8A	0x02BD90	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02BD90	0x02BD92	instrucao_remontada	destino de RARITH16TAB[0] em $02AC5C
+0x02BD92	0x02BD96	instrucao_remontada	fallthrough from 0x02bd90
+0x02BD96	0x02BD98	instrucao_remontada	fallthrough from 0x02bd92
+0x02BD98	0x02BD9C	instrucao_remontada	fallthrough from 0x02bd96
+0x02BD9C	0x02BD9E	instrucao_remontada	fallthrough from 0x02bd98
+0x02BD9E	0x02BDA0	instrucao_remontada	fallthrough from 0x02bd9c
+0x02BDA0	0x02BDA2	instrucao_remontada	fallthrough from 0x02bd9e
+0x02BDA2	0x02BDA4	instrucao_remontada	fallthrough from 0x02bda0
+0x02BDA4	0x02BDA6	instrucao_remontada	fallthrough from 0x02bda2
+0x02BDA6	0x02BDA8	instrucao_remontada	fallthrough from 0x02bda4
+0x02BDA8	0x02BDAC	instrucao_remontada	fallthrough from 0x02bda6
+0x02BDAC	0x02BDAE	instrucao_remontada	fallthrough from 0x02bda8
+0x02BDAE	0x02BDB0	instrucao_remontada	fallthrough from 0x02bdac
+0x02BDB0	0x02BDB4	instrucao_remontada	fallthrough from 0x02bdae
+0x02BDB4	0x02BDB6	instrucao_remontada	fallthrough from 0x02bdb0
+0x02BDB6	0x02BDBA	instrucao_remontada	fallthrough from 0x02bdb4
+0x02BDBA	0x02BDBE	instrucao_remontada	fallthrough from 0x02bdb6
+0x02BDBE	0x02BDC0	instrucao_remontada	fallthrough from 0x02bdba
+0x02BDC0	0x02BDC2	instrucao_remontada	fallthrough from 0x02bdbe
+0x02BDC2	0x02BDC4	instrucao_remontada	fallthrough from 0x02bdc0
+0x02BDC4	0x02BDC6	instrucao_remontada	fallthrough from 0x02bdc2
+0x02BDC6	0x02BDC8	instrucao_remontada	fallthrough from 0x02bdc4
+0x02BDC8	0x02BDCA	instrucao_remontada	fallthrough from 0x02bdc6
+0x02BDCA	0x02BDCC	instrucao_remontada	fallthrough from 0x02bdc8
+0x02BDCC	0x02BDD0	instrucao_remontada	fallthrough from 0x02bdca
+0x02BDD0	0x02BDD4	instrucao_remontada	fallthrough from 0x02bdcc
+0x02BDD4	0x02BDD6	instrucao_remontada	fallthrough from 0x02bdd0
+0x02BDD6	0x02BDD8	instrucao_remontada	direct edge from 0x02bdc0
+0x02BDD8	0x02BDDA	instrucao_remontada	fallthrough from 0x02bdd6
+0x02BDDA	0x02BDDC	instrucao_remontada	fallthrough from 0x02bdd8
+0x02BDDC	0x02BDE0	instrucao_remontada	fallthrough from 0x02bdda
+0x02BDE0	0x02BDE4	instrucao_remontada	fallthrough from 0x02bddc
+0x02BDE4	0x02BDE6	instrucao_remontada	fallthrough from 0x02bde0
+0x02BDE6	0x02BDE8	instrucao_remontada	direct edge from 0x02bdc6
+0x02BDE8	0x02BDEC	instrucao_remontada	fallthrough from 0x02bde6
+0x02BDEC	0x02BDEE	instrucao_remontada	fallthrough from 0x02bde8
+0x02BDEE	0x02BDF0	instrucao_remontada	fallthrough from 0x02bdec
+0x02BDF0	0x02BDF2	instrucao_remontada	fallthrough from 0x02bdee
+0x02BDF2	0x02BDF4	instrucao_remontada	fallthrough from 0x02bdf0
+0x02BDF4	0x02BDF6	instrucao_remontada	fallthrough from 0x02bdf2
+0x02BDF6	0x02BDF8	instrucao_remontada	fallthrough from 0x02bdf4
+0x02BDF8	0x02BDFA	instrucao_remontada	fallthrough from 0x02bdf6
+0x02BDFA	0x02BDFC	instrucao_remontada	fallthrough from 0x02bdf8
+0x02BDFC	0x02BDFE	instrucao_remontada	fallthrough from 0x02bdfa
+0x02BDFE	0x02BE00	instrucao_remontada	fallthrough from 0x02bdfc
+0x02BE00	0x02BE02	instrucao_remontada	fallthrough from 0x02bdfe
+0x02BE02	0x02BE04	instrucao_remontada	fallthrough from 0x02be00
+0x02BE04	0x02BE06	instrucao_remontada	fallthrough from 0x02be02
+0x02BE06	0x02BE08	instrucao_remontada	fallthrough from 0x02be04
+0x02BE08	0x02BE0A	instrucao_remontada	fallthrough from 0x02be06
+0x02BE0A	0x02BE0C	instrucao_remontada	fallthrough from 0x02be08
+0x02BE0C	0x02BE0E	instrucao_remontada	fallthrough from 0x02be0a
+0x02BE0E	0x02BE10	instrucao_remontada	fallthrough from 0x02be0c
+0x02BE10	0x02BE12	instrucao_remontada	fallthrough from 0x02be0e
+0x02BE12	0x02BE14	instrucao_remontada	fallthrough from 0x02be10
+0x02BE14	0x02BE16	instrucao_remontada	fallthrough from 0x02be12
+0x02BE16	0x02BE18	instrucao_remontada	fallthrough from 0x02be14
+0x02BE18	0x02BE1A	instrucao_remontada	fallthrough from 0x02be16
+0x02BE1A	0x02BE1C	instrucao_remontada	fallthrough from 0x02be18
+0x02BE1C	0x02BE1E	instrucao_remontada	fallthrough from 0x02be1a
+0x02BE1E	0x02BE20	instrucao_remontada	fallthrough from 0x02be1c
+0x02BE20	0x02BE22	instrucao_remontada	fallthrough from 0x02be1e
+0x02BE22	0x02BE24	instrucao_remontada	fallthrough from 0x02be20
+0x02BE24	0x02BE26	instrucao_remontada	fallthrough from 0x02be22
+0x02BE26	0x02BE28	instrucao_remontada	fallthrough from 0x02be24
+0x02BE28	0x02BE2A	instrucao_remontada	fallthrough from 0x02be26
+0x02BE2A	0x02BE2C	instrucao_remontada	fallthrough from 0x02be28
+0x02BE2C	0x02BE2E	instrucao_remontada	fallthrough from 0x02be2a
+0x02BE2E	0x02BE30	instrucao_remontada	fallthrough from 0x02be2c
+0x02BE30	0x02BE32	instrucao_remontada	fallthrough from 0x02be2e
+0x02BE32	0x02BE34	instrucao_remontada	fallthrough from 0x02be30
+0x02BE34	0x02BE36	instrucao_remontada	fallthrough from 0x02be32
+0x02BE36	0x02BE38	instrucao_remontada	fallthrough from 0x02be34
+0x02BE38	0x02BE3A	instrucao_remontada	fallthrough from 0x02be36
+0x02BE3A	0x02BE3C	instrucao_remontada	fallthrough from 0x02be38
+0x02BE3C	0x02BE3E	instrucao_remontada	fallthrough from 0x02be3a
+0x02BE3E	0x02BE40	instrucao_remontada	fallthrough from 0x02be3c
+0x02BE40	0x02BE42	instrucao_remontada	fallthrough from 0x02be3e
+0x02BE42	0x02BE44	instrucao_remontada	fallthrough from 0x02be40
+0x02BE44	0x02BE46	instrucao_remontada	fallthrough from 0x02be42
+0x02BE46	0x02BE48	instrucao_remontada	fallthrough from 0x02be44
+0x02BE48	0x02BE4A	instrucao_remontada	fallthrough from 0x02be46
+0x02BE4A	0x02BE4C	instrucao_remontada	fallthrough from 0x02be48
+0x02BE4C	0x02BE4E	instrucao_remontada	fallthrough from 0x02be4a
+0x02BE4E	0x02BE50	instrucao_remontada	fallthrough from 0x02be4c
+0x02BE50	0x02BE52	instrucao_remontada	fallthrough from 0x02be4e
+0x02BE52	0x02BE54	instrucao_remontada	fallthrough from 0x02be50
+0x02BE54	0x02BE56	instrucao_remontada	fallthrough from 0x02be52
+0x02BE56	0x02BE58	instrucao_remontada	fallthrough from 0x02be54
+0x02BE58	0x02BE5A	instrucao_remontada	fallthrough from 0x02be56
+0x02BE5A	0x02BE5C	instrucao_remontada	fallthrough from 0x02be58
+0x02BE5C	0x02BE5E	instrucao_remontada	fallthrough from 0x02be5a
+0x02BE5E	0x02BE60	instrucao_remontada	fallthrough from 0x02be5c
+0x02BE60	0x02BE62	instrucao_remontada	fallthrough from 0x02be5e
+0x02BE62	0x02BE64	instrucao_remontada	fallthrough from 0x02be60
+0x02BE64	0x02BE66	instrucao_remontada	fallthrough from 0x02be62
+0x02BE66	0x02BE68	instrucao_remontada	fallthrough from 0x02be64
+0x02BE68	0x02BE6A	instrucao_remontada	fallthrough from 0x02be66
+0x02BE6A	0x02BE6C	instrucao_remontada	fallthrough from 0x02be68
+0x02BE6C	0x02BE6E	instrucao_remontada	fallthrough from 0x02be6a
+0x02BE6E	0x02BE72	instrucao_remontada	direct edge from 0x02bdba
+0x02BE72	0x02BE74	instrucao_remontada	fallthrough from 0x02be6e
+0x02BE74	0x02BE76	instrucao_remontada	fallthrough from 0x02be72
+0x02BE76	0x02BE7A	instrucao_remontada	fallthrough from 0x02be74
+0x02BE7A	0x02BE7C	instrucao_remontada	fallthrough from 0x02be76
+0x02BE7C	0x02BE7E	instrucao_remontada	fallthrough from 0x02be7a
+0x02BE7E	0x02BE82	instrucao_remontada	fallthrough from 0x02be7c
+0x02BE82	0x02BE86	instrucao_remontada	fallthrough from 0x02be7e
+0x02BE86	0x02BE8A	instrucao_remontada	fallthrough from 0x02be82
+0x02BE8A	0x02BE8C	zeros	sequência de zeros entre caminhos da aritmética de regiões

@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x01EA30	0x01EA70	tabela	Base carregada em $01E9FA e lida como longword em $01E9FE; rotação seleciona byte
+0x01EA70	0x01EAB0	tabela	Base carregada em $01EA0C e lida como longword em $01EA10
+0x01EAB0	0x01EB00	tabela	Base carregada em $01EA16; resultado negativo de $01EA10 seleciona leitura em $01EA24
+0x063DF0	0x063E80	dados_estruturados	O seletor -11 retorna o endereço do bloco pelo LEA em $063DE0. Os primeiros oito pares contêm identificador e offset relativo. O formato dos pares subsequentes ainda precisa de interpretação.

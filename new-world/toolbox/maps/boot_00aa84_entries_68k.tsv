@@ -1,0 +1,2 @@
+new_world_entry	table_entry	evidence
+0x00AA84	0x00AA82	selector fallthrough via return from trap A085

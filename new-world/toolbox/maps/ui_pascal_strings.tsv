@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x0395DA	0x0395E1	string	Nome Pascal .Print, referenciado por LEA em $0393AA.
+0x051FC6	0x051FD9	string	Título Pascal Show/Hide Balloons, referenciado por LEA em $051FB2.

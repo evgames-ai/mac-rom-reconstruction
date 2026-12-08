@@ -1,0 +1,88 @@
+start	end_exclusive	classification	evidence
+0x004CE8	0x004CEE	tabela	Três seletores de IOPMGR indexados em $004CD0 e despachados em $004CE4
+0x004CF2	0x004CF6	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a1@,%a0@(4)
+0x004CFC	0x004D00	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a1@,%a0@(4)
+0x004D00	0x004D02	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; clrl %a1@
+0x004D02	0x004D04	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bras 0x4cf6
+0x004D04	0x004D06	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; tstl %a1@
+0x004D06	0x004D08	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4cee
+0x004D08	0x004D0C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a0@(4),%a4
+0x004D0C	0x004D0E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %d1,%d3
+0x004D0E	0x004D10	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; subql #4,%sp
+0x004D10	0x004D16	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel #1768910947,%sp@-
+0x004D16	0x004D18	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %d3,%sp@-
+0x004D18	0x004D1A	trap_line_a	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; _RGetResource (0xA80C)
+0x004D1A	0x004D1C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %sp@+,%d0
+0x004D1C	0x004D1E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; beqs 0x4cee
+0x004D1E	0x004D20	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %d0,%a0
+0x004D20	0x004D22	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a0@,%a0
+0x004D22	0x004D24	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %sr,%sp@-
+0x004D24	0x004D28	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; oriw #1792,%sr
+0x004D28	0x004D2A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a4@+,%a2
+0x004D2A	0x004D2C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a4@+,%a3
+0x004D2C	0x004D2E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a4@,%a1
+0x004D2E	0x004D32	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb #50,%a1@
+0x004D32	0x004D36	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #32767,%d0
+0x004D36	0x004D38	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveq #-1,%d1
+0x004D38	0x004D3A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %d0,%a2@
+0x004D3A	0x004D3C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %d1,%a3@
+0x004D3C	0x004D40	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; dbf %d0,0x4d38
+0x004D40	0x004D44	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #32767,%d0
+0x004D44	0x004D46	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %d0,%a2@
+0x004D46	0x004D48	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %a3@,%d1
+0x004D48	0x004D4A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; notb %d1
+0x004D4A	0x004D4C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %d0,%a2@
+0x004D4C	0x004D4E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %d1,%a3@
+0x004D4E	0x004D52	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; dbne %d0,0x4d44
+0x004D52	0x004D54	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4d9c
+0x004D54	0x004D58	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #32767,%d0
+0x004D58	0x004D5A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %d0,%a2@
+0x004D5A	0x004D5C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %a3@,%d1
+0x004D5C	0x004D60	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; dbne %d0,0x4d58
+0x004D60	0x004D62	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4d9c
+0x004D62	0x004D64	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a0,%a1
+0x004D64	0x004D66	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Read unsigned block byte count
+0x004D66	0x004D68	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Exit before reading another byte on zero count
+0x004D68	0x004D6A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Read big-endian destination into address register
+0x004D6A	0x004D6C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Upload data bytes through IOP port
+0x004D6C	0x004D6E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; subqb #1,%d0
+0x004D6E	0x004D70	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4d6a
+0x004D70	0x004D72	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Restart from the saved host pointer for readback
+0x004D72	0x004D74	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %a1@+,%a2@
+0x004D74	0x004D76	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Read back byte through IOP port
+0x004D76	0x004D78	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; cmpb %a1@+,%d1
+0x004D78	0x004D7A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4d9c
+0x004D7A	0x004D7C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; subqb #1,%d0
+0x004D7C	0x004D7E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bnes 0x4d74
+0x004D7E	0x004D80	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; bras 0x4d64
+0x004D80	0x004D84	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Clear processor status at IOP address $031F
+0x004D84	0x004D86	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; clrb %a3@
+0x004D86	0x004D88	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveal %a4@,%a1
+0x004D88	0x004D8C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Release processor after upload
+0x004D8C	0x004D8E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveq #-1,%d0
+0x004D8E	0x004D92	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #799,%a2@
+0x004D92	0x004D96	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; cmpib #-1,%a3@
+0x004D96	0x004D9A	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; dbeq %d0,0x4d8e
+0x004D9A	0x004D9C	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; beqs 0x4da2
+0x004D9C	0x004D9E	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %sp@+,%sr
+0x004D9E	0x004DA2	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; braw 0x4cee
+0x004DA2	0x004DA6	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #512,%a2@
+0x004DA6	0x004DA8	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; addql #8,%a4
+0x004DA8	0x004DAA	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %a3@,%a4@+
+0x004DAA	0x004DAE	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew #768,%a2@
+0x004DAE	0x004DB0	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %a3@,%a4@
+0x004DB0	0x004DB4	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; subaw #17,%a4
+0x004DB4	0x004DBA	instrucao_codificada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a4,@(c28)@(0,%d3:w:4)
+0x004DBA	0x004DBE	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; Replace A0 with an in-memory request pointer
+0x004DBE	0x004DC2	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; lea %a0@(6),%a1
+0x004DC2	0x004DC4	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb %d3,%a1@+
+0x004DC4	0x004DC8	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; moveb #2,%a1@+
+0x004DC8	0x004DCE	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel #17566720,%a1@+
+0x004DCE	0x004DD2	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; lea %a4@(44),%a2
+0x004DD2	0x004DD4	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a2,%a1@+
+0x004DD4	0x004DD6	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a2,%a1@+
+0x004DD6	0x004DDA	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; lea %pc@(0x51f8),%a2
+0x004DDA	0x004DDC	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movel %a2,%a1@+
+0x004DDC	0x004DDE	trap_line_a	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; _IOPMsgRequest (0xA087)
+0x004DDE	0x004DE0	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; movew %sp@+,%sr
+0x004DE0	0x004DE4	instrucao_remontada	IOPMGR: seletor em $004CE4 ou transferência direta dentro do carregador; braw 0x4cf6

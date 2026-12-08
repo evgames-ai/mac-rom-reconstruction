@@ -1,0 +1,46 @@
+start	end_exclusive	classification	evidence
+0x0B3570	0x0B3574	instrucao_remontada	continuação de ClockPRAM_0B3566 após ROR.W em $0B356E
+0x0B3574	0x0B3578	instrucao_remontada	continuação de $0B3570
+0x0B3578	0x0B357C	instrucao_remontada	continuação de $0B3574
+0x0B357C	0x0B3580	instrucao_remontada	A5 carregado em $0B3574 para o retorno de $0B35C6
+0x0B3580	0x0B3582	instrucao_remontada	continuação de $0B357C
+0x0B3592	0x0B3596	instrucao_remontada	continuação de ClockPRAM_0B3582; encaminha A3 em A5 para $0B35C6
+0x0B3596	0x0B3598	instrucao_remontada	continuação de $0B3592
+0x0B3598	0x0B359A	instrucao_remontada	continuação de $0B3596
+0x0B3666	0x0B3668	trap_line_a	continuação do wrapper PMGROP em $0B3650
+0x0B3668	0x0B366C	instrucao_remontada	continuação de $0B3666
+0x0B366C	0x0B366E	instrucao_remontada	continuação de $0B3668
+0x0B367E	0x0B3680	trap_line_a	continuação do wrapper de relógio PMGROP em $0B366E
+0x0B3680	0x0B3684	instrucao_remontada	continuação de $0B367E
+0x0B3684	0x0B3686	instrucao_remontada	continuação de $0B3680
+0x0B36BC	0x0B36BE	trap_line_a	continuação do wrapper PMGROP, pilha original recuperada de A2
+0x0B36BE	0x0B36C0	instrucao_remontada	continuação de $0B36BC
+0x0B36C0	0x0B36C2	instrucao_remontada	continuação de $0B36BE
+0x0B37B0	0x0B37B2	trap_line_a	continuação do wrapper $0103 de EGRETDISPATCH; resultado copiado para $01E4
+0x0B37B2	0x0B37B8	instrucao_remontada	continuação de $0B37B0
+0x0B37B8	0x0B37BC	instrucao_remontada	continuação de $0B37B2
+0x0B37BC	0x0B37BE	instrucao_remontada	continuação de $0B37B8
+0x0B37CE	0x0B37D0	trap_line_a	continuação do wrapper $0109 de EGRETDISPATCH
+0x0B37D0	0x0B37D4	instrucao_remontada	continuação de $0B37CE
+0x0B37D4	0x0B37D6	instrucao_remontada	continuação de $0B37D0
+0x0B37FA	0x0B37FC	trap_line_a	continuação do wrapper $0108 de EGRETDISPATCH
+0x0B37FC	0x0B3800	instrucao_remontada	continuação de $0B37FA
+0x0B3800	0x0B3802	instrucao_remontada	continuação de $0B37FC
+0x0B7464	0x0B746C	instrucao_remontada	continuação da sondagem Dock; SR e vetor 2 preservados em $0B744E–$0B7460
+0x0B746C	0x0B7474	instrucao_remontada	continuação de $0B7464
+0x0B7474	0x0B747C	instrucao_remontada	continuação de $0B746C
+0x0B759A	0x0B75A2	instrucao_remontada	continuação após BSR para seletor slp; salva resultado em +$5C da estrutura Dock
+0x0B9EFA	0x0B9F00	instrucao_remontada	entrada final do TestManagerCommandOffsets, comprovada pela word em $0B9440
+0x0B9F00	0x0B9F04	instrucao_remontada	continuação de $0B9EFA
+0x0BADAC	0x0BADB0	instrucao_remontada	retorno empilhado em $0BAD9A–$0BAD9E antes do JMP em $0BADAA
+0x0BADB0	0x0BADB2	instrucao_remontada	continuação de $0BADAC
+0x0BADB2	0x0BADB6	instrucao_remontada	continuação de $0BADB0
+0x0BADB6	0x0BADB8	instrucao_remontada	continuação de $0BADB2
+0x0BADB8	0x0BADBA	instrucao_remontada	continuação de $0BADB6
+0x0CE2EA	0x0CE2EC	instrucao_remontada	retorno no frame de exceção sintético empilhado em $0CE2E2; entrada após o RTE do tratador
+0x0CFF18	0x0CFF1E	instrucao_remontada	continuação após MOVEA do campo +120 em $0CFF14; move a posição +50(D7.L) para +4(A4)
+0x0B445A	0x0B4468	estrutura	Primeiro destino do perfil Power Manager 9 em $0B4422; formato fixo de 14 bytes, sem interpretação de campos
+0x0B451E	0x0B452C	estrutura	Primeiro destino do perfil Power Manager 10 em $0B44E6; formato fixo de 14 bytes, sem interpretação de campos
+0x0B4746	0x0B4754	estrutura	Primeiro destino do perfil Power Manager 12 em $0B470E; formato fixo de 14 bytes, sem interpretação de campos
+0x0B7CAC	0x0B7CBE	estrutura	Registro com tipos FNDR e shut/Bx, empilhado em $0B7C7A para _OSDispatch $0034; demais campos sem interpretação
+0x0CE2EC	0x0CE2F0	zeros	Long zero após retorno de exceção e antes de FindVectorEntry.

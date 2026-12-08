@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x0D1624	0x0D1640	tabela	Laço $0D154A–$0D1560 lê 14 words e soma SCSI96BIOS ($0D1640) a cada uma para preencher os vetores que $0D1662 indexa pelo seletor.

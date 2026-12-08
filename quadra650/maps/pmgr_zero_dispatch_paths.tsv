@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x089A82	0x089A84	instrucao_remontada	PMGROP mascara D1 em $0888EC, ramo zero chega a $089886 que grava D6.W=0; JMP $089A7E
+0x089AAC	0x089AB0	instrucao_remontada	direct edge from 0x089a82
+0x089AB0	0x089AB2	instrucao_remontada	fallthrough from 0x089aac
+0x089AB2	0x089AB4	instrucao_remontada	fallthrough from 0x089ab0
+0x089AB4	0x089AB8	instrucao_remontada	fallthrough from 0x089ab2
+0x089AB8	0x089ABC	instrucao_remontada	fallthrough from 0x089ab4
+0x089ABC	0x089AC0	instrucao_remontada	fallthrough from 0x089ab8
+0x089AF4	0x089AF6	instrucao_remontada	base do JSR $089AD8 para D6.W=0
+0x089B02	0x089B08	instrucao_remontada	direct edge from 0x089af4
+0x089B08	0x089B0C	instrucao_remontada	fallthrough from 0x089b02
+0x089B0C	0x089B0E	instrucao_remontada	fallthrough from 0x089b08
+0x089B0E	0x089B10	instrucao_remontada	base do JSR $089ACC para D6.W=0
+0x089B18	0x089B1C	instrucao_remontada	direct edge from 0x089b0e
+0x089B1C	0x089B1E	instrucao_remontada	fallthrough from 0x089b18

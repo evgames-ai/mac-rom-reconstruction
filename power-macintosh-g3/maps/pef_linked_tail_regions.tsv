@@ -1,0 +1,386 @@
+section	start	end_exclusive	classification	evidence
+1e9bc0-0	0x1EA138	0x1EA13C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB518	0x1EB51C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB534	0x1EB538	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB6D0	0x1EB6D4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB6D4	0x1EB6D8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB6D8	0x1EB6DC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB748	0x1EB74C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB8C8	0x1EB8CC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB8CC	0x1EB8D0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB8D0	0x1EB8D4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EB930	0x1EB934	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBE7C	0x1EBE80	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBE80	0x1EBE84	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBE98	0x1EBE9C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBEAC	0x1EBEB0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBEC4	0x1EBEC8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBED0	0x1EBED4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBED4	0x1EBED8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBEE4	0x1EBEE8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBEE8	0x1EBEEC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBEF8	0x1EBEFC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBF00	0x1EBF04	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBFD8	0x1EBFDC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EBFFC	0x1EC000	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EC068	0x1EC06C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EC0C8	0x1EC0CC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EC12C	0x1EC130	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EC224	0x1EC228	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EC2DC	0x1EC2E0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1ECC58	0x1ECC5C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1ECE1C	0x1ECE20	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1ED7C0	0x1ED7C4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDA34	0x1EDA38	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDA9C	0x1EDAA0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDB40	0x1EDB44	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDCF0	0x1EDCF4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDD00	0x1EDD04	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDD08	0x1EDD0C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDD24	0x1EDD28	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDD98	0x1EDD9C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDDAC	0x1EDDB0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EDDD8	0x1EDDDC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EE868	0x1EE86C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EEA24	0x1EEA28	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EEA60	0x1EEA64	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EEDBC	0x1EEDC0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1e9bc0-0	0x1EF12C	0x1EF130	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1f80c0-0	0x1F8494	0x1F8498	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1f80c0-0	0x1F907C	0x1F9080	palavra_zero	Palavra zero entre blocos executáveis em QuickdrawText. Consumidor em aberto.
+1f91e0-0	0x1F9760	0x1F976C	metadados_glue	Tripla de palavras após BCTR, mesmo marcador 0xC8000 que nos invólucros NQD.
+1fa480-0	0x1FA7E8	0x1FA7EC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fa480-0	0x1FA9C4	0x1FA9C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fa480-0	0x1FA9E0	0x1FA9E4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fa480-0	0x1FAAAC	0x1FAAB0	palavra_zero	Palavra zero entre blocos executáveis em ProcessMgrSupport. Consumidor em aberto.
+1fa480-0	0x1FABF4	0x1FABF8	instrucao_remontada	BLR junto ao código de cola em 0x1FABD8. Entrada em aberto.
+1fa480-0	0x1FABF8	0x1FAC1C	metadados_glue	Tripla de palavras após BCTR/BLR, com marcador 0xC0000 e 24 bytes zero. Mesma forma vista em NQD 0x1BE148.
+1fb050-0	0x1FB470	0x1FB474	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fb050-0	0x1FB488	0x1FB48C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fb050-0	0x1FB49C	0x1FB4A0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fb050-0	0x1FB5B4	0x1FB5B8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+1fb050-0	0x1FBB28	0x1FBB2C	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB2C	0x1FBB30	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB30	0x1FBB34	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB34	0x1FBB38	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB38	0x1FBB3C	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB3C	0x1FBB40	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FBB40	0x1FBB44	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R27–R31. Espelha o epílogo da mesma função em 0x1FBB04. Entrada em aberto.
+1fb050-0	0x1FC700	0x1FC704	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC704	0x1FC708	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC708	0x1FC70C	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC70C	0x1FC710	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC710	0x1FC714	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC714	0x1FC718	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fb050-0	0x1FC718	0x1FC71C	instrucao_remontada	Epílogo com restauração de R1, LR, CR e R23–R31. Espelha o epílogo da mesma função em 0x1FC6DC. Entrada em aberto.
+1fe2f0-0	0x1FE52C	0x1FE530	instrucao_remontada	NOP e BLR em sequência fora do fluxo direto. Entrada em aberto.
+1fe2f0-0	0x1FE530	0x1FE534	instrucao_remontada	NOP e BLR em sequência fora do fluxo direto. Entrada em aberto.
+1fe730-0	0x1FE8B4	0x1FE8B8	instrucao_remontada	Epílogo que espelha 0x1FE898–0x1FE8AC na mesma função. Entrada em aberto.
+1fe730-0	0x1FE8B8	0x1FE8BC	instrucao_remontada	Epílogo que espelha 0x1FE898–0x1FE8AC na mesma função. Entrada em aberto.
+1fe730-0	0x1FE8BC	0x1FE8C0	instrucao_remontada	Epílogo que espelha 0x1FE898–0x1FE8AC na mesma função. Entrada em aberto.
+1fe730-0	0x1FE8C0	0x1FE8C4	instrucao_remontada	Epílogo que espelha 0x1FE898–0x1FE8AC na mesma função. Entrada em aberto.
+1fe730-0	0x1FE8C4	0x1FE8C8	instrucao_remontada	Epílogo que espelha 0x1FE898–0x1FE8AC na mesma função. Entrada em aberto.
+1fe730-0	0x1FED38	0x1FED3C	instrucao_remontada	Retorno isolado antes do próximo bloco. Entrada em aberto.
+24c0f0-0	0x24CC40	0x24CC44	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC44	0x24CC48	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC48	0x24CC4C	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC4C	0x24CC50	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC50	0x24CC54	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC54	0x24CC58	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC58	0x24CC5C	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC5C	0x24CC60	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC60	0x24CC64	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC64	0x24CC68	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC68	0x24CC6C	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC6C	0x24CC70	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC70	0x24CC74	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC74	0x24CC78	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC78	0x24CC7C	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC7C	0x24CC80	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC80	0x24CC84	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC84	0x24CC88	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC88	0x24CC8C	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC8C	0x24CC90	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC90	0x24CC94	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CC94	0x24CC98	instrucao_remontada	Entrada inicial da seção MemoryMgr. Carrega código de R3, valida faixa 3–7 e chama recuperação de contexto em 0x24DD74. Chamador externo em aberto.
+24c0f0-0	0x24CCB0	0x24CCB4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CCF8	0x24CCFC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CD34	0x24CD38	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CD5C	0x24CD60	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CD98	0x24CD9C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CDE4	0x24CDE8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CE20	0x24CE24	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CE60	0x24CE64	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CE9C	0x24CEA0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CEDC	0x24CEE0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CF18	0x24CF1C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CF58	0x24CF5C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CF9C	0x24CFA0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24CFDC	0x24CFE0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D024	0x24D028	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D07C	0x24D080	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D0B4	0x24D0B8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D0EC	0x24D0F0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D124	0x24D128	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D15C	0x24D160	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D194	0x24D198	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D1CC	0x24D1D0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D204	0x24D208	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D244	0x24D248	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D27C	0x24D280	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D2C4	0x24D2C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D2F8	0x24D2FC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D32C	0x24D330	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D364	0x24D368	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D39C	0x24D3A0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D3D4	0x24D3D8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D414	0x24D418	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D470	0x24D474	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D4A8	0x24D4AC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D4E0	0x24D4E4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D518	0x24D51C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D554	0x24D558	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D590	0x24D594	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D5C8	0x24D5CC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D600	0x24D604	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D630	0x24D634	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D660	0x24D664	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D68C	0x24D690	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D6B4	0x24D6B8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D6DC	0x24D6E0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D718	0x24D71C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D744	0x24D748	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D784	0x24D788	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D7C4	0x24D7C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D808	0x24D80C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D834	0x24D838	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D874	0x24D878	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D8A0	0x24D8A4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D8DC	0x24D8E0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D91C	0x24D920	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D960	0x24D964	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D99C	0x24D9A0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24D9E8	0x24D9EC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DA28	0x24DA2C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DA6C	0x24DA70	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DABC	0x24DAC0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DB04	0x24DB08	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DB4C	0x24DB50	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DBA8	0x24DBAC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DBE0	0x24DBE4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DC18	0x24DC1C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DC50	0x24DC54	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DC8C	0x24DC90	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DCD8	0x24DCDC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24DCFC	0x24DD00	palavra_zero	Palavra zero entre BLR e a rotina que salva registradores. Consumidor em aberto.
+24c0f0-0	0x24DD00	0x24DD04	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD04	0x24DD08	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD08	0x24DD0C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD0C	0x24DD10	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD10	0x24DD14	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD14	0x24DD18	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD18	0x24DD1C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD1C	0x24DD20	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD20	0x24DD24	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD24	0x24DD28	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD28	0x24DD2C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD2C	0x24DD30	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD30	0x24DD34	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD34	0x24DD38	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD38	0x24DD3C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD3C	0x24DD40	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD40	0x24DD44	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD44	0x24DD48	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD48	0x24DD4C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD4C	0x24DD50	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD50	0x24DD54	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD54	0x24DD58	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD58	0x24DD5C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD5C	0x24DD60	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD60	0x24DD64	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD64	0x24DD68	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD68	0x24DD6C	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD6C	0x24DD70	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD70	0x24DD74	instrucao_remontada	Salva LR, CR, R1, R2, R13–R31, F14–F31 e FPSCR em estrutura baseada em R3, com rotina inversa adjacente. Chamador externo em aberto.
+24c0f0-0	0x24DD74	0x24DD78	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD78	0x24DD7C	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD7C	0x24DD80	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD80	0x24DD84	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD84	0x24DD88	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD88	0x24DD8C	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD8C	0x24DD90	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD90	0x24DD94	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD94	0x24DD98	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD98	0x24DD9C	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DD9C	0x24DDA0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDA0	0x24DDA4	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDA4	0x24DDA8	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDA8	0x24DDAC	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDAC	0x24DDB0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDB0	0x24DDB4	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDB4	0x24DDB8	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDB8	0x24DDBC	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDBC	0x24DDC0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDC0	0x24DDC4	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDC4	0x24DDC8	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDC8	0x24DDCC	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDCC	0x24DDD0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDD0	0x24DDD4	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDD4	0x24DDD8	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDD8	0x24DDDC	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDDC	0x24DDE0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDE0	0x24DDE4	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDE4	0x24DDE8	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDE8	0x24DDEC	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DDEC	0x24DDF0	instrucao_remontada	Restaura o contexto salvo em 0x24DD00. Entrada por BL direto de 0x24CC80 e retorno via LR restaurado.
+24c0f0-0	0x24DE58	0x24DE5C	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE5C	0x24DE60	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE60	0x24DE64	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE64	0x24DE68	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE68	0x24DE6C	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE6C	0x24DE70	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE70	0x24DE74	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE74	0x24DE78	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE78	0x24DE7C	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE7C	0x24DE80	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE80	0x24DE84	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE84	0x24DE88	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24DE88	0x24DE8C	instrucao_remontada	Rotina folha com teste de byte em R4+4, comparação a partir de ponteiro low-memory 0x2A6 e retornos 0 ou -111. Chamador externo em aberto.
+24c0f0-0	0x24E1D0	0x24E1D4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E2BC	0x24E2C0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E4A8	0x24E4AC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E4F8	0x24E4FC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E518	0x24E51C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E5D0	0x24E5D4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E660	0x24E664	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E66C	0x24E670	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E6C0	0x24E6C4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E760	0x24E764	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E888	0x24E88C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E958	0x24E95C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E9EC	0x24E9F0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24E9F8	0x24E9FC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EA50	0x24EA54	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EAEC	0x24EAF0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EB84	0x24EB88	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EBC8	0x24EBCC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EE2C	0x24EE30	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EE5C	0x24EE60	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EE88	0x24EE8C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EEB8	0x24EEBC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EEE4	0x24EEE8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EF04	0x24EF08	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EF34	0x24EF38	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EF4C	0x24EF50	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24EF5C	0x24EF60	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F238	0x24F23C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F294	0x24F298	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F2B8	0x24F2BC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F2DC	0x24F2E0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F30C	0x24F310	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F578	0x24F57C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F5B0	0x24F5B4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F784	0x24F788	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F924	0x24F928	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F948	0x24F94C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F958	0x24F95C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F9C4	0x24F9C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24F9D8	0x24F9DC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FAA0	0x24FAA4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FAC0	0x24FAC4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FB2C	0x24FB30	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FBAC	0x24FBB0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FBF4	0x24FBF8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FD30	0x24FD34	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FD44	0x24FD48	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FD54	0x24FD58	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FF2C	0x24FF30	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FF60	0x24FF64	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x24FFD8	0x24FFDC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x25018C	0x250190	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250288	0x25028C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250330	0x250334	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x25033C	0x250340	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250380	0x250384	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250448	0x25044C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2505AC	0x2505B0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250834	0x250838	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250F9C	0x250FA0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250FCC	0x250FD0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x250FFC	0x251000	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x25103C	0x251040	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251050	0x251054	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2512C4	0x2512C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2512E8	0x2512EC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x25130C	0x251310	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251340	0x251344	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2514B0	0x2514B4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251538	0x25153C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251B2C	0x251B30	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251CF8	0x251CFC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251D18	0x251D1C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251D24	0x251D28	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x251D48	0x251D4C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x252048	0x25204C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x252124	0x252128	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2521C8	0x2521CC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x252220	0x252224	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2522A8	0x2522AC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x252474	0x252478	instrucao_remontada	BLR isolado e rotina folha adjacente LI R3,0; BLR. Entradas em aberto.
+24c0f0-0	0x252478	0x25247C	instrucao_remontada	BLR isolado e rotina folha adjacente LI R3,0; BLR. Entradas em aberto.
+24c0f0-0	0x25247C	0x252480	instrucao_remontada	BLR isolado e rotina folha adjacente LI R3,0; BLR. Entradas em aberto.
+24c0f0-0	0x2526EC	0x2526F0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x254D14	0x254D18	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x254D3C	0x254D40	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x254E58	0x254E5C	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x255D68	0x255D6C	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D6C	0x255D70	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D70	0x255D74	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D74	0x255D78	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D78	0x255D7C	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D7C	0x255D80	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D80	0x255D84	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D84	0x255D88	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D88	0x255D8C	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D8C	0x255D90	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x255D90	0x255D94	instrucao_remontada	Invólucro com prólogo, chamada à cola InterfaceLib:NewHandleSysClear com R3=10 e gravação em low-memory 0x1E0C. Chamador externo em aberto.
+24c0f0-0	0x2563C0	0x2563C4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256484	0x256488	palavra_zero	Palavra zero entre o BLR de uma função e o invólucro de importação seguinte.
+24c0f0-0	0x256488	0x25648C	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x25648C	0x256490	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x256490	0x256494	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x256494	0x256498	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x256498	0x25649C	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x25649C	0x2564A0	instrucao_remontada	Cola de importação InterfaceLib:NewHandleSysClear. Chamada BL em 0x255D78 e fixup TOC+0x20 em 0x24C254.
+24c0f0-0	0x256590	0x256594	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2565B8	0x2565BC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2565C8	0x2565CC	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256654	0x256658	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256730	0x256734	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2567DC	0x2567E0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256804	0x256808	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256884	0x256888	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2568C4	0x2568C8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x25697C	0x256980	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2569B0	0x2569B4	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x2569F4	0x2569F8	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256A0C	0x256A10	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256A70	0x256A74	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+24c0f0-0	0x256BAC	0x256BB0	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.
+27bd00-0	0x27C7C0	0x27C7C4	instrucao_remontada	Desvio direto para 0x27C788 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27C9D0	0x27C9D4	instrucao_remontada	Desvio direto para 0x27C9B0 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27CBB0	0x27CBB4	instrucao_remontada	Desvio direto para 0x27CB90 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27CDE8	0x27CDEC	instrucao_remontada	Desvio direto para 0x27CDC8 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27CED8	0x27CEDC	instrucao_remontada	Desvio direto para 0x27CEB8 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27CF64	0x27CF68	instrucao_remontada	Desvio direto para 0x27CF18 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27D050	0x27D054	instrucao_remontada	Desvio direto para 0x27D030 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27D120	0x27D124	instrucao_remontada	Desvio direto para 0x27D100 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27D1F0	0x27D1F4	instrucao_remontada	Desvio direto para 0x27D1D0 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27D2C0	0x27D2C4	instrucao_remontada	Desvio direto para 0x27D2A0 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27D390	0x27D394	instrucao_remontada	Desvio direto para 0x27D370 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27EE88	0x27EE8C	instrucao_remontada	Desvio direto para 0x27EE14 em código já estabelecido. Entrada local em aberto.
+27bd00-0	0x27EE8C	0x27EE90	instrucao_remontada	Restauração de R1 e LR seguida de BLR, antes do bloco seguinte. Entrada em aberto.
+27bd00-0	0x27EE90	0x27EE94	instrucao_remontada	Restauração de R1 e LR seguida de BLR, antes do bloco seguinte. Entrada em aberto.
+27bd00-0	0x27EE94	0x27EE98	instrucao_remontada	Restauração de R1 e LR seguida de BLR, antes do bloco seguinte. Entrada em aberto.
+27bd00-0	0x27EE98	0x27EE9C	instrucao_remontada	Restauração de R1 e LR seguida de BLR, antes do bloco seguinte. Entrada em aberto.
+27fd90-0	0x284C6C	0x284C70	instrucao_remontada	Campos numéricos da instrução PowerPC preservados no mnemônico; montagem exata da seção confirmada.

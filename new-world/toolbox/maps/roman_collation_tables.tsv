@@ -1,0 +1,4 @@
+start	end_exclusive	width	entries	symbol	evidence
+0x011098	0x011198	1	256	Roman_StripDiacritics	$01106E usa byte de entrada como índice se bit 15 de D1 ativo; ex. 0x80 Ä vira 0x41 A.
+0x011198	0x011298	1	256	Roman_Uppercase	$011082 carrega A2 e $011076 consulta tabela se bit 7 de D1 limpo; ex. 0x61 a vira 0x41 A.
+0x011298	0x011498	2	256	Roman_CollationWeights	$011086 carrega A3; $011046/$011052 dobram os índices e $011048/$011054 comparam pesos de 16 bits.

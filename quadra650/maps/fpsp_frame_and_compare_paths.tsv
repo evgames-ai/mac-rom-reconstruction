@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x08DA3A	0x08DA3E	instrucao_remontada	constrói o quadro FPU após reservar espaço em $08DA36.
+0x08DA52	0x08DA56	instrucao_remontada	reserva espaço para a variante de quadro que começa em $08DA56.
+0x08DAA4	0x08DAA6	instrucao_remontada	restaura o quadro entre MOVEM e UNLK.
+0x08E3A2	0x08E3A6	instrucao_remontada	restaura FP0 após salvar o resultado no quadro local.
+0x08E48A	0x08E48E	instrucao_remontada	restaura FP0 após salvar o resultado no quadro local.
+0x08E60A	0x08E610	instrucao_remontada	o BCC anterior salta a multiplicação conforme o bit de seleção.
+0x08E670	0x08E676	instrucao_remontada	o BCC anterior salta a multiplicação conforme o bit de seleção.
+0x08E6D8	0x08E6DE	instrucao_remontada	o BCC anterior salta a multiplicação conforme o bit de seleção.
+0x08E894	0x08E898	instrucao_remontada	acrescenta bit 4 ao valor mascarado por ANDI em $08E890.
+0x08EE78	0x08EE7E	instrucao_remontada	soma os operandos do quadro antes de ler FPSR.
+0x08EEEA	0x08EEF4	instrucao_remontada	soma os operandos e lê o estado da FPU.
+0x08F0C0	0x08F0C6	instrucao_remontada	subtrai o operando antes de ler FPSR.
+0x090100	0x090106	instrucao_remontada	grava o byte $FE no quadro antes de FRESTORE.
+0x090A7E	0x090A82	instrucao_remontada	mascara o byte de estado antes de BEQ.
+0x090B4E	0x090B52	instrucao_remontada	mascara o byte de estado antes de CMPI.
+0x08E714	0x08E71C	tabela	LEA e leitura indexada em $08E756–$08E75A.
+0x0919AE	0x0919B2	tabela	limites comparados por CMP2W em $0919D2.
+0x091E36	0x091E3E	tabela	limites comparados por CMP2L em $091E5C.

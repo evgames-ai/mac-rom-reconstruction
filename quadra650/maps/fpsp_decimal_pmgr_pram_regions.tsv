@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x08E4EC	0x08E4EE	instrucao_remontada	RTS adicional antes da tabela. Entrada não confirmada.
+0x08E4EE	0x08E4FE	tabela	$08E688–$08E69A combina dois campos de dois bits para indexar 16 valores. $08E6A0 insere o resultado no campo de arredondamento do FPCR.
+0x0887C2	0x0887CA	instrucao_remontada	Devolve o campo de deslocamento da PRAM em A2+$55, também lido em $08A02A para ReadXPRam. Entrada ainda sem confirmação.
+0x0887CA	0x0887DA	zeros	Zeros após RTS contíguos com o preenchimento antes da tabela PowerDispatchOffsets.

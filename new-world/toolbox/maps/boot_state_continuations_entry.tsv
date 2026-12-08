@@ -1,0 +1,8 @@
+selector	entry	target	dispatcher
+fallthrough	0x00981E	0x009820	Continuation restores A0, transfer through A1
+via-a	0x009820	0x009822	Same register capture routine in G3 at 0x006F2E; caller unproved
+via-b	0x009848	0x00984A	Same register capture routine in G3 at 0x006F56; caller unproved
+state	0x009874	0x009876	Same routine in G3 at 0x006F82; caller unproved
+fpu	0x0098EA	0x0098EC	Fallthrough of BEQ after test of bit 12 at 0x0098E4
+mmu040	0x0098F4	0x0098F6	Exact G3 state-capture sequence; caller unproved
+mmu030	0x009938	0x00993A	Exact G3 state-capture sequence; caller unproved

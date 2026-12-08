@@ -1,0 +1,50 @@
+start	end_exclusive	classification	evidence
+0x099526	0x09952A	instrucao_remontada	DBRA em 0x099566 torna alcançável o primeiro MOVE.W
+0x09952A	0x09952E	instrucao_remontada	JMP indexado em 0x099522 com D2=-15 e escala de quatro bytes
+0x09952E	0x099532	instrucao_remontada	JMP indexado em 0x099522 com D2=-14 e escala de quatro bytes
+0x099532	0x099536	instrucao_remontada	JMP indexado em 0x099522 com D2=-13 e escala de quatro bytes
+0x099536	0x09953A	instrucao_remontada	JMP indexado em 0x099522 com D2=-12 e escala de quatro bytes
+0x09953A	0x09953E	instrucao_remontada	JMP indexado em 0x099522 com D2=-11 e escala de quatro bytes
+0x09953E	0x099542	instrucao_remontada	JMP indexado em 0x099522 com D2=-10 e escala de quatro bytes
+0x099542	0x099546	instrucao_remontada	JMP indexado em 0x099522 com D2=-9 e escala de quatro bytes
+0x099546	0x09954A	instrucao_remontada	JMP indexado em 0x099522 com D2=-8 e escala de quatro bytes
+0x09954A	0x09954E	instrucao_remontada	JMP indexado em 0x099522 com D2=-7 e escala de quatro bytes
+0x09954E	0x099552	instrucao_remontada	JMP indexado em 0x099522 com D2=-6 e escala de quatro bytes
+0x099552	0x099556	instrucao_remontada	JMP indexado em 0x099522 com D2=-5 e escala de quatro bytes
+0x099556	0x09955A	instrucao_remontada	JMP indexado em 0x099522 com D2=-4 e escala de quatro bytes
+0x09955A	0x09955E	instrucao_remontada	JMP indexado em 0x099522 com D2=-3 e escala de quatro bytes
+0x09955E	0x099562	instrucao_remontada	JMP indexado em 0x099522 com D2=-2 e escala de quatro bytes
+0x099562	0x099566	instrucao_remontada	JMP indexado em 0x099522 com D2=-1 e escala de quatro bytes
+0x099566	0x09956A	instrucao_remontada	JMP indexado em 0x099522 com D2=-0 e escala de quatro bytes
+0x09956A	0x09956C	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x09956C	0x099570	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099570	0x099572	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099572	0x099576	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099576	0x09957A	instrucao_remontada	desvio direto em 0x099570
+0x09957A	0x09957C	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099628	0x09962C	instrucao_remontada	DBRA em 0x099668 torna alcançável o primeiro MOVE.W
+0x09962C	0x099630	instrucao_remontada	JMP indexado em 0x099624 com D2=-15 e escala de quatro bytes
+0x099630	0x099634	instrucao_remontada	JMP indexado em 0x099624 com D2=-14 e escala de quatro bytes
+0x099634	0x099638	instrucao_remontada	JMP indexado em 0x099624 com D2=-13 e escala de quatro bytes
+0x099638	0x09963C	instrucao_remontada	JMP indexado em 0x099624 com D2=-12 e escala de quatro bytes
+0x09963C	0x099640	instrucao_remontada	JMP indexado em 0x099624 com D2=-11 e escala de quatro bytes
+0x099640	0x099644	instrucao_remontada	JMP indexado em 0x099624 com D2=-10 e escala de quatro bytes
+0x099644	0x099648	instrucao_remontada	JMP indexado em 0x099624 com D2=-9 e escala de quatro bytes
+0x099648	0x09964C	instrucao_remontada	JMP indexado em 0x099624 com D2=-8 e escala de quatro bytes
+0x09964C	0x099650	instrucao_remontada	JMP indexado em 0x099624 com D2=-7 e escala de quatro bytes
+0x099650	0x099654	instrucao_remontada	JMP indexado em 0x099624 com D2=-6 e escala de quatro bytes
+0x099654	0x099658	instrucao_remontada	JMP indexado em 0x099624 com D2=-5 e escala de quatro bytes
+0x099658	0x09965C	instrucao_remontada	JMP indexado em 0x099624 com D2=-4 e escala de quatro bytes
+0x09965C	0x099660	instrucao_remontada	JMP indexado em 0x099624 com D2=-3 e escala de quatro bytes
+0x099660	0x099664	instrucao_remontada	JMP indexado em 0x099624 com D2=-2 e escala de quatro bytes
+0x099664	0x099668	instrucao_remontada	JMP indexado em 0x099624 com D2=-1 e escala de quatro bytes
+0x099668	0x09966C	instrucao_remontada	JMP indexado em 0x099624 com D2=-0 e escala de quatro bytes
+0x09966C	0x09966E	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x09966E	0x099672	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099672	0x099674	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099674	0x099678	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099678	0x09967A	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x09967A	0x09967E	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x09967E	0x099680	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x099680	0x099684	instrucao_remontada	continuação no fluxo de transferência do FIFO
+0x09969C	0x0996A0	instrucao_remontada	BEQ em $09967E após WTFORFIFODATA

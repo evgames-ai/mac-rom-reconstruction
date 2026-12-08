@@ -1,0 +1,25 @@
+index	offset_record	message_offset	text
+0	0x0028CC	0x00266A	?? no exception
+1	0x0028CE	0x00267B	system call
+2	0x0028D0	0x002688	trap
+3	0x0028D2	0x00268E	enabled FPU
+4	0x0028D4	0x00269B	invalid instruction
+5	0x0028D6	0x0026B0	privileged instruction
+6	0x0028D8	0x0026C8	?? unused
+7	0x0028DA	0x0026D3	machine check
+8	0x0028DC	0x0026E2	instruction trace
+9	0x0028DE	0x0026F5	instruction address compare breakpoint
+10	0x0028E0	0x00271D	instruction access invalid address
+11	0x0028E2	0x002741	instruction access hardware detected
+12	0x0028E4	0x002767	instruction access page fault
+13	0x0028E6	0x002786	?? unused
+14	0x0028E8	0x002791	instruction access supervisor read protection
+15	0x0028EA	0x0027C0	?? unused
+16	0x0028EC	0x0027CB	data trace
+17	0x0028EE	0x0027D7	data address compare breakpoint
+18	0x0028F0	0x0027F8	data access invalid address
+19	0x0028F2	0x002815	data access hardware detected
+20	0x0028F4	0x002834	data access page fault
+21	0x0028F6	0x00284C	data access write protection
+22	0x0028F8	0x00286A	data access supervisor read protection
+23	0x0028FA	0x002892	data access supervisor write protection

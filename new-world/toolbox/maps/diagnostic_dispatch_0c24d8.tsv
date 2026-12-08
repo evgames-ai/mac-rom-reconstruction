@@ -1,0 +1,13 @@
+selector	slot	target	evidence
+0	0x0C24FC	0x0C251C	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+1	0x0C24FE	0x0C251A	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+2	0x0C2500	0x0C2514	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+3	0x0C2502	0x0C28E4	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+4	0x0C2504	0x0C2528	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+5	0x0C2506	0x0C2594	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+6	0x0C2508	0x0C25A0	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+7	0x0C250A	0x0C24E8	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+8	0x0C250C	0x0C2602	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+9	0x0C250E	0x0C2656	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+10	0x0C2510	0x0C284E	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.
+11	0x0C2512	0x0C2F6C	CMP.W em $0C24DC valida D0 contra 12 e avança A2 para a base $0C24FC antes do cálculo.

@@ -1,0 +1,11 @@
+start	end_exclusive	classification	evidence
+0x04C5BA	0x04C61C	tabela	Thunk em $04C5B0 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x05A04A	0x05A090	tabela	Thunk em $05A040 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x05E92A	0x05E930	tabela	Thunk em $05E920 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 1.
+0x0639BA	0x063A5E	tabela	Thunk em $0639B0 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x06BA0A	0x06BA3E	tabela	Thunk em $06BA00 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x06F38A	0x06F39E	tabela	Thunk em $06F380 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x06F7EA	0x06F800	tabela	Thunk em $06F7E0 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x07892A	0x07894A	tabela	Thunk em $078920 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x07B10A	0x07B12C	tabela	Thunk em $07B100 publica a base em A0 e salta pelo vetor $07B0. Despacho $0769C0 aplica limites e modo 0.
+0x02E12A	0x02E152	tabela	Thunk $02E120 carrega A0 e salta pelo vetor $07B0 em $02E128. Cabeçalho modo 0, seletores 1–18.

@@ -1,0 +1,5 @@
+register	field_offset_from_state	save_address	restore_address	restore_field_from_state_plus_194
+TC	206	0x088AD8	0x088BB6	12
+CRP	210	0x088ADE	0x088BB0	16
+TT1	218	0x088AE4	0x088BAA	24
+TT0	222	0x088AEA	0x088BA4	28

@@ -1,0 +1,65 @@
+start	end_exclusive	classification	evidence
+0x049982	0x049986	instrucao_remontada	continuação carregada em $049974
+0x049986	0x04998A	instrucao_remontada	fallthrough from 0x049982
+0x04998A	0x04998C	instrucao_remontada	fallthrough from 0x049986
+0x04998C	0x04998E	instrucao_remontada	fallthrough from 0x04998a
+0x04998E	0x049992	instrucao_remontada	fallthrough from 0x04998c
+0x049992	0x049998	instrucao_remontada	fallthrough from 0x04998e
+0x049998	0x04999C	instrucao_remontada	fallthrough from 0x049992
+0x04999C	0x0499A2	instrucao_remontada	continuacao carregada em $04998E antes do salto $049998
+0x0499A2	0x0499A6	instrucao_remontada	fallthrough from 0x04999c
+0x0499A6	0x0499AA	instrucao_remontada	fallthrough from 0x0499a2
+0x0499AA	0x0499B0	instrucao_remontada	fallthrough from 0x0499a6
+0x0499B0	0x0499B2	instrucao_remontada	fallthrough from 0x0499aa
+0x0499B2	0x0499B6	instrucao_remontada	fallthrough from 0x0499b0
+0x0499B6	0x0499B8	instrucao_remontada	fallthrough from 0x0499b2
+0x0499B8	0x0499BC	instrucao_remontada	fallthrough from 0x0499b6
+0x0499BC	0x0499C0	instrucao_remontada	fallthrough from 0x0499b8
+0x0499C0	0x0499C4	instrucao_remontada	direct edge from 0x0499b6
+0x0499C4	0x0499C8	instrucao_remontada	fallthrough from 0x0499c0
+0x0499C8	0x0499CE	instrucao_remontada	fallthrough from 0x0499c4
+0x0499CE	0x0499D2	instrucao_remontada	fallthrough from 0x0499c8
+0x0499D2	0x0499D6	instrucao_remontada	continuacao carregada em $0499C4 antes do salto $0499CE
+0x0499D6	0x0499D8	instrucao_remontada	fallthrough from 0x0499d2
+0x0499D8	0x0499DA	instrucao_remontada	fallthrough from 0x0499d6
+0x0499DA	0x0499DE	instrucao_remontada	fallthrough from 0x0499d8
+0x0499DE	0x0499E2	instrucao_remontada	fallthrough from 0x0499da
+0x0499E2	0x0499E6	instrucao_remontada	fallthrough from 0x0499de
+0x0499E6	0x0499EA	instrucao_remontada	fallthrough from 0x0499e2
+0x0499EA	0x0499F0	instrucao_remontada	fallthrough from 0x0499e6
+0x0499F0	0x0499F4	instrucao_remontada	fallthrough from 0x0499ea
+0x0499F4	0x0499F8	instrucao_remontada	continuacao carregada em $0499E6 antes do salto $0499F0
+0x0499F8	0x0499FA	instrucao_remontada	fallthrough from 0x0499f4
+0x0499FA	0x0499FE	instrucao_remontada	fallthrough from 0x0499f8
+0x0499FE	0x049A00	instrucao_remontada	fallthrough from 0x0499fa
+0x049A00	0x049A02	instrucao_remontada	fallthrough from 0x0499fe
+0x049A02	0x049A06	instrucao_remontada	fallthrough from 0x049a00
+0x049A06	0x049A08	instrucao_remontada	fallthrough from 0x049a02
+0x049A08	0x049A0A	instrucao_remontada	fallthrough from 0x049a06
+0x049A0A	0x049A0C	instrucao_remontada	direct edge from 0x049a00
+0x049A0C	0x049A0E	instrucao_remontada	fallthrough from 0x049a0a
+0x049A0E	0x049A10	instrucao_remontada	fallthrough from 0x049a0c
+0x049A10	0x049A12	instrucao_remontada	fallthrough from 0x049a0e
+0x049A12	0x049A14	instrucao_remontada	direct edge from 0x049a0c
+0x049A14	0x049A16	instrucao_remontada	fallthrough from 0x049a12
+0x049A16	0x049A1C	instrucao_remontada	fallthrough from 0x049a14
+0x049A1C	0x049A20	instrucao_remontada	fallthrough from 0x049a16
+0x049A20	0x049A22	instrucao_remontada	fallthrough from 0x049a1c
+0x049A22	0x049A26	instrucao_remontada	fallthrough from 0x049a20
+0x049A26	0x049A28	instrucao_remontada	fallthrough from 0x049a22
+0x049A28	0x049A2E	instrucao_remontada	fallthrough from 0x049a26
+0x049A2E	0x049A30	instrucao_remontada	fallthrough from 0x049a28
+0x049A30	0x049A32	instrucao_remontada	fallthrough from 0x049a2e
+0x049A32	0x049A36	instrucao_remontada	fallthrough from 0x049a30
+0x049A36	0x049A3A	instrucao_remontada	fallthrough from 0x049a32
+0x049A3A	0x049A3C	instrucao_remontada	fallthrough from 0x049a36
+0x049A3C	0x049A3E	instrucao_remontada	fallthrough from 0x049a3a
+0x049A3E	0x049A42	instrucao_remontada	fallthrough from 0x049a3c
+0x049A42	0x049A44	instrucao_remontada	fallthrough from 0x049a3e
+0x049A44	0x049A48	instrucao_remontada	fallthrough from 0x049a42
+0x049A48	0x049A4A	instrucao_remontada	fallthrough from 0x049a44
+0x049A4A	0x049A4E	instrucao_remontada	fallthrough from 0x049a48
+0x049A4E	0x049A52	instrucao_remontada	fallthrough from 0x049a4a
+0x049A52	0x049A54	instrucao_remontada	fallthrough from 0x049a4e
+0x049A54	0x049A56	instrucao_remontada	direct edge from 0x049a26
+0x049A56	0x049A58	instrucao_remontada	direct edge from 0x049a08

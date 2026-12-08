@@ -1,0 +1,11 @@
+.section .rom,"ax",@progbits
+.include "src/boot.s"
+.include "src/hardware.s"
+.include "src/dispatcher_io.s"
+.include "src/system.s"
+.include "src/toolbox.s"
+.include "src/fonts_quickdraw.s"
+.include "src/graphics_and_drivers.s"
+.include "src/main_resources.s"
+.include "src/extensions.s"
+.include "src/trap_data_and_resources.s"

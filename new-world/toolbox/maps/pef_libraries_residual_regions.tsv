@@ -1,0 +1,848 @@
+section	start	end_exclusive	classification	evidence
+1427e0-0	0x1431B0	0x1431B4	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B24 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1431B4	0x1431B8	instrucao_remontada	Continuação de 0x1431B0.
+1427e0-0	0x1431B8	0x1431BC	instrucao_remontada	Continuação de 0x1431B4.
+1427e0-0	0x1431BC	0x1431C0	instrucao_remontada	Continuação de 0x1431B8.
+1427e0-0	0x1431C0	0x1431C4	instrucao_remontada	Continuação de 0x1431BC.
+1427e0-0	0x1431C4	0x1431C8	instrucao_remontada	Continuação de 0x1431C0.
+1427e0-0	0x1431C8	0x1431CC	instrucao_remontada	Continuação de 0x1431C4.
+1427e0-0	0x1431CC	0x1431D0	instrucao_remontada	Continuação de 0x1431C8.
+1427e0-0	0x1431D0	0x1431D4	instrucao_remontada	Continuação de 0x1431CC.
+1427e0-0	0x1431D4	0x1431D8	instrucao_remontada	Continuação de 0x1431D0.
+1427e0-0	0x1431D8	0x1431DC	instrucao_remontada	Continuação de 0x1431D4.
+1427e0-0	0x1431DC	0x1431E0	instrucao_remontada	Continuação de 0x1431D8.
+1427e0-0	0x1431E0	0x1431E4	instrucao_remontada	Continuação de 0x1431DC.
+1427e0-0	0x1431E4	0x1431E8	instrucao_remontada	Continuação de 0x1431E0.
+1427e0-0	0x1431E8	0x1431EC	instrucao_remontada	Continuação de 0x1431E4.
+1427e0-0	0x1431EC	0x1431F0	instrucao_remontada	Continuação de 0x1431E8.
+1427e0-0	0x1431F0	0x1431F4	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B28 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1431F4	0x1431F8	instrucao_remontada	Continuação de 0x1431F0.
+1427e0-0	0x1431F8	0x1431FC	instrucao_remontada	Continuação de 0x1431F4.
+1427e0-0	0x1431FC	0x143200	instrucao_remontada	Continuação de 0x1431F8.
+1427e0-0	0x143200	0x143204	instrucao_remontada	Continuação de 0x1431FC.
+1427e0-0	0x143204	0x143208	instrucao_remontada	Continuação de 0x143200.
+1427e0-0	0x143208	0x14320C	instrucao_remontada	Continuação de 0x143204.
+1427e0-0	0x14320C	0x143210	instrucao_remontada	Continuação de 0x143208.
+1427e0-0	0x143210	0x143214	instrucao_remontada	Continuação de 0x14320C.
+1427e0-0	0x143214	0x143218	instrucao_remontada	Continuação de 0x143210.
+1427e0-0	0x143218	0x14321C	instrucao_remontada	Continuação de 0x143214.
+1427e0-0	0x14321C	0x143220	instrucao_remontada	Continuação de 0x143218.
+1427e0-0	0x143220	0x143224	instrucao_remontada	Continuação de 0x14321C.
+1427e0-0	0x143224	0x143228	instrucao_remontada	Continuação de 0x143220.
+1427e0-0	0x143228	0x14322C	instrucao_remontada	Continuação de 0x143224.
+1427e0-0	0x14322C	0x143230	instrucao_remontada	Continuação de 0x143228.
+1427e0-0	0x143230	0x143234	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B2C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143234	0x143238	instrucao_remontada	Continuação de 0x143230.
+1427e0-0	0x143238	0x14323C	instrucao_remontada	Continuação de 0x143234.
+1427e0-0	0x14323C	0x143240	instrucao_remontada	Continuação de 0x143238.
+1427e0-0	0x143240	0x143244	instrucao_remontada	Continuação de 0x14323C.
+1427e0-0	0x143244	0x143248	instrucao_remontada	Continuação de 0x143240.
+1427e0-0	0x143248	0x14324C	instrucao_remontada	Continuação de 0x143244.
+1427e0-0	0x14324C	0x143250	instrucao_remontada	Continuação de 0x143248.
+1427e0-0	0x143250	0x143254	instrucao_remontada	Continuação de 0x14324C.
+1427e0-0	0x143254	0x143258	instrucao_remontada	Continuação de 0x143250.
+1427e0-0	0x143258	0x14325C	instrucao_remontada	Continuação de 0x143254.
+1427e0-0	0x14325C	0x143260	instrucao_remontada	Continuação de 0x143258.
+1427e0-0	0x143260	0x143264	instrucao_remontada	Continuação de 0x14325C.
+1427e0-0	0x143264	0x143268	instrucao_remontada	Continuação de 0x143260.
+1427e0-0	0x143268	0x14326C	instrucao_remontada	Continuação de 0x143264.
+1427e0-0	0x14326C	0x143270	instrucao_remontada	Continuação de 0x143268.
+1427e0-0	0x143270	0x143274	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B30 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143274	0x143278	instrucao_remontada	Continuação de 0x143270.
+1427e0-0	0x143278	0x14327C	instrucao_remontada	Continuação de 0x143274.
+1427e0-0	0x14327C	0x143280	instrucao_remontada	Continuação de 0x143278.
+1427e0-0	0x143280	0x143284	instrucao_remontada	Continuação de 0x14327C.
+1427e0-0	0x143284	0x143288	instrucao_remontada	Continuação de 0x143280.
+1427e0-0	0x143288	0x14328C	instrucao_remontada	Continuação de 0x143284.
+1427e0-0	0x14328C	0x143290	instrucao_remontada	Continuação de 0x143288.
+1427e0-0	0x143290	0x143294	instrucao_remontada	Continuação de 0x14328C.
+1427e0-0	0x143294	0x143298	instrucao_remontada	Continuação de 0x143290.
+1427e0-0	0x143298	0x14329C	instrucao_remontada	Continuação de 0x143294.
+1427e0-0	0x14329C	0x1432A0	instrucao_remontada	Continuação de 0x143298.
+1427e0-0	0x1432A0	0x1432A4	instrucao_remontada	Continuação de 0x14329C.
+1427e0-0	0x1432A4	0x1432A8	instrucao_remontada	Continuação de 0x1432A0.
+1427e0-0	0x1432A8	0x1432AC	instrucao_remontada	Continuação de 0x1432A4.
+1427e0-0	0x1432AC	0x1432B0	instrucao_remontada	Continuação de 0x1432A8.
+1427e0-0	0x1432B0	0x1432B4	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B34 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1432B4	0x1432B8	instrucao_remontada	Continuação de 0x1432B0.
+1427e0-0	0x1432B8	0x1432BC	instrucao_remontada	Continuação de 0x1432B4.
+1427e0-0	0x1432BC	0x1432C0	instrucao_remontada	Continuação de 0x1432B8.
+1427e0-0	0x1432C0	0x1432C4	instrucao_remontada	Continuação de 0x1432BC.
+1427e0-0	0x1432C4	0x1432C8	instrucao_remontada	Continuação de 0x1432C0.
+1427e0-0	0x1432C8	0x1432CC	instrucao_remontada	Continuação de 0x1432C4.
+1427e0-0	0x1432CC	0x1432D0	instrucao_remontada	Continuação de 0x1432C8.
+1427e0-0	0x1432D0	0x1432D4	instrucao_remontada	Continuação de 0x1432CC.
+1427e0-0	0x1432D4	0x1432D8	instrucao_remontada	Continuação de 0x1432D0.
+1427e0-0	0x1432D8	0x1432DC	instrucao_remontada	Continuação de 0x1432D4.
+1427e0-0	0x1432DC	0x1432E0	instrucao_remontada	Continuação de 0x1432D8.
+1427e0-0	0x1432E0	0x1432E4	instrucao_remontada	Continuação de 0x1432DC.
+1427e0-0	0x1432E4	0x1432E8	instrucao_remontada	Continuação de 0x1432E0.
+1427e0-0	0x1432E8	0x1432EC	instrucao_remontada	Continuação de 0x1432E4.
+1427e0-0	0x1432EC	0x1432F0	instrucao_remontada	Continuação de 0x1432E8.
+1427e0-0	0x1432F0	0x1432F4	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B38 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1432F4	0x1432F8	instrucao_remontada	Continuação de 0x1432F0.
+1427e0-0	0x1432F8	0x1432FC	instrucao_remontada	Continuação de 0x1432F4.
+1427e0-0	0x1432FC	0x143300	instrucao_remontada	Continuação de 0x1432F8.
+1427e0-0	0x143300	0x143304	instrucao_remontada	Continuação de 0x1432FC.
+1427e0-0	0x143304	0x143308	instrucao_remontada	Continuação de 0x143300.
+1427e0-0	0x143308	0x14330C	instrucao_remontada	Continuação de 0x143304.
+1427e0-0	0x14330C	0x143310	instrucao_remontada	Continuação de 0x143308.
+1427e0-0	0x143310	0x143314	instrucao_remontada	Continuação de 0x14330C.
+1427e0-0	0x143314	0x143318	instrucao_remontada	Continuação de 0x143310.
+1427e0-0	0x143318	0x14331C	instrucao_remontada	Continuação de 0x143314.
+1427e0-0	0x14331C	0x143320	instrucao_remontada	Continuação de 0x143318.
+1427e0-0	0x143320	0x143324	instrucao_remontada	Continuação de 0x14331C.
+1427e0-0	0x143324	0x143328	instrucao_remontada	Continuação de 0x143320.
+1427e0-0	0x143328	0x14332C	instrucao_remontada	Continuação de 0x143324.
+1427e0-0	0x14332C	0x143330	instrucao_remontada	Continuação de 0x143328.
+1427e0-0	0x143330	0x143334	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B3C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143334	0x143338	instrucao_remontada	Continuação de 0x143330.
+1427e0-0	0x143338	0x14333C	instrucao_remontada	Continuação de 0x143334.
+1427e0-0	0x14333C	0x143340	instrucao_remontada	Continuação de 0x143338.
+1427e0-0	0x143340	0x143344	instrucao_remontada	Continuação de 0x14333C.
+1427e0-0	0x143344	0x143348	instrucao_remontada	Continuação de 0x143340.
+1427e0-0	0x143348	0x14334C	instrucao_remontada	Continuação de 0x143344.
+1427e0-0	0x14334C	0x143350	instrucao_remontada	Continuação de 0x143348.
+1427e0-0	0x143350	0x143354	instrucao_remontada	Continuação de 0x14334C.
+1427e0-0	0x143354	0x143358	instrucao_remontada	Continuação de 0x143350.
+1427e0-0	0x143358	0x14335C	instrucao_remontada	Continuação de 0x143354.
+1427e0-0	0x14335C	0x143360	instrucao_remontada	Continuação de 0x143358.
+1427e0-0	0x143360	0x143364	instrucao_remontada	Continuação de 0x14335C.
+1427e0-0	0x143364	0x143368	instrucao_remontada	Continuação de 0x143360.
+1427e0-0	0x143368	0x14336C	instrucao_remontada	Continuação de 0x143364.
+1427e0-0	0x14336C	0x143370	instrucao_remontada	Continuação de 0x143368.
+1427e0-0	0x143370	0x143374	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 7. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B40 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143374	0x143378	instrucao_remontada	Continuação de 0x143370.
+1427e0-0	0x143378	0x14337C	instrucao_remontada	Continuação de 0x143374.
+1427e0-0	0x14337C	0x143380	instrucao_remontada	Continuação de 0x143378.
+1427e0-0	0x143380	0x143384	instrucao_remontada	Continuação de 0x14337C.
+1427e0-0	0x143384	0x143388	instrucao_remontada	Continuação de 0x143380.
+1427e0-0	0x143388	0x14338C	instrucao_remontada	Continuação de 0x143384.
+1427e0-0	0x14338C	0x143390	instrucao_remontada	Continuação de 0x143388.
+1427e0-0	0x143390	0x143394	instrucao_remontada	Continuação de 0x14338C.
+1427e0-0	0x143394	0x143398	instrucao_remontada	Continuação de 0x143390.
+1427e0-0	0x143398	0x14339C	instrucao_remontada	Continuação de 0x143394.
+1427e0-0	0x14339C	0x1433A0	instrucao_remontada	Continuação de 0x143398.
+1427e0-0	0x1433A0	0x1433A4	instrucao_remontada	Continuação de 0x14339C.
+1427e0-0	0x1433A4	0x1433A8	instrucao_remontada	Continuação de 0x1433A0.
+1427e0-0	0x1433A8	0x1433AC	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 8. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B44 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1433AC	0x1433B0	instrucao_remontada	Continuação de 0x1433A8.
+1427e0-0	0x1433B0	0x1433B4	instrucao_remontada	Continuação de 0x1433AC.
+1427e0-0	0x1433B4	0x1433B8	instrucao_remontada	Continuação de 0x1433B0.
+1427e0-0	0x1433B8	0x1433BC	instrucao_remontada	Continuação de 0x1433B4.
+1427e0-0	0x1433BC	0x1433C0	instrucao_remontada	Continuação de 0x1433B8.
+1427e0-0	0x1433C0	0x1433C4	instrucao_remontada	Continuação de 0x1433BC.
+1427e0-0	0x1433C4	0x1433C8	instrucao_remontada	Continuação de 0x1433C0.
+1427e0-0	0x1433C8	0x1433CC	instrucao_remontada	Continuação de 0x1433C4.
+1427e0-0	0x1433CC	0x1433D0	instrucao_remontada	Continuação de 0x1433C8.
+1427e0-0	0x1433D0	0x1433D4	instrucao_remontada	Continuação de 0x1433CC.
+1427e0-0	0x1433D4	0x1433D8	instrucao_remontada	Continuação de 0x1433D0.
+1427e0-0	0x1433D8	0x1433DC	instrucao_remontada	Continuação de 0x1433D4.
+1427e0-0	0x1433DC	0x1433E0	instrucao_remontada	Continuação de 0x1433D8.
+1427e0-0	0x1433E0	0x1433E4	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 9. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B48 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1433E4	0x1433E8	instrucao_remontada	Continuação de 0x1433E0.
+1427e0-0	0x1433E8	0x1433EC	instrucao_remontada	Continuação de 0x1433E4.
+1427e0-0	0x1433EC	0x1433F0	instrucao_remontada	Continuação de 0x1433E8.
+1427e0-0	0x1433F0	0x1433F4	instrucao_remontada	Continuação de 0x1433EC.
+1427e0-0	0x1433F4	0x1433F8	instrucao_remontada	Continuação de 0x1433F0.
+1427e0-0	0x1433F8	0x1433FC	instrucao_remontada	Continuação de 0x1433F4.
+1427e0-0	0x1433FC	0x143400	instrucao_remontada	Continuação de 0x1433F8.
+1427e0-0	0x143400	0x143404	instrucao_remontada	Continuação de 0x1433FC.
+1427e0-0	0x143404	0x143408	instrucao_remontada	Continuação de 0x143400.
+1427e0-0	0x143408	0x14340C	instrucao_remontada	Continuação de 0x143404.
+1427e0-0	0x14340C	0x143410	instrucao_remontada	Continuação de 0x143408.
+1427e0-0	0x143410	0x143414	instrucao_remontada	Continuação de 0x14340C.
+1427e0-0	0x143414	0x143418	instrucao_remontada	Continuação de 0x143410.
+1427e0-0	0x143418	0x14341C	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 10. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B4C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x14341C	0x143420	instrucao_remontada	Continuação de 0x143418.
+1427e0-0	0x143420	0x143424	instrucao_remontada	Continuação de 0x14341C.
+1427e0-0	0x143424	0x143428	instrucao_remontada	Continuação de 0x143420.
+1427e0-0	0x143428	0x14342C	instrucao_remontada	Continuação de 0x143424.
+1427e0-0	0x14342C	0x143430	instrucao_remontada	Continuação de 0x143428.
+1427e0-0	0x143430	0x143434	instrucao_remontada	Continuação de 0x14342C.
+1427e0-0	0x143434	0x143438	instrucao_remontada	Continuação de 0x143430.
+1427e0-0	0x143438	0x14343C	instrucao_remontada	Continuação de 0x143434.
+1427e0-0	0x14343C	0x143440	instrucao_remontada	Continuação de 0x143438.
+1427e0-0	0x143440	0x143444	instrucao_remontada	Continuação de 0x14343C.
+1427e0-0	0x143444	0x143448	instrucao_remontada	Continuação de 0x143440.
+1427e0-0	0x143448	0x14344C	instrucao_remontada	Continuação de 0x143444.
+1427e0-0	0x14344C	0x143450	instrucao_remontada	Continuação de 0x143448.
+1427e0-0	0x143450	0x143454	instrucao_remontada	FracSqrt: despachante CTR em 0x1431AC, seletor 11. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B50 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143454	0x143458	instrucao_remontada	Continuação de 0x143450.
+1427e0-0	0x143458	0x14345C	instrucao_remontada	Continuação de 0x143454.
+1427e0-0	0x14345C	0x143460	instrucao_remontada	Continuação de 0x143458.
+1427e0-0	0x143460	0x143464	instrucao_remontada	Continuação de 0x14345C.
+1427e0-0	0x143464	0x143468	instrucao_remontada	Continuação de 0x143460.
+1427e0-0	0x143468	0x14346C	instrucao_remontada	Continuação de 0x143464.
+1427e0-0	0x14346C	0x143470	instrucao_remontada	Continuação de 0x143468.
+1427e0-0	0x143470	0x143474	instrucao_remontada	Continuação de 0x14346C.
+1427e0-0	0x143474	0x143478	instrucao_remontada	Continuação de 0x143470.
+1427e0-0	0x143478	0x14347C	instrucao_remontada	Continuação de 0x143474.
+1427e0-0	0x14347C	0x143480	instrucao_remontada	Continuação de 0x143478.
+1427e0-0	0x143480	0x143484	instrucao_remontada	Continuação de 0x14347C.
+1427e0-0	0x143484	0x143488	instrucao_remontada	Continuação de 0x143480.
+1427e0-0	0x143604	0x143608	instrucao_remontada	FracSin: despachante CTR em 0x1435CC, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B08 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143608	0x14360C	instrucao_remontada	Continuação de 0x143604.
+1427e0-0	0x14360C	0x143610	instrucao_remontada	Continuação de 0x143608.
+1427e0-0	0x143610	0x143614	instrucao_remontada	Continuação de 0x14360C.
+1427e0-0	0x143614	0x143618	instrucao_remontada	Continuação de 0x143610.
+1427e0-0	0x143618	0x14361C	instrucao_remontada	Continuação de 0x143614.
+1427e0-0	0x14361C	0x143620	instrucao_remontada	Continuação de 0x143618.
+1427e0-0	0x143620	0x143624	instrucao_remontada	Continuação de 0x14361C.
+1427e0-0	0x143624	0x143628	instrucao_remontada	Continuação de 0x143620.
+1427e0-0	0x143628	0x14362C	instrucao_remontada	Continuação de 0x143624.
+1427e0-0	0x14362C	0x143630	instrucao_remontada	Continuação de 0x143628.
+1427e0-0	0x143630	0x143634	instrucao_remontada	FracSin: despachante CTR em 0x1435CC, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B14 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143634	0x143638	instrucao_remontada	Continuação de 0x143630.
+1427e0-0	0x143638	0x14363C	instrucao_remontada	Continuação de 0x143634.
+1427e0-0	0x14363C	0x143640	instrucao_remontada	Continuação de 0x143638.
+1427e0-0	0x143640	0x143644	instrucao_remontada	Continuação de 0x14363C.
+1427e0-0	0x143644	0x143648	instrucao_remontada	Continuação de 0x143640.
+1427e0-0	0x143648	0x14364C	instrucao_remontada	Continuação de 0x143644.
+1427e0-0	0x14364C	0x143650	instrucao_remontada	Continuação de 0x143648.
+1427e0-0	0x143650	0x143654	instrucao_remontada	Continuação de 0x14364C.
+1427e0-0	0x143654	0x143658	instrucao_remontada	Continuação de 0x143650.
+1427e0-0	0x143658	0x14365C	instrucao_remontada	Continuação de 0x143654.
+1427e0-0	0x14365C	0x143660	instrucao_remontada	Continuação de 0x143658.
+1427e0-0	0x143660	0x143664	instrucao_remontada	FracSin: despachante CTR em 0x1435CC, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B18 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143664	0x143668	instrucao_remontada	Continuação de 0x143660.
+1427e0-0	0x143668	0x14366C	instrucao_remontada	Continuação de 0x143664.
+1427e0-0	0x14366C	0x143670	instrucao_remontada	Continuação de 0x143668.
+1427e0-0	0x143670	0x143674	instrucao_remontada	Continuação de 0x14366C.
+1427e0-0	0x143674	0x143678	instrucao_remontada	Continuação de 0x143670.
+1427e0-0	0x143678	0x14367C	instrucao_remontada	Continuação de 0x143674.
+1427e0-0	0x14367C	0x143680	instrucao_remontada	Continuação de 0x143678.
+1427e0-0	0x143680	0x143684	instrucao_remontada	Continuação de 0x14367C.
+1427e0-0	0x143684	0x143688	instrucao_remontada	Continuação de 0x143680.
+1427e0-0	0x143688	0x14368C	instrucao_remontada	Continuação de 0x143684.
+1427e0-0	0x14368C	0x143690	instrucao_remontada	Continuação de 0x143688.
+1427e0-0	0x143768	0x14376C	instrucao_remontada	FracCos: despachante CTR em 0x143764, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AB4 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x14376C	0x143770	instrucao_remontada	Continuação de 0x143768.
+1427e0-0	0x143770	0x143774	instrucao_remontada	Continuação de 0x14376C.
+1427e0-0	0x143774	0x143778	instrucao_remontada	Continuação de 0x143770.
+1427e0-0	0x143778	0x14377C	instrucao_remontada	Continuação de 0x143774.
+1427e0-0	0x14377C	0x143780	instrucao_remontada	Continuação de 0x143778.
+1427e0-0	0x143780	0x143784	instrucao_remontada	Continuação de 0x14377C.
+1427e0-0	0x143784	0x143788	instrucao_remontada	Continuação de 0x143780.
+1427e0-0	0x143788	0x14378C	instrucao_remontada	Continuação de 0x143784.
+1427e0-0	0x14378C	0x143790	instrucao_remontada	Continuação de 0x143788.
+1427e0-0	0x143790	0x143794	instrucao_remontada	Continuação de 0x14378C.
+1427e0-0	0x143794	0x143798	instrucao_remontada	FracCos: despachante CTR em 0x143764, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AB8 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143798	0x14379C	instrucao_remontada	Continuação de 0x143794.
+1427e0-0	0x14379C	0x1437A0	instrucao_remontada	Continuação de 0x143798.
+1427e0-0	0x1437A0	0x1437A4	instrucao_remontada	Continuação de 0x14379C.
+1427e0-0	0x1437A4	0x1437A8	instrucao_remontada	Continuação de 0x1437A0.
+1427e0-0	0x1437A8	0x1437AC	instrucao_remontada	Continuação de 0x1437A4.
+1427e0-0	0x1437AC	0x1437B0	instrucao_remontada	Continuação de 0x1437A8.
+1427e0-0	0x1437B0	0x1437B4	instrucao_remontada	Continuação de 0x1437AC.
+1427e0-0	0x1437B4	0x1437B8	instrucao_remontada	Continuação de 0x1437B0.
+1427e0-0	0x1437B8	0x1437BC	instrucao_remontada	Continuação de 0x1437B4.
+1427e0-0	0x1437BC	0x1437C0	instrucao_remontada	Continuação de 0x1437B8.
+1427e0-0	0x1437C0	0x1437C4	instrucao_remontada	FracCos: despachante CTR em 0x143764, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143ABC guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1437C4	0x1437C8	instrucao_remontada	Continuação de 0x1437C0.
+1427e0-0	0x1437C8	0x1437CC	instrucao_remontada	Continuação de 0x1437C4.
+1427e0-0	0x1437CC	0x1437D0	instrucao_remontada	Continuação de 0x1437C8.
+1427e0-0	0x1437D0	0x1437D4	instrucao_remontada	Continuação de 0x1437CC.
+1427e0-0	0x1437D4	0x1437D8	instrucao_remontada	Continuação de 0x1437D0.
+1427e0-0	0x1437D8	0x1437DC	instrucao_remontada	Continuação de 0x1437D4.
+1427e0-0	0x1437DC	0x1437E0	instrucao_remontada	Continuação de 0x1437D8.
+1427e0-0	0x1437E0	0x1437E4	instrucao_remontada	Continuação de 0x1437DC.
+1427e0-0	0x1437E4	0x1437E8	instrucao_remontada	Continuação de 0x1437E0.
+1427e0-0	0x1437E8	0x1437EC	instrucao_remontada	Continuação de 0x1437E4.
+1427e0-0	0x1437EC	0x1437F0	instrucao_remontada	Continuação de 0x1437E8.
+1427e0-0	0x1437F0	0x1437F4	instrucao_remontada	FracCos: despachante CTR em 0x143764, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AC0 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1437F4	0x1437F8	instrucao_remontada	Continuação de 0x1437F0.
+1427e0-0	0x1437F8	0x1437FC	instrucao_remontada	Continuação de 0x1437F4.
+1427e0-0	0x1437FC	0x143800	instrucao_remontada	Continuação de 0x1437F8.
+1427e0-0	0x143800	0x143804	instrucao_remontada	Continuação de 0x1437FC.
+1427e0-0	0x143804	0x143808	instrucao_remontada	Continuação de 0x143800.
+1427e0-0	0x143808	0x14380C	instrucao_remontada	Continuação de 0x143804.
+1427e0-0	0x14380C	0x143810	instrucao_remontada	Continuação de 0x143808.
+1427e0-0	0x143810	0x143814	instrucao_remontada	Continuação de 0x14380C.
+1427e0-0	0x143814	0x143818	instrucao_remontada	Continuação de 0x143810.
+1427e0-0	0x143818	0x14381C	instrucao_remontada	Continuação de 0x143814.
+1427e0-0	0x14381C	0x143820	instrucao_remontada	Continuação de 0x143818.
+1427e0-0	0x143928	0x14392C	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A94 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x14392C	0x143930	instrucao_remontada	Continuação de 0x143928.
+1427e0-0	0x143930	0x143934	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A98 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143934	0x143938	instrucao_remontada	Continuação de 0x143930.
+1427e0-0	0x143938	0x14393C	instrucao_remontada	Continuação de 0x143934.
+1427e0-0	0x14393C	0x143940	instrucao_remontada	Continuação de 0x143938.
+1427e0-0	0x143940	0x143944	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A9C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143944	0x143948	instrucao_remontada	Continuação de 0x143940.
+1427e0-0	0x143948	0x14394C	instrucao_remontada	Continuação de 0x143944.
+1427e0-0	0x14394C	0x143950	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA0 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143950	0x143954	instrucao_remontada	Continuação de 0x14394C.
+1427e0-0	0x143954	0x143958	instrucao_remontada	Continuação de 0x143950.
+1427e0-0	0x143958	0x14395C	instrucao_remontada	Continuação de 0x143954.
+1427e0-0	0x14395C	0x143960	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA4 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143960	0x143964	instrucao_remontada	Continuação de 0x14395C.
+1427e0-0	0x143964	0x143968	instrucao_remontada	Continuação de 0x143960.
+1427e0-0	0x143968	0x14396C	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA8 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x14396C	0x143970	instrucao_remontada	Continuação de 0x143968.
+1427e0-0	0x143970	0x143974	instrucao_remontada	Continuação de 0x14396C.
+1427e0-0	0x143974	0x143978	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 7. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AAC guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143978	0x14397C	instrucao_remontada	Continuação de 0x143974.
+1427e0-0	0x14397C	0x143980	instrucao_remontada	FixATan2: despachante CTR em 0x143924, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A90 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x1439F8	0x143A08	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A08	0x143A18	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A18	0x143A28	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A28	0x143A38	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A38	0x143A48	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A48	0x143A58	constantes	Constantes binárias de 64 bits; os carregamentos LFD em FracSqrt e nas rotinas de ângulo estabelecem a representação.
+1427e0-0	0x143A58	0x143A60	constantes	Constantes binárias de 32 bits carregadas por LFS, incluindo o valor para MTFSF.
+1427e0-0	0x143A60	0x143A70	constantes	Coeficientes para a cadeia FMADD de FixATan2, carregados por LFD.
+1427e0-0	0x143A70	0x143A80	constantes	Coeficientes para a cadeia FMADD de FixATan2, carregados por LFD.
+1427e0-0	0x143A80	0x143A90	constantes	Coeficientes para a cadeia FMADD de FixATan2, carregados por LFD.
+1427e0-0	0x143A90	0x143A94	tabela	FixATan2: despachante CTR em 0x143924, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A90 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143A94	0x143A98	tabela	FixATan2: despachante CTR em 0x143924, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A94 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143A98	0x143A9C	tabela	FixATan2: despachante CTR em 0x143924, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A98 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143A9C	0x143AA0	tabela	FixATan2: despachante CTR em 0x143924, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143A9C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AA0	0x143AA4	tabela	FixATan2: despachante CTR em 0x143924, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA0 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AA4	0x143AA8	tabela	FixATan2: despachante CTR em 0x143924, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA4 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AA8	0x143AAC	tabela	FixATan2: despachante CTR em 0x143924, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AA8 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AAC	0x143AB0	tabela	FixATan2: despachante CTR em 0x143924, seletor 7. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AAC guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AB0	0x143AB4	constantes	Constante 0x59800004 carregada por LFS para redução de ângulo.
+1427e0-0	0x143AB4	0x143AB8	tabela	FracCos: despachante CTR em 0x143764, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AB4 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AB8	0x143ABC	tabela	FracCos: despachante CTR em 0x143764, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AB8 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143ABC	0x143AC0	tabela	FracCos: despachante CTR em 0x143764, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143ABC guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AC0	0x143AC4	tabela	FracCos: despachante CTR em 0x143764, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AC0 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AC4	0x143AC8	tabela	FracCos: despachante CTR em 0x143764, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AC4 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AC8	0x143ACC	tabela	FracCos: despachante CTR em 0x143764, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AC8 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143ACC	0x143AD0	tabela	FracCos: despachante CTR em 0x143764, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143ACC guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AD0	0x143AD4	tabela	FracCos: despachante CTR em 0x143764, seletor 7. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143AD0 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143AD4	0x143AD8	assinatura	Assinatura ASCII IBM no limite do conjunto de coeficientes.
+1427e0-0	0x143AD8	0x143AE8	constantes	Coeficientes de 64 bits consultados por FracSin e FracCos.
+1427e0-0	0x143AE8	0x143AF8	constantes	Coeficientes de 64 bits consultados por FracSin e FracCos.
+1427e0-0	0x143AF8	0x143B08	constantes	Coeficientes de 64 bits consultados por FracSin e FracCos.
+1427e0-0	0x143B08	0x143B0C	tabela	FracSin: despachante CTR em 0x1435CC, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B08 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B0C	0x143B10	tabela	FracSin: despachante CTR em 0x1435CC, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B0C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B10	0x143B14	tabela	FracSin: despachante CTR em 0x1435CC, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B10 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B14	0x143B18	tabela	FracSin: despachante CTR em 0x1435CC, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B14 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B18	0x143B1C	tabela	FracSin: despachante CTR em 0x1435CC, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B18 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B1C	0x143B20	tabela	FracSin: despachante CTR em 0x1435CC, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B1C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B20	0x143B24	tabela	FracSin: despachante CTR em 0x1435CC, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B20 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B24	0x143B28	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 0. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B24 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B28	0x143B2C	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 1. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B28 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B2C	0x143B30	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 2. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B2C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B30	0x143B34	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 3. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B30 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B34	0x143B38	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 4. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B34 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B38	0x143B3C	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 5. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B38 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B3C	0x143B40	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 6. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B3C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B40	0x143B44	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 7. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B40 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B44	0x143B48	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 8. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B44 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B48	0x143B4C	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 9. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B48 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B4C	0x143B50	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 10. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B4C guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B50	0x143B54	tabela	FracSqrt: despachante CTR em 0x1431AC, seletor 11. O TOC em dados+$D8 aponta para o banco e para a base de código. O vetor 0x143B50 guarda deslocamento assinado em relação à base de código.
+1427e0-0	0x143B54	0x143B58	assinatura	Assinatura ASCII IBM no limite dos coeficientes da raiz.
+1427e0-0	0x143B58	0x143B68	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143B68	0x143B78	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143B78	0x143B88	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143B88	0x143B98	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143B98	0x143BA8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BA8	0x143BB8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BB8	0x143BC8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BC8	0x143BD8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BD8	0x143BE8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BE8	0x143BF8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143BF8	0x143C08	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C08	0x143C18	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C18	0x143C28	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C28	0x143C38	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C38	0x143C48	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C48	0x143C58	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C58	0x143C68	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C68	0x143C78	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C78	0x143C88	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C88	0x143C98	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143C98	0x143CA8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CA8	0x143CB8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CB8	0x143CC8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CC8	0x143CD8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CD8	0x143CE8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CE8	0x143CF8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143CF8	0x143D08	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D08	0x143D18	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D18	0x143D28	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D28	0x143D38	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D38	0x143D48	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D48	0x143D58	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D58	0x143D68	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D68	0x143D78	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D78	0x143D88	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D88	0x143D98	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143D98	0x143DA8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143DA8	0x143DB8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143DB8	0x143DC8	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143DC8	0x143DD0	constantes	Coeficientes de ponto flutuante de 64 bits usados pelos doze caminhos do despacho de FracSqrt.
+1427e0-0	0x143DD0	0x143DD4	constantes	Constante 2,0 carregada por LFS em 0x143488.
+1427e0-0	0x143DD4	0x143DD8	assinatura	Assinatura ASCII IBM imediatamente antes da constante usada nas rotinas de divisão fixa.
+1427e0-0	0x143DD8	0x143DE0	constantes	Constante de conversão inteira 0x4330000000000003 lida em 0x142BD0 e em outras rotinas.
+1427e0-0	0x143DE0	0x143DF0	constantes	Limites de ponto flutuante LFS no fim do banco, usados nas rotinas FracDiv e FixDiv.
+17e3d0-0	0x17ECAC	0x17ECB0	instrucao_sem_entrada_confirmada	Retorno BLR isolado entre o fim da função precedente e o prólogo seguinte. Chamador externo em aberto.
+17e3d0-0	0x17F4B0	0x17F4B4	instrucao_remontada	Descritor de transição em dados+0x0002C0 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x17F4B4	0x17F4B8	instrucao_remontada	Continuação de 0x17F4B0.
+17e3d0-0	0x17F4B8	0x17F4BC	instrucao_remontada	Continuação de 0x17F4B4.
+17e3d0-0	0x17F4BC	0x17F4C0	instrucao_remontada	Continuação de 0x17F4B8.
+17e3d0-0	0x17F4C0	0x17F4C4	instrucao_remontada	Continuação de 0x17F4BC.
+17e3d0-0	0x17F4C4	0x17F4C8	instrucao_remontada	Continuação de 0x17F4C0.
+17e3d0-0	0x17F4C8	0x17F4CC	instrucao_remontada	Continuação de 0x17F4C4.
+17e3d0-0	0x17F4CC	0x17F4D0	instrucao_remontada	Continuação de 0x17F4C8.
+17e3d0-0	0x17F4D0	0x17F4D4	instrucao_remontada	Continuação de 0x17F4CC.
+17e3d0-0	0x17F4D4	0x17F4D8	instrucao_remontada	Continuação de 0x17F4D0.
+17e3d0-0	0x17F4D8	0x17F4DC	instrucao_remontada	Continuação de 0x17F4D4.
+17e3d0-0	0x17F4DC	0x17F4E0	instrucao_remontada	Continuação de 0x17F4D8.
+17e3d0-0	0x17F4E0	0x17F4E4	instrucao_remontada	Desvio direto de 0x17F4B8.
+17e3d0-0	0x17F4E4	0x17F4E8	instrucao_remontada	Continuação de 0x17F4E0.
+17e3d0-0	0x17F890	0x17F894	instrucao_remontada	Descritor de transição em dados+0x0002D8 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x17F894	0x17F898	instrucao_remontada	Continuação de 0x17F890.
+17e3d0-0	0x17F898	0x17F89C	instrucao_remontada	Continuação de 0x17F894.
+17e3d0-0	0x17F89C	0x17F8A0	instrucao_remontada	Continuação de 0x17F898.
+17e3d0-0	0x17F8A0	0x17F8A4	instrucao_remontada	Continuação de 0x17F89C.
+17e3d0-0	0x17F8A4	0x17F8A8	instrucao_remontada	Continuação de 0x17F8A0.
+17e3d0-0	0x17F8D4	0x17F8D8	instrucao_remontada	Descritor de transição em dados+0x0002E0 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x17F8D8	0x17F8DC	instrucao_remontada	Descritor de transição em dados+0x0002E8 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x17F8DC	0x17F8E0	instrucao_remontada	Continuação de 0x17F8D8.
+17e3d0-0	0x17FB08	0x17FB0C	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR. Chamador externo em aberto.
+17e3d0-0	0x17FB0C	0x17FB10	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR. Chamador externo em aberto.
+17e3d0-0	0x17FCB8	0x17FCBC	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR. Chamador externo em aberto.
+17e3d0-0	0x17FCBC	0x17FCC0	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR. Chamador externo em aberto.
+17e3d0-0	0x18013C	0x180140	instrucao_remontada	Descritor de transição em dados+0x000360 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x180140	0x180144	instrucao_remontada	Continuação de 0x18013C.
+17e3d0-0	0x180144	0x180148	instrucao_remontada	Continuação de 0x180140.
+17e3d0-0	0x180148	0x18014C	instrucao_remontada	Continuação de 0x180144.
+17e3d0-0	0x180F4C	0x180F50	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180F50	0x180F54	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180F68	0x180F6C	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180F6C	0x180F70	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180F84	0x180F88	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180F88	0x180F8C	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180FA0	0x180FA4	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180FA4	0x180FA8	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180FBC	0x180FC0	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x180FC0	0x180FC4	instrucao_sem_entrada_confirmada	Variante de retorno com NOP e BLR no grupo de rotinas curtas. Chamador externo em aberto.
+17e3d0-0	0x182054	0x182058	instrucao_sem_entrada_confirmada	Retorno BLR adjacente a outra saída da rotina. Chamador externo em aberto.
+17e3d0-0	0x182094	0x182098	instrucao_sem_entrada_confirmada	Retorno BLR adjacente a outra saída da rotina. Chamador externo em aberto.
+17e3d0-0	0x1821AC	0x1821B0	instrucao_remontada	Descritor de transição em dados+0x000418 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x1821B0	0x1821B4	instrucao_remontada	Continuação de 0x1821AC.
+17e3d0-0	0x1821B4	0x1821B8	instrucao_remontada	Continuação de 0x1821B0.
+17e3d0-0	0x1821B8	0x1821BC	instrucao_remontada	Continuação de 0x1821B4.
+17e3d0-0	0x1822F4	0x1822F8	instrucao_remontada	Descritor de transição em dados+0x000400 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x1822F8	0x1822FC	instrucao_remontada	Continuação de 0x1822F4.
+17e3d0-0	0x1822FC	0x182300	instrucao_remontada	Continuação de 0x1822F8.
+17e3d0-0	0x182300	0x182304	instrucao_remontada	Continuação de 0x1822FC.
+17e3d0-0	0x1831E0	0x1831E4	instrucao_sem_entrada_confirmada	Entrada paralela que ajusta CR1 e continua em 0x1831E8, espelhando a entrada exportada BlockMoveUncached em 0x1831D4. Chamador externo em aberto.
+17e3d0-0	0x1831E4	0x1831E8	instrucao_sem_entrada_confirmada	Entrada paralela que ajusta CR1 e continua em 0x1831E8, espelhando a entrada exportada BlockMoveUncached em 0x1831D4. Chamador externo em aberto.
+17e3d0-0	0x183238	0x18323C	instrucao_sem_entrada_confirmada	Entrada CRSET que continua em 0x18323C, espelhando a entrada exportada BlockMoveDataUncached em 0x183230. Chamador externo em aberto.
+17e3d0-0	0x183628	0x18362C	instrucao_remontada	Descritor de transição em dados+0x0004D0 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x18362C	0x183630	instrucao_remontada	Continuação de 0x183628.
+17e3d0-0	0x183630	0x183634	instrucao_remontada	Continuação de 0x18362C.
+17e3d0-0	0x183634	0x183638	instrucao_remontada	Continuação de 0x183630.
+17e3d0-0	0x183638	0x18363C	instrucao_remontada	Continuação de 0x183634.
+17e3d0-0	0x18363C	0x183640	instrucao_remontada	Continuação de 0x183638.
+17e3d0-0	0x183640	0x183644	instrucao_remontada	Continuação de 0x18363C.
+17e3d0-0	0x183644	0x183648	instrucao_remontada	Continuação de 0x183640.
+17e3d0-0	0x183648	0x18364C	instrucao_remontada	Continuação de 0x183644.
+17e3d0-0	0x18364C	0x183650	instrucao_remontada	Continuação de 0x183648.
+17e3d0-0	0x183650	0x183654	instrucao_remontada	Continuação de 0x18364C.
+17e3d0-0	0x183654	0x183658	instrucao_remontada	Continuação de 0x183650.
+17e3d0-0	0x183658	0x18365C	instrucao_remontada	Continuação de 0x183654.
+17e3d0-0	0x18365C	0x183660	instrucao_remontada	Continuação de 0x183658.
+17e3d0-0	0x183660	0x183664	instrucao_remontada	Continuação de 0x18365C.
+17e3d0-0	0x183664	0x183668	instrucao_remontada	Continuação de 0x183660.
+17e3d0-0	0x183668	0x18366C	instrucao_remontada	Continuação de 0x183664.
+17e3d0-0	0x18366C	0x183670	instrucao_remontada	Continuação de 0x183668.
+17e3d0-0	0x183670	0x183674	instrucao_remontada	Continuação de 0x18366C.
+17e3d0-0	0x183674	0x183678	instrucao_remontada	Continuação de 0x183670.
+17e3d0-0	0x183678	0x18367C	instrucao_remontada	Continuação de 0x183674.
+17e3d0-0	0x18367C	0x183680	instrucao_remontada	Descritor de transição em dados+0x0004D8 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x183680	0x183684	instrucao_remontada	Continuação de 0x18367C.
+17e3d0-0	0x183684	0x183688	instrucao_remontada	Continuação de 0x183680.
+17e3d0-0	0x183688	0x18368C	instrucao_remontada	Continuação de 0x183684.
+17e3d0-0	0x18368C	0x183690	instrucao_remontada	Continuação de 0x183688.
+17e3d0-0	0x183690	0x183694	instrucao_remontada	Continuação de 0x18368C.
+17e3d0-0	0x183694	0x183698	instrucao_remontada	Continuação de 0x183690.
+17e3d0-0	0x183698	0x18369C	instrucao_remontada	Continuação de 0x183694.
+17e3d0-0	0x18369C	0x1836A0	instrucao_remontada	Continuação de 0x183698.
+17e3d0-0	0x1836A0	0x1836A4	instrucao_remontada	Continuação de 0x18369C.
+17e3d0-0	0x1836A4	0x1836A8	instrucao_remontada	Continuação de 0x1836A0.
+17e3d0-0	0x1836A8	0x1836AC	instrucao_remontada	Continuação de 0x1836A4.
+17e3d0-0	0x1836AC	0x1836B0	instrucao_remontada	Continuação de 0x1836A8.
+17e3d0-0	0x1836B0	0x1836B4	instrucao_remontada	Continuação de 0x1836AC.
+17e3d0-0	0x1836B4	0x1836B8	instrucao_remontada	Continuação de 0x1836B0.
+17e3d0-0	0x1836B8	0x1836BC	instrucao_remontada	Continuação de 0x1836B4.
+17e3d0-0	0x1836BC	0x1836C0	instrucao_remontada	Continuação de 0x1836B8.
+17e3d0-0	0x1836C0	0x1836C4	instrucao_remontada	Continuação de 0x1836BC.
+17e3d0-0	0x1836C4	0x1836C8	instrucao_remontada	Continuação de 0x1836C0.
+17e3d0-0	0x1836C8	0x1836CC	instrucao_remontada	Continuação de 0x1836C4.
+17e3d0-0	0x1836CC	0x1836D0	instrucao_remontada	Continuação de 0x1836C8.
+17e3d0-0	0x1836D0	0x1836D4	instrucao_remontada	Continuação de 0x1836CC.
+17e3d0-0	0x1836D4	0x1836D8	instrucao_remontada	Continuação de 0x1836D0.
+17e3d0-0	0x1836D8	0x1836DC	instrucao_remontada	Continuação de 0x1836D4.
+17e3d0-0	0x1836DC	0x1836E0	instrucao_remontada	Continuação de 0x1836D8.
+17e3d0-0	0x1836E0	0x1836E4	instrucao_remontada	Continuação de 0x1836DC.
+17e3d0-0	0x1836E4	0x1836E8	instrucao_remontada	Continuação de 0x1836E0.
+17e3d0-0	0x1836E8	0x1836EC	instrucao_remontada	Continuação de 0x1836E4.
+17e3d0-0	0x1836EC	0x1836F0	instrucao_remontada	Continuação de 0x1836E8.
+17e3d0-0	0x1836F0	0x1836F4	instrucao_remontada	Continuação de 0x1836EC.
+17e3d0-0	0x1836F4	0x1836F8	instrucao_remontada	Continuação de 0x1836F0.
+17e3d0-0	0x1836F8	0x1836FC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1836FC	0x183700	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183700	0x183704	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183704	0x183708	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183708	0x18370C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18370C	0x183710	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183710	0x183714	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183714	0x183718	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183718	0x18371C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18371C	0x183720	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183720	0x183724	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183724	0x183728	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183728	0x18372C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18372C	0x183730	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183730	0x183734	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183734	0x183738	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183738	0x18373C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18373C	0x183740	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183740	0x183744	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183744	0x183748	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183748	0x18374C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18374C	0x183750	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183750	0x183754	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183754	0x183758	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183758	0x18375C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18375C	0x183760	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183760	0x183764	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183764	0x183768	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183768	0x18376C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18376C	0x183770	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183770	0x183774	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183774	0x183778	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183778	0x18377C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18377C	0x183780	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183780	0x183784	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183784	0x183788	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183788	0x18378C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18378C	0x183790	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183790	0x183794	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183794	0x183798	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x183798	0x18379C	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x18379C	0x1837A0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837A0	0x1837A4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837A4	0x1837A8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837A8	0x1837AC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837AC	0x1837B0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837B0	0x1837B4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837B4	0x1837B8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837B8	0x1837BC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837BC	0x1837C0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837C0	0x1837C4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837C4	0x1837C8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837C8	0x1837CC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837CC	0x1837D0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837D0	0x1837D4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837D4	0x1837D8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837D8	0x1837DC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837DC	0x1837E0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837E0	0x1837E4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837E4	0x1837E8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837E8	0x1837EC	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837EC	0x1837F0	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837F0	0x1837F4	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837F4	0x1837F8	instrucao_sem_entrada_confirmada	Rotinas folha que alteram entradas de páginas, com sincronização, invalidação TLB e epílogos BLR. Chamador externo em aberto.
+17e3d0-0	0x1837F8	0x1837FC	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x1837FC	0x183800	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183800	0x183804	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183804	0x183808	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183808	0x18380C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18380C	0x183810	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183810	0x183814	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183814	0x183818	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183818	0x18381C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18381C	0x183820	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183820	0x183824	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183824	0x183828	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183828	0x18382C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18382C	0x183830	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183830	0x183834	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183834	0x183838	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183838	0x18383C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18383C	0x183840	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183840	0x183844	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183844	0x183848	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183848	0x18384C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18384C	0x183850	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183850	0x183854	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183854	0x183858	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x183858	0x18385C	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18385C	0x183860	instrucao_sem_entrada_confirmada	Rotinas folha que consultam ou alteram registros de segmento e entradas de páginas. Chamador externo em aberto.
+17e3d0-0	0x18387C	0x183880	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183880	0x183884	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183884	0x183888	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183888	0x18388C	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x18388C	0x183890	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183890	0x183894	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183894	0x183898	instrucao_sem_entrada_confirmada	Rotina de cache com DCBF, repete o laço conhecido em 0x183860 e conclui com SYNC/BLR. Chamador externo em aberto.
+17e3d0-0	0x183898	0x18389C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18389C	0x1838A0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838A0	0x1838A4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838A4	0x1838A8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838A8	0x1838AC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838AC	0x1838B0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838B0	0x1838B4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838B4	0x1838B8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838B8	0x1838BC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838BC	0x1838C0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838C0	0x1838C4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838C4	0x1838C8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838C8	0x1838CC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838CC	0x1838D0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838D0	0x1838D4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838D4	0x1838D8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838D8	0x1838DC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838DC	0x1838E0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838E0	0x1838E4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838E4	0x1838E8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838E8	0x1838EC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838EC	0x1838F0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838F0	0x1838F4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838F4	0x1838F8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838F8	0x1838FC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1838FC	0x183900	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183900	0x183904	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183904	0x183908	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183908	0x18390C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18390C	0x183910	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183910	0x183914	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183914	0x183918	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183918	0x18391C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18391C	0x183920	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183920	0x183924	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183924	0x183928	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183928	0x18392C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18392C	0x183930	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183930	0x183934	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183934	0x183938	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183938	0x18393C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18393C	0x183940	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183940	0x183944	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183944	0x183948	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183948	0x18394C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18394C	0x183950	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183950	0x183954	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183954	0x183958	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183958	0x18395C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18395C	0x183960	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183960	0x183964	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183964	0x183968	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183968	0x18396C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18396C	0x183970	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183970	0x183974	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183974	0x183978	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183978	0x18397C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18397C	0x183980	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183980	0x183984	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183984	0x183988	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183988	0x18398C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18398C	0x183990	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183990	0x183994	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183994	0x183998	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183998	0x18399C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x18399C	0x1839A0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839A0	0x1839A4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839A4	0x1839A8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839A8	0x1839AC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839AC	0x1839B0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839B0	0x1839B4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839B4	0x1839B8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839B8	0x1839BC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839BC	0x1839C0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839C0	0x1839C4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839C4	0x1839C8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839C8	0x1839CC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839CC	0x1839D0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839D0	0x1839D4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839D4	0x1839D8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839D8	0x1839DC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839DC	0x1839E0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839E0	0x1839E4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839E4	0x1839E8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839E8	0x1839EC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839EC	0x1839F0	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839F0	0x1839F4	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839F4	0x1839F8	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839F8	0x1839FC	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x1839FC	0x183A00	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A00	0x183A04	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A04	0x183A08	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A08	0x183A0C	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A0C	0x183A10	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A10	0x183A14	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A14	0x183A18	instrucao_sem_entrada_confirmada	Rotinas folha de estado MMU e registros de segmento, com sequência repetida de CMPWI, BNE e MTSR e retorno BLR. Chamador externo em aberto.
+17e3d0-0	0x183A18	0x183A1C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A1C	0x183A20	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A20	0x183A24	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A24	0x183A28	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A28	0x183A2C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A2C	0x183A30	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A30	0x183A34	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A34	0x183A38	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A38	0x183A3C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A3C	0x183A40	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A40	0x183A44	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A44	0x183A48	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A48	0x183A4C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A4C	0x183A50	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A50	0x183A54	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A54	0x183A58	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A58	0x183A5C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A5C	0x183A60	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A60	0x183A64	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A64	0x183A68	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A68	0x183A6C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A6C	0x183A70	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A70	0x183A74	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A74	0x183A78	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A78	0x183A7C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A7C	0x183A80	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A80	0x183A84	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A84	0x183A88	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A88	0x183A8C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A8C	0x183A90	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A90	0x183A94	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A94	0x183A98	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A98	0x183A9C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183A9C	0x183AA0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AA0	0x183AA4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AA4	0x183AA8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AA8	0x183AAC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AAC	0x183AB0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AB0	0x183AB4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AB4	0x183AB8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AB8	0x183ABC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183ABC	0x183AC0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AC0	0x183AC4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AC4	0x183AC8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AC8	0x183ACC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183ACC	0x183AD0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AD0	0x183AD4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AD4	0x183AD8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AD8	0x183ADC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183ADC	0x183AE0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AE0	0x183AE4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AE4	0x183AE8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AE8	0x183AEC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AEC	0x183AF0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AF0	0x183AF4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AF4	0x183AF8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AF8	0x183AFC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183AFC	0x183B00	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B00	0x183B04	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B04	0x183B08	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B08	0x183B0C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B0C	0x183B10	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B10	0x183B14	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B14	0x183B18	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B18	0x183B1C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B1C	0x183B20	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B20	0x183B24	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B24	0x183B28	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B28	0x183B2C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B2C	0x183B30	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B30	0x183B34	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B34	0x183B38	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B38	0x183B3C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B3C	0x183B40	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B40	0x183B44	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B44	0x183B48	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B48	0x183B4C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B4C	0x183B50	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B50	0x183B54	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B54	0x183B58	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B58	0x183B5C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B5C	0x183B60	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B60	0x183B64	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B64	0x183B68	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B68	0x183B6C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B6C	0x183B70	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B70	0x183B74	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B74	0x183B78	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B78	0x183B7C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B7C	0x183B80	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B80	0x183B84	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B84	0x183B88	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B88	0x183B8C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B8C	0x183B90	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B90	0x183B94	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B94	0x183B98	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B98	0x183B9C	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183B9C	0x183BA0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BA0	0x183BA4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BA4	0x183BA8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BA8	0x183BAC	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BAC	0x183BB0	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BB0	0x183BB4	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183BB4	0x183BB8	instrucao_sem_entrada_confirmada	Rotina de salvamento e restauração de estado MMU, com BATs, MSR, TLB, SDR1, SR0–SR15, SRR0/SRR1 e RFI. Chamador externo em aberto.
+17e3d0-0	0x183D3C	0x183D40	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183D4C	0x183D50	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183DA4	0x183DA8	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183DB4	0x183DB8	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183E1C	0x183E20	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183E30	0x183E34	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183E9C	0x183EA0	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183EB0	0x183EB4	instrucao_sem_entrada_confirmada	Retorno BLR por fora da trajetória conhecida, dentro das variantes de operações atômicas sobre itens de 8 ou 16 bits. Chamador externo em aberto.
+17e3d0-0	0x183F78	0x183F7C	instrucao_remontada	Descritor de transição em dados+0x000588 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x183F7C	0x183F80	instrucao_remontada	Continuação de 0x183F78.
+17e3d0-0	0x183F80	0x183F84	instrucao_remontada	Continuação de 0x183F7C.
+17e3d0-0	0x183F84	0x183F88	instrucao_remontada	Continuação de 0x183F80.
+17e3d0-0	0x183F88	0x183F8C	instrucao_remontada	Continuação de 0x183F84.
+17e3d0-0	0x183F8C	0x183F90	instrucao_remontada	Continuação de 0x183F88.
+17e3d0-0	0x183F90	0x183F94	instrucao_remontada	Continuação de 0x183F8C.
+17e3d0-0	0x183F94	0x183F98	instrucao_remontada	Continuação de 0x183F90.
+17e3d0-0	0x183F98	0x183F9C	instrucao_remontada	Continuação de 0x183F94.
+17e3d0-0	0x183F9C	0x183FA0	instrucao_remontada	Continuação de 0x183F98.
+17e3d0-0	0x183FA0	0x183FA4	instrucao_remontada	Continuação de 0x183F9C.
+17e3d0-0	0x183FA4	0x183FA8	instrucao_remontada	Continuação de 0x183FA0.
+17e3d0-0	0x183FA8	0x183FAC	instrucao_remontada	Continuação de 0x183FA4.
+17e3d0-0	0x183FAC	0x183FB0	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FB0	0x183FB4	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FB4	0x183FB8	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FB8	0x183FBC	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FBC	0x183FC0	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FC0	0x183FC4	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FC4	0x183FC8	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FC8	0x183FCC	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FCC	0x183FD0	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FD0	0x183FD4	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FD4	0x183FD8	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FD8	0x183FDC	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FDC	0x183FE0	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FE0	0x183FE4	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FE4	0x183FE8	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FE8	0x183FEC	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FEC	0x183FF0	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FF0	0x183FF4	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FF4	0x183FF8	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FF8	0x183FFC	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x183FFC	0x184000	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x184000	0x184004	instrucao_sem_entrada_confirmada	Três rotinas folha de temporização com escrita DEC e retornos BLR, entre os descritores confirmados de leituras RTC e Time Base. Chamador externo em aberto.
+17e3d0-0	0x184004	0x184008	instrucao_remontada	Descritor de transição em dados+0x000590 com fixups para código e TOC em dados+0x0001B8.
+17e3d0-0	0x184008	0x18400C	instrucao_remontada	Continuação de 0x184004.
+17e3d0-0	0x18400C	0x184010	instrucao_remontada	Continuação de 0x184008.
+17e3d0-0	0x184010	0x184014	instrucao_remontada	Continuação de 0x18400C.
+17e3d0-0	0x184014	0x184018	instrucao_remontada	Continuação de 0x184010.
+17e3d0-0	0x184018	0x18401C	instrucao_remontada	Continuação de 0x184014.
+17e3d0-0	0x18401C	0x184020	instrucao_remontada	Continuação de 0x184018.
+17e3d0-0	0x184020	0x184024	instrucao_remontada	Continuação de 0x18401C.
+17e3d0-0	0x184024	0x184028	instrucao_remontada	Continuação de 0x184020.
+17e3d0-0	0x184028	0x18402C	instrucao_remontada	Continuação de 0x184024.
+17e3d0-0	0x18402C	0x184030	instrucao_remontada	Continuação de 0x184028.
+17e3d0-0	0x184030	0x184034	instrucao_remontada	Continuação de 0x18402C.
+17e3d0-0	0x184034	0x184038	instrucao_remontada	Continuação de 0x184030.
+17e3d0-0	0x184038	0x18403C	instrucao_remontada	Continuação de 0x184034.
+17e3d0-0	0x18403C	0x184040	instrucao_remontada	Continuação de 0x184038.
+17e3d0-0	0x184040	0x184044	instrucao_remontada	Continuação de 0x18403C.
+17e3d0-0	0x184044	0x184048	instrucao_remontada	Continuação de 0x184040.
+17e3d0-0	0x184048	0x18404C	instrucao_remontada	Desvio direto de 0x184024.
+17e3d0-0	0x18404C	0x184050	instrucao_remontada	Continuação de 0x184048.
+17e3d0-0	0x184050	0x184054	instrucao_remontada	Continuação de 0x18404C.

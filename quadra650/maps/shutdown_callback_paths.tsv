@@ -1,0 +1,42 @@
+start	end_exclusive	classification	evidence
+0x00EEC6	0x00EECA	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EECA	0x00EECE	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EECE	0x00EED4	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EED4	0x00EED8	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EED8	0x00EEDC	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEDC	0x00EEDE	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEDE	0x00EEE0	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEE0	0x00EEE2	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEE2	0x00EEE4	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEE4	0x00EEEA	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEEA	0x00EEEC	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEEC	0x00EEF2	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEF2	0x00EEF4	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEF4	0x00EEF6	trap_line_a	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEF6	0x00EEF8	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEF8	0x00EEFA	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEFA	0x00EEFE	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EEFE	0x00EF02	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EF02	0x00EF04	instrucao_remontada	callback de fase bit 2 empilhado por PEA em $00ED9C
+0x00EF04	0x00EF08	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF08	0x00EF0A	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF0A	0x00EF0E	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF0E	0x00EF12	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF12	0x00EF16	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF16	0x00EF1A	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF1A	0x00EF1C	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF1C	0x00EF1E	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF1E	0x00EF22	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF22	0x00EF24	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF24	0x00EF26	instrucao_remontada	BSR em $00EF1C e chamada recursiva em $00EF32
+0x00EF26	0x00EF2A	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF2A	0x00EF2C	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF2C	0x00EF2E	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF2E	0x00EF30	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF30	0x00EF32	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF32	0x00EF34	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF34	0x00EF38	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF38	0x00EF3A	trap_line_a	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF3A	0x00EF3C	trap_line_a	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF3C	0x00EF3E	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6
+0x00EF3E	0x00EF40	instrucao_remontada	callback de fase bits 0 e 1 empilhado por PEA em $00EDA6

@@ -1,0 +1,397 @@
+start	end_exclusive	classification	evidence
+0x08C404	0x08C406	instrucao_remontada	SNDCNTL base $08CB20, campo 0 em $08CB20
+0x08C406	0x08C408	instrucao_remontada	fallthrough from 0x08c404
+0x08C422	0x08C424	instrucao_remontada	continuação A6 de SNDPRIM via LEA $08C414 e salto $08C41E
+0x08C424	0x08C426	instrucao_remontada	fallthrough from 0x08c422
+0x08C426	0x08C42A	instrucao_remontada	SNDCNTL base $08CAC4, campo 1 em $08CAC8
+0x08C42A	0x08C42C	instrucao_remontada	fallthrough from 0x08c426
+0x08C42C	0x08C42E	instrucao_remontada	fallthrough from 0x08c42a
+0x08C42E	0x08C430	instrucao_remontada	fallthrough from 0x08c42c
+0x08C430	0x08C432	instrucao_remontada	fallthrough from 0x08c42e
+0x08C432	0x08C434	instrucao_remontada	fallthrough from 0x08c430
+0x08C434	0x08C438	instrucao_remontada	fallthrough from 0x08c432
+0x08C438	0x08C43C	instrucao_remontada	fallthrough from 0x08c434
+0x08C43C	0x08C43E	instrucao_remontada	fallthrough from 0x08c438
+0x08C43E	0x08C442	instrucao_remontada	fallthrough from 0x08c43c
+0x08C442	0x08C448	instrucao_remontada	fallthrough from 0x08c43e
+0x08C448	0x08C44E	instrucao_remontada	fallthrough from 0x08c442
+0x08C44E	0x08C452	instrucao_remontada	fallthrough from 0x08c448
+0x08C452	0x08C456	instrucao_remontada	fallthrough from 0x08c44e
+0x08C456	0x08C45A	instrucao_remontada	fallthrough from 0x08c452
+0x08C45A	0x08C45E	instrucao_remontada	fallthrough from 0x08c456
+0x08C45E	0x08C462	instrucao_remontada	fallthrough from 0x08c45a
+0x08C462	0x08C464	trap_line_a	fallthrough from 0x08c45e
+0x08C464	0x08C468	instrucao_remontada	fallthrough from 0x08c462
+0x08C468	0x08C46A	instrucao_remontada	fallthrough from 0x08c464
+0x08C46A	0x08C472	instrucao_remontada	fallthrough from 0x08c468
+0x08C472	0x08C476	instrucao_remontada	fallthrough from 0x08c46a
+0x08C476	0x08C47A	instrucao_remontada	fallthrough from 0x08c472
+0x08C47A	0x08C47C	instrucao_remontada	fallthrough from 0x08c476
+0x08C546	0x08C54A	tabela	ECLIPSEINPUTSELECT lê tabela por D0 em $08C526
+0x08C54A	0x08C54E	instrucao_remontada	SNDCNTL base $08CB20, campo 6 em $08CB38
+0x08C54E	0x08C552	instrucao_remontada	fallthrough from 0x08c54a
+0x08C552	0x08C556	instrucao_remontada	fallthrough from 0x08c54e
+0x08C556	0x08C558	instrucao_remontada	fallthrough from 0x08c552
+0x08C558	0x08C55A	instrucao_remontada	fallthrough from 0x08c556
+0x08C55A	0x08C562	instrucao_remontada	fallthrough from 0x08c558
+0x08C562	0x08C566	instrucao_remontada	fallthrough from 0x08c55a
+0x08C566	0x08C568	instrucao_remontada	fallthrough from 0x08c562
+0x08C568	0x08C56C	instrucao_remontada	fallthrough from 0x08c566
+0x08C56C	0x08C56E	instrucao_remontada	fallthrough from 0x08c568
+0x08C56E	0x08C570	instrucao_remontada	fallthrough from 0x08c56c
+0x08C570	0x08C574	instrucao_remontada	fallthrough from 0x08c56e
+0x08C574	0x08C576	instrucao_remontada	fallthrough from 0x08c570
+0x08C5CC	0x08C5CE	instrucao_remontada	SNDCNTL base $08CA96, campo 6 em $08CAAE
+0x08C5CE	0x08C5D2	instrucao_remontada	fallthrough from 0x08c5cc
+0x08C5D2	0x08C5D4	instrucao_remontada	fallthrough from 0x08c5ce
+0x08C5D4	0x08C5D8	instrucao_remontada	fallthrough from 0x08c5d2
+0x08C5D8	0x08C5DA	instrucao_remontada	fallthrough from 0x08c5d4
+0x08C5DA	0x08C5DC	instrucao_remontada	fallthrough from 0x08c5d8
+0x08C60C	0x08C610	instrucao_remontada	SNDCNTL base $08CBAA, campo 9 em $08CBCE
+0x08C610	0x08C612	instrucao_remontada	fallthrough from 0x08c60c
+0x08C612	0x08C616	instrucao_remontada	fallthrough from 0x08c610
+0x08C616	0x08C61A	instrucao_remontada	fallthrough from 0x08c612
+0x08C61A	0x08C61C	instrucao_remontada	fallthrough from 0x08c616
+0x08C61C	0x08C620	instrucao_remontada	fallthrough from 0x08c61a
+0x08C620	0x08C622	instrucao_remontada	fallthrough from 0x08c61c
+0x08C622	0x08C626	instrucao_remontada	fallthrough from 0x08c620
+0x08C626	0x08C62C	instrucao_remontada	fallthrough from 0x08c622
+0x08C62C	0x08C630	instrucao_remontada	fallthrough from 0x08c626
+0x08C630	0x08C632	instrucao_remontada	fallthrough from 0x08c62c
+0x08C632	0x08C634	instrucao_remontada	fallthrough from 0x08c630
+0x08C634	0x08C636	instrucao_remontada	fallthrough from 0x08c632
+0x08C636	0x08C63A	instrucao_remontada	fallthrough from 0x08c634
+0x08C682	0x08C686	instrucao_remontada	SNDCNTL base $08CA96, campo 10 em $08CABE
+0x08C686	0x08C68E	instrucao_remontada	fallthrough from 0x08c682
+0x08C68E	0x08C690	instrucao_remontada	fallthrough from 0x08c686
+0x08C690	0x08C692	instrucao_remontada	fallthrough from 0x08c68e
+0x08C692	0x08C694	instrucao_remontada	fallthrough from 0x08c690
+0x08C694	0x08C696	instrucao_remontada	fallthrough from 0x08c692
+0x08C696	0x08C698	instrucao_remontada	fallthrough from 0x08c694
+0x08C698	0x08C69C	instrucao_remontada	fallthrough from 0x08c696
+0x08C69C	0x08C6A0	instrucao_remontada	fallthrough from 0x08c698
+0x08C6A0	0x08C6A2	instrucao_remontada	fallthrough from 0x08c69c
+0x08C6A2	0x08C6A6	instrucao_remontada	fallthrough from 0x08c6a0
+0x08C6A6	0x08C6A8	instrucao_remontada	fallthrough from 0x08c6a2
+0x08C6A8	0x08C6AA	instrucao_remontada	fallthrough from 0x08c6a6
+0x08C6AA	0x08C6AE	instrucao_remontada	fallthrough from 0x08c6a8
+0x08C6AE	0x08C6B0	instrucao_remontada	fallthrough from 0x08c6aa
+0x08C6B0	0x08C6B2	instrucao_remontada	fallthrough from 0x08c6ae
+0x08C6B2	0x08C6BA	instrucao_remontada	fallthrough from 0x08c6b0
+0x08C6BA	0x08C6BE	instrucao_remontada	fallthrough from 0x08c6b2
+0x08C6BE	0x08C6C0	instrucao_remontada	fallthrough from 0x08c6ba
+0x08C6C0	0x08C6C4	instrucao_remontada	fallthrough from 0x08c6be
+0x08C6C4	0x08C6C6	instrucao_remontada	fallthrough from 0x08c6c0
+0x08C6C6	0x08C6C8	instrucao_remontada	fallthrough from 0x08c6c4
+0x08C6C8	0x08C6CA	instrucao_remontada	fallthrough from 0x08c6c6
+0x08C6CA	0x08C6CE	instrucao_remontada	fallthrough from 0x08c6c8
+0x08C6CE	0x08C6D0	instrucao_remontada	fallthrough from 0x08c6ca
+0x08C6E6	0x08C6E8	instrucao_remontada	SNDCNTL base $08CAF2, campo 0 em $08CAF2
+0x08C6E8	0x08C6EA	instrucao_remontada	fallthrough from 0x08c6e6
+0x08C6EA	0x08C6EC	instrucao_remontada	SNDCNTL base $08CA96, campo 0 em $08CA96
+0x08C71E	0x08C722	instrucao_remontada	SNDCNTL base $08CA96, campo 1 em $08CA9A
+0x08C722	0x08C724	instrucao_remontada	fallthrough from 0x08c71e
+0x08C724	0x08C728	instrucao_remontada	fallthrough from 0x08c722
+0x08C728	0x08C730	instrucao_remontada	fallthrough from 0x08c724
+0x08C730	0x08C734	instrucao_remontada	fallthrough from 0x08c728
+0x08C734	0x08C738	instrucao_remontada	fallthrough from 0x08c730
+0x08C738	0x08C73C	instrucao_remontada	fallthrough from 0x08c734
+0x08C73C	0x08C740	instrucao_remontada	fallthrough from 0x08c738
+0x08C740	0x08C744	instrucao_remontada	fallthrough from 0x08c73c
+0x08C744	0x08C746	instrucao_remontada	fallthrough from 0x08c740
+0x08C746	0x08C748	instrucao_remontada	fallthrough from 0x08c744
+0x08C748	0x08C74A	instrucao_remontada	fallthrough from 0x08c746
+0x08C74A	0x08C74E	instrucao_remontada	fallthrough from 0x08c748
+0x08C74E	0x08C750	instrucao_remontada	fallthrough from 0x08c74a
+0x08C750	0x08C754	instrucao_remontada	direct edge from 0x08c748
+0x08C754	0x08C758	instrucao_remontada	fallthrough from 0x08c750
+0x08C758	0x08C75C	instrucao_remontada	fallthrough from 0x08c754
+0x08C75C	0x08C760	instrucao_remontada	fallthrough from 0x08c758
+0x08C760	0x08C764	instrucao_remontada	fallthrough from 0x08c75c
+0x08C764	0x08C766	instrucao_remontada	fallthrough from 0x08c760
+0x08C766	0x08C76A	instrucao_remontada	fallthrough from 0x08c764
+0x08C76A	0x08C76C	instrucao_remontada	fallthrough from 0x08c766
+0x08C76C	0x08C76E	instrucao_remontada	SNDCNTL base $08CAC4, campo 2 em $08CACC
+0x08C76E	0x08C772	instrucao_remontada	fallthrough from 0x08c76c
+0x08C772	0x08C774	instrucao_remontada	fallthrough from 0x08c76e
+0x08C774	0x08C778	instrucao_remontada	fallthrough from 0x08c772
+0x08C778	0x08C77A	instrucao_remontada	fallthrough from 0x08c774
+0x08C77A	0x08C77C	instrucao_remontada	fallthrough from 0x08c778
+0x08C77C	0x08C780	instrucao_remontada	SNDCNTL base $08CA96, campo 8 em $08CAB6
+0x08C780	0x08C788	instrucao_remontada	fallthrough from 0x08c77c
+0x08C788	0x08C78A	instrucao_remontada	fallthrough from 0x08c780
+0x08C78A	0x08C78C	instrucao_remontada	fallthrough from 0x08c788
+0x08C78C	0x08C78E	instrucao_remontada	fallthrough from 0x08c78a
+0x08C78E	0x08C790	instrucao_remontada	fallthrough from 0x08c78c
+0x08C790	0x08C792	instrucao_remontada	fallthrough from 0x08c78e
+0x08C792	0x08C796	instrucao_remontada	fallthrough from 0x08c790
+0x08C796	0x08C798	instrucao_remontada	fallthrough from 0x08c792
+0x08C798	0x08C79C	instrucao_remontada	fallthrough from 0x08c796
+0x08C79C	0x08C79E	instrucao_remontada	fallthrough from 0x08c798
+0x08C79E	0x08C7A0	instrucao_remontada	fallthrough from 0x08c79c
+0x08C7A0	0x08C7A8	instrucao_remontada	fallthrough from 0x08c79e
+0x08C7A8	0x08C7AC	instrucao_remontada	fallthrough from 0x08c7a0
+0x08C7AC	0x08C7AE	instrucao_remontada	fallthrough from 0x08c7a8
+0x08C7AE	0x08C7B2	instrucao_remontada	fallthrough from 0x08c7ac
+0x08C7B2	0x08C7B4	instrucao_remontada	fallthrough from 0x08c7ae
+0x08C7B4	0x08C7B6	instrucao_remontada	fallthrough from 0x08c7b2
+0x08C7B6	0x08C7B8	instrucao_remontada	fallthrough from 0x08c7b4
+0x08C7B8	0x08C7BC	instrucao_remontada	fallthrough from 0x08c7b6
+0x08C7BC	0x08C7BE	instrucao_remontada	fallthrough from 0x08c7b8
+0x08C7BE	0x08C7C0	instrucao_remontada	SNDCNTL base $08CBAA, campo 7 em $08CBC6
+0x08C7C0	0x08C7C2	instrucao_remontada	fallthrough from 0x08c7be
+0x08C7C2	0x08C7C4	instrucao_remontada	fallthrough from 0x08c7c0
+0x08C7C4	0x08C7C6	instrucao_remontada	fallthrough from 0x08c7c2
+0x08C7C6	0x08C7CA	instrucao_remontada	fallthrough from 0x08c7c4
+0x08C7CA	0x08C7CC	instrucao_remontada	fallthrough from 0x08c7c6
+0x08C7CC	0x08C7D0	instrucao_remontada	fallthrough from 0x08c7ca
+0x08C7D0	0x08C7D6	instrucao_remontada	fallthrough from 0x08c7cc
+0x08C7D6	0x08C7DA	instrucao_remontada	fallthrough from 0x08c7d0
+0x08C7DA	0x08C7DE	instrucao_remontada	fallthrough from 0x08c7d6
+0x08C7DE	0x08C7E0	instrucao_remontada	fallthrough from 0x08c7da
+0x08C7E0	0x08C7E4	instrucao_remontada	fallthrough from 0x08c7de
+0x08C7E4	0x08C7E6	instrucao_remontada	fallthrough from 0x08c7e0
+0x08C7E6	0x08C7E8	instrucao_remontada	fallthrough from 0x08c7e4
+0x08C7E8	0x08C7EA	instrucao_remontada	SNDCNTL base $08CA96, campo 7 em $08CAB2
+0x08C7EA	0x08C7F2	instrucao_remontada	fallthrough from 0x08c7e8
+0x08C7F2	0x08C7F4	instrucao_remontada	fallthrough from 0x08c7ea
+0x08C7F4	0x08C7F8	instrucao_remontada	fallthrough from 0x08c7f2
+0x08C7F8	0x08C7FA	instrucao_remontada	fallthrough from 0x08c7f4
+0x08C7FA	0x08C7FC	instrucao_remontada	fallthrough from 0x08c7f8
+0x08C7FC	0x08C7FE	instrucao_remontada	SNDCNTL base $08CB4E, campo 0 em $08CB4E
+0x08C7FE	0x08C802	instrucao_remontada	fallthrough from 0x08c7fc
+0x08C802	0x08C806	instrucao_remontada	fallthrough from 0x08c7fe
+0x08C806	0x08C808	instrucao_remontada	fallthrough from 0x08c802
+0x08C808	0x08C80C	instrucao_remontada	fallthrough from 0x08c806
+0x08C80C	0x08C812	instrucao_remontada	fallthrough from 0x08c808
+0x08C812	0x08C816	instrucao_remontada	fallthrough from 0x08c80c
+0x08C816	0x08C818	instrucao_remontada	continuacao carregada em $08C808 antes do salto $08C812
+0x08C818	0x08C81C	instrucao_remontada	fallthrough from 0x08c816
+0x08C81C	0x08C822	instrucao_remontada	fallthrough from 0x08c818
+0x08C822	0x08C826	instrucao_remontada	fallthrough from 0x08c81c
+0x08C826	0x08C828	instrucao_remontada	continuacao carregada em $08C818 antes do salto $08C822
+0x08C828	0x08C82C	instrucao_remontada	fallthrough from 0x08c826
+0x08C82C	0x08C832	instrucao_remontada	fallthrough from 0x08c828
+0x08C832	0x08C836	instrucao_remontada	fallthrough from 0x08c82c
+0x08C836	0x08C838	instrucao_remontada	continuacao carregada em $08C828 antes do salto $08C832
+0x08C838	0x08C83C	instrucao_remontada	SNDCNTL base $08CB4E, campo 1 em $08CB52
+0x08C83C	0x08C844	instrucao_remontada	fallthrough from 0x08c838
+0x08C844	0x08C848	instrucao_remontada	fallthrough from 0x08c83c
+0x08C848	0x08C84A	instrucao_remontada	fallthrough from 0x08c844
+0x08C84A	0x08C84C	instrucao_remontada	fallthrough from 0x08c848
+0x08C84C	0x08C850	instrucao_remontada	fallthrough from 0x08c84a
+0x08C850	0x08C852	instrucao_remontada	fallthrough from 0x08c84c
+0x08C852	0x08C856	instrucao_remontada	fallthrough from 0x08c850
+0x08C856	0x08C85A	instrucao_remontada	fallthrough from 0x08c852
+0x08C85A	0x08C85E	instrucao_remontada	fallthrough from 0x08c856
+0x08C85E	0x08C862	instrucao_remontada	fallthrough from 0x08c85a
+0x08C862	0x08C864	instrucao_remontada	fallthrough from 0x08c85e
+0x08C864	0x08C866	instrucao_remontada	fallthrough from 0x08c862
+0x08C866	0x08C868	instrucao_remontada	fallthrough from 0x08c864
+0x08C868	0x08C86C	instrucao_remontada	direct edge from 0x08c850
+0x08C86C	0x08C86E	instrucao_remontada	fallthrough from 0x08c868
+0x08C86E	0x08C870	instrucao_remontada	fallthrough from 0x08c86c
+0x08C870	0x08C872	instrucao_remontada	fallthrough from 0x08c86e
+0x08C872	0x08C874	instrucao_remontada	fallthrough from 0x08c870
+0x08C874	0x08C876	instrucao_remontada	fallthrough from 0x08c872
+0x08C876	0x08C87A	instrucao_remontada	fallthrough from 0x08c874
+0x08C87A	0x08C87E	instrucao_remontada	fallthrough from 0x08c876
+0x08C87E	0x08C880	instrucao_remontada	fallthrough from 0x08c87a
+0x08C880	0x08C882	trap_line_a	fallthrough from 0x08c87e
+0x08C882	0x08C886	instrucao_remontada	fallthrough from 0x08c880
+0x08C886	0x08C88A	instrucao_remontada	fallthrough from 0x08c882
+0x08C88A	0x08C88C	instrucao_remontada	fallthrough from 0x08c886
+0x08C88C	0x08C890	tabela	seletores D1 & 3 usam tabela em $08C852 e $08C868
+0x08C890	0x08C892	instrucao_remontada	SNDCNTL base $08CB4E, campo 6 em $08CB66
+0x08C892	0x08C896	instrucao_remontada	fallthrough from 0x08c890
+0x08C896	0x08C89A	instrucao_remontada	fallthrough from 0x08c892
+0x08C89A	0x08C89E	instrucao_remontada	fallthrough from 0x08c896
+0x08C89E	0x08C8A0	instrucao_remontada	fallthrough from 0x08c89a
+0x08C8A0	0x08C8A2	instrucao_remontada	fallthrough from 0x08c89e
+0x08C8A2	0x08C8A6	instrucao_remontada	fallthrough from 0x08c8a0
+0x08C8A6	0x08C8AA	instrucao_remontada	fallthrough from 0x08c8a2
+0x08C8AA	0x08C8AE	instrucao_remontada	fallthrough from 0x08c8a6
+0x08C8AE	0x08C8B0	instrucao_remontada	fallthrough from 0x08c8aa
+0x08C8B0	0x08C8B4	instrucao_remontada	fallthrough from 0x08c8ae
+0x08C8B4	0x08C8B6	instrucao_remontada	fallthrough from 0x08c8b0
+0x08C8B6	0x08C8B8	instrucao_remontada	fallthrough from 0x08c8b4
+0x08C8B8	0x08C8BA	instrucao_remontada	SNDCNTL base $08CB4E, campo 2 em $08CB56
+0x08C8BA	0x08C8BC	instrucao_remontada	fallthrough from 0x08c8b8
+0x08C8BC	0x08C8C0	instrucao_remontada	fallthrough from 0x08c8ba
+0x08C8C0	0x08C8C4	instrucao_remontada	fallthrough from 0x08c8bc
+0x08C8C4	0x08C8C6	instrucao_remontada	fallthrough from 0x08c8c0
+0x08C8C6	0x08C8CA	instrucao_remontada	fallthrough from 0x08c8c4
+0x08C8CA	0x08C8CE	instrucao_remontada	fallthrough from 0x08c8c6
+0x08C8CE	0x08C8D2	instrucao_remontada	fallthrough from 0x08c8ca
+0x08C8D2	0x08C8D4	instrucao_remontada	fallthrough from 0x08c8ce
+0x08C8D4	0x08C8DC	instrucao_remontada	fallthrough from 0x08c8d2
+0x08C8DC	0x08C8DE	instrucao_remontada	fallthrough from 0x08c8d4
+0x08C8DE	0x08C8E2	instrucao_remontada	fallthrough from 0x08c8dc
+0x08C8E2	0x08C8E6	instrucao_remontada	fallthrough from 0x08c8de
+0x08C8E6	0x08C8E8	instrucao_remontada	fallthrough from 0x08c8e2
+0x08C8E8	0x08C8EA	instrucao_remontada	fallthrough from 0x08c8e6
+0x08C8EA	0x08C8F2	instrucao_remontada	fallthrough from 0x08c8e8
+0x08C8F2	0x08C8F6	instrucao_remontada	fallthrough from 0x08c8ea
+0x08C8F6	0x08C8F8	instrucao_remontada	fallthrough from 0x08c8f2
+0x08C8F8	0x08C8FC	instrucao_remontada	fallthrough from 0x08c8f6
+0x08C8FC	0x08C8FE	instrucao_remontada	fallthrough from 0x08c8f8
+0x08C8FE	0x08C900	instrucao_remontada	fallthrough from 0x08c8fc
+0x08C900	0x08C902	instrucao_remontada	fallthrough from 0x08c8fe
+0x08C902	0x08C904	instrucao_remontada	fallthrough from 0x08c900
+0x08C904	0x08C906	instrucao_remontada	fallthrough from 0x08c902
+0x08C954	0x08C958	instrucao_remontada	SNDCNTL base $08CB7C, campo 6 em $08CB94
+0x08C958	0x08C95C	instrucao_remontada	fallthrough from 0x08c954
+0x08C95C	0x08C960	instrucao_remontada	fallthrough from 0x08c958
+0x08C960	0x08C962	instrucao_remontada	fallthrough from 0x08c95c
+0x08C962	0x08C964	instrucao_remontada	fallthrough from 0x08c960
+0x08C964	0x08C96C	instrucao_remontada	fallthrough from 0x08c962
+0x08C96C	0x08C970	instrucao_remontada	fallthrough from 0x08c964
+0x08C970	0x08C972	instrucao_remontada	fallthrough from 0x08c96c
+0x08C972	0x08C976	instrucao_remontada	fallthrough from 0x08c970
+0x08C976	0x08C978	instrucao_remontada	fallthrough from 0x08c972
+0x08C978	0x08C97A	instrucao_remontada	fallthrough from 0x08c976
+0x08C97A	0x08C97E	instrucao_remontada	fallthrough from 0x08c978
+0x08C97E	0x08C980	instrucao_remontada	fallthrough from 0x08c97a
+0x08C980	0x08C984	instrucao_remontada	SNDCNTL base $08CBD8, campo 6 em $08CBF0
+0x08C984	0x08C988	instrucao_remontada	fallthrough from 0x08c980
+0x08C988	0x08C98C	instrucao_remontada	fallthrough from 0x08c984
+0x08C98C	0x08C98E	instrucao_remontada	fallthrough from 0x08c988
+0x08C98E	0x08C992	instrucao_remontada	fallthrough from 0x08c98c
+0x08C992	0x08C996	instrucao_remontada	fallthrough from 0x08c98e
+0x08C996	0x08C998	instrucao_remontada	fallthrough from 0x08c992
+0x08C998	0x08C99A	instrucao_remontada	fallthrough from 0x08c996
+0x08C99A	0x08C99C	instrucao_remontada	fallthrough from 0x08c998
+0x08C99C	0x08C9A4	instrucao_remontada	fallthrough from 0x08c99a
+0x08C9A4	0x08C9A8	instrucao_remontada	fallthrough from 0x08c99c
+0x08C9A8	0x08C9AA	instrucao_remontada	fallthrough from 0x08c9a4
+0x08C9AA	0x08C9AE	instrucao_remontada	fallthrough from 0x08c9a8
+0x08C9AE	0x08C9B0	instrucao_remontada	fallthrough from 0x08c9aa
+0x08C9B0	0x08C9B2	instrucao_remontada	fallthrough from 0x08c9ae
+0x08C9B2	0x08C9B6	instrucao_remontada	fallthrough from 0x08c9b0
+0x08C9B6	0x08C9B8	instrucao_remontada	fallthrough from 0x08c9b2
+0x08C9B8	0x08C9BC	instrucao_remontada	direct edge from 0x08c984
+0x08C9BC	0x08C9C4	instrucao_remontada	fallthrough from 0x08c9b8
+0x08C9C4	0x08C9C6	instrucao_remontada	fallthrough from 0x08c9bc
+0x08C9C6	0x08C9CA	instrucao_remontada	fallthrough from 0x08c9c4
+0x08C9CA	0x08C9CC	instrucao_remontada	fallthrough from 0x08c9c6
+0x08C9CC	0x08C9D0	instrucao_remontada	fallthrough from 0x08c9ca
+0x08C9D0	0x08C9D2	instrucao_remontada	fallthrough from 0x08c9cc
+0x08C9D2	0x08C9D6	instrucao_remontada	fallthrough from 0x08c9d0
+0x08C9D6	0x08C9D8	instrucao_remontada	fallthrough from 0x08c9d2
+0x08C9D8	0x08C9DA	instrucao_remontada	fallthrough from 0x08c9d6
+0x08C9DA	0x08C9DC	instrucao_remontada	fallthrough from 0x08c9d8
+0x08C9DC	0x08C9E0	instrucao_remontada	fallthrough from 0x08c9da
+0x08C9E0	0x08C9E4	instrucao_remontada	fallthrough from 0x08c9dc
+0x08C9E4	0x08C9E6	instrucao_remontada	fallthrough from 0x08c9e0
+0x08C9E6	0x08C9EA	instrucao_remontada	fallthrough from 0x08c9e4
+0x08C9EA	0x08C9EC	instrucao_remontada	fallthrough from 0x08c9e6
+0x08C9EC	0x08C9F0	instrucao_remontada	fallthrough from 0x08c9ea
+0x08C9F0	0x08C9F2	instrucao_remontada	fallthrough from 0x08c9ec
+0x08C9F2	0x08C9FA	instrucao_remontada	fallthrough from 0x08c9f0
+0x08C9FA	0x08C9FE	instrucao_remontada	fallthrough from 0x08c9f2
+0x08C9FE	0x08CA00	instrucao_remontada	fallthrough from 0x08c9fa
+0x08CA00	0x08CA04	instrucao_remontada	fallthrough from 0x08c9fe
+0x08CA04	0x08CA06	instrucao_remontada	fallthrough from 0x08ca00
+0x08CA06	0x08CA08	instrucao_remontada	fallthrough from 0x08ca04
+0x08CA08	0x08CA0A	instrucao_remontada	fallthrough from 0x08ca06
+0x08CA0A	0x08CA0C	instrucao_remontada	fallthrough from 0x08ca08
+0x08CA0C	0x08CA10	instrucao_remontada	fallthrough from 0x08ca0a
+0x08CA10	0x08CA12	instrucao_remontada	fallthrough from 0x08ca0c
+0x08CA92	0x08CA94	zeros	dois zeros antes do cabeçalho do primeiro perfil
+0x08CA94	0x08CA96	tabela	SNDCNTLTIM: contagem de entradas
+0x08CA96	0x08CA9A	tabela	SNDCNTLTIM[0], deslocamento long assinado relativo à base, destino 0x08C6EA
+0x08CA9A	0x08CA9E	tabela	SNDCNTLTIM[1], deslocamento long assinado relativo à base, destino 0x08C71E
+0x08CA9E	0x08CAA2	tabela	SNDCNTLTIM[2], deslocamento long assinado relativo à base, destino 0x08C47C
+0x08CAA2	0x08CAA6	tabela	SNDCNTLTIM[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CAA6	0x08CAAA	tabela	SNDCNTLTIM[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CAAA	0x08CAAE	tabela	SNDCNTLTIM[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CAAE	0x08CAB2	tabela	SNDCNTLTIM[6], deslocamento long assinado relativo à base, destino 0x08C5CC
+0x08CAB2	0x08CAB6	tabela	SNDCNTLTIM[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CAB6	0x08CABA	tabela	SNDCNTLTIM[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CABA	0x08CABE	tabela	SNDCNTLTIM[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CABE	0x08CAC2	tabela	SNDCNTLTIM[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CAC2	0x08CAC4	tabela	SNDCNTLECLIPSE: contagem de entradas
+0x08CAC4	0x08CAC8	tabela	SNDCNTLECLIPSE[0], deslocamento long assinado relativo à base, destino 0x08C400
+0x08CAC8	0x08CACC	tabela	SNDCNTLECLIPSE[1], deslocamento long assinado relativo à base, destino 0x08C426
+0x08CACC	0x08CAD0	tabela	SNDCNTLECLIPSE[2], deslocamento long assinado relativo à base, destino 0x08C76C
+0x08CAD0	0x08CAD4	tabela	SNDCNTLECLIPSE[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CAD4	0x08CAD8	tabela	SNDCNTLECLIPSE[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CAD8	0x08CADC	tabela	SNDCNTLECLIPSE[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CADC	0x08CAE0	tabela	SNDCNTLECLIPSE[6], deslocamento long assinado relativo à base, destino 0x08C50E
+0x08CAE0	0x08CAE4	tabela	SNDCNTLECLIPSE[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CAE4	0x08CAE8	tabela	SNDCNTLECLIPSE[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CAE8	0x08CAEC	tabela	SNDCNTLECLIPSE[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CAEC	0x08CAF0	tabela	SNDCNTLECLIPSE[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CAF0	0x08CAF2	tabela	SNDCNTLSPIKE: contagem de entradas
+0x08CAF2	0x08CAF6	tabela	SNDCNTLSPIKE[0], deslocamento long assinado relativo à base, destino 0x08C6E6
+0x08CAF6	0x08CAFA	tabela	SNDCNTLSPIKE[1], deslocamento long assinado relativo à base, destino 0x08C71E
+0x08CAFA	0x08CAFE	tabela	SNDCNTLSPIKE[2], deslocamento long assinado relativo à base, destino 0x08C76C
+0x08CAFE	0x08CB02	tabela	SNDCNTLSPIKE[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CB02	0x08CB06	tabela	SNDCNTLSPIKE[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CB06	0x08CB0A	tabela	SNDCNTLSPIKE[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CB0A	0x08CB0E	tabela	SNDCNTLSPIKE[6], deslocamento long assinado relativo à base, destino 0x08C4B8
+0x08CB0E	0x08CB12	tabela	SNDCNTLSPIKE[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CB12	0x08CB16	tabela	SNDCNTLSPIKE[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CB16	0x08CB1A	tabela	SNDCNTLSPIKE[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CB1A	0x08CB1E	tabela	SNDCNTLSPIKE[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CB1E	0x08CB20	tabela	SNDCNTLAPOLLO: contagem de entradas
+0x08CB20	0x08CB24	tabela	SNDCNTLAPOLLO[0], deslocamento long assinado relativo à base, destino 0x08C404
+0x08CB24	0x08CB28	tabela	SNDCNTLAPOLLO[1], deslocamento long assinado relativo à base, destino 0x08C426
+0x08CB28	0x08CB2C	tabela	SNDCNTLAPOLLO[2], deslocamento long assinado relativo à base, destino 0x08C76C
+0x08CB2C	0x08CB30	tabela	SNDCNTLAPOLLO[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CB30	0x08CB34	tabela	SNDCNTLAPOLLO[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CB34	0x08CB38	tabela	SNDCNTLAPOLLO[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CB38	0x08CB3C	tabela	SNDCNTLAPOLLO[6], deslocamento long assinado relativo à base, destino 0x08C54A
+0x08CB3C	0x08CB40	tabela	SNDCNTLAPOLLO[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CB40	0x08CB44	tabela	SNDCNTLAPOLLO[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CB44	0x08CB48	tabela	SNDCNTLAPOLLO[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CB48	0x08CB4C	tabela	SNDCNTLAPOLLO[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CB4C	0x08CB4E	tabela	SNDCNTLDBLITE: contagem de entradas
+0x08CB4E	0x08CB52	tabela	SNDCNTLDBLITE[0], deslocamento long assinado relativo à base, destino 0x08C7FC
+0x08CB52	0x08CB56	tabela	SNDCNTLDBLITE[1], deslocamento long assinado relativo à base, destino 0x08C838
+0x08CB56	0x08CB5A	tabela	SNDCNTLDBLITE[2], deslocamento long assinado relativo à base, destino 0x08C8B8
+0x08CB5A	0x08CB5E	tabela	SNDCNTLDBLITE[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CB5E	0x08CB62	tabela	SNDCNTLDBLITE[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CB62	0x08CB66	tabela	SNDCNTLDBLITE[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CB66	0x08CB6A	tabela	SNDCNTLDBLITE[6], deslocamento long assinado relativo à base, destino 0x08C890
+0x08CB6A	0x08CB6E	tabela	SNDCNTLDBLITE[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CB6E	0x08CB72	tabela	SNDCNTLDBLITE[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CB72	0x08CB76	tabela	SNDCNTLDBLITE[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CB76	0x08CB7A	tabela	SNDCNTLDBLITE[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CB7A	0x08CB7C	tabela	SNDCNTLSONORA: contagem de entradas
+0x08CB7C	0x08CB80	tabela	SNDCNTLSONORA[0], deslocamento long assinado relativo à base, destino 0x08CA12
+0x08CB80	0x08CB84	tabela	SNDCNTLSONORA[1], deslocamento long assinado relativo à base, destino 0x08C426
+0x08CB84	0x08CB88	tabela	SNDCNTLSONORA[2], deslocamento long assinado relativo à base, destino 0x08C76C
+0x08CB88	0x08CB8C	tabela	SNDCNTLSONORA[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CB8C	0x08CB90	tabela	SNDCNTLSONORA[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CB90	0x08CB94	tabela	SNDCNTLSONORA[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CB94	0x08CB98	tabela	SNDCNTLSONORA[6], deslocamento long assinado relativo à base, destino 0x08C954
+0x08CB98	0x08CB9C	tabela	SNDCNTLSONORA[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CB9C	0x08CBA0	tabela	SNDCNTLSONORA[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CBA0	0x08CBA4	tabela	SNDCNTLSONORA[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CBA4	0x08CBA8	tabela	SNDCNTLSONORA[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CBA8	0x08CBAA	tabela	SNDCNTLDARTANIAN: contagem de entradas
+0x08CBAA	0x08CBAE	tabela	SNDCNTLDARTANIAN[0], deslocamento long assinado relativo à base, destino 0x08C6D0
+0x08CBAE	0x08CBB2	tabela	SNDCNTLDARTANIAN[1], deslocamento long assinado relativo à base, destino 0x08C71E
+0x08CBB2	0x08CBB6	tabela	SNDCNTLDARTANIAN[2], deslocamento long assinado relativo à base, destino 0x08C47C
+0x08CBB6	0x08CBBA	tabela	SNDCNTLDARTANIAN[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CBBA	0x08CBBE	tabela	SNDCNTLDARTANIAN[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CBBE	0x08CBC2	tabela	SNDCNTLDARTANIAN[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CBC2	0x08CBC6	tabela	SNDCNTLDARTANIAN[6], deslocamento long assinado relativo à base, destino 0x08C576
+0x08CBC6	0x08CBCA	tabela	SNDCNTLDARTANIAN[7], deslocamento long assinado relativo à base, destino 0x08C7BE
+0x08CBCA	0x08CBCE	tabela	SNDCNTLDARTANIAN[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CBCE	0x08CBD2	tabela	SNDCNTLDARTANIAN[9], deslocamento long assinado relativo à base, destino 0x08C60C
+0x08CBD2	0x08CBD6	tabela	SNDCNTLDARTANIAN[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CBD6	0x08CBD8	tabela	SNDCNTLVAIL: contagem de entradas
+0x08CBD8	0x08CBDC	tabela	SNDCNTLVAIL[0], deslocamento long assinado relativo à base, destino 0x08CA12
+0x08CBDC	0x08CBE0	tabela	SNDCNTLVAIL[1], deslocamento long assinado relativo à base, destino 0x08C426
+0x08CBE0	0x08CBE4	tabela	SNDCNTLVAIL[2], deslocamento long assinado relativo à base, destino 0x08CA24
+0x08CBE4	0x08CBE8	tabela	SNDCNTLVAIL[3], deslocamento long assinado relativo à base, destino 0x00A00E
+0x08CBE8	0x08CBEC	tabela	SNDCNTLVAIL[4], deslocamento long assinado relativo à base, destino 0x00A02E
+0x08CBEC	0x08CBF0	tabela	SNDCNTLVAIL[5], deslocamento long assinado relativo à base, destino 0x00A04C
+0x08CBF0	0x08CBF4	tabela	SNDCNTLVAIL[6], deslocamento long assinado relativo à base, destino 0x08C980
+0x08CBF4	0x08CBF8	tabela	SNDCNTLVAIL[7], deslocamento long assinado relativo à base, destino 0x08C7E8
+0x08CBF8	0x08CBFC	tabela	SNDCNTLVAIL[8], deslocamento long assinado relativo à base, destino 0x08C77C
+0x08CBFC	0x08CC00	tabela	SNDCNTLVAIL[9], deslocamento long assinado relativo à base, destino 0x08C63A
+0x08CC00	0x08CC04	tabela	SNDCNTLVAIL[10], deslocamento long assinado relativo à base, destino 0x08C682
+0x08CC04	0x08CC08	zeros	quatro zeros após o último perfil

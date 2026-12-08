@@ -1,0 +1,7 @@
+address	operation	evidence
+0x3FF078	opcode stub	Dispatch table entry for 0xFE0F targets 0x36D94C
+0x36D94C	callback load	lwz r6,0x99c(r31)
+0x36D950	argument registers	r3 gets r8; r5 gets r9; r4 gets 0x00200000 at 0x36D95C
+0x36D960	conditional call	bclrl 4,10,0 calls the loaded address if CR2.EQ is clear
+0x36D964	result	r8 gets r3 before the next opcode is loaded
+0x36D978	fallback branch	Transfers to 0x36D0D4 when the conditional return does not execute

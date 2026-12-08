@@ -1,0 +1,25 @@
+definition	raw_message	table_index	dispatch	table_entry	handler	behavior	evidence
+WDEF_0	0	0	0x0769BC	0x0769EC	0x076B20	desenha moldura e título	FrameRect $076B5A e DrawString $076DB0
+WDEF_0	1	1	0x0769BC	0x0769EE	0x076E50	testa posição	PtInRgn e PtInRect
+WDEF_0	2	2	0x0769BC	0x0769F0	0x076F26	calcula regiões	RectRgn, OffsetRect e UnionRgn
+WDEF_0	3	3	0x0769BC	0x0769F2	0x076A32	inicializa dados	NewHandle
+WDEF_0	4	4	0x0769BC	0x0769F4	0x076ADE	descarta dados	DisposeHandle
+WDEF_0	5	5	0x0769BC	0x0769F6	0x076FBE	desenha contorno de redimensionamento	FrameRect, MoveTo e LineTo
+WDEF_0	6	6	0x0769BC	0x0769F8	0x077070	desenha indicador de redimensionamento	MoveTo e LineTo, preservando cores
+CDEF_1	0	0	0x079358	0x079386	0x0794C0	desenha controle	RGBForeColor e RGBBackColor no caminho de desenho
+CDEF_1	1	1	0x079358	0x079388	0x0796AC	testa posição	PtInRect e PtInRgn
+CDEF_1	2	2	0x079358	0x07938A	0x07974E	calcula região	CopyRgn
+CDEF_1	3	3	0x079358	0x07938C	0x0797EA	inicializa dados	NewRgn
+CDEF_1	4	4	0x079358	0x07938E	0x0797F6	descarta dados	DisposeHandle
+CDEF_1	5	5	0x079358	0x079390	0x079798	atualiza valor	SetCtlValue
+CDEF_1	6	6	0x079358	0x079392	0x079816	recalcula geometria	InsetRect
+CDEF_1	10	7	0x079358	0x079394	0x079772	calcula região retangular	grava 1 em 23(A6) e chama RectRgn
+CDEF_1	11	8	0x079358	0x079396	0x079782	calcula região pelo caminho compartilhado	grava 1 em 23(A6) e desvia para $079758
+CDEF_0	0	0	0x0799A8	0x0799D8	0x079A0C	desenha controle	EraseRoundRect, GetClip e ClipRect
+CDEF_0	1	1	0x0799A8	0x0799DA	0x079C64	testa posição	PtInRect e retorno de parte 10, 11 ou 254
+CDEF_0	2	2	0x0799A8	0x0799DC	0x079C9C	calcula região	OpenRgn, FrameRoundRect e CloseRgn
+CDEF_0	10	3	0x0799A8	0x0799DE	0x079C96	calcula região pelo caminho compartilhado	grava 1 em 23(A6) e segue para $079C9C
+CDEF_0	11	4	0x0799A8	0x0799E0	0x079C96	calcula região pelo caminho compartilhado	mesmo alvo do seletor bruto 10
+WDEF_1	0	0	0x077218	0x077244	0x0772C0	desenha moldura	FrameRgn e PaintRgn
+WDEF_1	1	1	0x077218	0x077248	0x077532	testa posição	PtInRgn e PtInRect
+WDEF_1	2	2	0x077218	0x07724C	0x0775BE	calcula regiões	OffsetRect e InsetRect

@@ -1,0 +1,18 @@
+start	end_exclusive	classification	evidence
+0x0590B0	0x0590C0	instrucao_remontada	O registro qd em $0597FC aponta para $0590B0. Chama $AB1D com seletor $14 e soma $0100 à resposta.
+0x0590C0	0x0590E2	instrucao_remontada	O registro atlk em $0597F0 aponta para $0590C0. Sob as condições dos testes em $0291 e $01FB, lê o byte 7 do objeto apontado por $02DC.
+0x0590E2	0x059118	instrucao_remontada	O registro tabl em $0597B4 aponta para $0590E2. O laço mantém um contador em D1 e copia uma palavra longa por registro para um handle alocado pelo trap $A122.
+0x059118	0x059146	instrucao_remontada	O registro powr em $059820 aponta para $059118. Compara os endereços de traps e retorna $1F, $10 ou zero.
+0x058FCE	0x058FD2	instrucao_remontada	O seletor cpuf em $059958 aponta para $058FAC. MOVE.L indexa a tabela após validar D1 entre 0 e 11.
+0x058FD8	0x059008	tabela	12 respostas de 32 bits do seletor cpuf, lidas em $058FCE com escala 4.
+0x05902A	0x05904C	instrucao_remontada	Registro kbd em $0597E4. Lê tipo em $021E e procura na lista terminada em zero.
+0x05904C	0x059060	tabela	19 tipos de teclado e terminador zero. LEA em $059034 aponta para a lista.
+0x059060	0x059070	instrucao_remontada	Testa quatro bits de $0B3E e retorna 3 ou 7 pela saída comum $05939E. Registro misc em $05988C.
+0x059070	0x059080	instrucao_remontada	Registro pgsz em $0597A8. Lê o campo +$1E da estrutura obtida pelo campo +$5C de [$02B6].
+0x059214	0x05922C	instrucao_remontada	Registro shal em $0598A4. Testa bit 1 em $240B e extrai os bits 2–4 de $2408.
+0x05922C	0x059248	instrucao_remontada	Registro ser em $0598E0. Extrai dois bits de $2408 e combina o resultado com 7.
+0x059248	0x05925A	instrucao_remontada	Registro opfw em $0598B0. Testa bit 6 em $240B para indicar disponibilidade.
+0x05925A	0x05929A	instrucao_remontada	Registro nreg em $0598BC. Consulta recurso nlib $BFF0 e restaura o seletor de arquivo de recursos ao sair.
+0x0592B8	0x059314	instrucao_remontada	Registro hdwr em $059844. A rotina copia bits de $0DD0 segundo os pares lidos em $0592CA/$0592D0, e completa o resultado com testes de estado.
+0x059314	0x05932C	tabela	Onze pares de índice de bit de destino e índice de origem, seguidos por $FF,$FF. LEA em $0592C2 fornece a base.
+0x05932C	0x059354	instrucao_remontada	Registro idsp em $059A0C. Percorre a lista a partir de $088A e chama $0149C0 até obter uma resposta ou atingir o fim.

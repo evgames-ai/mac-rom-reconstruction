@@ -1,0 +1,6 @@
+driver	entry	rom_offset	symbol
+.ENET	open	0x0FE01C	NuBus_ENET_Open
+.ENET	prime	0x0FEABA	NuBus_ENET_Prime
+.ENET	control	0x0FE4A4	NuBus_ENET_Control
+.ENET	status	0x0FEABA	NuBus_ENET_Status
+.ENET	close	0x0FEA62	NuBus_ENET_Close

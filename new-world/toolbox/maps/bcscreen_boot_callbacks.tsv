@@ -1,0 +1,5 @@
+condition	store	state_offset	target	operation
+bit 1 de $2400 limpo	0x00D1A4	0x6E	0x00D1E4	lê word em A0+$1006
+bit 1 de $2400 limpo	0x00D1A8	0x72	0x00D1EA	grava D0.w em A0+$1006
+bit 1 de $2400 ativo	0x00D1A4	0x6E	0x00D1F0	lê byte no campo +$30 após resolver handle em [$02B6]+$0210
+bit 1 de $2400 ativo	0x00D1A8	0x72	0x00D206	grava D0.b no campo +$30 após resolver handle em [$02B6]+$0210

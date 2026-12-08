@@ -1,0 +1,11 @@
+selector	record	target	target_symbol	classification
+0	0x001418	0x001C00	IGETTIMEOUT	destino_em_codigo
+1	0x00141A	0x001C10	ISETTIMEOUT	destino_em_codigo
+2	0x00141C	0x001C30	IGETWAITFLAGS	destino_em_codigo
+3	0x00141E	0x001C40	ISETWAITFLAGS	destino_em_codigo
+4	0x001420	0x001C60	IDISABLEDYNWAIT	destino_em_codigo
+5	0x001422	0x001C80	IENABLEDYNWAIT	destino_em_codigo
+6	0x001424	0x001CA0	IDISABLEPERMWAIT	destino_em_codigo
+7	0x001426	0x001CC0	IENABLEPERMWAIT	destino_em_codigo
+8	0x001428	0x001418	PC_001418	destino_volta_para_a_tabela
+9	0x00142A	0x001418	PC_001418	destino_volta_para_a_tabela

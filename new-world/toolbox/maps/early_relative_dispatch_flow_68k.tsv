@@ -1,0 +1,41 @@
+instruction	destination	decoded_operand	status
+0x00D014	0x000026	bra.l $26	destino já mapeado
+0x00D06A	0x00D0A4	selector 0 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D06C	0x00D0A4	selector 1 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D06E	0x00D0A4	selector 2 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D070	0x00D0A4	selector 3 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D072	0x00D0A4	selector 4 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D074	0x00D0A4	selector 5 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D076	0x00D0A4	selector 6 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D078	0x00D0A4	selector 7 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D07A	0x00D0A4	selector 8 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D07C	0x00D0A4	selector 9 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D07E	0x00D0A4	selector 10 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D080	0x00D0A4	selector 11 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D082	0x00D0A4	selector 12 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D084	0x00D0A4	selector 13 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D086	0x00D0A4	selector 14 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D088	0x00D0A8	selector 15 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D08A	0x00D0A4	selector 16 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D08C	0x00D0A8	selector 17 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D08E	0x00D0A8	selector 18 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D090	0x00D0A8	selector 19 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D092	0x00D0A8	selector 20 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D094	0x00D0A4	selector 21 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D096	0x00D0A8	selector 22 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D098	0x00D0A8	selector 23 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D09A	0x00D0A8	selector 24 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D09C	0x00D0A8	selector 25 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D09E	0x00D0A8	selector 26 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D0A0	0x00D0A4	selector 27 via selector or bound at 0x00D05E; indexed JMP at 0x00D066	novo destino
+0x00D0A4	0x00D00E	bra.w $d00e	novo destino
+0x013CCA	0x013CDE	selector 0 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CCC	0x013CDE	selector 1 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CCE	0x013D28	selector 2 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CD0	0x013D28	selector 3 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CD2	0x013CDE	selector 4 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CD4	0x013CDE	selector 5 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CD6	0x013D28	selector 6 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CD8	0x013D28	selector 7 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CDA	0x013D28	selector 8 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado
+0x013CDC	0x013CDE	selector 9 via selector or bound at 0x013CBC; indexed JMP at 0x013CC6	destino já mapeado

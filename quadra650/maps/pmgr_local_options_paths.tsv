@@ -1,0 +1,12 @@
+start	end_exclusive	classification	evidence
+0x08A194	0x08A19A	instrucao_remontada	offset em $08A156 lido em $08A186; seletor 0–2 limitado em $08A180
+0x08A19A	0x08A1A0	instrucao_remontada	fallthrough from 0x08a194
+0x08A1A0	0x08A1A2	instrucao_remontada	fallthrough from 0x08a19a
+0x08A1A2	0x08A1A8	instrucao_remontada	offset em $08A156 lido em $08A186; seletor 0–2 limitado em $08A180
+0x08A1A8	0x08A1AA	instrucao_remontada	fallthrough from 0x08a1a2
+0x08A1AA	0x08A1AE	instrucao_remontada	offset em $08A156 lido em $08A186; seletor 0–2 limitado em $08A180
+0x08A1AE	0x08A1B0	instrucao_remontada	fallthrough from 0x08a1aa
+0x08A1B0	0x08A1B4	instrucao_remontada	fallthrough from 0x08a1ae
+0x08A1B4	0x08A1B8	instrucao_remontada	fallthrough from 0x08a1b0
+0x08A1B8	0x08A1BA	instrucao_remontada	fallthrough from 0x08a1b4
+0x08A1BA	0x08A1BC	instrucao_remontada	fallthrough from 0x08a1b8

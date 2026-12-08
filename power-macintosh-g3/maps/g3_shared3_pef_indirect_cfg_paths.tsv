@@ -1,0 +1,194 @@
+section	start	end_exclusive	assembly	evidence
+136bb0-0	0x13ACC8	0x13ACCC	lwz r3,0(r4)	case 0 do BCTR 0x13ACC4, deslocamento em 0x13B418 somado à base 0x13AC94
+136bb0-0	0x13ACCC	0x13ACD0	b .+112	continuação de 0x13ACC8
+136bb0-0	0x13ACD0	0x13ACD4	lwz r3,8(r4)	case 2 do BCTR 0x13ACC4, deslocamento em 0x13B420 somado à base 0x13AC94
+136bb0-0	0x13ACD4	0x13ACD8	b .+104	continuação de 0x13ACD0
+136bb0-0	0x13ACD8	0x13ACDC	lwz r3,12(r4)	case 3 do BCTR 0x13ACC4, deslocamento em 0x13B424 somado à base 0x13AC94
+136bb0-0	0x13ACDC	0x13ACE0	b .+96	continuação de 0x13ACD8
+136bb0-0	0x13ACE0	0x13ACE4	lwz r3,16(r4)	case 8 do BCTR 0x13ACC4, deslocamento em 0x13B438 somado à base 0x13AC94
+136bb0-0	0x13ACE4	0x13ACE8	b .+88	continuação de 0x13ACE0
+136bb0-0	0x13ACE8	0x13ACEC	lwz r3,20(r4)	case 9 do BCTR 0x13ACC4, deslocamento em 0x13B43C somado à base 0x13AC94
+136bb0-0	0x13ACEC	0x13ACF0	b .+80	continuação de 0x13ACE8
+136bb0-0	0x13ACF0	0x13ACF4	lwz r3,24(r4)	case 10 do BCTR 0x13ACC4, deslocamento em 0x13B440 somado à base 0x13AC94
+136bb0-0	0x13ACF4	0x13ACF8	b .+72	continuação de 0x13ACF0
+136bb0-0	0x13ACF8	0x13ACFC	lwz r3,28(r4)	case 11 do BCTR 0x13ACC4, deslocamento em 0x13B444 somado à base 0x13AC94
+136bb0-0	0x13ACFC	0x13AD00	b .+64	continuação de 0x13ACF8
+136bb0-0	0x13AD00	0x13AD04	lwz r3,32(r4)	case 4 do BCTR 0x13ACC4, deslocamento em 0x13B428 somado à base 0x13AC94
+136bb0-0	0x13AD04	0x13AD08	b .+56	continuação de 0x13AD00
+136bb0-0	0x13AD08	0x13AD0C	lwz r3,36(r4)	case 5 do BCTR 0x13ACC4, deslocamento em 0x13B42C somado à base 0x13AC94
+136bb0-0	0x13AD0C	0x13AD10	b .+48	continuação de 0x13AD08
+136bb0-0	0x13AD10	0x13AD14	lwz r3,40(r4)	case 6 do BCTR 0x13ACC4, deslocamento em 0x13B430 somado à base 0x13AC94
+136bb0-0	0x13AD14	0x13AD18	b .+40	continuação de 0x13AD10
+136bb0-0	0x13AD18	0x13AD1C	lwz r3,44(r4)	case 7 do BCTR 0x13ACC4, deslocamento em 0x13B434 somado à base 0x13AC94
+136bb0-0	0x13AD1C	0x13AD20	b .+32	continuação de 0x13AD18
+136bb0-0	0x13AD20	0x13AD24	lwz r3,48(r4)	case 12 do BCTR 0x13ACC4, deslocamento em 0x13B448 somado à base 0x13AC94
+136bb0-0	0x13AD24	0x13AD28	b .+24	continuação de 0x13AD20
+136bb0-0	0x13AD28	0x13AD2C	lwz r3,52(r4)	case 13 do BCTR 0x13ACC4, deslocamento em 0x13B44C somado à base 0x13AC94
+136bb0-0	0x13AD2C	0x13AD30	b .+16	continuação de 0x13AD28
+136bb0-0	0x13AD30	0x13AD34	lwz r3,56(r4)	case 14 do BCTR 0x13ACC4, deslocamento em 0x13B450 somado à base 0x13AC94
+136bb0-0	0x13AD34	0x13AD38	b .+8	continuação de 0x13AD30
+136bb0-0	0x13AD38	0x13AD3C	lwz r3,4(r4)	case 1 do BCTR 0x13ACC4, deslocamento em 0x13B41C somado à base 0x13AC94
+136bb0-0	0x13AD3C	0x13AD40	bclr 20,0,0	continuação de 0x13AD38
+136bb0-0	0x13AD40	0x13AD44	lwz r4,84(r2)	alvo direto de 0x13ADC8
+136bb0-0	0x13AD44	0x13AD48	cntlzw r0,r3	continuação de 0x13AD40
+136bb0-0	0x13AD48	0x13AD4C	lwz r4,0(r4)	continuação de 0x13AD44
+136bb0-0	0x13AD4C	0x13AD50	rlwinm r0,r0,29,3,29	continuação de 0x13AD48
+136bb0-0	0x13AD50	0x13AD54	lwz r5,64(r4)	continuação de 0x13AD4C
+136bb0-0	0x13AD54	0x13AD58	clrrwi r5,r5,4	continuação de 0x13AD50
+136bb0-0	0x13AD58	0x13AD5C	or r0,r5,r0	continuação de 0x13AD54
+136bb0-0	0x13AD5C	0x13AD60	rlwimi r0,r3,4,28,28	continuação de 0x13AD58
+136bb0-0	0x13AD60	0x13AD64	stw r0,64(r4)	continuação de 0x13AD5C
+136bb0-0	0x13AD64	0x13AD68	bclr 20,0,0	continuação de 0x13AD60
+136bb0-0	0x13ADB4	0x13ADB8	lwz r5,84(r2)	case 0 do BCTR 0x13ADB0, deslocamento em 0x13B454 somado à base 0x13AC94
+136bb0-0	0x13ADB8	0x13ADBC	addi r3,r4,0	continuação de 0x13ADB4
+136bb0-0	0x13ADBC	0x13ADC0	lwz r5,0(r5)	continuação de 0x13ADB8
+136bb0-0	0x13ADC0	0x13ADC4	lwz r6,0(r5)	continuação de 0x13ADBC
+136bb0-0	0x13ADC4	0x13ADC8	stw r4,0(r5)	continuação de 0x13ADC0
+136bb0-0	0x13ADC8	0x13ADCC	bl .-136	continuação de 0x13ADC4
+136bb0-0	0x13ADCC	0x13ADD0	b .+568	continuação de 0x13ADC8
+136bb0-0	0x13ADD0	0x13ADD4	lwz r5,84(r2)	case 2 do BCTR 0x13ADB0, deslocamento em 0x13B45C somado à base 0x13AC94
+136bb0-0	0x13ADD4	0x13ADD8	addi r3,r4,0	continuação de 0x13ADD0
+136bb0-0	0x13ADD8	0x13ADDC	lwz r5,0(r5)	continuação de 0x13ADD4
+136bb0-0	0x13ADDC	0x13ADE0	lwz r6,8(r5)	continuação de 0x13ADD8
+136bb0-0	0x13ADE0	0x13ADE4	stw r4,8(r5)	continuação de 0x13ADDC
+136bb0-0	0x13ADE4	0x13ADE8	bl .-164	continuação de 0x13ADE0
+136bb0-0	0x13ADE8	0x13ADEC	b .+540	continuação de 0x13ADE4
+136bb0-0	0x13ADEC	0x13ADF0	lwz r5,84(r2)	case 3 do BCTR 0x13ADB0, deslocamento em 0x13B460 somado à base 0x13AC94
+136bb0-0	0x13ADF0	0x13ADF4	addi r3,r4,0	continuação de 0x13ADEC
+136bb0-0	0x13ADF4	0x13ADF8	lwz r5,0(r5)	continuação de 0x13ADF0
+136bb0-0	0x13ADF8	0x13ADFC	lwz r6,12(r5)	continuação de 0x13ADF4
+136bb0-0	0x13ADFC	0x13AE00	stw r4,12(r5)	continuação de 0x13ADF8
+136bb0-0	0x13AE00	0x13AE04	bl .-192	continuação de 0x13ADFC
+136bb0-0	0x13AE04	0x13AE08	b .+512	continuação de 0x13AE00
+136bb0-0	0x13AE08	0x13AE0C	lwz r5,84(r2)	case 8 do BCTR 0x13ADB0, deslocamento em 0x13B474 somado à base 0x13AC94
+136bb0-0	0x13AE0C	0x13AE10	addi r3,r4,0	continuação de 0x13AE08
+136bb0-0	0x13AE10	0x13AE14	lwz r5,0(r5)	continuação de 0x13AE0C
+136bb0-0	0x13AE14	0x13AE18	lwz r6,16(r5)	continuação de 0x13AE10
+136bb0-0	0x13AE18	0x13AE1C	stw r4,16(r5)	continuação de 0x13AE14
+136bb0-0	0x13AE1C	0x13AE20	bl .-220	continuação de 0x13AE18
+136bb0-0	0x13AE20	0x13AE24	b .+484	continuação de 0x13AE1C
+136bb0-0	0x13AE24	0x13AE28	lwz r5,84(r2)	case 9 do BCTR 0x13ADB0, deslocamento em 0x13B478 somado à base 0x13AC94
+136bb0-0	0x13AE28	0x13AE2C	addi r3,r4,0	continuação de 0x13AE24
+136bb0-0	0x13AE2C	0x13AE30	lwz r5,0(r5)	continuação de 0x13AE28
+136bb0-0	0x13AE30	0x13AE34	lwz r6,20(r5)	continuação de 0x13AE2C
+136bb0-0	0x13AE34	0x13AE38	stw r4,20(r5)	continuação de 0x13AE30
+136bb0-0	0x13AE38	0x13AE3C	bl .-248	continuação de 0x13AE34
+136bb0-0	0x13AE3C	0x13AE40	b .+456	continuação de 0x13AE38
+136bb0-0	0x13AE40	0x13AE44	lwz r5,84(r2)	case 10 do BCTR 0x13ADB0, deslocamento em 0x13B47C somado à base 0x13AC94
+136bb0-0	0x13AE44	0x13AE48	addi r3,r4,0	continuação de 0x13AE40
+136bb0-0	0x13AE48	0x13AE4C	lwz r5,0(r5)	continuação de 0x13AE44
+136bb0-0	0x13AE4C	0x13AE50	lwz r6,24(r5)	continuação de 0x13AE48
+136bb0-0	0x13AE50	0x13AE54	stw r4,24(r5)	continuação de 0x13AE4C
+136bb0-0	0x13AE54	0x13AE58	bl .-276	continuação de 0x13AE50
+136bb0-0	0x13AE58	0x13AE5C	b .+428	continuação de 0x13AE54
+136bb0-0	0x13AE5C	0x13AE60	lwz r5,84(r2)	case 11 do BCTR 0x13ADB0, deslocamento em 0x13B480 somado à base 0x13AC94
+136bb0-0	0x13AE60	0x13AE64	addi r3,r4,0	continuação de 0x13AE5C
+136bb0-0	0x13AE64	0x13AE68	lwz r5,0(r5)	continuação de 0x13AE60
+136bb0-0	0x13AE68	0x13AE6C	lwz r6,28(r5)	continuação de 0x13AE64
+136bb0-0	0x13AE6C	0x13AE70	stw r4,28(r5)	continuação de 0x13AE68
+136bb0-0	0x13AE70	0x13AE74	bl .-304	continuação de 0x13AE6C
+136bb0-0	0x13AE74	0x13AE78	b .+400	continuação de 0x13AE70
+136bb0-0	0x13AE78	0x13AE7C	lwz r5,84(r2)	case 4 do BCTR 0x13ADB0, deslocamento em 0x13B464 somado à base 0x13AC94
+136bb0-0	0x13AE7C	0x13AE80	addi r3,r4,0	continuação de 0x13AE78
+136bb0-0	0x13AE80	0x13AE84	lwz r5,0(r5)	continuação de 0x13AE7C
+136bb0-0	0x13AE84	0x13AE88	lwz r6,32(r5)	continuação de 0x13AE80
+136bb0-0	0x13AE88	0x13AE8C	stw r4,32(r5)	continuação de 0x13AE84
+136bb0-0	0x13AE8C	0x13AE90	bl .-332	continuação de 0x13AE88
+136bb0-0	0x13AE90	0x13AE94	b .+372	continuação de 0x13AE8C
+136bb0-0	0x13AE94	0x13AE98	lwz r5,84(r2)	case 5 do BCTR 0x13ADB0, deslocamento em 0x13B468 somado à base 0x13AC94
+136bb0-0	0x13AE98	0x13AE9C	addi r3,r4,0	continuação de 0x13AE94
+136bb0-0	0x13AE9C	0x13AEA0	lwz r5,0(r5)	continuação de 0x13AE98
+136bb0-0	0x13AEA0	0x13AEA4	lwz r6,36(r5)	continuação de 0x13AE9C
+136bb0-0	0x13AEA4	0x13AEA8	stw r4,36(r5)	continuação de 0x13AEA0
+136bb0-0	0x13AEA8	0x13AEAC	bl .-360	continuação de 0x13AEA4
+136bb0-0	0x13AEAC	0x13AEB0	b .+344	continuação de 0x13AEA8
+136bb0-0	0x13AEB0	0x13AEB4	lwz r5,84(r2)	case 6 do BCTR 0x13ADB0, deslocamento em 0x13B46C somado à base 0x13AC94
+136bb0-0	0x13AEB4	0x13AEB8	addi r3,r4,0	continuação de 0x13AEB0
+136bb0-0	0x13AEB8	0x13AEBC	lwz r5,0(r5)	continuação de 0x13AEB4
+136bb0-0	0x13AEBC	0x13AEC0	lwz r6,40(r5)	continuação de 0x13AEB8
+136bb0-0	0x13AEC0	0x13AEC4	stw r4,40(r5)	continuação de 0x13AEBC
+136bb0-0	0x13AEC4	0x13AEC8	bl .-388	continuação de 0x13AEC0
+136bb0-0	0x13AEC8	0x13AECC	b .+316	continuação de 0x13AEC4
+136bb0-0	0x13AECC	0x13AED0	lwz r5,84(r2)	case 7 do BCTR 0x13ADB0, deslocamento em 0x13B470 somado à base 0x13AC94
+136bb0-0	0x13AED0	0x13AED4	addi r3,r4,0	continuação de 0x13AECC
+136bb0-0	0x13AED4	0x13AED8	lwz r5,0(r5)	continuação de 0x13AED0
+136bb0-0	0x13AED8	0x13AEDC	lwz r6,44(r5)	continuação de 0x13AED4
+136bb0-0	0x13AEDC	0x13AEE0	stw r4,44(r5)	continuação de 0x13AED8
+136bb0-0	0x13AEE0	0x13AEE4	bl .-416	continuação de 0x13AEDC
+136bb0-0	0x13AEE4	0x13AEE8	b .+288	continuação de 0x13AEE0
+136bb0-0	0x13AEE8	0x13AEEC	lwz r5,84(r2)	case 12 do BCTR 0x13ADB0, deslocamento em 0x13B484 somado à base 0x13AC94
+136bb0-0	0x13AEEC	0x13AEF0	addi r3,r4,0	continuação de 0x13AEE8
+136bb0-0	0x13AEF0	0x13AEF4	lwz r5,0(r5)	continuação de 0x13AEEC
+136bb0-0	0x13AEF4	0x13AEF8	lwz r6,48(r5)	continuação de 0x13AEF0
+136bb0-0	0x13AEF8	0x13AEFC	stw r4,48(r5)	continuação de 0x13AEF4
+136bb0-0	0x13AEFC	0x13AF00	bl .-444	continuação de 0x13AEF8
+136bb0-0	0x13AF00	0x13AF04	b .+260	continuação de 0x13AEFC
+136bb0-0	0x13AF04	0x13AF08	lwz r5,84(r2)	case 13 do BCTR 0x13ADB0, deslocamento em 0x13B488 somado à base 0x13AC94
+136bb0-0	0x13AF08	0x13AF0C	addi r3,r4,0	continuação de 0x13AF04
+136bb0-0	0x13AF0C	0x13AF10	lwz r5,0(r5)	continuação de 0x13AF08
+136bb0-0	0x13AF10	0x13AF14	lwz r6,52(r5)	continuação de 0x13AF0C
+136bb0-0	0x13AF14	0x13AF18	stw r4,52(r5)	continuação de 0x13AF10
+136bb0-0	0x13AF18	0x13AF1C	bl .-472	continuação de 0x13AF14
+136bb0-0	0x13AF1C	0x13AF20	b .+232	continuação de 0x13AF18
+136bb0-0	0x13AF20	0x13AF24	lwz r5,84(r2)	case 14 do BCTR 0x13ADB0, deslocamento em 0x13B48C somado à base 0x13AC94
+136bb0-0	0x13AF24	0x13AF28	addi r3,r4,0	continuação de 0x13AF20
+136bb0-0	0x13AF28	0x13AF2C	lwz r5,0(r5)	continuação de 0x13AF24
+136bb0-0	0x13AF2C	0x13AF30	lwz r6,56(r5)	continuação de 0x13AF28
+136bb0-0	0x13AF30	0x13AF34	stw r4,56(r5)	continuação de 0x13AF2C
+136bb0-0	0x13AF34	0x13AF38	bl .-500	continuação de 0x13AF30
+136bb0-0	0x13AF38	0x13AF3C	b .+204	continuação de 0x13AF34
+136bb0-0	0x13AF3C	0x13AF40	lwz r3,84(r2)	case 16 do BCTR 0x13ADB0, deslocamento em 0x13B494 somado à base 0x13AC94
+136bb0-0	0x13AF40	0x13AF44	lwz r3,0(r3)	continuação de 0x13AF3C
+136bb0-0	0x13AF44	0x13AF48	lwz r6,64(r3)	continuação de 0x13AF40
+136bb0-0	0x13AF48	0x13AF4C	clrrwi r5,r6,1	continuação de 0x13AF44
+136bb0-0	0x13AF4C	0x13AF50	or r5,r5,r4	continuação de 0x13AF48
+136bb0-0	0x13AF50	0x13AF54	stw r5,64(r3)	continuação de 0x13AF4C
+136bb0-0	0x13AF54	0x13AF58	clrlwi r6,r6,31	continuação de 0x13AF50
+136bb0-0	0x13AF58	0x13AF5C	b .+172	continuação de 0x13AF54
+136bb0-0	0x13AF5C	0x13AF60	lwz r3,84(r2)	case 17 do BCTR 0x13ADB0, deslocamento em 0x13B498 somado à base 0x13AC94
+136bb0-0	0x13AF60	0x13AF64	slwi r5,r4,1	continuação de 0x13AF5C
+136bb0-0	0x13AF64	0x13AF68	lwz r3,0(r3)	continuação de 0x13AF60
+136bb0-0	0x13AF68	0x13AF6C	lwz r6,64(r3)	continuação de 0x13AF64
+136bb0-0	0x13AF6C	0x13AF70	rlwinm r4,r6,0,31,29	continuação de 0x13AF68
+136bb0-0	0x13AF70	0x13AF74	or r5,r4,r5	continuação de 0x13AF6C
+136bb0-0	0x13AF74	0x13AF78	stw r5,64(r3)	continuação de 0x13AF70
+136bb0-0	0x13AF78	0x13AF7C	rlwinm r6,r6,31,31,31	continuação de 0x13AF74
+136bb0-0	0x13AF7C	0x13AF80	b .+136	continuação de 0x13AF78
+136bb0-0	0x13AF80	0x13AF84	lwz r3,84(r2)	case 18 do BCTR 0x13ADB0, deslocamento em 0x13B49C somado à base 0x13AC94
+136bb0-0	0x13AF84	0x13AF88	slwi r5,r4,2	continuação de 0x13AF80
+136bb0-0	0x13AF88	0x13AF8C	lwz r3,0(r3)	continuação de 0x13AF84
+136bb0-0	0x13AF8C	0x13AF90	lwz r6,64(r3)	continuação de 0x13AF88
+136bb0-0	0x13AF90	0x13AF94	rlwinm r4,r6,0,30,28	continuação de 0x13AF8C
+136bb0-0	0x13AF94	0x13AF98	or r5,r4,r5	continuação de 0x13AF90
+136bb0-0	0x13AF98	0x13AF9C	stw r5,64(r3)	continuação de 0x13AF94
+136bb0-0	0x13AF9C	0x13AFA0	rlwinm r6,r6,30,31,31	continuação de 0x13AF98
+136bb0-0	0x13AFA0	0x13AFA4	b .+100	continuação de 0x13AF9C
+136bb0-0	0x13AFA4	0x13AFA8	lwz r3,84(r2)	case 19 do BCTR 0x13ADB0, deslocamento em 0x13B4A0 somado à base 0x13AC94
+136bb0-0	0x13AFA8	0x13AFAC	slwi r5,r4,3	continuação de 0x13AFA4
+136bb0-0	0x13AFAC	0x13AFB0	lwz r3,0(r3)	continuação de 0x13AFA8
+136bb0-0	0x13AFB0	0x13AFB4	lwz r6,64(r3)	continuação de 0x13AFAC
+136bb0-0	0x13AFB4	0x13AFB8	rlwinm r4,r6,0,29,27	continuação de 0x13AFB0
+136bb0-0	0x13AFB8	0x13AFBC	or r5,r4,r5	continuação de 0x13AFB4
+136bb0-0	0x13AFBC	0x13AFC0	stw r5,64(r3)	continuação de 0x13AFB8
+136bb0-0	0x13AFC0	0x13AFC4	rlwinm r6,r6,29,31,31	continuação de 0x13AFBC
+136bb0-0	0x13AFC4	0x13AFC8	b .+64	continuação de 0x13AFC0
+136bb0-0	0x13AFC8	0x13AFCC	lwz r3,84(r2)	case 20 do BCTR 0x13ADB0, deslocamento em 0x13B4A4 somado à base 0x13AC94
+136bb0-0	0x13AFCC	0x13AFD0	slwi r5,r4,4	continuação de 0x13AFC8
+136bb0-0	0x13AFD0	0x13AFD4	lwz r3,0(r3)	continuação de 0x13AFCC
+136bb0-0	0x13AFD4	0x13AFD8	lwz r6,64(r3)	continuação de 0x13AFD0
+136bb0-0	0x13AFD8	0x13AFDC	rlwinm r4,r6,0,28,26	continuação de 0x13AFD4
+136bb0-0	0x13AFDC	0x13AFE0	or r5,r4,r5	continuação de 0x13AFD8
+136bb0-0	0x13AFE0	0x13AFE4	stw r5,64(r3)	continuação de 0x13AFDC
+136bb0-0	0x13AFE4	0x13AFE8	rlwinm r6,r6,28,31,31	continuação de 0x13AFE0
+136bb0-0	0x13AFE8	0x13AFEC	b .+28	continuação de 0x13AFE4
+136bb0-0	0x13AFEC	0x13AFF0	lwz r5,84(r2)	case 1 do BCTR 0x13ADB0, deslocamento em 0x13B458 somado à base 0x13AC94
+136bb0-0	0x13AFF0	0x13AFF4	addi r3,r4,0	continuação de 0x13AFEC
+136bb0-0	0x13AFF4	0x13AFF8	lwz r5,0(r5)	continuação de 0x13AFF0
+136bb0-0	0x13AFF8	0x13AFFC	lwz r6,4(r5)	continuação de 0x13AFF4
+136bb0-0	0x13AFFC	0x13B000	stw r4,4(r5)	continuação de 0x13AFF8
+136bb0-0	0x13B000	0x13B004	bl .-704	continuação de 0x13AFFC
+136bb0-0	0x13B004	0x13B008	lwz r12,72(r1)	case 15 do BCTR 0x13ADB0, deslocamento em 0x13B490 somado à base 0x13AC94
+136bb0-0	0x13B008	0x13B00C	addic r1,r1,64	continuação de 0x13B004
+136bb0-0	0x13B00C	0x13B010	mtlr r12	continuação de 0x13B008
+136bb0-0	0x13B010	0x13B014	addi r3,r6,0	continuação de 0x13B00C
+136bb0-0	0x13B014	0x13B018	bclr 20,0,0	continuação de 0x13B010

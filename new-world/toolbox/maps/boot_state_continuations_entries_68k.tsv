@@ -1,0 +1,8 @@
+new_world_entry	table_entry	evidence
+0x009820	0x00981E	selector fallthrough via Continuation restores A0, transfer through A1
+0x009822	0x009820	selector via-a via Same register capture routine in G3 at 0x006F2E; caller unproved
+0x00984A	0x009848	selector via-b via Same register capture routine in G3 at 0x006F56; caller unproved
+0x009876	0x009874	selector state via Same routine in G3 at 0x006F82; caller unproved
+0x0098EC	0x0098EA	selector fpu via Fallthrough of BEQ after test of bit 12 at 0x0098E4
+0x0098F6	0x0098F4	selector mmu040 via Exact G3 state-capture sequence; caller unproved
+0x00993A	0x009938	selector mmu030 via Exact G3 state-capture sequence; caller unproved

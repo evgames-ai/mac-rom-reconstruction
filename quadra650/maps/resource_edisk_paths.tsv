@@ -1,0 +1,455 @@
+start	end_exclusive	classification	evidence
+0x0E751A	0x0E752A	tabela	LEA em $0E78DC; entradas com deslocamento relativo ao fim da entrada e csCode, lidos em $0E78EC–$0E78F6
+0x0E752A	0x0E754A	tabela	LEA em $0E78D6; entradas com deslocamento relativo ao fim da entrada e csCode, lidos em $0E78EC–$0E78F6
+0x0E75B0	0x0E75B6	instrucao_remontada	chamada através de vetor em $0DBC no fluxo do driver
+0x0E75C6	0x0E75CC	instrucao_remontada	chamada através de vetor em $0DBC no fluxo do driver
+0x0E77BE	0x0E77C4	instrucao_remontada	chamada através de vetor em $0DBC no fluxo do driver
+0x0E77CE	0x0E77D0	instrucao_remontada	desvio direto em 0x0E7818
+0x0E77D0	0x0E77D2	instrucao_remontada	continuação de 0x0E77CE
+0x0E77D2	0x0E77D4	instrucao_remontada	continuação de 0x0E77D0
+0x0E77D4	0x0E77D6	instrucao_remontada	desvio direto em 0x0E77FE
+0x0E77D6	0x0E77D8	instrucao_remontada	continuação de 0x0E77D4
+0x0E77D8	0x0E77DA	instrucao_remontada	continuação de 0x0E77D6
+0x0E77DA	0x0E77E0	instrucao_remontada	continuação de 0x0E77D8
+0x0E77E0	0x0E77E2	instrucao_remontada	continuação de 0x0E77DA
+0x0E77E2	0x0E77E6	instrucao_remontada	continuação de 0x0E77E0
+0x0E77E6	0x0E77E8	instrucao_remontada	continuação de 0x0E77E2
+0x0E77F8	0x0E77FA	instrucao_remontada	entrada no seletor de transferência em 0x0E78D0 e JMP (A5) em $0E77CC
+0x0E77FA	0x0E77FC	trap_line_a	continuação de 0x0E77F8
+0x0E77FC	0x0E77FE	instrucao_remontada	continuação de 0x0E77FA
+0x0E77FE	0x0E7800	instrucao_remontada	continuação de 0x0E77FC
+0x0E7800	0x0E7802	instrucao_remontada	entrada no seletor de transferência em 0x0E78BA e JMP (A5) em $0E77CC
+0x0E7802	0x0E7804	instrucao_remontada	continuação de 0x0E7800
+0x0E7804	0x0E7806	instrucao_remontada	continuação de 0x0E7802
+0x0E7806	0x0E7808	instrucao_remontada	continuação de 0x0E7804
+0x0E7808	0x0E780A	instrucao_remontada	continuação de 0x0E7806
+0x0E780A	0x0E780C	instrucao_remontada	continuação de 0x0E7808
+0x0E780C	0x0E780E	instrucao_remontada	continuação de 0x0E780A
+0x0E780E	0x0E7810	instrucao_remontada	continuação de 0x0E780C
+0x0E7810	0x0E7812	instrucao_remontada	continuação de 0x0E780E
+0x0E7812	0x0E7816	instrucao_remontada	continuação de 0x0E7810
+0x0E7816	0x0E7818	instrucao_remontada	desvio direto em 0x0E7880
+0x0E7818	0x0E781A	instrucao_remontada	continuação de 0x0E7816
+0x0E781A	0x0E781C	instrucao_remontada	continuação de 0x0E7818
+0x0E781C	0x0E781E	instrucao_remontada	continuação de 0x0E781A
+0x0E781E	0x0E7820	instrucao_remontada	entrada no seletor de transferência em 0x0E78BE e JMP (A5) em $0E77CC
+0x0E7820	0x0E7822	instrucao_remontada	continuação de 0x0E781E
+0x0E7822	0x0E7824	instrucao_remontada	continuação de 0x0E7820
+0x0E7824	0x0E7826	instrucao_remontada	continuação de 0x0E7822
+0x0E7826	0x0E7828	instrucao_remontada	continuação de 0x0E7824
+0x0E7828	0x0E782A	instrucao_remontada	continuação de 0x0E7826
+0x0E782A	0x0E782C	instrucao_remontada	continuação de 0x0E7828
+0x0E782C	0x0E782E	instrucao_remontada	continuação de 0x0E782A
+0x0E782E	0x0E7830	instrucao_remontada	continuação de 0x0E782C
+0x0E7830	0x0E7832	instrucao_remontada	continuação de 0x0E782E
+0x0E7832	0x0E7836	instrucao_remontada	continuação de 0x0E7830
+0x0E7836	0x0E783A	instrucao_remontada	continuação de 0x0E7832
+0x0E783A	0x0E783C	instrucao_remontada	continuação de 0x0E7836
+0x0E783C	0x0E783E	instrucao_remontada	continuação de 0x0E783A
+0x0E783E	0x0E7842	instrucao_remontada	entrada no seletor de transferência em 0x0E78C4 e JMP (A5) em $0E77CC
+0x0E7842	0x0E7844	instrucao_remontada	entrada no seletor de transferência em 0x0E78C2 e JMP (A5) em $0E77CC
+0x0E7844	0x0E7846	instrucao_remontada	continuação de 0x0E7842
+0x0E7846	0x0E7848	instrucao_remontada	continuação de 0x0E7844
+0x0E7848	0x0E784A	instrucao_remontada	continuação de 0x0E7846
+0x0E784A	0x0E784E	instrucao_remontada	continuação de 0x0E7848
+0x0E784E	0x0E7850	instrucao_remontada	continuação de 0x0E784A
+0x0E7850	0x0E7852	instrucao_remontada	continuação de 0x0E784E
+0x0E7852	0x0E7854	instrucao_remontada	continuação de 0x0E7850
+0x0E7854	0x0E7858	instrucao_remontada	entrada no seletor de transferência em 0x0E78C6 e JMP (A5) em $0E77CC
+0x0E7858	0x0E785A	instrucao_remontada	continuação de 0x0E7854
+0x0E785A	0x0E785C	instrucao_remontada	continuação de 0x0E7858
+0x0E785C	0x0E785E	instrucao_remontada	continuação de 0x0E785A
+0x0E785E	0x0E7860	instrucao_remontada	continuação de 0x0E785C
+0x0E7860	0x0E7862	instrucao_remontada	entrada no seletor de transferência em 0x0E78C8 e JMP (A5) em $0E77CC
+0x0E7862	0x0E7864	instrucao_remontada	continuação de 0x0E7860
+0x0E7864	0x0E7868	instrucao_remontada	ADDQ #4 em $0E7860 muda A5 de $0E7860 para $0E7864; JMP (A5) em $0E785E
+0x0E7868	0x0E786A	instrucao_remontada	LEA em $0E7854 e JMP (A5) em $0E785E
+0x0E786A	0x0E786C	instrucao_remontada	continuação de 0x0E7868
+0x0E786C	0x0E786E	instrucao_remontada	continuação de 0x0E786A
+0x0E786E	0x0E7870	instrucao_remontada	continuação de 0x0E786C
+0x0E7870	0x0E7872	instrucao_remontada	continuação de 0x0E786E
+0x0E7872	0x0E7874	instrucao_remontada	continuação de 0x0E7870
+0x0E7874	0x0E7876	instrucao_remontada	continuação de 0x0E7872
+0x0E7876	0x0E787A	instrucao_remontada	continuação de 0x0E7874
+0x0E787A	0x0E787C	instrucao_remontada	continuação de 0x0E7876
+0x0E787C	0x0E7880	instrucao_remontada	desvio direto em 0x0E784E
+0x0E7880	0x0E7882	instrucao_remontada	continuação de 0x0E787C
+0x0E7882	0x0E7884	instrucao_remontada	entrada no seletor de transferência em 0x0E78CA e JMP (A5) em $0E77CC
+0x0E7884	0x0E7886	instrucao_remontada	continuação de 0x0E7882
+0x0E7886	0x0E7888	instrucao_remontada	continuação de 0x0E7884
+0x0E7888	0x0E788A	instrucao_remontada	continuação de 0x0E7886
+0x0E788A	0x0E788C	instrucao_remontada	continuação de 0x0E7888
+0x0E788C	0x0E788E	instrucao_remontada	continuação de 0x0E788A
+0x0E788E	0x0E7890	instrucao_remontada	continuação de 0x0E788C
+0x0E7890	0x0E7892	instrucao_remontada	continuação de 0x0E788E
+0x0E7892	0x0E7894	instrucao_remontada	continuação de 0x0E7890
+0x0E7894	0x0E7898	instrucao_remontada	continuação de 0x0E7892
+0x0E7898	0x0E789A	instrucao_remontada	continuação de 0x0E7894
+0x0E789A	0x0E789E	instrucao_remontada	continuação de 0x0E7898
+0x0E789E	0x0E78A0	instrucao_remontada	entrada no seletor de transferência em 0x0E78CE e JMP (A5) em $0E77CC
+0x0E78A0	0x0E78A2	instrucao_remontada	continuação de 0x0E789E
+0x0E78A2	0x0E78A4	instrucao_remontada	continuação de 0x0E78A0
+0x0E78A4	0x0E78A6	instrucao_remontada	continuação de 0x0E78A2
+0x0E78A6	0x0E78A8	instrucao_remontada	continuação de 0x0E78A4
+0x0E78A8	0x0E78AA	instrucao_remontada	continuação de 0x0E78A6
+0x0E78AA	0x0E78AC	instrucao_remontada	continuação de 0x0E78A8
+0x0E78AC	0x0E78AE	instrucao_remontada	continuação de 0x0E78AA
+0x0E78AE	0x0E78B0	instrucao_remontada	continuação de 0x0E78AC
+0x0E78B0	0x0E78B2	instrucao_remontada	continuação de 0x0E78AE
+0x0E78B2	0x0E78B4	instrucao_remontada	continuação de 0x0E78B0
+0x0E78B4	0x0E78B8	instrucao_remontada	continuação de 0x0E78B2
+0x0E78B8	0x0E78BA	instrucao_remontada	continuação de 0x0E78B4
+0x0E78BA	0x0E78D2	tabela	LEA em $0E77A2, ADDA.W indexado em $0E77A6 e JMP (A5) em $0E77CC
+0x0E7902	0x0E7904	preenchimento	dois zeros antes do primeiro destino CONTROL
+0x0E7904	0x0E790A	instrucao_remontada	entrada control 0x0001 em 0x0E752A e despacho em $0E78EC–$0E78FA
+0x0E790A	0x0E790C	instrucao_remontada	continuação de 0x0E7904
+0x0E790C	0x0E790E	instrucao_remontada	continuação de 0x0E790A
+0x0E790E	0x0E7910	instrucao_remontada	entrada control 0x0007 em 0x0E7536 e despacho em $0E78EC–$0E78FA
+0x0E7910	0x0E7912	instrucao_remontada	continuação de 0x0E790E
+0x0E7912	0x0E7918	instrucao_remontada	continuação de 0x0E7910
+0x0E7918	0x0E791C	instrucao_remontada	continuação de 0x0E7912
+0x0E791C	0x0E791E	instrucao_remontada	continuação de 0x0E7918
+0x0E791E	0x0E7920	instrucao_remontada	continuação de 0x0E791C
+0x0E7920	0x0E7922	instrucao_remontada	continuação de 0x0E791E
+0x0E7922	0x0E7924	instrucao_remontada	continuação de 0x0E7920
+0x0E7924	0x0E7928	instrucao_remontada	continuação de 0x0E7922
+0x0E7928	0x0E792A	instrucao_remontada	desvio direto em 0x0E791C
+0x0E792A	0x0E792C	instrucao_remontada	desvio direto em 0x0E7910
+0x0E792C	0x0E7930	instrucao_remontada	entrada control 0x0006 em 0x0E7532 e despacho em $0E78EC–$0E78FA
+0x0E7930	0x0E7932	instrucao_remontada	continuação de 0x0E792C
+0x0E7932	0x0E7936	instrucao_remontada	continuação de 0x0E7930
+0x0E7936	0x0E7938	instrucao_remontada	continuação de 0x0E7932
+0x0E7938	0x0E793A	trap_line_a	continuação de 0x0E7936
+0x0E793A	0x0E793C	instrucao_remontada	continuação de 0x0E7938
+0x0E793C	0x0E7940	instrucao_remontada	continuação de 0x0E793A
+0x0E7940	0x0E7942	instrucao_remontada	continuação de 0x0E793C
+0x0E7942	0x0E7948	instrucao_remontada	continuação de 0x0E7940
+0x0E7948	0x0E794A	instrucao_remontada	continuação de 0x0E7942
+0x0E794A	0x0E794C	instrucao_remontada	continuação de 0x0E7948
+0x0E794C	0x0E794E	instrucao_remontada	continuação de 0x0E794A
+0x0E794E	0x0E7950	instrucao_remontada	continuação de 0x0E794C
+0x0E7950	0x0E7952	instrucao_remontada	continuação de 0x0E794E
+0x0E7952	0x0E7954	instrucao_remontada	continuação de 0x0E7950
+0x0E7954	0x0E795A	instrucao_remontada	continuação de 0x0E7952
+0x0E795A	0x0E795C	instrucao_remontada	continuação de 0x0E7954
+0x0E795C	0x0E7960	instrucao_remontada	continuação de 0x0E795A
+0x0E7960	0x0E7962	instrucao_remontada	continuação de 0x0E795C
+0x0E7962	0x0E7964	trap_line_a	continuação de 0x0E7960
+0x0E7964	0x0E7966	instrucao_remontada	continuação de 0x0E7962
+0x0E7966	0x0E7968	instrucao_remontada	continuação de 0x0E7964
+0x0E7968	0x0E796A	instrucao_remontada	desvio direto em 0x0E794E
+0x0E796A	0x0E796E	instrucao_remontada	continuação de 0x0E7968
+0x0E796E	0x0E7970	instrucao_remontada	continuação de 0x0E796A
+0x0E7970	0x0E7974	instrucao_remontada	continuação de 0x0E796E
+0x0E7974	0x0E7976	instrucao_remontada	continuação de 0x0E7970
+0x0E7976	0x0E797C	instrucao_remontada	continuação de 0x0E7974
+0x0E797C	0x0E797E	instrucao_remontada	continuação de 0x0E7976
+0x0E797E	0x0E7980	instrucao_remontada	continuação de 0x0E797C
+0x0E7980	0x0E7982	instrucao_remontada	continuação de 0x0E797E
+0x0E7982	0x0E7984	instrucao_remontada	desvio direto em 0x0E797E
+0x0E7984	0x0E7986	instrucao_remontada	continuação de 0x0E7982
+0x0E7986	0x0E7988	instrucao_remontada	continuação de 0x0E7984
+0x0E7988	0x0E798A	instrucao_remontada	continuação de 0x0E7986
+0x0E798A	0x0E798C	instrucao_remontada	continuação de 0x0E7988
+0x0E798C	0x0E798E	instrucao_remontada	desvio direto em 0x0E7998
+0x0E798E	0x0E7990	instrucao_remontada	continuação de 0x0E798C
+0x0E7990	0x0E7994	instrucao_remontada	continuação de 0x0E798E
+0x0E7994	0x0E7996	instrucao_remontada	continuação de 0x0E7990
+0x0E7996	0x0E7998	instrucao_remontada	desvio direto em 0x0E7986
+0x0E7998	0x0E799A	instrucao_remontada	continuação de 0x0E7996
+0x0E799A	0x0E799C	instrucao_remontada	desvio direto em 0x0E7952
+0x0E799C	0x0E799E	instrucao_remontada	continuação de 0x0E799A
+0x0E799E	0x0E79A4	instrucao_remontada	continuação de 0x0E799C
+0x0E79A4	0x0E79A6	instrucao_remontada	continuação de 0x0E799E
+0x0E79A6	0x0E79AA	instrucao_remontada	continuação de 0x0E79A4
+0x0E79AA	0x0E79AC	instrucao_remontada	continuação de 0x0E79A6
+0x0E79AC	0x0E79AE	instrucao_remontada	desvio direto em 0x0E792C
+0x0E79AE	0x0E79B0	instrucao_remontada	entrada control 0x0005 em 0x0E752E e despacho em $0E78EC–$0E78FA
+0x0E79B0	0x0E79B4	instrucao_remontada	continuação de 0x0E79AE
+0x0E79B4	0x0E79B6	instrucao_remontada	continuação de 0x0E79B0
+0x0E79B6	0x0E79BC	instrucao_remontada	continuação de 0x0E79B4
+0x0E79BC	0x0E79BE	instrucao_remontada	continuação de 0x0E79B6
+0x0E79BE	0x0E79C0	instrucao_remontada	continuação de 0x0E79BC
+0x0E79C0	0x0E79C6	instrucao_remontada	continuação de 0x0E79BE
+0x0E79C6	0x0E79C8	instrucao_remontada	continuação de 0x0E79C0
+0x0E79C8	0x0E79CA	instrucao_remontada	continuação de 0x0E79C6
+0x0E79CA	0x0E79CC	instrucao_remontada	continuação de 0x0E79C8
+0x0E79CC	0x0E79CE	instrucao_remontada	continuação de 0x0E79CA
+0x0E79CE	0x0E79D0	instrucao_remontada	continuação de 0x0E79CC
+0x0E79D0	0x0E79D2	instrucao_remontada	continuação de 0x0E79CE
+0x0E79D2	0x0E79D4	instrucao_remontada	continuação de 0x0E79D0
+0x0E79D4	0x0E79D6	instrucao_remontada	continuação de 0x0E79D2
+0x0E79D6	0x0E79D8	instrucao_remontada	continuação de 0x0E79D4
+0x0E79D8	0x0E79DC	instrucao_remontada	continuação de 0x0E79D6
+0x0E79DC	0x0E79DE	instrucao_remontada	continuação de 0x0E79D8
+0x0E79DE	0x0E79E0	instrucao_remontada	continuação de 0x0E79DC
+0x0E79E0	0x0E79E2	instrucao_remontada	continuação de 0x0E79DE
+0x0E79E2	0x0E79E4	instrucao_remontada	desvio direto em 0x0E79BE
+0x0E79E4	0x0E79E6	instrucao_remontada	continuação de 0x0E79E2
+0x0E79E6	0x0E79EC	instrucao_remontada	continuação de 0x0E79E4
+0x0E79EC	0x0E79EE	instrucao_remontada	continuação de 0x0E79E6
+0x0E79EE	0x0E79F0	instrucao_remontada	continuação de 0x0E79EC
+0x0E79F0	0x0E79F2	instrucao_remontada	entrada status 0x0006 em 0x0E751A e despacho em $0E78EC–$0E78FA
+0x0E79F2	0x0E79F4	instrucao_remontada	continuação de 0x0E79F0
+0x0E79F4	0x0E79F6	instrucao_remontada	continuação de 0x0E79F2
+0x0E79F6	0x0E79F8	instrucao_remontada	continuação de 0x0E79F4
+0x0E79F8	0x0E79FC	instrucao_remontada	continuação de 0x0E79F6
+0x0E79FC	0x0E79FE	instrucao_remontada	continuação de 0x0E79F8
+0x0E79FE	0x0E7A02	instrucao_remontada	continuação de 0x0E79FC
+0x0E7A02	0x0E7A04	instrucao_remontada	continuação de 0x0E79FE
+0x0E7A04	0x0E7A06	instrucao_remontada	continuação de 0x0E7A02
+0x0E7A06	0x0E7A0C	instrucao_remontada	continuação de 0x0E7A04
+0x0E7A0C	0x0E7A0E	instrucao_remontada	continuação de 0x0E7A06
+0x0E7A0E	0x0E7A10	instrucao_remontada	desvio direto em 0x0E79F0
+0x0E7A10	0x0E7A12	instrucao_remontada	entrada status 0x0008 em 0x0E751E e despacho em $0E78EC–$0E78FA
+0x0E7A12	0x0E7A14	instrucao_remontada	continuação de 0x0E7A10
+0x0E7A14	0x0E7A16	instrucao_remontada	continuação de 0x0E7A12
+0x0E7A16	0x0E7A18	instrucao_remontada	continuação de 0x0E7A14
+0x0E7A18	0x0E7A1C	instrucao_remontada	continuação de 0x0E7A16
+0x0E7A1C	0x0E7A1E	instrucao_remontada	continuação de 0x0E7A18
+0x0E7A1E	0x0E7A20	trap_line_a	continuação de 0x0E7A1C
+0x0E7A20	0x0E7A22	instrucao_remontada	desvio direto em 0x0E7A12
+0x0E7A22	0x0E7A26	instrucao_remontada	entrada status 0x4544 em 0x0E7522 e despacho em $0E78EC–$0E78FA
+0x0E7A26	0x0E7A28	instrucao_remontada	continuação de 0x0E7A22
+0x0E7A28	0x0E7A2A	instrucao_remontada	entrada control 0x0017 em 0x0E7542 e despacho em $0E78EC–$0E78FA
+0x0E7A2A	0x0E7A2C	instrucao_remontada	continuação de 0x0E7A28
+0x0E7A2C	0x0E7A30	instrucao_remontada	continuação de 0x0E7A2A
+0x0E7A30	0x0E7A32	instrucao_remontada	desvio direto em 0x0E7A2A
+0x0E7A32	0x0E7A36	instrucao_remontada	entrada control 0x0015 em 0x0E753A e despacho em $0E78EC–$0E78FA
+0x0E7A36	0x0E7A38	instrucao_remontada	continuação de 0x0E7A32
+0x0E7A38	0x0E7A3C	instrucao_remontada	entrada control 0x0016 em 0x0E753E e despacho em $0E78EC–$0E78FA
+0x0E7A3C	0x0E7A3E	instrucao_remontada	continuação de 0x0E7A38
+0x0E7A3E	0x0E7A40	instrucao_remontada	continuação de 0x0E7A3C
+0x0E7A40	0x0E7A42	instrucao_remontada	continuação de 0x0E7A3E
+0x0E7A42	0x0E7A44	instrucao_remontada	continuação de 0x0E7A40
+0x0E7A44	0x0E7A46	instrucao_remontada	continuação de 0x0E7A42
+0x0E7A46	0x0E7A4A	instrucao_remontada	continuação de 0x0E7A44
+0x0E7A4A	0x0E7A4C	instrucao_remontada	continuação de 0x0E7A46
+0x0E7A4C	0x0E7A52	instrucao_remontada	continuação de 0x0E7A4A
+0x0E7A52	0x0E7A54	trap_line_a	continuação de 0x0E7A4C
+0x0E7A54	0x0E7A58	instrucao_remontada	continuação de 0x0E7A52
+0x0E7A58	0x0E7A5A	instrucao_remontada	continuação de 0x0E7A54
+0x0E7A5A	0x0E7A5E	instrucao_remontada	continuação de 0x0E7A58
+0x0E7A5E	0x0E7A60	instrucao_remontada	continuação de 0x0E7A5A
+0x0E7A60	0x0E7A62	instrucao_remontada	continuação de 0x0E7A5E
+0x0E7A62	0x0E7A64	instrucao_remontada	continuação de 0x0E7A60
+0x0E7A64	0x0E7A66	instrucao_remontada	continuação de 0x0E7A62
+0x0E7A66	0x0E7A6A	instrucao_remontada	continuação de 0x0E7A64
+0x0E7A6A	0x0E7A6C	instrucao_remontada	continuação de 0x0E7A66
+0x0E7A6C	0x0E7A6E	instrucao_remontada	continuação de 0x0E7A6A
+0x0E7A6E	0x0E7A70	trap_line_a	desvio direto em 0x0E7A6A
+0x0E7A70	0x0E7A72	instrucao_remontada	desvio direto em 0x0E7A3E
+0x0E7519	0x0E751A	preenchimento	zero entre nome Pascal e primeira palavra de STATUS
+0x0E754A	0x0E7580	estrutura	LEA $0E75A6 seleciona três descritores de 18 bytes interpretados em $0E7660–$0E769A e avançados em $0E76BA
+0x0E7AE8	0x0E7AEC	instrucao_remontada	descritor RAM em $0E754E carrega vetor lido pelo RTS em $0E7AE6
+0x0E7AEC	0x0E7AF0	instrucao_remontada	continuação de 0x0E7AE8
+0x0E7AF0	0x0E7AF6	tabela	MOVE.B e JMP relativos ao PC em 0x0E7AE8–0x0E7AEC
+0x0E7AF6	0x0E7AF8	instrucao_remontada	JMP indexado em 0x0E7AEC com deslocamento do registro 0x0E7AF0
+0x0E7AF8	0x0E7AFA	instrucao_remontada	continuação de 0x0E7AF6
+0x0E7AFA	0x0E7AFC	instrucao_remontada	JMP indexado em 0x0E7AEC com deslocamento do registro 0x0E7AF1
+0x0E7AFC	0x0E7B00	instrucao_remontada	JMP indexado em 0x0E7AEC com deslocamento do registro 0x0E7AF2
+0x0E7B00	0x0E7B02	instrucao_remontada	continuação de 0x0E7AFC
+0x0E7B02	0x0E7B06	instrucao_remontada	continuação de 0x0E7B00
+0x0E7B06	0x0E7B08	instrucao_remontada	continuação de 0x0E7B02
+0x0E7B08	0x0E7B0A	trap_line_a	continuação de 0x0E7B06
+0x0E7B0A	0x0E7B0E	instrucao_remontada	continuação de 0x0E7B08
+0x0E7B0E	0x0E7B10	instrucao_remontada	continuação de 0x0E7B0A
+0x0E7B10	0x0E7B14	instrucao_remontada	JMP indexado em 0x0E7AEC com deslocamento do registro 0x0E7AF3
+0x0E7B14	0x0E7B16	instrucao_remontada	continuação de 0x0E7B10
+0x0E7B16	0x0E7B1A	instrucao_remontada	continuação de 0x0E7B14
+0x0E7B1A	0x0E7B1E	instrucao_remontada	continuação de 0x0E7B16
+0x0E7B1E	0x0E7B20	trap_line_a	continuação de 0x0E7B1A
+0x0E7B20	0x0E7B24	instrucao_remontada	continuação de 0x0E7B1E
+0x0E7B24	0x0E7B26	instrucao_remontada	continuação de 0x0E7B20
+0x0E7B26	0x0E7B2A	instrucao_remontada	JMP indexado em 0x0E7AEC com deslocamento do registro 0x0E7AF4
+0x0E7B2A	0x0E7B2C	instrucao_remontada	continuação de 0x0E7B26
+0x0E7B2C	0x0E7B30	instrucao_remontada	descritores em $0E7560/$0E7572 carregam vetor lido pelo RTS em $0E7AE6
+0x0E7B30	0x0E7B34	instrucao_remontada	continuação de 0x0E7B2C
+0x0E7B34	0x0E7B3A	tabela	MOVE.B e JMP relativos ao PC em 0x0E7B2C–0x0E7B30
+0x0E7B3A	0x0E7B3C	instrucao_remontada	JMP indexado em 0x0E7B30 com deslocamento do registro 0x0E7B35
+0x0E7B3C	0x0E7B3E	instrucao_remontada	JMP indexado em 0x0E7B30 com deslocamento do registro 0x0E7B37
+0x0E7B3E	0x0E7B42	instrucao_remontada	JMP indexado em 0x0E7B30 com deslocamento do registro 0x0E7B38
+0x0E7B42	0x0E7B44	instrucao_remontada	continuação de 0x0E7B3E
+0x0E7B44	0x0E7B48	instrucao_remontada	LEA em $0E762C, JSR (A4) em $0E7636 e callback _VInstall em $0E7648
+0x0E7B48	0x0E7B4C	instrucao_remontada	continuação de 0x0E7B44
+0x0E7B4C	0x0E7B50	instrucao_remontada	continuação de 0x0E7B48
+0x0E7B50	0x0E7B54	instrucao_remontada	continuação de 0x0E7B4C
+0x0E7B54	0x0E7B58	instrucao_remontada	continuação de 0x0E7B50
+0x0E7B58	0x0E7B5A	instrucao_remontada	continuação de 0x0E7B54
+0x0E7B5A	0x0E7B5E	instrucao_remontada	continuação de 0x0E7B58
+0x0E7B5E	0x0E7B60	instrucao_remontada	continuação de 0x0E7B5A
+0x0E7B60	0x0E7B62	instrucao_remontada	desvio direto em 0x0E7B6A
+0x0E7B62	0x0E7B66	instrucao_remontada	continuação de 0x0E7B60
+0x0E7B66	0x0E7B68	instrucao_remontada	continuação de 0x0E7B62
+0x0E7B68	0x0E7B6A	instrucao_remontada	desvio direto em 0x0E7B58
+0x0E7B6A	0x0E7B6C	instrucao_remontada	continuação de 0x0E7B68
+0x0E7B6C	0x0E7B72	instrucao_remontada	continuação de 0x0E7B6A
+0x0E7B72	0x0E7B74	instrucao_remontada	continuação de 0x0E7B6C
+0x0E7B74	0x0E7B76	instrucao_remontada	desvio direto em 0x0E7B66
+0x0E7B76	0x0E7B7A	instrucao_remontada	continuação de 0x0E7B74
+0x0E7B7A	0x0E7B7C	instrucao_remontada	continuação de 0x0E7B76
+0x0E7B7C	0x0E7B80	instrucao_remontada	continuação de 0x0E7B7A
+0x0E7B80	0x0E7B82	instrucao_remontada	continuação de 0x0E7B7C
+0x0E7B82	0x0E7B86	instrucao_remontada	continuação de 0x0E7B80
+0x0E7B86	0x0E7B88	instrucao_remontada	continuação de 0x0E7B82
+0x0E7B88	0x0E7B8A	instrucao_remontada	continuação de 0x0E7B86
+0x0E7B8A	0x0E7B8C	instrucao_remontada	continuação de 0x0E7B88
+0x0E7B8C	0x0E7B90	instrucao_remontada	continuação de 0x0E7B8A
+0x0E7B90	0x0E7B92	instrucao_remontada	continuação de 0x0E7B8C
+0x0E7B92	0x0E7B96	instrucao_remontada	continuação de 0x0E7B90
+0x0E7B96	0x0E7B98	instrucao_remontada	continuação de 0x0E7B92
+0x0E7B98	0x0E7B9A	instrucao_remontada	desvio direto em 0x0E7B8A
+0x0E7B9A	0x0E7B9C	instrucao_remontada	continuação de 0x0E7B98
+0x0E7B9C	0x0E7BA0	instrucao_remontada	continuação de 0x0E7B9A
+0x0E7BA0	0x0E7BA2	instrucao_remontada	continuação de 0x0E7B9C
+0x0E7BA2	0x0E7BA4	instrucao_remontada	continuação de 0x0E7BA0
+0x0E7BA4	0x0E7BAA	instrucao_remontada	continuação de 0x0E7BA2
+0x0E7BAA	0x0E7BAC	instrucao_remontada	continuação de 0x0E7BA4
+0x0E7BAC	0x0E7BAE	instrucao_remontada	continuação de 0x0E7BAA
+0x0E7BAE	0x0E7BB0	instrucao_remontada	continuação de 0x0E7BAC
+0x0E7BB0	0x0E7BB4	instrucao_remontada	continuação de 0x0E7BAE
+0x0E7BB4	0x0E7BB6	trap_line_a	continuação de 0x0E7BB0
+0x0E7BB6	0x0E7BB8	instrucao_remontada	continuação de 0x0E7BB4
+0x0E7BB8	0x0E7BBE	instrucao_remontada	continuação de 0x0E7BB6
+0x0E7BBE	0x0E7BC0	instrucao_remontada	continuação de 0x0E7BB8
+0x0E7BC0	0x0E7BC6	instrucao_remontada	desvio direto em 0x0E7BA2
+0x0E7BC6	0x0E7BCA	instrucao_remontada	continuação de 0x0E7BC0
+0x0E7BCA	0x0E7BCE	instrucao_remontada	continuação de 0x0E7BC6
+0x0E7BCE	0x0E7BD0	instrucao_remontada	continuação de 0x0E7BCA
+0x0E7BD0	0x0E7BD2	instrucao_remontada	continuação de 0x0E7BCE
+0x0E7BD2	0x0E7BD8	instrucao_remontada	continuação de 0x0E7BD0
+0x0E7BD8	0x0E7BDE	instrucao_remontada	continuação de 0x0E7BD2
+0x0E7BDE	0x0E7BE0	instrucao_remontada	continuação de 0x0E7BD8
+0x0E7BE0	0x0E7BE4	instrucao_remontada	continuação de 0x0E7BDE
+0x0E7BE4	0x0E7BE8	instrucao_remontada	continuação de 0x0E7BE0
+0x0E7BE8	0x0E7BEA	instrucao_remontada	continuação de 0x0E7BE4
+0x0E7BEA	0x0E7BEE	instrucao_remontada	continuação de 0x0E7BE8
+0x0E7BEE	0x0E7BF0	instrucao_remontada	continuação de 0x0E7BEA
+0x0E7BF0	0x0E7BF2	instrucao_remontada	continuação de 0x0E7BEE
+0x0E7BF2	0x0E7BF6	instrucao_remontada	continuação de 0x0E7BF0
+0x0E7BF6	0x0E7BFA	instrucao_remontada	continuação de 0x0E7BF2
+0x0E7BFA	0x0E7BFC	instrucao_remontada	continuação de 0x0E7BF6
+0x0E7BFC	0x0E7C00	instrucao_remontada	continuação de 0x0E7BFA
+0x0E7C00	0x0E7C04	instrucao_remontada	continuação de 0x0E7BFC
+0x0E7C04	0x0E7C08	instrucao_remontada	continuação de 0x0E7C00
+0x0E7C08	0x0E7C0A	instrucao_remontada	continuação de 0x0E7C04
+0x0E7C0A	0x0E7C0E	instrucao_remontada	continuação de 0x0E7C08
+0x0E7C0E	0x0E7C14	instrucao_remontada	desvio direto em 0x0E7BCE
+0x0E7C14	0x0E7C16	instrucao_remontada	continuação de 0x0E7C0E
+0x0E7C16	0x0E7C18	instrucao_remontada	continuação de 0x0E7C14
+0x0E7C18	0x0E7C1A	instrucao_remontada	continuação de 0x0E7C16
+0x0E7C1A	0x0E7C1C	instrucao_remontada	continuação de 0x0E7C18
+0x0E7C1C	0x0E7C22	instrucao_remontada	desvio direto em 0x0E7C16
+0x0E7C22	0x0E7C24	instrucao_remontada	continuação de 0x0E7C1C
+0x0E7C24	0x0E7C26	instrucao_remontada	continuação de 0x0E7C22
+0x0E7C26	0x0E7C28	instrucao_remontada	continuação de 0x0E7C24
+0x0E7C28	0x0E7C2A	instrucao_remontada	continuação de 0x0E7C26
+0x0E7C2A	0x0E7C30	instrucao_remontada	continuação de 0x0E7C28
+0x0E7C30	0x0E7C32	instrucao_remontada	continuação de 0x0E7C2A
+0x0E7C32	0x0E7C36	instrucao_remontada	continuação de 0x0E7C30
+0x0E7C36	0x0E7C38	instrucao_remontada	continuação de 0x0E7C32
+0x0E7C38	0x0E7C3E	instrucao_remontada	desvio direto em 0x0E7C22
+0x0E7C3E	0x0E7C40	instrucao_remontada	continuação de 0x0E7C38
+0x0E7C40	0x0E7C42	instrucao_remontada	continuação de 0x0E7C3E
+0x0E7C42	0x0E7C46	instrucao_remontada	continuação de 0x0E7C40
+0x0E7C46	0x0E7C48	instrucao_remontada	continuação de 0x0E7C42
+0x0E7C48	0x0E7C4A	instrucao_remontada	desvio direto em 0x0E7C40
+0x0E7C4A	0x0E7C4E	instrucao_remontada	continuação de 0x0E7C48
+0x0E7C4E	0x0E7C52	instrucao_remontada	continuação de 0x0E7C4A
+0x0E7C52	0x0E7C54	instrucao_remontada	desvio direto em 0x0E7BE8
+0x0E7C54	0x0E7C58	instrucao_remontada	continuação de 0x0E7C52
+0x0E7C58	0x0E7C5C	instrucao_remontada	continuação de 0x0E7C54
+0x0E7C5C	0x0E7C5E	instrucao_remontada	continuação de 0x0E7C58
+0x0E7C5E	0x0E7C60	instrucao_remontada	continuação de 0x0E7C5C
+0x0E7C60	0x0E7C64	instrucao_remontada	continuação de 0x0E7C5E
+0x0E7C64	0x0E7C66	instrucao_remontada	continuação de 0x0E7C60
+0x0E7C66	0x0E7C68	instrucao_remontada	continuação de 0x0E7C64
+0x0E7C68	0x0E7C6A	instrucao_remontada	continuação de 0x0E7C66
+0x0E7C6A	0x0E7C6C	instrucao_remontada	continuação de 0x0E7C68
+0x0E7C6C	0x0E7C6E	instrucao_remontada	desvio direto em 0x0E7C64
+0x0E7C6E	0x0E7C70	instrucao_remontada	continuação de 0x0E7C6C
+0x0E7C70	0x0E7C74	instrucao_remontada	continuação de 0x0E7C6E
+0x0E7C74	0x0E7C76	instrucao_remontada	continuação de 0x0E7C70
+0x0E7C76	0x0E7C7A	instrucao_remontada	continuação de 0x0E7C74
+0x0E7C7A	0x0E7C7C	instrucao_remontada	continuação de 0x0E7C76
+0x0E7C7C	0x0E7C7E	instrucao_remontada	continuação de 0x0E7C7A
+0x0E7C7E	0x0E7C82	instrucao_remontada	continuação de 0x0E7C7C
+0x0E7C82	0x0E7C84	instrucao_remontada	continuação de 0x0E7C7E
+0x0E7C84	0x0E7C88	instrucao_remontada	continuação de 0x0E7C82
+0x0E7C88	0x0E7C8A	instrucao_remontada	desvio direto em 0x0E7C7A
+0x0E7C8A	0x0E7C8C	instrucao_remontada	continuação de 0x0E7C88
+0x0E7C8C	0x0E7C8E	instrucao_remontada	continuação de 0x0E7C8A
+0x0E7C8E	0x0E7C90	instrucao_remontada	continuação de 0x0E7C8C
+0x0E7C90	0x0E7C92	instrucao_remontada	continuação de 0x0E7C8E
+0x0E7C92	0x0E7C96	instrucao_remontada	continuação de 0x0E7C90
+0x0E7C96	0x0E7C9A	instrucao_remontada	continuação de 0x0E7C92
+0x0E7C9A	0x0E7C9E	instrucao_remontada	desvio direto em 0x0E7C8C
+0x0E7C9E	0x0E7CA4	instrucao_remontada	continuação de 0x0E7C9A
+0x0E7CA4	0x0E7CA6	instrucao_remontada	continuação de 0x0E7C9E
+0x0E7CA6	0x0E7CAC	instrucao_remontada	desvio direto em 0x0E7BF6
+0x0E7CAC	0x0E7CAE	instrucao_remontada	continuação de 0x0E7CA6
+0x0E7CAE	0x0E7CB0	instrucao_remontada	continuação de 0x0E7CAC
+0x0E7CB0	0x0E7CB6	instrucao_remontada	continuação de 0x0E7CAE
+0x0E7CB6	0x0E7CB8	instrucao_remontada	continuação de 0x0E7CB0
+0x0E7CB8	0x0E7CBE	instrucao_remontada	continuação de 0x0E7CB6
+0x0E7CBE	0x0E7CC0	instrucao_remontada	continuação de 0x0E7CB8
+0x0E7CC0	0x0E7CC2	instrucao_remontada	continuação de 0x0E7CBE
+0x0E7CC2	0x0E7CC4	instrucao_remontada	continuação de 0x0E7CC0
+0x0E7CC4	0x0E7CC6	instrucao_remontada	continuação de 0x0E7CC2
+0x0E7CC6	0x0E7CC8	instrucao_remontada	continuação de 0x0E7CC4
+0x0E7CC8	0x0E7CCA	instrucao_remontada	continuação de 0x0E7CC6
+0x0E7CCA	0x0E7CCC	instrucao_remontada	continuação de 0x0E7CC8
+0x0E7CCC	0x0E7CCE	instrucao_remontada	continuação de 0x0E7CCA
+0x0E7CCE	0x0E7CD0	instrucao_remontada	continuação de 0x0E7CCC
+0x0E7CD0	0x0E7CD2	instrucao_remontada	continuação de 0x0E7CCE
+0x0E7CD2	0x0E7CD4	instrucao_remontada	desvio direto em 0x0E7CCE
+0x0E7CD4	0x0E7CD8	instrucao_remontada	desvio direto em 0x0E7CC6
+0x0E7CD8	0x0E7CDA	instrucao_remontada	continuação de 0x0E7CD4
+0x0E7CDA	0x0E7CDC	instrucao_remontada	continuação de 0x0E7CD8
+0x0E7CDC	0x0E7CE2	instrucao_remontada	continuação de 0x0E7CDA
+0x0E7CE2	0x0E7CE4	instrucao_remontada	continuação de 0x0E7CDC
+0x0E7CE4	0x0E7CE6	instrucao_remontada	continuação de 0x0E7CE2
+0x0E7CE6	0x0E7CE8	instrucao_remontada	continuação de 0x0E7CE4
+0x0E7CE8	0x0E7CEA	instrucao_remontada	continuação de 0x0E7CE6
+0x0E7CEA	0x0E7CEE	instrucao_remontada	desvio direto em 0x0E7CE6
+0x0E7CEE	0x0E7CF0	instrucao_remontada	continuação de 0x0E7CEA
+0x0E7CF0	0x0E7CF2	instrucao_remontada	continuação de 0x0E7CEE
+0x0E7CF2	0x0E7CF8	instrucao_remontada	continuação de 0x0E7CF0
+0x0E7CF8	0x0E7CFC	instrucao_remontada	continuação de 0x0E7CF2
+0x0E7CFC	0x0E7D00	instrucao_remontada	continuação de 0x0E7CF8
+0x0E7D00	0x0E7D02	instrucao_remontada	continuação de 0x0E7CFC
+0x0E7D02	0x0E7D04	instrucao_remontada	continuação de 0x0E7D00
+0x0E7D04	0x0E7D06	instrucao_remontada	continuação de 0x0E7D02
+0x0E7D06	0x0E7D16	tabela	MOVE.B indexado em $0E7CFC converte máscara de quatro bits em fator, usado no LSL.L de $0E7D02
+0x0E7D16	0x0E7D1A	instrucao_remontada	BSR.W em $0E7970
+0x0E7D1A	0x0E7D1C	instrucao_remontada	continuação de 0x0E7D16
+0x0E7D1C	0x0E7D1E	instrucao_remontada	continuação de 0x0E7D1A
+0x0E7D1E	0x0E7D20	instrucao_remontada	continuação de 0x0E7D1C
+0x0E7D20	0x0E7D22	instrucao_remontada	continuação de 0x0E7D1E
+0x0E7D22	0x0E7D26	instrucao_remontada	continuação de 0x0E7D20
+0x0E7D26	0x0E7D2A	instrucao_remontada	continuação de 0x0E7D22
+0x0E7D2A	0x0E7D2E	instrucao_remontada	continuação de 0x0E7D26
+0x0E7D2E	0x0E7D30	instrucao_remontada	continuação de 0x0E7D2A
+0x0E7D30	0x0E7D32	instrucao_remontada	continuação de 0x0E7D2E
+0x0E7D32	0x0E7D36	instrucao_remontada	continuação de 0x0E7D30
+0x0E7D36	0x0E7D3A	instrucao_remontada	continuação de 0x0E7D32
+0x0E7D3A	0x0E7D3C	instrucao_remontada	continuação de 0x0E7D36
+0x0E7D3C	0x0E7D3E	instrucao_remontada	continuação de 0x0E7D3A
+0x0E7D3E	0x0E7D42	instrucao_remontada	continuação de 0x0E7D3C
+0x0E7D42	0x0E7D46	instrucao_remontada	continuação de 0x0E7D3E
+0x0E7D46	0x0E7D48	instrucao_remontada	continuação de 0x0E7D42
+0x0E7D48	0x0E7D4C	instrucao_remontada	continuação de 0x0E7D46
+0x0E7D4C	0x0E7D4E	instrucao_remontada	continuação de 0x0E7D48
+0x0E7D4E	0x0E7D50	instrucao_remontada	continuação de 0x0E7D4C
+0x0E7D50	0x0E7D52	instrucao_remontada	continuação de 0x0E7D4E
+0x0E7D52	0x0E7D54	instrucao_remontada	continuação de 0x0E7D50
+0x0E7D54	0x0E7D56	instrucao_remontada	continuação de 0x0E7D52
+0x0E7D56	0x0E7D58	instrucao_remontada	continuação de 0x0E7D54
+0x0E7D58	0x0E7D5A	instrucao_remontada	continuação de 0x0E7D56
+0x0E7D5A	0x0E7D5E	instrucao_remontada	continuação de 0x0E7D58
+0x0E7D5E	0x0E7D62	instrucao_remontada	desvio direto em 0x0E7D58
+0x0E7D62	0x0E7D64	instrucao_remontada	desvio direto em 0x0E7D1A
+0x0E7D6C	0x0E7D7C	estrutura	assinatura comparada em $0E76DE/$0E7C5E e copiada em $0E7D30
+0x0E7D7C	0x0E7DB2	estrutura	três strings Pascal, duas apontadas pelos descritores como nomes das unidades ROM/RAM
+0x0E7DB2	0x0E7EB2	bitmap	dois blocos consecutivos de 32 palavras longas, apontados pelos descritores nos campos de ícone
+0x0E7EBC	0x0E7F90	preenchimento	zeros até o próximo registro de recurso

@@ -1,0 +1,8 @@
+call_or_transfer	selector_or_table_offset	target_or_continuation	evidence
+0x08C062	(*0x0DB8)+0xEC	0x08C064	PEA empilha continuação e RTS salta para o endereço do vetor colocado no topo da pilha
+0x08C076	(*0x0DB8)+0xEC	0x08C078	PEA empilha continuação e RTS salta para o endereço do vetor colocado no topo da pilha
+0x08C0A6	(*0x0DB8)+0x44	0x08C0A8	PEA empilha continuação e RTS salta para o endereço do vetor colocado no topo da pilha
+0x08C108	(*0x0DB8)+0xDC	0x08C10A	PEA empilha continuação e RTS salta para o endereço do vetor colocado no topo da pilha
+0x08C052	(*0x0DB8)+0xE8	0x08C054	retorno empilhado pelo PEA $08C046
+0x08C08C		0x08C0D2	chamada BSR.W direta
+0x08BDE8	0x08C3EC + índice * 4	0x0984E0/0x097390	offset carregado da tabela de inicialização

@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x0938B0	0x0938C0	tabela	Dois doubles confirmados em ssin.S do FPSP040 e pelos FADDD em $0920D4 e FMULD em $091FD6. São o coeficiente COSB4 e 2/pi.
+0x094660	0x094670	estrutura	Pi/2 em Extended 68040 com preenchimento. FMOVEX em $091470/$092DFA e FADDX em $093104.
+0x0946E0	0x0946F0	estrutura	Mínimo positivo normal em Extended 68040 com preenchimento. FADDX $09311E e FSUBX $093132 usam a constante junto de mais ou menos pi/2.
+0x0957A0	0x0957AE	estrutura	Última entrada da tabela do logaritmo. Coincide com o registro final em slogn.S do Motorola FPSP040, com 12 bytes de Extended e quatro de preenchimento até $0957B0.

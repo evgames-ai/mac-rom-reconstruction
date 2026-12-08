@@ -1,0 +1,90 @@
+instruction	destination	decoded_operand	status
+0x041D88	0x041DA2	beq.b $41da2	novo destino
+0x041D94	0x041DAC	beq.b $41dac	novo destino
+0x041D98	0x043136	jsr $43136(pc)	destino já mapeado
+0x041DA0	0x041DAC	beq.b $41dac	novo destino
+0x041DA8	0x0423B4	bra.w $423b4	destino já mapeado
+0x041DB0	0x041DD6	bne.b $41dd6	novo destino
+0x041DC6	0x040F08	jsr $40f08(pc)	destino já mapeado
+0x041DCC	0x041DE8	beq.b $41de8	novo destino
+0x041DD2	0x0423B4	bra.w $423b4	destino já mapeado
+0x041DE2	0x041DE0	dbra d0, $41de0	novo destino
+0x041DEC	0x0423E0	jsr $423e0(pc)	destino já mapeado
+0x041DFC	0x041E48	beq.b $41e48	novo destino
+0x041E06	0x041E16	bne.b $41e16	novo destino
+0x041E12	0x0423B4	bra.w $423b4	destino já mapeado
+0x041E38	0x043192	jsr $43192(pc)	destino já mapeado
+0x041E46	0x041E4A	bra.b $41e4a	novo destino
+0x041E5E	0x041E64	beq.b $41e64	novo destino
+0x041E62	0x041E68	bra.b $41e68	novo destino
+0x046238	0x046236	dbra d0, $46236	novo destino
+0x046244	0x04625E	bne.b $4625e	novo destino
+0x046252	0x04625E	beq.b $4625e	novo destino
+0x04625A	0x04637E	bra.w $4637e	destino já mapeado
+0x047B84	0x047B8E	beq.b $47b8e	destino já mapeado
+0x05B034	0x05B058	beq.b $5b058	novo destino
+0x05B03E	0x05B058	bne.b $5b058	novo destino
+0x05B056	0x05B086	bra.b $5b086	novo destino
+0x05B620	0x05A86C	jsr $5a86c(pc)	novo destino
+0x05B62A	0x05B644	bra.b $5b644	novo destino
+0x05B640	0x05B672	bne.b $5b672	novo destino
+0x05B648	0x05B62C	ble.b $5b62c	novo destino
+0x05B64E	0x05B668	bra.b $5b668	novo destino
+0x05B664	0x05B672	bne.b $5b672	novo destino
+0x05B66A	0x05B650	bge.b $5b650	novo destino
+0x05B66E	0x05B734	bra.w $5b734	novo destino
+0x05B682	0x05B68A	bne.b $5b68a	novo destino
+0x05B688	0x05B698	bra.b $5b698	novo destino
+0x05B690	0x05B696	bne.b $5b696	novo destino
+0x05B694	0x05B698	bra.b $5b698	novo destino
+0x05B6B6	0x05B6BC	bne.b $5b6bc	novo destino
+0x05B6CA	0x05B6DA	ble.b $5b6da	novo destino
+0x05B6D2	0x05B604	jsr $5b604(pc)	novo destino
+0x05B6D8	0x05B6E4	bra.b $5b6e4	novo destino
+0x05B6EE	0x05B71E	bne.b $5b71e	novo destino
+0x05B6F4	0x05B71E	bge.b $5b71e	novo destino
+0x05C6C0	0x05C6C8	blt.b $5c6c8	novo destino
+0x05C6C6	0x05C6D2	ble.b $5c6d2	novo destino
+0x05C6CE	0x05C78C	bra.w $5c78c	novo destino
+0x05C6D6	0x05C72E	beq.b $5c72e	novo destino
+0x05C6D8	0x05A0CC	jsr $5a0cc(pc)	destino já mapeado
+0x05C732	0x05C782	beq.b $5c782	novo destino
+0x05C748	0x05C74C	bls.b $5c74c	novo destino
+0x05C74C	0x05A0CC	jsr $5a0cc(pc)	destino já mapeado
+0x06BDE4	0x06BDEC	bne.b $6bdec	novo destino
+0x06BDEA	0x06BE4C	bra.b $6be4c	novo destino
+0x06BDF0	0x06BDC6	jsr $6bdc6(pc)	destino já mapeado
+0x06BDF8	0x06BE02	beq.b $6be02	novo destino
+0x06BE00	0x06BE4C	bra.b $6be4c	novo destino
+0x06BE0A	0x06BE36	bne.b $6be36	novo destino
+0x06C5B8	0x06C606	bcc.b $6c606	novo destino
+0x06C5BE	0x06C5D2	beq.b $6c5d2	novo destino
+0x06C5E6	0x06BD4C	jsr $6bd4c(pc)	destino já mapeado
+0x06C5F6	0x06C610	bne.b $6c610	novo destino
+0x06C604	0x06C610	bra.b $6c610	novo destino
+0x06C620	0x06C638	beq.b $6c638	novo destino
+0x06C636	0x06C652	bra.b $6c652	novo destino
+0x06C700	0x06C70E	bne.b $6c70e	novo destino
+0x06C70C	0x06C724	bra.b $6c724	novo destino
+0x06C720	0x06C714	dbra d7, $6c714	novo destino
+0x06C728	0x06C730	beq.b $6c730	novo destino
+0x06C72E	0x06C734	bra.b $6c734	novo destino
+0x06C74A	0x06C758	bne.b $6c758	novo destino
+0x06C756	0x06C762	bra.b $6c762	novo destino
+0x06C75E	0x069DB8	jsr $69db8(pc)	destino já mapeado
+0x06C784	0x06C7AC	bne.b $6c7ac	novo destino
+0x06C7A6	0x06C7AC	bne.b $6c7ac	novo destino
+0x06C7B6	0x06C7DE	bne.b $6c7de	novo destino
+0x06C7E6	0x06C808	beq.b $6c808	novo destino
+0x06C806	0x06C80C	bra.b $6c80c	novo destino
+0x06C84A	0x06C870	beq.b $6c870	novo destino
+0x06C850	0x06C85A	beq.b $6c85a	novo destino
+0x06C856	0x06B82A	jsr $6b82a(pc)	destino já mapeado
+0x06C85E	0x06C86A	beq.b $6c86a	novo destino
+0x06C874	0x06C8BC	beq.b $6c8bc	destino já mapeado
+0x06C87A	0x06C8A0	bne.b $6c8a0	destino já mapeado
+0x06C88C	0x06C8A0	bne.b $6c8a0	destino já mapeado
+0x06C89E	0x06C8BC	bra.b $6c8bc	destino já mapeado
+0x06C99C	0x06C966	jsr $6c966(pc)	destino já mapeado
+0x0788F8	0x0788FE	beq.b $788fe	novo destino
+0x0788FC	0x07890A	bra.b $7890a	destino já mapeado

@@ -1,0 +1,25 @@
+start	end_exclusive	classification	evidence
+0x04A30A	0x04A30C	instrucao_remontada	LEA em $04A302 registra continuação em A6 antes de JMP
+0x04A30C	0x04A30E	instrucao_remontada	fallthrough from 0x04a30a
+0x04A30E	0x04A312	instrucao_remontada	fallthrough from 0x04a30c
+0x04A312	0x04A316	instrucao_remontada	fallthrough from 0x04a30e
+0x04A316	0x04A31A	instrucao_remontada	direct edge from 0x04a30c
+0x04A31A	0x04A320	instrucao_remontada	fallthrough from 0x04a316
+0x04A320	0x04A322	instrucao_remontada	fallthrough from 0x04a31a
+0x04A322	0x04A326	instrucao_remontada	fallthrough from 0x04a320
+0x04A326	0x04A328	instrucao_remontada	fallthrough from 0x04a322
+0x04A328	0x04A32C	instrucao_remontada	fallthrough from 0x04a326
+0x04A32C	0x04A330	instrucao_remontada	fallthrough from 0x04a328
+0x04A330	0x04A334	instrucao_remontada	fallthrough from 0x04a32c
+0x04A334	0x04A336	instrucao_remontada	fallthrough from 0x04a330
+0x04A336	0x04A33A	instrucao_remontada	direct edge from 0x04a326
+0x04A33A	0x04A33E	instrucao_remontada	fallthrough from 0x04a336
+0x04A33E	0x04A340	instrucao_remontada	fallthrough from 0x04a33a
+0x04A340	0x04A346	instrucao_remontada	direct edge from 0x04a320
+0x04A346	0x04A348	instrucao_remontada	fallthrough from 0x04a340
+0x04A348	0x04A34C	instrucao_remontada	fallthrough from 0x04a346
+0x04A34C	0x04A352	instrucao_remontada	fallthrough from 0x04a348
+0x04A352	0x04A354	instrucao_remontada	fallthrough from 0x04a34c
+0x04A354	0x04A358	instrucao_remontada	fallthrough from 0x04a352
+0x04A358	0x04A35A	instrucao_remontada	fallthrough from 0x04a354
+0x04A35A	0x04A35C	instrucao_remontada	fallthrough from 0x04a358

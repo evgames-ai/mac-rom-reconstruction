@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x0FA6D8	0x0FA6DA	estrutura	Palavra $0001 entre o nome Pascal e duas tabelas referenciadas; consumidor não confirmado
+0x0FA6DA	0x0FA6DE	tabela	Quatro limites indexados por modo menos $80 em $0FA8D8–$0FA8E0 e $0FABE8–$0FABF0
+0x0FA6DE	0x0FA6E2	tabela	Quatro máscaras indexadas por modo menos $80 em $0FA8E4–$0FA8E8 e $0FABF4–$0FABF8
+0x0FADD4	0x0FADE4	tabela	Quatro padrões long lidos em $0FAD8A–$0FAD8E e escritos no framebuffer em $0FADC2
+0x0FADE4	0x0FAE0A	tabela	Quatro perfis de contagens selecionados em $0FAD92–$0FADB6 e usados pelo par DBRA em $0FADC4/$0FADCA
+0x0FAE0A	0x0FAE38	instrucao_remontada	Rotina de interrupção instalada no registro de Slot Manager em $0FAB06–$0FAB20
+0x0FAE38	0x0FAE44	instrucao_remontada	Callback gravado em $0FA702–$0FA706 antes da trap $A058
+0x0FCC3F	0x0FCC42	zeros	Três zeros após o nome Pascal do driver TIM
+0x0FCC42	0x0FCC4D	dados_textuais	Nome Pascal usado em _Open em $0FCCD8–$0FCCE0 e $0FCDC2–$0FCDCA
+0x0FCC4D	0x0FCC4E	zeros	Zero de alinhamento antes de Open em $0FCC4E
+0x0FCF1A	0x0FCF3C	instrucao_remontada	Callback gravado em $0FCC6C–$0FCC70 antes da trap $A458
+0x0FD3EA	0x0FD3EC	zeros	Zero entre nome Pascal e tabela dependente do modo
+0x0FD3EC	0x0FD400	tabela	Cinco registros de quatro bytes; modo menos $80 escolhe registro em $0FD736–$0FD744 e leitura de dois bytes e palavra em $0FDCE0–$0FDCF2
+0x0FD400	0x0FD410	tabela	Quatro padrões long lidos em $0FDEF2–$0FDEF6 e escritos em $0FDF00
+0x0FD410	0x0FD41C	dados	Campos constantes contíguos no bloco entre cabeçalho e Open; consumidor e semântica ainda não confirmados
+0x0FDF94	0x0FDFB0	instrucao_remontada	Rotina de interrupção instalada no registro de Slot Manager em $0FD9A4–$0FD9B8

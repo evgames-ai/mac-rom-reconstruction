@@ -1,0 +1,21 @@
+target	table	record	evidence
+0x008F3C	0x008080	0x008098	Descritor 0x008038, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008F56	0x008178	0x008184	Descritor 0x008038, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008F6E	0x00819C	0x0081A0	Descritor 0x008038, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008F62	0x00819C	0x0081A8	Descritor 0x008038, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00A298	0x00821A	0x00822A	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00876E	0x00821A	0x008232	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00A302	0x00821A	0x008242	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00A336	0x00821A	0x00824A	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00A9F0	0x00821A	0x00825A	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00A9FC	0x00821A	0x00825E	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008928	0x00830A	0x008322	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x00895C	0x008346	0x00834A	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x0089BC	0x0083C6	0x0083C6	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008992	0x0083C6	0x0083CA	Descritor 0x0081D2, ponteiro tipo 1 realocado pelo laço $011FCC–$011FDC.
+0x008F08			CONT de MOVEM em $008F04
+0x00A2B0			Tabela +0 em $00A2FC
+0x00A2DE			Tabela +2 em $00A2FE
+0x00A2E8			Palavra adicional da tabela em $00A300; o teste $00A2A2 exclui seletor >=2
+0x00A2A8	0x00A2FC	$00A2AC	Dois seletores válidos, offsets de 16 bits relativos ao início da tabela; palavra adicional preservada.
+0x00A314	0x00A330	$00A318	Offsets de 16 bits 4/8 a partir do campo +$022C de $0D18, palavra adicional 12 fora do limite de seletor.

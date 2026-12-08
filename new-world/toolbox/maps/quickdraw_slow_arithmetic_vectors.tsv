@@ -1,0 +1,28 @@
+entry	base	target	evidence
+0x08F070	0x08F070	0x08BF7A	trampolim por $2054
+0x08F074	0x08F070	0x08BFA2	trampolim por $2054
+0x08F078	0x08F070	0x08BFB6	trampolim por $2054
+0x08F07C	0x08F070	0x08BF98	trampolim por $2054
+0x08F080	0x08F070	0x08BEE4	trampolim por $2054
+0x08F084	0x08F070	0x08BF8E	trampolim por $2054
+0x08F088	0x08F070	0x08BFAC	trampolim por $2054
+0x08F08C	0x08F070	0x08BF84	trampolim por $2054
+0x08F090	0x08F070	0x08E870	alvo comum às três tabelas
+0x08F094	0x08F094	0x08EE70	entrada alinhada de rotina aritmética
+0x08F098	0x08F094	0x08ECA0	entrada alinhada de rotina aritmética
+0x08F09C	0x08F094	0x08EC28	entrada alinhada de rotina aritmética
+0x08F0A0	0x08F094	0x08ED48	entrada alinhada de rotina aritmética
+0x08F0A4	0x08F094	0x08EF80	entrada alinhada de rotina aritmética
+0x08F0A8	0x08F094	0x08EDC0	entrada alinhada de rotina aritmética
+0x08F0AC	0x08F094	0x08ED08	entrada alinhada de rotina aritmética
+0x08F0B0	0x08F094	0x08EE18	entrada alinhada de rotina aritmética
+0x08F0B4	0x08F094	0x08E870	alvo comum às três tabelas
+0x08F0B8	0x08F0B8	0x08EB08	entrada alinhada de rotina aritmética
+0x08F0BC	0x08F0B8	0x08E980	entrada alinhada de rotina aritmética
+0x08F0C0	0x08F0B8	0x08E928	entrada alinhada de rotina aritmética
+0x08F0C4	0x08F0B8	0x08EA30	entrada alinhada de rotina aritmética
+0x08F0C8	0x08F0B8	0x08EC00	entrada alinhada de rotina aritmética
+0x08F0CC	0x08F0B8	0x08EA98	entrada alinhada de rotina aritmética
+0x08F0D0	0x08F0B8	0x08E9E8	entrada alinhada de rotina aritmética
+0x08F0D4	0x08F0B8	0x08EAD0	entrada alinhada de rotina aritmética
+0x08F0D8	0x08F0B8	0x08E870	alvo comum às três tabelas

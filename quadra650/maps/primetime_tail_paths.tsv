@@ -1,0 +1,51 @@
+start	end_exclusive	classification	evidence
+0x00AF3A	0x00AF3E	instrucao_remontada	BRA.S codificado em $00AF2C aponta para a cauda PRIMETIME; prefixo bruto conservado
+0x00AF3E	0x00AF44	instrucao_remontada	fallthrough from 0x00af3a
+0x00AF44	0x00AF46	instrucao_remontada	fallthrough from 0x00af3e
+0x00AF46	0x00AF4C	instrucao_remontada	fallthrough from 0x00af44
+0x00AF4C	0x00AF4E	instrucao_remontada	fallthrough from 0x00af46
+0x00AF4E	0x00AF52	instrucao_remontada	fallthrough from 0x00af4c
+0x00AF52	0x00AF56	instrucao_remontada	fallthrough from 0x00af4e
+0x00AF56	0x00AF58	instrucao_remontada	fallthrough from 0x00af52
+0x00AF58	0x00AF5A	instrucao_remontada	fallthrough from 0x00af56
+0x00AF5A	0x00AF5C	instrucao_remontada	fallthrough from 0x00af58
+0x00AF5C	0x00AF5E	instrucao_remontada	fallthrough from 0x00af5a
+0x00AF5E	0x00AF60	instrucao_remontada	fallthrough from 0x00af5c
+0x00AF60	0x00AF62	instrucao_remontada	fallthrough from 0x00af5e
+0x00AF62	0x00AF64	instrucao_remontada	fallthrough from 0x00af60
+0x00AF64	0x00AF66	instrucao_remontada	fallthrough from 0x00af62
+0x00AF66	0x00AF6A	instrucao_remontada	fallthrough from 0x00af64
+0x00AF6A	0x00AF6C	instrucao_remontada	fallthrough from 0x00af66
+0x00AF6C	0x00AF70	instrucao_remontada	fallthrough from 0x00af6a
+0x00AF70	0x00AF72	instrucao_remontada	fallthrough from 0x00af6c
+0x00AF72	0x00AF74	instrucao_remontada	fallthrough from 0x00af70
+0x00AF74	0x00AF76	instrucao_remontada	fallthrough from 0x00af72
+0x00AF76	0x00AF78	instrucao_remontada	fallthrough from 0x00af74
+0x00AF78	0x00AF7A	instrucao_remontada	fallthrough from 0x00af76
+0x00AF7A	0x00AF7E	instrucao_remontada	fallthrough from 0x00af78
+0x00AF7E	0x00AF80	instrucao_remontada	fallthrough from 0x00af7a
+0x00AF80	0x00AF82	instrucao_remontada	fallthrough from 0x00af7e
+0x00AF82	0x00AF84	instrucao_remontada	direct edge from 0x00af5a
+0x00AF84	0x00AF86	instrucao_remontada	direct edge from 0x00af56
+0x00AF86	0x00AF88	instrucao_remontada	fallthrough from 0x00af84
+0x00AF88	0x00AF8A	instrucao_remontada	fallthrough from 0x00af86
+0x00AF8A	0x00AF8E	instrucao_remontada	fallthrough from 0x00af88
+0x00AF8E	0x00AF92	instrucao_remontada	direct edge from 0x00af4c
+0x00AF92	0x00AF94	instrucao_remontada	fallthrough from 0x00af8e
+0x00AF94	0x00AF96	instrucao_remontada	fallthrough from 0x00af92
+0x00AF96	0x00AF98	instrucao_remontada	fallthrough from 0x00af94
+0x00AF98	0x00AF9A	instrucao_remontada	fallthrough from 0x00af96
+0x00AF9A	0x00AF9E	instrucao_remontada	fallthrough from 0x00af98
+0x00AF9E	0x00AFA0	instrucao_remontada	fallthrough from 0x00af9a
+0x00AFA0	0x00AFA2	instrucao_remontada	fallthrough from 0x00af9e
+0x00AFA2	0x00AFA4	instrucao_remontada	fallthrough from 0x00afa0
+0x00AFA4	0x00AFA6	instrucao_remontada	fallthrough from 0x00afa2
+0x00AFA6	0x00AFAA	instrucao_remontada	fallthrough from 0x00afa4
+0x00AFAA	0x00AFAC	instrucao_remontada	fallthrough from 0x00afa6
+0x00AFAC	0x00AFAE	instrucao_remontada	fallthrough from 0x00afaa
+0x00AFAE	0x00AFB2	instrucao_remontada	fallthrough from 0x00afac
+0x00AFB2	0x00AFB4	instrucao_remontada	fallthrough from 0x00afae
+0x00AFB4	0x00AFB8	instrucao_remontada	direct edge from 0x00af44
+0x00AFB8	0x00AFBA	instrucao_remontada	fallthrough from 0x00afb4
+0x00AFBA	0x00AFBC	instrucao_remontada	fallthrough from 0x00afb8
+0x00AFBC	0x00AFBE	instrucao_remontada	fallthrough from 0x00afba

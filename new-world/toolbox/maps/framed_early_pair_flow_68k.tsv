@@ -1,0 +1,11 @@
+instruction	destination	decoded_operand	status
+0x02102E	0x021076	bhi.b $21076	novo destino
+0x021076	0x021076	bra.b $21076	novo destino
+0x02107A	0x021010	selector frame via LINK A6 and matching MOVEM save/restore, UNLK A6, RTS	novo destino
+0x021BC8	0x021BFC	beq.b $21bfc	novo destino
+0x021D78	0x021D86	bne.b $21d86	novo destino
+0x021D7C	0x021BB0	jsr $21bb0(pc)	novo destino
+0x021D82	0x021E10	bra.w $21e10	novo destino
+0x021DA4	0x021DFE	bcs.b $21dfe	novo destino
+0x021DAA	0x021DFE	bhi.b $21dfe	novo destino
+0x021E10	0x021D60	selector frame via LINK A6 and matching MOVEM save/restore, UNLK A6, RTS	novo destino

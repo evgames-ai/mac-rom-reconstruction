@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x005378	0x005430	dados	46 repetições ASCII de Gary após RTS em $005376; finalidade desconhecida
+0x005430	0x005446	tabela_de_despacho	CMP #10 em $005448, leitura em $00544E e JMP em $005452; seletor 7 resolve para a própria tabela e sua execução efetiva segue indeterminada

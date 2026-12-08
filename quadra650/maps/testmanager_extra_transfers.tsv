@@ -1,0 +1,10 @@
+transfer	target	continuation	evidence
+0x0BA1DE	0x0BA1EC	0x0BA1E2	A6 carregado em $0BA1DA; TM_WAIT termina em JMP (A6); continuação salta para o A5 informado pelo chamador
+0x0BA204	0x0BA1EC	0x0BA208	A6 carregado em $0BA200; TM_WAIT termina em JMP (A6)
+0x0BA210	0x0BA1C4	0x0BA214	A6 carregado em $0BA20C; a rotina de leitura restaura os flags antes de retomar
+0x0BA220	0x0BA1EC		A6 restaurado de A4 em $0BA21E, valor original vindo do chamador
+0x0BA226			Adaptador copia A6 para A5 e executa JMP (A5); entrada de $0BA224 sem chamador confirmado
+0x0BA234	0x04BAC0	0x0BA238	PC base $0BA22E mais $FFF91892; continuação A6 salva por LEA em $0BA22A
+0x0BA250	0x047568	0x0BA254	PC base $0BA24A mais $FFF8D31E; JGETHARDWAREINFO
+0x0BA260	0x047576	0x0BA264	PC base $0BA25A mais $FFF8D31C; SIZEV8VRAM
+0x0BA286			JMP (A3), A3 preserva A6 original em $0BA242

@@ -1,0 +1,19 @@
+new_world_entry	table_entry	evidence
+0x058F6E	0x05982C	selector romv via JSR (A0) em $0596AC
+0x058F8E	0x0597D8	selector proc via JSR (A0) em $0596AC
+0x058F98	0x05994C	selector cput via JSR (A0) em $0596AC
+0x058FAC	0x059958	selector cpuf via JSR (A0) em $0596EC
+0x059008	0x059964	selector ppcf via JSR (A0) em $0596AC
+0x059080	0x059880	selector lmem via JSR (A0) em $0596AC
+0x0590A6	0x059808	selector rom  via JSR (A0) em $0596AC
+0x059146	0x059868	selector addr via JSR (A0) em $0596AC
+0x059188	0x059A3C	selector flpy via JSR (A0) em $0596AC
+0x0591A6	0x059940	selector snhw via JSR (A0) em $0596AC
+0x0591D0	0x059A30	selector serh via JSR (A0) em $0596AC
+0x059354	0x059A18	selector bclk via JSR (A0) em $0596EC
+0x059362	0x059A24	selector pclk via JSR (A0) em $0596EC
+0x059370	0x05979C	selector ram  via JSR (A0) em $0596AC
+0x05937E	0x059790	selector lram via JSR (A0) em $0596AC
+0x0593AE	0x05976C	selector mach via JSR (A0) em $0596AC
+0x0593C6	0x059778	selector fpu  via JSR (A0) em $0596AC
+0x05940E	0x059784	selector mmu  via JSR (A0) em $0596AC

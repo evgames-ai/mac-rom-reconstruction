@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x30D378	0x30DE1C	zeros	Preenchimento integralmente zero antes de PageMapInit.
+0x30DE1C	0x30DFD4	tabela	55 registros de dois longwords; ConfigInfo.PageMapInitOffset/Size = 0xE1C/0x1B8. NKInit copia dois longwords a cada iteração.
+0x30DFD4	0x30E000	tabela	ConfigInfo.MacLowMemInitOffset = 0xFD4. NKBuiltinInit copia pares de endereço relativo e valor até o endereço zero.
+0x30E000	0x310000	zeros	Preenchimento integralmente zero após o terminador.

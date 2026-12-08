@@ -1,0 +1,13 @@
+consumer	field	record	rom_target_hnfo	evidence
+0x015F32	0x000000	0x015FC2	0x0153EE	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x0151F0	0x000004	0x015FC6	0x015894	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015238	0x000008	0x015FCA	0x015922	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015248	0x00000C	0x015FCE	0x015D80	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015258	0x000010	0x015FD2	0x015970	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015268	0x000014	0x015FD6	0x01598C	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015278	0x000018	0x015FDA	0x015D80	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015288	0x00001C	0x015FDE	0x0159A8	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x015298	0x000020	0x015FE2	0x015A7A	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x0152A8	0x000024	0x015FE6	0x015D80	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x0152B8	0x000028	0x015FEA	0x015B32	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.
+0x0152D0	0x000050	0x016012	0x015BE8	Inicializador ou thunk soma o campo +0x50 do registro $0DD8 ao próprio registro e usa o offset do campo selecionado. Tabela Hnfo em $015FC2.

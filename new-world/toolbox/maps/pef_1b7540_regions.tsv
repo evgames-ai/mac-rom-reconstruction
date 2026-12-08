@@ -1,0 +1,2334 @@
+section	start	end_exclusive	classification	evidence
+1b7540-0	0x1B7BB0	0x1B7BB4	instrucao_remontada	Descritor de transição em dados+0x0002DC com fixups para código e TOC em dados+0.
+1b7540-0	0x1B7BB4	0x1B7BB8	instrucao_remontada	Continuação de 0x1B7BB0.
+1b7540-0	0x1B843C	0x1B8440	instrucao_remontada	Descritor de transição em dados+0x00033C com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8440	0x1B8444	instrucao_remontada	Continuação de 0x1B843C.
+1b7540-0	0x1B8444	0x1B8448	instrucao_remontada	Continuação de 0x1B8440.
+1b7540-0	0x1B8448	0x1B844C	instrucao_remontada	Continuação de 0x1B8444.
+1b7540-0	0x1B844C	0x1B8450	instrucao_remontada	Continuação de 0x1B8448.
+1b7540-0	0x1B8450	0x1B8454	instrucao_remontada	Continuação de 0x1B844C.
+1b7540-0	0x1B8454	0x1B8458	instrucao_remontada	Descritor de transição em dados+0x000334 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8458	0x1B845C	instrucao_remontada	Continuação de 0x1B8454.
+1b7540-0	0x1B845C	0x1B8460	instrucao_remontada	Continuação de 0x1B8458.
+1b7540-0	0x1B8460	0x1B8464	instrucao_remontada	Continuação de 0x1B845C.
+1b7540-0	0x1B8464	0x1B8468	instrucao_remontada	Continuação de 0x1B8460.
+1b7540-0	0x1B8468	0x1B846C	instrucao_remontada	Continuação de 0x1B8464.
+1b7540-0	0x1B846C	0x1B8470	instrucao_remontada	Descritor de transição em dados+0x00032C com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8470	0x1B8474	instrucao_remontada	Continuação de 0x1B846C.
+1b7540-0	0x1B8474	0x1B8478	instrucao_remontada	Continuação de 0x1B8470.
+1b7540-0	0x1B8478	0x1B847C	instrucao_remontada	Continuação de 0x1B8474.
+1b7540-0	0x1B847C	0x1B8480	instrucao_remontada	Continuação de 0x1B8478.
+1b7540-0	0x1B8480	0x1B8484	instrucao_remontada	Continuação de 0x1B847C.
+1b7540-0	0x1B8484	0x1B8488	instrucao_remontada	Descritor de transição em dados+0x000324 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8488	0x1B848C	instrucao_remontada	Continuação de 0x1B8484.
+1b7540-0	0x1B848C	0x1B8490	instrucao_remontada	Continuação de 0x1B8488.
+1b7540-0	0x1B8490	0x1B8494	instrucao_remontada	Continuação de 0x1B848C.
+1b7540-0	0x1B8494	0x1B8498	instrucao_remontada	Continuação de 0x1B8490.
+1b7540-0	0x1B8498	0x1B849C	instrucao_remontada	Continuação de 0x1B8494.
+1b7540-0	0x1B849C	0x1B84A0	instrucao_remontada	Descritor de transição em dados+0x00031C com fixups para código e TOC em dados+0.
+1b7540-0	0x1B84A0	0x1B84A4	instrucao_remontada	Continuação de 0x1B849C.
+1b7540-0	0x1B84A4	0x1B84A8	instrucao_remontada	Continuação de 0x1B84A0.
+1b7540-0	0x1B84A8	0x1B84AC	instrucao_remontada	Continuação de 0x1B84A4.
+1b7540-0	0x1B84AC	0x1B84B0	instrucao_remontada	Continuação de 0x1B84A8.
+1b7540-0	0x1B84B0	0x1B84B4	instrucao_remontada	Continuação de 0x1B84AC.
+1b7540-0	0x1B84B4	0x1B84B8	instrucao_remontada	Continuação de 0x1B84B0.
+1b7540-0	0x1B84B8	0x1B84BC	instrucao_remontada	Continuação de 0x1B84B4.
+1b7540-0	0x1B84BC	0x1B84C0	instrucao_remontada	Continuação de 0x1B84B8.
+1b7540-0	0x1B84C0	0x1B84C4	instrucao_remontada	Continuação de 0x1B84BC.
+1b7540-0	0x1B84C4	0x1B84C8	instrucao_remontada	Continuação de 0x1B84C0.
+1b7540-0	0x1B84C8	0x1B84CC	instrucao_remontada	Continuação de 0x1B84C4.
+1b7540-0	0x1B84CC	0x1B84D0	instrucao_remontada	Continuação de 0x1B84C8.
+1b7540-0	0x1B84D0	0x1B84D4	instrucao_remontada	Continuação de 0x1B84CC.
+1b7540-0	0x1B84D4	0x1B84D8	instrucao_remontada	Descritor de transição em dados+0x000314 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B84D8	0x1B84DC	instrucao_remontada	Continuação de 0x1B84D4.
+1b7540-0	0x1B84DC	0x1B84E0	instrucao_remontada	Continuação de 0x1B84D8.
+1b7540-0	0x1B84E0	0x1B84E4	instrucao_remontada	Continuação de 0x1B84DC.
+1b7540-0	0x1B84E4	0x1B84E8	instrucao_remontada	Continuação de 0x1B84E0.
+1b7540-0	0x1B84E8	0x1B84EC	instrucao_remontada	Continuação de 0x1B84E4.
+1b7540-0	0x1B84EC	0x1B84F0	instrucao_remontada	Continuação de 0x1B84E8.
+1b7540-0	0x1B84F0	0x1B84F4	instrucao_remontada	Continuação de 0x1B84EC.
+1b7540-0	0x1B84F4	0x1B84F8	instrucao_remontada	Continuação de 0x1B84F0.
+1b7540-0	0x1B84F8	0x1B84FC	instrucao_remontada	Continuação de 0x1B84F4.
+1b7540-0	0x1B84FC	0x1B8500	instrucao_remontada	Continuação de 0x1B84F8.
+1b7540-0	0x1B8500	0x1B8504	instrucao_remontada	Continuação de 0x1B84FC.
+1b7540-0	0x1B8504	0x1B8508	instrucao_remontada	Continuação de 0x1B8500.
+1b7540-0	0x1B8508	0x1B850C	instrucao_remontada	Continuação de 0x1B8504.
+1b7540-0	0x1B850C	0x1B8510	instrucao_remontada	Descritor de transição em dados+0x00030C com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8510	0x1B8514	instrucao_remontada	Continuação de 0x1B850C.
+1b7540-0	0x1B8514	0x1B8518	instrucao_remontada	Continuação de 0x1B8510.
+1b7540-0	0x1B8518	0x1B851C	instrucao_remontada	Continuação de 0x1B8514.
+1b7540-0	0x1B851C	0x1B8520	instrucao_remontada	Continuação de 0x1B8518.
+1b7540-0	0x1B8520	0x1B8524	instrucao_remontada	Continuação de 0x1B851C.
+1b7540-0	0x1B8524	0x1B8528	instrucao_remontada	Continuação de 0x1B8520.
+1b7540-0	0x1B8528	0x1B852C	instrucao_remontada	Descritor de transição em dados+0x000304 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B852C	0x1B8530	instrucao_remontada	Continuação de 0x1B8528.
+1b7540-0	0x1B8530	0x1B8534	instrucao_remontada	Continuação de 0x1B852C.
+1b7540-0	0x1B8534	0x1B8538	instrucao_remontada	Continuação de 0x1B8530.
+1b7540-0	0x1B8538	0x1B853C	instrucao_remontada	Continuação de 0x1B8534.
+1b7540-0	0x1B853C	0x1B8540	instrucao_remontada	Continuação de 0x1B8538.
+1b7540-0	0x1B8540	0x1B8544	instrucao_remontada	Continuação de 0x1B853C.
+1b7540-0	0x1B8544	0x1B8548	instrucao_remontada	Descritor de transição em dados+0x0002FC com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8548	0x1B854C	instrucao_remontada	Descritor de transição em dados+0x0002F4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B854C	0x1B8550	instrucao_remontada	Continuação de 0x1B8548.
+1b7540-0	0x1B8550	0x1B8554	instrucao_remontada	Continuação de 0x1B854C.
+1b7540-0	0x1B8554	0x1B8558	instrucao_remontada	Continuação de 0x1B8550.
+1b7540-0	0x1B8558	0x1B855C	instrucao_remontada	Continuação de 0x1B8554.
+1b7540-0	0x1B855C	0x1B8560	instrucao_remontada	Continuação de 0x1B8558.
+1b7540-0	0x1B8560	0x1B8564	instrucao_remontada	Continuação de 0x1B855C.
+1b7540-0	0x1B8564	0x1B8568	instrucao_remontada	Continuação de 0x1B8560.
+1b7540-0	0x1B8568	0x1B856C	instrucao_remontada	Continuação de 0x1B8564.
+1b7540-0	0x1B856C	0x1B8570	instrucao_remontada	Continuação de 0x1B8568.
+1b7540-0	0x1B8570	0x1B8574	instrucao_remontada	Continuação de 0x1B856C.
+1b7540-0	0x1B8574	0x1B8578	instrucao_remontada	Desvio direto de 0x1B8550.
+1b7540-0	0x1B8578	0x1B857C	instrucao_remontada	Continuação de 0x1B8574.
+1b7540-0	0x1B857C	0x1B8580	instrucao_remontada	Continuação de 0x1B8578.
+1b7540-0	0x1B8580	0x1B8584	instrucao_remontada	Continuação de 0x1B857C.
+1b7540-0	0x1B8584	0x1B8588	instrucao_remontada	Continuação de 0x1B8580.
+1b7540-0	0x1B8588	0x1B858C	instrucao_remontada	Continuação de 0x1B8584.
+1b7540-0	0x1B858C	0x1B8590	instrucao_remontada	Descritor de transição em dados+0x0002EC com fixups para código e TOC em dados+0.
+1b7540-0	0x1B8590	0x1B8594	instrucao_remontada	Continuação de 0x1B858C.
+1b7540-0	0x1B8594	0x1B8598	instrucao_remontada	Continuação de 0x1B8590.
+1b7540-0	0x1B8598	0x1B859C	instrucao_remontada	Continuação de 0x1B8594.
+1b7540-0	0x1B859C	0x1B85A0	instrucao_remontada	Continuação de 0x1B8598.
+1b7540-0	0x1B85A0	0x1B85A4	instrucao_remontada	Continuação de 0x1B859C.
+1b7540-0	0x1B85A4	0x1B85A8	instrucao_remontada	Continuação de 0x1B85A0.
+1b7540-0	0x1B85A8	0x1B85AC	instrucao_remontada	Continuação de 0x1B85A4.
+1b7540-0	0x1B85AC	0x1B85B0	instrucao_remontada	Continuação de 0x1B85A8.
+1b7540-0	0x1B85B0	0x1B85B4	instrucao_remontada	Continuação de 0x1B85AC.
+1b7540-0	0x1B85B4	0x1B85B8	instrucao_remontada	Continuação de 0x1B85B0.
+1b7540-0	0x1B85B8	0x1B85BC	instrucao_remontada	Continuação de 0x1B85B4.
+1b7540-0	0x1B85BC	0x1B85C0	instrucao_remontada	Continuação de 0x1B85B8.
+1b7540-0	0x1B85C0	0x1B85C4	instrucao_remontada	Continuação de 0x1B85BC.
+1b7540-0	0x1B85C4	0x1B85C8	instrucao_remontada	Continuação de 0x1B85C0.
+1b7540-0	0x1B85C8	0x1B85CC	instrucao_remontada	Desvio direto de 0x1B85A4.
+1b7540-0	0x1B85CC	0x1B85D0	instrucao_remontada	Continuação de 0x1B85C8.
+1b7540-0	0x1B85D0	0x1B85D4	instrucao_remontada	Continuação de 0x1B85CC.
+1b7540-0	0x1B85D4	0x1B85D8	instrucao_remontada	Continuação de 0x1B85D0.
+1b7540-0	0x1B85D8	0x1B85DC	instrucao_remontada	Continuação de 0x1B85D4.
+1b7540-0	0x1B85DC	0x1B85E0	instrucao_remontada	Continuação de 0x1B85D8.
+1b7540-0	0x1B85E0	0x1B85E4	instrucao_remontada	Continuação de 0x1B85DC.
+1b7540-0	0x1B85E4	0x1B85E8	instrucao_remontada	Continuação de 0x1B85E0.
+1b7540-0	0x1B85E8	0x1B85EC	instrucao_remontada	Continuação de 0x1B85E4.
+1b7540-0	0x1B85EC	0x1B85F0	instrucao_remontada	Descritor de transição em dados+0x0002E4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B85F0	0x1B85F4	instrucao_remontada	Continuação de 0x1B85EC.
+1b7540-0	0x1B85F4	0x1B85F8	instrucao_remontada	Continuação de 0x1B85F0.
+1b7540-0	0x1B85F8	0x1B85FC	instrucao_remontada	Continuação de 0x1B85F4.
+1b7540-0	0x1B85FC	0x1B8600	instrucao_remontada	Continuação de 0x1B85F8.
+1b7540-0	0x1B8600	0x1B8604	instrucao_remontada	Continuação de 0x1B85FC.
+1b7540-0	0x1B8604	0x1B8608	instrucao_remontada	Continuação de 0x1B8600.
+1b7540-0	0x1B8608	0x1B860C	instrucao_remontada	Continuação de 0x1B8604.
+1b7540-0	0x1B860C	0x1B8610	instrucao_remontada	Continuação de 0x1B8608.
+1b7540-0	0x1B8610	0x1B8614	instrucao_remontada	Continuação de 0x1B860C.
+1b7540-0	0x1B8614	0x1B8618	instrucao_remontada	Continuação de 0x1B8610.
+1b7540-0	0x1B8618	0x1B861C	instrucao_remontada	Continuação de 0x1B8614.
+1b7540-0	0x1B861C	0x1B8620	instrucao_remontada	Continuação de 0x1B8618.
+1b7540-0	0x1B8620	0x1B8624	instrucao_remontada	Desvio direto de 0x1B85F4.
+1b7540-0	0x1B8624	0x1B8628	instrucao_remontada	Continuação de 0x1B8620.
+1b7540-0	0x1B8628	0x1B862C	instrucao_remontada	Continuação de 0x1B8624.
+1b7540-0	0x1B862C	0x1B8630	instrucao_remontada	Continuação de 0x1B8628.
+1b7540-0	0x1B8630	0x1B8634	instrucao_remontada	Continuação de 0x1B862C.
+1b7540-0	0x1B8634	0x1B8638	instrucao_remontada	Continuação de 0x1B8630.
+1b7540-0	0x1B8CA8	0x1B8CAC	instrucao_sem_entrada_confirmada	Instrução dentro da faixa de função 0x1B8BFC–0x1B8D30 estabelecida pelo registro de 0x1C5F54. Predecessor dinâmico em aberto.
+1b7540-0	0x1B8D10	0x1B8D14	instrucao_sem_entrada_confirmada	Instrução dentro da faixa de função 0x1B8BFC–0x1B8D30 estabelecida pelo registro de 0x1C5F54. Predecessor dinâmico em aberto.
+1b7540-0	0x1B9238	0x1B923C	instrucao_remontada	Descritor de transição em dados+0x000374 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B923C	0x1B9240	instrucao_remontada	Descritor de transição em dados+0x00036C com fixups para código e TOC em dados+0.
+1b7540-0	0x1B93AC	0x1B93B0	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 1, vetor de dados 0x000658, fixup ROM 0x1B7778.
+1b7540-0	0x1B93B0	0x1B93B4	instrucao_remontada	Continuação de 0x1B93AC.
+1b7540-0	0x1B93B4	0x1B93B8	instrucao_remontada	Continuação de 0x1B93B0.
+1b7540-0	0x1B93B8	0x1B93BC	instrucao_remontada	Continuação de 0x1B93B4.
+1b7540-0	0x1B93BC	0x1B93C0	instrucao_remontada	Continuação de 0x1B93B8.
+1b7540-0	0x1B93C0	0x1B93C4	instrucao_remontada	Continuação de 0x1B93BC.
+1b7540-0	0x1B93C4	0x1B93C8	instrucao_remontada	Continuação de 0x1B93C0.
+1b7540-0	0x1B93C8	0x1B93CC	instrucao_remontada	Continuação de 0x1B93C4.
+1b7540-0	0x1B93CC	0x1B93D0	instrucao_remontada	Continuação de 0x1B93C8.
+1b7540-0	0x1B93D0	0x1B93D4	instrucao_remontada	Continuação de 0x1B93CC.
+1b7540-0	0x1B93D4	0x1B93D8	instrucao_remontada	Continuação de 0x1B93D0.
+1b7540-0	0x1B93D8	0x1B93DC	instrucao_remontada	Continuação de 0x1B93D4.
+1b7540-0	0x1B93DC	0x1B93E0	instrucao_remontada	Continuação de 0x1B93D8.
+1b7540-0	0x1B93E0	0x1B93E4	instrucao_remontada	Continuação de 0x1B93DC.
+1b7540-0	0x1B93E4	0x1B93E8	instrucao_remontada	Desvio direto de 0x1B93D4.
+1b7540-0	0x1B93E8	0x1B93EC	instrucao_remontada	Continuação de 0x1B93E4.
+1b7540-0	0x1B93EC	0x1B93F0	instrucao_remontada	Continuação de 0x1B93E8.
+1b7540-0	0x1B93F0	0x1B93F4	instrucao_remontada	Continuação de 0x1B93EC.
+1b7540-0	0x1B93F4	0x1B93F8	instrucao_remontada	Continuação de 0x1B93F0.
+1b7540-0	0x1B93F8	0x1B93FC	instrucao_remontada	Continuação de 0x1B93F4.
+1b7540-0	0x1B93FC	0x1B9400	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 2, vetor de dados 0x00065C, fixup ROM 0x1B7778.
+1b7540-0	0x1B9400	0x1B9404	instrucao_remontada	Continuação de 0x1B93FC.
+1b7540-0	0x1B9404	0x1B9408	instrucao_remontada	Continuação de 0x1B9400.
+1b7540-0	0x1B9408	0x1B940C	instrucao_remontada	Continuação de 0x1B9404.
+1b7540-0	0x1B940C	0x1B9410	instrucao_remontada	Continuação de 0x1B9408.
+1b7540-0	0x1B9410	0x1B9414	instrucao_remontada	Continuação de 0x1B940C.
+1b7540-0	0x1B9414	0x1B9418	instrucao_remontada	Continuação de 0x1B9410.
+1b7540-0	0x1B9418	0x1B941C	instrucao_remontada	Continuação de 0x1B9414.
+1b7540-0	0x1B941C	0x1B9420	instrucao_remontada	Continuação de 0x1B9418.
+1b7540-0	0x1B9420	0x1B9424	instrucao_remontada	Continuação de 0x1B941C.
+1b7540-0	0x1B9424	0x1B9428	instrucao_remontada	Continuação de 0x1B9420.
+1b7540-0	0x1B9428	0x1B942C	instrucao_remontada	Continuação de 0x1B9424.
+1b7540-0	0x1B942C	0x1B9430	instrucao_remontada	Continuação de 0x1B9428.
+1b7540-0	0x1B9430	0x1B9434	instrucao_remontada	Continuação de 0x1B942C.
+1b7540-0	0x1B9434	0x1B9438	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 3, vetor de dados 0x000660, fixup ROM 0x1B7778.
+1b7540-0	0x1B9438	0x1B943C	instrucao_remontada	Continuação de 0x1B9434.
+1b7540-0	0x1B943C	0x1B9440	instrucao_remontada	Continuação de 0x1B9438.
+1b7540-0	0x1B9440	0x1B9444	instrucao_remontada	Continuação de 0x1B943C.
+1b7540-0	0x1B9444	0x1B9448	instrucao_remontada	Continuação de 0x1B9440.
+1b7540-0	0x1B9448	0x1B944C	instrucao_remontada	Continuação de 0x1B9444.
+1b7540-0	0x1B944C	0x1B9450	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 4, vetor de dados 0x000664, fixup ROM 0x1B7778.
+1b7540-0	0x1B9450	0x1B9454	instrucao_remontada	Continuação de 0x1B944C.
+1b7540-0	0x1B9454	0x1B9458	instrucao_remontada	Continuação de 0x1B9450.
+1b7540-0	0x1B9458	0x1B945C	instrucao_remontada	Continuação de 0x1B9454.
+1b7540-0	0x1B945C	0x1B9460	instrucao_remontada	Continuação de 0x1B9458.
+1b7540-0	0x1B9460	0x1B9464	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 5, vetor de dados 0x000668, fixup ROM 0x1B7778.
+1b7540-0	0x1B9464	0x1B9468	instrucao_remontada	Continuação de 0x1B9460.
+1b7540-0	0x1B9468	0x1B946C	instrucao_remontada	Continuação de 0x1B9464.
+1b7540-0	0x1B946C	0x1B9470	instrucao_remontada	Continuação de 0x1B9468.
+1b7540-0	0x1B9470	0x1B9474	instrucao_remontada	Continuação de 0x1B946C.
+1b7540-0	0x1B9474	0x1B9478	instrucao_remontada	Continuação de 0x1B9470.
+1b7540-0	0x1B9478	0x1B947C	instrucao_remontada	Continuação de 0x1B9474.
+1b7540-0	0x1B947C	0x1B9480	instrucao_remontada	Continuação de 0x1B9478.
+1b7540-0	0x1B9480	0x1B9484	instrucao_remontada	Continuação de 0x1B947C.
+1b7540-0	0x1B9484	0x1B9488	instrucao_remontada	Continuação de 0x1B9480.
+1b7540-0	0x1B9488	0x1B948C	instrucao_remontada	Continuação de 0x1B9484.
+1b7540-0	0x1B948C	0x1B9490	instrucao_remontada	Continuação de 0x1B9488.
+1b7540-0	0x1B9490	0x1B9494	instrucao_remontada	Continuação de 0x1B948C.
+1b7540-0	0x1B9494	0x1B9498	instrucao_remontada	Despacho CTR em 0x1B93A8, seletor 8, vetor de dados 0x000674, fixup ROM 0x1B7778.
+1b7540-0	0x1B9498	0x1B949C	instrucao_remontada	Continuação de 0x1B9494.
+1b7540-0	0x1B9800	0x1B9804	instrucao_remontada	Descritor de transição em dados+0x0003C4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B9804	0x1B9808	instrucao_remontada	Continuação de 0x1B9800.
+1b7540-0	0x1B9808	0x1B980C	instrucao_remontada	Continuação de 0x1B9804.
+1b7540-0	0x1B980C	0x1B9810	instrucao_remontada	Continuação de 0x1B9808.
+1b7540-0	0x1B9810	0x1B9814	instrucao_remontada	Continuação de 0x1B980C.
+1b7540-0	0x1B9814	0x1B9818	instrucao_remontada	Continuação de 0x1B9810.
+1b7540-0	0x1B9818	0x1B981C	instrucao_remontada	Continuação de 0x1B9814.
+1b7540-0	0x1B981C	0x1B9820	instrucao_remontada	Continuação de 0x1B9818.
+1b7540-0	0x1B9820	0x1B9824	instrucao_remontada	Continuação de 0x1B981C.
+1b7540-0	0x1B9824	0x1B9828	instrucao_remontada	Continuação de 0x1B9820.
+1b7540-0	0x1B9828	0x1B982C	instrucao_remontada	Continuação de 0x1B9824.
+1b7540-0	0x1B982C	0x1B9830	instrucao_remontada	Continuação de 0x1B9828.
+1b7540-0	0x1B9830	0x1B9834	instrucao_remontada	Continuação de 0x1B982C.
+1b7540-0	0x1B9834	0x1B9838	instrucao_remontada	Continuação de 0x1B9830.
+1b7540-0	0x1B9838	0x1B983C	instrucao_remontada	Continuação de 0x1B9834.
+1b7540-0	0x1B983C	0x1B9840	instrucao_remontada	Continuação de 0x1B9838.
+1b7540-0	0x1B9840	0x1B9844	instrucao_remontada	Continuação de 0x1B983C.
+1b7540-0	0x1B9844	0x1B9848	instrucao_remontada	Continuação de 0x1B9840.
+1b7540-0	0x1B9848	0x1B984C	instrucao_remontada	Continuação de 0x1B9844.
+1b7540-0	0x1B984C	0x1B9850	instrucao_remontada	Continuação de 0x1B9848.
+1b7540-0	0x1B9850	0x1B9854	instrucao_remontada	Continuação de 0x1B984C.
+1b7540-0	0x1B9854	0x1B9858	instrucao_remontada	Continuação de 0x1B9850.
+1b7540-0	0x1B9858	0x1B985C	instrucao_remontada	Desvio direto de 0x1B9838.
+1b7540-0	0x1B985C	0x1B9860	instrucao_remontada	Continuação de 0x1B9858.
+1b7540-0	0x1B9860	0x1B9864	instrucao_remontada	Continuação de 0x1B985C.
+1b7540-0	0x1B9864	0x1B9868	instrucao_remontada	Continuação de 0x1B9860.
+1b7540-0	0x1B9868	0x1B986C	instrucao_remontada	Continuação de 0x1B9864.
+1b7540-0	0x1B986C	0x1B9870	instrucao_remontada	Continuação de 0x1B9868.
+1b7540-0	0x1B9870	0x1B9874	instrucao_remontada	Continuação de 0x1B986C.
+1b7540-0	0x1B9874	0x1B9878	instrucao_remontada	Continuação de 0x1B9870.
+1b7540-0	0x1B9878	0x1B987C	instrucao_remontada	Continuação de 0x1B9874.
+1b7540-0	0x1B987C	0x1B9880	instrucao_remontada	Desvio direto de 0x1B985C.
+1b7540-0	0x1B9880	0x1B9884	instrucao_remontada	Continuação de 0x1B987C.
+1b7540-0	0x1B9884	0x1B9888	instrucao_remontada	Continuação de 0x1B9880.
+1b7540-0	0x1B9888	0x1B988C	instrucao_remontada	Descritor de transição em dados+0x0003BC com fixups para código e TOC em dados+0.
+1b7540-0	0x1B988C	0x1B9890	instrucao_remontada	Continuação de 0x1B9888.
+1b7540-0	0x1B9890	0x1B9894	instrucao_remontada	Continuação de 0x1B988C.
+1b7540-0	0x1B9894	0x1B9898	instrucao_remontada	Continuação de 0x1B9890.
+1b7540-0	0x1B9898	0x1B989C	instrucao_remontada	Continuação de 0x1B9894.
+1b7540-0	0x1B989C	0x1B98A0	instrucao_remontada	Continuação de 0x1B9898.
+1b7540-0	0x1B98A0	0x1B98A4	instrucao_remontada	Continuação de 0x1B989C.
+1b7540-0	0x1B98A4	0x1B98A8	instrucao_remontada	Continuação de 0x1B98A0.
+1b7540-0	0x1B98A8	0x1B98AC	instrucao_remontada	Continuação de 0x1B98A4.
+1b7540-0	0x1B98AC	0x1B98B0	instrucao_remontada	Continuação de 0x1B98A8.
+1b7540-0	0x1B98B0	0x1B98B4	instrucao_remontada	Continuação de 0x1B98AC.
+1b7540-0	0x1B98B4	0x1B98B8	instrucao_remontada	Continuação de 0x1B98B0.
+1b7540-0	0x1B98B8	0x1B98BC	instrucao_remontada	Continuação de 0x1B98B4.
+1b7540-0	0x1B98BC	0x1B98C0	instrucao_remontada	Continuação de 0x1B98B8.
+1b7540-0	0x1B98C0	0x1B98C4	instrucao_remontada	Continuação de 0x1B98BC.
+1b7540-0	0x1B98C4	0x1B98C8	instrucao_remontada	Continuação de 0x1B98C0.
+1b7540-0	0x1B98C8	0x1B98CC	instrucao_remontada	Continuação de 0x1B98C4.
+1b7540-0	0x1B98CC	0x1B98D0	instrucao_remontada	Continuação de 0x1B98C8.
+1b7540-0	0x1B98D0	0x1B98D4	instrucao_remontada	Continuação de 0x1B98CC.
+1b7540-0	0x1B98D4	0x1B98D8	instrucao_remontada	Continuação de 0x1B98D0.
+1b7540-0	0x1B98D8	0x1B98DC	instrucao_remontada	Continuação de 0x1B98D4.
+1b7540-0	0x1B98DC	0x1B98E0	instrucao_remontada	Continuação de 0x1B98D8.
+1b7540-0	0x1B98E0	0x1B98E4	instrucao_remontada	Continuação de 0x1B98DC.
+1b7540-0	0x1B98E4	0x1B98E8	instrucao_remontada	Desvio direto de 0x1B98C4.
+1b7540-0	0x1B98E8	0x1B98EC	instrucao_remontada	Continuação de 0x1B98E4.
+1b7540-0	0x1B98EC	0x1B98F0	instrucao_remontada	Continuação de 0x1B98E8.
+1b7540-0	0x1B98F0	0x1B98F4	instrucao_remontada	Continuação de 0x1B98EC.
+1b7540-0	0x1B98F4	0x1B98F8	instrucao_remontada	Continuação de 0x1B98F0.
+1b7540-0	0x1B98F8	0x1B98FC	instrucao_remontada	Continuação de 0x1B98F4.
+1b7540-0	0x1B98FC	0x1B9900	instrucao_remontada	Continuação de 0x1B98F8.
+1b7540-0	0x1B9900	0x1B9904	instrucao_remontada	Continuação de 0x1B98FC.
+1b7540-0	0x1B9904	0x1B9908	instrucao_remontada	Continuação de 0x1B9900.
+1b7540-0	0x1B9908	0x1B990C	instrucao_remontada	Desvio direto de 0x1B98E8.
+1b7540-0	0x1B990C	0x1B9910	instrucao_remontada	Continuação de 0x1B9908.
+1b7540-0	0x1B9910	0x1B9914	instrucao_remontada	Continuação de 0x1B990C.
+1b7540-0	0x1B9914	0x1B9918	instrucao_remontada	Descritor de transição em dados+0x0003B4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B9918	0x1B991C	instrucao_remontada	Descritor de transição em dados+0x0003AC com fixups para código e TOC em dados+0.
+1b7540-0	0x1B991C	0x1B9920	instrucao_remontada	Continuação de 0x1B9918.
+1b7540-0	0x1B9920	0x1B9924	instrucao_remontada	Continuação de 0x1B991C.
+1b7540-0	0x1B9924	0x1B9928	instrucao_remontada	Continuação de 0x1B9920.
+1b7540-0	0x1B9928	0x1B992C	instrucao_remontada	Continuação de 0x1B9924.
+1b7540-0	0x1B992C	0x1B9930	instrucao_remontada	Continuação de 0x1B9928.
+1b7540-0	0x1B9930	0x1B9934	instrucao_remontada	Continuação de 0x1B992C.
+1b7540-0	0x1B9934	0x1B9938	instrucao_remontada	Continuação de 0x1B9930.
+1b7540-0	0x1B9938	0x1B993C	instrucao_remontada	Descritor de transição em dados+0x0003A4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1B993C	0x1B9940	instrucao_remontada	Continuação de 0x1B9938.
+1b7540-0	0x1B9940	0x1B9944	instrucao_remontada	Continuação de 0x1B993C.
+1b7540-0	0x1B9944	0x1B9948	instrucao_remontada	Continuação de 0x1B9940.
+1b7540-0	0x1B9948	0x1B994C	instrucao_remontada	Continuação de 0x1B9944.
+1b7540-0	0x1B994C	0x1B9950	instrucao_remontada	Continuação de 0x1B9948.
+1b7540-0	0x1B9950	0x1B9954	instrucao_remontada	Continuação de 0x1B994C.
+1b7540-0	0x1B9954	0x1B9958	instrucao_remontada	Continuação de 0x1B9950.
+1b7540-0	0x1BAFE4	0x1BAFE8	instrucao_remontada	Registro de faixa de função em 0x1C608C.
+1b7540-0	0x1BAFE8	0x1BAFEC	instrucao_remontada	Continuação de 0x1BAFE4.
+1b7540-0	0x1BAFEC	0x1BAFF0	instrucao_remontada	Continuação de 0x1BAFE8.
+1b7540-0	0x1BAFF0	0x1BAFF4	instrucao_remontada	Continuação de 0x1BAFEC.
+1b7540-0	0x1BAFF4	0x1BAFF8	instrucao_remontada	Continuação de 0x1BAFF0.
+1b7540-0	0x1BAFF8	0x1BAFFC	instrucao_remontada	Continuação de 0x1BAFF4.
+1b7540-0	0x1BAFFC	0x1BB000	instrucao_remontada	Continuação de 0x1BAFF8.
+1b7540-0	0x1BB000	0x1BB004	instrucao_remontada	Continuação de 0x1BAFFC.
+1b7540-0	0x1BB004	0x1BB008	instrucao_remontada	Continuação de 0x1BB000.
+1b7540-0	0x1BB008	0x1BB00C	instrucao_remontada	Continuação de 0x1BB004.
+1b7540-0	0x1BB00C	0x1BB010	instrucao_remontada	Continuação de 0x1BB008.
+1b7540-0	0x1BB010	0x1BB014	instrucao_remontada	Continuação de 0x1BB00C.
+1b7540-0	0x1BB014	0x1BB018	instrucao_remontada	Continuação de 0x1BB010.
+1b7540-0	0x1BB018	0x1BB01C	instrucao_remontada	Continuação de 0x1BB014.
+1b7540-0	0x1BB01C	0x1BB020	instrucao_remontada	Continuação de 0x1BB018.
+1b7540-0	0x1BB020	0x1BB024	instrucao_remontada	Continuação de 0x1BB01C.
+1b7540-0	0x1BB024	0x1BB028	instrucao_remontada	Continuação de 0x1BB020.
+1b7540-0	0x1BB028	0x1BB02C	instrucao_remontada	Continuação de 0x1BB024.
+1b7540-0	0x1BB02C	0x1BB030	instrucao_remontada	Continuação de 0x1BB028.
+1b7540-0	0x1BB030	0x1BB034	instrucao_remontada	Continuação de 0x1BB02C.
+1b7540-0	0x1BB034	0x1BB038	instrucao_remontada	Continuação de 0x1BB030.
+1b7540-0	0x1BB038	0x1BB03C	instrucao_remontada	Continuação de 0x1BB034.
+1b7540-0	0x1BB03C	0x1BB040	instrucao_remontada	Continuação de 0x1BB038.
+1b7540-0	0x1BB040	0x1BB044	instrucao_remontada	Continuação de 0x1BB03C.
+1b7540-0	0x1BB044	0x1BB048	instrucao_remontada	Continuação de 0x1BB040.
+1b7540-0	0x1BB048	0x1BB04C	instrucao_remontada	Continuação de 0x1BB044.
+1b7540-0	0x1BB04C	0x1BB050	instrucao_remontada	Continuação de 0x1BB048.
+1b7540-0	0x1BB050	0x1BB054	instrucao_remontada	Continuação de 0x1BB04C.
+1b7540-0	0x1BB054	0x1BB058	instrucao_remontada	Continuação de 0x1BB050.
+1b7540-0	0x1BB058	0x1BB05C	instrucao_remontada	Continuação de 0x1BB054.
+1b7540-0	0x1BB05C	0x1BB060	instrucao_remontada	Continuação de 0x1BB058.
+1b7540-0	0x1BB060	0x1BB064	instrucao_remontada	Continuação de 0x1BB05C.
+1b7540-0	0x1BB064	0x1BB068	instrucao_remontada	Continuação de 0x1BB060.
+1b7540-0	0x1BB068	0x1BB06C	instrucao_remontada	Continuação de 0x1BB064.
+1b7540-0	0x1BB06C	0x1BB070	instrucao_remontada	Continuação de 0x1BB068.
+1b7540-0	0x1BB070	0x1BB074	instrucao_remontada	Continuação de 0x1BB06C.
+1b7540-0	0x1BB074	0x1BB078	instrucao_remontada	Desvio direto de 0x1BB044.
+1b7540-0	0x1BB078	0x1BB07C	instrucao_remontada	Continuação de 0x1BB074.
+1b7540-0	0x1BB07C	0x1BB080	instrucao_remontada	Continuação de 0x1BB078.
+1b7540-0	0x1BB080	0x1BB084	instrucao_remontada	Continuação de 0x1BB07C.
+1b7540-0	0x1BB084	0x1BB088	instrucao_remontada	Continuação de 0x1BB080.
+1b7540-0	0x1BB088	0x1BB08C	instrucao_remontada	Continuação de 0x1BB084.
+1b7540-0	0x1BB08C	0x1BB090	instrucao_remontada	Desvio direto de 0x1BB0A0.
+1b7540-0	0x1BB090	0x1BB094	instrucao_remontada	Continuação de 0x1BB08C.
+1b7540-0	0x1BB094	0x1BB098	instrucao_remontada	Continuação de 0x1BB090.
+1b7540-0	0x1BB098	0x1BB09C	instrucao_remontada	Continuação de 0x1BB094.
+1b7540-0	0x1BB09C	0x1BB0A0	instrucao_remontada	Desvio direto de 0x1BB088.
+1b7540-0	0x1BB0A0	0x1BB0A4	instrucao_remontada	Continuação de 0x1BB09C.
+1b7540-0	0x1BB0A4	0x1BB0A8	instrucao_remontada	Continuação de 0x1BB0A0.
+1b7540-0	0x1BB0A8	0x1BB0AC	instrucao_remontada	Continuação de 0x1BB0A4.
+1b7540-0	0x1BB0AC	0x1BB0B0	instrucao_remontada	Continuação de 0x1BB0A8.
+1b7540-0	0x1BB0B0	0x1BB0B4	instrucao_remontada	Continuação de 0x1BB0AC.
+1b7540-0	0x1BB0B4	0x1BB0B8	instrucao_remontada	Continuação de 0x1BB0B0.
+1b7540-0	0x1BB0B8	0x1BB0BC	instrucao_remontada	Continuação de 0x1BB0B4.
+1b7540-0	0x1BB0BC	0x1BB0C0	instrucao_remontada	Continuação de 0x1BB0B8.
+1b7540-0	0x1BB0C0	0x1BB0C4	instrucao_remontada	Continuação de 0x1BB0BC.
+1b7540-0	0x1BB0C4	0x1BB0C8	instrucao_remontada	Continuação de 0x1BB0C0.
+1b7540-0	0x1BB0C8	0x1BB0CC	instrucao_remontada	Continuação de 0x1BB0C4.
+1b7540-0	0x1BB0CC	0x1BB0D0	instrucao_remontada	Continuação de 0x1BB0C8.
+1b7540-0	0x1BB0D0	0x1BB0D4	instrucao_remontada	Continuação de 0x1BB0CC.
+1b7540-0	0x1BB0D4	0x1BB0D8	instrucao_remontada	Continuação de 0x1BB0D0.
+1b7540-0	0x1BB0D8	0x1BB0DC	instrucao_remontada	Continuação de 0x1BB0D4.
+1b7540-0	0x1BB0DC	0x1BB0E0	instrucao_remontada	Continuação de 0x1BB0D8.
+1b7540-0	0x1BB0E0	0x1BB0E4	instrucao_remontada	Continuação de 0x1BB0DC.
+1b7540-0	0x1BB0E4	0x1BB0E8	instrucao_remontada	Continuação de 0x1BB0E0.
+1b7540-0	0x1BB0E8	0x1BB0EC	instrucao_remontada	Continuação de 0x1BB0E4.
+1b7540-0	0x1BB0EC	0x1BB0F0	instrucao_remontada	Continuação de 0x1BB0E8.
+1b7540-0	0x1BB0F0	0x1BB0F4	instrucao_remontada	Continuação de 0x1BB0EC.
+1b7540-0	0x1BB0F4	0x1BB0F8	instrucao_remontada	Continuação de 0x1BB0F0.
+1b7540-0	0x1BB0F8	0x1BB0FC	instrucao_remontada	Desvio direto de 0x1BB0BC.
+1b7540-0	0x1BB0FC	0x1BB100	instrucao_remontada	Continuação de 0x1BB0F8.
+1b7540-0	0x1BB100	0x1BB104	instrucao_remontada	Continuação de 0x1BB0FC.
+1b7540-0	0x1BB104	0x1BB108	instrucao_remontada	Continuação de 0x1BB100.
+1b7540-0	0x1BB108	0x1BB10C	instrucao_remontada	Continuação de 0x1BB104.
+1b7540-0	0x1BB10C	0x1BB110	instrucao_remontada	Continuação de 0x1BB108.
+1b7540-0	0x1BB110	0x1BB114	instrucao_remontada	Desvio direto de 0x1BB0FC.
+1b7540-0	0x1BB114	0x1BB118	instrucao_remontada	Continuação de 0x1BB110.
+1b7540-0	0x1BB118	0x1BB11C	instrucao_remontada	Continuação de 0x1BB114.
+1b7540-0	0x1BB11C	0x1BB120	instrucao_remontada	Continuação de 0x1BB118.
+1b7540-0	0x1BB120	0x1BB124	instrucao_remontada	Continuação de 0x1BB11C.
+1b7540-0	0x1BB124	0x1BB128	instrucao_remontada	Continuação de 0x1BB120.
+1b7540-0	0x1BB128	0x1BB12C	instrucao_remontada	Continuação de 0x1BB124.
+1b7540-0	0x1BB12C	0x1BB130	instrucao_remontada	Continuação de 0x1BB128.
+1b7540-0	0x1BB130	0x1BB134	instrucao_remontada	Continuação de 0x1BB12C.
+1b7540-0	0x1BB134	0x1BB138	instrucao_remontada	Continuação de 0x1BB130.
+1b7540-0	0x1BB138	0x1BB13C	instrucao_remontada	Continuação de 0x1BB134.
+1b7540-0	0x1BB13C	0x1BB140	instrucao_remontada	Continuação de 0x1BB138.
+1b7540-0	0x1BB140	0x1BB144	instrucao_remontada	Continuação de 0x1BB13C.
+1b7540-0	0x1BB144	0x1BB148	instrucao_remontada	Continuação de 0x1BB140.
+1b7540-0	0x1BB148	0x1BB14C	instrucao_remontada	Continuação de 0x1BB144.
+1b7540-0	0x1BB304	0x1BB308	instrucao_remontada	Descritor de transição em dados+0x000404 com fixups para código e TOC em dados+0.
+1b7540-0	0x1BB308	0x1BB30C	instrucao_remontada	Continuação de 0x1BB304.
+1b7540-0	0x1BB30C	0x1BB310	instrucao_remontada	Continuação de 0x1BB308.
+1b7540-0	0x1BB310	0x1BB314	instrucao_remontada	Continuação de 0x1BB30C.
+1b7540-0	0x1BB314	0x1BB318	instrucao_remontada	Continuação de 0x1BB310.
+1b7540-0	0x1BB318	0x1BB31C	instrucao_remontada	Descritor de transição em dados+0x0003FC com fixups para código e TOC em dados+0.
+1b7540-0	0x1BB31C	0x1BB320	instrucao_remontada	Continuação de 0x1BB318.
+1b7540-0	0x1BB320	0x1BB324	instrucao_remontada	Continuação de 0x1BB31C.
+1b7540-0	0x1BB324	0x1BB328	instrucao_remontada	Continuação de 0x1BB320.
+1b7540-0	0x1BB328	0x1BB32C	instrucao_remontada	Continuação de 0x1BB324.
+1b7540-0	0x1BB32C	0x1BB330	instrucao_remontada	Desvio direto de 0x1BB31C.
+1b7540-0	0x1BB330	0x1BB334	instrucao_remontada	Continuação de 0x1BB32C.
+1b7540-0	0x1BB334	0x1BB338	instrucao_remontada	Continuação de 0x1BB330.
+1b7540-0	0x1BB338	0x1BB33C	instrucao_remontada	Continuação de 0x1BB334.
+1b7540-0	0x1BB33C	0x1BB340	instrucao_remontada	Continuação de 0x1BB338.
+1b7540-0	0x1BB340	0x1BB344	instrucao_remontada	Continuação de 0x1BB33C.
+1b7540-0	0x1BB344	0x1BB348	instrucao_remontada	Continuação de 0x1BB340.
+1b7540-0	0x1BB348	0x1BB34C	instrucao_remontada	Continuação de 0x1BB344.
+1b7540-0	0x1BB34C	0x1BB350	instrucao_remontada	Continuação de 0x1BB348.
+1b7540-0	0x1BB350	0x1BB354	instrucao_remontada	Continuação de 0x1BB34C.
+1b7540-0	0x1BB354	0x1BB358	instrucao_remontada	Desvio direto de 0x1BB330.
+1b7540-0	0x1BB358	0x1BB35C	instrucao_remontada	Continuação de 0x1BB354.
+1b7540-0	0x1BB35C	0x1BB360	instrucao_remontada	Desvio direto de 0x1BB328.
+1b7540-0	0x1BB360	0x1BB364	instrucao_remontada	Continuação de 0x1BB35C.
+1b7540-0	0x1BB5F8	0x1BB5FC	instrucao_remontada	Registro de faixa de função em 0x1C60BC.
+1b7540-0	0x1BB5FC	0x1BB600	instrucao_remontada	Continuação de 0x1BB5F8.
+1b7540-0	0x1BB600	0x1BB604	instrucao_remontada	Continuação de 0x1BB5FC.
+1b7540-0	0x1BB604	0x1BB608	instrucao_remontada	Continuação de 0x1BB600.
+1b7540-0	0x1BB608	0x1BB60C	instrucao_remontada	Continuação de 0x1BB604.
+1b7540-0	0x1BB60C	0x1BB610	instrucao_remontada	Continuação de 0x1BB608.
+1b7540-0	0x1BB610	0x1BB614	instrucao_remontada	Continuação de 0x1BB60C.
+1b7540-0	0x1BB614	0x1BB618	instrucao_remontada	Continuação de 0x1BB610.
+1b7540-0	0x1BB618	0x1BB61C	instrucao_remontada	Continuação de 0x1BB614.
+1b7540-0	0x1BB61C	0x1BB620	instrucao_remontada	Continuação de 0x1BB618.
+1b7540-0	0x1BB620	0x1BB624	instrucao_remontada	Continuação de 0x1BB61C.
+1b7540-0	0x1BB624	0x1BB628	instrucao_remontada	Continuação de 0x1BB620.
+1b7540-0	0x1BB628	0x1BB62C	instrucao_remontada	Continuação de 0x1BB624.
+1b7540-0	0x1BB62C	0x1BB630	instrucao_remontada	Continuação de 0x1BB628.
+1b7540-0	0x1BB630	0x1BB634	instrucao_remontada	Continuação de 0x1BB62C.
+1b7540-0	0x1BB634	0x1BB638	instrucao_remontada	Continuação de 0x1BB630.
+1b7540-0	0x1BB638	0x1BB63C	instrucao_remontada	Continuação de 0x1BB634.
+1b7540-0	0x1BB63C	0x1BB640	instrucao_remontada	Desvio direto de 0x1BB62C.
+1b7540-0	0x1BB640	0x1BB644	instrucao_remontada	Continuação de 0x1BB63C.
+1b7540-0	0x1BB644	0x1BB648	instrucao_remontada	Continuação de 0x1BB640.
+1b7540-0	0x1BB648	0x1BB64C	instrucao_remontada	Continuação de 0x1BB644.
+1b7540-0	0x1BB64C	0x1BB650	instrucao_remontada	Continuação de 0x1BB648.
+1b7540-0	0x1BB650	0x1BB654	instrucao_remontada	Continuação de 0x1BB64C.
+1b7540-0	0x1BB654	0x1BB658	instrucao_remontada	Continuação de 0x1BB650.
+1b7540-0	0x1BB658	0x1BB65C	instrucao_remontada	Desvio direto de 0x1BB650.
+1b7540-0	0x1BB65C	0x1BB660	instrucao_remontada	Continuação de 0x1BB658.
+1b7540-0	0x1BB660	0x1BB664	instrucao_remontada	Continuação de 0x1BB65C.
+1b7540-0	0x1BB664	0x1BB668	instrucao_remontada	Continuação de 0x1BB660.
+1b7540-0	0x1BB668	0x1BB66C	instrucao_remontada	Continuação de 0x1BB664.
+1b7540-0	0x1BB66C	0x1BB670	instrucao_remontada	Continuação de 0x1BB668.
+1b7540-0	0x1BB670	0x1BB674	instrucao_remontada	Continuação de 0x1BB66C.
+1b7540-0	0x1BB674	0x1BB678	instrucao_remontada	Continuação de 0x1BB670.
+1b7540-0	0x1BB678	0x1BB67C	instrucao_remontada	Continuação de 0x1BB674.
+1b7540-0	0x1BB67C	0x1BB680	instrucao_remontada	Continuação de 0x1BB678.
+1b7540-0	0x1BB680	0x1BB684	instrucao_remontada	Continuação de 0x1BB67C.
+1b7540-0	0x1BB684	0x1BB688	instrucao_remontada	Desvio direto de 0x1BB698.
+1b7540-0	0x1BB688	0x1BB68C	instrucao_remontada	Continuação de 0x1BB684.
+1b7540-0	0x1BB68C	0x1BB690	instrucao_remontada	Continuação de 0x1BB688.
+1b7540-0	0x1BB690	0x1BB694	instrucao_remontada	Desvio direto de 0x1BB680.
+1b7540-0	0x1BB694	0x1BB698	instrucao_remontada	Continuação de 0x1BB690.
+1b7540-0	0x1BB698	0x1BB69C	instrucao_remontada	Continuação de 0x1BB694.
+1b7540-0	0x1BB69C	0x1BB6A0	instrucao_remontada	Continuação de 0x1BB698.
+1b7540-0	0x1BB6A0	0x1BB6A4	instrucao_remontada	Continuação de 0x1BB69C.
+1b7540-0	0x1BB6A4	0x1BB6A8	instrucao_remontada	Continuação de 0x1BB6A0.
+1b7540-0	0x1BB6A8	0x1BB6AC	instrucao_remontada	Continuação de 0x1BB6A4.
+1b7540-0	0x1BB6AC	0x1BB6B0	instrucao_remontada	Continuação de 0x1BB6A8.
+1b7540-0	0x1BB6B0	0x1BB6B4	instrucao_remontada	Continuação de 0x1BB6AC.
+1b7540-0	0x1BB6B4	0x1BB6B8	instrucao_remontada	Continuação de 0x1BB6B0.
+1b7540-0	0x1BB6B8	0x1BB6BC	instrucao_remontada	Continuação de 0x1BB6B4.
+1b7540-0	0x1BB6BC	0x1BB6C0	instrucao_remontada	Continuação de 0x1BB6B8.
+1b7540-0	0x1BB6C0	0x1BB6C4	instrucao_remontada	Continuação de 0x1BB6BC.
+1b7540-0	0x1BB6C4	0x1BB6C8	instrucao_remontada	Continuação de 0x1BB6C0.
+1b7540-0	0x1BB6C8	0x1BB6CC	instrucao_remontada	Continuação de 0x1BB6C4.
+1b7540-0	0x1BB6CC	0x1BB6D0	instrucao_remontada	Continuação de 0x1BB6C8.
+1b7540-0	0x1BB6D0	0x1BB6D4	instrucao_remontada	Continuação de 0x1BB6CC.
+1b7540-0	0x1BB6D4	0x1BB6D8	instrucao_remontada	Continuação de 0x1BB6D0.
+1b7540-0	0x1BB6D8	0x1BB6DC	instrucao_remontada	Continuação de 0x1BB6D4.
+1b7540-0	0x1BB6DC	0x1BB6E0	instrucao_remontada	Continuação de 0x1BB6D8.
+1b7540-0	0x1BB6E0	0x1BB6E4	instrucao_remontada	Desvio direto de 0x1BB644.
+1b7540-0	0x1BB6E4	0x1BB6E8	instrucao_remontada	Continuação de 0x1BB6E0.
+1b7540-0	0x1BB6E8	0x1BB6EC	instrucao_remontada	Continuação de 0x1BB6E4.
+1b7540-0	0x1BB6EC	0x1BB6F0	instrucao_remontada	Continuação de 0x1BB6E8.
+1b7540-0	0x1BB6F0	0x1BB6F4	instrucao_remontada	Continuação de 0x1BB6EC.
+1b7540-0	0x1BB6F4	0x1BB6F8	instrucao_remontada	Continuação de 0x1BB6F0.
+1b7540-0	0x1BB6F8	0x1BB6FC	instrucao_remontada	Continuação de 0x1BB6F4.
+1b7540-0	0x1BB6FC	0x1BB700	instrucao_remontada	Continuação de 0x1BB6F8.
+1b7540-0	0x1BB700	0x1BB704	instrucao_remontada	Continuação de 0x1BB6FC.
+1b7540-0	0x1BB704	0x1BB708	instrucao_remontada	Desvio direto de 0x1BB734.
+1b7540-0	0x1BB708	0x1BB70C	instrucao_remontada	Continuação de 0x1BB704.
+1b7540-0	0x1BB70C	0x1BB710	instrucao_remontada	Continuação de 0x1BB708.
+1b7540-0	0x1BB710	0x1BB714	instrucao_remontada	Continuação de 0x1BB70C.
+1b7540-0	0x1BB714	0x1BB718	instrucao_remontada	Continuação de 0x1BB710.
+1b7540-0	0x1BB718	0x1BB71C	instrucao_remontada	Continuação de 0x1BB714.
+1b7540-0	0x1BB71C	0x1BB720	instrucao_remontada	Continuação de 0x1BB718.
+1b7540-0	0x1BB720	0x1BB724	instrucao_remontada	Continuação de 0x1BB71C.
+1b7540-0	0x1BB724	0x1BB728	instrucao_remontada	Continuação de 0x1BB720.
+1b7540-0	0x1BB728	0x1BB72C	instrucao_remontada	Continuação de 0x1BB724.
+1b7540-0	0x1BB72C	0x1BB730	instrucao_remontada	Desvio direto de 0x1BB700.
+1b7540-0	0x1BB730	0x1BB734	instrucao_remontada	Continuação de 0x1BB72C.
+1b7540-0	0x1BB734	0x1BB738	instrucao_remontada	Continuação de 0x1BB730.
+1b7540-0	0x1BB738	0x1BB73C	instrucao_remontada	Continuação de 0x1BB734.
+1b7540-0	0x1BB73C	0x1BB740	instrucao_remontada	Continuação de 0x1BB738.
+1b7540-0	0x1BB740	0x1BB744	instrucao_remontada	Continuação de 0x1BB73C.
+1b7540-0	0x1BB744	0x1BB748	instrucao_remontada	Continuação de 0x1BB740.
+1b7540-0	0x1BB748	0x1BB74C	instrucao_remontada	Continuação de 0x1BB744.
+1b7540-0	0x1BB74C	0x1BB750	instrucao_remontada	Continuação de 0x1BB748.
+1b7540-0	0x1BB750	0x1BB754	instrucao_remontada	Continuação de 0x1BB74C.
+1b7540-0	0x1BB754	0x1BB758	instrucao_remontada	Desvio direto de 0x1BB778.
+1b7540-0	0x1BB758	0x1BB75C	instrucao_remontada	Continuação de 0x1BB754.
+1b7540-0	0x1BB75C	0x1BB760	instrucao_remontada	Continuação de 0x1BB758.
+1b7540-0	0x1BB760	0x1BB764	instrucao_remontada	Continuação de 0x1BB75C.
+1b7540-0	0x1BB764	0x1BB768	instrucao_remontada	Continuação de 0x1BB760.
+1b7540-0	0x1BB768	0x1BB76C	instrucao_remontada	Continuação de 0x1BB764.
+1b7540-0	0x1BB76C	0x1BB770	instrucao_remontada	Continuação de 0x1BB768.
+1b7540-0	0x1BB770	0x1BB774	instrucao_remontada	Desvio direto de 0x1BB750.
+1b7540-0	0x1BB774	0x1BB778	instrucao_remontada	Continuação de 0x1BB770.
+1b7540-0	0x1BB778	0x1BB77C	instrucao_remontada	Continuação de 0x1BB774.
+1b7540-0	0x1BB77C	0x1BB780	instrucao_remontada	Continuação de 0x1BB778.
+1b7540-0	0x1BB780	0x1BB784	instrucao_remontada	Desvio direto de 0x1BB648.
+1b7540-0	0x1BB784	0x1BB788	instrucao_remontada	Continuação de 0x1BB780.
+1b7540-0	0x1BB788	0x1BB78C	instrucao_remontada	Continuação de 0x1BB784.
+1b7540-0	0x1BB78C	0x1BB790	instrucao_remontada	Continuação de 0x1BB788.
+1b7540-0	0x1BB790	0x1BB794	instrucao_remontada	Continuação de 0x1BB78C.
+1b7540-0	0x1BB794	0x1BB798	instrucao_remontada	Continuação de 0x1BB790.
+1b7540-0	0x1BB798	0x1BB79C	instrucao_remontada	Continuação de 0x1BB794.
+1b7540-0	0x1BB79C	0x1BB7A0	instrucao_remontada	Continuação de 0x1BB798.
+1b7540-0	0x1BB7A0	0x1BB7A4	instrucao_remontada	Registro de faixa de função em 0x1C60C8.
+1b7540-0	0x1BB7A4	0x1BB7A8	instrucao_remontada	Continuação de 0x1BB7A0.
+1b7540-0	0x1BB7A8	0x1BB7AC	instrucao_remontada	Continuação de 0x1BB7A4.
+1b7540-0	0x1BB7AC	0x1BB7B0	instrucao_remontada	Continuação de 0x1BB7A8.
+1b7540-0	0x1BB7B0	0x1BB7B4	instrucao_remontada	Continuação de 0x1BB7AC.
+1b7540-0	0x1BB7B4	0x1BB7B8	instrucao_remontada	Continuação de 0x1BB7B0.
+1b7540-0	0x1BB7B8	0x1BB7BC	instrucao_remontada	Continuação de 0x1BB7B4.
+1b7540-0	0x1BB7BC	0x1BB7C0	instrucao_remontada	Continuação de 0x1BB7B8.
+1b7540-0	0x1BB7C0	0x1BB7C4	instrucao_remontada	Continuação de 0x1BB7BC.
+1b7540-0	0x1BB7C4	0x1BB7C8	instrucao_remontada	Continuação de 0x1BB7C0.
+1b7540-0	0x1BB7C8	0x1BB7CC	instrucao_remontada	Continuação de 0x1BB7C4.
+1b7540-0	0x1BB7CC	0x1BB7D0	instrucao_remontada	Continuação de 0x1BB7C8.
+1b7540-0	0x1BB7D0	0x1BB7D4	instrucao_remontada	Continuação de 0x1BB7CC.
+1b7540-0	0x1BB7D4	0x1BB7D8	instrucao_remontada	Continuação de 0x1BB7D0.
+1b7540-0	0x1BB7D8	0x1BB7DC	instrucao_remontada	Desvio direto de 0x1BB7CC.
+1b7540-0	0x1BB7DC	0x1BB7E0	instrucao_remontada	Continuação de 0x1BB7D8.
+1b7540-0	0x1BB7E0	0x1BB7E4	instrucao_remontada	Continuação de 0x1BB7DC.
+1b7540-0	0x1BB7E4	0x1BB7E8	instrucao_remontada	Continuação de 0x1BB7E0.
+1b7540-0	0x1BB7E8	0x1BB7EC	instrucao_remontada	Continuação de 0x1BB7E4.
+1b7540-0	0x1BB7EC	0x1BB7F0	instrucao_remontada	Desvio direto de 0x1BB7E0.
+1b7540-0	0x1BB7F0	0x1BB7F4	instrucao_remontada	Continuação de 0x1BB7EC.
+1b7540-0	0x1BB7F4	0x1BB7F8	instrucao_remontada	Continuação de 0x1BB7F0.
+1b7540-0	0x1BB7F8	0x1BB7FC	instrucao_remontada	Continuação de 0x1BB7F4.
+1b7540-0	0x1BB7FC	0x1BB800	instrucao_remontada	Continuação de 0x1BB7F8.
+1b7540-0	0x1BB800	0x1BB804	instrucao_remontada	Continuação de 0x1BB7FC.
+1b7540-0	0x1BB804	0x1BB808	instrucao_remontada	Continuação de 0x1BB800.
+1b7540-0	0x1BB808	0x1BB80C	instrucao_remontada	Continuação de 0x1BB804.
+1b7540-0	0x1BB80C	0x1BB810	instrucao_remontada	Continuação de 0x1BB808.
+1b7540-0	0x1BB810	0x1BB814	instrucao_remontada	Continuação de 0x1BB80C.
+1b7540-0	0x1BB814	0x1BB818	instrucao_remontada	Continuação de 0x1BB810.
+1b7540-0	0x1BB818	0x1BB81C	instrucao_remontada	Desvio direto de 0x1BB8E8.
+1b7540-0	0x1BB81C	0x1BB820	instrucao_remontada	Continuação de 0x1BB818.
+1b7540-0	0x1BB820	0x1BB824	instrucao_remontada	Continuação de 0x1BB81C.
+1b7540-0	0x1BB824	0x1BB828	instrucao_remontada	Continuação de 0x1BB820.
+1b7540-0	0x1BB828	0x1BB82C	instrucao_remontada	Continuação de 0x1BB824.
+1b7540-0	0x1BB82C	0x1BB830	instrucao_remontada	Continuação de 0x1BB828.
+1b7540-0	0x1BB830	0x1BB834	instrucao_remontada	Continuação de 0x1BB82C.
+1b7540-0	0x1BB834	0x1BB838	instrucao_remontada	Continuação de 0x1BB830.
+1b7540-0	0x1BB838	0x1BB83C	instrucao_remontada	Continuação de 0x1BB834.
+1b7540-0	0x1BB83C	0x1BB840	instrucao_remontada	Continuação de 0x1BB838.
+1b7540-0	0x1BB840	0x1BB844	instrucao_remontada	Continuação de 0x1BB83C.
+1b7540-0	0x1BB844	0x1BB848	instrucao_remontada	Continuação de 0x1BB840.
+1b7540-0	0x1BB848	0x1BB84C	instrucao_remontada	Continuação de 0x1BB844.
+1b7540-0	0x1BB84C	0x1BB850	instrucao_remontada	Continuação de 0x1BB848.
+1b7540-0	0x1BB850	0x1BB854	instrucao_remontada	Continuação de 0x1BB84C.
+1b7540-0	0x1BB854	0x1BB858	instrucao_remontada	Continuação de 0x1BB850.
+1b7540-0	0x1BB858	0x1BB85C	instrucao_remontada	Continuação de 0x1BB854.
+1b7540-0	0x1BB85C	0x1BB860	instrucao_remontada	Continuação de 0x1BB858.
+1b7540-0	0x1BB860	0x1BB864	instrucao_remontada	Continuação de 0x1BB85C.
+1b7540-0	0x1BB864	0x1BB868	instrucao_remontada	Continuação de 0x1BB860.
+1b7540-0	0x1BB868	0x1BB86C	instrucao_remontada	Continuação de 0x1BB864.
+1b7540-0	0x1BB86C	0x1BB870	instrucao_remontada	Continuação de 0x1BB868.
+1b7540-0	0x1BB870	0x1BB874	instrucao_remontada	Continuação de 0x1BB86C.
+1b7540-0	0x1BB874	0x1BB878	instrucao_remontada	Continuação de 0x1BB870.
+1b7540-0	0x1BB878	0x1BB87C	instrucao_remontada	Continuação de 0x1BB874.
+1b7540-0	0x1BB87C	0x1BB880	instrucao_remontada	Continuação de 0x1BB878.
+1b7540-0	0x1BB880	0x1BB884	instrucao_remontada	Continuação de 0x1BB87C.
+1b7540-0	0x1BB884	0x1BB888	instrucao_remontada	Continuação de 0x1BB880.
+1b7540-0	0x1BB888	0x1BB88C	instrucao_remontada	Continuação de 0x1BB884.
+1b7540-0	0x1BB88C	0x1BB890	instrucao_remontada	Continuação de 0x1BB888.
+1b7540-0	0x1BB890	0x1BB894	instrucao_remontada	Continuação de 0x1BB88C.
+1b7540-0	0x1BB894	0x1BB898	instrucao_remontada	Continuação de 0x1BB890.
+1b7540-0	0x1BB898	0x1BB89C	instrucao_remontada	Continuação de 0x1BB894.
+1b7540-0	0x1BB89C	0x1BB8A0	instrucao_remontada	Continuação de 0x1BB898.
+1b7540-0	0x1BB8A0	0x1BB8A4	instrucao_remontada	Continuação de 0x1BB89C.
+1b7540-0	0x1BB8A4	0x1BB8A8	instrucao_remontada	Continuação de 0x1BB8A0.
+1b7540-0	0x1BB8A8	0x1BB8AC	instrucao_remontada	Continuação de 0x1BB8A4.
+1b7540-0	0x1BB8AC	0x1BB8B0	instrucao_remontada	Continuação de 0x1BB8A8.
+1b7540-0	0x1BB8B0	0x1BB8B4	instrucao_remontada	Continuação de 0x1BB8AC.
+1b7540-0	0x1BB8B4	0x1BB8B8	instrucao_remontada	Continuação de 0x1BB8B0.
+1b7540-0	0x1BB8B8	0x1BB8BC	instrucao_remontada	Continuação de 0x1BB8B4.
+1b7540-0	0x1BB8BC	0x1BB8C0	instrucao_remontada	Desvio direto de 0x1BB824.
+1b7540-0	0x1BB8C0	0x1BB8C4	instrucao_remontada	Continuação de 0x1BB8BC.
+1b7540-0	0x1BB8C4	0x1BB8C8	instrucao_remontada	Continuação de 0x1BB8C0.
+1b7540-0	0x1BB8C8	0x1BB8CC	instrucao_remontada	Continuação de 0x1BB8C4.
+1b7540-0	0x1BB8CC	0x1BB8D0	instrucao_remontada	Continuação de 0x1BB8C8.
+1b7540-0	0x1BB8D0	0x1BB8D4	instrucao_remontada	Continuação de 0x1BB8CC.
+1b7540-0	0x1BB8D4	0x1BB8D8	instrucao_remontada	Continuação de 0x1BB8D0.
+1b7540-0	0x1BB8D8	0x1BB8DC	instrucao_remontada	Continuação de 0x1BB8D4.
+1b7540-0	0x1BB8DC	0x1BB8E0	instrucao_remontada	Desvio direto de 0x1BB8C0.
+1b7540-0	0x1BB8E0	0x1BB8E4	instrucao_remontada	Desvio direto de 0x1BB814.
+1b7540-0	0x1BB8E4	0x1BB8E8	instrucao_remontada	Continuação de 0x1BB8E0.
+1b7540-0	0x1BB8E8	0x1BB8EC	instrucao_remontada	Continuação de 0x1BB8E4.
+1b7540-0	0x1BB8EC	0x1BB8F0	instrucao_remontada	Continuação de 0x1BB8E8.
+1b7540-0	0x1BB8F0	0x1BB8F4	instrucao_remontada	Continuação de 0x1BB8EC.
+1b7540-0	0x1BB8F4	0x1BB8F8	instrucao_remontada	Continuação de 0x1BB8F0.
+1b7540-0	0x1BB8F8	0x1BB8FC	instrucao_remontada	Continuação de 0x1BB8F4.
+1b7540-0	0x1BB8FC	0x1BB900	instrucao_remontada	Continuação de 0x1BB8F8.
+1b7540-0	0x1BB900	0x1BB904	instrucao_remontada	Continuação de 0x1BB8FC.
+1b7540-0	0x1BB904	0x1BB908	instrucao_remontada	Continuação de 0x1BB900.
+1b7540-0	0x1BB908	0x1BB90C	instrucao_remontada	Continuação de 0x1BB904.
+1b7540-0	0x1BB90C	0x1BB910	instrucao_remontada	Continuação de 0x1BB908.
+1b7540-0	0x1BB910	0x1BB914	instrucao_remontada	Continuação de 0x1BB90C.
+1b7540-0	0x1BB914	0x1BB918	instrucao_remontada	Continuação de 0x1BB910.
+1b7540-0	0x1BB918	0x1BB91C	instrucao_remontada	Continuação de 0x1BB914.
+1b7540-0	0x1BB91C	0x1BB920	instrucao_remontada	Continuação de 0x1BB918.
+1b7540-0	0x1BB920	0x1BB924	instrucao_remontada	Continuação de 0x1BB91C.
+1b7540-0	0x1BB924	0x1BB928	instrucao_remontada	Continuação de 0x1BB920.
+1b7540-0	0x1BB928	0x1BB92C	instrucao_remontada	Continuação de 0x1BB924.
+1b7540-0	0x1BB92C	0x1BB930	instrucao_remontada	Desvio direto de 0x1BB910.
+1b7540-0	0x1BB930	0x1BB934	instrucao_remontada	Continuação de 0x1BB92C.
+1b7540-0	0x1BB934	0x1BB938	instrucao_remontada	Continuação de 0x1BB930.
+1b7540-0	0x1BB938	0x1BB93C	instrucao_remontada	Continuação de 0x1BB934.
+1b7540-0	0x1BB93C	0x1BB940	instrucao_remontada	Continuação de 0x1BB938.
+1b7540-0	0x1BB940	0x1BB944	instrucao_remontada	Continuação de 0x1BB93C.
+1b7540-0	0x1BB944	0x1BB948	instrucao_sem_entrada_confirmada	Instrução dentro da faixa de função 0x1BB7A0–0x1BB9B4 estabelecida pelo registro de 0x1C60C8. Predecessor dinâmico em aberto.
+1b7540-0	0x1BB948	0x1BB94C	instrucao_remontada	Desvio direto de 0x1BB96C.
+1b7540-0	0x1BB94C	0x1BB950	instrucao_remontada	Continuação de 0x1BB948.
+1b7540-0	0x1BB950	0x1BB954	instrucao_remontada	Continuação de 0x1BB94C.
+1b7540-0	0x1BB954	0x1BB958	instrucao_remontada	Continuação de 0x1BB950.
+1b7540-0	0x1BB958	0x1BB95C	instrucao_remontada	Continuação de 0x1BB954.
+1b7540-0	0x1BB95C	0x1BB960	instrucao_remontada	Desvio direto de 0x1BB934.
+1b7540-0	0x1BB960	0x1BB964	instrucao_remontada	Continuação de 0x1BB95C.
+1b7540-0	0x1BB964	0x1BB968	instrucao_remontada	Continuação de 0x1BB960.
+1b7540-0	0x1BB968	0x1BB96C	instrucao_remontada	Continuação de 0x1BB964.
+1b7540-0	0x1BB96C	0x1BB970	instrucao_remontada	Continuação de 0x1BB968.
+1b7540-0	0x1BB970	0x1BB974	instrucao_remontada	Desvio direto de 0x1BB964.
+1b7540-0	0x1BB974	0x1BB978	instrucao_remontada	Continuação de 0x1BB970.
+1b7540-0	0x1BB978	0x1BB97C	instrucao_remontada	Continuação de 0x1BB974.
+1b7540-0	0x1BB97C	0x1BB980	instrucao_remontada	Continuação de 0x1BB978.
+1b7540-0	0x1BB980	0x1BB984	instrucao_remontada	Continuação de 0x1BB97C.
+1b7540-0	0x1BB984	0x1BB988	instrucao_remontada	Continuação de 0x1BB980.
+1b7540-0	0x1BB988	0x1BB98C	instrucao_remontada	Continuação de 0x1BB984.
+1b7540-0	0x1BB98C	0x1BB990	instrucao_remontada	Continuação de 0x1BB988.
+1b7540-0	0x1BB990	0x1BB994	instrucao_remontada	Desvio direto de 0x1BB978.
+1b7540-0	0x1BB994	0x1BB998	instrucao_remontada	Desvio direto de 0x1BB7D4.
+1b7540-0	0x1BB998	0x1BB99C	instrucao_remontada	Continuação de 0x1BB994.
+1b7540-0	0x1BB99C	0x1BB9A0	instrucao_remontada	Continuação de 0x1BB998.
+1b7540-0	0x1BB9A0	0x1BB9A4	instrucao_remontada	Continuação de 0x1BB99C.
+1b7540-0	0x1BB9A4	0x1BB9A8	instrucao_remontada	Continuação de 0x1BB9A0.
+1b7540-0	0x1BB9A8	0x1BB9AC	instrucao_remontada	Continuação de 0x1BB9A4.
+1b7540-0	0x1BB9AC	0x1BB9B0	instrucao_remontada	Continuação de 0x1BB9A8.
+1b7540-0	0x1BB9B0	0x1BB9B4	instrucao_remontada	Continuação de 0x1BB9AC.
+1b7540-0	0x1BD118	0x1BD11C	instrucao_remontada	Descritor de transição em dados+0x000484 com fixups para código e TOC em dados+0.
+1b7540-0	0x1BD11C	0x1BD120	instrucao_remontada	Continuação de 0x1BD118.
+1b7540-0	0x1BD120	0x1BD124	instrucao_remontada	Continuação de 0x1BD11C.
+1b7540-0	0x1BD124	0x1BD128	instrucao_remontada	Continuação de 0x1BD120.
+1b7540-0	0x1BD128	0x1BD12C	instrucao_remontada	Continuação de 0x1BD124.
+1b7540-0	0x1BD12C	0x1BD130	instrucao_remontada	Continuação de 0x1BD128.
+1b7540-0	0x1BD130	0x1BD134	instrucao_remontada	Continuação de 0x1BD12C.
+1b7540-0	0x1BD134	0x1BD138	instrucao_remontada	Continuação de 0x1BD130.
+1b7540-0	0x1BD138	0x1BD13C	instrucao_remontada	Continuação de 0x1BD134.
+1b7540-0	0x1BD13C	0x1BD140	instrucao_remontada	Continuação de 0x1BD138.
+1b7540-0	0x1BD140	0x1BD144	instrucao_remontada	Continuação de 0x1BD13C.
+1b7540-0	0x1BD144	0x1BD148	instrucao_remontada	Continuação de 0x1BD140.
+1b7540-0	0x1BD148	0x1BD14C	instrucao_remontada	Continuação de 0x1BD144.
+1b7540-0	0x1BD14C	0x1BD150	instrucao_remontada	Continuação de 0x1BD148.
+1b7540-0	0x1BD150	0x1BD154	instrucao_remontada	Continuação de 0x1BD14C.
+1b7540-0	0x1BD154	0x1BD158	instrucao_remontada	Continuação de 0x1BD150.
+1b7540-0	0x1BD158	0x1BD15C	instrucao_remontada	Desvio direto de 0x1BD170.
+1b7540-0	0x1BD15C	0x1BD160	instrucao_remontada	Continuação de 0x1BD158.
+1b7540-0	0x1BD160	0x1BD164	instrucao_remontada	Continuação de 0x1BD15C.
+1b7540-0	0x1BD164	0x1BD168	instrucao_remontada	Continuação de 0x1BD160.
+1b7540-0	0x1BD168	0x1BD16C	instrucao_remontada	Desvio direto de 0x1BD154.
+1b7540-0	0x1BD16C	0x1BD170	instrucao_remontada	Continuação de 0x1BD168.
+1b7540-0	0x1BD170	0x1BD174	instrucao_remontada	Continuação de 0x1BD16C.
+1b7540-0	0x1BD174	0x1BD178	instrucao_remontada	Continuação de 0x1BD170.
+1b7540-0	0x1BD178	0x1BD17C	instrucao_remontada	Continuação de 0x1BD174.
+1b7540-0	0x1BD17C	0x1BD180	instrucao_remontada	Continuação de 0x1BD178.
+1b7540-0	0x1BD180	0x1BD184	instrucao_remontada	Continuação de 0x1BD17C.
+1b7540-0	0x1BD184	0x1BD188	instrucao_remontada	Continuação de 0x1BD180.
+1b7540-0	0x1BD188	0x1BD18C	instrucao_remontada	Continuação de 0x1BD184.
+1b7540-0	0x1BD18C	0x1BD190	instrucao_remontada	Continuação de 0x1BD188.
+1b7540-0	0x1BD190	0x1BD194	instrucao_remontada	Continuação de 0x1BD18C.
+1b7540-0	0x1BD194	0x1BD198	instrucao_remontada	Continuação de 0x1BD190.
+1b7540-0	0x1BD198	0x1BD19C	instrucao_remontada	Continuação de 0x1BD194.
+1b7540-0	0x1BD19C	0x1BD1A0	instrucao_remontada	Continuação de 0x1BD198.
+1b7540-0	0x1BD1A0	0x1BD1A4	instrucao_remontada	Continuação de 0x1BD19C.
+1b7540-0	0x1BD874	0x1BD878	instrucao_remontada	Descritor de transição em dados+0x000494 com fixups para código e TOC em dados+0.
+1b7540-0	0x1BD878	0x1BD87C	instrucao_remontada	Continuação de 0x1BD874.
+1b7540-0	0x1BD87C	0x1BD880	instrucao_remontada	Continuação de 0x1BD878.
+1b7540-0	0x1BD880	0x1BD884	instrucao_remontada	Continuação de 0x1BD87C.
+1b7540-0	0x1BD884	0x1BD888	instrucao_remontada	Continuação de 0x1BD880.
+1b7540-0	0x1BD888	0x1BD88C	instrucao_remontada	Desvio direto de 0x1BD880.
+1b7540-0	0x1BD88C	0x1BD890	instrucao_remontada	Continuação de 0x1BD888.
+1b7540-0	0x1BD890	0x1BD894	instrucao_remontada	Continuação de 0x1BD88C.
+1b7540-0	0x1BD894	0x1BD898	instrucao_remontada	Continuação de 0x1BD890.
+1b7540-0	0x1BD898	0x1BD89C	instrucao_remontada	Continuação de 0x1BD894.
+1b7540-0	0x1BD89C	0x1BD8A0	instrucao_remontada	Continuação de 0x1BD898.
+1b7540-0	0x1BD8A0	0x1BD8A4	instrucao_remontada	Continuação de 0x1BD89C.
+1b7540-0	0x1BD8A4	0x1BD8A8	instrucao_remontada	Continuação de 0x1BD8A0.
+1b7540-0	0x1BD8A8	0x1BD8AC	instrucao_remontada	Continuação de 0x1BD8A4.
+1b7540-0	0x1BD8AC	0x1BD8B0	instrucao_remontada	Continuação de 0x1BD8A8.
+1b7540-0	0x1BD8B0	0x1BD8B4	instrucao_remontada	Continuação de 0x1BD8AC.
+1b7540-0	0x1BD8B4	0x1BD8B8	instrucao_remontada	Continuação de 0x1BD8B0.
+1b7540-0	0x1BD8B8	0x1BD8BC	instrucao_remontada	Continuação de 0x1BD8B4.
+1b7540-0	0x1BD8BC	0x1BD8C0	instrucao_remontada	Desvio direto de 0x1BD8A0.
+1b7540-0	0x1BD8C0	0x1BD8C4	instrucao_remontada	Continuação de 0x1BD8BC.
+1b7540-0	0x1BFA50	0x1BFA54	instrucao_remontada	Descritor de transição em dados+0x0004C4 com fixups para código e TOC em dados+0.
+1b7540-0	0x1BFA54	0x1BFA58	instrucao_remontada	Continuação de 0x1BFA50.
+1b7540-0	0x1BFB6C	0x1BFB70	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 0, vetor de dados 0x000D70, fixup ROM 0x1B77E6.
+1b7540-0	0x1BFB70	0x1BFB74	instrucao_remontada	Continuação de 0x1BFB6C.
+1b7540-0	0x1BFB74	0x1BFB78	instrucao_remontada	Continuação de 0x1BFB70.
+1b7540-0	0x1BFB78	0x1BFB7C	instrucao_remontada	Continuação de 0x1BFB74.
+1b7540-0	0x1BFB7C	0x1BFB80	instrucao_remontada	Continuação de 0x1BFB78.
+1b7540-0	0x1BFB80	0x1BFB84	instrucao_remontada	Continuação de 0x1BFB7C.
+1b7540-0	0x1BFB84	0x1BFB88	instrucao_remontada	Continuação de 0x1BFB80.
+1b7540-0	0x1BFB88	0x1BFB8C	instrucao_remontada	Continuação de 0x1BFB84.
+1b7540-0	0x1BFB8C	0x1BFB90	instrucao_remontada	Continuação de 0x1BFB88.
+1b7540-0	0x1BFB90	0x1BFB94	instrucao_remontada	Continuação de 0x1BFB8C.
+1b7540-0	0x1BFB94	0x1BFB98	instrucao_remontada	Continuação de 0x1BFB90.
+1b7540-0	0x1BFB98	0x1BFB9C	instrucao_remontada	Continuação de 0x1BFB94.
+1b7540-0	0x1BFB9C	0x1BFBA0	instrucao_remontada	Continuação de 0x1BFB98.
+1b7540-0	0x1BFBA0	0x1BFBA4	instrucao_remontada	Desvio direto de 0x1BFB8C.
+1b7540-0	0x1BFBA4	0x1BFBA8	instrucao_remontada	Continuação de 0x1BFBA0.
+1b7540-0	0x1BFBA8	0x1BFBAC	instrucao_remontada	Continuação de 0x1BFBA4.
+1b7540-0	0x1BFBAC	0x1BFBB0	instrucao_remontada	Continuação de 0x1BFBA8.
+1b7540-0	0x1BFBB0	0x1BFBB4	instrucao_remontada	Desvio direto de 0x1BFB80.
+1b7540-0	0x1BFBB4	0x1BFBB8	instrucao_remontada	Continuação de 0x1BFBB0.
+1b7540-0	0x1BFBB8	0x1BFBBC	instrucao_remontada	Continuação de 0x1BFBB4.
+1b7540-0	0x1BFBBC	0x1BFBC0	instrucao_remontada	Continuação de 0x1BFBB8.
+1b7540-0	0x1BFBC0	0x1BFBC4	instrucao_remontada	Continuação de 0x1BFBBC.
+1b7540-0	0x1BFBC4	0x1BFBC8	instrucao_remontada	Continuação de 0x1BFBC0.
+1b7540-0	0x1BFBC8	0x1BFBCC	instrucao_remontada	Continuação de 0x1BFBC4.
+1b7540-0	0x1BFBCC	0x1BFBD0	instrucao_remontada	Desvio direto de 0x1BFBB8.
+1b7540-0	0x1BFBD0	0x1BFBD4	instrucao_remontada	Continuação de 0x1BFBCC.
+1b7540-0	0x1BFBD4	0x1BFBD8	instrucao_remontada	Continuação de 0x1BFBD0.
+1b7540-0	0x1BFBD8	0x1BFBDC	instrucao_remontada	Continuação de 0x1BFBD4.
+1b7540-0	0x1BFBDC	0x1BFBE0	instrucao_remontada	Continuação de 0x1BFBD8.
+1b7540-0	0x1BFBE0	0x1BFBE4	instrucao_remontada	Continuação de 0x1BFBDC.
+1b7540-0	0x1BFBE4	0x1BFBE8	instrucao_remontada	Continuação de 0x1BFBE0.
+1b7540-0	0x1BFBE8	0x1BFBEC	instrucao_remontada	Continuação de 0x1BFBE4.
+1b7540-0	0x1BFBEC	0x1BFBF0	instrucao_remontada	Continuação de 0x1BFBE8.
+1b7540-0	0x1BFBF0	0x1BFBF4	instrucao_remontada	Continuação de 0x1BFBEC.
+1b7540-0	0x1BFBF4	0x1BFBF8	instrucao_remontada	Continuação de 0x1BFBF0.
+1b7540-0	0x1BFBF8	0x1BFBFC	instrucao_remontada	Continuação de 0x1BFBF4.
+1b7540-0	0x1BFBFC	0x1BFC00	instrucao_remontada	Continuação de 0x1BFBF8.
+1b7540-0	0x1BFC00	0x1BFC04	instrucao_remontada	Continuação de 0x1BFBFC.
+1b7540-0	0x1BFC04	0x1BFC08	instrucao_remontada	Desvio direto de 0x1BFBE8.
+1b7540-0	0x1BFC08	0x1BFC0C	instrucao_remontada	Continuação de 0x1BFC04.
+1b7540-0	0x1BFC0C	0x1BFC10	instrucao_remontada	Continuação de 0x1BFC08.
+1b7540-0	0x1BFC10	0x1BFC14	instrucao_remontada	Continuação de 0x1BFC0C.
+1b7540-0	0x1BFC14	0x1BFC18	instrucao_remontada	Continuação de 0x1BFC10.
+1b7540-0	0x1BFC18	0x1BFC1C	instrucao_remontada	Continuação de 0x1BFC14.
+1b7540-0	0x1BFC1C	0x1BFC20	instrucao_remontada	Continuação de 0x1BFC18.
+1b7540-0	0x1BFC20	0x1BFC24	instrucao_remontada	Continuação de 0x1BFC1C.
+1b7540-0	0x1BFC24	0x1BFC28	instrucao_remontada	Continuação de 0x1BFC20.
+1b7540-0	0x1BFC28	0x1BFC2C	instrucao_remontada	Continuação de 0x1BFC24.
+1b7540-0	0x1BFC2C	0x1BFC30	instrucao_remontada	Continuação de 0x1BFC28.
+1b7540-0	0x1BFC30	0x1BFC34	instrucao_remontada	Continuação de 0x1BFC2C.
+1b7540-0	0x1BFC34	0x1BFC38	instrucao_remontada	Continuação de 0x1BFC30.
+1b7540-0	0x1BFC38	0x1BFC3C	instrucao_remontada	Continuação de 0x1BFC34.
+1b7540-0	0x1BFC3C	0x1BFC40	instrucao_remontada	Desvio direto de 0x1BFC2C.
+1b7540-0	0x1BFC40	0x1BFC44	instrucao_remontada	Continuação de 0x1BFC3C.
+1b7540-0	0x1BFC44	0x1BFC48	instrucao_remontada	Continuação de 0x1BFC40.
+1b7540-0	0x1BFC48	0x1BFC4C	instrucao_remontada	Continuação de 0x1BFC44.
+1b7540-0	0x1BFC4C	0x1BFC50	instrucao_remontada	Continuação de 0x1BFC48.
+1b7540-0	0x1BFC50	0x1BFC54	instrucao_remontada	Desvio direto de 0x1BFC34.
+1b7540-0	0x1BFC54	0x1BFC58	instrucao_remontada	Continuação de 0x1BFC50.
+1b7540-0	0x1BFC58	0x1BFC5C	instrucao_remontada	Continuação de 0x1BFC54.
+1b7540-0	0x1BFC5C	0x1BFC60	instrucao_remontada	Desvio direto de 0x1BFC28.
+1b7540-0	0x1BFC60	0x1BFC64	instrucao_remontada	Continuação de 0x1BFC5C.
+1b7540-0	0x1BFC64	0x1BFC68	instrucao_remontada	Continuação de 0x1BFC60.
+1b7540-0	0x1BFC68	0x1BFC6C	instrucao_remontada	Continuação de 0x1BFC64.
+1b7540-0	0x1BFC6C	0x1BFC70	instrucao_remontada	Continuação de 0x1BFC68.
+1b7540-0	0x1BFC70	0x1BFC74	instrucao_remontada	Continuação de 0x1BFC6C.
+1b7540-0	0x1BFC74	0x1BFC78	instrucao_remontada	Continuação de 0x1BFC70.
+1b7540-0	0x1BFC78	0x1BFC7C	instrucao_remontada	Continuação de 0x1BFC74.
+1b7540-0	0x1BFC7C	0x1BFC80	instrucao_remontada	Continuação de 0x1BFC78.
+1b7540-0	0x1BFC80	0x1BFC84	instrucao_remontada	Continuação de 0x1BFC7C.
+1b7540-0	0x1BFC84	0x1BFC88	instrucao_remontada	Continuação de 0x1BFC80.
+1b7540-0	0x1BFC88	0x1BFC8C	instrucao_remontada	Continuação de 0x1BFC84.
+1b7540-0	0x1BFC8C	0x1BFC90	instrucao_remontada	Desvio direto de 0x1BFC1C.
+1b7540-0	0x1BFC90	0x1BFC94	instrucao_remontada	Continuação de 0x1BFC8C.
+1b7540-0	0x1BFC94	0x1BFC98	instrucao_remontada	Continuação de 0x1BFC90.
+1b7540-0	0x1BFC98	0x1BFC9C	instrucao_remontada	Continuação de 0x1BFC94.
+1b7540-0	0x1BFC9C	0x1BFCA0	instrucao_remontada	Continuação de 0x1BFC98.
+1b7540-0	0x1BFCA0	0x1BFCA4	instrucao_remontada	Continuação de 0x1BFC9C.
+1b7540-0	0x1BFCA4	0x1BFCA8	instrucao_remontada	Continuação de 0x1BFCA0.
+1b7540-0	0x1BFCA8	0x1BFCAC	instrucao_remontada	Continuação de 0x1BFCA4.
+1b7540-0	0x1BFCAC	0x1BFCB0	instrucao_remontada	Desvio direto de 0x1BFCA0.
+1b7540-0	0x1BFCB0	0x1BFCB4	instrucao_remontada	Continuação de 0x1BFCAC.
+1b7540-0	0x1BFCB4	0x1BFCB8	instrucao_remontada	Continuação de 0x1BFCB0.
+1b7540-0	0x1BFCB8	0x1BFCBC	instrucao_remontada	Continuação de 0x1BFCB4.
+1b7540-0	0x1BFCBC	0x1BFCC0	instrucao_remontada	Continuação de 0x1BFCB8.
+1b7540-0	0x1BFCC0	0x1BFCC4	instrucao_remontada	Continuação de 0x1BFCBC.
+1b7540-0	0x1BFCC4	0x1BFCC8	instrucao_remontada	Continuação de 0x1BFCC0.
+1b7540-0	0x1BFCC8	0x1BFCCC	instrucao_remontada	Continuação de 0x1BFCC4.
+1b7540-0	0x1BFCCC	0x1BFCD0	instrucao_remontada	Desvio direto de 0x1BFC94.
+1b7540-0	0x1BFCD0	0x1BFCD4	instrucao_remontada	Continuação de 0x1BFCCC.
+1b7540-0	0x1BFCD4	0x1BFCD8	instrucao_remontada	Continuação de 0x1BFCD0.
+1b7540-0	0x1BFCD8	0x1BFCDC	instrucao_remontada	Continuação de 0x1BFCD4.
+1b7540-0	0x1BFCDC	0x1BFCE0	instrucao_remontada	Continuação de 0x1BFCD8.
+1b7540-0	0x1BFCE0	0x1BFCE4	instrucao_remontada	Continuação de 0x1BFCDC.
+1b7540-0	0x1BFCE4	0x1BFCE8	instrucao_remontada	Continuação de 0x1BFCE0.
+1b7540-0	0x1BFCE8	0x1BFCEC	instrucao_remontada	Continuação de 0x1BFCE4.
+1b7540-0	0x1BFCEC	0x1BFCF0	instrucao_remontada	Continuação de 0x1BFCE8.
+1b7540-0	0x1BFCF0	0x1BFCF4	instrucao_remontada	Continuação de 0x1BFCEC.
+1b7540-0	0x1BFCF4	0x1BFCF8	instrucao_remontada	Continuação de 0x1BFCF0.
+1b7540-0	0x1BFCF8	0x1BFCFC	instrucao_remontada	Desvio direto de 0x1BFCE0.
+1b7540-0	0x1BFCFC	0x1BFD00	instrucao_remontada	Continuação de 0x1BFCF8.
+1b7540-0	0x1BFD00	0x1BFD04	instrucao_remontada	Continuação de 0x1BFCFC.
+1b7540-0	0x1BFD04	0x1BFD08	instrucao_remontada	Continuação de 0x1BFD00.
+1b7540-0	0x1BFD08	0x1BFD0C	instrucao_remontada	Continuação de 0x1BFD04.
+1b7540-0	0x1BFD0C	0x1BFD10	instrucao_remontada	Continuação de 0x1BFD08.
+1b7540-0	0x1BFD10	0x1BFD14	instrucao_remontada	Continuação de 0x1BFD0C.
+1b7540-0	0x1BFD14	0x1BFD18	instrucao_remontada	Continuação de 0x1BFD10.
+1b7540-0	0x1BFD18	0x1BFD1C	instrucao_remontada	Continuação de 0x1BFD14.
+1b7540-0	0x1BFD1C	0x1BFD20	instrucao_remontada	Continuação de 0x1BFD18.
+1b7540-0	0x1BFD20	0x1BFD24	instrucao_remontada	Continuação de 0x1BFD1C.
+1b7540-0	0x1BFD24	0x1BFD28	instrucao_remontada	Continuação de 0x1BFD20.
+1b7540-0	0x1BFD28	0x1BFD2C	instrucao_remontada	Continuação de 0x1BFD24.
+1b7540-0	0x1BFD2C	0x1BFD30	instrucao_remontada	Desvio direto de 0x1BFD1C.
+1b7540-0	0x1BFD30	0x1BFD34	instrucao_remontada	Continuação de 0x1BFD2C.
+1b7540-0	0x1BFD34	0x1BFD38	instrucao_remontada	Continuação de 0x1BFD30.
+1b7540-0	0x1BFD38	0x1BFD3C	instrucao_remontada	Continuação de 0x1BFD34.
+1b7540-0	0x1BFD3C	0x1BFD40	instrucao_remontada	Continuação de 0x1BFD38.
+1b7540-0	0x1BFD40	0x1BFD44	instrucao_remontada	Continuação de 0x1BFD3C.
+1b7540-0	0x1BFD44	0x1BFD48	instrucao_remontada	Continuação de 0x1BFD40.
+1b7540-0	0x1BFD48	0x1BFD4C	instrucao_remontada	Continuação de 0x1BFD44.
+1b7540-0	0x1BFD4C	0x1BFD50	instrucao_remontada	Desvio direto de 0x1BFCD4.
+1b7540-0	0x1BFD50	0x1BFD54	instrucao_remontada	Continuação de 0x1BFD4C.
+1b7540-0	0x1BFD54	0x1BFD58	instrucao_remontada	Continuação de 0x1BFD50.
+1b7540-0	0x1BFD58	0x1BFD5C	instrucao_remontada	Continuação de 0x1BFD54.
+1b7540-0	0x1BFD5C	0x1BFD60	instrucao_remontada	Continuação de 0x1BFD58.
+1b7540-0	0x1BFD60	0x1BFD64	instrucao_remontada	Continuação de 0x1BFD5C.
+1b7540-0	0x1BFD64	0x1BFD68	instrucao_remontada	Continuação de 0x1BFD60.
+1b7540-0	0x1BFD68	0x1BFD6C	instrucao_remontada	Continuação de 0x1BFD64.
+1b7540-0	0x1BFD6C	0x1BFD70	instrucao_remontada	Continuação de 0x1BFD68.
+1b7540-0	0x1BFD70	0x1BFD74	instrucao_remontada	Desvio direto de 0x1BFB74.
+1b7540-0	0x1BFD74	0x1BFD78	instrucao_remontada	Continuação de 0x1BFD70.
+1b7540-0	0x1BFD78	0x1BFD7C	instrucao_remontada	Continuação de 0x1BFD74.
+1b7540-0	0x1BFD7C	0x1BFD80	instrucao_remontada	Continuação de 0x1BFD78.
+1b7540-0	0x1BFD80	0x1BFD84	instrucao_remontada	Continuação de 0x1BFD7C.
+1b7540-0	0x1BFD84	0x1BFD88	instrucao_remontada	Continuação de 0x1BFD80.
+1b7540-0	0x1BFD88	0x1BFD8C	instrucao_remontada	Continuação de 0x1BFD84.
+1b7540-0	0x1BFD8C	0x1BFD90	instrucao_remontada	Continuação de 0x1BFD88.
+1b7540-0	0x1BFD90	0x1BFD94	instrucao_remontada	Continuação de 0x1BFD8C.
+1b7540-0	0x1BFD94	0x1BFD98	instrucao_remontada	Continuação de 0x1BFD90.
+1b7540-0	0x1BFD98	0x1BFD9C	instrucao_remontada	Continuação de 0x1BFD94.
+1b7540-0	0x1BFD9C	0x1BFDA0	instrucao_remontada	Desvio direto de 0x1BFD80.
+1b7540-0	0x1BFDA0	0x1BFDA4	instrucao_remontada	Continuação de 0x1BFD9C.
+1b7540-0	0x1BFDA4	0x1BFDA8	instrucao_remontada	Continuação de 0x1BFDA0.
+1b7540-0	0x1BFDA8	0x1BFDAC	instrucao_remontada	Continuação de 0x1BFDA4.
+1b7540-0	0x1BFDAC	0x1BFDB0	instrucao_remontada	Continuação de 0x1BFDA8.
+1b7540-0	0x1BFDB0	0x1BFDB4	instrucao_remontada	Continuação de 0x1BFDAC.
+1b7540-0	0x1BFDB4	0x1BFDB8	instrucao_remontada	Continuação de 0x1BFDB0.
+1b7540-0	0x1BFDB8	0x1BFDBC	instrucao_remontada	Continuação de 0x1BFDB4.
+1b7540-0	0x1BFDBC	0x1BFDC0	instrucao_remontada	Continuação de 0x1BFDB8.
+1b7540-0	0x1BFDC0	0x1BFDC4	instrucao_remontada	Continuação de 0x1BFDBC.
+1b7540-0	0x1BFDC4	0x1BFDC8	instrucao_remontada	Continuação de 0x1BFDC0.
+1b7540-0	0x1BFDC8	0x1BFDCC	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 23, vetor de dados 0x000DCC, fixup ROM 0x1B77E6.
+1b7540-0	0x1BFDCC	0x1BFDD0	instrucao_remontada	Continuação de 0x1BFDC8.
+1b7540-0	0x1BFDD0	0x1BFDD4	instrucao_remontada	Continuação de 0x1BFDCC.
+1b7540-0	0x1BFDD4	0x1BFDD8	instrucao_remontada	Continuação de 0x1BFDD0.
+1b7540-0	0x1BFDD8	0x1BFDDC	instrucao_remontada	Continuação de 0x1BFDD4.
+1b7540-0	0x1BFDDC	0x1BFDE0	instrucao_remontada	Continuação de 0x1BFDD8.
+1b7540-0	0x1BFDE0	0x1BFDE4	instrucao_remontada	Continuação de 0x1BFDDC.
+1b7540-0	0x1BFDE4	0x1BFDE8	instrucao_remontada	Continuação de 0x1BFDE0.
+1b7540-0	0x1BFDE8	0x1BFDEC	instrucao_remontada	Continuação de 0x1BFDE4.
+1b7540-0	0x1BFDEC	0x1BFDF0	instrucao_remontada	Continuação de 0x1BFDE8.
+1b7540-0	0x1BFDF0	0x1BFDF4	instrucao_remontada	Continuação de 0x1BFDEC.
+1b7540-0	0x1BFDF4	0x1BFDF8	instrucao_remontada	Continuação de 0x1BFDF0.
+1b7540-0	0x1BFDF8	0x1BFDFC	instrucao_remontada	Continuação de 0x1BFDF4.
+1b7540-0	0x1BFDFC	0x1BFE00	instrucao_remontada	Continuação de 0x1BFDF8.
+1b7540-0	0x1BFE00	0x1BFE04	instrucao_remontada	Continuação de 0x1BFDFC.
+1b7540-0	0x1BFE04	0x1BFE08	instrucao_remontada	Desvio direto de 0x1BFDE8.
+1b7540-0	0x1BFE08	0x1BFE0C	instrucao_remontada	Continuação de 0x1BFE04.
+1b7540-0	0x1BFE0C	0x1BFE10	instrucao_remontada	Continuação de 0x1BFE08.
+1b7540-0	0x1BFE10	0x1BFE14	instrucao_remontada	Continuação de 0x1BFE0C.
+1b7540-0	0x1BFE14	0x1BFE18	instrucao_remontada	Continuação de 0x1BFE10.
+1b7540-0	0x1BFE18	0x1BFE1C	instrucao_remontada	Continuação de 0x1BFE14.
+1b7540-0	0x1BFE1C	0x1BFE20	instrucao_remontada	Continuação de 0x1BFE18.
+1b7540-0	0x1BFE20	0x1BFE24	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 40, vetor de dados 0x000E10, fixup ROM 0x1B77E6.
+1b7540-0	0x1BFE24	0x1BFE28	instrucao_remontada	Continuação de 0x1BFE20.
+1b7540-0	0x1BFE28	0x1BFE2C	instrucao_remontada	Continuação de 0x1BFE24.
+1b7540-0	0x1BFE2C	0x1BFE30	instrucao_remontada	Continuação de 0x1BFE28.
+1b7540-0	0x1BFE30	0x1BFE34	instrucao_remontada	Continuação de 0x1BFE2C.
+1b7540-0	0x1BFE34	0x1BFE38	instrucao_remontada	Continuação de 0x1BFE30.
+1b7540-0	0x1BFE38	0x1BFE3C	instrucao_remontada	Continuação de 0x1BFE34.
+1b7540-0	0x1BFE3C	0x1BFE40	instrucao_remontada	Continuação de 0x1BFE38.
+1b7540-0	0x1BFE40	0x1BFE44	instrucao_remontada	Continuação de 0x1BFE3C.
+1b7540-0	0x1BFE44	0x1BFE48	instrucao_remontada	Continuação de 0x1BFE40.
+1b7540-0	0x1BFE48	0x1BFE4C	instrucao_remontada	Continuação de 0x1BFE44.
+1b7540-0	0x1BFE4C	0x1BFE50	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 1, vetor de dados 0x000D74, fixup ROM 0x1B77E6.
+1b7540-0	0x1BFE50	0x1BFE54	instrucao_remontada	Continuação de 0x1BFE4C.
+1b7540-0	0x1BFE54	0x1BFE58	instrucao_remontada	Continuação de 0x1BFE50.
+1b7540-0	0x1BFE58	0x1BFE5C	instrucao_remontada	Continuação de 0x1BFE54.
+1b7540-0	0x1BFE5C	0x1BFE60	instrucao_remontada	Continuação de 0x1BFE58.
+1b7540-0	0x1BFE60	0x1BFE64	instrucao_remontada	Continuação de 0x1BFE5C.
+1b7540-0	0x1BFE64	0x1BFE68	instrucao_remontada	Continuação de 0x1BFE60.
+1b7540-0	0x1BFE68	0x1BFE6C	instrucao_remontada	Continuação de 0x1BFE64.
+1b7540-0	0x1BFE6C	0x1BFE70	instrucao_remontada	Continuação de 0x1BFE68.
+1b7540-0	0x1BFE70	0x1BFE74	instrucao_remontada	Desvio direto de 0x1BFE50.
+1b7540-0	0x1BFE74	0x1BFE78	instrucao_remontada	Continuação de 0x1BFE70.
+1b7540-0	0x1BFE78	0x1BFE7C	instrucao_remontada	Continuação de 0x1BFE74.
+1b7540-0	0x1BFE7C	0x1BFE80	instrucao_remontada	Continuação de 0x1BFE78.
+1b7540-0	0x1BFE80	0x1BFE84	instrucao_remontada	Continuação de 0x1BFE7C.
+1b7540-0	0x1BFE84	0x1BFE88	instrucao_remontada	Continuação de 0x1BFE80.
+1b7540-0	0x1BFE88	0x1BFE8C	instrucao_remontada	Continuação de 0x1BFE84.
+1b7540-0	0x1BFE8C	0x1BFE90	instrucao_remontada	Continuação de 0x1BFE88.
+1b7540-0	0x1BFE90	0x1BFE94	instrucao_remontada	Continuação de 0x1BFE8C.
+1b7540-0	0x1BFE94	0x1BFE98	instrucao_remontada	Continuação de 0x1BFE90.
+1b7540-0	0x1BFE98	0x1BFE9C	instrucao_remontada	Continuação de 0x1BFE94.
+1b7540-0	0x1BFE9C	0x1BFEA0	instrucao_remontada	Desvio direto de 0x1BFE78.
+1b7540-0	0x1BFEA0	0x1BFEA4	instrucao_remontada	Continuação de 0x1BFE9C.
+1b7540-0	0x1BFEA4	0x1BFEA8	instrucao_remontada	Continuação de 0x1BFEA0.
+1b7540-0	0x1BFEA8	0x1BFEAC	instrucao_remontada	Continuação de 0x1BFEA4.
+1b7540-0	0x1BFEAC	0x1BFEB0	instrucao_remontada	Continuação de 0x1BFEA8.
+1b7540-0	0x1BFEB0	0x1BFEB4	instrucao_remontada	Continuação de 0x1BFEAC.
+1b7540-0	0x1BFEB4	0x1BFEB8	instrucao_remontada	Continuação de 0x1BFEB0.
+1b7540-0	0x1BFEB8	0x1BFEBC	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 2, vetor de dados 0x000D78, fixup ROM 0x1B77E6.
+1b7540-0	0x1BFEBC	0x1BFEC0	instrucao_remontada	Continuação de 0x1BFEB8.
+1b7540-0	0x1BFEC0	0x1BFEC4	instrucao_remontada	Continuação de 0x1BFEBC.
+1b7540-0	0x1BFEC4	0x1BFEC8	instrucao_remontada	Continuação de 0x1BFEC0.
+1b7540-0	0x1BFEC8	0x1BFECC	instrucao_remontada	Continuação de 0x1BFEC4.
+1b7540-0	0x1BFECC	0x1BFED0	instrucao_remontada	Continuação de 0x1BFEC8.
+1b7540-0	0x1BFED0	0x1BFED4	instrucao_remontada	Continuação de 0x1BFECC.
+1b7540-0	0x1BFED4	0x1BFED8	instrucao_remontada	Continuação de 0x1BFED0.
+1b7540-0	0x1BFED8	0x1BFEDC	instrucao_remontada	Continuação de 0x1BFED4.
+1b7540-0	0x1BFEDC	0x1BFEE0	instrucao_remontada	Continuação de 0x1BFED8.
+1b7540-0	0x1BFEE0	0x1BFEE4	instrucao_remontada	Continuação de 0x1BFEDC.
+1b7540-0	0x1BFEE4	0x1BFEE8	instrucao_remontada	Continuação de 0x1BFEE0.
+1b7540-0	0x1BFEE8	0x1BFEEC	instrucao_remontada	Continuação de 0x1BFEE4.
+1b7540-0	0x1BFEEC	0x1BFEF0	instrucao_remontada	Continuação de 0x1BFEE8.
+1b7540-0	0x1BFEF0	0x1BFEF4	instrucao_remontada	Continuação de 0x1BFEEC.
+1b7540-0	0x1BFEF4	0x1BFEF8	instrucao_remontada	Continuação de 0x1BFEF0.
+1b7540-0	0x1BFEF8	0x1BFEFC	instrucao_remontada	Continuação de 0x1BFEF4.
+1b7540-0	0x1BFEFC	0x1BFF00	instrucao_remontada	Continuação de 0x1BFEF8.
+1b7540-0	0x1BFF00	0x1BFF04	instrucao_remontada	Continuação de 0x1BFEFC.
+1b7540-0	0x1BFF04	0x1BFF08	instrucao_remontada	Continuação de 0x1BFF00.
+1b7540-0	0x1BFF08	0x1BFF0C	instrucao_remontada	Continuação de 0x1BFF04.
+1b7540-0	0x1BFF0C	0x1BFF10	instrucao_remontada	Continuação de 0x1BFF08.
+1b7540-0	0x1BFF10	0x1BFF14	instrucao_remontada	Continuação de 0x1BFF0C.
+1b7540-0	0x1BFF14	0x1BFF18	instrucao_remontada	Continuação de 0x1BFF10.
+1b7540-0	0x1BFF18	0x1BFF1C	instrucao_remontada	Continuação de 0x1BFF14.
+1b7540-0	0x1BFF1C	0x1BFF20	instrucao_remontada	Continuação de 0x1BFF18.
+1b7540-0	0x1BFF20	0x1BFF24	instrucao_remontada	Continuação de 0x1BFF1C.
+1b7540-0	0x1BFF24	0x1BFF28	instrucao_remontada	Continuação de 0x1BFF20.
+1b7540-0	0x1BFF28	0x1BFF2C	instrucao_remontada	Continuação de 0x1BFF24.
+1b7540-0	0x1BFF2C	0x1BFF30	instrucao_remontada	Continuação de 0x1BFF28.
+1b7540-0	0x1BFF30	0x1BFF34	instrucao_remontada	Continuação de 0x1BFF2C.
+1b7540-0	0x1BFF34	0x1BFF38	instrucao_remontada	Continuação de 0x1BFF30.
+1b7540-0	0x1BFF38	0x1BFF3C	instrucao_remontada	Continuação de 0x1BFF34.
+1b7540-0	0x1BFF3C	0x1BFF40	instrucao_remontada	Continuação de 0x1BFF38.
+1b7540-0	0x1BFF40	0x1BFF44	instrucao_remontada	Continuação de 0x1BFF3C.
+1b7540-0	0x1BFF44	0x1BFF48	instrucao_remontada	Continuação de 0x1BFF40.
+1b7540-0	0x1BFF48	0x1BFF4C	instrucao_remontada	Continuação de 0x1BFF44.
+1b7540-0	0x1BFF4C	0x1BFF50	instrucao_remontada	Continuação de 0x1BFF48.
+1b7540-0	0x1BFF50	0x1BFF54	instrucao_remontada	Desvio direto de 0x1BFED8.
+1b7540-0	0x1BFF54	0x1BFF58	instrucao_remontada	Continuação de 0x1BFF50.
+1b7540-0	0x1BFF58	0x1BFF5C	instrucao_remontada	Continuação de 0x1BFF54.
+1b7540-0	0x1BFF5C	0x1BFF60	instrucao_remontada	Continuação de 0x1BFF58.
+1b7540-0	0x1BFF60	0x1BFF64	instrucao_remontada	Continuação de 0x1BFF5C.
+1b7540-0	0x1BFF64	0x1BFF68	instrucao_remontada	Continuação de 0x1BFF60.
+1b7540-0	0x1BFF68	0x1BFF6C	instrucao_remontada	Continuação de 0x1BFF64.
+1b7540-0	0x1BFF6C	0x1BFF70	instrucao_remontada	Continuação de 0x1BFF68.
+1b7540-0	0x1BFF70	0x1BFF74	instrucao_remontada	Continuação de 0x1BFF6C.
+1b7540-0	0x1BFF74	0x1BFF78	instrucao_remontada	Continuação de 0x1BFF70.
+1b7540-0	0x1BFF78	0x1BFF7C	instrucao_remontada	Continuação de 0x1BFF74.
+1b7540-0	0x1BFF7C	0x1BFF80	instrucao_remontada	Continuação de 0x1BFF78.
+1b7540-0	0x1BFF80	0x1BFF84	instrucao_remontada	Continuação de 0x1BFF7C.
+1b7540-0	0x1BFF84	0x1BFF88	instrucao_remontada	Continuação de 0x1BFF80.
+1b7540-0	0x1BFF88	0x1BFF8C	instrucao_remontada	Continuação de 0x1BFF84.
+1b7540-0	0x1BFF8C	0x1BFF90	instrucao_remontada	Continuação de 0x1BFF88.
+1b7540-0	0x1BFF90	0x1BFF94	instrucao_remontada	Continuação de 0x1BFF8C.
+1b7540-0	0x1BFF94	0x1BFF98	instrucao_remontada	Continuação de 0x1BFF90.
+1b7540-0	0x1BFF98	0x1BFF9C	instrucao_remontada	Continuação de 0x1BFF94.
+1b7540-0	0x1BFF9C	0x1BFFA0	instrucao_remontada	Continuação de 0x1BFF98.
+1b7540-0	0x1BFFA0	0x1BFFA4	instrucao_remontada	Continuação de 0x1BFF9C.
+1b7540-0	0x1BFFA4	0x1BFFA8	instrucao_remontada	Continuação de 0x1BFFA0.
+1b7540-0	0x1BFFA8	0x1BFFAC	instrucao_remontada	Desvio direto de 0x1BFEE4.
+1b7540-0	0x1BFFAC	0x1BFFB0	instrucao_remontada	Continuação de 0x1BFFA8.
+1b7540-0	0x1BFFB0	0x1BFFB4	instrucao_remontada	Continuação de 0x1BFFAC.
+1b7540-0	0x1BFFB4	0x1BFFB8	instrucao_remontada	Continuação de 0x1BFFB0.
+1b7540-0	0x1BFFB8	0x1BFFBC	instrucao_remontada	Continuação de 0x1BFFB4.
+1b7540-0	0x1BFFBC	0x1BFFC0	instrucao_remontada	Desvio direto de 0x1BFEBC.
+1b7540-0	0x1BFFC0	0x1BFFC4	instrucao_remontada	Continuação de 0x1BFFBC.
+1b7540-0	0x1BFFC4	0x1BFFC8	instrucao_remontada	Continuação de 0x1BFFC0.
+1b7540-0	0x1BFFC8	0x1BFFCC	instrucao_remontada	Continuação de 0x1BFFC4.
+1b7540-0	0x1BFFCC	0x1BFFD0	instrucao_remontada	Continuação de 0x1BFFC8.
+1b7540-0	0x1BFFD0	0x1BFFD4	instrucao_remontada	Continuação de 0x1BFFCC.
+1b7540-0	0x1BFFD4	0x1BFFD8	instrucao_remontada	Continuação de 0x1BFFD0.
+1b7540-0	0x1BFFD8	0x1BFFDC	instrucao_remontada	Continuação de 0x1BFFD4.
+1b7540-0	0x1BFFDC	0x1BFFE0	instrucao_remontada	Continuação de 0x1BFFD8.
+1b7540-0	0x1BFFE0	0x1BFFE4	instrucao_remontada	Continuação de 0x1BFFDC.
+1b7540-0	0x1BFFE4	0x1BFFE8	instrucao_remontada	Continuação de 0x1BFFE0.
+1b7540-0	0x1BFFE8	0x1BFFEC	instrucao_remontada	Desvio direto de 0x1BFFC4.
+1b7540-0	0x1BFFEC	0x1BFFF0	instrucao_remontada	Continuação de 0x1BFFE8.
+1b7540-0	0x1BFFF0	0x1BFFF4	instrucao_remontada	Continuação de 0x1BFFEC.
+1b7540-0	0x1BFFF4	0x1BFFF8	instrucao_remontada	Continuação de 0x1BFFF0.
+1b7540-0	0x1BFFF8	0x1BFFFC	instrucao_remontada	Continuação de 0x1BFFF4.
+1b7540-0	0x1BFFFC	0x1C0000	instrucao_remontada	Continuação de 0x1BFFF8.
+1b7540-0	0x1C0000	0x1C0004	instrucao_remontada	Continuação de 0x1BFFFC.
+1b7540-0	0x1C0004	0x1C0008	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 3, vetor de dados 0x000D7C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0008	0x1C000C	instrucao_remontada	Continuação de 0x1C0004.
+1b7540-0	0x1C000C	0x1C0010	instrucao_remontada	Continuação de 0x1C0008.
+1b7540-0	0x1C0010	0x1C0014	instrucao_remontada	Continuação de 0x1C000C.
+1b7540-0	0x1C0014	0x1C0018	instrucao_remontada	Continuação de 0x1C0010.
+1b7540-0	0x1C0018	0x1C001C	instrucao_remontada	Continuação de 0x1C0014.
+1b7540-0	0x1C001C	0x1C0020	instrucao_remontada	Continuação de 0x1C0018.
+1b7540-0	0x1C0020	0x1C0024	instrucao_remontada	Desvio direto de 0x1C0014.
+1b7540-0	0x1C0024	0x1C0028	instrucao_remontada	Continuação de 0x1C0020.
+1b7540-0	0x1C0028	0x1C002C	instrucao_remontada	Continuação de 0x1C0024.
+1b7540-0	0x1C002C	0x1C0030	instrucao_remontada	Continuação de 0x1C0028.
+1b7540-0	0x1C0030	0x1C0034	instrucao_remontada	Continuação de 0x1C002C.
+1b7540-0	0x1C0034	0x1C0038	instrucao_remontada	Continuação de 0x1C0030.
+1b7540-0	0x1C0038	0x1C003C	instrucao_remontada	Continuação de 0x1C0034.
+1b7540-0	0x1C003C	0x1C0040	instrucao_remontada	Continuação de 0x1C0038.
+1b7540-0	0x1C0040	0x1C0044	instrucao_remontada	Desvio direto de 0x1C0030.
+1b7540-0	0x1C0044	0x1C0048	instrucao_remontada	Continuação de 0x1C0040.
+1b7540-0	0x1C0048	0x1C004C	instrucao_remontada	Continuação de 0x1C0044.
+1b7540-0	0x1C004C	0x1C0050	instrucao_remontada	Continuação de 0x1C0048.
+1b7540-0	0x1C0050	0x1C0054	instrucao_remontada	Continuação de 0x1C004C.
+1b7540-0	0x1C0054	0x1C0058	instrucao_remontada	Continuação de 0x1C0050.
+1b7540-0	0x1C0058	0x1C005C	instrucao_remontada	Continuação de 0x1C0054.
+1b7540-0	0x1C005C	0x1C0060	instrucao_remontada	Continuação de 0x1C0058.
+1b7540-0	0x1C0060	0x1C0064	instrucao_remontada	Continuação de 0x1C005C.
+1b7540-0	0x1C0064	0x1C0068	instrucao_remontada	Continuação de 0x1C0060.
+1b7540-0	0x1C0068	0x1C006C	instrucao_remontada	Continuação de 0x1C0064.
+1b7540-0	0x1C006C	0x1C0070	instrucao_remontada	Continuação de 0x1C0068.
+1b7540-0	0x1C0070	0x1C0074	instrucao_remontada	Continuação de 0x1C006C.
+1b7540-0	0x1C0074	0x1C0078	instrucao_remontada	Continuação de 0x1C0070.
+1b7540-0	0x1C0078	0x1C007C	instrucao_remontada	Continuação de 0x1C0074.
+1b7540-0	0x1C007C	0x1C0080	instrucao_remontada	Continuação de 0x1C0078.
+1b7540-0	0x1C0080	0x1C0084	instrucao_remontada	Continuação de 0x1C007C.
+1b7540-0	0x1C0084	0x1C0088	instrucao_remontada	Continuação de 0x1C0080.
+1b7540-0	0x1C0088	0x1C008C	instrucao_remontada	Continuação de 0x1C0084.
+1b7540-0	0x1C008C	0x1C0090	instrucao_remontada	Continuação de 0x1C0088.
+1b7540-0	0x1C0090	0x1C0094	instrucao_remontada	Continuação de 0x1C008C.
+1b7540-0	0x1C0094	0x1C0098	instrucao_remontada	Desvio direto de 0x1C0038.
+1b7540-0	0x1C0098	0x1C009C	instrucao_remontada	Continuação de 0x1C0094.
+1b7540-0	0x1C009C	0x1C00A0	instrucao_remontada	Continuação de 0x1C0098.
+1b7540-0	0x1C00A0	0x1C00A4	instrucao_remontada	Continuação de 0x1C009C.
+1b7540-0	0x1C00A4	0x1C00A8	instrucao_remontada	Continuação de 0x1C00A0.
+1b7540-0	0x1C00A8	0x1C00AC	instrucao_remontada	Continuação de 0x1C00A4.
+1b7540-0	0x1C00AC	0x1C00B0	instrucao_remontada	Continuação de 0x1C00A8.
+1b7540-0	0x1C00B0	0x1C00B4	instrucao_remontada	Continuação de 0x1C00AC.
+1b7540-0	0x1C00B4	0x1C00B8	instrucao_remontada	Continuação de 0x1C00B0.
+1b7540-0	0x1C00B8	0x1C00BC	instrucao_remontada	Continuação de 0x1C00B4.
+1b7540-0	0x1C00BC	0x1C00C0	instrucao_remontada	Continuação de 0x1C00B8.
+1b7540-0	0x1C00C0	0x1C00C4	instrucao_remontada	Continuação de 0x1C00BC.
+1b7540-0	0x1C00C4	0x1C00C8	instrucao_remontada	Continuação de 0x1C00C0.
+1b7540-0	0x1C00C8	0x1C00CC	instrucao_remontada	Continuação de 0x1C00C4.
+1b7540-0	0x1C00CC	0x1C00D0	instrucao_remontada	Continuação de 0x1C00C8.
+1b7540-0	0x1C00D0	0x1C00D4	instrucao_remontada	Continuação de 0x1C00CC.
+1b7540-0	0x1C00D4	0x1C00D8	instrucao_remontada	Continuação de 0x1C00D0.
+1b7540-0	0x1C00D8	0x1C00DC	instrucao_remontada	Continuação de 0x1C00D4.
+1b7540-0	0x1C00DC	0x1C00E0	instrucao_remontada	Continuação de 0x1C00D8.
+1b7540-0	0x1C00E0	0x1C00E4	instrucao_remontada	Desvio direto de 0x1C002C.
+1b7540-0	0x1C00E4	0x1C00E8	instrucao_remontada	Continuação de 0x1C00E0.
+1b7540-0	0x1C00E8	0x1C00EC	instrucao_remontada	Continuação de 0x1C00E4.
+1b7540-0	0x1C00EC	0x1C00F0	instrucao_remontada	Continuação de 0x1C00E8.
+1b7540-0	0x1C00F0	0x1C00F4	instrucao_remontada	Continuação de 0x1C00EC.
+1b7540-0	0x1C00F4	0x1C00F8	instrucao_remontada	Continuação de 0x1C00F0.
+1b7540-0	0x1C00F8	0x1C00FC	instrucao_remontada	Continuação de 0x1C00F4.
+1b7540-0	0x1C00FC	0x1C0100	instrucao_remontada	Continuação de 0x1C00F8.
+1b7540-0	0x1C0100	0x1C0104	instrucao_remontada	Continuação de 0x1C00FC.
+1b7540-0	0x1C0104	0x1C0108	instrucao_remontada	Desvio direto de 0x1C0138.
+1b7540-0	0x1C0108	0x1C010C	instrucao_remontada	Continuação de 0x1C0104.
+1b7540-0	0x1C010C	0x1C0110	instrucao_remontada	Continuação de 0x1C0108.
+1b7540-0	0x1C0110	0x1C0114	instrucao_remontada	Continuação de 0x1C010C.
+1b7540-0	0x1C0114	0x1C0118	instrucao_remontada	Continuação de 0x1C0110.
+1b7540-0	0x1C0118	0x1C011C	instrucao_remontada	Continuação de 0x1C0114.
+1b7540-0	0x1C011C	0x1C0120	instrucao_remontada	Continuação de 0x1C0118.
+1b7540-0	0x1C0120	0x1C0124	instrucao_remontada	Continuação de 0x1C011C.
+1b7540-0	0x1C0124	0x1C0128	instrucao_remontada	Continuação de 0x1C0120.
+1b7540-0	0x1C0128	0x1C012C	instrucao_remontada	Continuação de 0x1C0124.
+1b7540-0	0x1C012C	0x1C0130	instrucao_remontada	Continuação de 0x1C0128.
+1b7540-0	0x1C0130	0x1C0134	instrucao_remontada	Desvio direto de 0x1C0100.
+1b7540-0	0x1C0134	0x1C0138	instrucao_remontada	Continuação de 0x1C0130.
+1b7540-0	0x1C0138	0x1C013C	instrucao_remontada	Continuação de 0x1C0134.
+1b7540-0	0x1C013C	0x1C0140	instrucao_remontada	Desvio direto de 0x1C0044.
+1b7540-0	0x1C0140	0x1C0144	instrucao_remontada	Continuação de 0x1C013C.
+1b7540-0	0x1C0144	0x1C0148	instrucao_remontada	Continuação de 0x1C0140.
+1b7540-0	0x1C0148	0x1C014C	instrucao_remontada	Continuação de 0x1C0144.
+1b7540-0	0x1C014C	0x1C0150	instrucao_remontada	Continuação de 0x1C0148.
+1b7540-0	0x1C0150	0x1C0154	instrucao_remontada	Continuação de 0x1C014C.
+1b7540-0	0x1C0154	0x1C0158	instrucao_remontada	Continuação de 0x1C0150.
+1b7540-0	0x1C0158	0x1C015C	instrucao_remontada	Desvio direto de 0x1C0144.
+1b7540-0	0x1C015C	0x1C0160	instrucao_remontada	Continuação de 0x1C0158.
+1b7540-0	0x1C0160	0x1C0164	instrucao_remontada	Continuação de 0x1C015C.
+1b7540-0	0x1C0164	0x1C0168	instrucao_remontada	Continuação de 0x1C0160.
+1b7540-0	0x1C0168	0x1C016C	instrucao_remontada	Continuação de 0x1C0164.
+1b7540-0	0x1C016C	0x1C0170	instrucao_remontada	Continuação de 0x1C0168.
+1b7540-0	0x1C0170	0x1C0174	instrucao_remontada	Continuação de 0x1C016C.
+1b7540-0	0x1C0174	0x1C0178	instrucao_remontada	Desvio direto de 0x1C001C.
+1b7540-0	0x1C0178	0x1C017C	instrucao_remontada	Continuação de 0x1C0174.
+1b7540-0	0x1C017C	0x1C0180	instrucao_remontada	Continuação de 0x1C0178.
+1b7540-0	0x1C0180	0x1C0184	instrucao_remontada	Continuação de 0x1C017C.
+1b7540-0	0x1C0184	0x1C0188	instrucao_remontada	Continuação de 0x1C0180.
+1b7540-0	0x1C0188	0x1C018C	instrucao_remontada	Continuação de 0x1C0184.
+1b7540-0	0x1C018C	0x1C0190	instrucao_remontada	Continuação de 0x1C0188.
+1b7540-0	0x1C0190	0x1C0194	instrucao_remontada	Continuação de 0x1C018C.
+1b7540-0	0x1C0194	0x1C0198	instrucao_remontada	Continuação de 0x1C0190.
+1b7540-0	0x1C0198	0x1C019C	instrucao_remontada	Continuação de 0x1C0194.
+1b7540-0	0x1C019C	0x1C01A0	instrucao_remontada	Continuação de 0x1C0198.
+1b7540-0	0x1C01A0	0x1C01A4	instrucao_remontada	Continuação de 0x1C019C.
+1b7540-0	0x1C01A4	0x1C01A8	instrucao_remontada	Continuação de 0x1C01A0.
+1b7540-0	0x1C01A8	0x1C01AC	instrucao_remontada	Continuação de 0x1C01A4.
+1b7540-0	0x1C01AC	0x1C01B0	instrucao_remontada	Desvio direto de 0x1C0178.
+1b7540-0	0x1C01B0	0x1C01B4	instrucao_remontada	Continuação de 0x1C01AC.
+1b7540-0	0x1C01B4	0x1C01B8	instrucao_remontada	Continuação de 0x1C01B0.
+1b7540-0	0x1C01B8	0x1C01BC	instrucao_remontada	Continuação de 0x1C01B4.
+1b7540-0	0x1C01BC	0x1C01C0	instrucao_remontada	Continuação de 0x1C01B8.
+1b7540-0	0x1C01C0	0x1C01C4	instrucao_remontada	Continuação de 0x1C01BC.
+1b7540-0	0x1C01C4	0x1C01C8	instrucao_remontada	Continuação de 0x1C01C0.
+1b7540-0	0x1C01C8	0x1C01CC	instrucao_remontada	Desvio direto de 0x1C0008.
+1b7540-0	0x1C01CC	0x1C01D0	instrucao_remontada	Continuação de 0x1C01C8.
+1b7540-0	0x1C01D0	0x1C01D4	instrucao_remontada	Continuação de 0x1C01CC.
+1b7540-0	0x1C01D4	0x1C01D8	instrucao_remontada	Continuação de 0x1C01D0.
+1b7540-0	0x1C01D8	0x1C01DC	instrucao_remontada	Continuação de 0x1C01D4.
+1b7540-0	0x1C01DC	0x1C01E0	instrucao_remontada	Continuação de 0x1C01D8.
+1b7540-0	0x1C01E0	0x1C01E4	instrucao_remontada	Continuação de 0x1C01DC.
+1b7540-0	0x1C01E4	0x1C01E8	instrucao_remontada	Continuação de 0x1C01E0.
+1b7540-0	0x1C01E8	0x1C01EC	instrucao_remontada	Continuação de 0x1C01E4.
+1b7540-0	0x1C01EC	0x1C01F0	instrucao_remontada	Continuação de 0x1C01E8.
+1b7540-0	0x1C01F0	0x1C01F4	instrucao_remontada	Continuação de 0x1C01EC.
+1b7540-0	0x1C01F4	0x1C01F8	instrucao_remontada	Desvio direto de 0x1C01D0.
+1b7540-0	0x1C01F8	0x1C01FC	instrucao_remontada	Continuação de 0x1C01F4.
+1b7540-0	0x1C01FC	0x1C0200	instrucao_remontada	Continuação de 0x1C01F8.
+1b7540-0	0x1C0200	0x1C0204	instrucao_remontada	Continuação de 0x1C01FC.
+1b7540-0	0x1C0204	0x1C0208	instrucao_remontada	Continuação de 0x1C0200.
+1b7540-0	0x1C0208	0x1C020C	instrucao_remontada	Continuação de 0x1C0204.
+1b7540-0	0x1C020C	0x1C0210	instrucao_remontada	Continuação de 0x1C0208.
+1b7540-0	0x1C0210	0x1C0214	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 4, vetor de dados 0x000D80, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0214	0x1C0218	instrucao_remontada	Continuação de 0x1C0210.
+1b7540-0	0x1C0218	0x1C021C	instrucao_remontada	Continuação de 0x1C0214.
+1b7540-0	0x1C021C	0x1C0220	instrucao_remontada	Continuação de 0x1C0218.
+1b7540-0	0x1C0220	0x1C0224	instrucao_remontada	Continuação de 0x1C021C.
+1b7540-0	0x1C0224	0x1C0228	instrucao_remontada	Continuação de 0x1C0220.
+1b7540-0	0x1C0228	0x1C022C	instrucao_remontada	Continuação de 0x1C0224.
+1b7540-0	0x1C022C	0x1C0230	instrucao_remontada	Continuação de 0x1C0228.
+1b7540-0	0x1C0230	0x1C0234	instrucao_remontada	Continuação de 0x1C022C.
+1b7540-0	0x1C0234	0x1C0238	instrucao_remontada	Continuação de 0x1C0230.
+1b7540-0	0x1C0238	0x1C023C	instrucao_remontada	Continuação de 0x1C0234.
+1b7540-0	0x1C023C	0x1C0240	instrucao_remontada	Continuação de 0x1C0238.
+1b7540-0	0x1C0240	0x1C0244	instrucao_remontada	Desvio direto de 0x1C021C.
+1b7540-0	0x1C0244	0x1C0248	instrucao_remontada	Continuação de 0x1C0240.
+1b7540-0	0x1C0248	0x1C024C	instrucao_remontada	Continuação de 0x1C0244.
+1b7540-0	0x1C024C	0x1C0250	instrucao_remontada	Continuação de 0x1C0248.
+1b7540-0	0x1C0250	0x1C0254	instrucao_remontada	Continuação de 0x1C024C.
+1b7540-0	0x1C0254	0x1C0258	instrucao_remontada	Continuação de 0x1C0250.
+1b7540-0	0x1C0258	0x1C025C	instrucao_remontada	Continuação de 0x1C0254.
+1b7540-0	0x1C025C	0x1C0260	instrucao_remontada	Continuação de 0x1C0258.
+1b7540-0	0x1C0260	0x1C0264	instrucao_remontada	Continuação de 0x1C025C.
+1b7540-0	0x1C0264	0x1C0268	instrucao_remontada	Continuação de 0x1C0260.
+1b7540-0	0x1C0268	0x1C026C	instrucao_remontada	Continuação de 0x1C0264.
+1b7540-0	0x1C026C	0x1C0270	instrucao_remontada	Desvio direto de 0x1C0248.
+1b7540-0	0x1C0270	0x1C0274	instrucao_remontada	Continuação de 0x1C026C.
+1b7540-0	0x1C0274	0x1C0278	instrucao_remontada	Continuação de 0x1C0270.
+1b7540-0	0x1C0278	0x1C027C	instrucao_remontada	Continuação de 0x1C0274.
+1b7540-0	0x1C027C	0x1C0280	instrucao_remontada	Continuação de 0x1C0278.
+1b7540-0	0x1C0280	0x1C0284	instrucao_remontada	Continuação de 0x1C027C.
+1b7540-0	0x1C0284	0x1C0288	instrucao_remontada	Continuação de 0x1C0280.
+1b7540-0	0x1C0288	0x1C028C	instrucao_remontada	Desvio direto de 0x1C0270.
+1b7540-0	0x1C028C	0x1C0290	instrucao_remontada	Continuação de 0x1C0288.
+1b7540-0	0x1C0290	0x1C0294	instrucao_remontada	Continuação de 0x1C028C.
+1b7540-0	0x1C0294	0x1C0298	instrucao_remontada	Continuação de 0x1C0290.
+1b7540-0	0x1C0298	0x1C029C	instrucao_remontada	Continuação de 0x1C0294.
+1b7540-0	0x1C029C	0x1C02A0	instrucao_remontada	Desvio direto de 0x1C028C.
+1b7540-0	0x1C02A0	0x1C02A4	instrucao_remontada	Continuação de 0x1C029C.
+1b7540-0	0x1C02A4	0x1C02A8	instrucao_remontada	Continuação de 0x1C02A0.
+1b7540-0	0x1C02A8	0x1C02AC	instrucao_remontada	Continuação de 0x1C02A4.
+1b7540-0	0x1C02AC	0x1C02B0	instrucao_remontada	Continuação de 0x1C02A8.
+1b7540-0	0x1C02B0	0x1C02B4	instrucao_remontada	Continuação de 0x1C02AC.
+1b7540-0	0x1C02B4	0x1C02B8	instrucao_remontada	Continuação de 0x1C02B0.
+1b7540-0	0x1C02B8	0x1C02BC	instrucao_remontada	Continuação de 0x1C02B4.
+1b7540-0	0x1C02BC	0x1C02C0	instrucao_remontada	Continuação de 0x1C02B8.
+1b7540-0	0x1C02C0	0x1C02C4	instrucao_remontada	Desvio direto de 0x1C02B0.
+1b7540-0	0x1C02C4	0x1C02C8	instrucao_remontada	Continuação de 0x1C02C0.
+1b7540-0	0x1C02C8	0x1C02CC	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 39, vetor de dados 0x000E0C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C02CC	0x1C02D0	instrucao_remontada	Continuação de 0x1C02C8.
+1b7540-0	0x1C02D0	0x1C02D4	instrucao_remontada	Continuação de 0x1C02CC.
+1b7540-0	0x1C02D4	0x1C02D8	instrucao_remontada	Continuação de 0x1C02D0.
+1b7540-0	0x1C02D8	0x1C02DC	instrucao_remontada	Continuação de 0x1C02D4.
+1b7540-0	0x1C02DC	0x1C02E0	instrucao_remontada	Continuação de 0x1C02D8.
+1b7540-0	0x1C02E0	0x1C02E4	instrucao_remontada	Continuação de 0x1C02DC.
+1b7540-0	0x1C02E4	0x1C02E8	instrucao_remontada	Continuação de 0x1C02E0.
+1b7540-0	0x1C02E8	0x1C02EC	instrucao_remontada	Continuação de 0x1C02E4.
+1b7540-0	0x1C02EC	0x1C02F0	instrucao_remontada	Continuação de 0x1C02E8.
+1b7540-0	0x1C02F0	0x1C02F4	instrucao_remontada	Continuação de 0x1C02EC.
+1b7540-0	0x1C02F4	0x1C02F8	instrucao_remontada	Desvio direto de 0x1C02D0.
+1b7540-0	0x1C02F8	0x1C02FC	instrucao_remontada	Continuação de 0x1C02F4.
+1b7540-0	0x1C02FC	0x1C0300	instrucao_remontada	Continuação de 0x1C02F8.
+1b7540-0	0x1C0300	0x1C0304	instrucao_remontada	Continuação de 0x1C02FC.
+1b7540-0	0x1C0304	0x1C0308	instrucao_remontada	Continuação de 0x1C0300.
+1b7540-0	0x1C0308	0x1C030C	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 24, vetor de dados 0x000DD0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C030C	0x1C0310	instrucao_remontada	Continuação de 0x1C0308.
+1b7540-0	0x1C0310	0x1C0314	instrucao_remontada	Continuação de 0x1C030C.
+1b7540-0	0x1C0314	0x1C0318	instrucao_remontada	Continuação de 0x1C0310.
+1b7540-0	0x1C0318	0x1C031C	instrucao_remontada	Continuação de 0x1C0314.
+1b7540-0	0x1C031C	0x1C0320	instrucao_remontada	Continuação de 0x1C0318.
+1b7540-0	0x1C0320	0x1C0324	instrucao_remontada	Continuação de 0x1C031C.
+1b7540-0	0x1C0324	0x1C0328	instrucao_remontada	Continuação de 0x1C0320.
+1b7540-0	0x1C0328	0x1C032C	instrucao_remontada	Continuação de 0x1C0324.
+1b7540-0	0x1C032C	0x1C0330	instrucao_remontada	Continuação de 0x1C0328.
+1b7540-0	0x1C0330	0x1C0334	instrucao_remontada	Continuação de 0x1C032C.
+1b7540-0	0x1C0334	0x1C0338	instrucao_remontada	Continuação de 0x1C0330.
+1b7540-0	0x1C0338	0x1C033C	instrucao_remontada	Continuação de 0x1C0334.
+1b7540-0	0x1C033C	0x1C0340	instrucao_remontada	Continuação de 0x1C0338.
+1b7540-0	0x1C0340	0x1C0344	instrucao_remontada	Continuação de 0x1C033C.
+1b7540-0	0x1C0344	0x1C0348	instrucao_remontada	Continuação de 0x1C0340.
+1b7540-0	0x1C0348	0x1C034C	instrucao_remontada	Desvio direto de 0x1C0310.
+1b7540-0	0x1C034C	0x1C0350	instrucao_remontada	Continuação de 0x1C0348.
+1b7540-0	0x1C0350	0x1C0354	instrucao_remontada	Continuação de 0x1C034C.
+1b7540-0	0x1C0354	0x1C0358	instrucao_remontada	Continuação de 0x1C0350.
+1b7540-0	0x1C0358	0x1C035C	instrucao_remontada	Continuação de 0x1C0354.
+1b7540-0	0x1C035C	0x1C0360	instrucao_remontada	Continuação de 0x1C0358.
+1b7540-0	0x1C0360	0x1C0364	instrucao_remontada	Continuação de 0x1C035C.
+1b7540-0	0x1C0364	0x1C0368	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 25, vetor de dados 0x000DD4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0368	0x1C036C	instrucao_remontada	Continuação de 0x1C0364.
+1b7540-0	0x1C036C	0x1C0370	instrucao_remontada	Continuação de 0x1C0368.
+1b7540-0	0x1C0370	0x1C0374	instrucao_remontada	Continuação de 0x1C036C.
+1b7540-0	0x1C0374	0x1C0378	instrucao_remontada	Continuação de 0x1C0370.
+1b7540-0	0x1C0378	0x1C037C	instrucao_remontada	Continuação de 0x1C0374.
+1b7540-0	0x1C037C	0x1C0380	instrucao_remontada	Continuação de 0x1C0378.
+1b7540-0	0x1C0380	0x1C0384	instrucao_remontada	Continuação de 0x1C037C.
+1b7540-0	0x1C0384	0x1C0388	instrucao_remontada	Desvio direto de 0x1C036C.
+1b7540-0	0x1C0388	0x1C038C	instrucao_remontada	Continuação de 0x1C0384.
+1b7540-0	0x1C038C	0x1C0390	instrucao_remontada	Continuação de 0x1C0388.
+1b7540-0	0x1C0390	0x1C0394	instrucao_remontada	Continuação de 0x1C038C.
+1b7540-0	0x1C0394	0x1C0398	instrucao_remontada	Continuação de 0x1C0390.
+1b7540-0	0x1C0398	0x1C039C	instrucao_remontada	Continuação de 0x1C0394.
+1b7540-0	0x1C039C	0x1C03A0	instrucao_remontada	Continuação de 0x1C0398.
+1b7540-0	0x1C03A0	0x1C03A4	instrucao_remontada	Continuação de 0x1C039C.
+1b7540-0	0x1C03A4	0x1C03A8	instrucao_remontada	Continuação de 0x1C03A0.
+1b7540-0	0x1C03A8	0x1C03AC	instrucao_remontada	Continuação de 0x1C03A4.
+1b7540-0	0x1C03AC	0x1C03B0	instrucao_remontada	Continuação de 0x1C03A8.
+1b7540-0	0x1C03B0	0x1C03B4	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 6, vetor de dados 0x000D88, fixup ROM 0x1B77E6.
+1b7540-0	0x1C03B4	0x1C03B8	instrucao_remontada	Continuação de 0x1C03B0.
+1b7540-0	0x1C03B8	0x1C03BC	instrucao_remontada	Continuação de 0x1C03B4.
+1b7540-0	0x1C03BC	0x1C03C0	instrucao_remontada	Continuação de 0x1C03B8.
+1b7540-0	0x1C03C0	0x1C03C4	instrucao_remontada	Continuação de 0x1C03BC.
+1b7540-0	0x1C03C4	0x1C03C8	instrucao_remontada	Continuação de 0x1C03C0.
+1b7540-0	0x1C03C8	0x1C03CC	instrucao_remontada	Continuação de 0x1C03C4.
+1b7540-0	0x1C03CC	0x1C03D0	instrucao_remontada	Continuação de 0x1C03C8.
+1b7540-0	0x1C03D0	0x1C03D4	instrucao_remontada	Continuação de 0x1C03CC.
+1b7540-0	0x1C03D4	0x1C03D8	instrucao_remontada	Continuação de 0x1C03D0.
+1b7540-0	0x1C03D8	0x1C03DC	instrucao_remontada	Continuação de 0x1C03D4.
+1b7540-0	0x1C03DC	0x1C03E0	instrucao_remontada	Continuação de 0x1C03D8.
+1b7540-0	0x1C03E0	0x1C03E4	instrucao_remontada	Desvio direto de 0x1C03C4.
+1b7540-0	0x1C03E4	0x1C03E8	instrucao_remontada	Continuação de 0x1C03E0.
+1b7540-0	0x1C03E8	0x1C03EC	instrucao_remontada	Continuação de 0x1C03E4.
+1b7540-0	0x1C03EC	0x1C03F0	instrucao_remontada	Continuação de 0x1C03E8.
+1b7540-0	0x1C03F0	0x1C03F4	instrucao_remontada	Continuação de 0x1C03EC.
+1b7540-0	0x1C03F4	0x1C03F8	instrucao_remontada	Desvio direto de 0x1C03B8.
+1b7540-0	0x1C03F8	0x1C03FC	instrucao_remontada	Continuação de 0x1C03F4.
+1b7540-0	0x1C03FC	0x1C0400	instrucao_remontada	Continuação de 0x1C03F8.
+1b7540-0	0x1C0400	0x1C0404	instrucao_remontada	Continuação de 0x1C03FC.
+1b7540-0	0x1C0404	0x1C0408	instrucao_remontada	Continuação de 0x1C0400.
+1b7540-0	0x1C0408	0x1C040C	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 27, vetor de dados 0x000DDC, fixup ROM 0x1B77E6.
+1b7540-0	0x1C040C	0x1C0410	instrucao_remontada	Continuação de 0x1C0408.
+1b7540-0	0x1C0410	0x1C0414	instrucao_remontada	Continuação de 0x1C040C.
+1b7540-0	0x1C0414	0x1C0418	instrucao_remontada	Continuação de 0x1C0410.
+1b7540-0	0x1C0418	0x1C041C	instrucao_remontada	Continuação de 0x1C0414.
+1b7540-0	0x1C041C	0x1C0420	instrucao_remontada	Continuação de 0x1C0418.
+1b7540-0	0x1C0420	0x1C0424	instrucao_remontada	Continuação de 0x1C041C.
+1b7540-0	0x1C0424	0x1C0428	instrucao_remontada	Continuação de 0x1C0420.
+1b7540-0	0x1C0428	0x1C042C	instrucao_remontada	Continuação de 0x1C0424.
+1b7540-0	0x1C042C	0x1C0430	instrucao_remontada	Continuação de 0x1C0428.
+1b7540-0	0x1C0430	0x1C0434	instrucao_remontada	Desvio direto de 0x1C0420.
+1b7540-0	0x1C0434	0x1C0438	instrucao_remontada	Continuação de 0x1C0430.
+1b7540-0	0x1C0438	0x1C043C	instrucao_remontada	Continuação de 0x1C0434.
+1b7540-0	0x1C043C	0x1C0440	instrucao_remontada	Continuação de 0x1C0438.
+1b7540-0	0x1C0440	0x1C0444	instrucao_remontada	Continuação de 0x1C043C.
+1b7540-0	0x1C0444	0x1C0448	instrucao_remontada	Continuação de 0x1C0440.
+1b7540-0	0x1C0448	0x1C044C	instrucao_remontada	Continuação de 0x1C0444.
+1b7540-0	0x1C044C	0x1C0450	instrucao_remontada	Continuação de 0x1C0448.
+1b7540-0	0x1C0450	0x1C0454	instrucao_remontada	Continuação de 0x1C044C.
+1b7540-0	0x1C0454	0x1C0458	instrucao_remontada	Continuação de 0x1C0450.
+1b7540-0	0x1C0458	0x1C045C	instrucao_remontada	Continuação de 0x1C0454.
+1b7540-0	0x1C045C	0x1C0460	instrucao_remontada	Continuação de 0x1C0458.
+1b7540-0	0x1C0460	0x1C0464	instrucao_remontada	Continuação de 0x1C045C.
+1b7540-0	0x1C0464	0x1C0468	instrucao_remontada	Continuação de 0x1C0460.
+1b7540-0	0x1C0468	0x1C046C	instrucao_remontada	Continuação de 0x1C0464.
+1b7540-0	0x1C046C	0x1C0470	instrucao_remontada	Continuação de 0x1C0468.
+1b7540-0	0x1C0470	0x1C0474	instrucao_remontada	Continuação de 0x1C046C.
+1b7540-0	0x1C0474	0x1C0478	instrucao_remontada	Continuação de 0x1C0470.
+1b7540-0	0x1C0478	0x1C047C	instrucao_remontada	Continuação de 0x1C0474.
+1b7540-0	0x1C047C	0x1C0480	instrucao_remontada	Continuação de 0x1C0478.
+1b7540-0	0x1C0480	0x1C0484	instrucao_remontada	Continuação de 0x1C047C.
+1b7540-0	0x1C0484	0x1C0488	instrucao_remontada	Desvio direto de 0x1C0428.
+1b7540-0	0x1C0488	0x1C048C	instrucao_remontada	Continuação de 0x1C0484.
+1b7540-0	0x1C048C	0x1C0490	instrucao_remontada	Continuação de 0x1C0488.
+1b7540-0	0x1C0490	0x1C0494	instrucao_remontada	Continuação de 0x1C048C.
+1b7540-0	0x1C0494	0x1C0498	instrucao_remontada	Continuação de 0x1C0490.
+1b7540-0	0x1C0498	0x1C049C	instrucao_remontada	Continuação de 0x1C0494.
+1b7540-0	0x1C049C	0x1C04A0	instrucao_remontada	Continuação de 0x1C0498.
+1b7540-0	0x1C04A0	0x1C04A4	instrucao_remontada	Continuação de 0x1C049C.
+1b7540-0	0x1C04A4	0x1C04A8	instrucao_remontada	Continuação de 0x1C04A0.
+1b7540-0	0x1C04A8	0x1C04AC	instrucao_remontada	Continuação de 0x1C04A4.
+1b7540-0	0x1C04AC	0x1C04B0	instrucao_remontada	Continuação de 0x1C04A8.
+1b7540-0	0x1C04B0	0x1C04B4	instrucao_remontada	Continuação de 0x1C04AC.
+1b7540-0	0x1C04B4	0x1C04B8	instrucao_remontada	Continuação de 0x1C04B0.
+1b7540-0	0x1C04B8	0x1C04BC	instrucao_remontada	Continuação de 0x1C04B4.
+1b7540-0	0x1C04BC	0x1C04C0	instrucao_remontada	Continuação de 0x1C04B8.
+1b7540-0	0x1C04C0	0x1C04C4	instrucao_remontada	Continuação de 0x1C04BC.
+1b7540-0	0x1C04C4	0x1C04C8	instrucao_remontada	Continuação de 0x1C04C0.
+1b7540-0	0x1C04C8	0x1C04CC	instrucao_remontada	Continuação de 0x1C04C4.
+1b7540-0	0x1C04CC	0x1C04D0	instrucao_remontada	Continuação de 0x1C04C8.
+1b7540-0	0x1C04D0	0x1C04D4	instrucao_remontada	Desvio direto de 0x1C041C.
+1b7540-0	0x1C04D4	0x1C04D8	instrucao_remontada	Continuação de 0x1C04D0.
+1b7540-0	0x1C04D8	0x1C04DC	instrucao_remontada	Continuação de 0x1C04D4.
+1b7540-0	0x1C04DC	0x1C04E0	instrucao_remontada	Continuação de 0x1C04D8.
+1b7540-0	0x1C04E0	0x1C04E4	instrucao_remontada	Continuação de 0x1C04DC.
+1b7540-0	0x1C04E4	0x1C04E8	instrucao_remontada	Continuação de 0x1C04E0.
+1b7540-0	0x1C04E8	0x1C04EC	instrucao_remontada	Continuação de 0x1C04E4.
+1b7540-0	0x1C04EC	0x1C04F0	instrucao_remontada	Continuação de 0x1C04E8.
+1b7540-0	0x1C04F0	0x1C04F4	instrucao_remontada	Continuação de 0x1C04EC.
+1b7540-0	0x1C04F4	0x1C04F8	instrucao_remontada	Desvio direto de 0x1C0528.
+1b7540-0	0x1C04F8	0x1C04FC	instrucao_remontada	Continuação de 0x1C04F4.
+1b7540-0	0x1C04FC	0x1C0500	instrucao_remontada	Continuação de 0x1C04F8.
+1b7540-0	0x1C0500	0x1C0504	instrucao_remontada	Continuação de 0x1C04FC.
+1b7540-0	0x1C0504	0x1C0508	instrucao_remontada	Continuação de 0x1C0500.
+1b7540-0	0x1C0508	0x1C050C	instrucao_remontada	Continuação de 0x1C0504.
+1b7540-0	0x1C050C	0x1C0510	instrucao_remontada	Continuação de 0x1C0508.
+1b7540-0	0x1C0510	0x1C0514	instrucao_remontada	Continuação de 0x1C050C.
+1b7540-0	0x1C0514	0x1C0518	instrucao_remontada	Continuação de 0x1C0510.
+1b7540-0	0x1C0518	0x1C051C	instrucao_remontada	Continuação de 0x1C0514.
+1b7540-0	0x1C051C	0x1C0520	instrucao_remontada	Continuação de 0x1C0518.
+1b7540-0	0x1C0520	0x1C0524	instrucao_remontada	Desvio direto de 0x1C04F0.
+1b7540-0	0x1C0524	0x1C0528	instrucao_remontada	Continuação de 0x1C0520.
+1b7540-0	0x1C0528	0x1C052C	instrucao_remontada	Continuação de 0x1C0524.
+1b7540-0	0x1C052C	0x1C0530	instrucao_remontada	Desvio direto de 0x1C040C.
+1b7540-0	0x1C0530	0x1C0534	instrucao_remontada	Continuação de 0x1C052C.
+1b7540-0	0x1C0534	0x1C0538	instrucao_remontada	Continuação de 0x1C0530.
+1b7540-0	0x1C0538	0x1C053C	instrucao_remontada	Continuação de 0x1C0534.
+1b7540-0	0x1C053C	0x1C0540	instrucao_remontada	Continuação de 0x1C0538.
+1b7540-0	0x1C0540	0x1C0544	instrucao_remontada	Continuação de 0x1C053C.
+1b7540-0	0x1C0544	0x1C0548	instrucao_remontada	Continuação de 0x1C0540.
+1b7540-0	0x1C0548	0x1C054C	instrucao_remontada	Desvio direto de 0x1C0534.
+1b7540-0	0x1C054C	0x1C0550	instrucao_remontada	Continuação de 0x1C0548.
+1b7540-0	0x1C0550	0x1C0554	instrucao_remontada	Continuação de 0x1C054C.
+1b7540-0	0x1C0554	0x1C0558	instrucao_remontada	Continuação de 0x1C0550.
+1b7540-0	0x1C0558	0x1C055C	instrucao_remontada	Continuação de 0x1C0554.
+1b7540-0	0x1C055C	0x1C0560	instrucao_remontada	Continuação de 0x1C0558.
+1b7540-0	0x1C0560	0x1C0564	instrucao_remontada	Continuação de 0x1C055C.
+1b7540-0	0x1C0564	0x1C0568	instrucao_remontada	Continuação de 0x1C0560.
+1b7540-0	0x1C0568	0x1C056C	instrucao_remontada	Desvio direto de 0x1C0550.
+1b7540-0	0x1C056C	0x1C0570	instrucao_remontada	Continuação de 0x1C0568.
+1b7540-0	0x1C0570	0x1C0574	instrucao_remontada	Continuação de 0x1C056C.
+1b7540-0	0x1C0574	0x1C0578	instrucao_remontada	Continuação de 0x1C0570.
+1b7540-0	0x1C0578	0x1C057C	instrucao_remontada	Continuação de 0x1C0574.
+1b7540-0	0x1C057C	0x1C0580	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 32, vetor de dados 0x000DF0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0580	0x1C0584	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 12, vetor de dados 0x000DA0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0584	0x1C0588	instrucao_remontada	Continuação de 0x1C0580.
+1b7540-0	0x1C0588	0x1C058C	instrucao_remontada	Continuação de 0x1C0584.
+1b7540-0	0x1C058C	0x1C0590	instrucao_remontada	Continuação de 0x1C0588.
+1b7540-0	0x1C0590	0x1C0594	instrucao_remontada	Continuação de 0x1C058C.
+1b7540-0	0x1C0594	0x1C0598	instrucao_remontada	Continuação de 0x1C0590.
+1b7540-0	0x1C0598	0x1C059C	instrucao_remontada	Continuação de 0x1C0594.
+1b7540-0	0x1C059C	0x1C05A0	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 10, vetor de dados 0x000D98, fixup ROM 0x1B77E6.
+1b7540-0	0x1C05A0	0x1C05A4	instrucao_remontada	Continuação de 0x1C059C.
+1b7540-0	0x1C05A4	0x1C05A8	instrucao_remontada	Continuação de 0x1C05A0.
+1b7540-0	0x1C05A8	0x1C05AC	instrucao_remontada	Continuação de 0x1C05A4.
+1b7540-0	0x1C05AC	0x1C05B0	instrucao_remontada	Continuação de 0x1C05A8.
+1b7540-0	0x1C05B0	0x1C05B4	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 33, vetor de dados 0x000DF4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C05B4	0x1C05B8	instrucao_remontada	Continuação de 0x1C05B0.
+1b7540-0	0x1C05B8	0x1C05BC	instrucao_remontada	Continuação de 0x1C05B4.
+1b7540-0	0x1C05BC	0x1C05C0	instrucao_remontada	Continuação de 0x1C05B8.
+1b7540-0	0x1C05C0	0x1C05C4	instrucao_remontada	Continuação de 0x1C05BC.
+1b7540-0	0x1C05C4	0x1C05C8	instrucao_remontada	Continuação de 0x1C05C0.
+1b7540-0	0x1C05C8	0x1C05CC	instrucao_remontada	Continuação de 0x1C05C4.
+1b7540-0	0x1C05CC	0x1C05D0	instrucao_remontada	Continuação de 0x1C05C8.
+1b7540-0	0x1C05D0	0x1C05D4	instrucao_remontada	Continuação de 0x1C05CC.
+1b7540-0	0x1C05D4	0x1C05D8	instrucao_remontada	Continuação de 0x1C05D0.
+1b7540-0	0x1C05D8	0x1C05DC	instrucao_remontada	Continuação de 0x1C05D4.
+1b7540-0	0x1C05DC	0x1C05E0	instrucao_remontada	Continuação de 0x1C05D8.
+1b7540-0	0x1C05E0	0x1C05E4	instrucao_remontada	Continuação de 0x1C05DC.
+1b7540-0	0x1C05E4	0x1C05E8	instrucao_remontada	Continuação de 0x1C05E0.
+1b7540-0	0x1C05E8	0x1C05EC	instrucao_remontada	Continuação de 0x1C05E4.
+1b7540-0	0x1C05EC	0x1C05F0	instrucao_remontada	Desvio direto de 0x1C05B8.
+1b7540-0	0x1C05F0	0x1C05F4	instrucao_remontada	Continuação de 0x1C05EC.
+1b7540-0	0x1C05F4	0x1C05F8	instrucao_remontada	Continuação de 0x1C05F0.
+1b7540-0	0x1C05F8	0x1C05FC	instrucao_remontada	Continuação de 0x1C05F4.
+1b7540-0	0x1C05FC	0x1C0600	instrucao_remontada	Continuação de 0x1C05F8.
+1b7540-0	0x1C0600	0x1C0604	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 30, vetor de dados 0x000DE8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0604	0x1C0608	instrucao_remontada	Continuação de 0x1C0600.
+1b7540-0	0x1C0608	0x1C060C	instrucao_remontada	Continuação de 0x1C0604.
+1b7540-0	0x1C060C	0x1C0610	instrucao_remontada	Continuação de 0x1C0608.
+1b7540-0	0x1C0610	0x1C0614	instrucao_remontada	Continuação de 0x1C060C.
+1b7540-0	0x1C0614	0x1C0618	instrucao_remontada	Continuação de 0x1C0610.
+1b7540-0	0x1C0618	0x1C061C	instrucao_remontada	Desvio direto de 0x1C0604.
+1b7540-0	0x1C061C	0x1C0620	instrucao_remontada	Continuação de 0x1C0618.
+1b7540-0	0x1C0620	0x1C0624	instrucao_remontada	Continuação de 0x1C061C.
+1b7540-0	0x1C0624	0x1C0628	instrucao_remontada	Continuação de 0x1C0620.
+1b7540-0	0x1C0628	0x1C062C	instrucao_remontada	Continuação de 0x1C0624.
+1b7540-0	0x1C062C	0x1C0630	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 9, vetor de dados 0x000D94, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0630	0x1C0634	instrucao_remontada	Continuação de 0x1C062C.
+1b7540-0	0x1C0634	0x1C0638	instrucao_remontada	Continuação de 0x1C0630.
+1b7540-0	0x1C0638	0x1C063C	instrucao_remontada	Continuação de 0x1C0634.
+1b7540-0	0x1C063C	0x1C0640	instrucao_remontada	Continuação de 0x1C0638.
+1b7540-0	0x1C0640	0x1C0644	instrucao_remontada	Continuação de 0x1C063C.
+1b7540-0	0x1C0644	0x1C0648	instrucao_remontada	Continuação de 0x1C0640.
+1b7540-0	0x1C0648	0x1C064C	instrucao_remontada	Desvio direto de 0x1C0634.
+1b7540-0	0x1C064C	0x1C0650	instrucao_remontada	Continuação de 0x1C0648.
+1b7540-0	0x1C0650	0x1C0654	instrucao_remontada	Continuação de 0x1C064C.
+1b7540-0	0x1C0654	0x1C0658	instrucao_remontada	Continuação de 0x1C0650.
+1b7540-0	0x1C0658	0x1C065C	instrucao_remontada	Continuação de 0x1C0654.
+1b7540-0	0x1C065C	0x1C0660	instrucao_remontada	Continuação de 0x1C0658.
+1b7540-0	0x1C0660	0x1C0664	instrucao_remontada	Continuação de 0x1C065C.
+1b7540-0	0x1C0664	0x1C0668	instrucao_remontada	Desvio direto de 0x1C0640.
+1b7540-0	0x1C0668	0x1C066C	instrucao_remontada	Continuação de 0x1C0664.
+1b7540-0	0x1C066C	0x1C0670	instrucao_remontada	Continuação de 0x1C0668.
+1b7540-0	0x1C0670	0x1C0674	instrucao_remontada	Continuação de 0x1C066C.
+1b7540-0	0x1C0674	0x1C0678	instrucao_remontada	Continuação de 0x1C0670.
+1b7540-0	0x1C0678	0x1C067C	instrucao_remontada	Continuação de 0x1C0674.
+1b7540-0	0x1C067C	0x1C0680	instrucao_remontada	Continuação de 0x1C0678.
+1b7540-0	0x1C0680	0x1C0684	instrucao_remontada	Continuação de 0x1C067C.
+1b7540-0	0x1C0684	0x1C0688	instrucao_remontada	Continuação de 0x1C0680.
+1b7540-0	0x1C0688	0x1C068C	instrucao_remontada	Continuação de 0x1C0684.
+1b7540-0	0x1C068C	0x1C0690	instrucao_remontada	Continuação de 0x1C0688.
+1b7540-0	0x1C0690	0x1C0694	instrucao_remontada	Continuação de 0x1C068C.
+1b7540-0	0x1C0694	0x1C0698	instrucao_remontada	Desvio direto de 0x1C0638.
+1b7540-0	0x1C0698	0x1C069C	instrucao_remontada	Continuação de 0x1C0694.
+1b7540-0	0x1C069C	0x1C06A0	instrucao_remontada	Continuação de 0x1C0698.
+1b7540-0	0x1C06A0	0x1C06A4	instrucao_remontada	Continuação de 0x1C069C.
+1b7540-0	0x1C06A4	0x1C06A8	instrucao_remontada	Continuação de 0x1C06A0.
+1b7540-0	0x1C06A8	0x1C06AC	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 13, vetor de dados 0x000DA4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C06AC	0x1C06B0	instrucao_remontada	Continuação de 0x1C06A8.
+1b7540-0	0x1C06B0	0x1C06B4	instrucao_remontada	Continuação de 0x1C06AC.
+1b7540-0	0x1C06B4	0x1C06B8	instrucao_remontada	Continuação de 0x1C06B0.
+1b7540-0	0x1C06B8	0x1C06BC	instrucao_remontada	Continuação de 0x1C06B4.
+1b7540-0	0x1C06BC	0x1C06C0	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 22, vetor de dados 0x000DC8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C06C0	0x1C06C4	instrucao_remontada	Continuação de 0x1C06BC.
+1b7540-0	0x1C06C4	0x1C06C8	instrucao_remontada	Continuação de 0x1C06C0.
+1b7540-0	0x1C06C8	0x1C06CC	instrucao_remontada	Continuação de 0x1C06C4.
+1b7540-0	0x1C06CC	0x1C06D0	instrucao_remontada	Continuação de 0x1C06C8.
+1b7540-0	0x1C06D0	0x1C06D4	instrucao_remontada	Continuação de 0x1C06CC.
+1b7540-0	0x1C06D4	0x1C06D8	instrucao_remontada	Continuação de 0x1C06D0.
+1b7540-0	0x1C06D8	0x1C06DC	instrucao_remontada	Desvio direto de 0x1C06C0.
+1b7540-0	0x1C06DC	0x1C06E0	instrucao_remontada	Continuação de 0x1C06D8.
+1b7540-0	0x1C06E0	0x1C06E4	instrucao_remontada	Continuação de 0x1C06DC.
+1b7540-0	0x1C06E4	0x1C06E8	instrucao_remontada	Continuação de 0x1C06E0.
+1b7540-0	0x1C06E8	0x1C06EC	instrucao_remontada	Continuação de 0x1C06E4.
+1b7540-0	0x1C06EC	0x1C06F0	instrucao_remontada	Continuação de 0x1C06E8.
+1b7540-0	0x1C06F0	0x1C06F4	instrucao_remontada	Continuação de 0x1C06EC.
+1b7540-0	0x1C06F4	0x1C06F8	instrucao_remontada	Continuação de 0x1C06F0.
+1b7540-0	0x1C06F8	0x1C06FC	instrucao_remontada	Continuação de 0x1C06F4.
+1b7540-0	0x1C06FC	0x1C0700	instrucao_remontada	Continuação de 0x1C06F8.
+1b7540-0	0x1C0700	0x1C0704	instrucao_remontada	Continuação de 0x1C06FC.
+1b7540-0	0x1C0704	0x1C0708	instrucao_remontada	Continuação de 0x1C0700.
+1b7540-0	0x1C0708	0x1C070C	instrucao_remontada	Continuação de 0x1C0704.
+1b7540-0	0x1C070C	0x1C0710	instrucao_remontada	Continuação de 0x1C0708.
+1b7540-0	0x1C0710	0x1C0714	instrucao_remontada	Continuação de 0x1C070C.
+1b7540-0	0x1C0714	0x1C0718	instrucao_remontada	Continuação de 0x1C0710.
+1b7540-0	0x1C0718	0x1C071C	instrucao_remontada	Continuação de 0x1C0714.
+1b7540-0	0x1C071C	0x1C0720	instrucao_remontada	Desvio direto de 0x1C06E0.
+1b7540-0	0x1C0720	0x1C0724	instrucao_remontada	Continuação de 0x1C071C.
+1b7540-0	0x1C0724	0x1C0728	instrucao_remontada	Continuação de 0x1C0720.
+1b7540-0	0x1C0728	0x1C072C	instrucao_remontada	Continuação de 0x1C0724.
+1b7540-0	0x1C072C	0x1C0730	instrucao_remontada	Continuação de 0x1C0728.
+1b7540-0	0x1C0730	0x1C0734	instrucao_remontada	Desvio direto de 0x1C0720.
+1b7540-0	0x1C0734	0x1C0738	instrucao_remontada	Continuação de 0x1C0730.
+1b7540-0	0x1C0738	0x1C073C	instrucao_remontada	Continuação de 0x1C0734.
+1b7540-0	0x1C073C	0x1C0740	instrucao_remontada	Continuação de 0x1C0738.
+1b7540-0	0x1C0740	0x1C0744	instrucao_remontada	Continuação de 0x1C073C.
+1b7540-0	0x1C0744	0x1C0748	instrucao_remontada	Continuação de 0x1C0740.
+1b7540-0	0x1C0748	0x1C074C	instrucao_remontada	Continuação de 0x1C0744.
+1b7540-0	0x1C074C	0x1C0750	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 34, vetor de dados 0x000DF8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0750	0x1C0754	instrucao_remontada	Continuação de 0x1C074C.
+1b7540-0	0x1C0754	0x1C0758	instrucao_remontada	Continuação de 0x1C0750.
+1b7540-0	0x1C0758	0x1C075C	instrucao_remontada	Continuação de 0x1C0754.
+1b7540-0	0x1C075C	0x1C0760	instrucao_remontada	Continuação de 0x1C0758.
+1b7540-0	0x1C0760	0x1C0764	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 14, vetor de dados 0x000DA8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0764	0x1C0768	instrucao_remontada	Continuação de 0x1C0760.
+1b7540-0	0x1C0768	0x1C076C	instrucao_remontada	Continuação de 0x1C0764.
+1b7540-0	0x1C076C	0x1C0770	instrucao_remontada	Continuação de 0x1C0768.
+1b7540-0	0x1C0770	0x1C0774	instrucao_remontada	Continuação de 0x1C076C.
+1b7540-0	0x1C0774	0x1C0778	instrucao_remontada	Continuação de 0x1C0770.
+1b7540-0	0x1C0778	0x1C077C	instrucao_remontada	Continuação de 0x1C0774.
+1b7540-0	0x1C077C	0x1C0780	instrucao_remontada	Desvio direto de 0x1C0764.
+1b7540-0	0x1C0780	0x1C0784	instrucao_remontada	Continuação de 0x1C077C.
+1b7540-0	0x1C0784	0x1C0788	instrucao_remontada	Continuação de 0x1C0780.
+1b7540-0	0x1C0788	0x1C078C	instrucao_remontada	Continuação de 0x1C0784.
+1b7540-0	0x1C078C	0x1C0790	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 36, vetor de dados 0x000E00, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0790	0x1C0794	instrucao_remontada	Continuação de 0x1C078C.
+1b7540-0	0x1C0794	0x1C0798	instrucao_remontada	Continuação de 0x1C0790.
+1b7540-0	0x1C0798	0x1C079C	instrucao_remontada	Continuação de 0x1C0794.
+1b7540-0	0x1C079C	0x1C07A0	instrucao_remontada	Continuação de 0x1C0798.
+1b7540-0	0x1C07A0	0x1C07A4	instrucao_remontada	Continuação de 0x1C079C.
+1b7540-0	0x1C07A4	0x1C07A8	instrucao_remontada	Continuação de 0x1C07A0.
+1b7540-0	0x1C07A8	0x1C07AC	instrucao_remontada	Continuação de 0x1C07A4.
+1b7540-0	0x1C07AC	0x1C07B0	instrucao_remontada	Desvio direto de 0x1C0794.
+1b7540-0	0x1C07B0	0x1C07B4	instrucao_remontada	Continuação de 0x1C07AC.
+1b7540-0	0x1C07B4	0x1C07B8	instrucao_remontada	Continuação de 0x1C07B0.
+1b7540-0	0x1C07B8	0x1C07BC	instrucao_remontada	Continuação de 0x1C07B4.
+1b7540-0	0x1C07BC	0x1C07C0	instrucao_remontada	Continuação de 0x1C07B8.
+1b7540-0	0x1C07C0	0x1C07C4	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 35, vetor de dados 0x000DFC, fixup ROM 0x1B77E6.
+1b7540-0	0x1C07C4	0x1C07C8	instrucao_remontada	Continuação de 0x1C07C0.
+1b7540-0	0x1C07C8	0x1C07CC	instrucao_remontada	Continuação de 0x1C07C4.
+1b7540-0	0x1C07CC	0x1C07D0	instrucao_remontada	Continuação de 0x1C07C8.
+1b7540-0	0x1C07D0	0x1C07D4	instrucao_remontada	Continuação de 0x1C07CC.
+1b7540-0	0x1C07D4	0x1C07D8	instrucao_remontada	Continuação de 0x1C07D0.
+1b7540-0	0x1C07D8	0x1C07DC	instrucao_remontada	Continuação de 0x1C07D4.
+1b7540-0	0x1C07DC	0x1C07E0	instrucao_remontada	Continuação de 0x1C07D8.
+1b7540-0	0x1C07E0	0x1C07E4	instrucao_remontada	Desvio direto de 0x1C07C8.
+1b7540-0	0x1C07E4	0x1C07E8	instrucao_remontada	Continuação de 0x1C07E0.
+1b7540-0	0x1C07E8	0x1C07EC	instrucao_remontada	Continuação de 0x1C07E4.
+1b7540-0	0x1C07EC	0x1C07F0	instrucao_remontada	Continuação de 0x1C07E8.
+1b7540-0	0x1C07F0	0x1C07F4	instrucao_remontada	Continuação de 0x1C07EC.
+1b7540-0	0x1C07F4	0x1C07F8	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 19, vetor de dados 0x000DBC, fixup ROM 0x1B77E6.
+1b7540-0	0x1C07F8	0x1C07FC	instrucao_remontada	Continuação de 0x1C07F4.
+1b7540-0	0x1C07FC	0x1C0800	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 38, vetor de dados 0x000E08, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0800	0x1C0804	instrucao_remontada	Continuação de 0x1C07FC.
+1b7540-0	0x1C0804	0x1C0808	instrucao_remontada	Continuação de 0x1C0800.
+1b7540-0	0x1C0808	0x1C080C	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 41, vetor de dados 0x000E14, fixup ROM 0x1B77E6.
+1b7540-0	0x1C080C	0x1C0810	instrucao_remontada	Continuação de 0x1C0808.
+1b7540-0	0x1C0810	0x1C0814	instrucao_remontada	Continuação de 0x1C080C.
+1b7540-0	0x1C0814	0x1C0818	instrucao_remontada	Continuação de 0x1C0810.
+1b7540-0	0x1C0818	0x1C081C	instrucao_remontada	Continuação de 0x1C0814.
+1b7540-0	0x1C081C	0x1C0820	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 37, vetor de dados 0x000E04, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0820	0x1C0824	instrucao_remontada	Continuação de 0x1C081C.
+1b7540-0	0x1C0824	0x1C0828	instrucao_remontada	Continuação de 0x1C0820.
+1b7540-0	0x1C0828	0x1C082C	instrucao_remontada	Continuação de 0x1C0824.
+1b7540-0	0x1C082C	0x1C0830	instrucao_remontada	Continuação de 0x1C0828.
+1b7540-0	0x1C0830	0x1C0834	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 17, vetor de dados 0x000DB4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0834	0x1C0838	instrucao_remontada	Continuação de 0x1C0830.
+1b7540-0	0x1C0838	0x1C083C	instrucao_remontada	Continuação de 0x1C0834.
+1b7540-0	0x1C083C	0x1C0840	instrucao_remontada	Continuação de 0x1C0838.
+1b7540-0	0x1C0840	0x1C0844	instrucao_remontada	Continuação de 0x1C083C.
+1b7540-0	0x1C0844	0x1C0848	instrucao_remontada	Continuação de 0x1C0840.
+1b7540-0	0x1C0848	0x1C084C	instrucao_remontada	Continuação de 0x1C0844.
+1b7540-0	0x1C084C	0x1C0850	instrucao_remontada	Continuação de 0x1C0848.
+1b7540-0	0x1C0850	0x1C0854	instrucao_remontada	Continuação de 0x1C084C.
+1b7540-0	0x1C0854	0x1C0858	instrucao_remontada	Continuação de 0x1C0850.
+1b7540-0	0x1C0858	0x1C085C	instrucao_remontada	Continuação de 0x1C0854.
+1b7540-0	0x1C085C	0x1C0860	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 3, vetor de dados 0x000D44, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0860	0x1C0864	instrucao_remontada	Continuação de 0x1C085C.
+1b7540-0	0x1C0864	0x1C0868	instrucao_remontada	Continuação de 0x1C0860.
+1b7540-0	0x1C0868	0x1C086C	instrucao_remontada	Continuação de 0x1C0864.
+1b7540-0	0x1C086C	0x1C0870	instrucao_remontada	Continuação de 0x1C0868.
+1b7540-0	0x1C0870	0x1C0874	instrucao_remontada	Desvio direto de 0x1C0864.
+1b7540-0	0x1C0874	0x1C0878	instrucao_remontada	Continuação de 0x1C0870.
+1b7540-0	0x1C0878	0x1C087C	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 4, vetor de dados 0x000D48, fixup ROM 0x1B77E6.
+1b7540-0	0x1C087C	0x1C0880	instrucao_remontada	Continuação de 0x1C0878.
+1b7540-0	0x1C0880	0x1C0884	instrucao_remontada	Continuação de 0x1C087C.
+1b7540-0	0x1C0884	0x1C0888	instrucao_remontada	Continuação de 0x1C0880.
+1b7540-0	0x1C0888	0x1C088C	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 8, vetor de dados 0x000D58, fixup ROM 0x1B77E6.
+1b7540-0	0x1C088C	0x1C0890	instrucao_remontada	Continuação de 0x1C0888.
+1b7540-0	0x1C0890	0x1C0894	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 9, vetor de dados 0x000D5C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0894	0x1C0898	instrucao_remontada	Continuação de 0x1C0890.
+1b7540-0	0x1C0898	0x1C089C	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 12, vetor de dados 0x000D68, fixup ROM 0x1B77E6.
+1b7540-0	0x1C089C	0x1C08A0	instrucao_remontada	Continuação de 0x1C0898.
+1b7540-0	0x1C08A0	0x1C08A4	instrucao_remontada	Continuação de 0x1C089C.
+1b7540-0	0x1C08A4	0x1C08A8	instrucao_remontada	Continuação de 0x1C08A0.
+1b7540-0	0x1C08A8	0x1C08AC	instrucao_remontada	Continuação de 0x1C08A4.
+1b7540-0	0x1C08AC	0x1C08B0	instrucao_remontada	Desvio direto de 0x1C08A0.
+1b7540-0	0x1C08B0	0x1C08B4	instrucao_remontada	Continuação de 0x1C08AC.
+1b7540-0	0x1C08B4	0x1C08B8	instrucao_remontada	Continuação de 0x1C08B0.
+1b7540-0	0x1C08B8	0x1C08BC	instrucao_remontada	Continuação de 0x1C08B4.
+1b7540-0	0x1C08BC	0x1C08C0	instrucao_remontada	Continuação de 0x1C08B8.
+1b7540-0	0x1C08C0	0x1C08C4	instrucao_remontada	Continuação de 0x1C08BC.
+1b7540-0	0x1C08C4	0x1C08C8	instrucao_remontada	Continuação de 0x1C08C0.
+1b7540-0	0x1C08C8	0x1C08CC	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 13, vetor de dados 0x000D6C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C08CC	0x1C08D0	instrucao_remontada	Continuação de 0x1C08C8.
+1b7540-0	0x1C08D0	0x1C08D4	instrucao_remontada	Continuação de 0x1C08CC.
+1b7540-0	0x1C08D4	0x1C08D8	instrucao_remontada	Continuação de 0x1C08D0.
+1b7540-0	0x1C08D8	0x1C08DC	instrucao_remontada	Continuação de 0x1C08D4.
+1b7540-0	0x1C08DC	0x1C08E0	instrucao_remontada	Desvio direto de 0x1C08D0.
+1b7540-0	0x1C08E0	0x1C08E4	instrucao_remontada	Continuação de 0x1C08DC.
+1b7540-0	0x1C08E4	0x1C08E8	instrucao_remontada	Continuação de 0x1C08E0.
+1b7540-0	0x1C08E8	0x1C08EC	instrucao_remontada	Continuação de 0x1C08E4.
+1b7540-0	0x1C08EC	0x1C08F0	instrucao_remontada	Continuação de 0x1C08E8.
+1b7540-0	0x1C08F0	0x1C08F4	instrucao_remontada	Continuação de 0x1C08EC.
+1b7540-0	0x1C08F4	0x1C08F8	instrucao_remontada	Despacho CTR em 0x1C0858, seletor 11, vetor de dados 0x000D64, fixup ROM 0x1B77E6.
+1b7540-0	0x1C08F8	0x1C08FC	instrucao_remontada	Continuação de 0x1C08F4.
+1b7540-0	0x1C08FC	0x1C0900	instrucao_remontada	Continuação de 0x1C08F8.
+1b7540-0	0x1C0900	0x1C0904	instrucao_remontada	Desvio direto de 0x1C088C.
+1b7540-0	0x1C0904	0x1C0908	instrucao_remontada	Continuação de 0x1C0900.
+1b7540-0	0x1C0908	0x1C090C	instrucao_remontada	Continuação de 0x1C0904.
+1b7540-0	0x1C090C	0x1C0910	instrucao_remontada	Continuação de 0x1C0908.
+1b7540-0	0x1C0910	0x1C0914	instrucao_remontada	Continuação de 0x1C090C.
+1b7540-0	0x1C0914	0x1C0918	instrucao_remontada	Continuação de 0x1C0910.
+1b7540-0	0x1C0918	0x1C091C	instrucao_remontada	Continuação de 0x1C0914.
+1b7540-0	0x1C091C	0x1C0920	instrucao_remontada	Continuação de 0x1C0918.
+1b7540-0	0x1C0920	0x1C0924	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 18, vetor de dados 0x000DB8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0924	0x1C0928	instrucao_remontada	Continuação de 0x1C0920.
+1b7540-0	0x1C0928	0x1C092C	instrucao_remontada	Continuação de 0x1C0924.
+1b7540-0	0x1C092C	0x1C0930	instrucao_remontada	Continuação de 0x1C0928.
+1b7540-0	0x1C0930	0x1C0934	instrucao_remontada	Continuação de 0x1C092C.
+1b7540-0	0x1C0934	0x1C0938	instrucao_remontada	Continuação de 0x1C0930.
+1b7540-0	0x1C0938	0x1C093C	instrucao_remontada	Desvio direto de 0x1C0928.
+1b7540-0	0x1C093C	0x1C0940	instrucao_remontada	Continuação de 0x1C0938.
+1b7540-0	0x1C0940	0x1C0944	instrucao_remontada	Continuação de 0x1C093C.
+1b7540-0	0x1C0944	0x1C0948	instrucao_remontada	Continuação de 0x1C0940.
+1b7540-0	0x1C0948	0x1C094C	instrucao_remontada	Continuação de 0x1C0944.
+1b7540-0	0x1C094C	0x1C0950	instrucao_remontada	Continuação de 0x1C0948.
+1b7540-0	0x1C0950	0x1C0954	instrucao_remontada	Continuação de 0x1C094C.
+1b7540-0	0x1C0954	0x1C0958	instrucao_remontada	Continuação de 0x1C0950.
+1b7540-0	0x1C0958	0x1C095C	instrucao_remontada	Continuação de 0x1C0954.
+1b7540-0	0x1C095C	0x1C0960	instrucao_remontada	Continuação de 0x1C0958.
+1b7540-0	0x1C0960	0x1C0964	instrucao_remontada	Continuação de 0x1C095C.
+1b7540-0	0x1C0964	0x1C0968	instrucao_remontada	Continuação de 0x1C0960.
+1b7540-0	0x1C0968	0x1C096C	instrucao_remontada	Desvio direto de 0x1C0958.
+1b7540-0	0x1C096C	0x1C0970	instrucao_remontada	Continuação de 0x1C0968.
+1b7540-0	0x1C0970	0x1C0974	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 20, vetor de dados 0x000DC0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0974	0x1C0978	instrucao_remontada	Continuação de 0x1C0970.
+1b7540-0	0x1C0978	0x1C097C	instrucao_remontada	Continuação de 0x1C0974.
+1b7540-0	0x1C097C	0x1C0980	instrucao_remontada	Continuação de 0x1C0978.
+1b7540-0	0x1C0980	0x1C0984	instrucao_remontada	Continuação de 0x1C097C.
+1b7540-0	0x1C0984	0x1C0988	instrucao_remontada	Continuação de 0x1C0980.
+1b7540-0	0x1C0988	0x1C098C	instrucao_remontada	Continuação de 0x1C0984.
+1b7540-0	0x1C098C	0x1C0990	instrucao_remontada	Continuação de 0x1C0988.
+1b7540-0	0x1C0990	0x1C0994	instrucao_remontada	Continuação de 0x1C098C.
+1b7540-0	0x1C0994	0x1C0998	instrucao_remontada	Despacho CTR em 0x1BFB68, seletor 21, vetor de dados 0x000DC4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0998	0x1C099C	instrucao_remontada	Continuação de 0x1C0994.
+1b7540-0	0x1C099C	0x1C09A0	instrucao_remontada	Continuação de 0x1C0998.
+1b7540-0	0x1C09A0	0x1C09A4	instrucao_remontada	Continuação de 0x1C099C.
+1b7540-0	0x1C09A4	0x1C09A8	instrucao_remontada	Continuação de 0x1C09A0.
+1b7540-0	0x1C09B4	0x1C09B8	instrucao_remontada	Desvio direto de 0x1C0804.
+1b7540-0	0x1C09B8	0x1C09BC	instrucao_remontada	Continuação de 0x1C09B4.
+1b7540-0	0x1C09BC	0x1C09C0	instrucao_remontada	Continuação de 0x1C09B8.
+1b7540-0	0x1C09C0	0x1C09C4	instrucao_remontada	Continuação de 0x1C09BC.
+1b7540-0	0x1C09C4	0x1C09C8	instrucao_remontada	Continuação de 0x1C09C0.
+1b7540-0	0x1C0B80	0x1C0B84	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 1, vetor de dados 0x000E1C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0B84	0x1C0B88	instrucao_remontada	Continuação de 0x1C0B80.
+1b7540-0	0x1C0B88	0x1C0B8C	instrucao_remontada	Continuação de 0x1C0B84.
+1b7540-0	0x1C0B8C	0x1C0B90	instrucao_remontada	Continuação de 0x1C0B88.
+1b7540-0	0x1C0B90	0x1C0B94	instrucao_remontada	Continuação de 0x1C0B8C.
+1b7540-0	0x1C0B94	0x1C0B98	instrucao_remontada	Continuação de 0x1C0B90.
+1b7540-0	0x1C0B98	0x1C0B9C	instrucao_remontada	Continuação de 0x1C0B94.
+1b7540-0	0x1C0B9C	0x1C0BA0	instrucao_remontada	Continuação de 0x1C0B98.
+1b7540-0	0x1C0BA0	0x1C0BA4	instrucao_remontada	Continuação de 0x1C0B9C.
+1b7540-0	0x1C0BA4	0x1C0BA8	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 11, vetor de dados 0x000E44, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0BA8	0x1C0BAC	instrucao_remontada	Continuação de 0x1C0BA4.
+1b7540-0	0x1C0BAC	0x1C0BB0	instrucao_remontada	Continuação de 0x1C0BA8.
+1b7540-0	0x1C0BB0	0x1C0BB4	instrucao_remontada	Continuação de 0x1C0BAC.
+1b7540-0	0x1C0BB4	0x1C0BB8	instrucao_remontada	Continuação de 0x1C0BB0.
+1b7540-0	0x1C0BB8	0x1C0BBC	instrucao_remontada	Continuação de 0x1C0BB4.
+1b7540-0	0x1C0BBC	0x1C0BC0	instrucao_remontada	Continuação de 0x1C0BB8.
+1b7540-0	0x1C0BC0	0x1C0BC4	instrucao_remontada	Desvio direto de 0x1C0BB0.
+1b7540-0	0x1C0BC4	0x1C0BC8	instrucao_remontada	Continuação de 0x1C0BC0.
+1b7540-0	0x1C0BC8	0x1C0BCC	instrucao_remontada	Continuação de 0x1C0BC4.
+1b7540-0	0x1C0BCC	0x1C0BD0	instrucao_remontada	Desvio direto de 0x1C0BAC.
+1b7540-0	0x1C0BD0	0x1C0BD4	instrucao_remontada	Continuação de 0x1C0BCC.
+1b7540-0	0x1C0BD4	0x1C0BD8	instrucao_remontada	Continuação de 0x1C0BD0.
+1b7540-0	0x1C0BD8	0x1C0BDC	instrucao_remontada	Continuação de 0x1C0BD4.
+1b7540-0	0x1C0BDC	0x1C0BE0	instrucao_remontada	Continuação de 0x1C0BD8.
+1b7540-0	0x1C0BE0	0x1C0BE4	instrucao_remontada	Continuação de 0x1C0BDC.
+1b7540-0	0x1C0BE4	0x1C0BE8	instrucao_remontada	Continuação de 0x1C0BE0.
+1b7540-0	0x1C0BE8	0x1C0BEC	instrucao_remontada	Continuação de 0x1C0BE4.
+1b7540-0	0x1C0BEC	0x1C0BF0	instrucao_remontada	Continuação de 0x1C0BE8.
+1b7540-0	0x1C0BF0	0x1C0BF4	instrucao_remontada	Continuação de 0x1C0BEC.
+1b7540-0	0x1C0BF4	0x1C0BF8	instrucao_remontada	Continuação de 0x1C0BF0.
+1b7540-0	0x1C0BF8	0x1C0BFC	instrucao_remontada	Continuação de 0x1C0BF4.
+1b7540-0	0x1C0BFC	0x1C0C00	instrucao_remontada	Continuação de 0x1C0BF8.
+1b7540-0	0x1C0C00	0x1C0C04	instrucao_remontada	Continuação de 0x1C0BFC.
+1b7540-0	0x1C0C04	0x1C0C08	instrucao_remontada	Continuação de 0x1C0C00.
+1b7540-0	0x1C0C08	0x1C0C0C	instrucao_remontada	Continuação de 0x1C0C04.
+1b7540-0	0x1C0C0C	0x1C0C10	instrucao_remontada	Continuação de 0x1C0C08.
+1b7540-0	0x1C0C10	0x1C0C14	instrucao_remontada	Continuação de 0x1C0C0C.
+1b7540-0	0x1C0C14	0x1C0C18	instrucao_remontada	Continuação de 0x1C0C10.
+1b7540-0	0x1C0C18	0x1C0C1C	instrucao_remontada	Continuação de 0x1C0C14.
+1b7540-0	0x1C0C1C	0x1C0C20	instrucao_remontada	Continuação de 0x1C0C18.
+1b7540-0	0x1C0C20	0x1C0C24	instrucao_remontada	Continuação de 0x1C0C1C.
+1b7540-0	0x1C0C24	0x1C0C28	instrucao_remontada	Continuação de 0x1C0C20.
+1b7540-0	0x1C0C28	0x1C0C2C	instrucao_remontada	Continuação de 0x1C0C24.
+1b7540-0	0x1C0C2C	0x1C0C30	instrucao_remontada	Continuação de 0x1C0C28.
+1b7540-0	0x1C0C30	0x1C0C34	instrucao_remontada	Continuação de 0x1C0C2C.
+1b7540-0	0x1C0C34	0x1C0C38	instrucao_remontada	Desvio direto de 0x1C0BC4.
+1b7540-0	0x1C0C38	0x1C0C3C	instrucao_remontada	Continuação de 0x1C0C34.
+1b7540-0	0x1C0C3C	0x1C0C40	instrucao_remontada	Continuação de 0x1C0C38.
+1b7540-0	0x1C0C40	0x1C0C44	instrucao_remontada	Continuação de 0x1C0C3C.
+1b7540-0	0x1C0C44	0x1C0C48	instrucao_remontada	Desvio direto de 0x1C0BB8.
+1b7540-0	0x1C0C48	0x1C0C4C	instrucao_remontada	Continuação de 0x1C0C44.
+1b7540-0	0x1C0C4C	0x1C0C50	instrucao_remontada	Continuação de 0x1C0C48.
+1b7540-0	0x1C0C50	0x1C0C54	instrucao_remontada	Continuação de 0x1C0C4C.
+1b7540-0	0x1C0C54	0x1C0C58	instrucao_remontada	Continuação de 0x1C0C50.
+1b7540-0	0x1C0C58	0x1C0C5C	instrucao_remontada	Continuação de 0x1C0C54.
+1b7540-0	0x1C0C5C	0x1C0C60	instrucao_remontada	Continuação de 0x1C0C58.
+1b7540-0	0x1C0C60	0x1C0C64	instrucao_remontada	Continuação de 0x1C0C5C.
+1b7540-0	0x1C0C64	0x1C0C68	instrucao_remontada	Continuação de 0x1C0C60.
+1b7540-0	0x1C0C68	0x1C0C6C	instrucao_remontada	Continuação de 0x1C0C64.
+1b7540-0	0x1C0C6C	0x1C0C70	instrucao_remontada	Continuação de 0x1C0C68.
+1b7540-0	0x1C0C70	0x1C0C74	instrucao_remontada	Continuação de 0x1C0C6C.
+1b7540-0	0x1C0C74	0x1C0C78	instrucao_remontada	Continuação de 0x1C0C70.
+1b7540-0	0x1C0C78	0x1C0C7C	instrucao_remontada	Desvio direto de 0x1C0BC8.
+1b7540-0	0x1C0C7C	0x1C0C80	instrucao_remontada	Continuação de 0x1C0C78.
+1b7540-0	0x1C0C80	0x1C0C84	instrucao_remontada	Continuação de 0x1C0C7C.
+1b7540-0	0x1C0C84	0x1C0C88	instrucao_remontada	Continuação de 0x1C0C80.
+1b7540-0	0x1C0C88	0x1C0C8C	instrucao_remontada	Continuação de 0x1C0C84.
+1b7540-0	0x1C0C8C	0x1C0C90	instrucao_remontada	Continuação de 0x1C0C88.
+1b7540-0	0x1C0C90	0x1C0C94	instrucao_remontada	Continuação de 0x1C0C8C.
+1b7540-0	0x1C0C94	0x1C0C98	instrucao_remontada	Continuação de 0x1C0C90.
+1b7540-0	0x1C0C98	0x1C0C9C	instrucao_remontada	Continuação de 0x1C0C94.
+1b7540-0	0x1C0C9C	0x1C0CA0	instrucao_remontada	Continuação de 0x1C0C98.
+1b7540-0	0x1C0CA0	0x1C0CA4	instrucao_remontada	Continuação de 0x1C0C9C.
+1b7540-0	0x1C0CA4	0x1C0CA8	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 3, vetor de dados 0x000E24, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0CA8	0x1C0CAC	instrucao_remontada	Continuação de 0x1C0CA4.
+1b7540-0	0x1C0CAC	0x1C0CB0	instrucao_remontada	Continuação de 0x1C0CA8.
+1b7540-0	0x1C0CB0	0x1C0CB4	instrucao_remontada	Continuação de 0x1C0CAC.
+1b7540-0	0x1C0CB4	0x1C0CB8	instrucao_remontada	Continuação de 0x1C0CB0.
+1b7540-0	0x1C0CB8	0x1C0CBC	instrucao_remontada	Continuação de 0x1C0CB4.
+1b7540-0	0x1C0CBC	0x1C0CC0	instrucao_remontada	Continuação de 0x1C0CB8.
+1b7540-0	0x1C0CC0	0x1C0CC4	instrucao_remontada	Continuação de 0x1C0CBC.
+1b7540-0	0x1C0CC4	0x1C0CC8	instrucao_remontada	Continuação de 0x1C0CC0.
+1b7540-0	0x1C0CC8	0x1C0CCC	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 6, vetor de dados 0x000E30, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0CCC	0x1C0CD0	instrucao_remontada	Continuação de 0x1C0CC8.
+1b7540-0	0x1C0CD0	0x1C0CD4	instrucao_remontada	Continuação de 0x1C0CCC.
+1b7540-0	0x1C0CD4	0x1C0CD8	instrucao_remontada	Continuação de 0x1C0CD0.
+1b7540-0	0x1C0CD8	0x1C0CDC	instrucao_remontada	Continuação de 0x1C0CD4.
+1b7540-0	0x1C0CDC	0x1C0CE0	instrucao_remontada	Continuação de 0x1C0CD8.
+1b7540-0	0x1C0CE0	0x1C0CE4	instrucao_remontada	Continuação de 0x1C0CDC.
+1b7540-0	0x1C0CE4	0x1C0CE8	instrucao_remontada	Continuação de 0x1C0CE0.
+1b7540-0	0x1C0CE8	0x1C0CEC	instrucao_remontada	Continuação de 0x1C0CE4.
+1b7540-0	0x1C0CEC	0x1C0CF0	instrucao_remontada	Continuação de 0x1C0CE8.
+1b7540-0	0x1C0CF0	0x1C0CF4	instrucao_remontada	Continuação de 0x1C0CEC.
+1b7540-0	0x1C0CF4	0x1C0CF8	instrucao_remontada	Desvio direto de 0x1C0CE4.
+1b7540-0	0x1C0CF8	0x1C0CFC	instrucao_remontada	Continuação de 0x1C0CF4.
+1b7540-0	0x1C0CFC	0x1C0D00	instrucao_remontada	Continuação de 0x1C0CF8.
+1b7540-0	0x1C0D00	0x1C0D04	instrucao_remontada	Desvio direto de 0x1C0CD8.
+1b7540-0	0x1C0D04	0x1C0D08	instrucao_remontada	Continuação de 0x1C0D00.
+1b7540-0	0x1C0D08	0x1C0D0C	instrucao_remontada	Continuação de 0x1C0D04.
+1b7540-0	0x1C0D0C	0x1C0D10	instrucao_remontada	Continuação de 0x1C0D08.
+1b7540-0	0x1C0D10	0x1C0D14	instrucao_remontada	Continuação de 0x1C0D0C.
+1b7540-0	0x1C0D14	0x1C0D18	instrucao_remontada	Continuação de 0x1C0D10.
+1b7540-0	0x1C0D18	0x1C0D1C	instrucao_remontada	Continuação de 0x1C0D14.
+1b7540-0	0x1C0D1C	0x1C0D20	instrucao_remontada	Desvio direto de 0x1C0D0C.
+1b7540-0	0x1C0D20	0x1C0D24	instrucao_remontada	Continuação de 0x1C0D1C.
+1b7540-0	0x1C0D24	0x1C0D28	instrucao_remontada	Continuação de 0x1C0D20.
+1b7540-0	0x1C0D28	0x1C0D2C	instrucao_remontada	Continuação de 0x1C0D24.
+1b7540-0	0x1C0D2C	0x1C0D30	instrucao_remontada	Continuação de 0x1C0D28.
+1b7540-0	0x1C0D30	0x1C0D34	instrucao_remontada	Continuação de 0x1C0D2C.
+1b7540-0	0x1C0D34	0x1C0D38	instrucao_remontada	Continuação de 0x1C0D30.
+1b7540-0	0x1C0D38	0x1C0D3C	instrucao_remontada	Continuação de 0x1C0D34.
+1b7540-0	0x1C0D3C	0x1C0D40	instrucao_remontada	Desvio direto de 0x1C0D14.
+1b7540-0	0x1C0D40	0x1C0D44	instrucao_remontada	Continuação de 0x1C0D3C.
+1b7540-0	0x1C0D44	0x1C0D48	instrucao_remontada	Continuação de 0x1C0D40.
+1b7540-0	0x1C0D48	0x1C0D4C	instrucao_remontada	Continuação de 0x1C0D44.
+1b7540-0	0x1C0D4C	0x1C0D50	instrucao_remontada	Continuação de 0x1C0D48.
+1b7540-0	0x1C0D50	0x1C0D54	instrucao_remontada	Continuação de 0x1C0D4C.
+1b7540-0	0x1C0D54	0x1C0D58	instrucao_remontada	Desvio direto de 0x1C0D08.
+1b7540-0	0x1C0D58	0x1C0D5C	instrucao_remontada	Continuação de 0x1C0D54.
+1b7540-0	0x1C0D5C	0x1C0D60	instrucao_remontada	Continuação de 0x1C0D58.
+1b7540-0	0x1C0D60	0x1C0D64	instrucao_remontada	Continuação de 0x1C0D5C.
+1b7540-0	0x1C0D64	0x1C0D68	instrucao_remontada	Continuação de 0x1C0D60.
+1b7540-0	0x1C0D68	0x1C0D6C	instrucao_remontada	Desvio direto de 0x1C0D20.
+1b7540-0	0x1C0D6C	0x1C0D70	instrucao_remontada	Continuação de 0x1C0D68.
+1b7540-0	0x1C0D70	0x1C0D74	instrucao_remontada	Continuação de 0x1C0D6C.
+1b7540-0	0x1C0D74	0x1C0D78	instrucao_remontada	Continuação de 0x1C0D70.
+1b7540-0	0x1C0D78	0x1C0D7C	instrucao_remontada	Continuação de 0x1C0D74.
+1b7540-0	0x1C0D7C	0x1C0D80	instrucao_remontada	Continuação de 0x1C0D78.
+1b7540-0	0x1C0D80	0x1C0D84	instrucao_remontada	Continuação de 0x1C0D7C.
+1b7540-0	0x1C0D84	0x1C0D88	instrucao_remontada	Continuação de 0x1C0D80.
+1b7540-0	0x1C0D88	0x1C0D8C	instrucao_remontada	Continuação de 0x1C0D84.
+1b7540-0	0x1C0D8C	0x1C0D90	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 2, vetor de dados 0x000E20, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0D90	0x1C0D94	instrucao_remontada	Continuação de 0x1C0D8C.
+1b7540-0	0x1C0D94	0x1C0D98	instrucao_remontada	Continuação de 0x1C0D90.
+1b7540-0	0x1C0D98	0x1C0D9C	instrucao_remontada	Continuação de 0x1C0D94.
+1b7540-0	0x1C0D9C	0x1C0DA0	instrucao_remontada	Continuação de 0x1C0D98.
+1b7540-0	0x1C0DA0	0x1C0DA4	instrucao_remontada	Continuação de 0x1C0D9C.
+1b7540-0	0x1C0DA4	0x1C0DA8	instrucao_remontada	Continuação de 0x1C0DA0.
+1b7540-0	0x1C0DA8	0x1C0DAC	instrucao_remontada	Continuação de 0x1C0DA4.
+1b7540-0	0x1C0DAC	0x1C0DB0	instrucao_remontada	Continuação de 0x1C0DA8.
+1b7540-0	0x1C0DB0	0x1C0DB4	instrucao_remontada	Despacho CTR em 0x1C0B7C, seletor 8, vetor de dados 0x000E38, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0DB4	0x1C0DB8	instrucao_remontada	Continuação de 0x1C0DB0.
+1b7540-0	0x1C0DB8	0x1C0DBC	instrucao_remontada	Continuação de 0x1C0DB4.
+1b7540-0	0x1C0E18	0x1C0E1C	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 1, vetor de dados 0x000E4C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0E1C	0x1C0E20	instrucao_remontada	Continuação de 0x1C0E18.
+1b7540-0	0x1C0E20	0x1C0E24	instrucao_remontada	Continuação de 0x1C0E1C.
+1b7540-0	0x1C0E24	0x1C0E28	instrucao_remontada	Continuação de 0x1C0E20.
+1b7540-0	0x1C0E28	0x1C0E2C	instrucao_remontada	Continuação de 0x1C0E24.
+1b7540-0	0x1C0E2C	0x1C0E30	instrucao_remontada	Continuação de 0x1C0E28.
+1b7540-0	0x1C0E30	0x1C0E34	instrucao_remontada	Continuação de 0x1C0E2C.
+1b7540-0	0x1C0E34	0x1C0E38	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 11, vetor de dados 0x000E74, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0E38	0x1C0E3C	instrucao_remontada	Continuação de 0x1C0E34.
+1b7540-0	0x1C0E3C	0x1C0E40	instrucao_remontada	Continuação de 0x1C0E38.
+1b7540-0	0x1C0E40	0x1C0E44	instrucao_remontada	Continuação de 0x1C0E3C.
+1b7540-0	0x1C0E44	0x1C0E48	instrucao_remontada	Continuação de 0x1C0E40.
+1b7540-0	0x1C0E48	0x1C0E4C	instrucao_remontada	Continuação de 0x1C0E44.
+1b7540-0	0x1C0E4C	0x1C0E50	instrucao_remontada	Continuação de 0x1C0E48.
+1b7540-0	0x1C0E50	0x1C0E54	instrucao_remontada	Continuação de 0x1C0E4C.
+1b7540-0	0x1C0E54	0x1C0E58	instrucao_remontada	Continuação de 0x1C0E50.
+1b7540-0	0x1C0E58	0x1C0E5C	instrucao_remontada	Continuação de 0x1C0E54.
+1b7540-0	0x1C0E5C	0x1C0E60	instrucao_remontada	Continuação de 0x1C0E58.
+1b7540-0	0x1C0E60	0x1C0E64	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 3, vetor de dados 0x000E54, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0E64	0x1C0E68	instrucao_remontada	Continuação de 0x1C0E60.
+1b7540-0	0x1C0E68	0x1C0E6C	instrucao_remontada	Continuação de 0x1C0E64.
+1b7540-0	0x1C0E6C	0x1C0E70	instrucao_remontada	Continuação de 0x1C0E68.
+1b7540-0	0x1C0E70	0x1C0E74	instrucao_remontada	Continuação de 0x1C0E6C.
+1b7540-0	0x1C0E74	0x1C0E78	instrucao_remontada	Continuação de 0x1C0E70.
+1b7540-0	0x1C0E78	0x1C0E7C	instrucao_remontada	Continuação de 0x1C0E74.
+1b7540-0	0x1C0E7C	0x1C0E80	instrucao_remontada	Continuação de 0x1C0E78.
+1b7540-0	0x1C0E80	0x1C0E84	instrucao_remontada	Continuação de 0x1C0E7C.
+1b7540-0	0x1C0E84	0x1C0E88	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 6, vetor de dados 0x000E60, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0E88	0x1C0E8C	instrucao_remontada	Continuação de 0x1C0E84.
+1b7540-0	0x1C0E8C	0x1C0E90	instrucao_remontada	Continuação de 0x1C0E88.
+1b7540-0	0x1C0E90	0x1C0E94	instrucao_remontada	Continuação de 0x1C0E8C.
+1b7540-0	0x1C0E94	0x1C0E98	instrucao_remontada	Continuação de 0x1C0E90.
+1b7540-0	0x1C0E98	0x1C0E9C	instrucao_remontada	Continuação de 0x1C0E94.
+1b7540-0	0x1C0E9C	0x1C0EA0	instrucao_remontada	Continuação de 0x1C0E98.
+1b7540-0	0x1C0EA0	0x1C0EA4	instrucao_remontada	Continuação de 0x1C0E9C.
+1b7540-0	0x1C0EA4	0x1C0EA8	instrucao_remontada	Continuação de 0x1C0EA0.
+1b7540-0	0x1C0EA8	0x1C0EAC	instrucao_remontada	Continuação de 0x1C0EA4.
+1b7540-0	0x1C0EAC	0x1C0EB0	instrucao_remontada	Continuação de 0x1C0EA8.
+1b7540-0	0x1C0EB0	0x1C0EB4	instrucao_remontada	Desvio direto de 0x1C0EA0.
+1b7540-0	0x1C0EB4	0x1C0EB8	instrucao_remontada	Continuação de 0x1C0EB0.
+1b7540-0	0x1C0EB8	0x1C0EBC	instrucao_remontada	Continuação de 0x1C0EB4.
+1b7540-0	0x1C0EBC	0x1C0EC0	instrucao_remontada	Desvio direto de 0x1C0E94.
+1b7540-0	0x1C0EC0	0x1C0EC4	instrucao_remontada	Continuação de 0x1C0EBC.
+1b7540-0	0x1C0EC4	0x1C0EC8	instrucao_remontada	Continuação de 0x1C0EC0.
+1b7540-0	0x1C0EC8	0x1C0ECC	instrucao_remontada	Continuação de 0x1C0EC4.
+1b7540-0	0x1C0ECC	0x1C0ED0	instrucao_remontada	Continuação de 0x1C0EC8.
+1b7540-0	0x1C0ED0	0x1C0ED4	instrucao_remontada	Continuação de 0x1C0ECC.
+1b7540-0	0x1C0ED4	0x1C0ED8	instrucao_remontada	Continuação de 0x1C0ED0.
+1b7540-0	0x1C0ED8	0x1C0EDC	instrucao_remontada	Desvio direto de 0x1C0EC8.
+1b7540-0	0x1C0EDC	0x1C0EE0	instrucao_remontada	Continuação de 0x1C0ED8.
+1b7540-0	0x1C0EE0	0x1C0EE4	instrucao_remontada	Continuação de 0x1C0EDC.
+1b7540-0	0x1C0EE4	0x1C0EE8	instrucao_remontada	Continuação de 0x1C0EE0.
+1b7540-0	0x1C0EE8	0x1C0EEC	instrucao_remontada	Continuação de 0x1C0EE4.
+1b7540-0	0x1C0EEC	0x1C0EF0	instrucao_remontada	Continuação de 0x1C0EE8.
+1b7540-0	0x1C0EF0	0x1C0EF4	instrucao_remontada	Continuação de 0x1C0EEC.
+1b7540-0	0x1C0EF4	0x1C0EF8	instrucao_remontada	Continuação de 0x1C0EF0.
+1b7540-0	0x1C0EF8	0x1C0EFC	instrucao_remontada	Desvio direto de 0x1C0ED0.
+1b7540-0	0x1C0EFC	0x1C0F00	instrucao_remontada	Continuação de 0x1C0EF8.
+1b7540-0	0x1C0F00	0x1C0F04	instrucao_remontada	Continuação de 0x1C0EFC.
+1b7540-0	0x1C0F04	0x1C0F08	instrucao_remontada	Continuação de 0x1C0F00.
+1b7540-0	0x1C0F08	0x1C0F0C	instrucao_remontada	Continuação de 0x1C0F04.
+1b7540-0	0x1C0F0C	0x1C0F10	instrucao_remontada	Continuação de 0x1C0F08.
+1b7540-0	0x1C0F10	0x1C0F14	instrucao_remontada	Desvio direto de 0x1C0EC4.
+1b7540-0	0x1C0F14	0x1C0F18	instrucao_remontada	Continuação de 0x1C0F10.
+1b7540-0	0x1C0F18	0x1C0F1C	instrucao_remontada	Continuação de 0x1C0F14.
+1b7540-0	0x1C0F1C	0x1C0F20	instrucao_remontada	Continuação de 0x1C0F18.
+1b7540-0	0x1C0F20	0x1C0F24	instrucao_remontada	Continuação de 0x1C0F1C.
+1b7540-0	0x1C0F24	0x1C0F28	instrucao_remontada	Desvio direto de 0x1C0EDC.
+1b7540-0	0x1C0F28	0x1C0F2C	instrucao_remontada	Continuação de 0x1C0F24.
+1b7540-0	0x1C0F2C	0x1C0F30	instrucao_remontada	Continuação de 0x1C0F28.
+1b7540-0	0x1C0F30	0x1C0F34	instrucao_remontada	Continuação de 0x1C0F2C.
+1b7540-0	0x1C0F34	0x1C0F38	instrucao_remontada	Continuação de 0x1C0F30.
+1b7540-0	0x1C0F38	0x1C0F3C	instrucao_remontada	Continuação de 0x1C0F34.
+1b7540-0	0x1C0F3C	0x1C0F40	instrucao_remontada	Continuação de 0x1C0F38.
+1b7540-0	0x1C0F40	0x1C0F44	instrucao_remontada	Continuação de 0x1C0F3C.
+1b7540-0	0x1C0F44	0x1C0F48	instrucao_remontada	Continuação de 0x1C0F40.
+1b7540-0	0x1C0F48	0x1C0F4C	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 2, vetor de dados 0x000E50, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0F4C	0x1C0F50	instrucao_remontada	Continuação de 0x1C0F48.
+1b7540-0	0x1C0F50	0x1C0F54	instrucao_remontada	Continuação de 0x1C0F4C.
+1b7540-0	0x1C0F54	0x1C0F58	instrucao_remontada	Continuação de 0x1C0F50.
+1b7540-0	0x1C0F58	0x1C0F5C	instrucao_remontada	Continuação de 0x1C0F54.
+1b7540-0	0x1C0F5C	0x1C0F60	instrucao_remontada	Continuação de 0x1C0F58.
+1b7540-0	0x1C0F60	0x1C0F64	instrucao_remontada	Continuação de 0x1C0F5C.
+1b7540-0	0x1C0F64	0x1C0F68	instrucao_remontada	Continuação de 0x1C0F60.
+1b7540-0	0x1C0F68	0x1C0F6C	instrucao_remontada	Continuação de 0x1C0F64.
+1b7540-0	0x1C0F6C	0x1C0F70	instrucao_remontada	Despacho CTR em 0x1C0E14, seletor 8, vetor de dados 0x000E68, fixup ROM 0x1B77E6.
+1b7540-0	0x1C0F70	0x1C0F74	instrucao_remontada	Continuação de 0x1C0F6C.
+1b7540-0	0x1C0F74	0x1C0F78	instrucao_remontada	Continuação de 0x1C0F70.
+1b7540-0	0x1C1208	0x1C120C	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 1, vetor de dados 0x000E9C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C120C	0x1C1210	instrucao_remontada	Continuação de 0x1C1208.
+1b7540-0	0x1C1210	0x1C1214	instrucao_remontada	Continuação de 0x1C120C.
+1b7540-0	0x1C1214	0x1C1218	instrucao_remontada	Continuação de 0x1C1210.
+1b7540-0	0x1C1218	0x1C121C	instrucao_remontada	Continuação de 0x1C1214.
+1b7540-0	0x1C121C	0x1C1220	instrucao_remontada	Continuação de 0x1C1218.
+1b7540-0	0x1C1220	0x1C1224	instrucao_remontada	Continuação de 0x1C121C.
+1b7540-0	0x1C1224	0x1C1228	instrucao_remontada	Desvio direto de 0x1C1210.
+1b7540-0	0x1C1228	0x1C122C	instrucao_remontada	Continuação de 0x1C1224.
+1b7540-0	0x1C122C	0x1C1230	instrucao_remontada	Continuação de 0x1C1228.
+1b7540-0	0x1C1230	0x1C1234	instrucao_remontada	Continuação de 0x1C122C.
+1b7540-0	0x1C1234	0x1C1238	instrucao_remontada	Continuação de 0x1C1230.
+1b7540-0	0x1C1238	0x1C123C	instrucao_remontada	Continuação de 0x1C1234.
+1b7540-0	0x1C123C	0x1C1240	instrucao_remontada	Continuação de 0x1C1238.
+1b7540-0	0x1C1240	0x1C1244	instrucao_remontada	Continuação de 0x1C123C.
+1b7540-0	0x1C1244	0x1C1248	instrucao_remontada	Continuação de 0x1C1240.
+1b7540-0	0x1C1248	0x1C124C	instrucao_remontada	Continuação de 0x1C1244.
+1b7540-0	0x1C124C	0x1C1250	instrucao_remontada	Continuação de 0x1C1248.
+1b7540-0	0x1C1250	0x1C1254	instrucao_remontada	Continuação de 0x1C124C.
+1b7540-0	0x1C1254	0x1C1258	instrucao_remontada	Continuação de 0x1C1250.
+1b7540-0	0x1C1258	0x1C125C	instrucao_remontada	Continuação de 0x1C1254.
+1b7540-0	0x1C125C	0x1C1260	instrucao_remontada	Continuação de 0x1C1258.
+1b7540-0	0x1C1260	0x1C1264	instrucao_remontada	Desvio direto de 0x1C1238.
+1b7540-0	0x1C1264	0x1C1268	instrucao_remontada	Continuação de 0x1C1260.
+1b7540-0	0x1C1268	0x1C126C	instrucao_remontada	Continuação de 0x1C1264.
+1b7540-0	0x1C126C	0x1C1270	instrucao_remontada	Continuação de 0x1C1268.
+1b7540-0	0x1C1270	0x1C1274	instrucao_remontada	Continuação de 0x1C126C.
+1b7540-0	0x1C1274	0x1C1278	instrucao_remontada	Continuação de 0x1C1270.
+1b7540-0	0x1C1278	0x1C127C	instrucao_remontada	Continuação de 0x1C1274.
+1b7540-0	0x1C127C	0x1C1280	instrucao_remontada	Continuação de 0x1C1278.
+1b7540-0	0x1C1280	0x1C1284	instrucao_remontada	Continuação de 0x1C127C.
+1b7540-0	0x1C1284	0x1C1288	instrucao_remontada	Continuação de 0x1C1280.
+1b7540-0	0x1C1288	0x1C128C	instrucao_remontada	Continuação de 0x1C1284.
+1b7540-0	0x1C128C	0x1C1290	instrucao_remontada	Continuação de 0x1C1288.
+1b7540-0	0x1C1290	0x1C1294	instrucao_remontada	Continuação de 0x1C128C.
+1b7540-0	0x1C1294	0x1C1298	instrucao_remontada	Continuação de 0x1C1290.
+1b7540-0	0x1C1298	0x1C129C	instrucao_remontada	Continuação de 0x1C1294.
+1b7540-0	0x1C129C	0x1C12A0	instrucao_remontada	Continuação de 0x1C1298.
+1b7540-0	0x1C12A0	0x1C12A4	instrucao_remontada	Continuação de 0x1C129C.
+1b7540-0	0x1C12A4	0x1C12A8	instrucao_remontada	Desvio direto de 0x1C1220.
+1b7540-0	0x1C12A8	0x1C12AC	instrucao_remontada	Continuação de 0x1C12A4.
+1b7540-0	0x1C12AC	0x1C12B0	instrucao_remontada	Continuação de 0x1C12A8.
+1b7540-0	0x1C12B0	0x1C12B4	instrucao_remontada	Continuação de 0x1C12AC.
+1b7540-0	0x1C12B4	0x1C12B8	instrucao_remontada	Continuação de 0x1C12B0.
+1b7540-0	0x1C12B8	0x1C12BC	instrucao_remontada	Continuação de 0x1C12B4.
+1b7540-0	0x1C12BC	0x1C12C0	instrucao_remontada	Continuação de 0x1C12B8.
+1b7540-0	0x1C12C0	0x1C12C4	instrucao_remontada	Continuação de 0x1C12BC.
+1b7540-0	0x1C12C4	0x1C12C8	instrucao_remontada	Continuação de 0x1C12C0.
+1b7540-0	0x1C12C8	0x1C12CC	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 0, vetor de dados 0x000E98, fixup ROM 0x1B77E6.
+1b7540-0	0x1C12CC	0x1C12D0	instrucao_remontada	Continuação de 0x1C12C8.
+1b7540-0	0x1C12D0	0x1C12D4	instrucao_remontada	Continuação de 0x1C12CC.
+1b7540-0	0x1C12D4	0x1C12D8	instrucao_remontada	Continuação de 0x1C12D0.
+1b7540-0	0x1C12D8	0x1C12DC	instrucao_remontada	Continuação de 0x1C12D4.
+1b7540-0	0x1C12DC	0x1C12E0	instrucao_remontada	Continuação de 0x1C12D8.
+1b7540-0	0x1C12E0	0x1C12E4	instrucao_remontada	Continuação de 0x1C12DC.
+1b7540-0	0x1C12E4	0x1C12E8	instrucao_remontada	Desvio direto de 0x1C12D0.
+1b7540-0	0x1C12E8	0x1C12EC	instrucao_remontada	Continuação de 0x1C12E4.
+1b7540-0	0x1C12EC	0x1C12F0	instrucao_remontada	Continuação de 0x1C12E8.
+1b7540-0	0x1C12F0	0x1C12F4	instrucao_remontada	Continuação de 0x1C12EC.
+1b7540-0	0x1C12F4	0x1C12F8	instrucao_remontada	Continuação de 0x1C12F0.
+1b7540-0	0x1C12F8	0x1C12FC	instrucao_remontada	Continuação de 0x1C12F4.
+1b7540-0	0x1C12FC	0x1C1300	instrucao_remontada	Continuação de 0x1C12F8.
+1b7540-0	0x1C1300	0x1C1304	instrucao_remontada	Continuação de 0x1C12FC.
+1b7540-0	0x1C1304	0x1C1308	instrucao_remontada	Continuação de 0x1C1300.
+1b7540-0	0x1C1308	0x1C130C	instrucao_remontada	Continuação de 0x1C1304.
+1b7540-0	0x1C130C	0x1C1310	instrucao_remontada	Continuação de 0x1C1308.
+1b7540-0	0x1C1310	0x1C1314	instrucao_remontada	Continuação de 0x1C130C.
+1b7540-0	0x1C1314	0x1C1318	instrucao_remontada	Continuação de 0x1C1310.
+1b7540-0	0x1C1318	0x1C131C	instrucao_remontada	Continuação de 0x1C1314.
+1b7540-0	0x1C131C	0x1C1320	instrucao_remontada	Continuação de 0x1C1318.
+1b7540-0	0x1C1320	0x1C1324	instrucao_remontada	Desvio direto de 0x1C12F8.
+1b7540-0	0x1C1324	0x1C1328	instrucao_remontada	Continuação de 0x1C1320.
+1b7540-0	0x1C1328	0x1C132C	instrucao_remontada	Continuação de 0x1C1324.
+1b7540-0	0x1C132C	0x1C1330	instrucao_remontada	Continuação de 0x1C1328.
+1b7540-0	0x1C1330	0x1C1334	instrucao_remontada	Continuação de 0x1C132C.
+1b7540-0	0x1C1334	0x1C1338	instrucao_remontada	Continuação de 0x1C1330.
+1b7540-0	0x1C1338	0x1C133C	instrucao_remontada	Continuação de 0x1C1334.
+1b7540-0	0x1C133C	0x1C1340	instrucao_remontada	Continuação de 0x1C1338.
+1b7540-0	0x1C1340	0x1C1344	instrucao_remontada	Continuação de 0x1C133C.
+1b7540-0	0x1C1344	0x1C1348	instrucao_remontada	Continuação de 0x1C1340.
+1b7540-0	0x1C1348	0x1C134C	instrucao_remontada	Continuação de 0x1C1344.
+1b7540-0	0x1C134C	0x1C1350	instrucao_remontada	Continuação de 0x1C1348.
+1b7540-0	0x1C1350	0x1C1354	instrucao_remontada	Continuação de 0x1C134C.
+1b7540-0	0x1C1354	0x1C1358	instrucao_remontada	Continuação de 0x1C1350.
+1b7540-0	0x1C1358	0x1C135C	instrucao_remontada	Continuação de 0x1C1354.
+1b7540-0	0x1C135C	0x1C1360	instrucao_remontada	Continuação de 0x1C1358.
+1b7540-0	0x1C1360	0x1C1364	instrucao_remontada	Continuação de 0x1C135C.
+1b7540-0	0x1C1364	0x1C1368	instrucao_remontada	Desvio direto de 0x1C12E0.
+1b7540-0	0x1C1368	0x1C136C	instrucao_remontada	Continuação de 0x1C1364.
+1b7540-0	0x1C136C	0x1C1370	instrucao_remontada	Continuação de 0x1C1368.
+1b7540-0	0x1C1370	0x1C1374	instrucao_remontada	Continuação de 0x1C136C.
+1b7540-0	0x1C1374	0x1C1378	instrucao_remontada	Continuação de 0x1C1370.
+1b7540-0	0x1C1378	0x1C137C	instrucao_remontada	Continuação de 0x1C1374.
+1b7540-0	0x1C137C	0x1C1380	instrucao_remontada	Continuação de 0x1C1378.
+1b7540-0	0x1C1380	0x1C1384	instrucao_remontada	Continuação de 0x1C137C.
+1b7540-0	0x1C1384	0x1C1388	instrucao_remontada	Continuação de 0x1C1380.
+1b7540-0	0x1C1388	0x1C138C	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 11, vetor de dados 0x000EC4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C138C	0x1C1390	instrucao_remontada	Continuação de 0x1C1388.
+1b7540-0	0x1C1390	0x1C1394	instrucao_remontada	Continuação de 0x1C138C.
+1b7540-0	0x1C1394	0x1C1398	instrucao_remontada	Continuação de 0x1C1390.
+1b7540-0	0x1C1398	0x1C139C	instrucao_remontada	Continuação de 0x1C1394.
+1b7540-0	0x1C139C	0x1C13A0	instrucao_remontada	Continuação de 0x1C1398.
+1b7540-0	0x1C13A0	0x1C13A4	instrucao_remontada	Continuação de 0x1C139C.
+1b7540-0	0x1C13A4	0x1C13A8	instrucao_remontada	Continuação de 0x1C13A0.
+1b7540-0	0x1C13A8	0x1C13AC	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 2, vetor de dados 0x000E80, fixup ROM 0x1B77E6.
+1b7540-0	0x1C13AC	0x1C13B0	instrucao_remontada	Continuação de 0x1C13A8.
+1b7540-0	0x1C13B0	0x1C13B4	instrucao_remontada	Continuação de 0x1C13AC.
+1b7540-0	0x1C13B4	0x1C13B8	instrucao_remontada	Continuação de 0x1C13B0.
+1b7540-0	0x1C13B8	0x1C13BC	instrucao_remontada	Continuação de 0x1C13B4.
+1b7540-0	0x1C13BC	0x1C13C0	instrucao_remontada	Continuação de 0x1C13B8.
+1b7540-0	0x1C13C0	0x1C13C4	instrucao_remontada	Continuação de 0x1C13BC.
+1b7540-0	0x1C13C4	0x1C13C8	instrucao_remontada	Continuação de 0x1C13C0.
+1b7540-0	0x1C13C8	0x1C13CC	instrucao_remontada	Continuação de 0x1C13C4.
+1b7540-0	0x1C13CC	0x1C13D0	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 3, vetor de dados 0x000E84, fixup ROM 0x1B77E6.
+1b7540-0	0x1C13D0	0x1C13D4	instrucao_remontada	Continuação de 0x1C13CC.
+1b7540-0	0x1C13D4	0x1C13D8	instrucao_remontada	Continuação de 0x1C13D0.
+1b7540-0	0x1C13D8	0x1C13DC	instrucao_remontada	Continuação de 0x1C13D4.
+1b7540-0	0x1C13DC	0x1C13E0	instrucao_remontada	Continuação de 0x1C13D8.
+1b7540-0	0x1C13E0	0x1C13E4	instrucao_remontada	Continuação de 0x1C13DC.
+1b7540-0	0x1C13E4	0x1C13E8	instrucao_remontada	Continuação de 0x1C13E0.
+1b7540-0	0x1C13E8	0x1C13EC	instrucao_remontada	Continuação de 0x1C13E4.
+1b7540-0	0x1C13EC	0x1C13F0	instrucao_remontada	Continuação de 0x1C13E8.
+1b7540-0	0x1C13F0	0x1C13F4	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 4, vetor de dados 0x000E88, fixup ROM 0x1B77E6.
+1b7540-0	0x1C13F4	0x1C13F8	instrucao_remontada	Continuação de 0x1C13F0.
+1b7540-0	0x1C13F8	0x1C13FC	instrucao_remontada	Continuação de 0x1C13F4.
+1b7540-0	0x1C13FC	0x1C1400	instrucao_remontada	Continuação de 0x1C13F8.
+1b7540-0	0x1C1400	0x1C1404	instrucao_remontada	Continuação de 0x1C13FC.
+1b7540-0	0x1C1404	0x1C1408	instrucao_remontada	Continuação de 0x1C1400.
+1b7540-0	0x1C1408	0x1C140C	instrucao_remontada	Continuação de 0x1C1404.
+1b7540-0	0x1C140C	0x1C1410	instrucao_remontada	Continuação de 0x1C1408.
+1b7540-0	0x1C1410	0x1C1414	instrucao_remontada	Continuação de 0x1C140C.
+1b7540-0	0x1C1414	0x1C1418	instrucao_remontada	Continuação de 0x1C1410.
+1b7540-0	0x1C1418	0x1C141C	instrucao_remontada	Continuação de 0x1C1414.
+1b7540-0	0x1C141C	0x1C1420	instrucao_remontada	Desvio direto de 0x1C1400.
+1b7540-0	0x1C1420	0x1C1424	instrucao_remontada	Continuação de 0x1C141C.
+1b7540-0	0x1C1424	0x1C1428	instrucao_remontada	Continuação de 0x1C1420.
+1b7540-0	0x1C1428	0x1C142C	instrucao_remontada	Continuação de 0x1C1424.
+1b7540-0	0x1C142C	0x1C1430	instrucao_remontada	Continuação de 0x1C1428.
+1b7540-0	0x1C1430	0x1C1434	instrucao_remontada	Continuação de 0x1C142C.
+1b7540-0	0x1C1434	0x1C1438	instrucao_remontada	Continuação de 0x1C1430.
+1b7540-0	0x1C1438	0x1C143C	instrucao_remontada	Continuação de 0x1C1434.
+1b7540-0	0x1C143C	0x1C1440	instrucao_remontada	Continuação de 0x1C1438.
+1b7540-0	0x1C1440	0x1C1444	instrucao_remontada	Continuação de 0x1C143C.
+1b7540-0	0x1C1444	0x1C1448	instrucao_remontada	Continuação de 0x1C1440.
+1b7540-0	0x1C1448	0x1C144C	instrucao_remontada	Continuação de 0x1C1444.
+1b7540-0	0x1C144C	0x1C1450	instrucao_remontada	Continuação de 0x1C1448.
+1b7540-0	0x1C1450	0x1C1454	instrucao_remontada	Continuação de 0x1C144C.
+1b7540-0	0x1C1454	0x1C1458	instrucao_remontada	Continuação de 0x1C1450.
+1b7540-0	0x1C1458	0x1C145C	instrucao_remontada	Continuação de 0x1C1454.
+1b7540-0	0x1C145C	0x1C1460	instrucao_remontada	Continuação de 0x1C1458.
+1b7540-0	0x1C1460	0x1C1464	instrucao_remontada	Continuação de 0x1C145C.
+1b7540-0	0x1C1464	0x1C1468	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 7, vetor de dados 0x000E94, fixup ROM 0x1B77E6.
+1b7540-0	0x1C1468	0x1C146C	instrucao_remontada	Continuação de 0x1C1464.
+1b7540-0	0x1C146C	0x1C1470	instrucao_remontada	Continuação de 0x1C1468.
+1b7540-0	0x1C1470	0x1C1474	instrucao_remontada	Continuação de 0x1C146C.
+1b7540-0	0x1C1474	0x1C1478	instrucao_remontada	Continuação de 0x1C1470.
+1b7540-0	0x1C1478	0x1C147C	instrucao_remontada	Continuação de 0x1C1474.
+1b7540-0	0x1C147C	0x1C1480	instrucao_remontada	Continuação de 0x1C1478.
+1b7540-0	0x1C1480	0x1C1484	instrucao_remontada	Continuação de 0x1C147C.
+1b7540-0	0x1C1484	0x1C1488	instrucao_remontada	Continuação de 0x1C1480.
+1b7540-0	0x1C1488	0x1C148C	instrucao_remontada	Continuação de 0x1C1484.
+1b7540-0	0x1C148C	0x1C1490	instrucao_remontada	Continuação de 0x1C1488.
+1b7540-0	0x1C1490	0x1C1494	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 1, vetor de dados 0x000E7C, fixup ROM 0x1B77E6.
+1b7540-0	0x1C1494	0x1C1498	instrucao_remontada	Continuação de 0x1C1490.
+1b7540-0	0x1C1498	0x1C149C	instrucao_remontada	Continuação de 0x1C1494.
+1b7540-0	0x1C149C	0x1C14A0	instrucao_remontada	Continuação de 0x1C1498.
+1b7540-0	0x1C14A0	0x1C14A4	instrucao_remontada	Continuação de 0x1C149C.
+1b7540-0	0x1C14A4	0x1C14A8	instrucao_remontada	Continuação de 0x1C14A0.
+1b7540-0	0x1C14A8	0x1C14AC	instrucao_remontada	Continuação de 0x1C14A4.
+1b7540-0	0x1C14AC	0x1C14B0	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 6, vetor de dados 0x000E90, fixup ROM 0x1B77E6.
+1b7540-0	0x1C14B0	0x1C14B4	instrucao_remontada	Continuação de 0x1C14AC.
+1b7540-0	0x1C14B4	0x1C14B8	instrucao_remontada	Continuação de 0x1C14B0.
+1b7540-0	0x1C14B8	0x1C14BC	instrucao_remontada	Despacho CTR em 0x1C13A4, seletor 0, vetor de dados 0x000E78, fixup ROM 0x1B77E6.
+1b7540-0	0x1C14BC	0x1C14C0	instrucao_remontada	Continuação de 0x1C14B8.
+1b7540-0	0x1C14C0	0x1C14C4	instrucao_remontada	Continuação de 0x1C14BC.
+1b7540-0	0x1C14C4	0x1C14C8	instrucao_remontada	Continuação de 0x1C14C0.
+1b7540-0	0x1C14C8	0x1C14CC	instrucao_remontada	Continuação de 0x1C14C4.
+1b7540-0	0x1C14CC	0x1C14D0	instrucao_remontada	Continuação de 0x1C14C8.
+1b7540-0	0x1C14D0	0x1C14D4	instrucao_remontada	Continuação de 0x1C14CC.
+1b7540-0	0x1C14D4	0x1C14D8	instrucao_remontada	Continuação de 0x1C14D0.
+1b7540-0	0x1C14D8	0x1C14DC	instrucao_remontada	Continuação de 0x1C14D4.
+1b7540-0	0x1C14DC	0x1C14E0	instrucao_remontada	Desvio direto de 0x1C14BC.
+1b7540-0	0x1C14E0	0x1C14E4	instrucao_remontada	Continuação de 0x1C14DC.
+1b7540-0	0x1C14E4	0x1C14E8	instrucao_remontada	Continuação de 0x1C14E0.
+1b7540-0	0x1C14E8	0x1C14EC	instrucao_remontada	Continuação de 0x1C14E4.
+1b7540-0	0x1C14EC	0x1C14F0	instrucao_remontada	Continuação de 0x1C14E8.
+1b7540-0	0x1C14F0	0x1C14F4	instrucao_remontada	Continuação de 0x1C14EC.
+1b7540-0	0x1C14F4	0x1C14F8	instrucao_remontada	Continuação de 0x1C14F0.
+1b7540-0	0x1C14F8	0x1C14FC	instrucao_remontada	Continuação de 0x1C14F4.
+1b7540-0	0x1C14FC	0x1C1500	instrucao_remontada	Continuação de 0x1C14F8.
+1b7540-0	0x1C1500	0x1C1504	instrucao_remontada	Continuação de 0x1C14FC.
+1b7540-0	0x1C1504	0x1C1508	instrucao_remontada	Continuação de 0x1C1500.
+1b7540-0	0x1C1508	0x1C150C	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 3, vetor de dados 0x000EA4, fixup ROM 0x1B77E6.
+1b7540-0	0x1C150C	0x1C1510	instrucao_remontada	Continuação de 0x1C1508.
+1b7540-0	0x1C1510	0x1C1514	instrucao_remontada	Continuação de 0x1C150C.
+1b7540-0	0x1C1514	0x1C1518	instrucao_remontada	Continuação de 0x1C1510.
+1b7540-0	0x1C1518	0x1C151C	instrucao_remontada	Continuação de 0x1C1514.
+1b7540-0	0x1C151C	0x1C1520	instrucao_remontada	Continuação de 0x1C1518.
+1b7540-0	0x1C1520	0x1C1524	instrucao_remontada	Continuação de 0x1C151C.
+1b7540-0	0x1C1524	0x1C1528	instrucao_remontada	Continuação de 0x1C1520.
+1b7540-0	0x1C1528	0x1C152C	instrucao_remontada	Continuação de 0x1C1524.
+1b7540-0	0x1C152C	0x1C1530	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 6, vetor de dados 0x000EB0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C1530	0x1C1534	instrucao_remontada	Continuação de 0x1C152C.
+1b7540-0	0x1C1534	0x1C1538	instrucao_remontada	Continuação de 0x1C1530.
+1b7540-0	0x1C1538	0x1C153C	instrucao_remontada	Continuação de 0x1C1534.
+1b7540-0	0x1C153C	0x1C1540	instrucao_remontada	Continuação de 0x1C1538.
+1b7540-0	0x1C1540	0x1C1544	instrucao_remontada	Continuação de 0x1C153C.
+1b7540-0	0x1C1544	0x1C1548	instrucao_remontada	Continuação de 0x1C1540.
+1b7540-0	0x1C1548	0x1C154C	instrucao_remontada	Continuação de 0x1C1544.
+1b7540-0	0x1C154C	0x1C1550	instrucao_remontada	Continuação de 0x1C1548.
+1b7540-0	0x1C1550	0x1C1554	instrucao_remontada	Continuação de 0x1C154C.
+1b7540-0	0x1C1554	0x1C1558	instrucao_remontada	Continuação de 0x1C1550.
+1b7540-0	0x1C1558	0x1C155C	instrucao_remontada	Desvio direto de 0x1C1540.
+1b7540-0	0x1C155C	0x1C1560	instrucao_remontada	Continuação de 0x1C1558.
+1b7540-0	0x1C1560	0x1C1564	instrucao_remontada	Continuação de 0x1C155C.
+1b7540-0	0x1C1564	0x1C1568	instrucao_remontada	Desvio direto de 0x1C1534.
+1b7540-0	0x1C1568	0x1C156C	instrucao_remontada	Continuação de 0x1C1564.
+1b7540-0	0x1C156C	0x1C1570	instrucao_remontada	Continuação de 0x1C1568.
+1b7540-0	0x1C1570	0x1C1574	instrucao_remontada	Continuação de 0x1C156C.
+1b7540-0	0x1C1574	0x1C1578	instrucao_remontada	Continuação de 0x1C1570.
+1b7540-0	0x1C1578	0x1C157C	instrucao_remontada	Continuação de 0x1C1574.
+1b7540-0	0x1C157C	0x1C1580	instrucao_remontada	Continuação de 0x1C1578.
+1b7540-0	0x1C1580	0x1C1584	instrucao_remontada	Continuação de 0x1C157C.
+1b7540-0	0x1C1584	0x1C1588	instrucao_remontada	Continuação de 0x1C1580.
+1b7540-0	0x1C1588	0x1C158C	instrucao_remontada	Continuação de 0x1C1584.
+1b7540-0	0x1C158C	0x1C1590	instrucao_remontada	Continuação de 0x1C1588.
+1b7540-0	0x1C1590	0x1C1594	instrucao_remontada	Continuação de 0x1C158C.
+1b7540-0	0x1C1594	0x1C1598	instrucao_remontada	Continuação de 0x1C1590.
+1b7540-0	0x1C1598	0x1C159C	instrucao_remontada	Desvio direto de 0x1C1588.
+1b7540-0	0x1C159C	0x1C15A0	instrucao_remontada	Continuação de 0x1C1598.
+1b7540-0	0x1C15A0	0x1C15A4	instrucao_remontada	Continuação de 0x1C159C.
+1b7540-0	0x1C15A4	0x1C15A8	instrucao_remontada	Continuação de 0x1C15A0.
+1b7540-0	0x1C15A8	0x1C15AC	instrucao_remontada	Continuação de 0x1C15A4.
+1b7540-0	0x1C15AC	0x1C15B0	instrucao_remontada	Desvio direto de 0x1C1590.
+1b7540-0	0x1C15B0	0x1C15B4	instrucao_remontada	Continuação de 0x1C15AC.
+1b7540-0	0x1C15B4	0x1C15B8	instrucao_remontada	Continuação de 0x1C15B0.
+1b7540-0	0x1C15B8	0x1C15BC	instrucao_remontada	Desvio direto de 0x1C1584.
+1b7540-0	0x1C15BC	0x1C15C0	instrucao_remontada	Continuação de 0x1C15B8.
+1b7540-0	0x1C15C0	0x1C15C4	instrucao_remontada	Desvio direto de 0x1C1560.
+1b7540-0	0x1C15C4	0x1C15C8	instrucao_remontada	Continuação de 0x1C15C0.
+1b7540-0	0x1C15C8	0x1C15CC	instrucao_remontada	Continuação de 0x1C15C4.
+1b7540-0	0x1C15CC	0x1C15D0	instrucao_remontada	Continuação de 0x1C15C8.
+1b7540-0	0x1C15D0	0x1C15D4	instrucao_remontada	Continuação de 0x1C15CC.
+1b7540-0	0x1C15D4	0x1C15D8	instrucao_remontada	Continuação de 0x1C15D0.
+1b7540-0	0x1C15D8	0x1C15DC	instrucao_remontada	Continuação de 0x1C15D4.
+1b7540-0	0x1C15DC	0x1C15E0	instrucao_remontada	Continuação de 0x1C15D8.
+1b7540-0	0x1C15E0	0x1C15E4	instrucao_remontada	Continuação de 0x1C15DC.
+1b7540-0	0x1C15E4	0x1C15E8	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 2, vetor de dados 0x000EA0, fixup ROM 0x1B77E6.
+1b7540-0	0x1C15E8	0x1C15EC	instrucao_remontada	Continuação de 0x1C15E4.
+1b7540-0	0x1C15EC	0x1C15F0	instrucao_remontada	Continuação de 0x1C15E8.
+1b7540-0	0x1C15F0	0x1C15F4	instrucao_remontada	Continuação de 0x1C15EC.
+1b7540-0	0x1C15F4	0x1C15F8	instrucao_remontada	Continuação de 0x1C15F0.
+1b7540-0	0x1C15F8	0x1C15FC	instrucao_remontada	Continuação de 0x1C15F4.
+1b7540-0	0x1C15FC	0x1C1600	instrucao_remontada	Continuação de 0x1C15F8.
+1b7540-0	0x1C1600	0x1C1604	instrucao_remontada	Continuação de 0x1C15FC.
+1b7540-0	0x1C1604	0x1C1608	instrucao_remontada	Continuação de 0x1C1600.
+1b7540-0	0x1C1608	0x1C160C	instrucao_remontada	Despacho CTR em 0x1C1204, seletor 8, vetor de dados 0x000EB8, fixup ROM 0x1B77E6.
+1b7540-0	0x1C160C	0x1C1610	instrucao_remontada	Continuação de 0x1C1608.
+1b7540-0	0x1C1610	0x1C1614	instrucao_remontada	Continuação de 0x1C160C.
+1b7540-0	0x1C1AE0	0x1C1AE4	instrucao_sem_entrada_confirmada	Instrução dentro da faixa de função 0x1C1A1C–0x1C1B7C estabelecida pelo registro de 0x1C6410. Predecessor dinâmico em aberto.
+1b7540-0	0x1C2FD4	0x1C2FD8	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 0, vetor de dados 0x000EE8, fixup ROM 0x1B77EC.
+1b7540-0	0x1C2FD8	0x1C2FDC	instrucao_remontada	Continuação de 0x1C2FD4.
+1b7540-0	0x1C2FDC	0x1C2FE0	instrucao_remontada	Continuação de 0x1C2FD8.
+1b7540-0	0x1C2FE0	0x1C2FE4	instrucao_remontada	Continuação de 0x1C2FDC.
+1b7540-0	0x1C2FE4	0x1C2FE8	instrucao_remontada	Continuação de 0x1C2FE0.
+1b7540-0	0x1C2FE8	0x1C2FEC	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 1, vetor de dados 0x000EEC, fixup ROM 0x1B77EC.
+1b7540-0	0x1C2FEC	0x1C2FF0	instrucao_remontada	Continuação de 0x1C2FE8.
+1b7540-0	0x1C2FF0	0x1C2FF4	instrucao_remontada	Continuação de 0x1C2FEC.
+1b7540-0	0x1C2FF4	0x1C2FF8	instrucao_remontada	Continuação de 0x1C2FF0.
+1b7540-0	0x1C2FF8	0x1C2FFC	instrucao_remontada	Continuação de 0x1C2FF4.
+1b7540-0	0x1C2FFC	0x1C3000	instrucao_remontada	Continuação de 0x1C2FF8.
+1b7540-0	0x1C3000	0x1C3004	instrucao_remontada	Continuação de 0x1C2FFC.
+1b7540-0	0x1C3004	0x1C3008	instrucao_remontada	Continuação de 0x1C3000.
+1b7540-0	0x1C3008	0x1C300C	instrucao_remontada	Desvio direto de 0x1C2FF0.
+1b7540-0	0x1C300C	0x1C3010	instrucao_remontada	Continuação de 0x1C3008.
+1b7540-0	0x1C3010	0x1C3014	instrucao_remontada	Continuação de 0x1C300C.
+1b7540-0	0x1C3014	0x1C3018	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 2, vetor de dados 0x000EF0, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3018	0x1C301C	instrucao_remontada	Continuação de 0x1C3014.
+1b7540-0	0x1C301C	0x1C3020	instrucao_remontada	Continuação de 0x1C3018.
+1b7540-0	0x1C3020	0x1C3024	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 3, vetor de dados 0x000EF4, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3024	0x1C3028	instrucao_remontada	Continuação de 0x1C3020.
+1b7540-0	0x1C3028	0x1C302C	instrucao_remontada	Continuação de 0x1C3024.
+1b7540-0	0x1C302C	0x1C3030	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 4, vetor de dados 0x000EF8, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3030	0x1C3034	instrucao_remontada	Continuação de 0x1C302C.
+1b7540-0	0x1C3034	0x1C3038	instrucao_remontada	Continuação de 0x1C3030.
+1b7540-0	0x1C3038	0x1C303C	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 5, vetor de dados 0x000EFC, fixup ROM 0x1B77EC.
+1b7540-0	0x1C303C	0x1C3040	instrucao_remontada	Continuação de 0x1C3038.
+1b7540-0	0x1C3040	0x1C3044	instrucao_remontada	Continuação de 0x1C303C.
+1b7540-0	0x1C3044	0x1C3048	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 6, vetor de dados 0x000F00, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3048	0x1C304C	instrucao_remontada	Continuação de 0x1C3044.
+1b7540-0	0x1C304C	0x1C3050	instrucao_remontada	Continuação de 0x1C3048.
+1b7540-0	0x1C3050	0x1C3054	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 7, vetor de dados 0x000F04, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3054	0x1C3058	instrucao_remontada	Continuação de 0x1C3050.
+1b7540-0	0x1C3058	0x1C305C	instrucao_remontada	Continuação de 0x1C3054.
+1b7540-0	0x1C305C	0x1C3060	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 8, vetor de dados 0x000F08, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3060	0x1C3064	instrucao_remontada	Continuação de 0x1C305C.
+1b7540-0	0x1C3064	0x1C3068	instrucao_remontada	Continuação de 0x1C3060.
+1b7540-0	0x1C3068	0x1C306C	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 9, vetor de dados 0x000F0C, fixup ROM 0x1B77EC.
+1b7540-0	0x1C306C	0x1C3070	instrucao_remontada	Continuação de 0x1C3068.
+1b7540-0	0x1C3070	0x1C3074	instrucao_remontada	Continuação de 0x1C306C.
+1b7540-0	0x1C3074	0x1C3078	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 10, vetor de dados 0x000F10, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3078	0x1C307C	instrucao_remontada	Continuação de 0x1C3074.
+1b7540-0	0x1C307C	0x1C3080	instrucao_remontada	Continuação de 0x1C3078.
+1b7540-0	0x1C3080	0x1C3084	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 11, vetor de dados 0x000F14, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3084	0x1C3088	instrucao_remontada	Continuação de 0x1C3080.
+1b7540-0	0x1C3088	0x1C308C	instrucao_remontada	Continuação de 0x1C3084.
+1b7540-0	0x1C308C	0x1C3090	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 12, vetor de dados 0x000F18, fixup ROM 0x1B77EC.
+1b7540-0	0x1C3090	0x1C3094	instrucao_remontada	Continuação de 0x1C308C.
+1b7540-0	0x1C3094	0x1C3098	instrucao_remontada	Continuação de 0x1C3090.
+1b7540-0	0x1C3098	0x1C309C	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 13, vetor de dados 0x000F1C, fixup ROM 0x1B77EC.
+1b7540-0	0x1C309C	0x1C30A0	instrucao_remontada	Continuação de 0x1C3098.
+1b7540-0	0x1C30A0	0x1C30A4	instrucao_remontada	Continuação de 0x1C309C.
+1b7540-0	0x1C30A4	0x1C30A8	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 14, vetor de dados 0x000F20, fixup ROM 0x1B77EC.
+1b7540-0	0x1C30A8	0x1C30AC	instrucao_remontada	Continuação de 0x1C30A4.
+1b7540-0	0x1C30AC	0x1C30B0	instrucao_remontada	Continuação de 0x1C30A8.
+1b7540-0	0x1C30B0	0x1C30B4	instrucao_remontada	Despacho CTR em 0x1C2FD0, seletor 15, vetor de dados 0x000F24, fixup ROM 0x1B77EC.
+1b7540-0	0x1C30B4	0x1C30B8	instrucao_remontada	Continuação de 0x1C30B0.
+1b7540-0	0x1C30B8	0x1C30BC	instrucao_remontada	Continuação de 0x1C30B4.
+1b7540-0	0x1C5EAC	0x1C5EB8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5EB8	0x1C5EC4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5EC4	0x1C5ED0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5ED0	0x1C5EDC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5EDC	0x1C5EE8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5EE8	0x1C5EF4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5EF4	0x1C5F00	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F00	0x1C5F0C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F0C	0x1C5F18	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F18	0x1C5F24	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F24	0x1C5F30	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F30	0x1C5F3C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F3C	0x1C5F48	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F48	0x1C5F54	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F54	0x1C5F60	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F60	0x1C5F6C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F6C	0x1C5F78	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F78	0x1C5F84	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F84	0x1C5F90	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F90	0x1C5F9C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5F9C	0x1C5FA8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FA8	0x1C5FB4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FB4	0x1C5FC0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FC0	0x1C5FCC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FCC	0x1C5FD8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FD8	0x1C5FE4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FE4	0x1C5FF0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FF0	0x1C5FFC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C5FFC	0x1C6008	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6008	0x1C6014	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6014	0x1C6020	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6020	0x1C602C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C602C	0x1C6038	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6038	0x1C6044	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6044	0x1C6050	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6050	0x1C605C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C605C	0x1C6068	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6068	0x1C6074	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6074	0x1C6080	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6080	0x1C608C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C608C	0x1C6098	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6098	0x1C60A4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60A4	0x1C60B0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60B0	0x1C60BC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60BC	0x1C60C8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60C8	0x1C60D4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60D4	0x1C60E0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60E0	0x1C60EC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60EC	0x1C60F8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C60F8	0x1C6104	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6104	0x1C6110	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6110	0x1C611C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C611C	0x1C6128	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6128	0x1C6134	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6134	0x1C6140	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6140	0x1C614C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C614C	0x1C6158	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6158	0x1C6164	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6164	0x1C6170	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6170	0x1C617C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C617C	0x1C6188	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6188	0x1C6194	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6194	0x1C61A0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61A0	0x1C61AC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61AC	0x1C61B8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61B8	0x1C61C4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61C4	0x1C61D0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61D0	0x1C61DC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61DC	0x1C61E8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61E8	0x1C61F4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C61F4	0x1C6200	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6200	0x1C620C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C620C	0x1C6218	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6218	0x1C6224	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6224	0x1C6230	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6230	0x1C623C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C623C	0x1C6248	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6248	0x1C6254	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6254	0x1C6260	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6260	0x1C626C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C626C	0x1C6278	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6278	0x1C6284	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6284	0x1C6290	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6290	0x1C629C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C629C	0x1C62A8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62A8	0x1C62B4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62B4	0x1C62C0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62C0	0x1C62CC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62CC	0x1C62D8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62D8	0x1C62E4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62E4	0x1C62F0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62F0	0x1C62FC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C62FC	0x1C6308	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6308	0x1C6314	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6314	0x1C6320	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6320	0x1C632C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C632C	0x1C6338	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6338	0x1C6344	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6344	0x1C6350	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6350	0x1C635C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C635C	0x1C6368	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6368	0x1C6374	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6374	0x1C6380	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6380	0x1C638C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C638C	0x1C6398	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6398	0x1C63A4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63A4	0x1C63B0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63B0	0x1C63BC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63BC	0x1C63C8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63C8	0x1C63D4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63D4	0x1C63E0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63E0	0x1C63EC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63EC	0x1C63F8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C63F8	0x1C6404	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6404	0x1C6410	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6410	0x1C641C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C641C	0x1C6428	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6428	0x1C6434	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6434	0x1C6440	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6440	0x1C644C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C644C	0x1C6458	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6458	0x1C6464	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6464	0x1C6470	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6470	0x1C647C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C647C	0x1C6488	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6488	0x1C6494	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6494	0x1C64A0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64A0	0x1C64AC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64AC	0x1C64B8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64B8	0x1C64C4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64C4	0x1C64D0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64D0	0x1C64DC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64DC	0x1C64E8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64E8	0x1C64F4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C64F4	0x1C6500	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6500	0x1C650C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C650C	0x1C6518	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6518	0x1C6524	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6524	0x1C6530	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6530	0x1C653C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C653C	0x1C6548	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6548	0x1C6554	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6554	0x1C6560	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6560	0x1C656C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C656C	0x1C6578	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6578	0x1C6584	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6584	0x1C6590	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6590	0x1C659C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C659C	0x1C65A8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65A8	0x1C65B4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65B4	0x1C65C0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65C0	0x1C65CC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65CC	0x1C65D8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65D8	0x1C65E4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65E4	0x1C65F0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65F0	0x1C65FC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C65FC	0x1C6608	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6608	0x1C6614	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6614	0x1C6620	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6620	0x1C662C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C662C	0x1C6638	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6638	0x1C6644	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6644	0x1C6650	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6650	0x1C665C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C665C	0x1C6668	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6668	0x1C6674	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6674	0x1C6680	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6680	0x1C668C	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C668C	0x1C6698	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6698	0x1C66A4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66A4	0x1C66B0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66B0	0x1C66BC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66BC	0x1C66C8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66C8	0x1C66D4	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66D4	0x1C66E0	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66E0	0x1C66EC	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66EC	0x1C66F8	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C66F8	0x1C6704	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.
+1b7540-0	0x1C6704	0x1C6710	metadados	Registro de 12 bytes com deslocamento relativo à seção de código, extensão com bit 31 ativo e campo de flags ainda sem interpretação completa.

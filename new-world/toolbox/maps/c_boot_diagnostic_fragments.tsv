@@ -1,0 +1,246 @@
+start	end_exclusive	classification	evidence
+0x0C001A	0x0C001E	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C624A; chamador New World ainda em aberto
+0x0C001E	0x0C0020	instrucao_remontada	continuação de 0x0C001A
+0x0C0020	0x0C0024	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6250; chamador New World ainda em aberto
+0x0C0024	0x0C0026	instrucao_remontada	continuação de 0x0C0020
+0x0C0026	0x0C002A	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6256; chamador New World ainda em aberto
+0x0C002A	0x0C002C	instrucao_remontada	continuação de 0x0C0026
+0x0C002C	0x0C0030	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C625C; chamador New World ainda em aberto
+0x0C0030	0x0C0032	instrucao_remontada	continuação de 0x0C002C
+0x0C0032	0x0C0036	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6262; chamador New World ainda em aberto
+0x0C0036	0x0C0038	instrucao_remontada	continuação de 0x0C0032
+0x0C0038	0x0C003C	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6268; chamador New World ainda em aberto
+0x0C003C	0x0C003E	instrucao_remontada	continuação de 0x0C0038
+0x0C003E	0x0C0042	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C626E; chamador New World ainda em aberto
+0x0C0042	0x0C0044	instrucao_remontada	continuação de 0x0C003E
+0x0C0044	0x0C0048	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6274; chamador New World ainda em aberto
+0x0C0048	0x0C004A	instrucao_remontada	continuação de 0x0C0044
+0x0C004A	0x0C004E	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C627A; chamador New World ainda em aberto
+0x0C004E	0x0C0050	instrucao_remontada	continuação de 0x0C004A
+0x0C0050	0x0C0054	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6280; chamador New World ainda em aberto
+0x0C005C	0x0C0060	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C628C; chamador New World ainda em aberto
+0x0C0060	0x0C0062	instrucao_remontada	continuação de 0x0C005C
+0x0C0062	0x0C0066	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6292; chamador New World ainda em aberto
+0x0C0066	0x0C0068	instrucao_remontada	continuação de 0x0C0062
+0x0C0068	0x0C006C	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6298; chamador New World ainda em aberto
+0x0C006C	0x0C006E	instrucao_remontada	continuação de 0x0C0068
+0x0C006E	0x0C0072	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C629E; chamador New World ainda em aberto
+0x0C0072	0x0C0074	instrucao_remontada	continuação de 0x0C006E
+0x0C0074	0x0C0078	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62A4; chamador New World ainda em aberto
+0x0C0078	0x0C007A	instrucao_remontada	continuação de 0x0C0074
+0x0C007A	0x0C007E	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62AA; chamador New World ainda em aberto
+0x0C007E	0x0C0080	instrucao_remontada	continuação de 0x0C007A
+0x0C0080	0x0C0084	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62B0; chamador New World ainda em aberto
+0x0C009C	0x0C00A0	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62CC; chamador New World ainda em aberto
+0x0C00A0	0x0C00A2	instrucao_remontada	continuação de 0x0C009C
+0x0C00A2	0x0C00A6	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62D2; chamador New World ainda em aberto
+0x0C00A6	0x0C00A8	instrucao_remontada	continuação de 0x0C00A2
+0x0C00A8	0x0C00AC	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62D8; chamador New World ainda em aberto
+0x0C00AC	0x0C00AE	instrucao_remontada	continuação de 0x0C00A8
+0x0C00AE	0x0C00B2	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62DE; chamador New World ainda em aberto
+0x0C00B2	0x0C00B4	instrucao_remontada	continuação de 0x0C00AE
+0x0C00B4	0x0C00B8	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62E4; chamador New World ainda em aberto
+0x0C00B8	0x0C00BA	instrucao_remontada	continuação de 0x0C00B4
+0x0C00BA	0x0C00BE	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62EA; chamador New World ainda em aberto
+0x0C00BE	0x0C00C0	instrucao_remontada	continuação de 0x0C00BA
+0x0C00C0	0x0C00C4	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62F0; chamador New World ainda em aberto
+0x0C00C4	0x0C00C6	instrucao_remontada	continuação de 0x0C00C0
+0x0C00CC	0x0C00D0	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C62FC; chamador New World ainda em aberto
+0x0C00D0	0x0C00D2	instrucao_remontada	continuação de 0x0C00CC
+0x0C00D2	0x0C00D6	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6302; chamador New World ainda em aberto
+0x0C00D6	0x0C00DA	instrucao_remontada	continuação de 0x0C00D2
+0x0C00DA	0x0C00DC	instrucao_remontada	continuação de 0x0C00D6
+0x0C00DC	0x0C00E0	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C630C; chamador New World ainda em aberto
+0x0C00E0	0x0C00E4	instrucao_remontada	continuação de 0x0C00DC
+0x0C00E4	0x0C00E6	instrucao_remontada	continuação de 0x0C00E0
+0x0C00E6	0x0C00EA	instrucao_remontada	entrada delimitada, versão G3 idêntica em $0C6316; chamador New World ainda em aberto
+0x0C00EA	0x0C00EE	instrucao_remontada	continuação de 0x0C00E6
+0x0C00EE	0x0C00F0	instrucao_remontada	continuação de 0x0C00EA
+0x0C0B54	0x0C0B58	instrucao_remontada	LEA em $0C0B4A instala continuação A6
+0x0C0B58	0x0C0B5A	instrucao_remontada	continuação de 0x0C0B54
+0x0C0B5A	0x0C0B5E	instrucao_remontada	continuação de 0x0C0B58
+0x0C0B5E	0x0C0B64	instrucao_remontada	continuação de 0x0C0B5A
+0x0C0B64	0x0C0B68	instrucao_remontada	LEA em $0C0B5A carrega a continuação em A6 antes de BRA.L
+0x0C0B68	0x0C0B6A	instrucao_remontada	continuação de 0x0C0B64
+0x0C0B6A	0x0C0B70	instrucao_remontada	continuação de 0x0C0B68
+0x0C0B70	0x0C0B74	instrucao_remontada	BNE em $0C0B86
+0x0C16A8	0x0C16AC	instrucao_remontada	vetor relativo de diagnostico em $0C28BC
+0x0C16AC	0x0C16B0	instrucao_remontada	continuação de 0x0C16A8
+0x0C16B0	0x0C16B4	instrucao_remontada	continuação de 0x0C16AC
+0x0C16B4	0x0C16B8	instrucao_remontada	continuação de 0x0C16B0
+0x0C19BA	0x0C19BE	instrucao_remontada	LEA em $0C19B0 instala continuação A6
+0x0C19BE	0x0C19C0	instrucao_remontada	continuação de 0x0C19BA
+0x0C19C0	0x0C19C4	instrucao_remontada	continuação de 0x0C19BE
+0x0C19C4	0x0C19C8	instrucao_remontada	continuação de 0x0C19C0
+0x0C19C8	0x0C19CC	instrucao_remontada	continuação de 0x0C19C4
+0x0C19CC	0x0C19D2	instrucao_remontada	continuação de 0x0C19C8
+0x0C19D2	0x0C19D8	instrucao_remontada	LEA em $0C19C8 carrega a continuação em A6 antes de BRA.L
+0x0C19D8	0x0C19DC	instrucao_remontada	fluxo direto de 0x0C19BE
+0x0C2704	0x0C2706	instrucao_remontada	LEA em $0C26FA instala continuação A6
+0x0C2706	0x0C270A	instrucao_remontada	continuação de 0x0C2704
+0x0C270A	0x0C270E	instrucao_remontada	continuação de 0x0C2706
+0x0C270E	0x0C2714	instrucao_remontada	continuação de 0x0C270A
+0x0C2714	0x0C2716	instrucao_remontada	LEA em $0C270A carrega a continuação em A6 antes de BRA.L
+0x0C2716	0x0C271A	instrucao_remontada	continuação de 0x0C2714
+0x0C271A	0x0C271E	instrucao_remontada	continuação de 0x0C2716
+0x0C271E	0x0C2724	instrucao_remontada	continuação de 0x0C271A
+0x0C2724	0x0C2726	instrucao_remontada	LEA em $0C271A carrega a continuação em A6 antes de BRA.L
+0x0C2726	0x0C272A	instrucao_remontada	continuação de 0x0C2724
+0x0C272A	0x0C272E	instrucao_remontada	continuação de 0x0C2726
+0x0C272E	0x0C2734	instrucao_remontada	continuação de 0x0C272A
+0x0C370E	0x0C3712	instrucao_remontada	slot relativo em $0C34AE
+0x0C3712	0x0C3716	instrucao_remontada	continuação de 0x0C370E
+0x0C3716	0x0C3718	instrucao_remontada	continuação de 0x0C3712
+0x0C3718	0x0C371A	instrucao_remontada	continuação de 0x0C3716
+0x0C371A	0x0C3720	instrucao_remontada	continuação de 0x0C3718
+0x0C3720	0x0C3722	instrucao_remontada	continuação de 0x0C371A
+0x0C3722	0x0C3724	instrucao_remontada	continuação de 0x0C3720
+0x0C3724	0x0C3726	instrucao_remontada	continuação de 0x0C3722
+0x0C3726	0x0C3728	instrucao_remontada	continuação de 0x0C3724
+0x0C3728	0x0C372A	instrucao_remontada	continuação de 0x0C3726
+0x0C372A	0x0C372E	instrucao_remontada	fluxo direto de 0x0C3724
+0x0C372E	0x0C3730	instrucao_remontada	continuação de 0x0C372A
+0x0C3730	0x0C3732	instrucao_remontada	continuação de 0x0C372E
+0x0C3732	0x0C3736	instrucao_remontada	continuação de 0x0C3730
+0x0C38F0	0x0C38F2	instrucao_remontada	LEA em $0C38E6 instala continuação A6
+0x0C38F2	0x0C38F4	instrucao_remontada	continuação de 0x0C38F0
+0x0C38F4	0x0C38F8	instrucao_remontada	continuação de 0x0C38F2
+0x0C38F8	0x0C38FA	instrucao_remontada	continuação de 0x0C38F4
+0x0C38FA	0x0C38FC	instrucao_remontada	continuação de 0x0C38F8
+0x0C38FC	0x0C3900	instrucao_remontada	continuação de 0x0C38FA
+0x0C3900	0x0C3906	instrucao_remontada	continuação de 0x0C38FC
+0x0C3906	0x0C3908	instrucao_remontada	LEA em $0C38FC carrega a continuação em A6 antes de BRA.L
+0x0C3908	0x0C390C	instrucao_remontada	fluxo direto de 0x0C38F8
+0x0C390C	0x0C390E	instrucao_remontada	continuação de 0x0C3908
+0x0C390E	0x0C3912	instrucao_remontada	continuação de 0x0C390C
+0x0C39BA	0x0C39BE	instrucao_remontada	LEA em $0C39B0 instala continuação A6
+0x0C39BE	0x0C39C2	instrucao_remontada	continuação de 0x0C39BA
+0x0C39C2	0x0C39C8	instrucao_remontada	continuação de 0x0C39BE
+0x0C39C8	0x0C39CA	instrucao_remontada	LEA em $0C39BE carrega a continuação em A6 antes de BRA.L
+0x0C39CA	0x0C39CC	instrucao_remontada	LEA em $0C3BE8 e $0C3C22 instala continuação A3
+0x0C39CC	0x0C39D0	instrucao_remontada	continuação de 0x0C39CA
+0x0C39D0	0x0C39D2	instrucao_remontada	continuação de 0x0C39CC
+0x0C39D2	0x0C39D6	instrucao_remontada	continuação de 0x0C39D0
+0x0C39D6	0x0C39DC	instrucao_remontada	continuação de 0x0C39D2
+0x0C3AEA	0x0C3AEE	instrucao_remontada	fluxo de MOVE.L indexado em $0C3AE6
+0x0C3AF6	0x0C3AFA	instrucao_remontada	slot 0 em $0C3C28
+0x0C3AFA	0x0C3B00	instrucao_remontada	continuação de 0x0C3AF6
+0x0C3B00	0x0C3B06	instrucao_remontada	LEA em $0C3AF6 carrega a continuação em A6 antes de BRA.L
+0x0C3B06	0x0C3B08	instrucao_remontada	slots 2, 5 e 6 em $0C3C28
+0x0C3B08	0x0C3B0A	instrucao_remontada	continuação de 0x0C3B06
+0x0C3B0A	0x0C3B0C	instrucao_remontada	continuação de 0x0C3B08
+0x0C3B0C	0x0C3B10	instrucao_remontada	continuação de 0x0C3B0A
+0x0C3B5C	0x0C3B60	instrucao_remontada	slot 1 em $0C3C28
+0x0C3B60	0x0C3B66	instrucao_remontada	continuação de 0x0C3B5C
+0x0C3B66	0x0C3B68	instrucao_remontada	LEA em $0C3B5C carrega a continuação em A6 antes de BRA.L
+0x0C3B68	0x0C3B6C	instrucao_remontada	continuação de 0x0C3B66
+0x0C3B6C	0x0C3B6E	instrucao_remontada	continuação de 0x0C3B68
+0x0C3B6E	0x0C3B72	instrucao_remontada	continuação de 0x0C3B6C
+0x0C3B72	0x0C3B78	instrucao_remontada	continuação de 0x0C3B6E
+0x0C3B78	0x0C3B7E	instrucao_remontada	LEA em $0C3B6E carrega a continuação em A6 antes de BRA.L
+0x0C3B7E	0x0C3B82	instrucao_remontada	slots 3 e 4 em $0C3C28
+0x0C3B82	0x0C3B88	instrucao_remontada	continuação de 0x0C3B7E
+0x0C3C22	0x0C3C26	instrucao_remontada	fluxo de MOVEA.L em $0C3C20
+0x0C3C26	0x0C3C28	instrucao_remontada	continuação de 0x0C3C22
+0x0C3C28	0x0C3C44	tabela	$0C3AE0 carrega base e $0C3AE4 escala o índice. $0C3AE6 lê deslocamento de 32 bits e $0C3AEA salta com a base A5.
+0x0C3C44	0x0C3C54	tabela	$0C3BF0 carrega base e $0C3C12 escala o índice. $0C3C14 lê deslocamento de 32 bits e $0C3C18 chama o destino; slot inicial zero.
+0x0C3D34	0x0C3D38	instrucao_remontada	fluxo do LEA absoluto inicial em $0C3D2E
+0x0C3D38	0x0C3D3A	instrucao_remontada	continuação de 0x0C3D34
+0x0C3D3A	0x0C3D3E	instrucao_remontada	LEA em $0C3D28 instala continuação A3
+0x0C3D3E	0x0C3D40	instrucao_remontada	continuação de 0x0C3D3A
+0x0C3D40	0x0C3D44	instrucao_remontada	continuação de 0x0C3D3E
+0x0C3D44	0x0C3D46	instrucao_remontada	continuação de 0x0C3D40
+0x0C3D46	0x0C3D48	instrucao_remontada	continuação de 0x0C3D44
+0x0C4CCC	0x0C4CD0	instrucao_remontada	LEA em $0C4CC4 prepara continuação A1
+0x0C4CD0	0x0C4CD4	instrucao_remontada	continuação de 0x0C4CCC
+0x0C4CD4	0x0C4CD6	instrucao_remontada	LEA em $0C4CCC prepara continuação A1 antes do JMP
+0x0C4CD6	0x0C4CD8	instrucao_remontada	continuação de 0x0C4CD4
+0x0C4CD8	0x0C4CDA	instrucao_remontada	continuação de 0x0C4CD6
+0x0C4CDA	0x0C4CDC	instrucao_remontada	continuação de 0x0C4CD8
+0x0C4CDC	0x0C4CE0	instrucao_remontada	continuação de 0x0C4CDA
+0x0C4D10	0x0C4D14	instrucao_remontada	LEA em $0C4D08 prepara continuação A1
+0x0C4D14	0x0C4D18	instrucao_remontada	continuação de 0x0C4D10
+0x0C4D18	0x0C4D1A	instrucao_remontada	LEA em $0C4D10 prepara continuação A1 antes do JMP
+0x0C4D1A	0x0C4D1C	instrucao_remontada	continuação de 0x0C4D18
+0x0C4D1C	0x0C4D1E	instrucao_remontada	continuação de 0x0C4D1A
+0x0C4D1E	0x0C4D20	instrucao_remontada	continuação de 0x0C4D1C
+0x0C4D20	0x0C4D24	instrucao_remontada	continuação de 0x0C4D1E
+0x0C4D24	0x0C4D26	instrucao_remontada	continuação de 0x0C4D20
+0x0C4D26	0x0C4D28	instrucao_remontada	continuação de 0x0C4D24
+0x0C10EC	0x0C10EE	instrucao_remontada	Branch confirmou o JMP em $0C10EC.
+0x0C10EE	0x0C1106	tabela	Padrões de palavras longas lidos por MOVEM PC-relativo $0C0FF0/$0C10E2, em testes de memória de boot.
+0x0C1108	0x0C110E	instrucao_remontada	Vetor em $0C28A4 aponta para MOVEM que lê seis longwords em $0C11F6.
+0x0C11F4	0x0C11F6	instrucao_remontada	Branch confirmou o JMP em $0C11F4.
+0x0C11F6	0x0C120E	tabela	Padrões de palavras longas lidos por MOVEM PC-relativo $0C1108/$0C11EA, em testes de memória de boot.
+0x0C17A2	0x0C17B6	dados_estruturados	Registro usado em $0C1564–$0C156E. Word inicial fornece contagem DBRA e os bytes seguintes são enviados ao dispositivo.
+0x0C17B6	0x0C17BA	dados_estruturados	Registro usado em $0C1564–$0C156E. Word inicial fornece contagem DBRA e os bytes seguintes são enviados ao dispositivo.
+0x0C17BA	0x0C17C4	dados_estruturados	Registro usado em $0C1564–$0C156E. Word inicial fornece contagem DBRA e os bytes seguintes são enviados ao dispositivo.
+0x0C17C4	0x0C17CA	dados_estruturados	Registro usado em $0C1564–$0C156E. Word inicial fornece contagem DBRA e os bytes seguintes são enviados ao dispositivo.
+0x0C17CA	0x0C17DE	dados_estruturados	Registro usado em $0C1564–$0C156E. Word inicial fornece contagem DBRA e os bytes seguintes são enviados ao dispositivo.
+0x0C17DE	0x0C17E8	tabela	Pares de bytes lidos por $0C16B8/$0C16BC ou $0C16CA/$0C16CE. Primeiro byte negativo termina a leitura.
+0x0C17E8	0x0C17F2	tabela	Pares de bytes lidos por $0C16B8/$0C16BC ou $0C16CA/$0C16CE. Primeiro byte negativo termina a leitura.
+0x0C17F2	0x0C17F6	instrucao_remontada	Quarto vetor em $0C28C8 aponta a BSR.W de preparação.
+0x0C28BC	0x0C28D0	tabela	$0C2614 compara o índice com o limite em $0C28CC. $0C261C/$0C2E6A carregam base, os leitores somam longword relativa para obter destino.
+0x0C32B8	0x0C32E0	tabela	Bases carregadas em $0C3294/$0C32A2 e escolhidas pelo high word de D0. $0C32A6 lê longword indexada e $0C32AA a usa como deslocamento de JSR.
+0x0C3AE0	0x0C3AE4	instrucao_remontada	Carrega base da tabela usada pelo despacho e preserva o formato original do endereço.
+0x0C3BF0	0x0C3BFA	instrucao_remontada	Carrega base da tabela usada pelo despacho e preserva o formato original do endereço.
+0x0C2016	0x0C202A	instrucao_remontada	Igual a G3 $0C80C6. A6 recebe $0C202A e BRA.L segue para $0C2458, o mesmo destino do bloco anterior.
+0x0C23C0	0x0C23DC	instrucao_remontada	Igual a G3 $0C8470. Testa D6, grava estado 3 em A5+$1C4 e carrega retorno $0C23D6 em A6 antes de BRA.L para $0C129C.
+0x0C0106	0x0C0118	instrucao_remontada	Retorno por A1. Entrada $0C0108 recebe os ramos $0C00DA/$0C00E4/$0C00EE e prepara o bloco de parâmetros antes do trap.
+0x0C0128	0x0C012A	instrucao_remontada	Retorno por A1 após gravar o status em $0C0126.
+0x0C012A	0x0C012F	string	Cadeia Pascal .XPP antes da sequência em $0C0130, igual à G3 $0C635A. Consumidor exato em aberto.
+0x0C012F	0x0C0130	preenchimento	Byte zero alinha o início em $0C0130.
+0x0C0130	0x0C0144	instrucao_remontada	Igual à G3 $0C6360. Chama destino no ponteiro [$0B18]+2 e devolve status antes do JMP (A0). Entrada externa em aberto.
+0x0C0144	0x0C0146	zeros	Dois zeros após JMP (A0) e antes da próxima sequência zerada.
+0x0C0778	0x0C0780	zeros	Oito zeros entre RTS em $0C0776 e o primeiro registro de diagnóstico, também presentes na G3.
+0x0C0780	0x0C0798	dados_estruturados	Registro de seis palavras longas, mesmo formato dos registros em $0C07CA. Na G3 em $0C69C0 somente o segundo campo muda. Consumidor e semântica desse campo em aberto.
+0x0C0798	0x0C079C	dados_estruturados	Identificador final $FFFFFFFF também presente na G3 e no grupo que começa em $0C07CA.
+0x0C24FA	0x0C2514	tabela	Contagem 12 e offsets assinados de 16 bits relativos a $0C24FC. LEA $0C24D8, CMP.W pós-incremento $0C24DC e JMP por A2 em $0C24E6.
+0x0C2602	0x0C2606	instrucao_remontada	Destino do seletor 8 de $0C24FC.
+0x0C2656	0x0C2664	instrucao_remontada	Destino do seletor 9 de $0C24FC. LEA usa deslocamento e índice em A3 a partir do PC.
+0x0C2326	0x0C2336	tabela	Quatro offsets de 32 bits. LEA em $0C1EA4 e MOVE.L em $0C1EAE usam índice 31-D1. Os três offsets não nulos apontam para $0C2336, $0C237A e $0C2412. Comportamento para o quarto slot ainda em aberto.
+0x0C2336	0x0C2338	instrucao_remontada	Destino do primeiro offset da tabela em $0C2326.
+0x0C2FC0	0x0C2FC2	instrucao_remontada	Retorno por A5 após escrita no registrador em A2+$1E00.
+0x0C2FC2	0x0C2FDC	tabela	Doze pares de índice/valor de registrador. LEA $0C2F94 carrega a base, o laço $0C2F98–$0C2FA4 grava ambos os bytes na mesma porta; $FF encerra a leitura.
+0x0C2478	0x0C247C	instrucao_remontada	Troca A6 com A3 e salta por A6. BEQ em $0C2474 pode entrar direto no JMP.
+0x0C248A	0x0C248E	instrucao_remontada	Troca A6 com A5 e salta por A6. BEQ em $0C2486 pode entrar direto no JMP.
+0x0C248E	0x0C2492	string	Marca ASCII DONE após o JMP. Idêntica à G3 $0C853E. Leitor em aberto.
+0x0C2492	0x0C24A0	preenchimento	14 zeros até a entrada TestManager alinhada em $0C24A0.
+0x0C19F6	0x0C1A08	instrucao_remontada	Igual à G3 $0C7AA6. Assinatura $AAAA5555 permite JMP via A0 após carregar $0C19FC em A1. O caminho sem assinatura salta direto para $0C19FC.
+0x0C254C	0x0C2560	instrucao_remontada	Igual à G3 $0C85FC. LEA carrega $0C2552 em A6 e JMP transfere por A5. Continuação testa D6 e bits 29/28 de D7.
+0x0C3586	0x0C359A	instrucao_remontada	Entrada inicial do seletor 0 na tabela $0C34A6. Escreve USP, prepara A6 para $0C3594 e transfere para $0C0D9E.
+0x0C35D6	0x0C35DA	instrucao_remontada	Prólogo do seletor 7 na tabela $0C34A6.
+0x0C45A0	0x0C45AE	instrucao_remontada	Seletor 1 da tabela $0C34D2. Devolve o ponteiro de entrada em D0.
+0x0C45AE	0x0C45B0	preenchimento	Dois zeros entre o RTS e a entrada alinhada do seletor 2.
+0x0C4600	0x0C4610	instrucao_remontada	Seletor 5 da tabela $0C34D2. Devolve o campo +$468 do objeto de entrada.
+0x0C21AC	0x0C21B0	instrucao_remontada	PMOVE de configuração do registrador TC, remontado no modo 68030.
+0x0C269A	0x0C269E	instrucao_remontada	PMOVE lê TC para a pilha, remontado no modo 68030.
+0x0C26A6	0x0C26AA	instrucao_remontada	PMOVE carrega TC a partir da pilha, remontado no modo 68030.
+0x0C4E54	0x0C4E5A	instrucao_remontada	Queda de BNE em $0C4E52. ADDA.L soma $10000. As palavras zero em $0C4E58 pertencem ao imediato.
+0x0C026E	0x0C0273	string	Cadeia Pascal .MPP, 4 caracteres. Leitor em aberto.
+0x0C0273	0x0C0274	dados_estruturados	Byte $20 após a primeira cadeia Pascal, preservado.
+0x0C0274	0x0C0279	string	Cadeia Pascal .ATP, 4 caracteres. Leitor em aberto.
+0x0C0279	0x0C027A	dados_estruturados	Byte $20 após a segunda cadeia Pascal, preservado.
+0x0C0460	0x0C0469	metadados	Nome de depuração MPW, $88 para oito caracteres PLStrCmp, após o último BRA da rotina.
+0x0C0469	0x0C0470	preenchimento	Zeros até próxima rotina alinhada.
+0x0C049B	0x0C04A0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C0505	0x0C0510	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C0563	0x0C0570	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C05CD	0x0C05D0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C05ED	0x0C05F0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C0649	0x0C0650	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C0665	0x0C0670	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C069C	0x0C06A0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C06B9	0x0C06C0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C073C	0x0C0740	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C075E	0x0C0760	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C08A6	0x0C08AA	dados_estruturados	Marcador $FFFFFFFF imediatamente após a lista de registros de placas de diagnóstico.
+0x0C08AA	0x0C08B2	zeros	Oito bytes nulos após o marcador de fim da lista.
+0x0C457C	0x0C4580	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0C4FEA	0x0C4FF0	preenchimento	Lacuna zerada que termina no próximo limite de 16 bytes.
+0x0BFFC6	0x0C0014	instrucao_remontada	Dez entradas de instrução MOVE.W e BRA, validadas byte a byte. cada entrada carrega um seletor e converge para $0C0130 ou $0C0090. Chamadores individuais em aberto.
+0x0C4B7E	0x0C4B80	preenchimento	Dois zeros antes do bloco alinhado em $0C4B80.
+0x0C4B80	0x0C4B8C	instrucao_remontada	LEA prepara A6 e BRA.L chega a $0C4B8C, que retorna por A6 ao RTS. Entrada externa em aberto.
+0x0C4DCA	0x0C4DCC	instrucao_remontada	O BNE.L em $0C4DBA chega ao retorno JMP (A1). A1 é preparado em $0C4CF0 para retomar em $0C4CF8.
+0x0C4DCC	0x0C4DD6	dados_estruturados	Cinco palavras de 16 bits com valores $000A, $001A, $002A, $003A e $004A após JMP. Função e leitor em aberto.
+0x0C08B2	0x0C08B4	residuo_sem_consumidor	Palavra $2000 imediatamente antes de DiagnosticBootVectors. A sequência de $0C0888 a $0C08B4 coincide com a G3 em $0C6AC8. Função e leitor da palavra em aberto.

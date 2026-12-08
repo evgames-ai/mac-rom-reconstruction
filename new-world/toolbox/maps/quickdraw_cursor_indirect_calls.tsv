@@ -1,0 +1,5 @@
+call_site	pointer_load	pointer_field	argument	postcall	status
+0x0A52C6	0x0A52C2	A4+0x08	A4 na pilha	limpa bit 0 em A4+0x1B	valor do callback depende do registro em execução
+0x0A5416	0x0A5412	A4+0x08	A4 na pilha	limpa bit 0 em A4+0x1B	valor do callback depende do registro em execução
+0x0A547A	0x0A5476	A4+0x08	A4 na pilha	limpa bit 0 em A4+0x1B	valor do callback depende do registro em execução
+0x0A5D76	0x0A5D72	A4+0x08	A4 na pilha	limpa bit 0 em A4+0x1B	valor do callback depende do registro em execução

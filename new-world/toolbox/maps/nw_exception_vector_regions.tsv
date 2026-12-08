@@ -1,0 +1,274 @@
+start	end_exclusive	classification	evidence
+0x300000	0x300034	instrucao_remontada	Dispatcher de desempenho local, contrato SPRG2/3 e seleção de handler; reaparece nas referências do vetor $F00.
+0x300034	0x300080	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300080	0x300084	estrutura	Literal $0000D000 no offset $80 do prólogo; mesmo valor em PPCExceptionTable.s, consumidor não identificado.
+0x300084	0x300100	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300100	0x30014C	instrucao_remontada	Entradas duplas do reset em $300100/$300104 e ramo condicional para RTASFairyDust.
+0x30014C	0x300150	estrutura	Identificador inline do vetor reset à continuação LR do BLRL em $300148.
+0x300150	0x300190	instrucao_remontada	Entradas duplas do reset em $300100/$300104 e ramo condicional para RTASFairyDust.
+0x300190	0x300194	estrutura	Identificador inline do vetor reset em sua entrada alternativa.
+0x300194	0x300198	instrucao_remontada	Entradas duplas do reset em $300100/$300104 e ramo condicional para RTASFairyDust.
+0x300198	0x300200	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300200	0x300224	instrucao_remontada	Macro Vanilla do vetor $0200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300224	0x300228	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300228	0x300240	instrucao_remontada	Macro Vanilla do vetor $0200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300240	0x300244	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300244	0x300248	instrucao_remontada	Macro Vanilla do vetor $0200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300248	0x300300	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300300	0x300324	instrucao_remontada	Macro Vanilla do vetor $0300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300324	0x300328	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300328	0x300340	instrucao_remontada	Macro Vanilla do vetor $0300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300340	0x300344	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300344	0x300348	instrucao_remontada	Macro Vanilla do vetor $0300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300348	0x300400	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300400	0x300424	instrucao_remontada	Macro Vanilla do vetor $0400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300424	0x300428	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300428	0x300440	instrucao_remontada	Macro Vanilla do vetor $0400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300440	0x300444	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300444	0x300448	instrucao_remontada	Macro Vanilla do vetor $0400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300448	0x300500	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300500	0x300524	instrucao_remontada	Macro Vanilla do vetor $0500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300524	0x300528	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300528	0x300540	instrucao_remontada	Macro Vanilla do vetor $0500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300540	0x300544	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300544	0x300548	instrucao_remontada	Macro Vanilla do vetor $0500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300548	0x300600	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300600	0x300624	instrucao_remontada	Macro Vanilla do vetor $0600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300624	0x300628	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300628	0x300640	instrucao_remontada	Macro Vanilla do vetor $0600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300640	0x300644	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300644	0x300648	instrucao_remontada	Macro Vanilla do vetor $0600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300648	0x300700	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300700	0x300724	instrucao_remontada	Macro Vanilla do vetor $0700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300724	0x300728	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300728	0x300740	instrucao_remontada	Macro Vanilla do vetor $0700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300740	0x300744	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300744	0x300748	instrucao_remontada	Macro Vanilla do vetor $0700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300748	0x300800	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300800	0x300824	instrucao_remontada	Macro Vanilla do vetor $0800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300824	0x300828	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300828	0x300840	instrucao_remontada	Macro Vanilla do vetor $0800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300840	0x300844	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300844	0x300848	instrucao_remontada	Macro Vanilla do vetor $0800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300848	0x300900	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300900	0x300924	instrucao_remontada	Macro Vanilla do vetor $0900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300924	0x300928	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300928	0x300940	instrucao_remontada	Macro Vanilla do vetor $0900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300940	0x300944	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300944	0x300948	instrucao_remontada	Macro Vanilla do vetor $0900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300948	0x300A00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300A00	0x300A24	instrucao_remontada	Macro Vanilla do vetor $0A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300A24	0x300A28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300A28	0x300A40	instrucao_remontada	Macro Vanilla do vetor $0A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300A40	0x300A44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300A44	0x300A48	instrucao_remontada	Macro Vanilla do vetor $0A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300A48	0x300B00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300B00	0x300B24	instrucao_remontada	Macro Vanilla do vetor $0B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300B24	0x300B28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300B28	0x300B40	instrucao_remontada	Macro Vanilla do vetor $0B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300B40	0x300B44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300B44	0x300B48	instrucao_remontada	Macro Vanilla do vetor $0B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300B48	0x300C00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300C00	0x300C24	instrucao_remontada	Macro Vanilla do vetor $0C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300C24	0x300C28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300C28	0x300C40	instrucao_remontada	Macro Vanilla do vetor $0C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300C40	0x300C44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300C44	0x300C48	instrucao_remontada	Macro Vanilla do vetor $0C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300C48	0x300D00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300D00	0x300D24	instrucao_remontada	Macro Vanilla do vetor $0D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300D24	0x300D28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300D28	0x300D40	instrucao_remontada	Macro Vanilla do vetor $0D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300D40	0x300D44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300D44	0x300D48	instrucao_remontada	Macro Vanilla do vetor $0D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300D48	0x300E00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300E00	0x300E24	instrucao_remontada	Macro Vanilla do vetor $0E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300E24	0x300E28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300E28	0x300E40	instrucao_remontada	Macro Vanilla do vetor $0E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300E40	0x300E44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x300E44	0x300E48	instrucao_remontada	Macro Vanilla do vetor $0E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x300E48	0x300F00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300F00	0x300F0C	instrucao_remontada	Vetor de monitor de desempenho $F00; salta ao dispatcher em $300000.
+0x300F0C	0x300F20	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x300F20	0x300F2C	instrucao_remontada	Vetor de monitor de desempenho $F20; salta ao dispatcher em $300000.
+0x300F2C	0x301000	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301000	0x3010B8	instrucao_remontada	Tratador TLB de implementação 603; percorre hash primário/secundário e executa RFI ou encadeia ao vetor de storage.
+0x3010B8	0x301100	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301100	0x301178	instrucao_remontada	Tratador TLB de implementação 603; percorre hash primário/secundário e executa RFI ou encadeia ao vetor de storage.
+0x301178	0x301200	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301200	0x3012E8	instrucao_remontada	Tratador TLB de implementação 603; percorre hash primário/secundário e executa RFI ou encadeia ao vetor de storage.
+0x3012E8	0x301300	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301300	0x301324	instrucao_remontada	Macro Vanilla do vetor $1300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301324	0x301328	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301328	0x301340	instrucao_remontada	Macro Vanilla do vetor $1300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301340	0x301344	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301344	0x301348	instrucao_remontada	Macro Vanilla do vetor $1300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301348	0x301400	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301400	0x301424	instrucao_remontada	Macro Vanilla do vetor $1400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301424	0x301428	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301428	0x301440	instrucao_remontada	Macro Vanilla do vetor $1400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301440	0x301444	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301444	0x301448	instrucao_remontada	Macro Vanilla do vetor $1400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301448	0x301500	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301500	0x301524	instrucao_remontada	Macro Vanilla do vetor $1500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301524	0x301528	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301528	0x301540	instrucao_remontada	Macro Vanilla do vetor $1500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301540	0x301544	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301544	0x301548	instrucao_remontada	Macro Vanilla do vetor $1500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301548	0x301600	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301600	0x301624	instrucao_remontada	Macro Vanilla do vetor $1600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301624	0x301628	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301628	0x301640	instrucao_remontada	Macro Vanilla do vetor $1600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301640	0x301644	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301644	0x301648	instrucao_remontada	Macro Vanilla do vetor $1600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301648	0x301700	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301700	0x301724	instrucao_remontada	Macro Vanilla do vetor $1700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301724	0x301728	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301728	0x301740	instrucao_remontada	Macro Vanilla do vetor $1700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301740	0x301744	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301744	0x301748	instrucao_remontada	Macro Vanilla do vetor $1700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301748	0x301800	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301800	0x301824	instrucao_remontada	Macro Vanilla do vetor $1800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301824	0x301828	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301828	0x301840	instrucao_remontada	Macro Vanilla do vetor $1800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301840	0x301844	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301844	0x301848	instrucao_remontada	Macro Vanilla do vetor $1800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301848	0x301900	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301900	0x301924	instrucao_remontada	Macro Vanilla do vetor $1900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301924	0x301928	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301928	0x301940	instrucao_remontada	Macro Vanilla do vetor $1900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301940	0x301944	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301944	0x301948	instrucao_remontada	Macro Vanilla do vetor $1900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301948	0x301A00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301A00	0x301A24	instrucao_remontada	Macro Vanilla do vetor $1A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301A24	0x301A28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301A28	0x301A40	instrucao_remontada	Macro Vanilla do vetor $1A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301A40	0x301A44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301A44	0x301A48	instrucao_remontada	Macro Vanilla do vetor $1A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301A48	0x301B00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301B00	0x301B24	instrucao_remontada	Macro Vanilla do vetor $1B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301B24	0x301B28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301B28	0x301B40	instrucao_remontada	Macro Vanilla do vetor $1B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301B40	0x301B44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301B44	0x301B48	instrucao_remontada	Macro Vanilla do vetor $1B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301B48	0x301C00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301C00	0x301C24	instrucao_remontada	Macro Vanilla do vetor $1C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301C24	0x301C28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301C28	0x301C40	instrucao_remontada	Macro Vanilla do vetor $1C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301C40	0x301C44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301C44	0x301C48	instrucao_remontada	Macro Vanilla do vetor $1C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301C48	0x301D00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301D00	0x301D24	instrucao_remontada	Macro Vanilla do vetor $1D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301D24	0x301D28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301D28	0x301D40	instrucao_remontada	Macro Vanilla do vetor $1D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301D40	0x301D44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301D44	0x301D48	instrucao_remontada	Macro Vanilla do vetor $1D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301D48	0x301E00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301E00	0x301E24	instrucao_remontada	Macro Vanilla do vetor $1E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301E24	0x301E28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301E28	0x301E40	instrucao_remontada	Macro Vanilla do vetor $1E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301E40	0x301E44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301E44	0x301E48	instrucao_remontada	Macro Vanilla do vetor $1E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301E48	0x301F00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x301F00	0x301F24	instrucao_remontada	Macro Vanilla do vetor $1F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301F24	0x301F28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301F28	0x301F40	instrucao_remontada	Macro Vanilla do vetor $1F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301F40	0x301F44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x301F44	0x301F48	instrucao_remontada	Macro Vanilla do vetor $1F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x301F48	0x302000	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302000	0x302024	instrucao_remontada	Macro Vanilla do vetor $2000; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302024	0x302028	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302028	0x302040	instrucao_remontada	Macro Vanilla do vetor $2000; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302040	0x302044	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302044	0x302048	instrucao_remontada	Macro Vanilla do vetor $2000; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302048	0x302100	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302100	0x302124	instrucao_remontada	Macro Vanilla do vetor $2100; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302124	0x302128	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302128	0x302140	instrucao_remontada	Macro Vanilla do vetor $2100; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302140	0x302144	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302144	0x302148	instrucao_remontada	Macro Vanilla do vetor $2100; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302148	0x302200	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302200	0x302224	instrucao_remontada	Macro Vanilla do vetor $2200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302224	0x302228	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302228	0x302240	instrucao_remontada	Macro Vanilla do vetor $2200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302240	0x302244	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302244	0x302248	instrucao_remontada	Macro Vanilla do vetor $2200; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302248	0x302300	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302300	0x302324	instrucao_remontada	Macro Vanilla do vetor $2300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302324	0x302328	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302328	0x302340	instrucao_remontada	Macro Vanilla do vetor $2300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302340	0x302344	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302344	0x302348	instrucao_remontada	Macro Vanilla do vetor $2300; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302348	0x302400	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302400	0x302424	instrucao_remontada	Macro Vanilla do vetor $2400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302424	0x302428	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302428	0x302440	instrucao_remontada	Macro Vanilla do vetor $2400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302440	0x302444	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302444	0x302448	instrucao_remontada	Macro Vanilla do vetor $2400; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302448	0x302500	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302500	0x302524	instrucao_remontada	Macro Vanilla do vetor $2500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302524	0x302528	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302528	0x302540	instrucao_remontada	Macro Vanilla do vetor $2500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302540	0x302544	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302544	0x302548	instrucao_remontada	Macro Vanilla do vetor $2500; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302548	0x302600	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302600	0x302624	instrucao_remontada	Macro Vanilla do vetor $2600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302624	0x302628	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302628	0x302640	instrucao_remontada	Macro Vanilla do vetor $2600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302640	0x302644	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302644	0x302648	instrucao_remontada	Macro Vanilla do vetor $2600; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302648	0x302700	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302700	0x302724	instrucao_remontada	Macro Vanilla do vetor $2700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302724	0x302728	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302728	0x302740	instrucao_remontada	Macro Vanilla do vetor $2700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302740	0x302744	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302744	0x302748	instrucao_remontada	Macro Vanilla do vetor $2700; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302748	0x302800	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302800	0x302824	instrucao_remontada	Macro Vanilla do vetor $2800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302824	0x302828	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302828	0x302840	instrucao_remontada	Macro Vanilla do vetor $2800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302840	0x302844	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302844	0x302848	instrucao_remontada	Macro Vanilla do vetor $2800; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302848	0x302900	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302900	0x302924	instrucao_remontada	Macro Vanilla do vetor $2900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302924	0x302928	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302928	0x302940	instrucao_remontada	Macro Vanilla do vetor $2900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302940	0x302944	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302944	0x302948	instrucao_remontada	Macro Vanilla do vetor $2900; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302948	0x302A00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302A00	0x302A24	instrucao_remontada	Macro Vanilla do vetor $2A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302A24	0x302A28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302A28	0x302A40	instrucao_remontada	Macro Vanilla do vetor $2A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302A40	0x302A44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302A44	0x302A48	instrucao_remontada	Macro Vanilla do vetor $2A00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302A48	0x302B00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302B00	0x302B24	instrucao_remontada	Macro Vanilla do vetor $2B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302B24	0x302B28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302B28	0x302B40	instrucao_remontada	Macro Vanilla do vetor $2B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302B40	0x302B44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302B44	0x302B48	instrucao_remontada	Macro Vanilla do vetor $2B00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302B48	0x302C00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302C00	0x302C24	instrucao_remontada	Macro Vanilla do vetor $2C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302C24	0x302C28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302C28	0x302C40	instrucao_remontada	Macro Vanilla do vetor $2C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302C40	0x302C44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302C44	0x302C48	instrucao_remontada	Macro Vanilla do vetor $2C00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302C48	0x302D00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302D00	0x302D24	instrucao_remontada	Macro Vanilla do vetor $2D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302D24	0x302D28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302D28	0x302D40	instrucao_remontada	Macro Vanilla do vetor $2D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302D40	0x302D44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302D44	0x302D48	instrucao_remontada	Macro Vanilla do vetor $2D00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302D48	0x302E00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302E00	0x302E24	instrucao_remontada	Macro Vanilla do vetor $2E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302E24	0x302E28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302E28	0x302E40	instrucao_remontada	Macro Vanilla do vetor $2E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302E40	0x302E44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302E44	0x302E48	instrucao_remontada	Macro Vanilla do vetor $2E00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302E48	0x302F00	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x302F00	0x302F24	instrucao_remontada	Macro Vanilla do vetor $2F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302F24	0x302F28	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302F28	0x302F40	instrucao_remontada	Macro Vanilla do vetor $2F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302F40	0x302F44	estrutura	Identificador inline do vetor, referenciado pela continuação LR do BLRL.
+0x302F44	0x302F48	instrucao_remontada	Macro Vanilla do vetor $2F00; destinos internos +8/+44 e LWZ da tabela de SPRG3.
+0x302F48	0x303000	zeros	Preenchimento zero até o próximo vetor ou entrada.
+0x303364	0x303368	instrucao_remontada	Retorno/chamada PowerPC de RTASFairyDust ou rotina subsequente.

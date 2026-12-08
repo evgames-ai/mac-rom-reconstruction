@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x0A0B60	0x0A0B64	decoded_size	0x1A1D bytes; matches the decoded PICT v1 size field
+0x0A0B64	0x0A0B66	stream_offset	0x12 relative to 0x0A0B64; OverPatch.a GetPictureHandle uses ADDA.W
+0x0A0B66	0x0A0B76	dictionary	16 bytes addressed by a four-bit index from the signed five-bit code
+0x0A0B76	0x0A2103	compressed_pict	44129 stream bits decode to a complete 324x300 PICT v1 with five PackBitsRect bands; the last byte carries one stream bit
+0x0A2103	0x0A2106	unknown_trailer	0xB80005 follows the encoded picture; seven low bits of 0x0A2102 also lie outside decoding
+0x0A2106	0x0AA9C0	zero_run	Contiguous zero bytes through next nonzero byte at exclusive end

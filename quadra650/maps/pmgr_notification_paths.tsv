@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x08A144	0x08A148	instrucao_remontada	$08A114–$08A122 instala este callback no campo nmResp do bloco apresentado a NMInstall.
+0x08A148	0x08A14A	trap_line_a	NMRemove ($A05F).
+0x08A14A	0x08A156	instrucao_remontada	Limpa o bit 3 marcado em $08A0EE e retorna pelo endereço retirado da pilha em A1.
+0x08A156	0x08A15C	tabela	$08A180 limita o seletor a 0–2. $08A186 lê uma das três words e $08A18A salta ao destino relativo à base.

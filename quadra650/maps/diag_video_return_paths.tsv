@@ -1,0 +1,31 @@
+start	end_exclusive	classification	evidence
+0x04961C	0x04961E	instrucao_remontada	LEA em $049614 registra continuação em A6 antes de JMP
+0x04961E	0x049620	instrucao_remontada	fallthrough from 0x04961c
+0x049620	0x049624	instrucao_remontada	fallthrough from 0x04961e
+0x049624	0x049628	instrucao_remontada	fallthrough from 0x049620
+0x049628	0x04962C	instrucao_remontada	continuacao carregada em $049620 antes do salto $049624
+0x04962C	0x04962E	instrucao_remontada	fallthrough from 0x049628
+0x049632	0x049636	instrucao_remontada	direct edge from 0x04962c
+0x049636	0x04963A	instrucao_remontada	fallthrough from 0x049632
+0x04963A	0x04963C	instrucao_remontada	continuacao carregada em $049632 antes do salto $049636
+0x04963C	0x04963E	instrucao_remontada	fallthrough from 0x04963a
+0x04963E	0x049642	instrucao_remontada	fallthrough from 0x04963c
+0x049642	0x049644	instrucao_remontada	fallthrough from 0x04963e
+0x049644	0x049646	instrucao_remontada	fallthrough from 0x049642
+0x049646	0x04964A	instrucao_remontada	fallthrough from 0x049644
+0x04964A	0x04964C	instrucao_remontada	fallthrough from 0x049646
+0x04964C	0x04964E	instrucao_remontada	direct edge from 0x049642
+0x04964E	0x049650	instrucao_remontada	fallthrough from 0x04964c
+0x049650	0x049652	instrucao_remontada	direct edge from 0x04963c
+0x049652	0x049654	instrucao_remontada	fallthrough from 0x049650
+0x049654	0x049656	instrucao_remontada	fallthrough from 0x049652
+0x049656	0x04965A	instrucao_remontada	fallthrough from 0x049654
+0x04965A	0x04965E	instrucao_remontada	fallthrough from 0x049656
+0x04965E	0x049660	instrucao_remontada	continuacao carregada em $049656 antes do salto $04965A
+0x049660	0x049662	instrucao_remontada	fallthrough from 0x04965e
+0x049662	0x049664	instrucao_remontada	direct edge from 0x049624
+0x049664	0x049666	instrucao_remontada	fallthrough from 0x049662
+0x049666	0x049668	instrucao_remontada	fallthrough from 0x049664
+0x049668	0x04966C	instrucao_remontada	fallthrough from 0x049666
+0x04966C	0x04966E	instrucao_remontada	fallthrough from 0x049668
+0x04962E	0x049632	constante	MOVE.L PC-relativo em $049628 carrega -1; BRA em $04962C contorna o operando

@@ -1,0 +1,98 @@
+instruction	destination	decoded_operand	status
+0x002BF6	0x002C22	beq.b $2c22	novo destino
+0x002C04	0x002C22	beq.b $2c22	novo destino
+0x002C0E	0x002C1C	beq.b $2c1c	novo destino
+0x002C16	0x002C22	beq.b $2c22	novo destino
+0x002C1A	0x002C22	bra.b $2c22	novo destino
+0x002C20	0x002BFE	bne.b $2bfe	novo destino
+0x008492	0x00A550	fbf.l $a550	destino já mapeado
+0x0084A0	0x00A4B2	fbf.l $a4b2	destino já mapeado
+0x0087E6	0x0087F2	bne.w $87f2	novo destino
+0x0088AE	0x008902	beq.b $8902	novo destino
+0x008A28	0x008902	beq.w $8902	novo destino
+0x009F60	0x009F98	beq.b $9f98	novo destino
+0x009F6E	0x009F92	beq.b $9f92	novo destino
+0x009F74	0x009F92	beq.b $9f92	novo destino
+0x009F96	0x009F68	bne.b $9f68	novo destino
+0x00A218	0x00A246	beq.b $a246	novo destino
+0x00A230	0x00A246	beq.b $a246	novo destino
+0x00A236	0x00A23A	bgt.b $a23a	novo destino
+0x00A248	0x00A240	bra.b $a240	novo destino
+0x01281E	0x01470A	bsr.w $1470a	destino já mapeado
+0x013E82	0x013E58	bsr.b $13e58	destino já mapeado
+0x013E9A	0x013EA4	bne.b $13ea4	novo destino
+0x013EA2	0x013EBC	bne.b $13ebc	novo destino
+0x013EAA	0x013EFA	bsr.b $13efa	novo destino
+0x013EAC	0x013F34	bsr.w $13f34	novo destino
+0x013EB0	0x013EBC	bne.b $13ebc	novo destino
+0x013ED0	0x013EDA	bne.b $13eda	novo destino
+0x013ED8	0x013EF4	bne.b $13ef4	novo destino
+0x013EE2	0x013EFA	bsr.b $13efa	novo destino
+0x013EE8	0x013EFA	bsr.b $13efa	novo destino
+0x013F04	0x013F22	bra.b $13f22	novo destino
+0x013F14	0x013F22	bne.b $13f22	novo destino
+0x013F1A	0x013F22	beq.b $13f22	novo destino
+0x013F24	0x013F06	bne.b $13f06	novo destino
+0x013F32	0x013F38	bra.b $13f38	novo destino
+0x013F60	0x013F78	bne.b $13f78	novo destino
+0x013F62	0x013F2E	bsr.b $13f2e	novo destino
+0x013F64	0x013F78	bne.b $13f78	novo destino
+0x013F6C	0x0083E8	bsr.l $83e8	destino já mapeado
+0x0158A4	0x0158C2	bne.b $158c2	novo destino
+0x0158C0	0x01591C	bra.b $1591c	novo destino
+0x0158DE	0x0158F0	beq.b $158f0	novo destino
+0x0158F0	0x0158D4	dbra d0, $158d4	novo destino
+0x015900	0x01591C	beq.b $1591c	novo destino
+0x0711C8	0x071D90	bsr.w $71d90	destino já mapeado
+0x081058	0x0810B0	bne.b $810b0	novo destino
+0x081066	0x08107E	bne.b $8107e	novo destino
+0x081070	0x081086	bne.b $81086	novo destino
+0x081078	0x081086	bne.b $81086	novo destino
+0x081084	0x081096	bra.b $81096	novo destino
+0x08108C	0x081096	bne.b $81096	novo destino
+0x0810AA	0x0810B0	bne.b $810b0	novo destino
+0x0810AC	0x081060	dbra d6, $81060	novo destino
+0x0810D2	0x081124	beq.b $81124	novo destino
+0x0810EE	0x081120	ble.b $81120	novo destino
+0x08110C	0x081114	beq.b $81114	novo destino
+0x081112	0x081124	bra.b $81124	novo destino
+0x081124	0x081042	bsr.w $81042	novo destino
+0x08112A	0x081136	ble.b $81136	novo destino
+0x081138	0x08113E	beq.b $8113e	novo destino
+0x081166	0x08118C	beq.b $8118c	novo destino
+0x08119C	0x081274	blt.w $81274	novo destino
+0x0811CC	0x081260	beq.w $81260	novo destino
+0x0811D4	0x08121C	beq.b $8121c	novo destino
+0x0811DC	0x0812A8	bne.w $812a8	novo destino
+0x0811E4	0x0812A8	bne.w $812a8	novo destino
+0x08121A	0x08127C	bra.b $8127c	novo destino
+0x081222	0x0812A8	bne.w $812a8	novo destino
+0x08122C	0x0812A8	bne.b $812a8	novo destino
+0x081230	0x081A26	jsr $81a26(pc)	novo destino
+0x081240	0x0812A8	bne.b $812a8	novo destino
+0x08125C	0x0812A8	bne.b $812a8	novo destino
+0x08125E	0x08127C	bra.b $8127c	novo destino
+0x081266	0x0812A8	bne.b $812a8	novo destino
+0x081270	0x0812A8	bne.b $812a8	novo destino
+0x081272	0x08127C	bra.b $8127c	novo destino
+0x08127A	0x0812A8	bne.b $812a8	novo destino
+0x081288	0x0812A8	beq.b $812a8	novo destino
+0x08129A	0x0812A8	bne.b $812a8	novo destino
+0x08182C	0x0818D6	beq.w $818d6	novo destino
+0x08184A	0x0818D0	beq.w $818d0	novo destino
+0x081868	0x0818C0	beq.b $818c0	novo destino
+0x08186E	0x081888	bne.b $81888	novo destino
+0x08187A	0x081882	beq.b $81882	novo destino
+0x081884	0x081870	bne.b $81870	novo destino
+0x081886	0x0818D6	bra.b $818d6	novo destino
+0x081898	0x0818B8	beq.b $818b8	novo destino
+0x0818AC	0x0818B8	beq.b $818b8	novo destino
+0x0818B0	0x0818B8	beq.b $818b8	novo destino
+0x0818BA	0x08188E	bne.b $8188e	novo destino
+0x0818BE	0x0818D6	bra.b $818d6	novo destino
+0x0818CC	0x0818C0	bgt.b $818c0	novo destino
+0x0818CE	0x0818D6	bra.b $818d6	novo destino
+0x083000	0x083036	beq.b $83036	novo destino
+0x083016	0x083034	bne.b $83034	novo destino
+0x083026	0x083034	beq.b $83034	novo destino
+0x0B1964	0x0B1968	beq.b $b1968	novo destino

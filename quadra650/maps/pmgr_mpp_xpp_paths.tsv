@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x0895C8	0x0895D0	instrucao_remontada	Inicializa ioRefNum para -10 como em $089606. A entrada externa segue sem confirmação.
+0x0895D0	0x0895D2	trap_line_a	Close ($A001).
+0x0895D2	0x0895E4	instrucao_remontada	Retorno da primeira rotina e montagem do bloco de parâmetros da segunda para a string Pascal .XPP em $08ABF6, também usada em $0895EE. Entradas externas ainda sem confirmação.
+0x0895E4	0x0895E8	trap_line_a	Open ($A000), seguido de Close ($A001).
+0x0895E8	0x0895EC	instrucao_remontada	Testa o status de Close e retorna.
+0x08ABF0	0x08ABF5	string	Nome Pascal .MPP com comprimento 4. LEA $08961C aponta para a string e $089620 preenche ioNamePtr antes de Open.
+0x08ABF6	0x08ABFB	string	Nome Pascal .XPP com comprimento 4. Referências em $0895D8, $0895EE e $089696.

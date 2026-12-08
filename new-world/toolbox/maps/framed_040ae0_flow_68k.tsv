@@ -1,0 +1,90 @@
+instruction	destination	decoded_operand	status
+0x040AFE	0x040B06	beq.b $40b06	novo destino
+0x040B12	0x040B3A	beq.b $40b3a	novo destino
+0x040B18	0x040B3A	bgt.b $40b3a	novo destino
+0x040B1C	0x040B3A	beq.b $40b3a	novo destino
+0x040B22	0x040B2C	bne.b $40b2c	novo destino
+0x040B2A	0x040B3A	beq.b $40b3a	novo destino
+0x040B30	0x043136	jsr $43136(pc)	destino já mapeado
+0x040B38	0x040B44	beq.b $40b44	novo destino
+0x040B40	0x040EB8	bra.w $40eb8	novo destino
+0x040BAC	0x040BEC	beq.b $40bec	novo destino
+0x040BB6	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040BBE	0x040BDE	bne.b $40bde	novo destino
+0x040BC4	0x040BDE	beq.b $40bde	novo destino
+0x040BD0	0x040D5C	bne.w $40d5c	novo destino
+0x040BDA	0x040D5C	bge.w $40d5c	novo destino
+0x040BE4	0x040D5C	beq.w $40d5c	novo destino
+0x040BEE	0x0434DA	jsr $434da(pc)	destino já mapeado
+0x040BF6	0x040C18	beq.b $40c18	novo destino
+0x040BFE	0x040C08	bne.b $40c08	novo destino
+0x040C06	0x040C18	beq.b $40c18	novo destino
+0x040C0C	0x0408E0	jsr $408e0(pc)	destino já mapeado
+0x040C14	0x040D5C	bne.w $40d5c	novo destino
+0x040C1C	0x040C4C	bne.b $40c4c	novo destino
+0x040C22	0x040C2C	beq.b $40c2c	novo destino
+0x040C2A	0x040C2E	bra.b $40c2e	novo destino
+0x040C3E	0x04251A	jsr $4251a(pc)	destino já mapeado
+0x040C48	0x040D5C	bne.w $40d5c	novo destino
+0x040C50	0x040C82	beq.b $40c82	novo destino
+0x040C54	0x0434DA	jsr $434da(pc)	destino já mapeado
+0x040C5C	0x040C82	bne.b $40c82	novo destino
+0x040C68	0x04249C	jsr $4249c(pc)	destino já mapeado
+0x040C6E	0x040D5C	bne.w $40d5c	novo destino
+0x040C7A	0x040C82	beq.b $40c82	novo destino
+0x040C8C	0x040D42	beq.w $40d42	novo destino
+0x040C98	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040CA0	0x040CB4	bne.b $40cb4	novo destino
+0x040CA6	0x040D5C	bne.w $40d5c	novo destino
+0x040CB0	0x040D5C	bge.w $40d5c	novo destino
+0x040CBC	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040CC8	0x040D22	beq.b $40d22	novo destino
+0x040CCE	0x040CFC	beq.b $40cfc	novo destino
+0x040CD4	0x040D42	bne.b $40d42	novo destino
+0x040CDE	0x040D42	beq.b $40d42	novo destino
+0x040CE6	0x040D42	beq.b $40d42	novo destino
+0x040CEE	0x040D42	beq.b $40d42	novo destino
+0x040CF4	0x040D5C	bne.b $40d5c	novo destino
+0x040D00	0x040D22	bne.b $40d22	novo destino
+0x040D0A	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040D12	0x040D22	bne.b $40d22	novo destino
+0x040D18	0x040D5C	bne.b $40d5c	novo destino
+0x040D20	0x040D5C	bge.b $40d5c	novo destino
+0x040D2A	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040D32	0x040D42	bne.b $40d42	novo destino
+0x040D38	0x040D5C	bne.b $40d5c	novo destino
+0x040D40	0x040D5C	bge.b $40d5c	novo destino
+0x040D4C	0x040D5C	beq.b $40d5c	novo destino
+0x040D56	0x040490	jsr $40490(pc)	destino já mapeado
+0x040D62	0x040DA0	bge.b $40da0	novo destino
+0x040D68	0x040DA0	bne.b $40da0	novo destino
+0x040D6E	0x040DA0	beq.b $40da0	novo destino
+0x040D7A	0x040DA0	bne.b $40da0	novo destino
+0x040D8A	0x03FF80	jsr $3ff80(pc)	destino já mapeado
+0x040D98	0x040DA0	beq.b $40da0	novo destino
+0x040DA6	0x040E36	bge.w $40e36	novo destino
+0x040DAE	0x040E36	bne.w $40e36	novo destino
+0x040DB6	0x040E36	beq.b $40e36	novo destino
+0x040DBE	0x040E36	beq.b $40e36	novo destino
+0x040DC6	0x040E36	beq.b $40e36	novo destino
+0x040DD8	0x040840	jsr $40840(pc)	destino já mapeado
+0x040DE8	0x040E20	beq.b $40e20	novo destino
+0x040DF0	0x040E20	bge.b $40e20	novo destino
+0x040DF6	0x040E20	bne.b $40e20	novo destino
+0x040E0E	0x040E14	beq.b $40e14	novo destino
+0x040E12	0x040E16	bra.b $40e16	novo destino
+0x040E18	0x0405F0	jsr $405f0(pc)	destino já mapeado
+0x040E28	0x040E30	beq.b $40e30	novo destino
+0x040E3A	0x040A60	jsr $40a60(pc)	destino já mapeado
+0x040E44	0x040E4A	beq.b $40e4a	novo destino
+0x040E48	0x040E74	bra.b $40e74	novo destino
+0x040E4C	0x040E60	beq.b $40e60	novo destino
+0x040E52	0x040E60	beq.b $40e60	novo destino
+0x040E58	0x040E74	beq.b $40e74	novo destino
+0x040E5E	0x040E74	bne.b $40e74	novo destino
+0x040E64	0x0401D0	jsr $401d0(pc)	destino já mapeado
+0x040E6C	0x040E74	bne.b $40e74	novo destino
+0x040E78	0x040E86	beq.b $40e86	novo destino
+0x040E80	0x04376C	jsr $4376c(pc)	destino já mapeado
+0x040E8A	0x040E98	beq.b $40e98	novo destino
+0x040EBE	0x040AE0	selector frame via LINK A6 and matching MOVEM save/restore, UNLK A6, RTD #32	novo destino

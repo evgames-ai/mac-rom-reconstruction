@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x08404C	0x084052	tabela	O laço $084018–$084020 lê duas words de offset relativas a $084100. A terceira word codifica $08417C, que $084024–$084028 instala diretamente no terceiro slot.
+0x084052	0x084064	zeros	Primeiros 18 zeros após as três words. A sequência contígua de zeros termina antes de DOSCSIRESET_DB em $084100.

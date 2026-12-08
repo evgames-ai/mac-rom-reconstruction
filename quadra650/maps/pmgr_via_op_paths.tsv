@@ -1,0 +1,152 @@
+start	end_exclusive	classification	evidence
+0x089B6E	0x089B74	tabela	PMgrOp máscara 0xFF, comparação 0x10, alvo 0x089C6C por JSR $0898E2
+0x089B74	0x089B7A	tabela	PMgrOp máscara 0xFF, comparação 0x18, alvo 0x089CFA por JSR $0898E2
+0x089B7A	0x089B80	tabela	PMgrOp máscara 0xFF, comparação 0x1F, alvo 0x089D68 por JSR $0898E2
+0x089B80	0x089B86	tabela	PMgrOp máscara 0xFE, comparação 0x68, alvo 0x089C2A por JSR $0898E2
+0x089B86	0x089B8C	tabela	PMgrOp máscara 0xFF, comparação 0x90, alvo 0x089D6C por JSR $0898E2
+0x089B8C	0x089B92	tabela	PMgrOp máscara 0xFF, comparação 0x98, alvo 0x089D8A por JSR $0898E2
+0x089B92	0x089B94	tabela	máscara zero termina a busca em $0898CE/$0898D0
+0x089B94	0x089B9E	zeros	zeros após sentinela
+0x089BD8	0x089BDE	tabela	PMgrOp máscara 0xF0, comparação 0x50, alvo 0x08AFBC por JSR $0898E2
+0x089BDE	0x089BE4	tabela	PMgrOp máscara 0xF7, comparação 0x71, alvo 0x08AFC6 por JSR $0898E2
+0x089BE4	0x089BEA	tabela	PMgrOp máscara 0xF0, comparação 0xA0, alvo 0x08AFC6 por JSR $0898E2
+0x089BEA	0x089BEC	tabela	máscara zero termina a busca em $0898CE/$0898D0
+0x089BEC	0x089BF0	zeros	zeros após sentinela
+0x089C28	0x089C2A	tabela	máscara zero termina a busca em $0898CE/$0898D0
+0x089C2A	0x089C2C	instrucao_remontada	PMgrOp: registro $089B80, máscara 0xFE e valor 0x68, chamada em $0898E2
+0x089C2C	0x089C2E	instrucao_remontada	fallthrough from 0x089c2a
+0x089C2E	0x089C30	instrucao_remontada	fallthrough from 0x089c2c
+0x089C30	0x089C32	instrucao_remontada	fallthrough from 0x089c2e
+0x089C32	0x089C34	instrucao_remontada	fallthrough from 0x089c30
+0x089C34	0x089C38	instrucao_remontada	fallthrough from 0x089c32
+0x089C38	0x089C3A	instrucao_remontada	fallthrough from 0x089c34
+0x089C3A	0x089C3C	trap_line_a	fallthrough from 0x089c38
+0x089C3C	0x089C40	instrucao_remontada	fallthrough from 0x089c3a
+0x089C40	0x089C42	instrucao_remontada	fallthrough from 0x089c3c
+0x089C42	0x089C44	instrucao_remontada	fallthrough from 0x089c40
+0x089C44	0x089C4A	instrucao_remontada	fallthrough from 0x089c42
+0x089C4A	0x089C4E	instrucao_remontada	fallthrough from 0x089c44
+0x089C4E	0x089C50	instrucao_remontada	fallthrough from 0x089c4a
+0x089C50	0x089C52	instrucao_remontada	fallthrough from 0x089c4e
+0x089C52	0x089C54	instrucao_remontada	fallthrough from 0x089c50
+0x089C54	0x089C56	instrucao_remontada	fallthrough from 0x089c52
+0x089C56	0x089C5A	instrucao_remontada	fallthrough from 0x089c54
+0x089C5A	0x089C5C	instrucao_remontada	fallthrough from 0x089c56
+0x089C5C	0x089C5E	instrucao_remontada	fallthrough from 0x089c5a
+0x089C5E	0x089C60	instrucao_remontada	fallthrough from 0x089c5c
+0x089C60	0x089C62	instrucao_remontada	fallthrough from 0x089c5e
+0x089C62	0x089C64	instrucao_remontada	fallthrough from 0x089c60
+0x089C64	0x089C66	instrucao_remontada	fallthrough from 0x089c62
+0x089C66	0x089C68	instrucao_remontada	fallthrough from 0x089c64
+0x089C68	0x089C6A	instrucao_remontada	fallthrough from 0x089c66
+0x089C6A	0x089C6C	instrucao_remontada	fallthrough from 0x089c68
+0x089C6C	0x089C70	instrucao_remontada	PMgrOp: registro $089B6E, máscara 0xFF e valor 0x10, chamada em $0898E2
+0x089C70	0x089C72	instrucao_remontada	fallthrough from 0x089c6c
+0x089C72	0x089C74	instrucao_remontada	fallthrough from 0x089c70
+0x089C74	0x089C78	instrucao_remontada	fallthrough from 0x089c72
+0x089C78	0x089C7C	instrucao_remontada	fallthrough from 0x089c74
+0x089C7C	0x089C7E	trap_line_a	fallthrough from 0x089c78
+0x089C7E	0x089C80	instrucao_remontada	fallthrough from 0x089c7c
+0x089C80	0x089C84	instrucao_remontada	fallthrough from 0x089c7e
+0x089C84	0x089C86	trap_line_a	fallthrough from 0x089c80
+0x089C86	0x089C88	instrucao_remontada	fallthrough from 0x089c84
+0x089C88	0x089C8A	instrucao_remontada	fallthrough from 0x089c86
+0x089C8A	0x089C8C	instrucao_remontada	fallthrough from 0x089c88
+0x089C8C	0x089C92	instrucao_remontada	fallthrough from 0x089c8a
+0x089C92	0x089C94	instrucao_remontada	fallthrough from 0x089c8c
+0x089C94	0x089C96	trap_line_a	fallthrough from 0x089c92
+0x089C96	0x089C98	instrucao_remontada	fallthrough from 0x089c94
+0x089C98	0x089C9C	instrucao_remontada	fallthrough from 0x089c96
+0x089C9C	0x089CA0	instrucao_remontada	fallthrough from 0x089c98
+0x089CA0	0x089CA2	instrucao_remontada	fallthrough from 0x089c9c
+0x089CA2	0x089CA4	instrucao_remontada	fallthrough from 0x089ca0
+0x089CA4	0x089CA6	instrucao_remontada	fallthrough from 0x089ca2
+0x089CA6	0x089CA8	instrucao_remontada	fallthrough from 0x089ca4
+0x089CA8	0x089CAA	instrucao_remontada	fallthrough from 0x089ca6
+0x089CAA	0x089CAC	instrucao_remontada	fallthrough from 0x089ca8
+0x089CAC	0x089CB2	instrucao_remontada	fallthrough from 0x089caa
+0x089CB2	0x089CB4	instrucao_remontada	fallthrough from 0x089cac
+0x089CB4	0x089CBA	instrucao_remontada	direct edge from 0x089caa
+0x089CBA	0x089CBE	instrucao_remontada	direct edge from 0x089ca4
+0x089CBE	0x089CC0	instrucao_remontada	fallthrough from 0x089cba
+0x089CC0	0x089CC2	instrucao_remontada	fallthrough from 0x089cbe
+0x089CC2	0x089CC4	instrucao_remontada	fallthrough from 0x089cc0
+0x089CC4	0x089CCA	instrucao_remontada	fallthrough from 0x089cc2
+0x089CCA	0x089CCC	instrucao_remontada	fallthrough from 0x089cc4
+0x089CCC	0x089CD2	instrucao_remontada	direct edge from 0x089cc2
+0x089CD2	0x089CD6	instrucao_remontada	direct edge from 0x089cbe
+0x089CD6	0x089CD8	instrucao_remontada	fallthrough from 0x089cd2
+0x089CD8	0x089CDA	instrucao_remontada	fallthrough from 0x089cd6
+0x089CDA	0x089CDC	instrucao_remontada	fallthrough from 0x089cd8
+0x089CDC	0x089CE2	instrucao_remontada	fallthrough from 0x089cda
+0x089CE2	0x089CE4	instrucao_remontada	fallthrough from 0x089cdc
+0x089CE4	0x089CEA	instrucao_remontada	direct edge from 0x089cda
+0x089CEA	0x089CEE	instrucao_remontada	direct edge from 0x089cd6
+0x089CEE	0x089CF0	instrucao_remontada	fallthrough from 0x089cea
+0x089CF0	0x089CF2	instrucao_remontada	fallthrough from 0x089cee
+0x089CF2	0x089CF4	instrucao_remontada	fallthrough from 0x089cf0
+0x089CF4	0x089CF8	instrucao_remontada	fallthrough from 0x089cf2
+0x089CF8	0x089CFA	instrucao_remontada	fallthrough from 0x089cf4
+0x089CFA	0x089CFC	instrucao_remontada	PMgrOp: registro $089B74, máscara 0xFF e valor 0x18, chamada em $0898E2
+0x089CFC	0x089CFE	instrucao_remontada	fallthrough from 0x089cfa
+0x089CFE	0x089D02	instrucao_remontada	fallthrough from 0x089cfc
+0x089D02	0x089D04	trap_line_a	fallthrough from 0x089cfe
+0x089D04	0x089D06	instrucao_remontada	fallthrough from 0x089d02
+0x089D06	0x089D0A	instrucao_remontada	fallthrough from 0x089d04
+0x089D0A	0x089D0C	trap_line_a	fallthrough from 0x089d06
+0x089D0C	0x089D0E	instrucao_remontada	fallthrough from 0x089d0a
+0x089D0E	0x089D10	instrucao_remontada	fallthrough from 0x089d0c
+0x089D10	0x089D12	instrucao_remontada	fallthrough from 0x089d0e
+0x089D12	0x089D18	instrucao_remontada	fallthrough from 0x089d10
+0x089D18	0x089D1A	instrucao_remontada	fallthrough from 0x089d12
+0x089D1A	0x089D1C	trap_line_a	fallthrough from 0x089d18
+0x089D1C	0x089D1E	instrucao_remontada	fallthrough from 0x089d1a
+0x089D1E	0x089D20	instrucao_remontada	fallthrough from 0x089d1c
+0x089D20	0x089D22	instrucao_remontada	fallthrough from 0x089d1e
+0x089D22	0x089D24	instrucao_remontada	fallthrough from 0x089d20
+0x089D24	0x089D26	instrucao_remontada	fallthrough from 0x089d22
+0x089D26	0x089D28	instrucao_remontada	fallthrough from 0x089d24
+0x089D28	0x089D2A	instrucao_remontada	fallthrough from 0x089d26
+0x089D2A	0x089D2E	instrucao_remontada	fallthrough from 0x089d28
+0x089D2E	0x089D30	instrucao_remontada	fallthrough from 0x089d2a
+0x089D30	0x089D32	trap_line_a	fallthrough from 0x089d2e
+0x089D32	0x089D36	instrucao_remontada	fallthrough from 0x089d30
+0x089D36	0x089D38	instrucao_remontada	fallthrough from 0x089d32
+0x089D38	0x089D3A	instrucao_remontada	fallthrough from 0x089d36
+0x089D3A	0x089D3C	instrucao_remontada	fallthrough from 0x089d38
+0x089D3C	0x089D40	instrucao_remontada	fallthrough from 0x089d3a
+0x089D40	0x089D46	instrucao_remontada	fallthrough from 0x089d3c
+0x089D46	0x089D48	instrucao_remontada	fallthrough from 0x089d40
+0x089D48	0x089D4C	instrucao_remontada	fallthrough from 0x089d46
+0x089D4C	0x089D52	instrucao_remontada	fallthrough from 0x089d48
+0x089D52	0x089D54	instrucao_remontada	fallthrough from 0x089d4c
+0x089D54	0x089D58	instrucao_remontada	fallthrough from 0x089d52
+0x089D58	0x089D5E	instrucao_remontada	fallthrough from 0x089d54
+0x089D5E	0x089D62	instrucao_remontada	fallthrough from 0x089d58
+0x089D62	0x089D64	instrucao_remontada	fallthrough from 0x089d5e
+0x089D64	0x089D66	instrucao_remontada	fallthrough from 0x089d62
+0x089D66	0x089D68	instrucao_remontada	fallthrough from 0x089d64
+0x089D68	0x089D6A	instrucao_remontada	PMgrOp: registro $089B7A, máscara 0xFF e valor 0x1F, chamada em $0898E2
+0x089D6A	0x089D6C	instrucao_remontada	fallthrough from 0x089d68
+0x089D6C	0x089D70	instrucao_remontada	PMgrOp: registro $089B86, máscara 0xFF e valor 0x90, chamada em $0898E2
+0x089D70	0x089D74	instrucao_remontada	fallthrough from 0x089d6c
+0x089D74	0x089D76	instrucao_remontada	fallthrough from 0x089d70
+0x089D76	0x089D78	instrucao_remontada	fallthrough from 0x089d74
+0x089D78	0x089D7C	instrucao_remontada	fallthrough from 0x089d76
+0x089D7C	0x089D82	instrucao_remontada	fallthrough from 0x089d78
+0x089D82	0x089D84	instrucao_remontada	fallthrough from 0x089d7c
+0x089D84	0x089D86	instrucao_remontada	fallthrough from 0x089d82
+0x089D86	0x089D8A	tabela	PMgrViaSetMode usa índice D1 & 3 em $089D7C
+0x089D8A	0x089D8E	instrucao_remontada	PMgrOp: registro $089B8C, máscara 0xFF e valor 0x98, chamada em $0898E2
+0x089D8E	0x089D90	instrucao_remontada	fallthrough from 0x089d8a
+0x089D90	0x089D94	instrucao_remontada	fallthrough from 0x089d8e
+0x089D94	0x089D98	instrucao_remontada	fallthrough from 0x089d90
+0x089D98	0x089D9A	instrucao_remontada	fallthrough from 0x089d94
+0x089D9A	0x089D9C	instrucao_remontada	fallthrough from 0x089d98
+0x089D9C	0x089DA2	instrucao_remontada	fallthrough from 0x089d9a
+0x089DA2	0x089DA6	instrucao_remontada	fallthrough from 0x089d9c
+0x089DA6	0x089DA8	instrucao_remontada	fallthrough from 0x089da2
+0x089DA8	0x089DAA	instrucao_remontada	fallthrough from 0x089da6
+0x089DAA	0x089DAC	instrucao_remontada	fallthrough from 0x089da8
+0x089DAC	0x089EAC	tabela	256 entradas de byte do PMgrOp por comando, teste de sinal que controla o envio da contagem de parâmetros em 0x089972
+0x089EAC	0x089FAC	tabela	256 entradas de byte do PMgrOp por comando, leitura com EXT.W que determina o caminho e contagem da resposta em 0x0899A8

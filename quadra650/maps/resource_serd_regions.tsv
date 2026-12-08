@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x06AB90	0x06C3B0	driver_68k_misto	SERD 0: instalador e quatro cabecalhos DRVR internos
+0x06AB92	0x06AB9C	estrutura	cabecalho SERD pulado pelo BRA de entrada
+0x06ABCA	0x06ABE1	estrutura	cabecalho .AIn no instalador SERD 0 em $06ABA8
+0x06ABE2	0x06ABFA	estrutura	cabecalho .AOut no instalador SERD 0 em $06ABA4
+0x06ABFA	0x06AC11	estrutura	cabecalho .BIn no instalador SERD 0 em $06ABA0
+0x06AC12	0x06AC2A	estrutura	cabecalho .BOut no instalador SERD 0 em $06AB9C
+0x06B5A0	0x06B5B7	estrutura	cabecalho DRVR alternativo .AIn selecionado em $06B562
+0x06B5B8	0x06B5D0	estrutura	cabecalho DRVR alternativo .AOut selecionado em $06B546
+0x06B5D0	0x06B5E7	estrutura	cabecalho DRVR alternativo .BIn selecionado em $06B570
+0x06B5E8	0x06B600	estrutura	cabecalho DRVR alternativo .BOut selecionado em $06B554
+0x05E810	0x05E812	estrutura	SERD 60: endereco IOP little-endian lido em $06BC30–$06BC34
+0x05E812	0x05F422	firmware_iop_payload	SERD 60: buffer apontado em $06BC38 e passado a IOPMOVEDATA em $06BC46; comprimento negociado em $06BB86
+0x05DBC0	0x05DBC2	estrutura	SERD 61: endereco IOP little-endian lido em $06BC30–$06BC34
+0x05DBC2	0x05E7D2	firmware_iop_payload	SERD 61: buffer apontado em $06BC38 e passado a IOPMOVEDATA em $06BC46; comprimento negociado em $06BB86

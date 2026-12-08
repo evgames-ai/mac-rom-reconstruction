@@ -1,0 +1,160 @@
+start	end_exclusive	classification	evidence
+0x000C1E	0x000C20	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l (a7)+, d0
+0x000C20	0x000C22	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $c4e
+0x000C22	0x000C24	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l d0, a2
+0x000C24	0x000C26	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l (a2), a1
+0x000C26	0x000C2C	instrucao_remontada	Fluxo verificado e montado byte a byte. cmpi.l #$6e737264, d2
+0x000C2C	0x000C2E	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $c4c
+0x000C2E	0x000C30	instrucao_remontada	Fluxo verificado e montado byte a byte. subq.w #$4, a7
+0x000C30	0x000C32	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l a2, -(a7)
+0x000C32	0x000C34	trap_line_a	Fluxo verificado e montado byte a byte. trap 0xA9A5
+0x000C34	0x000C36	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l (a7)+, d1
+0x000C36	0x000C38	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l d1, d0
+0x000C38	0x000C3A	trap_line_a	Fluxo verificado e montado byte a byte. trap 0xA440
+0x000C3A	0x000C3C	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l d1, d0
+0x000C3C	0x000C3E	trap_line_a	Fluxo verificado e montado byte a byte. trap 0xA522
+0x000C3E	0x000C40	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l a0, d0
+0x000C40	0x000C42	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $c4e
+0x000C42	0x000C44	trap_line_a	Fluxo verificado e montado byte a byte. trap 0xA029
+0x000C44	0x000C46	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l d1, d0
+0x000C46	0x000C48	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l (a0), a1
+0x000C48	0x000C4A	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l (a2), a0
+0x000C4A	0x000C4C	trap_line_a	Fluxo verificado e montado byte a byte. trap 0xA02E
+0x000D84	0x000D88	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.w $da6
+0x000D88	0x000D8C	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.w $eba
+0x000D8C	0x000D8E	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $d80
+0x000D8E	0x000D92	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w $18(a1), -(a7)
+0x000D92	0x000D96	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.w $df2
+0x000D96	0x000D98	instrucao_remontada	Fluxo verificado e montado byte a byte. tst.w d0
+0x000D98	0x000D9A	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $d80
+0x000D9A	0x000D9E	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.w $f0e
+0x000D9E	0x000DA0	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $d80
+0x000DA0	0x000DA2	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.b $da6
+0x000FB2	0x000FB4	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x0012D2	0x0012D6	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w $18(a0), d0
+0x0012D6	0x0012D8	instrucao_remontada	Fluxo verificado e montado byte a byte. swap d0
+0x0012D8	0x0012DC	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w $10(a0), d0
+0x0012DC	0x0012E0	instrucao_remontada	Fluxo verificado e montado byte a byte. lea.l $32(a7), a7
+0x0012E0	0x0012E2	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x0033E8	0x0033EA	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033EA	0x0033EC	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033EC	0x0033EE	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033EE	0x0033F0	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033F0	0x0033F2	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033F2	0x0033F4	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033F4	0x0033F6	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033F6	0x0033F8	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x0033F8	0x0033FA	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $343e
+0x0033FA	0x0033FE	instrucao_remontada	Fluxo verificado e montado byte a byte. andi.b #$1f, d0
+0x0033FE	0x003400	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x003400	0x003402	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $343e
+0x003402	0x003406	instrucao_remontada	Fluxo verificado e montado byte a byte. andi.b #$e0, d0
+0x003406	0x003408	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x003408	0x00340A	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b d0, -(a7)
+0x00340A	0x00340C	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $343e
+0x00341E	0x003420	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b d0, -(a7)
+0x003420	0x003422	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $343e
+0x003486	0x00348A	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.w #$2, a0
+0x0053EC	0x0053EE	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l a3, a2
+0x0053EE	0x0053F0	instrucao_remontada	Fluxo verificado e montado byte a byte. moveq #$24, d0
+0x0053F0	0x0053F2	instrucao_remontada	Fluxo verificado e montado byte a byte. mulu.w d2, d0
+0x0053F2	0x0053F4	instrucao_remontada	Fluxo verificado e montado byte a byte. adda.l d0, a2
+0x0053F4	0x0053F6	instrucao_remontada	Fluxo verificado e montado byte a byte. subq.w #$4, a2
+0x0053F6	0x0053F8	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l d6, d0
+0x0053F8	0x0053FA	instrucao_remontada	Fluxo verificado e montado byte a byte. moveq #$7, d4
+0x0053FE	0x005404	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $5424
+0x005600	0x005602	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005602	0x005604	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005604	0x005606	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005606	0x005608	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005608	0x00560A	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x00560A	0x00560C	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x00560C	0x00560E	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x00560E	0x005610	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005610	0x005612	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005612	0x005614	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005614	0x005616	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x005616	0x005618	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.b $55d0
+0x009346	0x009348	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l a1, -(a7)
+0x009348	0x00934E	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.l $14970
+0x00934E	0x009352	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w d0, $1d8(a2)
+0x009352	0x009358	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l $7c.w, $1d4(a2)
+0x009EB8	0x009EBA	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $9ed4
+0x009EBA	0x009EBE	instrucao_remontada	Fluxo verificado e montado byte a byte. movem.l d1-d2/a1-a2, -(a7)
+0x009EBE	0x009EC0	instrucao_remontada	Fluxo verificado e montado byte a byte. tst.b d1
+0x009EC0	0x009EC2	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $9ec6
+0x009EC2	0x009EC4	instrucao_remontada	Fluxo verificado e montado byte a byte. clr.w -(a7)
+0x009EC4	0x009EC6	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.b $9eca
+0x009EC6	0x009ECA	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w #$1, -(a7)
+0x009ECA	0x009ED0	instrucao_remontada	Fluxo verificado e montado byte a byte. bsr.l $ad90
+0x009ED0	0x009ED4	instrucao_remontada	Fluxo verificado e montado byte a byte. movem.l (a7)+, d1-d2/a1-a2
+0x009ED4	0x009ED8	instrucao_remontada	Fluxo verificado e montado byte a byte. movem.l d0-d2/a1-a2, -(a7)
+0x009ED8	0x009EDA	instrucao_remontada	Fluxo verificado e montado byte a byte. moveq #$0, d0
+0x009EDA	0x009EDC	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b d1, d0
+0x009EDC	0x009EDE	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l d0, -(a7)
+0x009EDE	0x009EE2	instrucao_remontada	Fluxo verificado e montado byte a byte. jsr $b150(pc)
+0x009EE2	0x009EE6	instrucao_remontada	Fluxo verificado e montado byte a byte. movem.l (a7)+, d0-d2/a1-a2
+0x009EE6	0x009EE8	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.b $9e8e
+0x00A3CC	0x00A3D2	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w $c(a7), $22(a2)
+0x00A3D2	0x00A3D6	instrucao_remontada	Fluxo verificado e montado byte a byte. adda.w #$10, a7
+0x00A3D6	0x00A3D8	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x00AD80	0x00AD86	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $71080
+0x00BB22	0x00BB26	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l $cf8.w, a3
+0x00BB26	0x00BB2A	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l $150(a3), a1
+0x00BB2A	0x00BB2C	instrucao_remontada	Fluxo verificado e montado byte a byte. tst.l a1
+0x00BE78	0x00BE7A	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.b $beb6
+0x00BE7A	0x00BE7C	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w sr, -(a7)
+0x00BE7C	0x00BE80	instrucao_remontada	Fluxo verificado e montado byte a byte. ori.w #$700, sr
+0x00BE84	0x00BE8A	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $c247c
+0x00BEB6	0x00BEB8	instrucao_remontada	Fluxo verificado e montado byte a byte. swap d3
+0x00BEB8	0x00BEBC	instrucao_remontada	Fluxo verificado e montado byte a byte. dbra d3, $be7a
+0x00BEBC	0x00BEBE	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.b $beda
+0x00BECE	0x00BED0	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l d7, a3
+0x00BED0	0x00BED2	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b d1, (a3)+
+0x00BED2	0x00BED4	instrucao_remontada	Fluxo verificado e montado byte a byte. addq.w #$1, d3
+0x00BF86	0x00BF88	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $bfc2
+0x00BF88	0x00BF8C	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b #$3, d3
+0x00BF90	0x00BF96	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $c0ee2
+0x00BFEE	0x00BFF0	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $c01a
+0x00BFF4	0x00BFFA	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $c0f48
+0x00C092	0x00C098	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $c21e
+0x00C10A	0x00C10C	instrucao_remontada	Fluxo verificado e montado byte a byte. bmi.b $c0b6
+0x00C110	0x00C112	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $c0b6
+0x00CA98	0x00CA9C	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l $8(a0), a2
+0x00CA9C	0x00CAA0	instrucao_remontada	Fluxo verificado e montado byte a byte. move.w #$10, d1
+0x00CAA4	0x00CAAA	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $c246a
+0x00CAE2	0x00CAE4	instrucao_remontada	Fluxo verificado e montado byte a byte. move.b d4, d0
+0x00CAE4	0x00CAE6	instrucao_remontada	Fluxo verificado e montado byte a byte. moveq #$0, d1
+0x00CAEA	0x00CAF0	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $cb46
+0x00DAA4	0x00DAA6	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAA6	0x00DAA8	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAA8	0x00DAAA	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAAA	0x00DAAC	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAAC	0x00DAAE	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAAE	0x00DAB0	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAB0	0x00DAB2	tabela	Offset assinado para despacho indireto documentado em early_boot_residual_tables.tsv.
+0x00DAD6	0x00DADA	instrucao_remontada	Fluxo verificado e montado byte a byte. tst.b $44(a2, d2.w)
+0x00DAFA	0x00DAFC	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x00DAFC	0x00DAFE	instrucao_remontada	Fluxo verificado e montado byte a byte. rts
+0x00DAFE	0x00DB02	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l $44(a2, d2.w), -(a7)
+0x00E3B0	0x00E3B6	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $a5130
+0x00E3C0	0x00E3C6	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $a5280
+0x00F5B4	0x00F5B6	instrucao_remontada	Fluxo verificado e montado byte a byte. tst.w d0
+0x00F5B6	0x00F5B8	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $f5e6
+0x00F5B8	0x00F5BA	instrucao_remontada	Fluxo verificado e montado byte a byte. moveq #$0, d2
+0x00F5BE	0x00F5C4	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $1047e
+0x00F602	0x00F604	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $f624
+0x00F7B6	0x00F7BA	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.w $f5ea
+0x010330	0x010332	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $1034c
+0x010332	0x010338	instrucao_remontada	Fluxo verificado e montado byte a byte. lea.l $fffefcce.l, a2
+0x01033C	0x01033E	instrucao_remontada	Fluxo verificado e montado byte a byte. move.l (a0), d3
+0x01033E	0x010340	instrucao_remontada	Fluxo verificado e montado byte a byte. sub.l a2, d3
+0x010340	0x010342	instrucao_remontada	Fluxo verificado e montado byte a byte. adda.l d3, a0
+0x010342	0x010344	instrucao_remontada	Fluxo verificado e montado byte a byte. adda.l d3, a1
+0x010344	0x010346	instrucao_remontada	Fluxo verificado e montado byte a byte. adda.l d3, a4
+0x010722	0x010724	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $10728
+0x010766	0x010768	instrucao_remontada	Fluxo verificado e montado byte a byte. bne.b $10798
+0x010780	0x010782	instrucao_remontada	Fluxo verificado e montado byte a byte. beq.b $10798
+0x010782	0x010784	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l (a1), a2
+0x010784	0x010788	instrucao_remontada	Fluxo verificado e montado byte a byte. movea.l $64(a1, a2.l), a2
+0x01078C	0x010792	instrucao_remontada	Fluxo verificado e montado byte a byte. bra.l $10894

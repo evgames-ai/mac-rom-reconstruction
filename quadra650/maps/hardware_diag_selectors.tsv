@@ -1,0 +1,15 @@
+selector	entry	target	evidence
+0	0x0A029A	0x0A02B8	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+1	0x0A029C	0x0A02B8	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+2	0x0A029E	0x0A02B8	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+3	0x0A02A0	0x0A02B8	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+4	0x0A02A2	0x0A02BE	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+5	0x0A02A4	0x0A02E2	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+6	0x0A02A6	0x0A031C	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+7	0x0A02A8	0x0A040C	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+8	0x0A02AA	0x0A035A	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+9	0x0A02AC	0x0A043E	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+10	0x0A02AE	0x0A04FC	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+11	0x0A02B0	0x0A03C0	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+12	0x0A02B2	0x0A043E	offset da base $0A029A usado por $0A0296, condicionado ao seletor
+13	0x0A02B4	0x0A052A	offset da base $0A029A usado por $0A0296, condicionado ao seletor

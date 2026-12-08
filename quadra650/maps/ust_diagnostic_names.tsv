@@ -1,0 +1,31 @@
+offset	length	name
+0x0463AE	24	Portable mapper RAM data
+0x0463C8	30	Portable mapper RAM uniqueness
+0x0463E8	18	Portable VRAM data
+0x0463FC	21	Portable VRAM address
+0x046413	41	Serial Communications Controller register
+0x04643E	50	Serial Communications Controller internal loopback
+0x046472	38	Serial Communications Controller timer
+0x04649A	27	Versatile Interface Adapter
+0x0464B7	18	SCSI chip register
+0x0464CB	19	Sound chip register
+0x0464E0	13	Parameter RAM
+0x0464EF	35	RAM Based Video controller register
+0x046514	22	Floppy controller chip
+0x04652C	19	Floating point unit
+0x046541	16	IIci type parity
+0x046553	31	Fast Memory Controller register
+0x046574	28	Fast Memory Controller cache
+0x046592	38	Operating System Support chip register
+0x0465BA	39	Operating System Support chip interrupt
+0x0465E3	16	IIfx type parity
+0x0465F5	38	Apple Desktop Bus microcontroller self
+0x04661D	15	Sound interrupt
+0x04662E	18	Color lookup table
+0x046642	9	Video RAM
+0x04664D	21	53C96 Turbo SCSI chip
+0x046664	13	GSC registers
+0x046673	14	PG&E self test
+0x046682	32	SONIC Ethernet register bitmarch
+0x0466A4	26	SONIC Ethernet on-chip DMA
+0x0466C0	32	SONIC Ethernet protocol loopback

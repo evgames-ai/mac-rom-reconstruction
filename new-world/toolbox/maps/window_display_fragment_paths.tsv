@@ -1,0 +1,64 @@
+start	end_exclusive	classification	evidence
+0x06BBA8	0x06BBB2	instrucao_remontada	Trampolim $2084+$004. $007930–$007934 instala a tabela inicial em $2084.
+0x06BC06	0x06BC08	instrucao_remontada	Trampolim $2084+$008. $007930–$007934 instala a tabela inicial em $2084.
+0x06BC98	0x06BC9A	instrucao_remontada	Trampolim $2084+$00C. $007930–$007934 instala a tabela inicial em $2084.
+0x06BD54	0x06BD56	instrucao_remontada	Trampolim $2084+$010. $007930–$007934 instala a tabela inicial em $2084.
+0x06BDCE	0x06BDD0	instrucao_remontada	Trampolim $2084+$018. $007930–$007934 instala a tabela inicial em $2084.
+0x06BE58	0x06BE62	instrucao_remontada	Trampolim $2084+$01C. $007930–$007934 instala a tabela inicial em $2084.
+0x06BEF2	0x06BEF4	instrucao_remontada	Trampolim $2084+$020. $007930–$007934 instala a tabela inicial em $2084.
+0x06C002	0x06C004	instrucao_remontada	Trampolim $2084+$024. $007930–$007934 instala a tabela inicial em $2084.
+0x06C14E	0x06C150	instrucao_remontada	Trampolim $2084+$028. $007930–$007934 instala a tabela inicial em $2084.
+0x06C18A	0x06C18C	instrucao_remontada	Trampolim $2084+$02C. $007930–$007934 instala a tabela inicial em $2084.
+0x06C252	0x06C254	instrucao_remontada	Trampolim $2084+$030. $007930–$007934 instala a tabela inicial em $2084.
+0x06C2B4	0x06C2B6	instrucao_remontada	Trampolim $2084+$034. $007930–$007934 instala a tabela inicial em $2084.
+0x06C360	0x06C362	instrucao_remontada	Trampolim $2084+$038. $007930–$007934 instala a tabela inicial em $2084.
+0x06C3FA	0x06C3FC	instrucao_remontada	Trampolim $2084+$03C. $007930–$007934 instala a tabela inicial em $2084.
+0x06C466	0x06C468	instrucao_remontada	Trampolim $2084+$040. $007930–$007934 instala a tabela inicial em $2084.
+0x06C59C	0x06C59E	instrucao_remontada	Trampolim $2084+$044. $007930–$007934 instala a tabela inicial em $2084.
+0x06C6DE	0x06C6E0	instrucao_remontada	Trampolim $2084+$04C. $007930–$007934 instala a tabela inicial em $2084.
+0x06C96E	0x06C970	instrucao_remontada	Trampolim $2084+$050. $007930–$007934 instala a tabela inicial em $2084.
+0x06C9D0	0x06C9D2	instrucao_remontada	Trampolim $2084+$054. $007930–$007934 instala a tabela inicial em $2084.
+0x06C9F6	0x06C9F8	instrucao_remontada	Trampolim $2084+$058. $007930–$007934 instala a tabela inicial em $2084.
+0x06CA76	0x06CA78	instrucao_remontada	Trampolim $2084+$05C. $007930–$007934 instala a tabela inicial em $2084.
+0x06CAA8	0x06CAAA	instrucao_remontada	Trampolim $2084+$060. $007930–$007934 instala a tabela inicial em $2084.
+0x06CBD8	0x06CBDA	instrucao_remontada	Trampolim $2084+$068. $007930–$007934 instala a tabela inicial em $2084.
+0x06CC06	0x06CC10	instrucao_remontada	Trampolim $2084+$06C. $007930–$007934 instala a tabela inicial em $2084.
+0x06CC96	0x06CC98	instrucao_remontada	Trampolim $2084+$070. $007930–$007934 instala a tabela inicial em $2084.
+0x06CCD4	0x06CCD6	instrucao_remontada	Trampolim $2084+$074. $007930–$007934 instala a tabela inicial em $2084.
+0x06CD10	0x06CD12	instrucao_remontada	Trampolim $2084+$078. $007930–$007934 instala a tabela inicial em $2084.
+0x06CDC0	0x06CDC2	instrucao_remontada	Trampolim $2084+$07C. $007930–$007934 instala a tabela inicial em $2084.
+0x06CE38	0x06CE3A	instrucao_remontada	Trampolim $2084+$080. $007930–$007934 instala a tabela inicial em $2084.
+0x06CE78	0x06CE7A	instrucao_remontada	Trampolim $2084+$084. $007930–$007934 instala a tabela inicial em $2084.
+0x06CF0C	0x06CF16	instrucao_remontada	Trampolim $2084+$088. $007930–$007934 instala a tabela inicial em $2084.
+0x06CF96	0x06CF98	instrucao_remontada	Trampolim $2084+$08C. $007930–$007934 instala a tabela inicial em $2084.
+0x06CFF0	0x06CFF2	instrucao_remontada	Trampolim $2084+$090. $007930–$007934 instala a tabela inicial em $2084.
+0x06D0B4	0x06D0B6	instrucao_remontada	Trampolim $2084+$094. $007930–$007934 instala a tabela inicial em $2084.
+0x06D136	0x06D138	instrucao_remontada	Trampolim $2084+$098. $007930–$007934 instala a tabela inicial em $2084.
+0x06D1CE	0x06D1D8	instrucao_remontada	Trampolim $2084+$09C. $007930–$007934 instala a tabela inicial em $2084.
+0x06D208	0x06D20E	instrucao_remontada	Trampolim $2084+$0A0. $007930–$007934 instala a tabela inicial em $2084.
+0x06D398	0x06D39E	instrucao_remontada	Trampolim $2084+$0A4. $007930–$007934 instala a tabela inicial em $2084.
+0x06D3D4	0x06D3D6	instrucao_remontada	Trampolim $2084+$0A8. $007930–$007934 instala a tabela inicial em $2084.
+0x06D41C	0x06D426	instrucao_remontada	Trampolim $2084+$0AC. $007930–$007934 instala a tabela inicial em $2084.
+0x06D4FC	0x06D506	instrucao_remontada	Trampolim $2084+$0B0. $007930–$007934 instala a tabela inicial em $2084.
+0x06D670	0x06D672	instrucao_remontada	Trampolim $2084+$0B8. $007930–$007934 instala a tabela inicial em $2084.
+0x06D70A	0x06D714	instrucao_remontada	Trampolim $2084+$0BC. $007930–$007934 instala a tabela inicial em $2084.
+0x06D762	0x06D76C	instrucao_remontada	Trampolim $2084+$0C0. $007930–$007934 instala a tabela inicial em $2084.
+0x06D7C6	0x06D7C8	instrucao_remontada	Trampolim $2084+$0C4. $007930–$007934 instala a tabela inicial em $2084.
+0x06D854	0x06D856	instrucao_remontada	Trampolim $2084+$0C8. $007930–$007934 instala a tabela inicial em $2084.
+0x06D894	0x06D896	instrucao_remontada	Trampolim $2084+$0CC. $007930–$007934 instala a tabela inicial em $2084.
+0x06B040	0x06B048	dados_estruturados	Trap $A905 DragGrayRgn carrega os dois longwords em $06B048/$06B04E e grava $0A34/$0A38. GrowWindow também passa o endereço em $06B398.
+0x0691C0	0x0691D2	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 069170, 069188 e 0691A6.
+0x069498	0x0694A6	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 06943E.
+0x0694A6	0x0694AB	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 0693F6.
+0x069648	0x069656	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 0695E4 e 06961E.
+0x069656	0x069661	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 0695F0.
+0x069662	0x06966E	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 0695C4.
+0x06966E	0x069676	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 0695B0 e 0695C0.
+0x0699D6	0x0699DA	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 06997E e 0699A6.
+0x0699DA	0x0699E6	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 06994A.
+0x0699E6	0x0699EE	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 069936 e 069946.
+0x069B2A	0x069B35	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 069AC0.
+0x069B36	0x069B42	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 069A96.
+0x069B42	0x069B4A	dados_estruturados	String de propriedade de driver/display terminada em NUL e passada por PEA em 069A82 e 069A92.
+0x038E80	0x038EE2	instrucao_remontada	Primeiros 94 bytes iguais a G3 $03B050. Sequência de traps OpenRgn, CloseRgn, NewRgn, RectRgn e SectRgn. Busca alinhada no primeiro MiB por Bcc, BRA, BSR, JSR e JMP PC-relativos não encontrou referência para o início na New World nem na G3. Entrada externa em aberto.
+0x038EE2	0x038EE6	instrucao_remontada	LEA em $038E94 instala a rotina FrameRect/RTS no campo +$56 de A3; $038ED6 restaura o valor anterior.

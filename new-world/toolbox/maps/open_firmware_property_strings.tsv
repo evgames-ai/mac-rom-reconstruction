@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x051CA4	0x051CA8	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051B52, $051C2C
+0x051CA8	0x051CB4	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051C10
+0x051CB4	0x051CBA	string	ASCII terminado por NUL em bloco de propriedades Open Firmware
+0x051CBA	0x051CC8	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051B62
+0x051CC8	0x051CCF	string	ASCII terminado por NUL em bloco de propriedades Open Firmware
+0x051CCF	0x051CD0	padding	zeros entre strings ASCII ou antes da próxima rotina
+0x051CD0	0x051CDB	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051B0E
+0x051CDB	0x051CDC	padding	zeros entre strings ASCII ou antes da próxima rotina
+0x051CDC	0x051CE7	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051AFC
+0x051CE7	0x051CE8	padding	zeros entre strings ASCII ou antes da próxima rotina
+0x051CE8	0x051CEC	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051AB2
+0x051CEC	0x051CF2	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051A8A
+0x051CF2	0x051D03	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051A66
+0x051D03	0x051D04	padding	zeros entre strings ASCII ou antes da próxima rotina
+0x051D04	0x051D09	string	ASCII terminado por NUL em bloco de propriedades Open Firmware; referência $051A4C
+0x051D09	0x051D10	padding	zeros entre strings ASCII ou antes da próxima rotina

@@ -1,0 +1,39 @@
+start	end_exclusive	classification	evidence
+0x040E96	0x040E9C	instrucao_sem_entrada_confirmada	MOV.W copia o estado de $0D6E antes da saída de erro; BRA anterior contorna este trecho
+0x040E9C	0x040E9E	instrucao_sem_entrada_confirmada	NOP contornado pelo BRA anterior
+0x043F20	0x043F22	instrucao_sem_entrada_confirmada	RTS adjacente ao JMP anterior, sem chamada localizada
+0x043F22	0x043F30	zeros	Preenchimento de alinhamento na vizinhança de rotinas de áudio
+0x045BFA	0x045C00	zeros	Preenchimento de alinhamento na vizinhança de rotinas de áudio
+0x045C00	0x045C04	instrucao_sem_entrada_confirmada	Continuação em A6 aponta para o RTS de $045C08; entrada externa não localizada
+0x045C04	0x045C08	instrucao_sem_entrada_confirmada	JMP para BOOTBEEP6, sem entrada externa confirmada para o trecho
+0x045C08	0x045C0A	instrucao_sem_entrada_confirmada	RTS endereçado pela continuação A6 carregada em $045C00
+0x045C10	0x045C12	instrucao_sem_entrada_confirmada	Desvio para DOBEEP contornado pelo BRA.L de BOOTBEEP6
+0x045C12	0x045C18	instrucao_sem_entrada_confirmada	Carrega o deslocamento que, somado a $045C12, aponta para ORIGBOOTBEEP6
+0x045C18	0x045C1C	instrucao_sem_entrada_confirmada	Destina-se a ORIGBOOTBEEP6 em $007052; execução a partir do patch anterior não confirmada
+0x045E16	0x045E18	instrucao_sem_entrada_confirmada	NOP entre BRA.L SPINEMPTYPATCH e ponto de retorno da rotina
+0x045E42	0x045E44	instrucao_sem_entrada_confirmada	NOP entre BRA.L SPINBEEPPATCH e ponto de retorno da rotina
+0x045F34	0x045F36	instrucao_sem_entrada_confirmada	NOP entre BRA.L BEEPMIXERPATCH e ponto de retorno da rotina
+0x046F9E	0x046FA0	instrucao_sem_entrada_confirmada	BRA para $046F7C após um laço infinito; entrada externa não localizada
+0x056C95	0x056CA0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x056D95	0x056DA0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x056E95	0x056EA0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x056F95	0x056FA0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x057095	0x0570A0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x057195	0x0571A0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x057295	0x0572A0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x0573A5	0x0573B0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x05751F	0x057520	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x0577FF	0x057800	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x057F7C	0x057F80	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x072CF8	0x072D00	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x072EDC	0x072EE0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x073798	0x0737A0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x073858	0x073860	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x0738B8	0x0738C0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07AE3A	0x07AE40	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07B0AC	0x07B0B0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07B486	0x07B490	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07BA4E	0x07BA50	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07C424	0x07C428	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07D0F8	0x07D100	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso
+0x07E9DE	0x07E9E0	zeros	Todos os bytes são zero; entre payload e registro adjacente ou no alinhamento do recurso

@@ -1,0 +1,104 @@
+start	end_exclusive	classification	evidence
+0x05938C	0x059390	instrucao_remontada	rotina delimitada por RTS em $059394, sequência contextual idêntica no G3. Sequência contextual idêntica no G3 em $05E070.
+0x059390	0x059394	instrucao_remontada	continuação da instrução recuperada em $05938C. Sequência contextual idêntica no G3 em $05E074.
+0x059394	0x059396	instrucao_remontada	continuação da instrução recuperada em $059390. Sequência contextual idêntica no G3 em $05E078.
+0x0593C6	0x0593CC	instrucao_remontada	início delimitado por RTS anterior e BTST que alimenta BEQ em $0593CC; sequência contextual idêntica no G3. Sequência contextual idêntica no G3 em $05E0AA.
+0x064B60	0x064B64	instrucao_remontada	callback passado por PEA em $064EAA; prólogo LINK e epílogo RTD em $064B92.
+0x064B64	0x064B66	instrucao_remontada	continuação da instrução recuperada em $064B60.
+0x064B66	0x064B6A	instrucao_remontada	continuação da instrução recuperada em $064B64.
+0x064B6A	0x064B6C	instrucao_remontada	continuação da instrução recuperada em $064B66.
+0x064B6C	0x064B6E	instrucao_remontada	continuação da instrução recuperada em $064B6A.
+0x064B6E	0x064B72	instrucao_remontada	continuação da instrução recuperada em $064B6C.
+0x064B72	0x064B74	instrucao_remontada	continuação da instrução recuperada em $064B6E. Sequência contextual idêntica no G3 em $0697E2.
+0x064B74	0x064B76	instrucao_remontada	continuação da instrução recuperada em $064B72. Sequência contextual idêntica no G3 em $0697E4.
+0x064B76	0x064B78	instrucao_remontada	continuação da instrução recuperada em $064B74. Sequência contextual idêntica no G3 em $0697E6.
+0x064B78	0x064B7A	instrucao_remontada	continuação da instrução recuperada em $064B76. Sequência contextual idêntica no G3 em $0697E8.
+0x064B7A	0x064B7C	instrucao_remontada	continuação da instrução recuperada em $064B78. Sequência contextual idêntica no G3 em $0697EA.
+0x064B7C	0x064B80	instrucao_remontada	continuação da instrução recuperada em $064B7A. Sequência contextual idêntica no G3 em $0697EC.
+0x064B80	0x064B84	instrucao_remontada	continuação da instrução recuperada em $064B7C. Sequência contextual idêntica no G3 em $0697F0.
+0x064B84	0x064B86	instrucao_remontada	continuação da instrução recuperada em $064B80. Sequência contextual idêntica no G3 em $0697F4.
+0x064B86	0x064B88	instrucao_remontada	continuação da instrução recuperada em $064B84. Sequência contextual idêntica no G3 em $0697F6.
+0x064B88	0x064B8A	trap_line_a	continuação da instrução recuperada em $064B86. Sequência contextual idêntica no G3 em $0697F8.
+0x06908E	0x0690A0	string	PEA em $069030/$069052. String C confirmada na G3.
+0x069902	0x069910	string	PEA em $06988A/$0698B8. String C confirmada na G3.
+0x06F0F6	0x06F104	tabela	$06F134–$06F144 comparam D0 aos oito primeiros bytes, índice 7 a 0. Cauda NUL-terminada preservada, leitor da cauda em aberto.
+0x06F400	0x06F402	instrucao_remontada	entrada de código no vetor $2044+$000C, valor em $006B9C. Sequência contextual idêntica no G3 em $074010.
+0x06F410	0x06F412	instrucao_remontada	entrada de código no vetor $2044+$0010, valor em $006BA0. Sequência contextual idêntica no G3 em $074020.
+0x06FEC0	0x06FEC6	instrucao_remontada	entrada de código no vetor $2044+$0040, valor em $006BD0. Sequência contextual idêntica no G3 em $074AD0.
+0x06FEE0	0x06FEE6	instrucao_remontada	entrada de código no vetor $2044+$0044, valor em $006BD4. Sequência contextual idêntica no G3 em $074AF0.
+0x071130	0x071132	instrucao_remontada	rotina delimitada por RTS em $071138; sequência contextual idêntica no G3. Sequência contextual idêntica no G3 em $075E70.
+0x071132	0x071134	trap_line_a	continuação da instrução recuperada em $071130. Sequência contextual idêntica no G3 em $075E72.
+0x071134	0x071138	instrucao_remontada	continuação da instrução recuperada em $071132. Sequência contextual idêntica no G3 em $075E74.
+0x071138	0x07113A	instrucao_remontada	continuação da instrução recuperada em $071134. Sequência contextual idêntica no G3 em $075E78.
+0x071140	0x071144	instrucao_remontada	prólogo MOVEM, consumo e restauração dos mesmos registradores até RTS $071170; G3 idêntica. Sequência contextual idêntica no G3 em $075E80.
+0x071144	0x071146	instrucao_remontada	continuação da instrução recuperada em $071140. Sequência contextual idêntica no G3 em $075E84.
+0x071146	0x07114A	instrucao_remontada	continuação da instrução recuperada em $071144. Sequência contextual idêntica no G3 em $075E86.
+0x07114A	0x07114C	instrucao_remontada	continuação da instrução recuperada em $071146. Sequência contextual idêntica no G3 em $075E8A.
+0x071180	0x071184	instrucao_remontada	prólogo MOVEM e variante de escrita da rotina anterior; G3 idêntica. Sequência contextual idêntica no G3 em $075EC0.
+0x071184	0x071188	instrucao_remontada	continuação da instrução recuperada em $071180. Sequência contextual idêntica no G3 em $075EC4.
+0x071188	0x07118C	instrucao_remontada	continuação da instrução recuperada em $071184. Sequência contextual idêntica no G3 em $075EC8.
+0x07118C	0x07118E	instrucao_remontada	continuação da instrução recuperada em $071188. Sequência contextual idêntica no G3 em $075ECC.
+0x0718F0	0x0718F4	instrucao_remontada	destino direto da instrução em $071CF4. Sequência contextual idêntica no G3 em $076630.
+0x071A10	0x071A14	instrucao_remontada	destino direto da instrução em $071AB4.
+0x074D50	0x074D54	instrucao_remontada	entrada de código no vetor $208C+$0150, valor em $007C80. Sequência contextual idêntica no G3 em $063BE0.
+0x076AC8	0x076ACC	instrucao_remontada	continuação A1 em $076AB0 antes de salto de despacho. Sequência contextual idêntica no G3 em $07CB38.
+0x076ACC	0x076ACE	instrucao_remontada	continuação da instrução recuperada em $076AC8. Sequência contextual idêntica no G3 em $07CB3C.
+0x07A89E	0x07A8A2	instrucao_remontada	endereço instalado em $28 do bloco $118 por $07A8C4/$07A8CC.
+0x07A8A2	0x07A8A6	instrucao_remontada	continuação da instrução recuperada em $07A89E.
+0x07B0F0	0x07B0F6	instrucao_remontada	endereço instalado em $28 do bloco $118 por $07A8BE/$07A8CC.
+0x07EDC4	0x07EDCC	string	PEA em $07ED16. String C confirmada na G3.
+0x07F544	0x07F54E	dados_estruturados	Real estendido de dez bytes (100), apontado por PEA em $07F22E, igual à constante $07EDBA e à G3.
+0x07F7EC	0x07F7F4	tabela	LEA em $07F5BE aponta à primeira entrada em $07F7F0; $07F5C2–$07F5CC usam words de slot e deslocamento. Word alta $0016 e baixa $5B70.
+0x080988	0x08098C	string	String Pascal de três bytes apontada por $080806. Cópia idêntica na G3.
+0x08146C	0x081470	string	String Pascal de dois bytes apontada por $0812B6. Cópia idêntica na G3.
+0x088756	0x08875E	tabela	MOVE.B PC-indexado em $088748 lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x08B744	0x08B74C	tabela	A0 aponta ao bloco antes de BRA ao consumidor $08B416, que entra no despachante $08B422. Blocos idênticos em ambos os chamadores e na G3.
+0x08B808	0x08B810	tabela	A0 aponta ao bloco antes de BRA ao consumidor $08B416, que entra no despachante $08B422. Blocos idênticos em ambos os chamadores e na G3.
+0x08BA4A	0x08BA4E	instrucao_remontada	entrada de código no vetor $2054+$034C, valor em $00703C. Sequência contextual idêntica no G3 em $091ABA.
+0x08BB12	0x08BB16	instrucao_remontada	entrada de código no vetor $2054+$0350, valor em $007040. Sequência contextual idêntica no G3 em $091B82.
+0x08BB1A	0x08BB1E	instrucao_remontada	entrada de código no vetor $2054+$0354, valor em $007044. Sequência contextual idêntica no G3 em $091B8A.
+0x08BB22	0x08BB26	instrucao_remontada	entrada de código no vetor $2054+$0358, valor em $007048. Sequência contextual idêntica no G3 em $091B92.
+0x08BB2A	0x08BB2E	instrucao_remontada	entrada de código no vetor $2054+$035C, valor em $00704C. Sequência contextual idêntica no G3 em $091B9A.
+0x08BB32	0x08BB36	instrucao_remontada	entrada de código no vetor $2054+$0360, valor em $007050. Sequência contextual idêntica no G3 em $091BA2.
+0x08BB3A	0x08BB3E	instrucao_remontada	entrada de código no vetor $2054+$0364, valor em $007054. Sequência contextual idêntica no G3 em $091BAA.
+0x08BB42	0x08BB46	instrucao_remontada	entrada de código no vetor $2054+$0368, valor em $007058. Sequência contextual idêntica no G3 em $091BB2.
+0x08BBFE	0x08BC02	instrucao_remontada	entrada de código no vetor $2054+$036C, valor em $00705C. Sequência contextual idêntica no G3 em $091C6E.
+0x08BC06	0x08BC0A	instrucao_remontada	entrada de código no vetor $2054+$0370, valor em $007060. Sequência contextual idêntica no G3 em $091C76.
+0x08BC0E	0x08BC12	instrucao_remontada	entrada de código no vetor $2054+$0374, valor em $007064. Sequência contextual idêntica no G3 em $091C7E.
+0x08BC16	0x08BC1A	instrucao_remontada	entrada de código no vetor $2054+$0378, valor em $007068. Sequência contextual idêntica no G3 em $091C86.
+0x08BC1E	0x08BC22	instrucao_remontada	entrada de código no vetor $2054+$037C, valor em $00706C. Sequência contextual idêntica no G3 em $091C8E.
+0x08BC26	0x08BC2A	instrucao_remontada	entrada de código no vetor $2054+$0380, valor em $007070. Sequência contextual idêntica no G3 em $091C96.
+0x08F67E	0x08F6A2	tabela	$08864C/$093EF2/$0946D6/$09478A/$094812 leem A0[index]; índices 1, 2, 4, 8, 16 e 32 guardam expoentes 0 a 5. $094816 aplica a contagem em LSL.L.
+0x091756	0x09175E	tabela	MOVE.B PC-indexado em $09174A lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x0924F8	0x092500	tabela	MOVE.B PC-indexado em $0924B2 lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x0936AA	0x0936AE	instrucao_remontada	continuação da instrução em $0936A8. Sequência contextual idêntica no G3 em $09971A.
+0x09376C	0x093774	tabela	MOVE.B PC-indexado em $09375E lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x093FB4	0x093FBC	tabela	MOVE.B PC-indexado em $093FA6 lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x0949DE	0x0949E6	tabela	MOVE.B PC-indexado em $094A5C lê oito valores de modo QuickDraw. Cópia idêntica no G3.
+0x09A674	0x09A676	instrucao_remontada	entrada de código no vetor $2054+$02FC, valor em $006FEC. Sequência contextual idêntica no G3 em $0A06E4.
+0x09A6D0	0x09A6D4	instrucao_remontada	entrada de código no vetor $2054+$0300, valor em $006FF0. Sequência contextual idêntica no G3 em $0A0740.
+0x09AA04	0x09AA06	instrucao_remontada	entrada de código no vetor $2054+$0314, valor em $007004. Sequência contextual idêntica no G3 em $0A0A74.
+0x09C6D6	0x09C6DC	instrucao_remontada	destino direto da instrução em $09C6A0. Sequência contextual idêntica no G3 em $0A2746.
+0x09E3CA	0x09E3CC	instrucao_remontada	entrada de código no vetor $2054+$02A8, valor em $006F98. Sequência contextual idêntica no G3 em $0A443A.
+0x0A1570	0x0A1576	instrucao_remontada	entrada de código no vetor $2054+$008C, valor em $006D7C. Sequência contextual idêntica no G3 em $0A75E0.
+0x0A2220	0x0A2226	instrucao_remontada	entrada de código no vetor $2054+$00AC, valor em $006D9C. Sequência contextual idêntica no G3 em $0A8290.
+0x0A22C0	0x0A22C6	instrucao_remontada	entrada de código no vetor $2054+$00C0, valor em $006DB0. Sequência contextual idêntica no G3 em $0A8330.
+0x0A22F0	0x0A22F6	instrucao_remontada	entrada de código no vetor $2054+$00C4, valor em $006DB4. Sequência contextual idêntica no G3 em $0A8360.
+0x0A23D0	0x0A23D6	instrucao_remontada	entrada de código no vetor $2054+$00D0, valor em $006DC0. Sequência contextual idêntica no G3 em $0A8440.
+0x0A2420	0x0A2426	instrucao_remontada	entrada de código no vetor $2054+$00D4, valor em $006DC4. Sequência contextual idêntica no G3 em $0A8490.
+0x0A2690	0x0A2696	instrucao_remontada	entrada de código no vetor $2054+$00E4, valor em $006DD4. Sequência contextual idêntica no G3 em $0A8700.
+0x0A9D5C	0x0A9D6A	string	Nome do recurso TSM passado a GetNamedResource em $0A9D3C/$0A9D40. Cópia idêntica na G3.
+0x0AA8F0	0x0AA8F4	instrucao_remontada	callback passado por PEA em $0ADE84/$0ADEC8/$0ADF08. Sequência contextual idêntica no G3 em $0B0AD0.
+0x0AAED0	0x0AAED4	instrucao_remontada	dois endereços de callback instalados em $0AE5EE/$0AE5F4. Sequência contextual idêntica no G3 em $0B10B0.
+0x0AAED4	0x0AAED8	instrucao_remontada	continuação da instrução recuperada em $0AAED0. Sequência contextual idêntica no G3 em $0B10B4.
+0x0AAED8	0x0AAEDC	instrucao_remontada	continuação da instrução recuperada em $0AAED4. Sequência contextual idêntica no G3 em $0B10B8.
+0x0AAEDC	0x0AAEE0	instrucao_remontada	continuação da instrução recuperada em $0AAED8.
+0x0AAEE0	0x0AAEE4	instrucao_remontada	continuação da instrução recuperada em $0AAEDC.
+0x0AAEE4	0x0AAEE6	instrucao_remontada	continuação da instrução recuperada em $0AAEE0.
+0x0AAEE6	0x0AAEEA	instrucao_remontada	continuação da instrução recuperada em $0AAEE4.
+0x0AC7E0	0x0AC7E4	instrucao_remontada	endereço de callback armazenado em $0AE5BE/$0AE5C2, prólogo e epílogo completos. Sequência contextual idêntica no G3 em $0B29C0.
+0x0AC7E4	0x0AC7E8	instrucao_remontada	continuação da instrução recuperada em $0AC7E0.
+0x0AC7E8	0x0AC7EC	instrucao_remontada	continuação da instrução recuperada em $0AC7E4.
+0x0AC7EC	0x0AC7F0	instrucao_remontada	continuação da instrução recuperada em $0AC7E8.
+0x0AC7F0	0x0AC7F2	instrucao_remontada	continuação da instrução recuperada em $0AC7EC.
+0x0AC7F2	0x0AC7F4	instrucao_remontada	continuação da instrução recuperada em $0AC7F0.

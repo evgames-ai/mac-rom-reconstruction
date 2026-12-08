@@ -1,0 +1,50 @@
+instruction	destination	decoded_operand	status
+0x072D8C	0x072D96	selector 0 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88	novo destino
+0x072D8E	0x072DB6	selector 1 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88	novo destino
+0x072D90	0x072DDA	selector 2 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88	novo destino
+0x072D92	0x072ECA	selector 3 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88	novo destino
+0x072D94	0x072E62	selector 4 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88	novo destino
+0x072D9C	0x072F98	bcs.w $72f98	destino já mapeado
+0x072DA8	0x072CB0	jsr $72cb0(pc)	destino já mapeado
+0x072DB2	0x072F84	bra.w $72f84	destino já mapeado
+0x072DBC	0x072F98	bcs.w $72f98	destino já mapeado
+0x072DC0	0x072DD2	bra.b $72dd2	novo destino
+0x072DCA	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072DD4	0x072DC2	bge.b $72dc2	novo destino
+0x072DD6	0x072F84	bra.w $72f84	destino já mapeado
+0x072DE2	0x072B90	jsr $72b90(pc)	destino já mapeado
+0x072DF0	0x072E26	bne.b $72e26	novo destino
+0x072DF8	0x072F98	bcs.w $72f98	destino já mapeado
+0x072E04	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072E18	0x072CB0	jsr $72cb0(pc)	destino já mapeado
+0x072E22	0x072F84	bra.w $72f84	destino já mapeado
+0x072E2E	0x072E5A	bra.b $72e5a	novo destino
+0x072E36	0x072F98	bcs.w $72f98	destino já mapeado
+0x072E44	0x072E56	bra.b $72e56	novo destino
+0x072E4E	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072E58	0x072E46	bge.b $72e46	novo destino
+0x072E5C	0x072E30	bge.b $72e30	novo destino
+0x072E5E	0x072F84	bra.w $72f84	destino já mapeado
+0x072E6A	0x072B90	jsr $72b90(pc)	destino já mapeado
+0x072E78	0x072B90	jsr $72b90(pc)	destino já mapeado
+0x072E82	0x072EA6	bra.b $72ea6	novo destino
+0x072E8A	0x072F98	bcs.w $72f98	destino já mapeado
+0x072E90	0x072EA2	bra.b $72ea2	novo destino
+0x072E9A	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072EA4	0x072E92	bge.b $72e92	novo destino
+0x072EAC	0x072F98	bcs.w $72f98	destino já mapeado
+0x072EB8	0x072CB0	jsr $72cb0(pc)	destino já mapeado
+0x072EC4	0x072E84	bge.b $72e84	novo destino
+0x072EC6	0x072F84	bra.w $72f84	destino já mapeado
+0x072ED2	0x072B90	jsr $72b90(pc)	destino já mapeado
+0x072EE0	0x072B90	jsr $72b90(pc)	destino já mapeado
+0x072EF8	0x072F3C	bra.b $72f3c	novo destino
+0x072F00	0x072F98	bcs.w $72f98	destino já mapeado
+0x072F22	0x072F34	bra.b $72f34	novo destino
+0x072F2C	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072F36	0x072F24	bge.b $72f24	novo destino
+0x072F42	0x072F98	bcs.b $72f98	destino já mapeado
+0x072F4E	0x072F60	bra.b $72f60	novo destino
+0x072F58	0x072B50	jsr $72b50(pc)	destino já mapeado
+0x072F62	0x072F50	bge.b $72f50	novo destino
+0x072F66	0x072EFA	bge.b $72efa	novo destino

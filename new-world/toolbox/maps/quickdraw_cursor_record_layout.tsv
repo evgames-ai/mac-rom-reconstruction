@@ -1,0 +1,12 @@
+offset	bytes	field	evidence
+0x00	4	próximo registro	$0A52D0 percorre lista; $0A5A6C atualiza elo anterior
+0x04	4	callback de ativação	gravado em $0A3FC6 e acionado em $0A5216 ou $0A5442
+0x08	4	callback de desativação	gravado em $0A3FCE e acionado em $0A52C6, $0A5416, $0A547A ou $0A5D76
+0x0C	4	callback de atualização	gravado em $0A3FD6 e acionado em $0A53FE
+0x10	2	posição horizontal relativa	$0A53E0–$0A53E8 subtrai o limite horizontal e grava word
+0x12	2	posição vertical relativa	$0A53EC–$0A53F4 subtrai o limite vertical e grava word
+0x18	4	flags	$0A3FDA habilita bit 1; $0A521A e $0A5400 marcam bit 0; $0A5418 limpa bit 0 via byte baixo +$1B
+0x1C	4	ponteiro para estrutura auxiliar	carregado em $0A3D5C na desativação
+0x20	4	ponteiro para estrutura auxiliar	carregado em $0A3D60 na desativação
+0x38	4	handle retornado pelo trap $ABEB	$0A59F4 obtém valor e $0A5A3E grava no registro
+0x3C	4	identificador usado na busca	$0A59D2 compara com o argumento e $0A5A3A grava esse argumento

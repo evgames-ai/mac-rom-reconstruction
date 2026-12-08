@@ -1,0 +1,10 @@
+site	destination	evidence
+0x00C228	0x00C08A	LEA 0x00C080 carrega A5; BRA 0x00C084 entra em 0x00C21E, JMP (A5) em 0x00C228 retorna ao endereço publicado.
+0x00C228	0x00C174	LEA 0x00C16A carrega A5; BRA 0x00C16E entra em 0x00C21E, JMP (A5) em 0x00C228 retorna ao endereço publicado.
+0x00ECBE	0x00EBDC	Ponteiro inicial em 0x005E2C, instalado por 0x005DF4 e lido pelo thunk 0x00ECBE.
+0x00ECC8	0x00EBB8	Ponteiro inicial em 0x005E28, instalado por 0x005DF4 e lido pelo thunk 0x00ECC8.
+0x00F826	0x00F5FE	LEA 0x00F5F4 carrega A5; BRA 0x00F5F8 entra em 0x00F81A, JMP (A5) em 0x00F826 retorna ao endereço publicado.
+0x00F826	0x00F61A	LEA 0x00F610 carrega A5; BRA 0x00F614 entra em 0x00F81A, JMP (A5) em 0x00F826 retorna ao endereço publicado.
+0x00FC58	0x00F90C	Ponteiro inicial em 0x005E58, instalado por 0x005DF4 e lido pelo thunk 0x00FC58.
+0x00FE34	0x00FE30	Ponteiro inicial em 0x005E0C, instalado por 0x005DF4 e lido pelo thunk 0x00FE34.
+0x00FE68	0x00FE40	Ponteiro inicial em 0x005E9C, instalado por 0x005DF4 e lido pelo thunk 0x00FE68.

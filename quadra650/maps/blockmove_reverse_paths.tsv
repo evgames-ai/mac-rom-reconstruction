@@ -1,0 +1,76 @@
+start	end_exclusive	classification	evidence
+0x00CA46	0x00CA48	instrucao_remontada	direct edge from 0x00ca96
+0x00CA48	0x00CA4A	instrucao_remontada	direct edge from 0x00ca8e
+0x00CA4A	0x00CA4C	instrucao_remontada	direct edge from 0x00ca86
+0x00CA4C	0x00CA4E	instrucao_remontada	direct edge from 0x00ca7e
+0x00CA4E	0x00CA50	instrucao_remontada	direct edge from 0x00ca76
+0x00CA50	0x00CA52	instrucao_remontada	direct edge from 0x00ca6e
+0x00CA52	0x00CA54	instrucao_remontada	direct edge from 0x00ca66
+0x00CA54	0x00CA56	instrucao_remontada	direct edge from 0x00ca5e
+0x00CA56	0x00CA58	instrucao_remontada	fallthrough from 0x00ca54
+0x00CA58	0x00CA5A	instrucao_remontada	fallthrough from 0x00ca56
+0x00CA5A	0x00CA5C	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA5C	0x00CA5E	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA5E	0x00CA60	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA60	0x00CA62	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA62	0x00CA64	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA64	0x00CA66	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA66	0x00CA68	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA68	0x00CA6A	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA6A	0x00CA6C	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA6C	0x00CA6E	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA6E	0x00CA70	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA70	0x00CA72	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA72	0x00CA74	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA74	0x00CA76	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA76	0x00CA78	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA78	0x00CA7A	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA7A	0x00CA7C	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA7C	0x00CA7E	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA7E	0x00CA80	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA80	0x00CA82	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA82	0x00CA84	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA84	0x00CA86	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA86	0x00CA88	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA88	0x00CA8A	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA8A	0x00CA8C	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA8C	0x00CA8E	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA8E	0x00CA90	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA90	0x00CA92	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA92	0x00CA94	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA94	0x00CA96	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA96	0x00CA98	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA98	0x00CA9A	instrucao_remontada	slot do resto de 0 a 31 bytes em JMP $00CAFC/$00CB14
+0x00CA9A	0x00CA9C	instrucao_remontada	fallthrough from 0x00ca98
+0x00CA9C	0x00CA9E	instrucao_remontada	fallthrough from 0x00ca9a
+0x00CA9E	0x00CAA0	instrucao_remontada	fallthrough from 0x00ca9c
+0x00CAA0	0x00CAA2	instrucao_remontada	fallthrough from 0x00ca9e
+0x00CAA2	0x00CAA4	instrucao_remontada	fallthrough from 0x00caa0
+0x00CAA4	0x00CAA6	instrucao_remontada	fallthrough from 0x00caa2
+0x00CAA6	0x00CAA8	instrucao_remontada	fallthrough from 0x00caa4
+0x00CAA8	0x00CAAA	instrucao_remontada	fallthrough from 0x00caa6
+0x00CAAA	0x00CAAC	instrucao_remontada	fallthrough from 0x00caa8
+0x00CAAC	0x00CAAE	instrucao_remontada	fallthrough from 0x00caaa
+0x00CAAE	0x00CAB0	instrucao_remontada	direct edge from 0x00ca92
+0x00CAB0	0x00CAB2	instrucao_remontada	direct edge from 0x00ca8a
+0x00CAB2	0x00CAB4	instrucao_remontada	direct edge from 0x00ca82
+0x00CAB4	0x00CAB6	instrucao_remontada	direct edge from 0x00ca7a
+0x00CAB6	0x00CAB8	instrucao_remontada	direct edge from 0x00ca72
+0x00CAB8	0x00CABA	instrucao_remontada	direct edge from 0x00ca6a
+0x00CABA	0x00CABC	instrucao_remontada	direct edge from 0x00ca62
+0x00CABC	0x00CABE	instrucao_remontada	direct edge from 0x00ca5a
+0x00CABE	0x00CAC0	instrucao_remontada	fallthrough from 0x00cabc
+0x00CAC0	0x00CAC2	instrucao_remontada	direct edge from 0x00ca94
+0x00CAC2	0x00CAC4	instrucao_remontada	direct edge from 0x00ca8c
+0x00CAC4	0x00CAC6	instrucao_remontada	direct edge from 0x00ca84
+0x00CAC6	0x00CAC8	instrucao_remontada	direct edge from 0x00ca7c
+0x00CAC8	0x00CACA	instrucao_remontada	direct edge from 0x00ca74
+0x00CACA	0x00CACC	instrucao_remontada	direct edge from 0x00ca6c
+0x00CACC	0x00CACE	instrucao_remontada	direct edge from 0x00ca64
+0x00CACE	0x00CAD0	instrucao_remontada	fallthrough from 0x00cacc
+0x00CAD0	0x00CAD2	instrucao_remontada	fallthrough from 0x00cace
+0x00CAD2	0x00CAD4	instrucao_remontada	fallthrough from 0x00cad0
+0x00CAEE	0x00CAF0	instrucao_remontada	ajuste de alinhamento de 1 a 3 bytes em JMP $00CAEA
+0x00CAF0	0x00CAF2	instrucao_remontada	fallthrough from 0x00caee
+0x00CAF2	0x00CAF4	instrucao_remontada	fallthrough from 0x00caf0
+0x00CAF4	0x00CAF6	instrucao_remontada	fallthrough from 0x00caf2

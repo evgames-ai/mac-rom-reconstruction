@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x000000	0x002FEC	documento_chrp	tags, script Open Firmware e bitmap RGB332
+0x002FEC	0x004000	dados_do_prologo	segmento da receita de montagem e string FSPlusAPIs=0
+0x004000	0x010DB0	carregador_elf32	constantes elf-offset e elf-size no script de boot
+0x010DB0	0x1DB092	toolbox_lzss	constantes lzss-offset e lzss-size; descompressão e remontagem verificadas

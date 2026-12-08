@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x000936	0x00094A	preenchimento	vinte zeros entre BRA.L SETUPMISCSCSI e tabela referenciada via LEA
+0x00094A	0x00099C	tabela	SETUPHWBASES lê palavra com bit e endereço RAM em $00091E–$000922; testa bit em $000924, multiplica índice por quatro em $000928 e grava valor de hardware em $00092A; palavra $FFFF encerra
+0x00099C	0x0009A0	preenchimento	quatro zeros após sentinela e antes de INITSCSI
+0x001418	0x00142C	tabela	INTERNALWAIT limita seletor a 0–9 em $001402, lê deslocamento em $00140E e chama base mais deslocamento em $001412; seletores 8 e 9 apontam à própria tabela
+0x00142C	0x001430	preenchimento	quatro zeros fora dos dez seletores alcançáveis pela indexação

@@ -1,0 +1,179 @@
+start	end_exclusive	classification	evidence
+0x038580	0x038582	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x038582	0x038584	instrucao_remontada	fallthrough from 0x038580
+0x038584	0x038586	instrucao_remontada	fallthrough from 0x038582
+0x038586	0x038588	instrucao_remontada	fallthrough from 0x038584
+0x038588	0x03858A	instrucao_remontada	fallthrough from 0x038586
+0x03858A	0x03858C	instrucao_remontada	direct edge from 0x0385b2
+0x03858C	0x03858E	instrucao_remontada	fallthrough from 0x03858a
+0x03858E	0x038590	instrucao_remontada	fallthrough from 0x03858c
+0x038590	0x038592	instrucao_remontada	direct edge from 0x038588
+0x038592	0x038594	instrucao_remontada	fallthrough from 0x038590
+0x038594	0x038596	instrucao_remontada	fallthrough from 0x038592
+0x038596	0x038598	instrucao_remontada	fallthrough from 0x038594
+0x038598	0x03859A	instrucao_remontada	fallthrough from 0x038596
+0x03859A	0x03859C	instrucao_remontada	fallthrough from 0x038598
+0x03859C	0x03859E	instrucao_remontada	fallthrough from 0x03859a
+0x03859E	0x0385A0	instrucao_remontada	fallthrough from 0x03859c
+0x0385A0	0x0385A2	instrucao_remontada	fallthrough from 0x03859e
+0x0385A2	0x0385A4	instrucao_remontada	fallthrough from 0x0385a0
+0x0385A4	0x0385A6	instrucao_remontada	fallthrough from 0x0385a2
+0x0385A6	0x0385A8	instrucao_remontada	fallthrough from 0x0385a4
+0x0385A8	0x0385AA	instrucao_remontada	fallthrough from 0x0385a6
+0x0385AA	0x0385AC	instrucao_remontada	fallthrough from 0x0385a8
+0x0385AC	0x0385AE	instrucao_remontada	fallthrough from 0x0385aa
+0x0385AE	0x0385B2	instrucao_remontada	fallthrough from 0x0385ac
+0x0385B2	0x0385B6	instrucao_remontada	fallthrough from 0x0385ae
+0x0385B6	0x0385B8	instrucao_remontada	fallthrough from 0x0385b2
+0x0387F0	0x0387F2	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x0387F2	0x0387F4	instrucao_remontada	fallthrough from 0x0387f0
+0x0387F4	0x0387F6	instrucao_remontada	fallthrough from 0x0387f2
+0x0387F6	0x0387F8	instrucao_remontada	fallthrough from 0x0387f4
+0x0387F8	0x0387FA	instrucao_remontada	fallthrough from 0x0387f6
+0x0387FA	0x0387FC	instrucao_remontada	fallthrough from 0x0387f8
+0x038AB4	0x038AB6	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x038AB6	0x038AB8	instrucao_remontada	fallthrough from 0x038ab4
+0x038AB8	0x038ABA	instrucao_remontada	fallthrough from 0x038ab6
+0x038ABA	0x038ABC	instrucao_remontada	fallthrough from 0x038ab8
+0x038ABC	0x038ABE	instrucao_remontada	fallthrough from 0x038aba
+0x038ABE	0x038AC0	instrucao_remontada	fallthrough from 0x038abc
+0x038F60	0x038F64	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x038F64	0x038F68	instrucao_remontada	fallthrough from 0x038f60
+0x038F68	0x038F6C	instrucao_remontada	fallthrough from 0x038f64
+0x038F6C	0x038F6E	instrucao_remontada	fallthrough from 0x038f68
+0x038F6E	0x038F70	instrucao_remontada	fallthrough from 0x038f6c
+0x038F70	0x038F72	instrucao_remontada	fallthrough from 0x038f6e
+0x038F72	0x038F74	instrucao_remontada	fallthrough from 0x038f70
+0x038F74	0x038F76	instrucao_remontada	fallthrough from 0x038f72
+0x038F76	0x038F7A	instrucao_remontada	fallthrough from 0x038f74
+0x038F7A	0x038F7C	instrucao_remontada	fallthrough from 0x038f76
+0x038F7C	0x038F80	instrucao_remontada	fallthrough from 0x038f7a
+0x038F80	0x038F82	instrucao_remontada	fallthrough from 0x038f7c
+0x038F82	0x038F84	instrucao_remontada	direct edge from 0x038f7a
+0x038FBE	0x038FC0	instrucao_remontada	direct edge from 0x038f80
+0x038FC0	0x038FC2	instrucao_remontada	fallthrough from 0x038fbe
+0x038FC2	0x038FC4	instrucao_remontada	fallthrough from 0x038fc0
+0x038FC4	0x038FC6	instrucao_remontada	fallthrough from 0x038fc2
+0x039080	0x039084	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x039084	0x039088	instrucao_remontada	fallthrough from 0x039080
+0x039088	0x03908C	instrucao_remontada	fallthrough from 0x039084
+0x03908C	0x03908E	instrucao_remontada	fallthrough from 0x039088
+0x03908E	0x039090	instrucao_remontada	fallthrough from 0x03908c
+0x039090	0x039092	instrucao_remontada	fallthrough from 0x03908e
+0x039092	0x039094	instrucao_remontada	fallthrough from 0x039090
+0x039094	0x039096	instrucao_remontada	fallthrough from 0x039092
+0x039096	0x039098	instrucao_remontada	fallthrough from 0x039094
+0x039098	0x03909A	instrucao_remontada	fallthrough from 0x039096
+0x03909A	0x03909E	instrucao_remontada	fallthrough from 0x039098
+0x03909E	0x0390A2	instrucao_remontada	fallthrough from 0x03909a
+0x0390A2	0x0390A6	instrucao_remontada	fallthrough from 0x03909e
+0x0390A6	0x0390A8	instrucao_remontada	fallthrough from 0x0390a2
+0x0390A8	0x0390AA	instrucao_remontada	fallthrough from 0x0390a6
+0x0390AA	0x0390AC	instrucao_remontada	fallthrough from 0x0390a8
+0x0390AC	0x0390AE	instrucao_remontada	fallthrough from 0x0390aa
+0x0390AE	0x0390B0	instrucao_remontada	fallthrough from 0x0390ac
+0x0390B0	0x0390B2	instrucao_remontada	fallthrough from 0x0390ae
+0x0390B2	0x0390B4	instrucao_remontada	fallthrough from 0x0390b0
+0x0390B4	0x0390B6	instrucao_remontada	fallthrough from 0x0390b2
+0x0390B6	0x0390B8	instrucao_remontada	fallthrough from 0x0390b4
+0x0390B8	0x0390BA	instrucao_remontada	fallthrough from 0x0390b6
+0x0390BA	0x0390BE	instrucao_remontada	fallthrough from 0x0390b8
+0x0390BE	0x0390C0	instrucao_remontada	fallthrough from 0x0390ba
+0x0390C0	0x0390C4	instrucao_remontada	fallthrough from 0x0390be
+0x0390C4	0x0390C8	instrucao_remontada	fallthrough from 0x0390c0
+0x0390C8	0x0390CA	instrucao_remontada	fallthrough from 0x0390c4
+0x0390CA	0x0390CC	instrucao_remontada	direct edge from 0x0390b2
+0x0390CC	0x0390CE	instrucao_remontada	fallthrough from 0x0390ca
+0x0390CE	0x0390D0	instrucao_remontada	fallthrough from 0x0390cc
+0x0390D0	0x0390D4	instrucao_remontada	fallthrough from 0x0390ce
+0x0390D4	0x0390D6	instrucao_remontada	fallthrough from 0x0390d0
+0x0390D6	0x0390DA	instrucao_remontada	fallthrough from 0x0390d4
+0x0390DA	0x0390DE	instrucao_remontada	fallthrough from 0x0390d6
+0x0390DE	0x0390E0	instrucao_remontada	fallthrough from 0x0390da
+0x0390E0	0x0390E4	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x0390E4	0x0390E8	instrucao_remontada	fallthrough from 0x0390e0
+0x0390E8	0x0390EC	instrucao_remontada	fallthrough from 0x0390e4
+0x0390EC	0x0390EE	instrucao_remontada	fallthrough from 0x0390e8
+0x0390EE	0x0390F0	instrucao_remontada	fallthrough from 0x0390ec
+0x0390F0	0x0390F2	instrucao_remontada	fallthrough from 0x0390ee
+0x0390F2	0x0390F4	instrucao_remontada	fallthrough from 0x0390f0
+0x0390F4	0x0390F6	instrucao_remontada	fallthrough from 0x0390f2
+0x0390F6	0x0390F8	instrucao_remontada	fallthrough from 0x0390f4
+0x0390F8	0x0390FA	instrucao_remontada	fallthrough from 0x0390f6
+0x0390FA	0x0390FC	instrucao_remontada	fallthrough from 0x0390f8
+0x0390FC	0x039100	instrucao_remontada	fallthrough from 0x0390fa
+0x039100	0x039102	instrucao_remontada	fallthrough from 0x0390fc
+0x039102	0x039104	instrucao_remontada	direct edge from 0x0390f8
+0x039104	0x039106	instrucao_remontada	fallthrough from 0x039102
+0x039106	0x039108	instrucao_remontada	fallthrough from 0x039104
+0x039108	0x03910C	instrucao_remontada	fallthrough from 0x039106
+0x03910C	0x039110	instrucao_remontada	fallthrough from 0x039108
+0x039110	0x039112	instrucao_remontada	fallthrough from 0x03910c
+0x039112	0x039116	instrucao_remontada	fallthrough from 0x039110
+0x039116	0x039118	instrucao_remontada	fallthrough from 0x039112
+0x039118	0x03911A	instrucao_remontada	direct edge from 0x039104
+0x03911A	0x03911C	instrucao_remontada	fallthrough from 0x039118
+0x03911C	0x03911E	instrucao_remontada	fallthrough from 0x03911a
+0x03911E	0x039120	instrucao_remontada	fallthrough from 0x03911c
+0x039120	0x039122	instrucao_remontada	fallthrough from 0x03911e
+0x039122	0x039124	instrucao_remontada	fallthrough from 0x039120
+0x039124	0x039126	instrucao_remontada	fallthrough from 0x039122
+0x039126	0x039128	instrucao_remontada	fallthrough from 0x039124
+0x039128	0x03912A	instrucao_remontada	fallthrough from 0x039126
+0x03912A	0x03912E	instrucao_remontada	fallthrough from 0x039128
+0x03912E	0x039132	instrucao_remontada	fallthrough from 0x03912a
+0x039132	0x039134	instrucao_remontada	fallthrough from 0x03912e
+0x039134	0x039136	instrucao_remontada	direct edge from 0x039126
+0x039136	0x03913A	instrucao_remontada	fallthrough from 0x039134
+0x03913A	0x03913E	instrucao_remontada	fallthrough from 0x039136
+0x03913E	0x039140	instrucao_remontada	fallthrough from 0x03913a
+0x039160	0x039164	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x039164	0x039166	instrucao_remontada	fallthrough from 0x039160
+0x039166	0x039168	instrucao_remontada	fallthrough from 0x039164
+0x039168	0x03916A	instrucao_remontada	fallthrough from 0x039166
+0x03916A	0x03916C	instrucao_remontada	fallthrough from 0x039168
+0x03916C	0x03916E	instrucao_remontada	direct edge from 0x03917e
+0x03916E	0x039170	instrucao_remontada	fallthrough from 0x03916c
+0x039170	0x039172	instrucao_remontada	fallthrough from 0x03916e
+0x039172	0x039174	instrucao_remontada	fallthrough from 0x039170
+0x039174	0x039176	instrucao_remontada	fallthrough from 0x039172
+0x039176	0x039178	instrucao_remontada	fallthrough from 0x039174
+0x039178	0x03917A	instrucao_remontada	fallthrough from 0x039176
+0x03917A	0x03917E	instrucao_remontada	fallthrough from 0x039178
+0x03917E	0x039182	instrucao_remontada	direct edge from 0x03916a
+0x039182	0x039184	instrucao_remontada	fallthrough from 0x03917e
+0x039184	0x039186	instrucao_remontada	fallthrough from 0x039182
+0x039186	0x039188	instrucao_remontada	fallthrough from 0x039184
+0x039188	0x03918A	instrucao_remontada	fallthrough from 0x039186
+0x03918A	0x03918C	instrucao_remontada	fallthrough from 0x039188
+0x03918C	0x03918E	instrucao_remontada	direct edge from 0x039194
+0x03918E	0x039190	instrucao_remontada	fallthrough from 0x03918c
+0x039190	0x039192	instrucao_remontada	fallthrough from 0x03918e
+0x039192	0x039194	instrucao_remontada	fallthrough from 0x039190
+0x039194	0x039198	instrucao_remontada	direct edge from 0x03918a
+0x039198	0x03919A	instrucao_remontada	fallthrough from 0x039194
+0x0391A0	0x0391A4	instrucao_remontada	destino relativo de EXTBL ou PATEXTBL
+0x0391A4	0x0391A6	instrucao_remontada	fallthrough from 0x0391a0
+0x0391A6	0x0391A8	instrucao_remontada	fallthrough from 0x0391a4
+0x0391A8	0x0391AA	instrucao_remontada	fallthrough from 0x0391a6
+0x0391AA	0x0391AC	instrucao_remontada	fallthrough from 0x0391a8
+0x0391AC	0x0391AE	instrucao_remontada	direct edge from 0x0391be
+0x0391AE	0x0391B0	instrucao_remontada	fallthrough from 0x0391ac
+0x0391B0	0x0391B2	instrucao_remontada	fallthrough from 0x0391ae
+0x0391B2	0x0391B4	instrucao_remontada	fallthrough from 0x0391b0
+0x0391B4	0x0391B6	instrucao_remontada	fallthrough from 0x0391b2
+0x0391B6	0x0391B8	instrucao_remontada	fallthrough from 0x0391b4
+0x0391B8	0x0391BA	instrucao_remontada	fallthrough from 0x0391b6
+0x0391BA	0x0391BE	instrucao_remontada	fallthrough from 0x0391b8
+0x0391BE	0x0391C2	instrucao_remontada	direct edge from 0x0391aa
+0x0391C2	0x0391C4	instrucao_remontada	fallthrough from 0x0391be
+0x0391C4	0x0391C6	instrucao_remontada	fallthrough from 0x0391c2
+0x0391C6	0x0391C8	instrucao_remontada	fallthrough from 0x0391c4
+0x0391C8	0x0391CA	instrucao_remontada	fallthrough from 0x0391c6
+0x0391CA	0x0391CC	instrucao_remontada	fallthrough from 0x0391c8
+0x0391CC	0x0391CE	instrucao_remontada	direct edge from 0x0391d4
+0x0391CE	0x0391D0	instrucao_remontada	fallthrough from 0x0391cc
+0x0391D0	0x0391D2	instrucao_remontada	fallthrough from 0x0391ce
+0x0391D2	0x0391D4	instrucao_remontada	fallthrough from 0x0391d0
+0x0391D4	0x0391D8	instrucao_remontada	direct edge from 0x0391ca
+0x0391D8	0x0391DA	instrucao_remontada	fallthrough from 0x0391d4

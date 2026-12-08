@@ -1,0 +1,221 @@
+start	end_exclusive	classification	evidence
+0x002B8A	0x002BAC	tabela	o seletor compara palavras em $002B60–$002B7A, carrega deslocamentos em $002B64 e usa JSR indexado em $002B82; termina em $FFFF
+0x002BAC	0x002BB0	instrucao_remontada	entrada 'G ' na tabela em $002B8A; JSR indexado em $002B82
+0x002BB0	0x002BB2	instrucao_remontada	continuação de $002BAC
+0x002BB2	0x002BB4	instrucao_remontada	continuação de $002BB0
+0x002BB4	0x002BB8	instrucao_remontada	continuação de $002BB2
+0x002BB8	0x002BBA	instrucao_remontada	continuação de $002BB4
+0x002BBA	0x002BBE	instrucao_remontada	destino direto de $002BB0
+0x002BBE	0x002BC2	instrucao_remontada	continuação de $002BBA
+0x002BC2	0x002BC6	instrucao_remontada	continuação de $002BBE
+0x002BC6	0x002BC8	instrucao_remontada	destino direto de $002BD8
+0x002BC8	0x002BCA	instrucao_remontada	continuação de $002BC6
+0x002BCA	0x002BCC	trap_line_a	continuação de $002BC8
+0x002BCC	0x002BCE	instrucao_remontada	continuação de $002BCA
+0x002BCE	0x002BD0	instrucao_remontada	continuação de $002BCC
+0x002BD0	0x002BD6	instrucao_remontada	entrada 'DM' na tabela em $002B8E; JSR indexado em $002B82
+0x002BD6	0x002BD8	instrucao_remontada	continuação de $002BD0
+0x002BD8	0x002BDA	instrucao_remontada	continuação de $002BD6
+0x002BDA	0x002BDE	instrucao_remontada	continuação de $002BD8
+0x002BDE	0x002BE2	instrucao_remontada	continuação de $002BDA
+0x002BE2	0x002BE4	instrucao_remontada	continuação de $002BDE
+0x002BE4	0x002BE8	instrucao_remontada	continuação de $002BE2
+0x002BE8	0x002BEA	instrucao_remontada	continuação de $002BE4
+0x002BEA	0x002BEC	instrucao_remontada	continuação de $002BE8
+0x002BEC	0x002BF0	instrucao_remontada	continuação de $002BEA
+0x002BF0	0x002BF4	instrucao_remontada	continuação de $002BEC
+0x002BF4	0x002BF6	instrucao_remontada	continuação de $002BF0
+0x002BF6	0x002BF8	trap_line_a	continuação de $002BF4
+0x002BF8	0x002BFA	instrucao_remontada	continuação de $002BF6
+0x002BFA	0x002BFC	instrucao_remontada	continuação de $002BF8
+0x002BFC	0x002BFE	instrucao_remontada	continuação de $002BFA
+0x002BFE	0x002C00	instrucao_remontada	continuação de $002BFC
+0x002C00	0x002C04	instrucao_remontada	continuação de $002BFE
+0x002C04	0x002C06	instrucao_remontada	continuação de $002C00
+0x002C06	0x002C08	instrucao_remontada	continuação de $002C04
+0x002C08	0x002C0A	trap_line_a	continuação de $002C06
+0x002C0A	0x002C0C	instrucao_remontada	continuação de $002C08
+0x002C0C	0x002C0E	instrucao_remontada	continuação de $002C0A
+0x002C0E	0x002C12	instrucao_remontada	continuação de $002C0C
+0x002C12	0x002C16	instrucao_remontada	continuação de $002C0E
+0x002C16	0x002C1A	instrucao_remontada	continuação de $002C12
+0x002C1A	0x002C1C	instrucao_remontada	continuação de $002C16
+0x002C1C	0x002C1E	instrucao_remontada	destino direto de $002BFA
+0x002C1E	0x002C20	instrucao_remontada	continuação de $002C1C
+0x002C20	0x002C22	instrucao_remontada	continuação de $002C1E
+0x002C22	0x002C24	instrucao_remontada	destino direto de $002CD0
+0x002C24	0x002C26	instrucao_remontada	continuação de $002C22
+0x002C26	0x002C28	instrucao_remontada	continuação de $002C24
+0x002C28	0x002C2A	instrucao_remontada	continuação de $002C26
+0x002C2A	0x002C2C	instrucao_remontada	destino direto de $002C26
+0x002C2C	0x002C2E	instrucao_remontada	continuação de $002C2A
+0x002C2E	0x002C30	instrucao_remontada	continuação de $002C2C
+0x002C30	0x002C32	instrucao_remontada	continuação de $002C2E
+0x002C32	0x002C36	instrucao_remontada	destino direto de $002C2E
+0x002C36	0x002C3A	instrucao_remontada	continuação de $002C32
+0x002C3A	0x002C3E	instrucao_remontada	continuação de $002C36
+0x002C3E	0x002C40	instrucao_remontada	continuação de $002C3A
+0x002C40	0x002C42	instrucao_remontada	continuação de $002C3E
+0x002C42	0x002C44	instrucao_remontada	destino direto de $002C3E
+0x002C44	0x002C46	instrucao_remontada	continuação de $002C42
+0x002C46	0x002C48	trap_line_a	continuação de $002C44
+0x002C48	0x002C4A	instrucao_remontada	continuação de $002C46
+0x002C4A	0x002C4C	instrucao_remontada	continuação de $002C48
+0x002C4C	0x002C50	instrucao_remontada	entrada 'SM' na tabela em $002B92; JSR indexado em $002B82
+0x002C50	0x002C52	instrucao_remontada	continuação de $002C4C
+0x002C52	0x002C56	instrucao_remontada	continuação de $002C50
+0x002C56	0x002C58	instrucao_remontada	continuação de $002C52
+0x002C58	0x002C5A	instrucao_remontada	continuação de $002C56
+0x002C5A	0x002C5E	instrucao_remontada	continuação de $002C58
+0x002C5E	0x002C62	instrucao_remontada	continuação de $002C5A
+0x002C62	0x002C66	instrucao_remontada	continuação de $002C5E
+0x002C66	0x002C68	instrucao_remontada	continuação de $002C62
+0x002C68	0x002C6C	instrucao_remontada	continuação de $002C66
+0x002C6C	0x002C6E	instrucao_remontada	continuação de $002C68
+0x002C6E	0x002C70	instrucao_remontada	continuação de $002C6C
+0x002C70	0x002C72	instrucao_remontada	continuação de $002C6E
+0x002C72	0x002C74	instrucao_remontada	continuação de $002C70
+0x002C74	0x002C76	instrucao_remontada	continuação de $002C72
+0x002C76	0x002C7E	instrucao_remontada	entrada 'TD' na tabela em $002B96; JSR indexado em $002B82
+0x002C7E	0x002C82	instrucao_remontada	continuação de $002C76
+0x002C82	0x002C86	instrucao_remontada	entrada 'D@' na tabela em $002B9A; JSR indexado em $002B82
+0x002C86	0x002C88	instrucao_remontada	continuação de $002C82
+0x002C88	0x002C8C	instrucao_remontada	entrada 'A@' na tabela em $002B9E; JSR indexado em $002B82
+0x002C8C	0x002C8E	instrucao_remontada	continuação de $002C88
+0x002C8E	0x002C92	instrucao_remontada	entrada 'PC' na tabela em $002BA2; JSR indexado em $002B82
+0x002C92	0x002C94	instrucao_remontada	continuação de $002C8E
+0x002C94	0x002C98	instrucao_remontada	entrada 'SR' na tabela em $002BA6; JSR indexado em $002B82
+0x002C98	0x002C9A	instrucao_remontada	continuação de $002C94
+0x002C9A	0x002C9C	instrucao_remontada	continuação de $002C98
+0x002C9C	0x002C9E	instrucao_remontada	continuação de $002C9A
+0x002C9E	0x002CA0	instrucao_remontada	continuação de $002C9C
+0x002CA0	0x002CA2	instrucao_remontada	destino direto de $002C86
+0x002CA2	0x002CA4	instrucao_remontada	continuação de $002CA0
+0x002CA4	0x002CA6	instrucao_remontada	continuação de $002CA2
+0x002CA6	0x002CA8	instrucao_remontada	destino direto de $002C92
+0x002CA8	0x002CAA	instrucao_remontada	continuação de $002CA6
+0x002CAA	0x002CAC	instrucao_remontada	continuação de $002CA8
+0x002CAC	0x002CAE	instrucao_remontada	continuação de $002CAA
+0x002CAE	0x002CB0	instrucao_remontada	destino direto de $002C9A
+0x002CB0	0x002CB6	instrucao_remontada	destino direto de $002CA8
+0x002CB6	0x002CB8	instrucao_remontada	continuação de $002CB0
+0x002CB8	0x002CBC	instrucao_remontada	continuação de $002CB6
+0x002CBC	0x002CC2	instrucao_remontada	continuação de $002CB8
+0x002CC2	0x002CC4	trap_line_a	continuação de $002CBC
+0x002CC4	0x002CC6	instrucao_remontada	continuação de $002CC2
+0x002CC6	0x002CC8	instrucao_remontada	continuação de $002CC4
+0x002CC8	0x002CCA	instrucao_remontada	continuação de $002CC6
+0x002CCA	0x002CCE	instrucao_remontada	continuação de $002CC8
+0x002CCE	0x002CD0	instrucao_remontada	continuação de $002CCA
+0x002CD0	0x002CD4	instrucao_remontada	destino direto de $002CC8
+0x002CD4	0x002CDA	instrucao_remontada	destino direto de $002CA0
+0x002CDA	0x002CDE	instrucao_remontada	continuação de $002CD4
+0x002CDE	0x002CE0	instrucao_remontada	continuação de $002CDA
+0x002CE0	0x002CE2	instrucao_remontada	continuação de $002CDE
+0x002CE2	0x002CE6	instrucao_remontada	destino direto de $002CDE
+0x002CE6	0x002CE8	instrucao_remontada	continuação de $002CE2
+0x002CE8	0x002CEA	instrucao_remontada	destino direto de $002C4C
+0x002CEA	0x002CEC	instrucao_remontada	continuação de $002CE8
+0x002CEC	0x002CF0	instrucao_remontada	continuação de $002CEA
+0x002CF0	0x002CF2	instrucao_remontada	destino direto de $002CEA
+0x002CF2	0x002CF4	instrucao_remontada	destino direto de $002BAC
+0x002CF4	0x002CF6	instrucao_remontada	continuação de $002CF2
+0x002CF6	0x002CF8	instrucao_remontada	continuação de $002CF4
+0x002CF8	0x002CFC	instrucao_remontada	continuação de $002CF6
+0x002CFC	0x002CFE	instrucao_remontada	continuação de $002CF8
+0x002CFE	0x002D00	instrucao_remontada	continuação de $002CFC
+0x002D00	0x002D02	instrucao_remontada	continuação de $002CFE
+0x002D02	0x002D04	instrucao_remontada	continuação de $002D00
+0x002D04	0x002D08	instrucao_remontada	continuação de $002D02
+0x002D08	0x002D0A	instrucao_remontada	continuação de $002D04
+0x002D0A	0x002D0E	instrucao_remontada	continuação de $002D08
+0x002D0E	0x002D10	instrucao_remontada	continuação de $002D0A
+0x002D10	0x002D14	instrucao_remontada	continuação de $002D0E
+0x002D14	0x002D16	instrucao_remontada	continuação de $002D10
+0x002D16	0x002D18	instrucao_remontada	continuação de $002D14
+0x002D18	0x002D1A	instrucao_remontada	continuação de $002D16
+0x002D1A	0x002D1E	instrucao_remontada	destino direto de $002D14
+0x002D1E	0x002D20	instrucao_remontada	continuação de $002D1A
+0x002D20	0x002D24	instrucao_remontada	continuação de $002D1E
+0x002D24	0x002D26	instrucao_remontada	continuação de $002D20
+0x002D26	0x002D2A	instrucao_remontada	continuação de $002D24
+0x002D2A	0x002D2C	instrucao_remontada	continuação de $002D26
+0x002D2C	0x002D30	instrucao_remontada	destino direto de $002D24
+0x002D30	0x002D34	instrucao_remontada	continuação de $002D2C
+0x002D34	0x002D36	instrucao_remontada	continuação de $002D30
+0x002D36	0x002D38	instrucao_remontada	continuação de $002D34
+0x002D38	0x002D3A	instrucao_remontada	continuação de $002D36
+0x002D3A	0x002D3C	instrucao_remontada	continuação de $002D38
+0x002D3C	0x002D3E	instrucao_remontada	continuação de $002D3A
+0x002D3E	0x002D40	instrucao_remontada	continuação de $002D3C
+0x002D40	0x002D42	instrucao_remontada	continuação de $002D3E
+0x002D42	0x002D44	instrucao_remontada	continuação de $002D40
+0x002D44	0x002D46	instrucao_remontada	continuação de $002D42
+0x002D46	0x002D4A	instrucao_remontada	continuação de $002D44
+0x002D4A	0x002D4C	instrucao_remontada	continuação de $002D46
+0x002D4C	0x002D4E	instrucao_remontada	destino direto de $002D04
+0x002D4E	0x002D50	instrucao_remontada	continuação de $002D4C
+0x002D50	0x002D52	instrucao_remontada	continuação de $002D4E
+0x002D52	0x002D56	instrucao_remontada	continuação de $002D50
+0x002D56	0x002D58	instrucao_remontada	continuação de $002D52
+0x002D58	0x002D5A	instrucao_remontada	continuação de $002D56
+0x002D5A	0x002D5C	instrucao_remontada	continuação de $002D58
+0x002D5C	0x002D5E	instrucao_remontada	continuação de $002D5A
+0x002D5E	0x002D62	instrucao_remontada	destino direto de $002D4E
+0x002D62	0x002D64	instrucao_remontada	continuação de $002D5E
+0x002D64	0x002D66	instrucao_remontada	continuação de $002D62
+0x002D66	0x002D68	instrucao_remontada	destino direto de $002D62
+0x002D68	0x002D6A	instrucao_remontada	continuação de $002D66
+0x002D6A	0x002D6C	instrucao_remontada	continuação de $002D68
+0x002D6C	0x002D70	instrucao_remontada	continuação de $002D6A
+0x002D70	0x002D72	instrucao_remontada	continuação de $002D6C
+0x002D72	0x002D74	instrucao_remontada	continuação de $002D70
+0x002D74	0x002D76	instrucao_remontada	destino direto de $002D70
+0x002D76	0x002D78	instrucao_remontada	continuação de $002D74
+0x002D78	0x002D7A	instrucao_remontada	continuação de $002D76
+0x002D7A	0x002D7E	instrucao_remontada	destino direto de $002D76
+0x002D7E	0x002D80	instrucao_remontada	continuação de $002D7A
+0x002D80	0x002D84	instrucao_remontada	continuação de $002D7E
+0x002D84	0x002D86	instrucao_remontada	continuação de $002D80
+0x002D86	0x002D88	instrucao_remontada	destino direto de $002D7E
+0x002D88	0x002D8C	instrucao_remontada	continuação de $002D86
+0x002D8C	0x002D8E	instrucao_remontada	destino direto de $002D84
+0x002D8E	0x002D90	instrucao_remontada	continuação de $002D8C
+0x002D90	0x002D92	instrucao_remontada	continuação de $002D8E
+0x002D92	0x002D96	instrucao_remontada	destino direto de $002D30
+0x002D96	0x002D98	instrucao_remontada	continuação de $002D92
+0x002D98	0x002D9C	instrucao_remontada	continuação de $002D96
+0x002D9C	0x002D9E	instrucao_remontada	continuação de $002D98
+0x002D9E	0x002DA0	instrucao_remontada	continuação de $002D9C
+0x002DA0	0x002DA2	instrucao_remontada	continuação de $002D9E
+0x002DA2	0x002DA4	instrucao_remontada	continuação de $002DA0
+0x002DA4	0x002DA6	instrucao_remontada	continuação de $002DA2
+0x002DA6	0x002DA8	instrucao_remontada	continuação de $002DA4
+0x002DA8	0x002DAA	instrucao_remontada	destino direto de $002D96
+0x002DAA	0x002DAC	instrucao_remontada	continuação de $002DA8
+0x002DAC	0x002DAE	instrucao_remontada	continuação de $002DAA
+0x002DAE	0x002DB2	instrucao_remontada	continuação de $002DAC
+0x002DB2	0x002DB4	instrucao_remontada	continuação de $002DAE
+0x002DB4	0x002DB8	instrucao_remontada	continuação de $002DB2
+0x002DB8	0x002DBA	instrucao_remontada	continuação de $002DB4
+0x002DBA	0x002DBC	instrucao_remontada	continuação de $002DB8
+0x002DBC	0x002DC0	instrucao_remontada	destino direto de $002DB2
+0x002DC0	0x002DC4	instrucao_remontada	continuação de $002DBC
+0x002DC4	0x002DC8	instrucao_remontada	continuação de $002DC0
+0x002DC8	0x002DCA	instrucao_remontada	continuação de $002DC4
+0x002DCA	0x002DCE	instrucao_remontada	continuação de $002DC8
+0x002DCE	0x002DD0	instrucao_remontada	continuação de $002DCA
+0x002DD0	0x002DD4	instrucao_remontada	continuação de $002DCE
+0x002DD4	0x002DD8	instrucao_remontada	continuação de $002DD0
+0x002DD8	0x002DDC	instrucao_remontada	continuação de $002DD4
+0x002DDC	0x002DE0	instrucao_remontada	continuação de $002DD8
+0x002DE0	0x002DE4	instrucao_remontada	continuação de $002DDC
+0x002DE4	0x002DE6	instrucao_remontada	continuação de $002DE0
+0x002DE6	0x002DEA	instrucao_remontada	continuação de $002DE4
+0x002DEA	0x002DEC	instrucao_remontada	continuação de $002DE6
+0x002DEC	0x002DEE	instrucao_remontada	continuação de $002DEA
+0x002DEE	0x002DF2	instrucao_remontada	destino direto de $002DC8
+0x002DF2	0x002DF6	instrucao_remontada	continuação de $002DEE
+0x002DF6	0x002DFA	instrucao_remontada	continuação de $002DF2
+0x002DFA	0x002DFC	instrucao_remontada	continuação de $002DF6
+0x002DFC	0x002E00	preenchimento	quatro zeros após BRA em $002DFA

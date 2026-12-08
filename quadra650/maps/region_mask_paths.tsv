@@ -1,0 +1,170 @@
+start	end_exclusive	classification	evidence
+0x02ACF0	0x02ACF4	instrucao_remontada	direct edge from 0x02ad12
+0x02ACF4	0x02ACF8	instrucao_remontada	fallthrough from 0x02acf0
+0x02ACF8	0x02ACFC	instrucao_remontada	fallthrough from 0x02acf4
+0x02ACFC	0x02AD00	instrucao_remontada	fallthrough from 0x02acf8
+0x02AD00	0x02AD04	instrucao_remontada	fallthrough from 0x02acfc
+0x02AD04	0x02AD06	instrucao_remontada	fallthrough from 0x02ad00
+0x02AD06	0x02AD0A	instrucao_remontada	fallthrough from 0x02ad04
+0x02AD0A	0x02AD0C	instrucao_remontada	LEA em $02ACEA, caminho para JMP (A2) em $02ACDE
+0x02AD0C	0x02AD0E	instrucao_remontada	fallthrough from 0x02ad0a
+0x02AD0E	0x02AD10	instrucao_remontada	fallthrough from 0x02ad0c
+0x02AD10	0x02AD12	instrucao_remontada	fallthrough from 0x02ad0e
+0x02AD12	0x02AD14	instrucao_remontada	fallthrough from 0x02ad10
+0x02AD14	0x02AD16	instrucao_remontada	fallthrough from 0x02ad12
+0x02AD16	0x02AD18	instrucao_remontada	fallthrough from 0x02ad14
+0x02AD18	0x02AD1A	instrucao_remontada	fallthrough from 0x02ad16
+0x02AD1A	0x02AD1E	instrucao_remontada	fallthrough from 0x02ad18
+0x02AD1E	0x02AD20	instrucao_remontada	fallthrough from 0x02ad1a
+0x02AD20	0x02AD24	instrucao_remontada	fallthrough from 0x02ad1e
+0x02AD24	0x02AD26	instrucao_remontada	fallthrough from 0x02ad20
+0x02AD26	0x02AD28	instrucao_remontada	fallthrough from 0x02ad24
+0x02AD28	0x02AD2A	instrucao_remontada	fallthrough from 0x02ad26
+0x02AD2A	0x02AD2C	instrucao_remontada	fallthrough from 0x02ad28
+0x02AD2C	0x02AD2E	instrucao_remontada	fallthrough from 0x02ad2a
+0x02AD2E	0x02AD30	instrucao_remontada	fallthrough from 0x02ad2c
+0x02AD30	0x02AD32	instrucao_remontada	fallthrough from 0x02ad2e
+0x02AD32	0x02AD34	instrucao_remontada	fallthrough from 0x02ad30
+0x02AD34	0x02AD36	instrucao_remontada	fallthrough from 0x02ad32
+0x02AD36	0x02AD3A	instrucao_remontada	fallthrough from 0x02ad34
+0x02AD3A	0x02AD3C	instrucao_remontada	fallthrough from 0x02ad36
+0x02AD3C	0x02AD40	instrucao_remontada	direct edge from 0x02ad1e
+0x02AD40	0x02AD42	instrucao_remontada	fallthrough from 0x02ad3c
+0x02AD42	0x02AD44	instrucao_remontada	fallthrough from 0x02ad40
+0x02AD44	0x02AD46	instrucao_remontada	fallthrough from 0x02ad42
+0x02AD46	0x02AD48	instrucao_remontada	fallthrough from 0x02ad44
+0x02AD48	0x02AD4C	instrucao_remontada	fallthrough from 0x02ad46
+0x02AD4C	0x02AD4E	instrucao_remontada	fallthrough from 0x02ad48
+0x02AD4E	0x02AD50	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02AD50	0x02AD54	instrucao_remontada	direct edge from 0x02ad72
+0x02AD54	0x02AD58	instrucao_remontada	fallthrough from 0x02ad50
+0x02AD58	0x02AD5C	instrucao_remontada	fallthrough from 0x02ad54
+0x02AD5C	0x02AD60	instrucao_remontada	fallthrough from 0x02ad58
+0x02AD60	0x02AD64	instrucao_remontada	fallthrough from 0x02ad5c
+0x02AD64	0x02AD66	instrucao_remontada	fallthrough from 0x02ad60
+0x02AD66	0x02AD6A	instrucao_remontada	fallthrough from 0x02ad64
+0x02AD6A	0x02AD6C	instrucao_remontada	LEA em $02ACE4, caminho para JMP (A2) em $02ACDE
+0x02AD6C	0x02AD6E	instrucao_remontada	fallthrough from 0x02ad6a
+0x02AD6E	0x02AD70	instrucao_remontada	fallthrough from 0x02ad6c
+0x02AD70	0x02AD72	instrucao_remontada	fallthrough from 0x02ad6e
+0x02AD72	0x02AD74	instrucao_remontada	fallthrough from 0x02ad70
+0x02AD74	0x02AD76	instrucao_remontada	fallthrough from 0x02ad72
+0x02AD76	0x02AD78	instrucao_remontada	fallthrough from 0x02ad74
+0x02AD78	0x02AD7A	instrucao_remontada	fallthrough from 0x02ad76
+0x02AD7A	0x02AD7E	instrucao_remontada	fallthrough from 0x02ad78
+0x02AD7E	0x02AD80	instrucao_remontada	fallthrough from 0x02ad7a
+0x02AD80	0x02AD84	instrucao_remontada	fallthrough from 0x02ad7e
+0x02AD84	0x02AD86	instrucao_remontada	fallthrough from 0x02ad80
+0x02AD86	0x02AD88	instrucao_remontada	fallthrough from 0x02ad84
+0x02AD88	0x02AD8A	instrucao_remontada	fallthrough from 0x02ad86
+0x02AD8A	0x02AD8C	instrucao_remontada	fallthrough from 0x02ad88
+0x02AD8C	0x02AD8E	instrucao_remontada	fallthrough from 0x02ad8a
+0x02AD8E	0x02AD90	instrucao_remontada	fallthrough from 0x02ad8c
+0x02AD90	0x02AD92	instrucao_remontada	fallthrough from 0x02ad8e
+0x02AD92	0x02AD94	instrucao_remontada	fallthrough from 0x02ad90
+0x02AD94	0x02AD96	instrucao_remontada	fallthrough from 0x02ad92
+0x02AD96	0x02AD98	instrucao_remontada	fallthrough from 0x02ad94
+0x02AD98	0x02AD9A	instrucao_remontada	fallthrough from 0x02ad96
+0x02AD9A	0x02AD9C	instrucao_remontada	fallthrough from 0x02ad98
+0x02AD9C	0x02ADA0	instrucao_remontada	fallthrough from 0x02ad9a
+0x02ADA0	0x02ADA2	instrucao_remontada	fallthrough from 0x02ad9c
+0x02ADA2	0x02ADA6	instrucao_remontada	direct edge from 0x02ad7e
+0x02ADA6	0x02ADA8	instrucao_remontada	fallthrough from 0x02ada2
+0x02ADA8	0x02ADAA	instrucao_remontada	fallthrough from 0x02ada6
+0x02ADAA	0x02ADAC	instrucao_remontada	fallthrough from 0x02ada8
+0x02ADAC	0x02ADAE	instrucao_remontada	fallthrough from 0x02adaa
+0x02ADAE	0x02ADB0	instrucao_remontada	fallthrough from 0x02adac
+0x02ADB0	0x02ADB2	instrucao_remontada	fallthrough from 0x02adae
+0x02ADB2	0x02ADB4	instrucao_remontada	fallthrough from 0x02adb0
+0x02ADB4	0x02ADB8	instrucao_remontada	fallthrough from 0x02adb2
+0x02ADB8	0x02ADBA	instrucao_remontada	fallthrough from 0x02adb4
+0x02ADBA	0x02ADC0	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02ADC0	0x02ADC2	instrucao_remontada	direct edge from 0x02ade0
+0x02ADC2	0x02ADC6	instrucao_remontada	fallthrough from 0x02adc0
+0x02ADC6	0x02ADCA	instrucao_remontada	fallthrough from 0x02adc2
+0x02ADCA	0x02ADCE	instrucao_remontada	fallthrough from 0x02adc6
+0x02ADCE	0x02ADD2	instrucao_remontada	fallthrough from 0x02adca
+0x02ADD2	0x02ADD4	instrucao_remontada	fallthrough from 0x02adce
+0x02ADD4	0x02ADD8	instrucao_remontada	fallthrough from 0x02add2
+0x02ADD8	0x02ADDA	instrucao_remontada	LEA em $02ACD6, caminho para JMP (A2) em $02ACDE
+0x02ADDA	0x02ADDC	instrucao_remontada	fallthrough from 0x02add8
+0x02ADDC	0x02ADDE	instrucao_remontada	fallthrough from 0x02adda
+0x02ADDE	0x02ADE0	instrucao_remontada	fallthrough from 0x02addc
+0x02ADE0	0x02ADE2	instrucao_remontada	fallthrough from 0x02adde
+0x02ADE2	0x02ADE4	instrucao_remontada	fallthrough from 0x02ade0
+0x02ADE4	0x02ADE6	instrucao_remontada	fallthrough from 0x02ade2
+0x02ADE6	0x02ADE8	instrucao_remontada	fallthrough from 0x02ade4
+0x02ADE8	0x02ADEC	instrucao_remontada	fallthrough from 0x02ade6
+0x02ADEC	0x02ADEE	instrucao_remontada	fallthrough from 0x02ade8
+0x02ADEE	0x02ADF0	instrucao_remontada	fallthrough from 0x02adec
+0x02ADF0	0x02ADF2	instrucao_remontada	fallthrough from 0x02adee
+0x02ADF2	0x02ADF4	instrucao_remontada	fallthrough from 0x02adf0
+0x02ADF4	0x02ADF6	instrucao_remontada	fallthrough from 0x02adf2
+0x02ADF6	0x02ADF8	instrucao_remontada	fallthrough from 0x02adf4
+0x02ADF8	0x02ADFA	instrucao_remontada	fallthrough from 0x02adf6
+0x02ADFA	0x02ADFC	instrucao_remontada	fallthrough from 0x02adf8
+0x02ADFC	0x02AE00	instrucao_remontada	fallthrough from 0x02adfa
+0x02AE00	0x02AE02	instrucao_remontada	fallthrough from 0x02adfc
+0x02AE02	0x02AE04	instrucao_remontada	direct edge from 0x02adec
+0x02AE04	0x02AE06	instrucao_remontada	fallthrough from 0x02ae02
+0x02AE06	0x02AE08	instrucao_remontada	fallthrough from 0x02ae04
+0x02AE08	0x02AE0A	instrucao_remontada	fallthrough from 0x02ae06
+0x02AE0A	0x02AE10	instrucao_remontada	fallthrough from 0x02ae08
+0x02AE10	0x02AE12	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -15
+0x02AE12	0x02AE14	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -14
+0x02AE14	0x02AE16	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -13
+0x02AE16	0x02AE18	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -12
+0x02AE18	0x02AE1A	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -11
+0x02AE1A	0x02AE1C	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -10
+0x02AE1C	0x02AE1E	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -9
+0x02AE1E	0x02AE20	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -8
+0x02AE20	0x02AE22	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -7
+0x02AE22	0x02AE24	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -6
+0x02AE24	0x02AE26	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -5
+0x02AE26	0x02AE28	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -4
+0x02AE28	0x02AE2A	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -3
+0x02AE2A	0x02AE2C	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -2
+0x02AE2C	0x02AE2E	instrucao_remontada	JMP indexado em $02AE0A com D4.W = -1
+0x02AE2E	0x02AE30	instrucao_remontada	JMP indexado em $02AE0A com D4.W = 0
+0x02AE30	0x02AE34	instrucao_remontada	fallthrough from 0x02ae2e
+0x02AE34	0x02AE36	instrucao_remontada	fallthrough from 0x02ae30
+0x02AE36	0x02AE40	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02B11A	0x02B120	instrucao_remontada	JMP PC relativo com índice D4.W escalado por 2
+0x02B120	0x02B122	instrucao_remontada	JMP indexado em $02B11A com D4.W = -15
+0x02B122	0x02B124	instrucao_remontada	JMP indexado em $02B11A com D4.W = -14
+0x02B124	0x02B126	instrucao_remontada	JMP indexado em $02B11A com D4.W = -13
+0x02B126	0x02B128	instrucao_remontada	JMP indexado em $02B11A com D4.W = -12
+0x02B128	0x02B12A	instrucao_remontada	JMP indexado em $02B11A com D4.W = -11
+0x02B12A	0x02B12C	instrucao_remontada	JMP indexado em $02B11A com D4.W = -10
+0x02B12C	0x02B12E	instrucao_remontada	JMP indexado em $02B11A com D4.W = -9
+0x02B12E	0x02B130	instrucao_remontada	JMP indexado em $02B11A com D4.W = -8
+0x02B130	0x02B132	instrucao_remontada	JMP indexado em $02B11A com D4.W = -7
+0x02B132	0x02B134	instrucao_remontada	JMP indexado em $02B11A com D4.W = -6
+0x02B134	0x02B136	instrucao_remontada	JMP indexado em $02B11A com D4.W = -5
+0x02B136	0x02B138	instrucao_remontada	JMP indexado em $02B11A com D4.W = -4
+0x02B138	0x02B13A	instrucao_remontada	JMP indexado em $02B11A com D4.W = -3
+0x02B13A	0x02B13C	instrucao_remontada	JMP indexado em $02B11A com D4.W = -2
+0x02B13C	0x02B13E	instrucao_remontada	JMP indexado em $02B11A com D4.W = -1
+0x02B13E	0x02B140	instrucao_remontada	JMP indexado em $02B11A com D4.W = 0
+0x02B140	0x02B144	instrucao_remontada	fallthrough from 0x02b13e
+0x02B144	0x02B146	instrucao_remontada	fallthrough from 0x02b140
+0x02B146	0x02B150	zeros	sequência de zeros entre caminhos da aritmética de regiões
+0x02B202	0x02B208	instrucao_remontada	JMP PC relativo com índice D4.W escalado por 2
+0x02B208	0x02B20A	instrucao_remontada	JMP indexado em $02B202 com D4.W = -15
+0x02B20A	0x02B20C	instrucao_remontada	JMP indexado em $02B202 com D4.W = -14
+0x02B20C	0x02B20E	instrucao_remontada	JMP indexado em $02B202 com D4.W = -13
+0x02B20E	0x02B210	instrucao_remontada	JMP indexado em $02B202 com D4.W = -12
+0x02B210	0x02B212	instrucao_remontada	JMP indexado em $02B202 com D4.W = -11
+0x02B212	0x02B214	instrucao_remontada	JMP indexado em $02B202 com D4.W = -10
+0x02B214	0x02B216	instrucao_remontada	JMP indexado em $02B202 com D4.W = -9
+0x02B216	0x02B218	instrucao_remontada	JMP indexado em $02B202 com D4.W = -8
+0x02B218	0x02B21A	instrucao_remontada	JMP indexado em $02B202 com D4.W = -7
+0x02B21A	0x02B21C	instrucao_remontada	JMP indexado em $02B202 com D4.W = -6
+0x02B21C	0x02B21E	instrucao_remontada	JMP indexado em $02B202 com D4.W = -5
+0x02B21E	0x02B220	instrucao_remontada	JMP indexado em $02B202 com D4.W = -4
+0x02B220	0x02B222	instrucao_remontada	JMP indexado em $02B202 com D4.W = -3
+0x02B222	0x02B224	instrucao_remontada	JMP indexado em $02B202 com D4.W = -2
+0x02B224	0x02B226	instrucao_remontada	JMP indexado em $02B202 com D4.W = -1
+0x02B226	0x02B228	instrucao_remontada	JMP indexado em $02B202 com D4.W = 0
+0x02B228	0x02B22C	instrucao_remontada	fallthrough from 0x02b226
+0x02B22C	0x02B22E	instrucao_remontada	fallthrough from 0x02b228

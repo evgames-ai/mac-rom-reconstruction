@@ -1,0 +1,8 @@
+transfer	target	evidence
+0x08159E	0x081582	A5 loaded by LEA at 0x08157C and dispatched by JMP (A5)
+0x08159E	0x0815A0	A5 loaded at 0x081582; D3 adjusts the address before the second pass through JMP (A5)
+0x081548	0x0815A2	D7 equals 4; path loads ITT0, ITT1, DTT0 and DTT1
+0x0815EA	0x0815C4	A5 loaded at 0x0815BE before conditional writes to SRP and TC
+0x0815EA	0x0815A0	A5 loaded at 0x0815C4 and adjusted by D3 before the second pass through JMP (A5)
+0x0A0670	0x08162A	A2 loaded at 0x081620 before transfer to SIZESOUNDBUFFER
+0x081688	0x081840	Direct call after the PRAM-dependent size check; adjusts memory ranges in 512 KiB units

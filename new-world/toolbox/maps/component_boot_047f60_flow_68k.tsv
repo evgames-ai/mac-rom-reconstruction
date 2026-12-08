@@ -1,0 +1,4 @@
+instruction	destination	decoded_operand	status
+0x006144	0x047F60	selector 0x24 via Initial boot pointer for slot +0x24 at base published in low memory $2020	novo destino
+0x047F86	0x047FA4	beq.b $47fa4	novo destino
+0x047FA2	0x047FCE	bra.b $47fce	novo destino

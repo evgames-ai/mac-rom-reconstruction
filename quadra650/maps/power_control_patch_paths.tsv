@@ -1,0 +1,163 @@
+start	end_exclusive	classification	evidence
+0x08AC3A	0x08AC3C	instrucao_remontada	continuação carregada em A6 pelo LEA $08AC2C antes do salto $08AC36
+0x08AC3C	0x08AC40	instrucao_remontada	fallthrough from 0x08ac3a
+0x08AC40	0x08AC46	instrucao_remontada	fallthrough from 0x08ac3c
+0x08AC46	0x08AC4A	instrucao_remontada	fallthrough from 0x08ac40
+0x08AC4A	0x08AC4C	instrucao_remontada	continuacao carregada em $08AC3C antes do salto $08AC46
+0x08AC4C	0x08AC4E	instrucao_remontada	fallthrough from 0x08ac4a
+0x08AC4E	0x08AC50	instrucao_remontada	fallthrough from 0x08ac4c
+0x08AC50	0x08AC54	instrucao_remontada	fallthrough from 0x08ac4e
+0x08AC54	0x08AC58	instrucao_remontada	fallthrough from 0x08ac50
+0x08AC58	0x08AC5E	instrucao_remontada	fallthrough from 0x08ac54
+0x08AC5E	0x08AC62	instrucao_remontada	fallthrough from 0x08ac58
+0x08AC62	0x08AC64	instrucao_remontada	continuacao carregada em $08AC54 antes do salto $08AC5E
+0x08AC64	0x08AC66	instrucao_remontada	fallthrough from 0x08ac62
+0x08AC66	0x08AC68	instrucao_remontada	fallthrough from 0x08ac64
+0x08AC68	0x08AC6A	instrucao_remontada	fallthrough from 0x08ac66
+0x08AC6A	0x08AC6C	instrucao_remontada	fallthrough from 0x08ac68
+0x08AC6C	0x08AC6E	instrucao_remontada	fallthrough from 0x08ac6a
+0x08AC6E	0x08AC74	instrucao_remontada	fallthrough from 0x08ac6c
+0x08AC74	0x08AC78	instrucao_remontada	fallthrough from 0x08ac6e
+0x08AC78	0x08AC7A	instrucao_remontada	fallthrough from 0x08ac74
+0x08AC7A	0x08AC7C	instrucao_remontada	fallthrough from 0x08ac78
+0x08AC7C	0x08AC7E	instrucao_remontada	fallthrough from 0x08ac7a
+0x08AC7E	0x08AC80	instrucao_remontada	fallthrough from 0x08ac7c
+0x08AC80	0x08AC82	instrucao_remontada	fallthrough from 0x08ac7e
+0x08AC82	0x08AC84	instrucao_remontada	fallthrough from 0x08ac80
+0x08AC84	0x08AC86	instrucao_remontada	fallthrough from 0x08ac82
+0x08AC86	0x08AC88	instrucao_remontada	fallthrough from 0x08ac84
+0x08AC88	0x08AC8A	instrucao_remontada	fallthrough from 0x08ac86
+0x08AC8A	0x08AC8C	instrucao_remontada	fallthrough from 0x08ac88
+0x08AC8C	0x08AC90	instrucao_remontada	fallthrough from 0x08ac8a
+0x08AC90	0x08AC94	instrucao_remontada	fallthrough from 0x08ac8c
+0x08AC94	0x08AC9A	instrucao_remontada	fallthrough from 0x08ac90
+0x08AC9A	0x08AC9E	instrucao_remontada	fallthrough from 0x08ac94
+0x08AC9E	0x08ACA2	instrucao_remontada	continuacao carregada em $08AC90 antes do salto $08AC9A
+0x08ACA2	0x08ACA4	instrucao_remontada	direct edge from 0x08ac6a
+0x08ACA4	0x08ACA8	instrucao_remontada	fallthrough from 0x08aca2
+0x08ACA8	0x08ACAA	instrucao_remontada	fallthrough from 0x08aca4
+0x08ACAA	0x08ACAE	instrucao_remontada	fallthrough from 0x08aca8
+0x08ACAE	0x08ACB0	instrucao_remontada	fallthrough from 0x08acaa
+0x08ACB0	0x08ACB2	instrucao_remontada	fallthrough from 0x08acae
+0x08ACB2	0x08ACB6	instrucao_remontada	fallthrough from 0x08acb0
+0x08ACB6	0x08ACBC	instrucao_remontada	fallthrough from 0x08acb2
+0x08ACBC	0x08ACC2	instrucao_remontada	fallthrough from 0x08acb6
+0x08ACC2	0x08ACC4	instrucao_remontada	fallthrough from 0x08acbc
+0x08ACC4	0x08ACC6	instrucao_remontada	fallthrough from 0x08acc2
+0x08ACC6	0x08ACCA	instrucao_remontada	fallthrough from 0x08acc4
+0x08ACCA	0x08ACCC	instrucao_remontada	fallthrough from 0x08acc6
+0x08ACCC	0x08ACD0	instrucao_remontada	fallthrough from 0x08acca
+0x08ACD0	0x08ACD2	instrucao_remontada	fallthrough from 0x08accc
+0x08ACD2	0x08ACD4	instrucao_remontada	fallthrough from 0x08acd0
+0x08ACD4	0x08ACD8	instrucao_remontada	fallthrough from 0x08acd2
+0x08ACD8	0x08ACDC	instrucao_remontada	fallthrough from 0x08acd4
+0x08ACDC	0x08ACE0	instrucao_remontada	fallthrough from 0x08acd8
+0x08ACE0	0x08ACE6	instrucao_remontada	fallthrough from 0x08acdc
+0x08ACE6	0x08ACEA	instrucao_remontada	fallthrough from 0x08ace0
+0x08ACEA	0x08ACF0	instrucao_remontada	continuacao carregada em $08ACDC antes do salto $08ACE6
+0x08ACF0	0x08ACF2	instrucao_remontada	fallthrough from 0x08acea
+0x08ACF2	0x08ACF4	instrucao_remontada	fallthrough from 0x08acf0
+0x08ACF4	0x08ACF8	instrucao_remontada	direct edge from 0x08acc2
+0x08ACF8	0x08ACFC	instrucao_remontada	direct edge from 0x08acae
+0x08ACFC	0x08AD00	instrucao_remontada	fallthrough from 0x08acf8
+0x08AD00	0x08AD04	instrucao_remontada	fallthrough from 0x08acfc
+0x08AD04	0x08AD08	instrucao_remontada	fallthrough from 0x08ad00
+0x08AD08	0x08AD0A	instrucao_remontada	fallthrough from 0x08ad04
+0x08AD0A	0x08AD0C	instrucao_remontada	fallthrough from 0x08ad08
+0x08AD0C	0x08AD10	instrucao_remontada	fallthrough from 0x08ad0a
+0x08AD10	0x08AD12	instrucao_remontada	fallthrough from 0x08ad0c
+0x08AD12	0x08AD14	instrucao_remontada	fallthrough from 0x08ad10
+0x08AD14	0x08AD18	instrucao_remontada	fallthrough from 0x08ad12
+0x08AD18	0x08AD1A	instrucao_remontada	fallthrough from 0x08ad14
+0x08AD1A	0x08AD1C	instrucao_remontada	fallthrough from 0x08ad18
+0x08AD1C	0x08AD20	instrucao_remontada	fallthrough from 0x08ad1a
+0x08AD20	0x08AD22	instrucao_remontada	fallthrough from 0x08ad1c
+0x08AD22	0x08AD26	instrucao_remontada	fallthrough from 0x08ad20
+0x08AD26	0x08AD28	instrucao_remontada	fallthrough from 0x08ad22
+0x08AD28	0x08AD2C	instrucao_remontada	fallthrough from 0x08ad26
+0x08AD2C	0x08AD32	instrucao_remontada	fallthrough from 0x08ad28
+0x08AD32	0x08AD36	instrucao_remontada	fallthrough from 0x08ad2c
+0x08AD36	0x08AD3C	instrucao_remontada	fallthrough from 0x08ad32
+0x08AD3C	0x08AD40	instrucao_remontada	fallthrough from 0x08ad36
+0x08AD40	0x08AD42	instrucao_remontada	continuacao carregada em $08AD32 antes do salto $08AD3C
+0x08AD42	0x08AD46	instrucao_remontada	fallthrough from 0x08ad40
+0x08AD46	0x08AD4A	instrucao_remontada	fallthrough from 0x08ad42
+0x08AD4A	0x08AD4E	instrucao_remontada	fallthrough from 0x08ad46
+0x08AD4E	0x08AD52	instrucao_remontada	continuacao carregada em $08AD46 antes do salto $08AD4A
+0x08AD52	0x08AD54	instrucao_remontada	fallthrough from 0x08ad4e
+0x08AD54	0x08AD66	dados_estruturados	bloco 1: 18 bytes escritos de A2 para o mesmo endereço de porta em $08ADB6
+0x08AD66	0x08AD74	dados_estruturados	bloco 2: 14 bytes escritos de A2 para o mesmo endereço de porta em $08ADB6
+0x08AD74	0x08AD7E	instrucao_remontada	direct edge from 0x08ad4a
+0x08AD7E	0x08AD80	instrucao_remontada	fallthrough from 0x08ad74
+0x08AD80	0x08AD8A	instrucao_remontada	fallthrough from 0x08ad7e
+0x08AD8A	0x08AD8C	instrucao_remontada	fallthrough from 0x08ad80
+0x08AD8C	0x08AD94	instrucao_remontada	fallthrough from 0x08ad8a
+0x08AD94	0x08AD9A	instrucao_remontada	fallthrough from 0x08ad8c
+0x08AD9A	0x08AD9E	instrucao_remontada	fallthrough from 0x08ad94
+0x08AD9E	0x08ADA0	instrucao_remontada	fallthrough from 0x08ad9a
+0x08ADA0	0x08ADA4	instrucao_remontada	fallthrough from 0x08ad9e
+0x08ADA4	0x08ADA6	instrucao_remontada	fallthrough from 0x08ada0
+0x08ADA6	0x08ADA8	instrucao_remontada	continuação carregada em A1 pelo LEA $08ADA0 e usada pelo JMP $08ADBC
+0x08ADA8	0x08ADAA	instrucao_remontada	fallthrough from 0x08ada6
+0x08ADAA	0x08ADAE	instrucao_remontada	fallthrough from 0x08ada8
+0x08ADAE	0x08ADB0	instrucao_remontada	fallthrough from 0x08adaa
+0x08ADB0	0x08ADB2	instrucao_remontada	fallthrough from 0x08adae
+0x08ADB2	0x08ADB4	instrucao_remontada	direct edge from 0x08adb8
+0x08ADB4	0x08ADB6	instrucao_remontada	fallthrough from 0x08adb2
+0x08ADB6	0x08ADB8	instrucao_remontada	fallthrough from 0x08adb4
+0x08ADB8	0x08ADBC	instrucao_remontada	direct edge from 0x08adb0
+0x08ADBC	0x08ADBE	instrucao_remontada	fallthrough from 0x08adb8
+0x08ADBE	0x08ADC6	instrucao_remontada	continuação carregada em A1 pelo LEA $08ADAA e usada pelo JMP $08ADBC
+0x08ADC6	0x08ADC8	instrucao_remontada	fallthrough from 0x08adbe
+0x08ADC8	0x08ADCA	instrucao_remontada	direct edge from 0x08acfc
+0x08ADCA	0x08ADCC	instrucao_remontada	fallthrough from 0x08adc8
+0x08ADCC	0x08ADCE	instrucao_remontada	fallthrough from 0x08adca
+0x08ADCE	0x08ADD2	instrucao_remontada	fallthrough from 0x08adcc
+0x08ADD2	0x08ADD8	instrucao_remontada	fallthrough from 0x08adce
+0x08ADD8	0x08ADDC	instrucao_remontada	fallthrough from 0x08add2
+0x08ADDC	0x08ADE0	instrucao_remontada	continuacao carregada em $08ADCE antes do salto $08ADD8
+0x08ADE0	0x08ADE2	instrucao_remontada	fallthrough from 0x08addc
+0x08ADE2	0x08ADE6	instrucao_remontada	fallthrough from 0x08ade0
+0x08ADE6	0x08ADEA	instrucao_remontada	fallthrough from 0x08ade2
+0x08ADEA	0x08ADEE	instrucao_remontada	fallthrough from 0x08ade6
+0x08ADEE	0x08ADF4	instrucao_remontada	fallthrough from 0x08adea
+0x08ADF4	0x08ADF6	instrucao_remontada	fallthrough from 0x08adee
+0x08ADF6	0x08ADFC	instrucao_remontada	direct edge from 0x08ade0
+0x08ADFC	0x08AE00	instrucao_remontada	fallthrough from 0x08adf6
+0x08AE00	0x08AE06	instrucao_remontada	fallthrough from 0x08adfc
+0x08AE06	0x08AE0A	instrucao_remontada	fallthrough from 0x08ae00
+0x08AE0A	0x08AE0E	instrucao_remontada	continuacao carregada em $08ADFC antes do salto $08AE06
+0x08AE0E	0x08AE12	instrucao_remontada	fallthrough from 0x08ae0a
+0x08AE12	0x08AE18	instrucao_remontada	fallthrough from 0x08ae0e
+0x08AE18	0x08AE1C	instrucao_remontada	fallthrough from 0x08ae12
+0x08AE1C	0x08AE20	instrucao_remontada	direct edge from 0x08adf4
+0x08AE20	0x08AE22	instrucao_remontada	fallthrough from 0x08ae1c
+0x08AE22	0x08AE26	instrucao_remontada	fallthrough from 0x08ae20
+0x08AE26	0x08AE2A	instrucao_remontada	fallthrough from 0x08ae22
+0x08AE2A	0x08AE2E	instrucao_remontada	fallthrough from 0x08ae26
+0x08AE2E	0x08AE32	instrucao_remontada	continuacao carregada em $08AE26 antes do salto $08AE2A
+0x08AE32	0x08AE34	instrucao_remontada	fallthrough from 0x08ae2e
+0x08AE34	0x08AE38	instrucao_remontada	fallthrough from 0x08ae32
+0x08AE38	0x08AE3C	instrucao_remontada	fallthrough from 0x08ae34
+0x08AE3C	0x08AE40	instrucao_remontada	fallthrough from 0x08ae38
+0x08AE40	0x08AE42	instrucao_remontada	fallthrough from 0x08ae3c
+0x08AE42	0x08AE44	instrucao_remontada	fallthrough from 0x08ae40
+0x08AE44	0x08AE46	instrucao_remontada	fallthrough from 0x08ae42
+0x08AE46	0x08AE48	instrucao_remontada	fallthrough from 0x08ae44
+0x08AE48	0x08AE4C	instrucao_remontada	fallthrough from 0x08ae46
+0x08AE4C	0x08AE4E	instrucao_remontada	fallthrough from 0x08ae48
+0x08AE4E	0x08AE50	instrucao_remontada	fallthrough from 0x08ae4c
+0x08AE50	0x08AE52	instrucao_remontada	fallthrough from 0x08ae4e
+0x08AE52	0x08AE56	instrucao_remontada	direct edge from 0x08ae2a
+0x08AE56	0x08AE58	instrucao_remontada	fallthrough from 0x08ae52
+0x08AE58	0x08AE5A	instrucao_remontada	fallthrough from 0x08ae56
+0x08AE5A	0x08AE65	tabela	PowerControl seletor 0, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE65	0x08AE70	tabela	PowerControl seletor 1, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE70	0x08AE7B	tabela	PowerControl seletor 2, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE7B	0x08AE86	tabela	PowerControl seletor 3, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE86	0x08AE91	tabela	PowerControl seletor 4, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE91	0x08AE9C	tabela	PowerControl seletor 5, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AE9C	0x08AEA7	tabela	PowerControl seletor 6, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AEA7	0x08AEB2	tabela	PowerControl seletor 7, (byte & 7) x 11 em $08AE34/$08AE38
+0x08AEB2	0x08AEB6	instrucao_remontada	direct edge from 0x08ade6
+0x08AEB6	0x08AEB8	instrucao_remontada	fallthrough from 0x08aeb2

@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x00C124	0x00C15E	instrucao_remontada	Continua após $00C11E com A6=$00C124. A rotina $00C1FC transfere A6 para A5 e chega ao JMP (A5) em $00C228. Continuações encadeadas $00C130/$00C13C/$00C14E.
+0x00C244	0x00C24A	instrucao_remontada	LEA $00C23E põe $00C244 em A5. BRA $00C242 chama $00C21E e retorna pelo JMP (A5) em $00C228.
+0x00C2DA	0x00C30C	instrucao_remontada	Continuação de $00C2D4 pelo JMP (A6) em $00C46E. As duas continuações internas usam A6 e o mesmo destino $00C450.
+0x00C320	0x00C34E	instrucao_remontada	LEA $00C316 carrega $00C320 em A6 para $00C470, que retorna pelo JMP (A6) em $00C488. Seguem duas chamadas no mesmo formato.
+0x00C356	0x00C358	instrucao_remontada	Queda linear após MOVE.L em $00C354.
+0x00C3EC	0x00C422	instrucao_remontada	Continuação de $00C3E6 pelo JMP (A6) em $00C46E. Três chamadas internas encadeiam o mesmo padrão para $00C450.
+0x00F624	0x00F682	instrucao_remontada	LEA em $00F61A e BRA em $00F61E acionam $00F81A com retorno via A5 em $00F826. Continuações análogas usam $00F6F6/$00F7BA.
+0x00F694	0x00F6C8	instrucao_remontada	LEA em $00F68A e BRA em $00F68E acionam $00F81A com retorno em $00F694. Cadeia usa $00F80A/$00F81A/$00F7E4 com retorno via A5.
+0x00F6F6	0x00F716	instrucao_remontada	Entrada de BRA.L em $00F638, acessa os registradores mapeados nas posições +$1600 e +$1400 de A1.
+0x00F750	0x00F77A	instrucao_remontada	Ramos $00F702, $00F63E e $00F62A provam as três entradas. $00F762 continua o retorno de $00F81A.
+0x00F7BA	0x00F7EA	instrucao_remontada	BRA.L em $00F648/$00F666 chega a $00F7BA. $00F6B2/$00F6C2 chegam ao leitor $00F7E4. Ambos retornam via A5.
+0x010490	0x010516	instrucao_remontada	LEA em $010486 e BRA em $01048A chamam $010990 com retorno via A6. Compara assinatura Hnfo, caminha pelos registros e encadeia o trecho $0108D2 com continuação em $0104EE.
+0x012A44	0x012A4C	tabela	Quatro offsets assinados de 16 bits relativos à base da tabela. Leitura em $012A8A, salto em $012A8E, seletor limitado a 0–3.
+0x012A8A	0x012ACC	instrucao_remontada	Convergência em $012A8A. Tabela $012A44 determina quatro entradas. O caminho final restaura SR.
+0x012ACC	0x012AD4	tabela	Quatro offsets assinados de 16 bits relativos à base da tabela. Leitura em $012B34, salto em $012B38, seletor limitado a 0–3.
+0x012B34	0x012B74	instrucao_remontada	Convergência dos ramos em $012B12, $012B18, $012B24 e $012B2E. Tabela $012ACC determina quatro entradas, uma fora deste intervalo em $012B74.

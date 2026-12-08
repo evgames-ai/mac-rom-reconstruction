@@ -1,0 +1,120 @@
+start	end_exclusive	classification	evidence
+0x09BCF0	0x09BCF2	zeros	word zero precede parâmetros de CLUT
+0x09BCF2	0x09BCF6	tabela	Cinco registros de quatro bytes indexados por modo menos $80; LEA em $09C03E e $09C53A
+0x09BCF6	0x09BCFA	tabela	Cinco registros de quatro bytes indexados por modo menos $80; LEA em $09C03E e $09C53A
+0x09BCFA	0x09BCFE	tabela	Cinco registros de quatro bytes indexados por modo menos $80; LEA em $09C03E e $09C53A
+0x09BCFE	0x09BD02	tabela	Cinco registros de quatro bytes indexados por modo menos $80; LEA em $09C03E e $09C53A
+0x09BD02	0x09BD06	tabela	Cinco registros de quatro bytes indexados por modo menos $80; LEA em $09C03E e $09C53A
+0x09BD06	0x09BD0A	tabela	Padrão de 32 bits por profundidade, invertido em $09C764 entre linhas
+0x09BD0A	0x09BD0E	tabela	Padrão de 32 bits por profundidade, invertido em $09C764 entre linhas
+0x09BD0E	0x09BD12	tabela	Padrão de 32 bits por profundidade, invertido em $09C764 entre linhas
+0x09BD12	0x09BD16	tabela	Padrão de 32 bits por profundidade, invertido em $09C764 entre linhas
+0x09BD16	0x09BD1A	tabela	Padrão de 32 bits por profundidade, invertido em $09C764 entre linhas
+0x09BD1A	0x09BD1C	tabela	DBRA em $09C380 percorre quatro IDs de monitor
+0x09BD1C	0x09BD20	tabela	IDs de monitor comparados em $09C37C
+0x09C992	0x09C9A2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9A2	0x09C9B2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9B2	0x09C9C2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9C2	0x09C9D2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9D2	0x09C9E2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9E2	0x09C9F2	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09C9F2	0x09CA02	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09CA02	0x09CA12	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09CA12	0x09CA22	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09CA22	0x09CA32	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09CA32	0x09CA42	tabela	Registros de 16 bytes, índice no campo +52 em $09C844; usados na seleção de recurso e programação de vídeo
+0x09CA42	0x09CA52	tabela	Registro de 16 bytes nulo na mesma tabela
+0x09CA52	0x09CA62	tabela	Registro de 16 bytes nulo na mesma tabela
+0x09CA62	0x09CA64	zeros	Word zero após o último registro; função desconhecida
+0x09CACA	0x09CACC	instrucao_remontada	vetor de bus error instalado com MOVEC VBR em $09CAA6–$09CAAA
+0x09CACC	0x09CAD0	instrucao_remontada	continuação de $09CACA
+0x09CAD0	0x09CAD4	instrucao_remontada	continuação de $09CACC
+0x09CAD4	0x09CAD6	instrucao_remontada	continuação de $09CAD0
+0x09CAD6	0x09CADA	instrucao_remontada	continuação de $09CAD4
+0x09CADA	0x09CADE	instrucao_remontada	continuação de $09CAD6
+0x09CADE	0x09CAE0	instrucao_remontada	continuação de $09CADA
+0x09CAE0	0x09CAE4	instrucao_remontada	continuação de $09CADE
+0x09CAE4	0x09CAE6	instrucao_remontada	continuação de $09CAE0
+0x09CAE6	0x09CAEA	instrucao_remontada	continuação de $09CAE4
+0x09CAEA	0x09CAEE	instrucao_remontada	continuação de $09CAE6
+0x09CAEE	0x09CAF2	instrucao_remontada	continuação de $09CAEA
+0x09CAF2	0x09CAF4	instrucao_remontada	continuação de $09CAEE
+0x09CAF4	0x09CAF6	instrucao_remontada	continuação de $09CAF2
+0x09CAF6	0x09CAF8	instrucao_remontada	transferência em $09CAD4
+0x09CAF8	0x09CAFC	instrucao_remontada	continuação de $09CAF6
+0x09CAFC	0x09CAFE	instrucao_remontada	continuação de $09CAF8
+0x09CAFE	0x09CB02	estrutura	Estado mutável para vetor VBR+8 anterior; cópia em $09CAA2, retorno encadeado em $09CAF8
+0x09CB34	0x09CB36	instrucao_remontada	callback via LEA em $09CB02 e trap em $09CB14
+0x09CB36	0x09CB3A	instrucao_remontada	continuação de $09CB34
+0x09CB3A	0x09CB3E	instrucao_remontada	continuação de $09CB36
+0x09CB3E	0x09CB40	instrucao_remontada	continuação de $09CB3A
+0x09CB40	0x09CB42	instrucao_remontada	continuação de $09CB3E
+0x09CB42	0x09CB44	instrucao_remontada	continuação de $09CB40
+0x09CB44	0x09CB4A	instrucao_remontada	continuação de $09CB42
+0x09CB4A	0x09CB4E	instrucao_remontada	continuação de $09CB44
+0x09CB4E	0x09CB50	instrucao_remontada	continuação de $09CB4A
+0x09CB50	0x09CB52	instrucao_remontada	continuação de $09CB4E
+0x09CB52	0x09CB58	instrucao_remontada	callback do Slot Manager instalado em $09C29E–$09C2B4
+0x09CB58	0x09CB5E	instrucao_remontada	continuação de $09CB52
+0x09CB5E	0x09CB60	instrucao_remontada	continuação de $09CB58
+0x09CB60	0x09CB62	instrucao_remontada	continuação de $09CB5E
+0x09CB62	0x09CB64	instrucao_remontada	continuação de $09CB60
+0x09CB64	0x09CB6A	instrucao_remontada	transferência em $09CB5E
+0x09CB6A	0x09CB6C	instrucao_remontada	continuação de $09CB64
+0x09CB6C	0x09CB72	instrucao_remontada	continuação de $09CB6A
+0x09CB72	0x09CB76	instrucao_remontada	continuação de $09CB6C
+0x09CB76	0x09CB7A	instrucao_remontada	continuação de $09CB72
+0x09CB7A	0x09CB7E	instrucao_remontada	continuação de $09CB76
+0x09CB7E	0x09CB80	instrucao_remontada	continuação de $09CB7A
+0x09CB80	0x09CB82	instrucao_remontada	continuação de $09CB7E
+0x09CB82	0x09CB84	instrucao_remontada	continuação de $09CB80
+0x0FAE72	0x0FAE74	zeros	word zero precede parâmetros de CLUT
+0x0FAE74	0x0FAE78	tabela	Quatro registros de quatro bytes indexados por modo menos $80 em $0FB074
+0x0FAE78	0x0FAE7C	tabela	Quatro registros de quatro bytes indexados por modo menos $80 em $0FB074
+0x0FAE7C	0x0FAE80	tabela	Quatro registros de quatro bytes indexados por modo menos $80 em $0FB074
+0x0FAE80	0x0FAE84	tabela	Quatro registros de quatro bytes indexados por modo menos $80 em $0FB074
+0x0FB5D0	0x0FB5D4	tabela	Padrão de 32 bits por profundidade, invertido em $0FB5C4 entre linhas
+0x0FB5D4	0x0FB5D8	tabela	Padrão de 32 bits por profundidade, invertido em $0FB5C4 entre linhas
+0x0FB5D8	0x0FB5DC	tabela	Padrão de 32 bits por profundidade, invertido em $0FB5C4 entre linhas
+0x0FB5DC	0x0FB5E0	tabela	Padrão de 32 bits por profundidade, invertido em $0FB5C4 entre linhas
+0x0FB5E0	0x0FB5E4	tabela	Padrão de 32 bits por profundidade, invertido em $0FB5C4 entre linhas
+0x0FB658	0x0FB65A	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB65A	0x0FB65E	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB65E	0x0FB662	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB662	0x0FB666	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB666	0x0FB66A	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB66A	0x0FB66E	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB66E	0x0FB670	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB670	0x0FB674	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB674	0x0FB678	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB678	0x0FB67C	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB67C	0x0FB680	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB680	0x0FB682	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB682	0x0FB686	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB686	0x0FB68A	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB68A	0x0FB68E	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB68E	0x0FB692	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB692	0x0FB694	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB694	0x0FB698	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB698	0x0FB69C	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB69C	0x0FB6A0	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6A0	0x0FB6A4	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6A4	0x0FB6A8	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6A8	0x0FB6AA	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB6AA	0x0FB6AE	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6AE	0x0FB6B2	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6B2	0x0FB6B6	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6B6	0x0FB6BA	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6BA	0x0FB6BC	tabela	Contagem de linhas menos um; MOV.W em $0FB5B4, DBRA em $0FB5C6
+0x0FB6BC	0x0FB6C0	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6C0	0x0FB6C4	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6C4	0x0FB6C8	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6C8	0x0FB6CC	tabela	Pares contagem de longwords menos um e ajuste de fim de linha, lidos em $0FB5B6/$0FB5C0
+0x0FB6CC	0x0FB6D2	tabela	Três words entre geometria de preenchimento e callback; base de leitura indeterminada
+0x0FB6D2	0x0FB6D6	instrucao_remontada	callback do Slot Manager carregado em $0FB2C0
+0x0FB6D6	0x0FB6DC	instrucao_remontada	continuação de $0FB6D2
+0x0FB6DC	0x0FB6DE	instrucao_remontada	continuação de $0FB6D6
+0x0FB6DE	0x0FB6E2	instrucao_remontada	continuação de $0FB6DC
+0x0FB6E2	0x0FB6E4	instrucao_remontada	continuação de $0FB6DE
+0x0FB6E4	0x0FB6E6	instrucao_remontada	continuação de $0FB6E2
+0x0FB6E6	0x0FB6E8	instrucao_remontada	continuação de $0FB6E4

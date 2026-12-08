@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x00F4F8	0x00F546	tabela	39 words; LEA $00F42C e leitura em $00F432 indexada pelo segundo byte da requisição
+0x00F546	0x00F566	tabela	16 words; $00F402 mascara os quatro bits baixos e $00F406 carrega a base da tabela

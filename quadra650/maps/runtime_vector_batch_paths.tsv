@@ -1,0 +1,48 @@
+start	end_exclusive	classification	evidence
+0x085550	0x085554	instrucao_remontada	LEA $085538 e gravação do callback em +8(A0) em $08553C
+0x085554	0x085556	instrucao_remontada	fallthrough from 0x085550
+0x085556	0x08555A	instrucao_remontada	direct edge from 0x08557e
+0x08555A	0x08555C	instrucao_remontada	fallthrough from 0x085556
+0x08555C	0x085560	instrucao_remontada	fallthrough from 0x08555a
+0x085560	0x085562	instrucao_remontada	fallthrough from 0x08555c
+0x085562	0x085568	instrucao_remontada	fallthrough from 0x085560
+0x085568	0x08556C	instrucao_remontada	fallthrough from 0x085562
+0x08556C	0x085570	instrucao_remontada	fallthrough from 0x085568
+0x085570	0x085572	instrucao_remontada	fallthrough from 0x08556c
+0x085572	0x085574	trap_line_a	fallthrough from 0x085570
+0x085574	0x085576	instrucao_remontada	fallthrough from 0x085572
+0x085576	0x08557A	instrucao_remontada	fallthrough from 0x085574
+0x08557A	0x08557C	instrucao_remontada	fallthrough from 0x085576
+0x08557C	0x08557E	instrucao_remontada	direct edge from 0x085554
+0x08557E	0x085580	instrucao_remontada	fallthrough from 0x08557c
+0x08BC56	0x08BC5C	instrucao_remontada	LEA $08BC36 para GOTSLOTHANDLER
+0x08BC5C	0x08BC5E	instrucao_remontada	fallthrough from 0x08bc56
+0x08BC5E	0x08BC62	instrucao_remontada	fallthrough from 0x08bc5c
+0x08BC62	0x08BC64	instrucao_remontada	fallthrough from 0x08bc5e
+0x08BC64	0x08BC6A	instrucao_remontada	fallthrough from 0x08bc62
+0x08BC6A	0x08BC6C	instrucao_remontada	fallthrough from 0x08bc64
+0x08BC6C	0x08BC72	instrucao_remontada	LEA $08BC4C para GOTSLOTHANDLER
+0x08BC72	0x08BC78	instrucao_remontada	fallthrough from 0x08bc6c
+0x08BC78	0x08BC7E	instrucao_remontada	fallthrough from 0x08bc72
+0x08BC7E	0x08BC80	instrucao_remontada	fallthrough from 0x08bc78
+0x08BC80	0x08BC82	instrucao_remontada	fallthrough from 0x08bc7e
+0x08BC82	0x08BC88	instrucao_remontada	fallthrough from 0x08bc80
+0x08BC88	0x08BC8A	instrucao_remontada	fallthrough from 0x08bc82
+0x08BC94	0x08BC96	instrucao_remontada	direct edge from 0x08bc7e
+0x0B8EC8	0x0B8ECA	instrucao_remontada	LEA $0B8EB6 e gravação no vetor $68 em $0B8EBA
+0x0B8ECA	0x0B8ECE	instrucao_remontada	fallthrough from 0x0b8ec8
+0x0B8ECE	0x0B8ED0	instrucao_remontada	fallthrough from 0x0b8eca
+0x0B8ED0	0x0B8ED4	instrucao_remontada	fallthrough from 0x0b8ece
+0x0B8ED4	0x0B8ED8	instrucao_remontada	fallthrough from 0x0b8ed0
+0x0B8ED8	0x0B8EDE	instrucao_remontada	fallthrough from 0x0b8ed4
+0x0B8EDE	0x0B8EE2	instrucao_remontada	fallthrough from 0x0b8ed8
+0x0B8EE2	0x0B8EE6	instrucao_remontada	fallthrough from 0x0b8ede
+0x0B8EE6	0x0B8EEA	instrucao_remontada	fallthrough from 0x0b8ee2
+0x0B8EEA	0x0B8EEE	instrucao_remontada	fallthrough from 0x0b8ee6
+0x0B8EEE	0x0B8EF4	instrucao_remontada	fallthrough from 0x0b8eea
+0x0B8EF4	0x0B8EFA	instrucao_remontada	fallthrough from 0x0b8eee
+0x0B8EFA	0x0B8EFC	instrucao_remontada	fallthrough from 0x0b8ef4
+0x0B8EFC	0x0B8EFE	instrucao_remontada	fallthrough from 0x0b8efa
+0x0B8EFE	0x0B8F00	instrucao_remontada	fallthrough from 0x0b8efc
+0x0CE982	0x0CE9BC	string	Créditos ASCII terminados em NUL; ponteiro gravado em +$468(A3) em $0CE972
+0x0CE9BC	0x0CE9C0	zeros	Quatro zeros após o terminador

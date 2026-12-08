@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x033B74	0x033BEA	instrucao_remontada	Callbacks de limites e desenho passados a STDDEVLOOP em $033B5C–$033B64
+0x033BEA	0x033BEC	zeros	Preenchimento após callback
+0x03BA64	0x03BAD2	instrucao_remontada	Callbacks de limites e desenho passados a STDDEVLOOP em $03BA4C–$03BA54
+0x03BAD2	0x03BADC	zeros	Preenchimento após callback

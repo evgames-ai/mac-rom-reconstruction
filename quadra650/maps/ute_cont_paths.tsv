@@ -1,0 +1,66 @@
+start	end_exclusive	classification	evidence
+0x0BA658	0x0BA65C	instrucao_remontada	endereço empilhado em $0BA64A antes do salto em $0BA656
+0x0BA65C	0x0BA65E	instrucao_remontada	fallthrough from 0x0ba658
+0x0BA65E	0x0BA662	instrucao_remontada	fallthrough from 0x0ba65c
+0x0BA662	0x0BA666	instrucao_remontada	fallthrough from 0x0ba65e
+0x0BA666	0x0BA668	instrucao_remontada	fallthrough from 0x0ba662
+0x0BA668	0x0BA66C	instrucao_remontada	fallthrough from 0x0ba666
+0x0BA66C	0x0BA66E	instrucao_remontada	fallthrough from 0x0ba668
+0x0BA66E	0x0BA670	instrucao_remontada	fallthrough from 0x0ba66c
+0x0BA670	0x0BA674	instrucao_remontada	fallthrough from 0x0ba66e
+0x0BA674	0x0BA678	instrucao_remontada	fallthrough from 0x0ba670
+0x0BA678	0x0BA67C	instrucao_remontada	fallthrough from 0x0ba674
+0x0BA67C	0x0BA67E	instrucao_remontada	fallthrough from 0x0ba678
+0x0BA67E	0x0BA680	instrucao_remontada	fallthrough from 0x0ba67c
+0x0BA680	0x0BA682	instrucao_remontada	fallthrough from 0x0ba67e
+0x0BA6E8	0x0BA6EC	instrucao_remontada	endereço empilhado em $0BA6DA antes do salto em $0BA6E6
+0x0BA6EC	0x0BA6EE	instrucao_remontada	fallthrough from 0x0ba6e8
+0x0BA6EE	0x0BA6F2	instrucao_remontada	fallthrough from 0x0ba6ec
+0x0BA6F2	0x0BA6F4	instrucao_remontada	fallthrough from 0x0ba6ee
+0x0BA6F4	0x0BA6F6	instrucao_remontada	fallthrough from 0x0ba6f2
+0x0BA6F6	0x0BA6F8	instrucao_remontada	fallthrough from 0x0ba6f4
+0x0BA93E	0x0BA940	instrucao_remontada	retorno por A6 de GETCHAR, carregado em $0BA936
+0x0BA940	0x0BA942	instrucao_remontada	fallthrough from 0x0ba93e
+0x0BA942	0x0BA946	instrucao_remontada	fallthrough from 0x0ba940
+0x0BA946	0x0BA948	instrucao_remontada	fallthrough from 0x0ba942
+0x0BA948	0x0BA94A	instrucao_remontada	fallthrough from 0x0ba946
+0x0BA94A	0x0BA94E	instrucao_remontada	fallthrough from 0x0ba948
+0x0BA94E	0x0BA952	instrucao_remontada	fallthrough from 0x0ba94a
+0x0BA952	0x0BA954	instrucao_remontada	continuacao carregada em $0BA94A antes do salto $0BA94E
+0x0BA954	0x0BA958	instrucao_remontada	direct edge from 0x0ba946
+0x0BA958	0x0BA95A	instrucao_remontada	fallthrough from 0x0ba954
+0x0BA95A	0x0BA95E	instrucao_remontada	fallthrough from 0x0ba958
+0x0BA95E	0x0BA960	instrucao_remontada	fallthrough from 0x0ba95a
+0x0BA960	0x0BA964	instrucao_remontada	fallthrough from 0x0ba95e
+0x0BA964	0x0BA968	instrucao_remontada	fallthrough from 0x0ba960
+0x0BA968	0x0BA96C	instrucao_remontada	fallthrough from 0x0ba964
+0x0BA96C	0x0BA970	instrucao_remontada	continuacao carregada em $0BA964 antes do salto $0BA968
+0x0BA970	0x0BA974	instrucao_remontada	fallthrough from 0x0ba96c
+0x0BA974	0x0BA976	instrucao_remontada	fallthrough from 0x0ba970
+0x0BA976	0x0BA978	instrucao_remontada	fallthrough from 0x0ba974
+0x0BA978	0x0BA97A	instrucao_remontada	fallthrough from 0x0ba976
+0x0BA97A	0x0BA97C	instrucao_remontada	fallthrough from 0x0ba978
+0x0BA97C	0x0BA97E	instrucao_remontada	direct edge from 0x0ba974
+0x0BA97E	0x0BA980	instrucao_remontada	fallthrough from 0x0ba97c
+0x0BA980	0x0BA984	instrucao_remontada	direct edge from 0x0ba958
+0x0BA984	0x0BA986	instrucao_remontada	fallthrough from 0x0ba980
+0x0BA986	0x0BA988	instrucao_remontada	fallthrough from 0x0ba984
+0x0BA988	0x0BA98A	instrucao_remontada	fallthrough from 0x0ba986
+0x0BA98A	0x0BA98C	instrucao_remontada	fallthrough from 0x0ba988
+0x0BA9B2	0x0BA9B4	instrucao_remontada	retorno por A6 de OUTCHAR, carregado em $0BA9AA
+0x0BA9B4	0x0BA9B8	instrucao_remontada	fallthrough from 0x0ba9b2
+0x0BA9B8	0x0BA9BC	instrucao_remontada	fallthrough from 0x0ba9b4
+0x0BA9C4	0x0BA9CA	instrucao_remontada	retorno por A6 de OUTCHAR, carregado em $0BA9BC
+0x0BA9CA	0x0BA9CC	instrucao_remontada	fallthrough from 0x0ba9c4
+0x0BA9CC	0x0BA9CE	instrucao_remontada	fallthrough from 0x0ba9ca
+0x0BA9CE	0x0BA9D2	instrucao_remontada	fallthrough from 0x0ba9cc
+0x0BA9D2	0x0BA9D4	instrucao_remontada	fallthrough from 0x0ba9ce
+0x0BA9D4	0x0BA9D8	instrucao_remontada	fallthrough from 0x0ba9d2
+0x0BA9D8	0x0BA9DA	instrucao_remontada	fallthrough from 0x0ba9d4
+0x0BA9DA	0x0BA9DC	instrucao_remontada	fallthrough from 0x0ba9d8
+0x0BA9DC	0x0BA9DE	instrucao_remontada	fallthrough from 0x0ba9da
+0x0BA9DE	0x0BA9E0	instrucao_remontada	fallthrough from 0x0ba9dc
+0x0BA9FE	0x0BAA02	instrucao_remontada	retorno por A6 de OUTCHAR, carregado em $0BA9F6
+0x0BAA02	0x0BAA06	instrucao_remontada	fallthrough from 0x0ba9fe
+0x0BAA06	0x0BAA0A	instrucao_remontada	fallthrough from 0x0baa02
+0x0BAA0A	0x0BAA0C	instrucao_remontada	continuacao carregada em $0BAA02 antes do salto $0BAA06

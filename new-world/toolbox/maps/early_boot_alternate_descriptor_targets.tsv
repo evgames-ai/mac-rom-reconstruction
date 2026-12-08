@@ -1,0 +1,30 @@
+table	slot	record	target	evidence
+0x00B494	0x00	0x00B494	0x00B552	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x04	0x00B498	0x00B564	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x08	0x00B49C		LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x0C	0x00B4A0		LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x10	0x00B4A4	0x00B676	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B494	0x14	0x00B4A8		LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4B0	0x00	0x00B4B0	0x00B68A	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x04	0x00B4B4		Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x08	0x00B4B8	0x00B7BA	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x0C	0x00B4BC	0x00B7C2	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x10	0x00B4C0	0x00B53E	Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4B0	0x14	0x00B4C4		Tabela ADB adjacente com o mesmo cabeçalho e seis slots. Instalador em aberto.
+0x00B4CC	0x00	0x00B4CC	0x00B68A	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x04	0x00B4D0		LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x08	0x00B4D4	0x00B7BA	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x0C	0x00B4D8	0x00B7BE	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x10	0x00B4DC	0x00B53E	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B4CC	0x14	0x00B4E0		LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00BE04	0x00	0x00BE04		Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x04	0x00BE08		Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x08	0x00BE0C		Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x0C	0x00BE10	0x00BFCA	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x10	0x00BE14	0x00BF68	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x14	0x00BE18	0x00BE60	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x18	0x00BE1C	0x00BF2C	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x1C	0x00BE20	0x00BEFE	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x20	0x00BE24	0x00BF14	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x24	0x00BE28	0x00C7B0	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.
+0x00BE04	0x28	0x00BE2C	0x00C810	Tabela paralela do formato Clock/PRAM; cabeçalho idêntico e slot +0x14 compartilha a rotina 0x00BE60; instalador da variante em aberto.

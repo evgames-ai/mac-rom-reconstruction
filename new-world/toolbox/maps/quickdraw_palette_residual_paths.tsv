@@ -1,0 +1,41 @@
+start	end_exclusive	classification	evidence
+0x09A5A6	0x09A5AA	instrucao_remontada	fluxo de MOVEM em $09A5A2
+0x09A5AA	0x09A5AE	instrucao_remontada	LEA em $09A574
+0x09A5AE	0x09A5B0	instrucao_remontada	continuação de 0x09A5AA
+0x09A5B0	0x09A5B2	instrucao_remontada	continuação de 0x09A5AE
+0x09A5B2	0x09A5B6	instrucao_remontada	continuação de 0x09A5B0
+0x09A5B6	0x09A5B8	instrucao_remontada	continuação de 0x09A5B2
+0x09A5B8	0x09A5BA	instrucao_remontada	continuação de 0x09A5B6
+0x09A916	0x09A91A	instrucao_remontada	fluxo de MOVEM em $09A912
+0x09A91A	0x09A91E	instrucao_remontada	LEA em $09A8E4
+0x09A91E	0x09A920	instrucao_remontada	continuação de 0x09A91A
+0x09A920	0x09A922	instrucao_remontada	continuação de 0x09A91E
+0x09A922	0x09A926	instrucao_remontada	continuação de 0x09A920
+0x09A926	0x09A928	instrucao_remontada	continuação de 0x09A922
+0x09A928	0x09A92A	instrucao_remontada	continuação de 0x09A926
+0x0A1EDC	0x0A1EE2	instrucao_remontada	fluxo de MOVE.L em $0A1ED6
+0x0A1EE2	0x0A1EE8	instrucao_remontada	continuação de 0x0A1EDC
+0x0A1EE8	0x0A1EEE	instrucao_remontada	continuação de 0x0A1EE2
+0x0A1EEE	0x0A1EF4	instrucao_remontada	continuação de 0x0A1EE8
+0x0A6090	0x0A6094	instrucao_remontada	BRA.L em $08D490
+0x0A6094	0x0A6096	instrucao_remontada	continuação de 0x0A6090
+0x0A6096	0x0A609A	instrucao_remontada	continuação de 0x0A6094
+0x0A748C	0x0A7490	instrucao_remontada	seletor 2 da tabela indexada $0A655E
+0x0A7490	0x0A7494	instrucao_remontada	continuação de 0x0A748C
+0x0A7494	0x0A7496	instrucao_remontada	continuação de 0x0A7490
+0x0A9316	0x0A931A	instrucao_remontada	fluxo de trap $A88F em $0A9314
+0x0A931A	0x0A931E	instrucao_remontada	continuação de 0x0A9316
+0x0A931E	0x0A9320	instrucao_remontada	continuação de 0x0A931A
+0x0A9320	0x0A9322	instrucao_remontada	continuação de 0x0A931E
+0x0A9322	0x0A9324	instrucao_remontada	continuação de 0x0A9320
+0x0A9324	0x0A9326	instrucao_remontada	continuação de 0x0A9322
+0x0A9326	0x0A9328	instrucao_remontada	continuação de 0x0A9324
+0x0A9328	0x0A932A	trap_line_a	fluxo direto de 0x0A9322
+0x0A932A	0x0A932C	instrucao_remontada	continuação de 0x0A9328
+0x0A932C	0x0A932E	instrucao_remontada	continuação de 0x0A932A
+0x0A932E	0x0A9330	instrucao_remontada	continuação de 0x0A932C
+0x0A9330	0x0A9332	instrucao_remontada	continuação de 0x0A932E
+0x09F1BF	0x09F1C9	tabela	$09F204 carrega base A1, $09F208 lê byte pelo índice D0.w e $09F20C guarda o índice resultante.
+0x09F1C9	0x09F1D0	tabela	$09F22E carrega base A0, $09F234 lê byte pelo índice D0.w e $09F23A passa o resultado para a chamada $1660.
+0x09FFBE	0x09FFC8	tabela	$0A0064 carrega base A0, $0A0068 lê byte pelo índice D3.w e $0A007E usa o resultado como número de bit.
+0x0A0064	0x0A0068	instrucao_remontada	LEA carrega a base da tabela em $09FFBE.

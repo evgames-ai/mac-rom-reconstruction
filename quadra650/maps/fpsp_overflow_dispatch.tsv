@@ -1,0 +1,17 @@
+index	precision	mode	field	displacement	handler	result_positive	result_negative
+0	Extended	Nearest	0x090430	+198	0x0904F6	+Infinity	-Infinity
+1	Extended	Zero	0x090432	+212	0x090504	+MaxFinite	-MaxFinite
+2	Extended	MinusInfinity	0x090434	+220	0x09050C	+MaxFinite	-Infinity
+3	Extended	PlusInfinity	0x090436	+250	0x09052A	+Infinity	-MaxFinite
+4	Single	Nearest	0x090438	+362	0x09059A	+Infinity	-Infinity
+5	Single	Zero	0x09043A	+374	0x0905A6	+MaxFinite	-MaxFinite
+6	Single	MinusInfinity	0x09043C	+380	0x0905AC	+MaxFinite	-Infinity
+7	Single	PlusInfinity	0x09043E	+406	0x0905C6	+Infinity	-MaxFinite
+8	Double	Nearest	0x090440	+284	0x09054C	+Infinity	-Infinity
+9	Double	Zero	0x090442	+298	0x09055A	+MaxFinite	-MaxFinite
+10	Double	MinusInfinity	0x090444	+306	0x090562	+MaxFinite	-Infinity
+11	Double	PlusInfinity	0x090446	+332	0x09057C	+Infinity	-MaxFinite
+12	Reserved	Nearest	0x090448	+464	0x090600	return	return
+13	Reserved	Zero	0x09044A	+464	0x090600	return	return
+14	Reserved	MinusInfinity	0x09044C	+464	0x090600	return	return
+15	Reserved	PlusInfinity	0x09044E	+464	0x090600	return	return

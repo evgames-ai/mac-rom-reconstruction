@@ -1,0 +1,54 @@
+start	end_exclusive	classification	evidence
+0x0495CC	0x0495D0	instrucao_remontada	TESTPGC: A6 carregado em $0495BC para recuperação de bus error via $003D16
+0x0495D0	0x0495D4	instrucao_remontada	continuação de $0495CC
+0x0495D4	0x0495D6	instrucao_remontada	continuação de $0495D0
+0x0495D6	0x0495D8	instrucao_remontada	continuação de $0495D4
+0x0495D8	0x0495DA	instrucao_remontada	continuação de $0495D6
+0x0495DA	0x0495DE	instrucao_remontada	A6 carregado em $0495CC para segunda recuperação via $003D16
+0x0495DE	0x0495E0	instrucao_remontada	continuação de $0495DA
+0x0495E0	0x0495E2	instrucao_remontada	continuação de $0495DE
+0x0495E2	0x0495E4	instrucao_remontada	continuação de $0495E0
+0x0495E4	0x0495E8	instrucao_remontada	continuação de $0495E2
+0x0495E8	0x0495EA	instrucao_remontada	continuação de $0495E4
+0x0495EA	0x0495EC	instrucao_remontada	continuação de $0495E8
+0x04A2DE	0x04A2E2	instrucao_remontada	A6 carregado em $04A2D6 como continuação de MOD3TEST
+0x04A2E2	0x04A2E4	instrucao_remontada	continuação de $04A2DE
+0x04A2E4	0x04A2E6	instrucao_remontada	continuação de $04A2E2
+0x04A2E6	0x04A2E8	instrucao_remontada	continuação de $04A2E4
+0x04A2E8	0x04A2EA	instrucao_remontada	continuação de $04A2E6
+0x04A2EA	0x04A2EC	instrucao_remontada	continuação de $04A2E8
+0x04A2EC	0x04A2EE	instrucao_remontada	continuação de $04A2EA
+0x04A2EE	0x04A2F0	instrucao_remontada	continuação de $04A2EC
+0x04A2F0	0x04A2F4	instrucao_remontada	continuação de $04A2EE
+0x04A2F4	0x04A2F6	instrucao_remontada	continuação de $04A2F0
+0x04A2F6	0x04A2F8	instrucao_remontada	continuação de $04A2F4
+0x04A2F8	0x04A2FA	instrucao_remontada	continuação de $04A2F6
+0x04A2FA	0x04A2FC	instrucao_remontada	continuação de $04A2F8
+0x04A5F0	0x04A5F2	instrucao_remontada	A6 carregado em $04A5E8 como continuação de USTPMGRSENDCOMMAND
+0x04A5F2	0x04A5F4	instrucao_remontada	continuação de $04A5F0
+0x04A5F4	0x04A5F8	instrucao_remontada	continuação de $04A5F2
+0x04A5F8	0x04A5FC	instrucao_remontada	continuação de $04A5F4
+0x04A5FC	0x04A600	instrucao_remontada	A5 carregado em $04A5F4 como continuação de USTPMGRRECVBYTE
+0x04A600	0x04A602	instrucao_remontada	continuação de $04A5FC
+0x04A602	0x04A604	instrucao_remontada	continuação de $04A600
+0x04A604	0x04A606	instrucao_remontada	continuação de $04A602
+0x04A606	0x04A608	instrucao_remontada	continuação de $04A604
+0x04A608	0x04A60A	instrucao_remontada	continuação de $04A606
+0x04A60A	0x04A60C	instrucao_remontada	continuação de $04A608
+0x04A702	0x04A706	instrucao_remontada	A6 carregado em $04A6FA como continuação de JGETHARDWAREINFO
+0x04A706	0x04A70A	instrucao_remontada	continuação de $04A702
+0x04A70A	0x04A70E	instrucao_remontada	continuação de $04A706
+0x04A70E	0x04A714	instrucao_remontada	continuação de $04A70A
+0x04A714	0x04A718	instrucao_remontada	continuação de $04A70E
+0x04A718	0x04A71E	instrucao_remontada	A6 carregado em $04A70A como continuação de ERRORBEEP2
+0x04A71E	0x04A722	instrucao_remontada	continuação de $04A718
+0x04A72C	0x04A730	instrucao_remontada	A6 carregado em $04A724 como continuação de JGETHARDWAREINFO
+0x04A730	0x04A734	instrucao_remontada	continuação de $04A72C
+0x04A734	0x04A738	instrucao_remontada	continuação de $04A730
+0x04A738	0x04A73E	instrucao_remontada	continuação de $04A734
+0x04A73E	0x04A742	instrucao_remontada	continuação de $04A738
+0x04A742	0x04A748	instrucao_remontada	A6 carregado em $04A734 como continuação de ERRORBEEP2
+0x04A748	0x04A74C	instrucao_remontada	continuação de $04A742
+0x04A5CA	0x04A5D2	tabela	TESTGSCREGS lê sete offsets em A3 e termina no byte negativo $FF; laços em $04A530 e $04A56E.
+0x04A5D2	0x04A5D9	tabela	Uma máscara por registrador, testada em fases de escrita e leitura; LEA em $04A52C e $04A56A.
+0x04A5D9	0x04A5DA	zeros	Byte de alinhamento após as sete máscaras, antes de PGESELFTEST.

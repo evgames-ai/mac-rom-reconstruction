@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x03ABA4	0x03ABC2	instrucao_remontada	LEA $03AB9C instala esta continuação antes de JMP por A0 em $03AC64. O caminho negativo ajusta A2, A3 e A4 em quatro bytes por unidade.
+0x03AC20	0x03AC24	instrucao_remontada	BEQ $03ABA8 carrega $03AAF6 como continuação em A0.
+0x03AE2C	0x03AE4A	instrucao_remontada	LEA $03AE26 instala esta continuação antes de JMP por A0 em $03AE9C. O caminho negativo ajusta A2 e A4 em quatro bytes por unidade e A3 em 32.
+0x03AE84	0x03AE88	instrucao_remontada	BEQ $03AE30 carrega $03ADD2 como continuação em A0.
+0x03ABD2	0x03ABE2	instrucao_remontada	BPL $03ABA6 chega após MOVE.L D3,D0. Avança A2 e configura a retomada $03AAF6 em A0 antes de entrar no laço $03AC0E.
+0x03AE5C	0x03AE6E	instrucao_remontada	BPL $03AE2E chega após MOVE.L D3,D0. Avança A2 e configura a retomada $03ADD2 em A0 antes de entrar no laço $03AE72.

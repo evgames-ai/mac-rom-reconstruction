@@ -1,0 +1,9 @@
+phase_code	phase	entry	signed_offset	target	label
+0	DataOut	0x0B89CE	152	0x0B8A66	ScsiDiskModeDataOut
+1	DataIn	0x0B89D0	528	0x0B8BDE	ScsiDiskModeDataIn
+2	Command	0x0B89D2	820	0x0B8D02	ScsiDiskModeCommand
+3	Status	0x0B89D4	924	0x0B8D6A	ScsiDiskModeStatus
+4	Unspecified	0x0B89D6	994	0x0B8DB0	ScsiDiskModeUnspecified
+5	Unspecified	0x0B89D8	994	0x0B8DB0	ScsiDiskModeUnspecified
+6	MessageOut	0x0B89DA	998	0x0B8DB4	ScsiDiskModeMessageOut
+7	MessageIn	0x0B89DC	1092	0x0B8E12	ScsiDiskModeMessageIn

@@ -1,0 +1,7 @@
+section	start	end_exclusive	classification	evidence
+136bb0-0	0x13A85C	0x13A860	instrucao_sem_entrada_confirmada	Caso 1000 da série de stubs que coloca identificadores 1000, 1001, 1002, ... em r3 e chama 0x13AA54.
+136bb0-0	0x13A860	0x13A864	instrucao_sem_entrada_confirmada	Caso 1000 da série de stubs que coloca identificadores 1000, 1001, 1002, ... em r3 e chama 0x13AA54.
+136bb0-0	0x13A864	0x13A868	instrucao_sem_entrada_confirmada	Caso 1000 da série de stubs que coloca identificadores 1000, 1001, 1002, ... em r3 e chama 0x13AA54.
+136bb0-0	0x13AC00	0x13AC04	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+136bb0-0	0x13B018	0x13B01C	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.
+136bb0-0	0x13B270	0x13B274	preenchimento_nulo	Palavra zero entre retorno/desvio final e a entrada seguinte; nenhuma instrução PPC válida no intervalo.

@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x08502C	0x085030	zeros	Zeros entre RTS do instalador e entrada registrada em $085026.
+0x085030	0x085036	instrucao_remontada	$085026 grava esta entrada em $06F4. CACHEFLUSH empilha esse ponteiro em $009A76 e transfere o controle por RTS em $009A7A.
+0x085036	0x085044	zeros	Zeros após RTS do callback e antes das demais diretivas de preenchimento.

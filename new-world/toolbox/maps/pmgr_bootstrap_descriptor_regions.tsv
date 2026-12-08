@@ -1,0 +1,45 @@
+start	end_exclusive	classification	evidence
+0x008030	0x008078	estrutura	Cabeçalho tipo 0 e 16 offsets relativos à raiz 0x008038; recursão em $011FA4
+0x008078	0x008080	estrutura	Tipo 1 e tamanho 136 lidos em $011F72–$011F74
+0x008080	0x008108	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x008108	0x008110	estrutura	Tipo 2 e tamanho 40 lidos em $011F72–$011F74
+0x008110	0x008138	dados_estruturados	Bloco tipo 2 copiado pelo carregador em $011F60
+0x008138	0x008140	estrutura	Tipo 1 e tamanho 48 lidos em $011F72–$011F74
+0x008140	0x008170	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x008170	0x008178	estrutura	Tipo 1 e tamanho 28 lidos em $011F72–$011F74
+0x008178	0x008194	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x008194	0x00819C	estrutura	Tipo 1 e tamanho 24 lidos em $011F72–$011F74
+0x00819C	0x0081B4	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x0081CA	0x008212	estrutura	Cabeçalho tipo 0 e 16 offsets relativos à raiz 0x0081D2; recursão em $011FA4
+0x008212	0x00821A	estrutura	Tipo 1 e tamanho 136 lidos em $011F72–$011F74
+0x00821A	0x0082A2	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x0082A2	0x0082AA	estrutura	Tipo 2 e tamanho 40 lidos em $011F72–$011F74
+0x0082AA	0x0082D2	dados_estruturados	Bloco tipo 2 copiado pelo carregador em $011F60
+0x0082D2	0x0082DA	estrutura	Tipo 1 e tamanho 40 lidos em $011F72–$011F74
+0x0082DA	0x008302	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x008302	0x00830A	estrutura	Tipo 1 e tamanho 52 lidos em $011F72–$011F74
+0x00830A	0x00833E	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x00833E	0x008346	estrutura	Tipo 1 e tamanho 56 lidos em $011F72–$011F74
+0x008346	0x00837E	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x00837E	0x008386	estrutura	Tipo 3 e tamanho 56 lidos em $011F72–$011F74
+0x008386	0x0083BE	dados_estruturados	Bloco tipo 3 copiado pelo carregador em $011F60
+0x0083BE	0x0083C6	estrutura	Tipo 1 e tamanho 32 lidos em $011F72–$011F74
+0x0083C6	0x0083E6	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x008FF8	0x009000	estrutura	Tipo 1 e tamanho 108 lidos em $011F72–$011F74
+0x009000	0x00906C	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x00906C	0x009074	estrutura	Tipo 1 e tamanho 124 lidos em $011F72–$011F74
+0x009074	0x0090F0	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x0090F0	0x0090F8	estrutura	Tipo 1 e tamanho 16 lidos em $011F72–$011F74
+0x0090F8	0x009108	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x009108	0x009110	estrutura	Tipo 1 e tamanho 16 lidos em $011F72–$011F74
+0x009110	0x009120	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x009120	0x009128	estrutura	Tipo 1 e tamanho 16 lidos em $011F72–$011F74
+0x009128	0x009138	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x009138	0x009140	estrutura	Tipo 1 e tamanho 16 lidos em $011F72–$011F74
+0x009140	0x009150	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x009150	0x009158	estrutura	Tipo 1 e tamanho 8 lidos em $011F72–$011F74
+0x009158	0x009160	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x009160	0x009168	estrutura	Tipo 1 e tamanho 8 lidos em $011F72–$011F74
+0x009168	0x009170	tabela	Bloco tipo 1 copiado pelo carregador em $011F60
+0x0140E4	0x0140EC	estrutura	Tipo 1 e tamanho 180 lidos em $011F72–$011F74
+0x0140EC	0x0141A0	tabela	Bloco tipo 1 copiado pelo carregador em $011F60

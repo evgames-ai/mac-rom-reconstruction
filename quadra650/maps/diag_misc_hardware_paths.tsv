@@ -1,0 +1,48 @@
+start	end_exclusive	classification	evidence
+0x0476C8	0x0476CA	instrucao_remontada	READPRAMSIG carrega A6 em $0476C0 para retorno de RDXBYTE
+0x0476CA	0x0476CC	instrucao_remontada	continuação de $0476C8
+0x0476CC	0x0476CE	instrucao_remontada	continuação de $0476CA
+0x0476CE	0x0476D0	instrucao_remontada	continuação de $0476CC
+0x0476D0	0x0476D4	instrucao_remontada	continuação de $0476CE
+0x0476D4	0x0476D6	instrucao_remontada	continuação de $0476D0
+0x0476D6	0x0476D8	instrucao_remontada	continuação de $0476D4
+0x0476D8	0x0476DA	instrucao_remontada	continuação de $0476D6
+0x049892	0x049896	instrucao_remontada	LEA em $049846 e instalação de vetor de interrupção em VBR em $04985C
+0x049896	0x04989C	instrucao_remontada	continuação de $049892
+0x04989C	0x04989E	instrucao_remontada	continuação de $049896
+0x049A6E	0x049A70	instrucao_remontada	A6 recebido pela rotina em $0BA1EC, carregado em $049A60
+0x049E9C	0x049EA0	instrucao_remontada	A6 carregado em $049E8E para retorno de SENDEGRETCMD
+0x049EA0	0x049EA2	instrucao_remontada	continuação de $049E9C
+0x049EA2	0x049EA6	instrucao_remontada	continuação de $049EA0
+0x049EA6	0x049EA8	instrucao_remontada	continuação de $049EA2
+0x049EA8	0x049EAA	instrucao_remontada	continuação de $049EA6
+0x049F70	0x049F74	instrucao_remontada	A6 carregado em $049F62 para retorno de SENDEGRETCMD
+0x049F74	0x049F76	instrucao_remontada	continuação de $049F70
+0x049F76	0x049F78	instrucao_remontada	continuação de $049F74
+0x049F78	0x049F7A	instrucao_remontada	continuação de $049F76
+0x049F7A	0x049F7C	instrucao_remontada	continuação de $049F78
+0x049F7C	0x049F7E	instrucao_remontada	continuação de $049F7A
+0x04A6DE	0x04A6E4	instrucao_remontada	continuação de erro carrega deslocamento longo para salto indexado em $04A6E4
+0x04C0E6	0x04C0EA	instrucao_remontada	continuação A3 carregada em $04C0E0 e usada pelo JMP em $04C0FA
+0x04C0EA	0x04C0EE	instrucao_remontada	continuação de $04C0E6
+0x04C0EE	0x04C0F0	instrucao_remontada	continuação de $04C0EA
+0x0477D0	0x0477D5	tabela	Lista de IDs comparados em $047146, sentinela $FD em $047140
+0x0477D5	0x0477D8	zeros	Preenchimento anterior a MOD3TEST
+0x0478D6	0x0478EE	tabela	Seis longwords de padrão para MOD3TEST, lidas em $0477D8; segunda leitura em $0478CA inicia quatro bytes adiante
+0x0479DE	0x0479F6	tabela	Seis longwords de padrão para REVMOD3TEST em $0478F0; segunda leitura em $0479D2 inicia quatro bytes adiante
+0x047D4A	0x047D4E	estrutura	Contador DBRA 17 e endereço de upload $7FEE no descritor de SETSCCIOPBYPASS
+0x047D4E	0x047D60	firmware_65c02	Firmware SCC IOP: lido/escrito e verificado em $047D20–$047D36; LDA/STA em $F030/$F031, BRA a si mesmo e bytes de cauda
+0x048092	0x04809C	tabela	Comprimento DBRA 7 e oito bytes de configuração SCC; chamadas em $047D96 e $047D9E
+0x04809C	0x0480A2	dados	Três pares na área de configuração SCC além do limite da sequência anterior; consumidor não confirmado
+0x048DB2	0x048DB6	tabela	Máscaras do FIFO testadas em $048B06 após LEA em $048AEC
+0x0493A6	0x0493B5	tabela	Lista de códigos comparados com byte alto de D2 em $04939C; termina no byte $FD
+0x0493B5	0x0493B6	zeros	Alinhamento após a tabela de códigos
+0x0497BA	0x0497BE	tabela	Padrão de leitura $FFFFFFFF referenciado em $0497B4 antes de acesso a registrador
+0x04BAA2	0x04BAB0	zeros	Preenchimento anterior ao marcador de diagnóstico
+0x04BAB0	0x04BAB4	dados_textuais	Texto empilhado por PEA em $04ABC4 e gravado via COPYRAMTOPRAM no fluxo de diagnóstico
+0x04BAB4	0x04BABA	zeros	Seis zeros após o marcador de diagnóstico
+0x04C0FC	0x04C106	tabela	Entradas 1–10 de configuração VISA lidas em $04C0B0; base física $04C0FB alia índice 0 ao byte baixo do JMP anterior
+0x04C138	0x04C148	tabela	Oito ajustes de word para tradução Elsie, lidos em $04C12C
+0x04F190	0x04F19C	tabela	Três pares bit/offset do bitmap de teclado a partir de $0174, lidos em $04F172–$04F178
+0x04C0B0	0x04C0B6	instrucao_remontada	move.b $4c0fb(pc,d5.w); deslocamento word na extensão do modo indexado.
+0x04C12C	0x04C132	instrucao_remontada	add.w $4c138(pc,d1.w*2); deslocamento word na extensão do modo indexado.

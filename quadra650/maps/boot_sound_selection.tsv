@@ -1,0 +1,4 @@
+entry	reference	sound_record	condition
+BOOTBEEPPATCH	0x0BD25E	0x0C67BE	Initial pointer on the path where hardware byte is nonzero; hardware byte other than $B0 bypasses compressed selection
+BOOTBEEPPATCH	0x0BD2B0	0x0C2722	Compressed selection path with D1 bit 1 clear
+BOOTBEEPPATCH	0x0BD2BA	0x0BD4C4	Compressed selection path with D1 bit 1 set

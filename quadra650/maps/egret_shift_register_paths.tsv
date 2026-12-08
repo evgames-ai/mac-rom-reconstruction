@@ -1,0 +1,154 @@
+start	end_exclusive	classification	evidence
+0x0148D8	0x0148DC	instrucao_remontada	destino direto de $01493C
+0x0148DC	0x0148DE	instrucao_remontada	continuação de $0148D8
+0x0148DE	0x0148E2	instrucao_remontada	continuação de $0148DC
+0x0148E2	0x0148E6	instrucao_remontada	continuação de $0148DE
+0x0148E6	0x0148E8	instrucao_remontada	continuação de $0148E2
+0x0148F8	0x0148FC	instrucao_remontada	destino direto de $014986
+0x0148FC	0x0148FE	instrucao_remontada	continuação de $0148F8
+0x0148FE	0x014900	instrucao_remontada	continuação de $0148FC
+0x014900	0x014906	instrucao_remontada	destino direto de $014980
+0x014912	0x014914	instrucao_remontada	LEA em $0147DC instala entrada no vetor $019A em $0147E0; JSR via A0 em $0148F0
+0x014914	0x014918	instrucao_remontada	continuação de $014912
+0x014918	0x01491C	instrucao_remontada	continuação de $014914
+0x01491C	0x014920	instrucao_remontada	continuação de $014918
+0x014920	0x014926	instrucao_remontada	continuação de $01491C
+0x014926	0x014928	instrucao_remontada	continuação de $014920
+0x014928	0x01492C	instrucao_remontada	continuação de $014926
+0x01492C	0x014930	instrucao_remontada	continuação de $014928
+0x014930	0x014932	instrucao_remontada	continuação de $01492C
+0x014932	0x014936	instrucao_remontada	continuação de $014930
+0x014936	0x014938	instrucao_remontada	continuação de $014932
+0x014938	0x01493C	instrucao_remontada	continuação de $014936
+0x01493C	0x01493E	instrucao_remontada	continuação de $014938
+0x01493E	0x014942	instrucao_remontada	continuação de $01493C
+0x014942	0x014946	instrucao_remontada	continuação de $01493E
+0x014946	0x01494A	instrucao_remontada	destino direto de $014930
+0x01494A	0x01494C	instrucao_remontada	continuação de $014946
+0x01494C	0x014950	instrucao_remontada	continuação de $01494A
+0x014950	0x014952	instrucao_remontada	continuação de $01494C
+0x014952	0x014956	instrucao_remontada	continuação de $014950
+0x014956	0x014958	instrucao_remontada	continuação de $014952
+0x014958	0x01495C	instrucao_remontada	continuação de $014956
+0x01495C	0x014960	instrucao_remontada	continuação de $014958
+0x014960	0x014966	instrucao_remontada	destino direto de $01494A
+0x014966	0x01496A	instrucao_remontada	continuação de $014960
+0x01496A	0x01496C	instrucao_remontada	continuação de $014966
+0x01496C	0x014970	instrucao_remontada	continuação de $01496A
+0x014970	0x014974	instrucao_remontada	destino direto de $014926
+0x014974	0x014978	instrucao_remontada	continuação de $014970
+0x014978	0x01497A	instrucao_remontada	continuação de $014974
+0x01497A	0x01497E	instrucao_remontada	continuação de $014978
+0x01497E	0x014980	instrucao_remontada	continuação de $01497A
+0x014980	0x014984	instrucao_remontada	continuação de $01497E
+0x014984	0x014986	instrucao_remontada	continuação de $014980
+0x014986	0x01498A	instrucao_remontada	destino direto de $01497E
+0x01498A	0x01498E	instrucao_remontada	continuação de $014986
+0x01498E	0x014992	instrucao_remontada	continuação de $01498A
+0x014992	0x014996	instrucao_remontada	continuação de $01498E
+0x014996	0x01499A	instrucao_remontada	continuação de $014992
+0x01499A	0x01499E	instrucao_remontada	continuação de $014996
+0x01499E	0x0149A0	instrucao_remontada	continuação de $01499A
+0x0149A0	0x0149A4	instrucao_remontada	continuação de $01499E
+0x0149A4	0x0149A6	instrucao_remontada	continuação de $0149A0
+0x0149A6	0x0149AA	instrucao_remontada	continuação de $0149A4
+0x0149AA	0x0149AE	instrucao_remontada	continuação de $0149A6
+0x0149AE	0x0149B2	instrucao_remontada	destino direto de $014978
+0x0149B2	0x0149B4	instrucao_remontada	continuação de $0149AE
+0x0149B4	0x0149B8	instrucao_remontada	continuação de $0149B2
+0x0149B8	0x0149BC	instrucao_remontada	continuação de $0149B4
+0x0149BC	0x0149BE	instrucao_remontada	continuação de $0149B8
+0x0149BE	0x0149C2	instrucao_remontada	continuação de $0149BC
+0x0149C2	0x0149C4	instrucao_remontada	continuação de $0149BE
+0x0149C4	0x0149C8	instrucao_remontada	continuação de $0149C2
+0x0149C8	0x0149CC	instrucao_remontada	continuação de $0149C4
+0x0149CC	0x0149D0	instrucao_remontada	continuação de $0149C8
+0x0149D0	0x0149D2	instrucao_remontada	continuação de $0149CC
+0x0149D2	0x0149D4	instrucao_remontada	continuação de $0149D0
+0x0149D4	0x0149D8	instrucao_remontada	destino direto de $01499E
+0x0149D8	0x0149DE	instrucao_remontada	continuação de $0149D4
+0x0149DE	0x0149E0	instrucao_remontada	continuação de $0149D8
+0x0149E0	0x0149E4	instrucao_remontada	continuação de $0149DE
+0x0149E4	0x0149E6	instrucao_remontada	continuação de $0149E0
+0x0149E6	0x0149EA	instrucao_remontada	continuação de $0149E4
+0x0149EA	0x0149EE	instrucao_remontada	continuação de $0149E6
+0x0149EE	0x0149F2	instrucao_remontada	continuação de $0149EA
+0x0149F2	0x0149F6	instrucao_remontada	destino direto de $0149BC
+0x0149F6	0x0149FA	instrucao_remontada	continuação de $0149F2
+0x0149FA	0x0149FC	instrucao_remontada	continuação de $0149F6
+0x0149FC	0x014A00	instrucao_remontada	continuação de $0149FA
+0x014A00	0x014A04	instrucao_remontada	continuação de $0149FC
+0x014A04	0x014A08	instrucao_remontada	destino direto de $0149FA
+0x014A08	0x014A0C	instrucao_remontada	continuação de $014A04
+0x014A0C	0x014A10	instrucao_remontada	continuação de $014A08
+0x014A10	0x014A14	instrucao_remontada	continuação de $014A0C
+0x014A14	0x014A18	instrucao_remontada	continuação de $014A10
+0x014A18	0x014A1E	instrucao_remontada	continuação de $014A14
+0x014A1E	0x014A20	instrucao_remontada	continuação de $014A18
+0x014A20	0x014A26	instrucao_remontada	continuação de $014A1E
+0x014A26	0x014A2C	instrucao_remontada	continuação de $014A20
+0x014A2C	0x014A30	instrucao_remontada	destino direto de $014A1E
+0x014A30	0x014A32	instrucao_remontada	continuação de $014A2C
+0x014A32	0x014A36	instrucao_remontada	continuação de $014A30
+0x014A36	0x014A38	instrucao_remontada	continuação de $014A32
+0x014A38	0x014A3C	instrucao_remontada	continuação de $014A36
+0x014A3C	0x014A3E	instrucao_remontada	continuação de $014A38
+0x014A3E	0x014A44	instrucao_remontada	continuação de $014A3C
+0x014A44	0x014A4A	instrucao_remontada	destino direto de $014A3C
+0x014A4A	0x014A4E	instrucao_remontada	continuação de $014A44
+0x014A4E	0x014A54	instrucao_remontada	continuação de $014A4A
+0x014A54	0x014A58	instrucao_remontada	continuação de $014A4E
+0x014A58	0x014A5A	instrucao_remontada	continuação de $014A54
+0x014A5A	0x014A5C	instrucao_remontada	continuação de $014A58
+0x014A5C	0x014A60	instrucao_remontada	continuação de $014A5A
+0x014A60	0x014A64	instrucao_remontada	destino direto de $014A5A
+0x014A64	0x014A66	instrucao_remontada	continuação de $014A60
+0x014A66	0x014A68	instrucao_remontada	continuação de $014A64
+0x014A68	0x014A6A	instrucao_remontada	destino direto de $014A6A
+0x014A6A	0x014A6E	instrucao_remontada	destino direto de $014A66
+0x014A6E	0x014A72	instrucao_remontada	continuação de $014A6A
+0x014A72	0x014A76	instrucao_remontada	destino direto de $014A36
+0x014A76	0x014A7A	instrucao_remontada	continuação de $014A72
+0x014A7A	0x014A7C	instrucao_remontada	continuação de $014A76
+0x014A7C	0x014A7E	instrucao_remontada	continuação de $014A7A
+0x014A7E	0x014A82	instrucao_remontada	continuação de $014A7C
+0x014A82	0x014A84	instrucao_remontada	continuação de $014A7E
+0x014A84	0x014A86	instrucao_remontada	continuação de $014A82
+0x014A86	0x014A88	instrucao_remontada	continuação de $014A84
+0x014A88	0x014A8C	instrucao_remontada	destino direto de $014A30
+0x014A8C	0x014A8E	instrucao_remontada	continuação de $014A88
+0x014A8E	0x014A94	instrucao_remontada	continuação de $014A8C
+0x014A94	0x014A96	instrucao_remontada	continuação de $014A8E
+0x014A96	0x014A9C	instrucao_remontada	continuação de $014A94
+0x014A9C	0x014AA2	instrucao_remontada	continuação de $014A96
+0x014AA2	0x014AA4	instrucao_remontada	continuação de $014A9C
+0x014AA4	0x014AA6	instrucao_remontada	continuação de $014AA2
+0x014AA6	0x014AAA	instrucao_remontada	destino direto de $014A94
+0x014AAA	0x014AAC	instrucao_remontada	continuação de $014AA6
+0x014AAC	0x014AAE	instrucao_remontada	continuação de $014AAA
+0x014AAE	0x014AB4	instrucao_remontada	destino direto de $014A8C
+0x014AB4	0x014AB6	instrucao_remontada	continuação de $014AAE
+0x014AB6	0x014AB8	instrucao_remontada	continuação de $014AB4
+0x014AB8	0x014ABC	instrucao_remontada	continuação de $014AB6
+0x014ABC	0x014ABE	instrucao_remontada	continuação de $014AB8
+0x014ABE	0x014AC2	instrucao_remontada	continuação de $014ABC
+0x014AC2	0x014AC4	instrucao_remontada	continuação de $014ABE
+0x014AC4	0x014AC6	instrucao_remontada	continuação de $014AC2
+0x014AC6	0x014AC8	instrucao_remontada	continuação de $014AC4
+0x014AC8	0x014ACA	instrucao_remontada	continuação de $014AC6
+0x014ACA	0x014ACE	instrucao_remontada	continuação de $014AC8
+0x014ACE	0x014AD2	instrucao_remontada	continuação de $014ACA
+0x014AD2	0x014AD4	instrucao_remontada	continuação de $014ACE
+0x014AD4	0x014AD8	instrucao_remontada	continuação de $014AD2
+0x014AD8	0x014ADA	instrucao_remontada	continuação de $014AD4
+0x014ADA	0x014ADC	instrucao_remontada	continuação de $014AD8
+0x014ADC	0x014ADE	instrucao_remontada	continuação de $014ADA
+0x014ADE	0x014AE0	instrucao_remontada	continuação de $014ADC
+0x014AE0	0x014AE2	instrucao_remontada	continuação de $014ADE
+0x014AE2	0x014AE6	instrucao_remontada	continuação de $014AE0
+0x014AE6	0x014AE8	instrucao_remontada	continuação de $014AE2
+0x014AE8	0x014AEC	instrucao_remontada	destino direto de $014A76
+0x014AEC	0x014AEE	instrucao_remontada	continuação de $014AE8
+0x014AEE	0x014AF0	instrucao_remontada	continuação de $014AEC
+0x014AF0	0x014AF4	instrucao_remontada	destino direto de $014A00
+0x014AF4	0x014AF6	instrucao_remontada	destino direto de $01496C

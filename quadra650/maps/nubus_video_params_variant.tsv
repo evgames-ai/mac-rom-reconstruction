@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x0F849A	0x0F84C8	estrutura	Entrada $01 do diretório de modo $0F8262 aponta ao bloco; campos VPBlock reproduzem geometria 768×576, 16 bpp e stride 1664. Long inicial $1E0 diverge do tamanho físico 46.

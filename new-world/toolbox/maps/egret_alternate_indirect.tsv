@@ -1,0 +1,9 @@
+site	pointer_source	installation_or_producer	initial_target_or_limit
+0x00E426	[$0DE0]+$54	requisição $FC grava +$02 em $00E408	valor fornecido pela requisição
+0x00E4A2	requisição +$10	lido em $00E49E	valor fornecido pela requisição
+0x00E5C0	$019A	$00EFD6 publica A0 devolvido por $00F960	$00ECDC para esta variante; destino inicial $00E5CA
+0x00E7C8	[$0DE0]+$2C	requisição $FE grava +$02 em $00E3F8	valor fornecido pela requisição
+0x00E80C	[$0DE0]+$28 ou requisição +$10	$00EFDA publica A1 para o primeiro caso	$00ECE6 com destino inicial $00E9A6, ou valor da requisição
+0x00E9C2	$0192	$015F3A via instalador $015F08; leitura em $00E9BE	alvo inicial $00D5E0
+0x00F4F6	$0192	$015F3A via instalador $015F08; leitura em $00F4F2	alvo inicial $00D5E0
+0x0128B4	$0192	$015F3A via instalador $015F08; leitura em $0128B0	alvo inicial $00D5E0

@@ -1,0 +1,5 @@
+selector	entry	target	dispatcher
+state-a0	0x009B56	0x009B5A	A0 vem de [$0D18]+$12 e o JMP continua o caminho de $009B4A
+state-2ca	0x009B76	0x009B72	encadeamento idêntico no G3 $007276; chamador não localizado
+state-sara	0x009B86	0x009B84	prólogo e teste idênticos no G3 $007288; chamador não localizado
+state-mmu	0x009C00	0x009BFC	restauração de estado idêntica no G3 $007300; chamador não localizado

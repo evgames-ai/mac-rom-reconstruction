@@ -1,0 +1,14 @@
+rom_entry	rom_end_exclusive	subsystem	role	evidence
+0x06A4D0	0x06A4EA	Window Manager	NewCWindow e NewWindow	A rotina colorida empilha flag de byte -1, a monocromática empilha 0. As duas saltam para $06C966. O thunk lê o slot $50 da tabela instalada em RAM $2084 e salta inicialmente para $06C6E0.
+0x06A4F0	0x06A50A	Window Manager	CancelActivate	Slot $134 de RAM $2084, via $06A50A. Compara a janela com os dois ponteiros baixos a partir de $0A64 e marca o bit para a entrada correspondente.
+0x06A520	0x06A612	Window Manager	CloseWindowGuts	Slot $138 de RAM $2084, via $06A612. Oculta a janela, chama KillControls, envia WDEF mensagem 4, remove a janela da lista e libera regiões, porta e picture conforme aplicável.
+0x06A620	0x06A63E	Window Manager	MakeDeactive	Slot $13C de RAM $2084, via $06A63E. Chama HiliteWindow e atualiza os globais de ativação.
+0x06AA30	0x06AA86	Window Manager	Invocação indireta WDEF	Slot $154 de RAM $2084 via $06AA86. Empilha retorno, variante GETWVARIANT, janela, mensagem e parâmetro. Lê handle de código em +126(A3), tenta LoadResource, chama SystemError 87 em falha, verifica comprimento, trava, chama o código em $06AA78 e destrava.
+0x06A540	0x06A544	Window Manager	WDEF dispose no fechamento	Mensagem 4 carregada em $06A53E antes de chamar $06AA86.
+0x06B58E	0x06B592	Window Manager	WDEF drawGrowIcon	A904 DrawGrowIcon prepara a porta, carrega mensagem 6 em $06B58C e chama $06AA86. A exportação PowerPC $128598 chega ao trap por MixedMode conforme native_toolbox_bridge.tsv.
+0x06AC80	0x06AC84	Window Manager	WDEF hit test	Mensagem 1 carregada antes de $06AC80 e ponteiro da janela recuperado para A3.
+0x06A650	0x06A65E	Window Manager	DisposeWindow	O trap A914 chama CloseWindow (A92D) e libera a estrutura via DisposePtr (A01F). A exportação PowerPC $128384 é uma ponte MixedMode.
+0x05E1B8	0x05E1D2	Control Manager	Carrega recurso CDEF	Separa ID de recurso do procID com shift de quatro, busca o tipo CDEF via GetResource e armazena o handle em +24 do registro.
+0x05E22E	0x05E290	Control Manager	Invocação indireta CDEF	Carrega variante com A809, lê handle em +24 no registro, tenta LoadResource, usa SystemError 88 em falha, trava, chama o código em $05E280 e destrava. A rotina é chamada por disposal, hit test e rastreamento.
+0x05E6EA	0x05E6EE	Control Manager	TrackControl → CDEF	O trap A968 prepara o modo de rastreamento e chama $05E22E com mensagem 8.
+0x00FE18	0x00FE22	Window e Control Manager	Salto intermediário para definições pequenas	Invocado antes da chamada à definição quando o handle tem menos que 32 bytes para WDEF e até 32 bytes para CDEF. O slot $94 da tabela $005E00 instalada em RAM $2010 aponta inicialmente para $00FE10.

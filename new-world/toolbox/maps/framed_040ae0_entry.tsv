@@ -1,0 +1,2 @@
+selector	entry	target	dispatcher
+frame	0x040EBE	0x040AE0	LINK A6 and matching MOVEM save/restore, UNLK A6, RTD #32

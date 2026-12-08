@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x0007C2	0x0007C6	instrucao_remontada	JMP indexado; MOVEQ #2 em $0007C0 seleciona $0007C8
+0x0007C6	0x0007C8	instrucao_sem_entrada_confirmada	Stub para D7=1; entrada ativa conhecida fixa D7=2
+0x0007C8	0x0007CC	instrucao_remontada	Destino do despacho conhecido, BRA.W para WHICHCPUPATCH em $004000
+0x0007CC	0x0007DA	zeros	Quatorze zeros entre stubs e corpo legado
+0x0007DA	0x0007EE	instrucao_sem_entrada_confirmada	Rotina de quadro de exceção referida pelo stub $0007C6; alcance externo não comprovado
+0x0007EE	0x0007F0	zeros	Dois zeros antes de WHICHBOARD

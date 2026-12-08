@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x048060	0x048066	instrucao_remontada	vetor instalado em $047FF6 a partir do LEA em $047FF2
+0x048066	0x048068	instrucao_remontada	fallthrough from 0x048060
+0x048068	0x04806A	instrucao_remontada	fallthrough from 0x048066
+0x04806A	0x04806C	instrucao_remontada	fallthrough from 0x048068
+0x04806C	0x04806E	instrucao_remontada	fallthrough from 0x04806a
+0x04806E	0x048070	instrucao_remontada	fallthrough from 0x04806c
+0x048070	0x048074	instrucao_remontada	fallthrough from 0x04806e
+0x048074	0x048078	instrucao_remontada	fallthrough from 0x048070
+0x048078	0x04807A	instrucao_remontada	fallthrough from 0x048074

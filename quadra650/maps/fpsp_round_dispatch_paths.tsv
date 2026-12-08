@@ -1,0 +1,24 @@
+start	end_exclusive	classification	evidence
+0x08FB44	0x08FB46	instrucao_remontada	seletor de arredondamento 3, tabela em $08FB3C usada por JMP em $08FB3A
+0x08FB46	0x08FB4A	instrucao_remontada	continuação de $08FB44
+0x08FB4A	0x08FB4E	instrucao_remontada	continuação de $08FB46
+0x08FB4E	0x08FB50	instrucao_remontada	continuação de $08FB4A
+0x08FB50	0x08FB54	instrucao_remontada	continuação de $08FB4E
+0x08FB54	0x08FB58	instrucao_remontada	continuação de $08FB50
+0x08FB58	0x08FB5A	instrucao_remontada	continuação de $08FB54
+0x08FB5A	0x08FB5C	instrucao_remontada	seletor de arredondamento 2, tabela em $08FB3C usada por JMP em $08FB3A
+0x08FB5C	0x08FB60	instrucao_remontada	continuação de $08FB5A
+0x08FB60	0x08FB64	instrucao_remontada	continuação de $08FB5C
+0x08FB64	0x08FB66	instrucao_remontada	continuação de $08FB60
+0x08FB66	0x08FB6A	instrucao_remontada	continuação de $08FB64
+0x08FB6A	0x08FB6E	instrucao_remontada	continuação de $08FB66
+0x08FB6E	0x08FB70	instrucao_remontada	continuação de $08FB6A
+0x08FB70	0x08FB72	instrucao_remontada	seletor de arredondamento 1, tabela em $08FB3C usada por JMP em $08FB3A
+0x08FB72	0x08FB76	instrucao_remontada	continuação de $08FB70
+0x08FB76	0x08FB78	instrucao_remontada	seletor de arredondamento 0, tabela em $08FB3C usada por JMP em $08FB3A
+0x08FB78	0x08FB7A	instrucao_remontada	continuação de $08FB76
+0x08FB7A	0x08FB7E	instrucao_remontada	continuação de $08FB78
+0x08FB7E	0x08FB82	instrucao_remontada	continuação de $08FB7A
+0x08FB82	0x08FB86	instrucao_remontada	continuação de $08FB7E
+0x08FB3C	0x08FB44	tabela	Quatro modos de arredondamento: bits 4–5 do FPCR empacotados em D1; LEA e JMP em $08FB32–$08FB3A.
+0x08FBE8	0x08FBF0	tabela	Quatro entradas de precisão: bits 6–7 do FPCR, recuperados de D1 após SWAP; LEAs em $08FB50, $08FB66 e $08FB7E.

@@ -1,0 +1,12 @@
+instruction	destination	decoded_operand	status
+0x058EB0	0x058EB8	selector 0 via 0x058EAC	novo destino
+0x058EB2	0x058ECC	selector 1 via 0x058EAC	novo destino
+0x058EB4	0x058EDA	selector 2 via 0x058EAC	novo destino
+0x058EB6	0x058EEE	selector 3 via 0x058EAC	novo destino
+0x058EC0	0x059E06	bsr.w $59e06	destino já mapeado
+0x058ED2	0x059E34	bsr.w $59e34	destino já mapeado
+0x058EE4	0x059ED0	bsr.w $59ed0	destino já mapeado
+0x058F16	0x059F04	selector 0 via 0x058F00	destino já mapeado
+0x058F1A	0x059F34	selector 1 via 0x058F00	destino já mapeado
+0x058F1E	0x059FCA	selector 2 via 0x058F00	destino já mapeado
+0x058F22	0x05A02E	selector 3 via 0x058F00	destino já mapeado

@@ -1,0 +1,269 @@
+start	end_exclusive	classification	evidence
+0x00C2A4	0x00C2C0	tabela	Metadados da .ENET antes dos nomes Network_Ethernet_Apple_Sonic e PowerBook Ethernet. Estrutura e campos ainda em aberto.
+0x00C2DD	0x00C2F0	tabela	Metadados binários entre duas cadeias de identificação do driver Ethernet. Campos ainda em aberto.
+0x00C303	0x00C33C	tabela	Metadados binários entre o nome PowerBook Ethernet e o cabeçalho DRVR .ENET em $00C33C. Campos ainda em aberto.
+0x00C3C2	0x00C3C4	instrucao_remontada	RTS adjacente aos retornos do cabeçalho DRVR .ENET, entre BRA e LINK. Chamador em aberto.
+0x00D807	0x00D80C	zeros	Preenchimento nulo depois da cadeia Pascal mdr e antes de dois words.
+0x00D80C	0x00D810	tabela	Words 6 e 12 adjacentes ao identificador mdr e ao começo de rotina SONIC $00D810. Função específica em aberto.
+0x00E72C	0x00E733	string	Símbolo MacsBug memcpy depois do RTS $00E72A. Byte $86 carrega marcador de nome e comprimento de seis bytes.
+0x00E733	0x00E736	zeros	Sequência inteiramente zero. Função específica em aberto.
+0x00E94C	0x00E950	instrucao_remontada	Continuação comprovada por referência em 0x00E942.
+0x00E950	0x00E952	instrucao_remontada	Queda do fluxo de 0x00E94C (btst).
+0x00E952	0x00E958	instrucao_remontada	Queda do fluxo de 0x00E950 (beq).
+0x00E958	0x00E95C	instrucao_remontada	Queda do fluxo de 0x00E952 (lea).
+0x00E992	0x00E996	instrucao_remontada	Continuação comprovada por referência em 0x00E988.
+0x00E996	0x00E99C	instrucao_remontada	Queda do fluxo de 0x00E992 (lea).
+0x00E99C	0x00E99E	instrucao_remontada	Continuação comprovada por referência em 0x00E992.
+0x00E99E	0x00E9A4	instrucao_remontada	Queda do fluxo de 0x00E99C (move).
+0x00E9A4	0x00E9A6	instrucao_remontada	Queda do fluxo de 0x00E99E (move).
+0x00E9A6	0x00E9AC	instrucao_remontada	Queda do fluxo de 0x00E9A4 (and).
+0x00E9E8	0x00E9EA	instrucao_remontada	Continuação comprovada por referência em 0x00E9DE.
+0x00E9EA	0x00E9EE	instrucao_remontada	Queda do fluxo de 0x00E9E8 (moveq).
+0x00E9EE	0x00E9F4	instrucao_remontada	Queda do fluxo de 0x00E9EA (lea).
+0x00E9F4	0x00E9F6	instrucao_remontada	Continuação comprovada por referência em 0x00E9EA.
+0x00EA1A	0x00EA30	zeros	Prefixo zero alinhado à varredura regressiva de longwords em $00E92C e $00E972.
+0x00EA30	0x00EA40	tabela	Quatro candidatos ao endereço relocável do manipulador $00EA40. $00E92C e $00E972 procuram pelo valor corrente de $00EA40 antes de definir VBR.
+0x00EAD0	0x00EAD2	instrucao_remontada	Continuação comprovada por referência em 0x00EAC6.
+0x00EAD2	0x00EAD4	instrucao_remontada	Queda do fluxo de 0x00EAD0 (movea).
+0x00EAD4	0x00EAD8	instrucao_remontada	Queda do fluxo de 0x00EAD2 (beq).
+0x00EAD8	0x00EADE	instrucao_remontada	Destino direto de 0x00EAD2 (beq).
+0x00EB82	0x00EB84	instrucao_remontada	Continuação comprovada por referência em 0x00ED10.
+0x00EB84	0x00EB88	instrucao_remontada	Queda do fluxo de 0x00EB82 (movea).
+0x00EB88	0x00EB8C	instrucao_remontada	Queda do fluxo de 0x00EB84 (move).
+0x00EB8C	0x00EB92	instrucao_remontada	Queda do fluxo de 0x00EB88 (lea).
+0x00EB92	0x00EB94	instrucao_remontada	Continuação comprovada por referência em 0x00EB88.
+0x00EB94	0x00EB98	instrucao_remontada	Queda do fluxo de 0x00EB92 (movea).
+0x00EB98	0x00EB9E	instrucao_remontada	Queda do fluxo de 0x00EB94 (move).
+0x00EB9E	0x00EBA2	instrucao_remontada	Queda do fluxo de 0x00EB98 (lea).
+0x00EBFA	0x00EBFC	instrucao_remontada	Continuação comprovada por referência em 0x00EBF0.
+0x00EBFC	0x00EC00	instrucao_remontada	Queda do fluxo de 0x00EBFA (bne).
+0x00EC00	0x00EC04	instrucao_remontada	Queda do fluxo de 0x00EBFC (bset).
+0x00EC04	0x00EC08	instrucao_remontada	Queda do fluxo de 0x00EC00 (bclr).
+0x00EC08	0x00EC0C	instrucao_remontada	Queda do fluxo de 0x00EC04 (bclr).
+0x00EC22	0x00EC24	instrucao_remontada	Continuação comprovada por referência em 0x00EC18.
+0x00EC24	0x00EC28	instrucao_remontada	Queda do fluxo de 0x00EC22 (bne).
+0x00EC28	0x00EC2C	instrucao_remontada	Queda do fluxo de 0x00EC24 (bset).
+0x00EC2C	0x00EC30	instrucao_remontada	Queda do fluxo de 0x00EC28 (bclr).
+0x00EC30	0x00EC34	instrucao_remontada	Queda do fluxo de 0x00EC2C (bclr).
+0x00EC34	0x00EC38	instrucao_remontada	Queda do fluxo de 0x00EC30 (bclr).
+0x00EC38	0x00EC3C	instrucao_remontada	Queda do fluxo de 0x00EC34 (bclr).
+0x00ED10	0x00ED14	instrucao_remontada	BRA.W de retorno à continuação de boot $00EB82, entre os caminhos de retorno de $00ED8E.
+0x00F0CC	0x00F0D0	tabela	Terminação da busca de pares em $00F08C–$00F098. Word zero desvia para $00F09E, que lê o word padrão $3023.
+0x0100EE	0x010102	tabela	Cinco longwords copiados para a área $01F8 pela rotina $01006E–$010074, antes de gravar PRAM com A052.
+0x010102	0x01013E	tabela	Bloco de 60 bytes gravado na PRAM pelo A052 $0100CC. $0100BA–$0100C8 fornece endereço, tamanho e seleção $76.
+0x010374	0x010380	zeros	Sequência inteiramente zero. Função específica em aberto.
+0x010380	0x010384	instrucao_remontada	Callback instalado por LEA $01035C e MOVE.L $010360 antes de A458.
+0x010384	0x010386	trap_line_a	Queda do fluxo de 0x010380 (lea).
+0x010386	0x010388	instrucao_remontada	Queda do fluxo de 0x010384 (trap).
+0x010388	0x01038A	instrucao_remontada	Callback instalado por LEA $010348 e MOVE.L $01034C.
+0x01038A	0x01038C	instrucao_remontada	Queda do fluxo de 0x010388 (subq).
+0x01038C	0x010392	instrucao_remontada	Queda do fluxo de 0x01038A (movea).
+0x010392	0x010394	trap_line_a	Queda do fluxo de 0x01038C (move).
+0x010394	0x010396	instrucao_remontada	Queda do fluxo de 0x010392 (trap).
+0x010396	0x010398	instrucao_remontada	Queda do fluxo de 0x010394 (move).
+0x010398	0x01039E	instrucao_remontada	Queda do fluxo de 0x010396 (move).
+0x01039E	0x0103A0	instrucao_remontada	Queda do fluxo de 0x010398 (andi).
+0x0103A0	0x0103A6	instrucao_remontada	Queda do fluxo de 0x01039E (addq).
+0x0103A6	0x0103AC	instrucao_remontada	Queda do fluxo de 0x0103A0 (andi).
+0x0103AC	0x0103AE	instrucao_remontada	Queda do fluxo de 0x0103A6 (andi).
+0x0103AE	0x0103B0	instrucao_remontada	Queda do fluxo de 0x0103AC (or).
+0x0103B0	0x0103B6	instrucao_remontada	Queda do fluxo de 0x0103AE (move).
+0x0103B6	0x0103B8	trap_line_a	Queda do fluxo de 0x0103B0 (move).
+0x0103B8	0x0103BA	instrucao_remontada	Queda do fluxo de 0x0103B6 (trap).
+0x0103BA	0x0103BC	instrucao_remontada	Queda do fluxo de 0x0103B8 (addq).
+0x0103BC	0x0103C2	instrucao_remontada	Queda do fluxo de 0x0103BA (movea).
+0x0103C2	0x0103C4	trap_line_a	Queda do fluxo de 0x0103BC (move).
+0x0103C4	0x0103C6	instrucao_remontada	Queda do fluxo de 0x0103C2 (trap).
+0x0103C6	0x0103D0	zeros	Sequência inteiramente zero. Função específica em aberto.
+0x0111B2	0x0111B6	instrucao_remontada	Rotina usa contexto $0D18, tem RTS local em $0111C6 e conecta a blocos estabelecidos $01120A e $011254; entrada externa em aberto.
+0x0111B6	0x0111BA	instrucao_remontada	Queda do fluxo de 0x0111B2 (movea).
+0x0111BA	0x0111C0	instrucao_remontada	Queda do fluxo de 0x0111B6 (lea).
+0x0111C0	0x0111C4	instrucao_remontada	Queda do fluxo de 0x0111BA (move).
+0x0111C4	0x0111C6	instrucao_remontada	Queda do fluxo de 0x0111C0 (tst).
+0x0111C6	0x0111C8	instrucao_remontada	Queda do fluxo de 0x0111C4 (bne).
+0x0111C8	0x0111CC	instrucao_remontada	Destino direto de 0x0111C4 (bne).
+0x0111CC	0x0111CE	instrucao_remontada	Queda do fluxo de 0x0111C8 (movea).
+0x0111CE	0x0111D2	instrucao_remontada	Queda do fluxo de 0x0111CC (movea).
+0x0111D2	0x0111D4	instrucao_remontada	Queda do fluxo de 0x0111CE (tst).
+0x0111D4	0x0111DA	instrucao_codificada	Queda do fluxo de 0x0111D2 (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0111DA	0x0111DC	instrucao_remontada	Destino direto de 0x0111D2 (beq).
+0x0111DC	0x0111E2	instrucao_remontada	Queda do fluxo de 0x0111DA (bne).
+0x0111E2	0x0111E4	instrucao_remontada	Queda do fluxo de 0x0111DC (move).
+0x0111E4	0x0111E6	instrucao_remontada	Destino direto de 0x0111DA (bne).
+0x0111E6	0x0111E8	instrucao_remontada	Queda do fluxo de 0x0111E4 (tst).
+0x0111E8	0x0111EA	instrucao_remontada	Queda do fluxo de 0x0111E6 (bmi).
+0x0111EA	0x0111EE	instrucao_remontada	Queda do fluxo de 0x0111E8 (bne).
+0x0111EE	0x0111F2	instrucao_remontada	Queda do fluxo de 0x0111EA (tst).
+0x0111F2	0x0111F6	instrucao_remontada	Queda do fluxo de 0x0111EE (bpl).
+0x0111F6	0x0111FA	instrucao_remontada	Destino direto de 0x0111EE (bpl).
+0x0111FA	0x0111FE	instrucao_remontada	Queda do fluxo de 0x0111F6 (tst).
+0x0111FE	0x011202	instrucao_remontada	Queda do fluxo de 0x0111FA (beq).
+0x011202	0x011206	instrucao_remontada	Queda do fluxo de 0x0111FE (bsr).
+0x011206	0x01120A	instrucao_remontada	Queda do fluxo de 0x011202 (move).
+0x01124C	0x011250	instrucao_remontada	Continuação comprovada por referência em 0x0111E6.
+0x011250	0x011254	instrucao_remontada	Queda do fluxo de 0x01124C (bsr).
+0x01130E	0x011310	instrucao_remontada	Sequência SR/ORI idêntica à entrada paralela $01139A e termina por meio do despachante $01134A; entrada externa em aberto.
+0x011310	0x011312	instrucao_remontada	Queda do fluxo de 0x01130E (moveq).
+0x011312	0x011314	instrucao_remontada	Queda do fluxo de 0x011310 (moveq).
+0x011314	0x011316	instrucao_remontada	Queda do fluxo de 0x011312 (swap).
+0x011316	0x011318	instrucao_remontada	Queda do fluxo de 0x011314 (move).
+0x011318	0x01131C	instrucao_remontada	Queda do fluxo de 0x011316 (move).
+0x01131C	0x011320	instrucao_remontada	Queda do fluxo de 0x011318 (ori).
+0x011320	0x011324	instrucao_remontada	Queda do fluxo de 0x01131C (movea).
+0x011324	0x011328	instrucao_remontada	Queda do fluxo de 0x011320 (move).
+0x011396	0x01139A	instrucao_remontada	BRA.W salta à instrução imediatamente seguinte e prepara despacho paralelo de $0113F4; entrada externa em aberto.
+0x01139A	0x01139C	instrucao_remontada	Destino direto de 0x011396 (bra).
+0x01139C	0x01139E	instrucao_remontada	Queda do fluxo de 0x01139A (moveq).
+0x01139E	0x0113A0	instrucao_remontada	Queda do fluxo de 0x01139C (swap).
+0x0113A0	0x0113A2	instrucao_remontada	Queda do fluxo de 0x01139E (move).
+0x0113A2	0x0113A6	instrucao_remontada	Queda do fluxo de 0x0113A0 (move).
+0x0113A6	0x0113AA	instrucao_remontada	Queda do fluxo de 0x0113A2 (ori).
+0x0113AA	0x0113AE	instrucao_remontada	Queda do fluxo de 0x0113A6 (movea).
+0x0113AE	0x0113B2	instrucao_remontada	Queda do fluxo de 0x0113AA (move).
+0x01153E	0x011542	instrucao_remontada	Leitura de flag +$55 de $0D18 seguida de RTS; entrada externa em aberto.
+0x011542	0x011544	instrucao_remontada	Queda do fluxo de 0x01153E (movea).
+0x011544	0x011548	instrucao_remontada	Queda do fluxo de 0x011542 (moveq).
+0x011548	0x01154A	instrucao_remontada	Queda do fluxo de 0x011544 (move).
+0x01154A	0x01154C	instrucao_remontada	Rotina usa contexto $0D18 e despacha callback de slot +$10, com retornos RTS em $011576 e $01157A; entrada externa em aberto.
+0x01154C	0x011550	instrucao_remontada	Queda do fluxo de 0x01154A (swap).
+0x011550	0x011554	instrucao_remontada	Queda do fluxo de 0x01154C (movea).
+0x011554	0x011558	instrucao_remontada	Queda do fluxo de 0x011550 (movea).
+0x011558	0x01155A	instrucao_remontada	Queda do fluxo de 0x011554 (movea).
+0x01155A	0x01155E	instrucao_remontada	Queda do fluxo de 0x011558 (tst).
+0x01155E	0x011560	instrucao_remontada	Queda do fluxo de 0x01155A (move).
+0x011560	0x011562	instrucao_remontada	Queda do fluxo de 0x01155E (beq).
+0x011562	0x011564	instrucao_remontada	Queda do fluxo de 0x011560 (cmp).
+0x011564	0x011568	instrucao_remontada	Queda do fluxo de 0x011562 (bhi).
+0x011568	0x01156A	instrucao_remontada	Queda do fluxo de 0x011564 (movea).
+0x01156A	0x01156E	instrucao_remontada	Queda do fluxo de 0x011568 (movea).
+0x01156E	0x011570	instrucao_remontada	Queda do fluxo de 0x01156A (tst).
+0x011570	0x011576	instrucao_codificada	Queda do fluxo de 0x01156E (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x011576	0x011578	instrucao_remontada	Destino direto de 0x01156E (beq).
+0x011578	0x01157A	instrucao_remontada	Destino direto de 0x01155E (beq).
+0x01157A	0x01157C	instrucao_remontada	Queda do fluxo de 0x011578 (moveq).
+0x01157C	0x011580	instrucao_remontada	Rotina usa $0D18, verifica tamanho e índice de tabela antes do JMP indireto $011598; entrada externa em aberto.
+0x011580	0x011584	instrucao_remontada	Queda do fluxo de 0x01157C (movea).
+0x011584	0x011588	instrucao_remontada	Queda do fluxo de 0x011580 (movea).
+0x011588	0x01158A	instrucao_remontada	Queda do fluxo de 0x011584 (movea).
+0x01158A	0x01158C	instrucao_remontada	Queda do fluxo de 0x011588 (tst).
+0x01158C	0x01158E	instrucao_remontada	Queda do fluxo de 0x01158A (moveq).
+0x01158E	0x011590	instrucao_remontada	Queda do fluxo de 0x01158C (swap).
+0x011590	0x011592	instrucao_remontada	Queda do fluxo de 0x01158E (move).
+0x011592	0x011596	instrucao_remontada	Queda do fluxo de 0x011590 (lsl).
+0x011596	0x011598	instrucao_remontada	Queda do fluxo de 0x011592 (cmp).
+0x011598	0x01159C	instrucao_remontada	Queda do fluxo de 0x011596 (bhi).
+0x01159C	0x01159E	instrucao_remontada	Destino direto de 0x011596 (bhi).
+0x011B3A	0x011B3E	instrucao_remontada	Rotina compara assinatura SARA no contexto $0D18 e conecta a $011B60 e retorno $011B66; entrada externa em aberto.
+0x011B3E	0x011B46	instrucao_remontada	Queda do fluxo de 0x011B3A (movea).
+0x011B46	0x011B48	instrucao_remontada	Queda do fluxo de 0x011B3E (cmpi).
+0x011B48	0x011B4E	instrucao_remontada	Queda do fluxo de 0x011B46 (beq).
+0x011B4E	0x011B50	instrucao_remontada	Queda do fluxo de 0x011B48 (bset).
+0x011B50	0x011B52	instrucao_remontada	Queda do fluxo de 0x011B4E (bne).
+0x011B52	0x011B56	instrucao_remontada	Queda do fluxo de 0x011B50 (move).
+0x011B56	0x011B5A	instrucao_remontada	Queda do fluxo de 0x011B52 (bsr).
+0x011B5A	0x011B5E	instrucao_remontada	Queda do fluxo de 0x011B56 (move).
+0x011B5E	0x011B60	instrucao_remontada	Queda do fluxo de 0x011B5A (move).
+0x011EC2	0x011EC4	instrucao_remontada	Cancelamento de E/S com A001, status TST.W e RTS local; entrada externa em aberto.
+0x011EC4	0x011ECA	instrucao_remontada	Queda do fluxo de 0x011EC2 (movea).
+0x011ECA	0x011ECC	trap_line_a	Queda do fluxo de 0x011EC4 (move).
+0x011ECC	0x011ECE	instrucao_remontada	Queda do fluxo de 0x011ECA (trap).
+0x011ECE	0x011ED0	instrucao_remontada	Queda do fluxo de 0x011ECC (tst).
+0x011ED0	0x011ED2	instrucao_remontada	Submissão de pedido por A000 e A001, com RTS e sequência análoga em $011EE6; entrada externa em aberto.
+0x011ED2	0x011ED6	instrucao_remontada	Queda do fluxo de 0x011ED0 (movea).
+0x011ED6	0x011EDA	instrucao_remontada	Queda do fluxo de 0x011ED2 (lea).
+0x011EDA	0x011EDE	instrucao_remontada	Queda do fluxo de 0x011ED6 (move).
+0x011EDE	0x011EE0	trap_line_a	Queda do fluxo de 0x011EDA (clr).
+0x011EE0	0x011EE2	trap_line_a	Queda do fluxo de 0x011EDE (trap).
+0x011EE2	0x011EE4	instrucao_remontada	Queda do fluxo de 0x011EE0 (trap).
+0x011EE4	0x011EE6	instrucao_remontada	Queda do fluxo de 0x011EE2 (tst).
+0x012320	0x012322	instrucao_remontada	Teste de D0 alimenta BNE $012322 antes de sequência de callback; entrada externa em aberto.
+0x012344	0x012346	instrucao_remontada	MOVEQ e BRA.L para outro handler; TST em $01234C alimenta BNE $01234E.
+0x012346	0x01234C	instrucao_remontada	Queda do fluxo de 0x012344 (moveq).
+0x01234C	0x01234E	instrucao_remontada	Teste de D0 anterior à condição BNE em $01234E.
+0x012C32	0x012C34	instrucao_codificada	Entrada instalada no vetor $06F4 por $012CD2–$012CDC. Opcode de emulador $F4F8 seguido de RTS. Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x012C34	0x012C36	instrucao_remontada	Queda do fluxo de 0x012C32 (cpusha).
+0x012C36	0x012C38	instrucao_remontada	Entrada de retorno instalada no vetor $06F4 quando $240A bit 2 está ativo.
+0x012C38	0x012C3C	instrucao_remontada	LEA condicional seleciona uma de duas rotinas relativas e publica em $0028. Entrada externa em aberto.
+0x012C3C	0x012C3E	instrucao_remontada	Queda do fluxo de 0x012C38 (lea).
+0x012C3E	0x012C42	instrucao_remontada	Queda do fluxo de 0x012C3C (beq).
+0x012C42	0x012C46	instrucao_remontada	Destino direto de 0x012C3C (beq).
+0x012D88	0x012DB8	tabela	Campos de registros hardware Hnfo indexados por máquina. Agrupamento em longword preserva formato físico. Semântica individual em aberto.
+0x012EA8	0x012EF0	tabela	Campos de registros hardware Hnfo indexados por máquina. Agrupamento em longword preserva formato físico. Semântica individual em aberto.
+0x012F08	0x012F18	tabela	Campos de registros hardware Hnfo indexados por máquina. Agrupamento em longword preserva formato físico. Semântica individual em aberto.
+0x012FCC	0x01301C	tabela	Campos de registros hardware Hnfo indexados por máquina. Agrupamento em longword preserva formato físico. Semântica individual em aberto.
+0x013428	0x01342C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x10 e salta por A0.
+0x01342C	0x013430	instrucao_remontada	Queda do fluxo de 0x013428 (movea).
+0x013430	0x013434	instrucao_remontada	Queda do fluxo de 0x01342C (adda).
+0x013434	0x013436	instrucao_remontada	Queda do fluxo de 0x013430 (adda).
+0x013438	0x01343C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x14 e salta por A0.
+0x01343C	0x013440	instrucao_remontada	Queda do fluxo de 0x013438 (movea).
+0x013440	0x013444	instrucao_remontada	Queda do fluxo de 0x01343C (adda).
+0x013444	0x013446	instrucao_remontada	Queda do fluxo de 0x013440 (adda).
+0x013448	0x01344C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x18 e salta por A0.
+0x01344C	0x013450	instrucao_remontada	Queda do fluxo de 0x013448 (movea).
+0x013450	0x013454	instrucao_remontada	Queda do fluxo de 0x01344C (adda).
+0x013454	0x013456	instrucao_remontada	Queda do fluxo de 0x013450 (adda).
+0x013458	0x01345C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x1C e salta por A0.
+0x01345C	0x013460	instrucao_remontada	Queda do fluxo de 0x013458 (movea).
+0x013460	0x013464	instrucao_remontada	Queda do fluxo de 0x01345C (adda).
+0x013464	0x013466	instrucao_remontada	Queda do fluxo de 0x013460 (adda).
+0x013468	0x01346C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x20 e salta por A0.
+0x01346C	0x013470	instrucao_remontada	Queda do fluxo de 0x013468 (movea).
+0x013470	0x013474	instrucao_remontada	Queda do fluxo de 0x01346C (adda).
+0x013474	0x013476	instrucao_remontada	Queda do fluxo de 0x013470 (adda).
+0x013478	0x01347C	instrucao_remontada	Veneer Hnfo em série de registros de 16 bytes. Lê $0DD8, soma campo +$50, soma slot +0x24 e salta por A0.
+0x01347C	0x013480	instrucao_remontada	Queda do fluxo de 0x013478 (movea).
+0x013480	0x013484	instrucao_remontada	Queda do fluxo de 0x01347C (adda).
+0x013484	0x013486	instrucao_remontada	Queda do fluxo de 0x013480 (adda).
+0x0137D2	0x0137D4	instrucao_remontada	BRA.B retorna à entrada $013764 do handler Hnfo; entrada do veneer em aberto.
+0x013B6E	0x013B72	tabela	Último longword físico do bloco Hnfo do campo +0x50. Idêntico a New World 0x016016 e imediatamente anterior à lista de grupos validada em ambas ROMs. Valor 0x6C coincide com deslocamento a partir de 0x013B1A para 0x013B86. Leitor do campo em aberto.
+0x014254	0x01425A	instrucao_codificada	MOVE.L fornece seletor 3 ao opcode F-line $FE04 seguinte; New World $016704 confirma janela de contexto. Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0148BE	0x0148C0	instrucao_remontada	MOVE.W D7,D0 no caminho anterior ao epílogo em $0148C0; entrada externa em aberto.
+0x019646	0x019648	instrucao_remontada	Veneer BRA.B salta ao epílogo comum $01968A ao lado do despacho $019638; entrada em aberto.
+0x01AB06	0x01AB0A	instrucao_remontada	BRA.W $01AC6E entre a tabela de cinco words $01AAFC e o primeiro caso $01AB0A. Entrada do veneer em aberto.
+0x01ADA4	0x01ADA6	instrucao_remontada	NOP entre estímulos F-line do teste. Entrada dinâmica em aberto.
+0x01ADBE	0x01ADC0	instrucao_remontada	NOP após RTE, no final do bloco de teste F-line. Entrada dinâmica em aberto.
+0x01B584	0x01B588	instrucao_remontada	Continuação comprovada por referência em 0x01B576.
+0x01B588	0x01B58C	instrucao_remontada	Queda do fluxo de 0x01B584 (bne).
+0x01B58C	0x01B58E	instrucao_remontada	Queda do fluxo de 0x01B588 (movea).
+0x01B58E	0x01B592	instrucao_remontada	Queda do fluxo de 0x01B58C (movea).
+0x01B592	0x01B594	instrucao_remontada	Queda do fluxo de 0x01B58E (tst).
+0x01B594	0x01B59A	instrucao_remontada	Queda do fluxo de 0x01B592 (bmi).
+0x01B59A	0x01B59C	instrucao_remontada	Queda do fluxo de 0x01B594 (cmpi).
+0x01B59C	0x01B5A2	instrucao_remontada	Queda do fluxo de 0x01B59A (bcc).
+0x01B5A2	0x01B5A4	instrucao_remontada	Queda do fluxo de 0x01B59C (move).
+0x01B5A4	0x01B5A6	trap_line_a	Queda do fluxo de 0x01B5A2 (moveq).
+0x01B5A6	0x01B5A8	instrucao_remontada	Queda do fluxo de 0x01B5A4 (trap).
+0x01B5A8	0x01B5AA	instrucao_remontada	Queda do fluxo de 0x01B5A6 (bne).
+0x01B5AA	0x01B5AC	instrucao_remontada	Queda do fluxo de 0x01B5A8 (bsr).
+0x01B5AC	0x01B5AE	instrucao_remontada	Queda do fluxo de 0x01B5AA (tst).
+0x01B5AE	0x01B5B2	instrucao_remontada	Queda do fluxo de 0x01B5AC (bpl).
+0x01B5B2	0x01B5B6	instrucao_remontada	Queda do fluxo de 0x01B5AE (move).
+0x01B5D6	0x01B5DA	instrucao_remontada	Continuação comprovada por referência em 0x01B5A8.
+0x01B5DA	0x01B5DC	instrucao_remontada	Queda do fluxo de 0x01B5D6 (movem).
+0x01B5DC	0x01B5E0	instrucao_remontada	Queda do fluxo de 0x01B5DA (movea).
+0x01B5E0	0x01B5E2	instrucao_remontada	Queda do fluxo de 0x01B5DC (bsr).
+0x01B5E2	0x01B5E4	instrucao_remontada	Queda do fluxo de 0x01B5E0 (move).
+0x01B5E4	0x01B5E8	instrucao_remontada	Queda do fluxo de 0x01B5E2 (bmi).
+0x01B5E8	0x01B5EA	instrucao_remontada	Queda do fluxo de 0x01B5E4 (lea).
+0x01B5EA	0x01B5EC	instrucao_remontada	Queda do fluxo de 0x01B5E8 (lsl).
+0x01B5EC	0x01B5EE	instrucao_remontada	Queda do fluxo de 0x01B5EA (movea).
+0x01B5EE	0x01B5F0	instrucao_remontada	Queda do fluxo de 0x01B5EC (adda).
+0x01B5F0	0x01B5F2	instrucao_remontada	Queda do fluxo de 0x01B5EE (move).
+0x01B5F2	0x01B5F4	instrucao_remontada	Queda do fluxo de 0x01B5F0 (beq).
+0x01B5F4	0x01B5F6	instrucao_remontada	Queda do fluxo de 0x01B5F2 (adda).
+0x01B5F6	0x01B5FA	instrucao_remontada	Queda do fluxo de 0x01B5F4 (movea).
+0x01B5FA	0x01B600	instrucao_remontada	Queda do fluxo de 0x01B5F6 (move).
+0x01B600	0x01B602	instrucao_remontada	Queda do fluxo de 0x01B5FA (move).
+0x01B602	0x01B606	instrucao_remontada	Queda do fluxo de 0x01B600 (movea).
+0x01B606	0x01B608	instrucao_remontada	Queda do fluxo de 0x01B602 (movem).
+0x01B608	0x01B60C	instrucao_remontada	Queda do fluxo de 0x01B606 (jsr).
+0x01B60C	0x01B60E	instrucao_remontada	Queda do fluxo de 0x01B608 (movem).
+0x01B60E	0x01B612	instrucao_remontada	Destino direto de 0x01B5E2 (bmi).
+0x01B612	0x01B614	instrucao_remontada	Queda do fluxo de 0x01B60E (movem).
+0x01B614	0x01B616	instrucao_remontada	Destino direto de 0x01B5F0 (beq).
+0x01B616	0x01B618	instrucao_remontada	Queda do fluxo de 0x01B614 (moveq).
+0x01BF28	0x01BF4C	tabela	Registros de 12 bytes selecionados em $01BDF4–$01BE08: dois deslocamentos long e quatro bytes, dois destes lidos nos campos +8/+9. O terceiro registro tem offsets zero.
+0x01BF4C	0x01BF58	tabela	Três deslocamentos long somados à base $01BF4C pelo seletor do BSR em $01B5DC e chamados por A1 em $01B606.
+0x01CC76	0x01CC78	instrucao_remontada	Trampolim empilha continuação por PEA e segrega vetor de $0DB8 no trecho $01CC7C–$01CC84; entrada externa em aberto.
+0x01CC78	0x01CC7C	instrucao_remontada	Queda do fluxo de 0x01CC76 (move).

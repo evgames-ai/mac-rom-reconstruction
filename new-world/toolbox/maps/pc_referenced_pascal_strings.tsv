@@ -1,0 +1,91 @@
+start	end_exclusive	classification	evidence	text
+0x000C50	0x000C57	string	Referência PC-relativa em $000B76. Comprimento 6 e texto ASCII.	.Sound
+0x000C58	0x000C5F	string	Referência PC-relativa em $000B62. Comprimento 6 e texto ASCII.	.EDisk
+0x000C60	0x000C6B	string	Referência PC-relativa em $000BBC. Comprimento 10 e texto ASCII.	.Backlight
+0x000C6C	0x000C76	string	Referência PC-relativa em $000B92. Comprimento 9 e texto ASCII.	.BCScreen
+0x00173A	0x001741	string	Referência PC-relativa em $0016FA. Comprimento 6 e texto ASCII.	lanLib
+0x0017FA	0x001802	string	Referência PC-relativa em $0017D0. Comprimento 7 e texto ASCII.	LANDisk
+0x001872	0x001885	string	Referência PC-relativa em $001838. Comprimento 18 e texto ASCII.	USBFamilyExpertLib
+0x001EF2	0x001EFD	string	Referência PC-relativa em $001DD2. Comprimento 10 e texto ASCII.	.Backlight
+0x002228	0x002237	string	Referência PC-relativa em $00219A. Comprimento 14 e texto ASCII.	logicalRamSize
+0x002238	0x002243	string	Referência PC-relativa em $002148. Comprimento 10 e texto ASCII.	romEndAddr
+0x002244	0x002251	string	Referência PC-relativa em $002114. Comprimento 12 e texto ASCII.	romBeginAddr
+0x002252	0x00225D	string	Referência PC-relativa em $0020C8. Comprimento 10 e texto ASCII.	romVersion
+0x00225E	0x002269	string	Referência PC-relativa em $002094. Comprimento 10 e texto ASCII.	sysVersion
+0x00226A	0x002277	string	Referência PC-relativa em $002060. Comprimento 12 e texto ASCII.	llNubVersion
+0x002278	0x00227F	string	Referência PC-relativa em $00200E. Comprimento 6 e texto ASCII.	vmIsOn
+0x002280	0x00228E	string	Referência PC-relativa em $001FEA. Comprimento 13 e texto ASCII.	llNubPCSample
+0x002290	0x0022A2	string	Referência PC-relativa em $001FB6. Comprimento 17 e texto ASCII.	LLCFMCallbackProc
+0x0022A4	0x0022AE	string	Referência PC-relativa em $001F82. Comprimento 9 e texto ASCII.	NativeNub
+0x0025D0	0x0025D9	string	Referência PC-relativa em $002564, $0025AA. Comprimento 8 e texto ASCII.	 PowerPC
+0x005DDE	0x005DED	string	Referência PC-relativa em $005DAE. Comprimento 14 e texto ASCII.	MotherBoardHAL
+0x00ADDE	0x00ADE9	string	Referência PC-relativa em $00AD96. Comprimento 10 e texto ASCII.	.Backlight
+0x00AEA0	0x00AEAB	string	Referência PC-relativa em $00AE18, $00AE58. Comprimento 10 e texto ASCII.	.Backlight
+0x00AF64	0x00AF6F	string	Referência PC-relativa em $00AEDC, $00AF24. Comprimento 10 e texto ASCII.	.Backlight
+0x00B060	0x00B06A	string	Referência PC-relativa em $00AFFE. Comprimento 9 e texto ASCII.	.DAVAudio
+0x00B0EC	0x00B0F6	string	Referência PC-relativa em $00B08E. Comprimento 9 e texto ASCII.	.DAVAudio
+0x014964	0x014969	string	Referência PC-relativa em $013BFA. Comprimento 4 e texto ASCII.	.MPP
+0x01496A	0x01496F	string	Referência PC-relativa em $013BCC, $013CA8. Comprimento 4 e texto ASCII.	.XPP
+0x0165A4	0x0165B8	string	Referência PC-relativa em $01656C. Comprimento 19 e texto ASCII.	_CFM68KTrapHandler_
+0x01674E	0x016768	string	Referência PC-relativa em $0166BA. Comprimento 25 e texto ASCII.	MMFlushEmulatorCacheRange
+0x01676A	0x016789	string	Referência PC-relativa em $01668C. Comprimento 30 e texto ASCII.	_MixedModeDispatchTrapHandler_
+0x01678A	0x016799	string	Referência PC-relativa em $01665E. Comprimento 14 e texto ASCII.	EmulatorReturn
+0x01679A	0x0167AD	string	Referência PC-relativa em $016630. Comprimento 18 e texto ASCII.	Emulated68KContext
+0x0167AE	0x0167BD	string	Referência PC-relativa em $016602. Comprimento 14 e texto ASCII.	ReturnFromM68k
+0x0167BE	0x0167D1	string	Referência PC-relativa em $0165D4. Comprimento 18 e texto ASCII.	M68kToPowerPCEntry
+0x016926	0x016931	string	Referência PC-relativa em $0168F4. Comprimento 10 e texto ASCII.	nubCPUType
+0x016932	0x01693D	string	Referência PC-relativa em $0168AC. Comprimento 10 e texto ASCII.	nubEnables
+0x01693E	0x016955	string	Referência PC-relativa em $01687C. Comprimento 22 e texto ASCII.	processMgrHandlerParam
+0x016956	0x01696C	string	Referência PC-relativa em $01684C. Comprimento 21 e texto ASCII.	processMgrHandlerAddr
+0x01696E	0x016974	string	Referência PC-relativa em $016814. Comprimento 5 e texto ASCII.	nubPB
+0x016B20	0x016B39	string	Referência PC-relativa em $016A60. Comprimento 24 e texto ASCII.	Debugger Nub Preferences
+0x016B3A	0x016B53	string	Referência PC-relativa em $016A3C. Comprimento 24 e texto ASCII.	Debugger Nub Preferences
+0x016B54	0x016B6D	string	Referência PC-relativa em $016A28. Comprimento 24 e texto ASCII.	Debugger Nub Preferences
+0x016B88	0x016BA1	string	Referência PC-relativa em $0169FC. Comprimento 24 e texto ASCII.	Debugger Nub Preferences
+0x016BA2	0x016BBB	string	Referência PC-relativa em $0169BE. Comprimento 24 e texto ASCII.	Debugger Nub Preferences
+0x016D7A	0x016D88	string	Referência PC-relativa em $016D3A. Comprimento 13 e texto ASCII.	llNubConfigFn
+0x016D8A	0x016D9D	string	Referência PC-relativa em $016CF6. Comprimento 18 e texto ASCII.	llNubStartupConfig
+0x016E26	0x016E40	string	Referência PC-relativa em $016DDE. Comprimento 25 e texto ASCII.	SystemExceptionDispatcher
+0x016E42	0x016E5B	string	Referência PC-relativa em $016DBE. Comprimento 24 e texto ASCII.	LowLevelExceptionHandler
+0x0179BA	0x0179D9	string	Referência PC-relativa em $017814. Comprimento 30 e texto ASCII.	FragPrepare: need real FSSpec.
+0x0179DA	0x0179FD	string	Referência PC-relativa em $017796. Comprimento 34 e texto ASCII.	FragPrepare: need locator or name.
+0x0179FE	0x017A20	string	Referência PC-relativa em $0176FE. Comprimento 33 e texto ASCII.	FragPrepare: regLibName too long.
+0x017BCC	0x017BF4	string	Referência PC-relativa em $017A54. Comprimento 39 e texto ASCII.	FragResolveSymbol: symbolName too long.
+0x017D76	0x017D99	string	Referência PC-relativa em $017C7E. Comprimento 34 e texto ASCII.	FragRegisterMemLib: name too long.
+0x017D9A	0x017DCF	string	Referência PC-relativa em $017C5E. Comprimento 52 e texto ASCII.	FragRegisterMemLib: locator not to kInMem container.
+0x017DD0	0x017DF6	string	Referência PC-relativa em $017C36. Comprimento 37 e texto ASCII.	FragRegisterMemLib: libName too long.
+0x0180F8	0x018127	string	Referência PC-relativa em $018080. Comprimento 46 e texto ASCII.	FindContextListEntry: PowerPC CFM has control.
+0x01D238	0x01D24B	string	Referência PC-relativa em $01D200. Comprimento 18 e texto ASCII.	_MixedModeGestalt_
+0x01F1A2	0x01F1AA	string	Referência PC-relativa em $01F15C. Comprimento 7 e texto ASCII.	InitItt
+0x01F1AC	0x01F1B8	string	Referência PC-relativa em $01F134. Comprimento 11 e texto ASCII.	Native SCSI
+0x01F6CE	0x01F6D6	string	Referência PC-relativa em $01F434. Comprimento 7 e texto ASCII.	LoadSIM
+0x023C70	0x023C7B	string	Referência PC-relativa em $023C0C. Comprimento 10 e texto ASCII.	.Backlight
+0x02F708	0x02F713	string	Referência PC-relativa em $02F60C. Comprimento 10 e texto ASCII.	Desktop DB
+0x02F714	0x02F719	string	Referência PC-relativa em $02F68A. Comprimento 4 e texto ASCII.	 DDB
+0x033116	0x03311D	string	Referência PC-relativa em $0330FE. Comprimento 6 e texto ASCII.	.EDisk
+0x0333D8	0x0333E3	string	Referência PC-relativa em $0333A6. Comprimento 10 e texto ASCII.	.Backlight
+0x0423C0	0x0423CE	string	Referência PC-relativa em $04200A, $0422E6. Comprimento 13 e texto ASCII.	Remote Access
+0x044250	0x04425E	string	Referência PC-relativa em $044168, $04419A, $044226. Comprimento 13 e texto ASCII.	Remote Access
+0x0442CC	0x0442DA	string	Referência PC-relativa em $04428C. Comprimento 13 e texto ASCII.	Remote Access
+0x044430	0x04443E	string	Referência PC-relativa em $0443EA. Comprimento 13 e texto ASCII.	Remote Access
+0x044CB0	0x044CBF	string	Referência PC-relativa em $045090. Comprimento 14 e texto ASCII.	Desktop Folder
+0x044CD6	0x044CEB	string	Referência PC-relativa em $044FE6, $045564. Comprimento 20 e texto ASCII.	Network Trash Folder
+0x044CF8	0x044D0C	string	Referência PC-relativa em $045616. Comprimento 19 e texto ASCII.	Trash Can Usage Map
+0x045CFA	0x045D04	string	Referência PC-relativa em $045CBC. Comprimento 9 e texto ASCII.	Component
+0x04AC34	0x04AC45	string	Referência PC-relativa em $04ABC4. Comprimento 16 e texto ASCII.	ExpertEntryPoint
+0x0536B8	0x0536C6	string	Referência PC-relativa em $053690. Comprimento 13 e texto ASCII.	Output Device
+0x053832	0x053840	string	Referência PC-relativa em $05372C. Comprimento 13 e texto ASCII.	Output Device
+0x0538CE	0x0538D6	string	Referência PC-relativa em $05388A. Comprimento 7 e texto ASCII.	SysBeep
+0x054766	0x05476F	string	Referência PC-relativa em $054720. Comprimento 8 e texto ASCII.	SoundLib
+0x05488A	0x054897	string	Referência PC-relativa em $054856. Comprimento 12 e texto ASCII.	g__Exp1to6RD
+0x054898	0x0548A6	string	Referência PC-relativa em $05483A. Comprimento 13 e texto ASCII.	g__Comp6to1RD
+0x0548A8	0x0548B5	string	Referência PC-relativa em $05481E. Comprimento 12 e texto ASCII.	g__Exp1to3RD
+0x0548B6	0x0548C4	string	Referência PC-relativa em $054802. Comprimento 13 e texto ASCII.	g__Comp3to1RD
+0x0548C6	0x0548D7	string	Referência PC-relativa em $0547E6. Comprimento 16 e texto ASCII.	g__MACEVersionRD
+0x0548D8	0x0548E1	string	Referência PC-relativa em $054792. Comprimento 8 e texto ASCII.	SoundLib
+0x070DAC	0x070DB5	string	Referência PC-relativa em $070D8E. Comprimento 8 e texto ASCII.	.ATALoad
+0x070E40	0x070E4B	string	Referência PC-relativa em $070DEE. Comprimento 10 e texto ASCII.	ATAManager
+0x07372E	0x073743	string	Referência PC-relativa em $073686, $0736CC. Comprimento 20 e texto ASCII.	TheDriverDescription
+0x0739B4	0x0739BF	string	Referência PC-relativa em $073944. Comprimento 10 e texto ASCII.	DoDriverIO
+0x0739C0	0x0739D5	string	Referência PC-relativa em $0738CE. Comprimento 20 e texto ASCII.	TheDriverDescription
+0x07698E	0x076995	string	Referência PC-relativa em $076962. Comprimento 6 e texto ASCII.	PCCard

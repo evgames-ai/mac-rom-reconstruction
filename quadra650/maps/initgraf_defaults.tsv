@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x03164C	0x03168C	bitmap	INITGRAF copia 27 longs em $031584–$03158C; as primeiras duas matrizes têm 16 linhas de 16 bits com imagem e máscara do cursor seta
+0x03168C	0x031690	estrutura	Hotspot do cursor QuickDraw, ponto (1,1) após imagem e máscara
+0x031690	0x0316B8	bitmap	Cinco padrões QuickDraw de 8×8, na ordem dkGray ltGray gray black white, completam os 27 longs
+0x0316B8	0x0316C0	zeros	Oito zeros após o fim da cópia e antes de NEWPORT

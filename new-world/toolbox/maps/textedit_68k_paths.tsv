@@ -1,0 +1,9 @@
+start	end_exclusive	classification	evidence
+0x034210	0x034280	tabela	LEA em $03429C; campos de 16 bits e deslocamentos de 16 bits; o laço $0342A6–$0342B4 grava destinos em campos do registro apontado por $02B6; campo zero encerra.
+0x034280	0x0342BC	instrucao_remontada	TEGlobalInit instala vetores $0A70/$0A74/$0AF6 e a tabela por processo; nome corroborado pelos mapas históricos.
+0x035150	0x035156	instrucao_remontada	Thunk empilha vetor $0A70 e usa RTS para executar o endereço; chamada de $0372E8.
+0x035156	0x03526E	instrucao_remontada	TE_DoText, instalado por $034284 e $0342C8; D7=0 desvia a $034D4A, D7>0 a $0359EE, D7=-1 a $034F5C.
+0x03526E	0x0357EA	instrucao_remontada	Entradas $03526E/$035456/$0354A6/$0355DA/$0356AE vêm dos registros $034214–$034228; os destinos internos seguem o fluxo da própria ROM.
+0x036BCC	0x036BDE	instrucao_remontada	TE_DefaultWordBreak, instalado em $0AF6 e no campo $40 por processo; índice D0 reduzido a 16 bits; A0[D0] <= 0x20, comparação sem sinal; D0.B contém o resultado e TST.B atualiza os flags.
+0x036FA0	0x036FA6	instrucao_remontada	Thunk de recálculo; empilha vetor $0A74 e usa RTS para executar o endereço.
+0x036FA6	0x0372A4	instrucao_remontada	TE_LineRecalc, instalado por $03428C e $0342D0; restaura/ajusta contagem em $5E(A3), usa linhas em $60(A3), aloca e bloqueia handles auxiliares.

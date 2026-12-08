@@ -1,0 +1,1421 @@
+start	end_exclusive	classification	evidence
+0x0130D0	0x0130D4	instrucao_remontada	continuação da instrução em $0130CE.
+0x013116	0x01311A	instrucao_remontada	destino direto da instrução em $01310E.
+0x013164	0x01316A	instrucao_remontada	continuação da instrução em $013162.
+0x0131C0	0x0131C6	instrucao_remontada	continuação da instrução em $0131BE.
+0x0131D4	0x0131DA	instrucao_remontada	continuação da instrução em $0131D2.
+0x013224	0x01322A	instrucao_remontada	continuação da instrução em $013222.
+0x01325A	0x013260	instrucao_remontada	continuação da instrução em $013258.
+0x013264	0x013268	instrucao_remontada	destino direto da instrução em $013256.
+0x013274	0x01327A	instrucao_remontada	continuação da instrução em $013272.
+0x01327E	0x013282	instrucao_remontada	destino direto da instrução em $013270.
+0x0132E0	0x0132E4	instrucao_remontada	destino direto da instrução em $0132AC.
+0x0132E4	0x0132E8	instrucao_remontada	continuação da instrução recuperada em 0x0132E0.
+0x0132F0	0x0132F4	instrucao_remontada	continuação da instrução em $0132EE.
+0x0132F4	0x0132F8	instrucao_remontada	continuação da instrução recuperada em 0x0132F0.
+0x013302	0x013306	instrucao_remontada	continuação da instrução em $013300.
+0x01358A	0x01358E	instrucao_remontada	continuação da instrução em $013588. Sequência contextual idêntica no G3 em $011944.
+0x013598	0x01359C	instrucao_remontada	continuação da instrução em $013596. Sequência contextual idêntica no G3 em $011952.
+0x0135BC	0x0135C4	instrucao_remontada	continuação da instrução em $0135B8. Sequência contextual idêntica no G3 em $011976.
+0x0135E4	0x0135EC	instrucao_remontada	continuação da instrução em $0135E0. Sequência contextual idêntica no G3 em $01199E.
+0x01362A	0x013632	instrucao_remontada	continuação da instrução em $013626. Sequência contextual idêntica no G3 em $0119E4.
+0x013652	0x01365A	instrucao_remontada	continuação da instrução em $01364E. Sequência contextual idêntica no G3 em $011A0C.
+0x0136BE	0x0136C4	instrucao_remontada	continuação da instrução em $0136BA. Sequência contextual idêntica no G3 em $011A6A.
+0x0136FC	0x013702	instrucao_remontada	continuação da instrução em $0136F8. Sequência contextual idêntica no G3 em $011AA8.
+0x013784	0x01378A	instrucao_remontada	continuação da instrução em $013780.
+0x013820	0x013826	instrucao_remontada	continuação da instrução em $01381C. Sequência contextual idêntica no G3 em $011BC8.
+0x013858	0x01385E	instrucao_remontada	continuação da instrução em $013854.
+0x013A08	0x013A0E	instrucao_remontada	continuação da instrução em $013A06. Sequência contextual idêntica no G3 em $011DA6.
+0x013A12	0x013A18	instrucao_remontada	continuação da instrução em $013A0E. Sequência contextual idêntica no G3 em $011DB0.
+0x013A1C	0x013A22	instrucao_remontada	continuação da instrução em $013A18. Sequência contextual idêntica no G3 em $011DBA.
+0x013A46	0x013A4C	instrucao_remontada	continuação da instrução em $013A44. Sequência contextual idêntica no G3 em $011DE4.
+0x013A5C	0x013A62	instrucao_remontada	continuação da instrução em $013A56. Sequência contextual idêntica no G3 em $011DFA.
+0x013A66	0x013A6C	instrucao_remontada	destino direto da instrução em $013A4C. Sequência contextual idêntica no G3 em $011E04.
+0x013AA4	0x013AAA	instrucao_remontada	continuação da instrução em $013A9E. Sequência contextual idêntica no G3 em $011E42.
+0x013AB2	0x013AB8	instrucao_remontada	continuação da instrução em $013AAC. Sequência contextual idêntica no G3 em $011E50.
+0x013C74	0x013C7A	instrucao_remontada	continuação da instrução em $013C70. Sequência contextual idêntica no G3 em $011FC4.
+0x013D58	0x013D5E	instrucao_remontada	destino direto da instrução em $013962.
+0x013D9E	0x013DA0	instrucao_remontada	destino direto da instrução em $013D90. Sequência contextual idêntica no G3 em $0120EE.
+0x013DEA	0x013DF0	instrucao_remontada	continuação da instrução em $013DE8. Sequência contextual idêntica no G3 em $01213A.
+0x013E94	0x013E9A	instrucao_remontada	continuação da instrução em $013E90. Sequência contextual idêntica no G3 em $0121AE.
+0x013E9C	0x013EA2	instrucao_remontada	continuação da instrução em $013E9A.
+0x013EA4	0x013EAA	instrucao_remontada	destino direto da instrução em $013E9A.
+0x013EB6	0x013EBC	instrucao_remontada	continuação da instrução em $013EB2.
+0x013ECA	0x013ED0	instrucao_remontada	continuação da instrução em $013EC6. Sequência contextual idêntica no G3 em $0121AE.
+0x013ED2	0x013ED8	instrucao_remontada	continuação da instrução em $013ED0.
+0x013EDA	0x013EE0	instrucao_remontada	destino direto da instrução em $013ED0.
+0x013EEE	0x013EF4	instrucao_remontada	continuação da instrução em $013EEA.
+0x013F5A	0x013F60	instrucao_remontada	continuação da instrução em $013F56.
+0x013F72	0x013F78	instrucao_remontada	continuação da instrução em $013F6C.
+0x013F8A	0x013F90	instrucao_remontada	continuação da instrução em $013F86.
+0x013F9E	0x013FA4	instrucao_remontada	continuação da instrução em $013F9A. Sequência contextual idêntica no G3 em $0121AE.
+0x013FA6	0x013FAC	instrucao_remontada	continuação da instrução em $013FA4. Sequência contextual idêntica no G3 em $0121B6.
+0x013FCE	0x013FD4	instrucao_remontada	continuação da instrução em $013FCA. Sequência contextual idêntica no G3 em $0121DE.
+0x013FE6	0x013FEC	instrucao_remontada	continuação da instrução em $013FE2. Sequência contextual idêntica no G3 em $0121F6.
+0x013FF8	0x013FFE	instrucao_remontada	destino direto da instrução em $000402.
+0x01401C	0x014022	instrucao_remontada	continuação da instrução em $014018.
+0x014022	0x014024	instrucao_remontada	continuação da instrução recuperada em 0x01401C.
+0x014026	0x014028	instrucao_remontada	continuação da instrução em $014024.
+0x01438C	0x014392	instrucao_remontada	continuação da instrução em $01438A. Sequência contextual idêntica no G3 em $0124DC.
+0x0143CC	0x0143D0	instrucao_remontada	continuação da instrução em $0143C8.
+0x01481A	0x01481E	instrucao_remontada	destino direto da instrução em $01480A. Sequência contextual idêntica no G3 em $00AA44.
+0x014822	0x014826	instrucao_remontada	destino direto da instrução em $014808. Sequência contextual idêntica no G3 em $00AA4C.
+0x0148B2	0x0148B4	instrucao_remontada	continuação da instrução em $0148AE. Sequência contextual idêntica no G3 em $00AADC.
+0x014918	0x01491C	instrucao_remontada	continuação da instrução em $014916. Sequência contextual idêntica no G3 em $00AB42.
+0x015200	0x015206	instrucao_remontada	destino direto da instrução em $000324. Sequência contextual idêntica no G3 em $0133D0.
+0x01520C	0x015210	instrucao_remontada	continuação da instrução em $01520A.
+0x0153D2	0x0153D6	instrucao_remontada	continuação da instrução em $0153D0. Sequência contextual idêntica no G3 em $013556.
+0x0153D6	0x0153DA	instrucao_remontada	continuação da instrução recuperada em 0x0153D2. Sequência contextual idêntica no G3 em $01355A.
+0x0160BC	0x0160BE	instrucao_remontada	continuação da instrução em $0160BA. Sequência contextual idêntica no G3 em $013C0C.
+0x01621E	0x016220	instrucao_remontada	continuação da instrução em $01621C. Sequência contextual idêntica no G3 em $013D6E.
+0x01624A	0x01624C	instrucao_remontada	continuação da instrução em $016248. Sequência contextual idêntica no G3 em $013D9A.
+0x016274	0x016276	instrucao_remontada	continuação da instrução em $016272. Sequência contextual idêntica no G3 em $013DC4.
+0x016290	0x016292	instrucao_remontada	continuação da instrução em $01628E. Sequência contextual idêntica no G3 em $013DE0.
+0x0162D6	0x0162D8	instrucao_remontada	continuação da instrução em $0162D4. Sequência contextual idêntica no G3 em $013E26.
+0x0162F8	0x0162FA	instrucao_remontada	continuação da instrução em $0162F6. Sequência contextual idêntica no G3 em $013E48.
+0x0163AA	0x0163AC	instrucao_remontada	destino direto da instrução em $01635C. Sequência contextual idêntica no G3 em $013EFA.
+0x0164CE	0x0164D0	instrucao_remontada	destino direto da instrução em $0164BC. Sequência contextual idêntica no G3 em $01401E.
+0x0164DA	0x0164DC	instrucao_remontada	destino direto da instrução em $0164CC. Sequência contextual idêntica no G3 em $01402A.
+0x01654C	0x01654E	instrucao_remontada	continuação da instrução em $01654A. Sequência contextual idêntica no G3 em $01409C.
+0x016584	0x016586	instrucao_remontada	continuação da instrução em $016582. Sequência contextual idêntica no G3 em $0140D4.
+0x0165EC	0x0165EE	instrucao_remontada	continuação da instrução em $0165EA. Sequência contextual idêntica no G3 em $01413C.
+0x01661A	0x01661C	instrucao_remontada	continuação da instrução em $016618. Sequência contextual idêntica no G3 em $01416A.
+0x016648	0x01664A	instrucao_remontada	continuação da instrução em $016646. Sequência contextual idêntica no G3 em $014198.
+0x016676	0x016678	instrucao_remontada	continuação da instrução em $016674. Sequência contextual idêntica no G3 em $0141C6.
+0x0166A4	0x0166A6	instrucao_remontada	continuação da instrução em $0166A2. Sequência contextual idêntica no G3 em $0141F4.
+0x0167FE	0x016800	instrucao_remontada	continuação da instrução em $0167FC. Sequência contextual idêntica no G3 em $01434E.
+0x016A18	0x016A1C	instrucao_remontada	continuação da instrução em $016A14. Sequência contextual idêntica no G3 em $014568.
+0x016AB6	0x016ABA	instrucao_remontada	continuação da instrução em $016AB4. Sequência contextual idêntica no G3 em $014606.
+0x016C24	0x016C26	instrucao_remontada	continuação da instrução em $016C22. Sequência contextual idêntica no G3 em $014774.
+0x016DF8	0x016DFA	instrucao_remontada	continuação da instrução em $016DF6. Sequência contextual idêntica no G3 em $014948.
+0x016F28	0x016F2A	instrucao_remontada	continuação da instrução em $016F26. Sequência contextual idêntica no G3 em $014A78.
+0x016F82	0x016F84	instrucao_remontada	continuação da instrução em $016F80. Sequência contextual idêntica no G3 em $014AD2.
+0x016FD8	0x016FDA	instrucao_remontada	continuação da instrução em $016FD6. Sequência contextual idêntica no G3 em $014B28.
+0x01711A	0x01711C	instrucao_remontada	continuação da instrução em $017118. Sequência contextual idêntica no G3 em $014C6A.
+0x017146	0x01714A	instrucao_remontada	continuação da instrução em $017142. Sequência contextual idêntica no G3 em $014C96.
+0x01716E	0x017172	instrucao_remontada	continuação da instrução em $01716A. Sequência contextual idêntica no G3 em $014CBE.
+0x0171B8	0x0171BC	instrucao_remontada	continuação da instrução em $0171B6. Sequência contextual idêntica no G3 em $014D08.
+0x017234	0x017236	instrucao_remontada	continuação da instrução em $017230. Sequência contextual idêntica no G3 em $014D84.
+0x017282	0x017284	instrucao_remontada	continuação da instrução em $017280. Sequência contextual idêntica no G3 em $014DD2.
+0x017382	0x017384	instrucao_remontada	continuação da instrução em $01737E. Sequência contextual idêntica no G3 em $014ED2.
+0x017576	0x017578	instrucao_remontada	continuação da instrução em $017574. Sequência contextual idêntica no G3 em $0150C6.
+0x0176C4	0x0176C6	instrucao_remontada	continuação da instrução em $0176C0. Sequência contextual idêntica no G3 em $015214.
+0x0176E0	0x0176E2	instrucao_remontada	continuação da instrução em $0176DC. Sequência contextual idêntica no G3 em $015230.
+0x0179B8	0x0179BA	instrucao_remontada	continuação da instrução em $0179B4. Sequência contextual idêntica no G3 em $015508.
+0x017BCA	0x017BCC	instrucao_remontada	continuação da instrução em $017BC6. Sequência contextual idêntica no G3 em $01571A.
+0x017D74	0x017D76	instrucao_remontada	continuação da instrução em $017D70. Sequência contextual idêntica no G3 em $0158C4.
+0x017F10	0x017F12	instrucao_remontada	continuação da instrução em $017F0E. Sequência contextual idêntica no G3 em $015A60.
+0x01860A	0x01860C	instrucao_remontada	continuação da instrução em $018608. Sequência contextual idêntica no G3 em $01615A.
+0x0186A6	0x0186A8	instrucao_remontada	continuação da instrução em $0186A4. Sequência contextual idêntica no G3 em $0161F6.
+0x0186B0	0x0186B2	instrucao_remontada	destino direto da instrução em $018690. Sequência contextual idêntica no G3 em $016200.
+0x018EB0	0x018EB2	instrucao_remontada	continuação da instrução em $018EAC. Sequência contextual idêntica no G3 em $016A00.
+0x018F0E	0x018F10	instrucao_remontada	continuação da instrução em $018F0A. Sequência contextual idêntica no G3 em $016A5E.
+0x018F46	0x018F48	instrucao_remontada	destino direto da instrução em $018F2C. Sequência contextual idêntica no G3 em $016A96.
+0x0196BA	0x0196BC	instrucao_remontada	continuação da instrução em $0196B6. Sequência contextual idêntica no G3 em $01720A.
+0x019824	0x019826	instrucao_remontada	continuação da instrução em $019822. Sequência contextual idêntica no G3 em $017374.
+0x019AE0	0x019AE2	instrucao_remontada	continuação da instrução em $019ADE. Sequência contextual idêntica no G3 em $017630.
+0x019B26	0x019B28	instrucao_remontada	continuação da instrução em $019B24. Sequência contextual idêntica no G3 em $017676.
+0x019C32	0x019C36	instrucao_remontada	continuação da instrução em $019C2E. Sequência contextual idêntica no G3 em $017782.
+0x01A1D6	0x01A1D8	instrucao_remontada	continuação da instrução em $01A1D4. Sequência contextual idêntica no G3 em $017D26.
+0x01A1FC	0x01A1FE	instrucao_remontada	continuação da instrução em $01A1FA. Sequência contextual idêntica no G3 em $017D4C.
+0x01A202	0x01A204	instrucao_remontada	continuação da instrução em $01A200. Sequência contextual idêntica no G3 em $017D52.
+0x01A214	0x01A216	instrucao_remontada	continuação da instrução em $01A212. Sequência contextual idêntica no G3 em $017D64.
+0x01A228	0x01A22A	instrucao_remontada	continuação da instrução em $01A226. Sequência contextual idêntica no G3 em $017D78.
+0x01A25E	0x01A260	instrucao_remontada	continuação da instrução em $01A25A. Sequência contextual idêntica no G3 em $017DAE.
+0x01A300	0x01A302	instrucao_remontada	continuação da instrução em $01A2FC. Sequência contextual idêntica no G3 em $017E50.
+0x01A366	0x01A36A	instrucao_remontada	continuação da instrução em $01A364. Sequência contextual idêntica no G3 em $017EB6.
+0x01A398	0x01A39C	instrucao_remontada	continuação da instrução em $01A394. Sequência contextual idêntica no G3 em $017EE8.
+0x01A44C	0x01A44E	instrucao_remontada	continuação da instrução em $01A44A. Sequência contextual idêntica no G3 em $017F9C.
+0x01A454	0x01A456	instrucao_remontada	continuação da instrução em $01A452. Sequência contextual idêntica no G3 em $017FA4.
+0x01A466	0x01A468	instrucao_remontada	destino direto da instrução em $01A452. Sequência contextual idêntica no G3 em $017FB6.
+0x01A46E	0x01A470	instrucao_remontada	continuação da instrução em $01A46C. Sequência contextual idêntica no G3 em $017FBE.
+0x01A834	0x01A838	instrucao_remontada	destino direto da instrução em $01A62C. Sequência contextual idêntica no G3 em $018384.
+0x01A838	0x01A83C	instrucao_remontada	continuação da instrução recuperada em 0x01A834. Sequência contextual idêntica no G3 em $018388.
+0x01AD90	0x01AD96	instrucao_codificada	continuação da instrução em $01AD8E. Sequência contextual idêntica no G3 em $0188E0.
+0x01B1B0	0x01B1B2	instrucao_remontada	continuação da instrução em $01B1AE. Sequência contextual idêntica no G3 em $018D00.
+0x01B21C	0x01B21E	instrucao_remontada	continuação da instrução em $01B218. Sequência contextual idêntica no G3 em $018D6C.
+0x01B3AA	0x01B3AC	instrucao_remontada	continuação da instrução em $01B3A8. Sequência contextual idêntica no G3 em $018EFA.
+0x01B3B4	0x01B3B6	instrucao_remontada	continuação da instrução em $01B3B2. Sequência contextual idêntica no G3 em $018F04.
+0x01B3C4	0x01B3C6	instrucao_remontada	continuação da instrução em $01B3C2. Sequência contextual idêntica no G3 em $018F14.
+0x01B43C	0x01B43E	instrucao_remontada	continuação da instrução em $01B43A. Sequência contextual idêntica no G3 em $018F8C.
+0x01B5E6	0x01B5E8	instrucao_remontada	continuação da instrução em $01B5E4. Sequência contextual idêntica no G3 em $019136.
+0x01B67A	0x01B67C	instrucao_remontada	continuação da instrução em $01B678. Sequência contextual idêntica no G3 em $0191CA.
+0x01B76C	0x01B76E	instrucao_remontada	continuação da instrução em $01B76A. Sequência contextual idêntica no G3 em $0192BC.
+0x01B814	0x01B816	instrucao_remontada	continuação da instrução em $01B810. Sequência contextual idêntica no G3 em $019364.
+0x01B8F2	0x01B8F4	instrucao_remontada	continuação da instrução em $01B8F0. Sequência contextual idêntica no G3 em $019442.
+0x01BA20	0x01BA22	instrucao_remontada	continuação da instrução em $01BA1E. Sequência contextual idêntica no G3 em $019570.
+0x01BB36	0x01BB38	instrucao_remontada	destino direto da instrução em $01BADC. Sequência contextual idêntica no G3 em $019686.
+0x01BB8E	0x01BB90	instrucao_remontada	continuação da instrução em $01BB8C. Sequência contextual idêntica no G3 em $0196DE.
+0x01BBC2	0x01BBC4	instrucao_remontada	continuação da instrução em $01BBBC. Sequência contextual idêntica no G3 em $019712.
+0x01BC04	0x01BC06	instrucao_remontada	continuação da instrução em $01BC02. Sequência contextual idêntica no G3 em $019754.
+0x01BC4E	0x01BC50	instrucao_remontada	continuação da instrução em $01BC4C. Sequência contextual idêntica no G3 em $01979E.
+0x01BCF0	0x01BCF2	instrucao_remontada	continuação da instrução em $01BCEE. Sequência contextual idêntica no G3 em $019840.
+0x01BE5E	0x01BE60	instrucao_remontada	continuação da instrução em $01BE5C. Sequência contextual idêntica no G3 em $0199AE.
+0x01BFA4	0x01BFA6	instrucao_remontada	continuação da instrução em $01BFA2. Sequência contextual idêntica no G3 em $019AF4.
+0x01BFB2	0x01BFB4	instrucao_remontada	destino direto da instrução em $01BFAA. Sequência contextual idêntica no G3 em $019B02.
+0x01BFE2	0x01BFE4	instrucao_remontada	continuação da instrução em $01BFE0. Sequência contextual idêntica no G3 em $019B32.
+0x01BFFC	0x01BFFE	instrucao_remontada	destino direto da instrução em $01BFF4. Sequência contextual idêntica no G3 em $019B4C.
+0x01C068	0x01C06A	instrucao_remontada	continuação da instrução em $01C066. Sequência contextual idêntica no G3 em $019BB8.
+0x01C076	0x01C078	instrucao_remontada	destino direto da instrução em $01C06E. Sequência contextual idêntica no G3 em $019BC6.
+0x01C0CE	0x01C0D0	instrucao_remontada	continuação da instrução em $01C0CC. Sequência contextual idêntica no G3 em $019C1E.
+0x01C1C4	0x01C1C6	instrucao_remontada	continuação da instrução em $01C1C2. Sequência contextual idêntica no G3 em $019D14.
+0x01C216	0x01C218	instrucao_remontada	continuação da instrução em $01C212. Sequência contextual idêntica no G3 em $019D66.
+0x01C22A	0x01C22C	instrucao_remontada	continuação da instrução em $01C226. Sequência contextual idêntica no G3 em $019D7A.
+0x01C288	0x01C28A	instrucao_remontada	continuação da instrução em $01C286. Sequência contextual idêntica no G3 em $019DD8.
+0x01C29C	0x01C29E	instrucao_remontada	destino direto da instrução em $01C290. Sequência contextual idêntica no G3 em $019DEC.
+0x01C2F0	0x01C2F2	instrucao_remontada	continuação da instrução em $01C2EE. Sequência contextual idêntica no G3 em $019E40.
+0x01C2FC	0x01C2FE	instrucao_remontada	continuação da instrução em $01C2FA. Sequência contextual idêntica no G3 em $019E4C.
+0x01C344	0x01C346	instrucao_remontada	continuação da instrução em $01C342. Sequência contextual idêntica no G3 em $019E94.
+0x01C3BE	0x01C3C0	instrucao_remontada	continuação da instrução em $01C3BC. Sequência contextual idêntica no G3 em $019F0E.
+0x01C436	0x01C438	instrucao_remontada	continuação da instrução em $01C434. Sequência contextual idêntica no G3 em $019F86.
+0x01C44C	0x01C44E	instrucao_remontada	destino direto da instrução em $01C43C. Sequência contextual idêntica no G3 em $019F9C.
+0x01C4C6	0x01C4C8	instrucao_remontada	continuação da instrução em $01C4C4. Sequência contextual idêntica no G3 em $01A016.
+0x01C4E4	0x01C4E6	instrucao_remontada	destino direto da instrução em $01C4D8. Sequência contextual idêntica no G3 em $01A034.
+0x01C574	0x01C576	instrucao_remontada	continuação da instrução em $01C572. Sequência contextual idêntica no G3 em $01A0C4.
+0x01C586	0x01C588	instrucao_remontada	destino direto da instrução em $01C57A. Sequência contextual idêntica no G3 em $01A0D6.
+0x01C844	0x01C846	instrucao_remontada	continuação da instrução em $01C842. Sequência contextual idêntica no G3 em $01A394.
+0x01C85E	0x01C860	instrucao_remontada	destino direto da instrução em $01C84E. Sequência contextual idêntica no G3 em $01A3AE.
+0x01C894	0x01C896	instrucao_remontada	continuação da instrução em $01C892. Sequência contextual idêntica no G3 em $01A3E4.
+0x01C996	0x01C99A	instrucao_remontada	continuação da instrução em $01C994. Sequência contextual idêntica no G3 em $01A4E6.
+0x01C9A2	0x01C9A6	instrucao_remontada	destino direto da instrução em $01CCCC. Sequência contextual idêntica no G3 em $01A4F2.
+0x01C9AC	0x01C9B0	instrucao_remontada	continuação da instrução em $01C9AA. Sequência contextual idêntica no G3 em $01A4FC.
+0x01CA28	0x01CA2C	instrucao_remontada	destino direto da instrução em $01C9BC. Sequência contextual idêntica no G3 em $01A578.
+0x01CA3A	0x01CA3E	instrucao_remontada	continuação da instrução em $01CA38. Sequência contextual idêntica no G3 em $01A58A.
+0x01CA50	0x01CA54	instrucao_remontada	destino direto da instrução em $01C9C2. Sequência contextual idêntica no G3 em $01A5A0.
+0x01CA6A	0x01CA6E	instrucao_remontada	destino direto da instrução em $01C9C8. Sequência contextual idêntica no G3 em $01A5BA.
+0x01CA84	0x01CA88	instrucao_remontada	destino direto da instrução em $01C9CE. Sequência contextual idêntica no G3 em $01A5D4.
+0x01CAA2	0x01CAA6	instrucao_remontada	destino direto da instrução em $01C9D4. Sequência contextual idêntica no G3 em $01A5F2.
+0x01CABE	0x01CAC2	instrucao_remontada	destino direto da instrução em $01C9DA. Sequência contextual idêntica no G3 em $01A60E.
+0x01CADA	0x01CADE	instrucao_remontada	destino direto da instrução em $01C9E0. Sequência contextual idêntica no G3 em $01A62A.
+0x01CB02	0x01CB06	instrucao_remontada	destino direto da instrução em $01C9E8. Sequência contextual idêntica no G3 em $01A652.
+0x01CB20	0x01CB24	instrucao_remontada	destino direto da instrução em $01C9EE. Sequência contextual idêntica no G3 em $01A670.
+0x01CB38	0x01CB3C	instrucao_remontada	destino direto da instrução em $01C9F4. Sequência contextual idêntica no G3 em $01A688.
+0x01CB50	0x01CB54	instrucao_remontada	destino direto da instrução em $01C9FA. Sequência contextual idêntica no G3 em $01A6A0.
+0x01CB6A	0x01CB6E	instrucao_remontada	destino direto da instrução em $01CA02. Sequência contextual idêntica no G3 em $01A6BA.
+0x01CB7E	0x01CB82	instrucao_remontada	destino direto da instrução em $01CA08. Sequência contextual idêntica no G3 em $01A6CE.
+0x01CB82	0x01CB86	instrucao_remontada	continuação da instrução recuperada em 0x01CB7E. Sequência contextual idêntica no G3 em $01A6D2.
+0x01CB8A	0x01CB8E	instrucao_remontada	continuação da instrução em $01CB86. Sequência contextual idêntica no G3 em $01A6DA.
+0x01CB92	0x01CB96	instrucao_remontada	continuação da instrução em $01CB90. Sequência contextual idêntica no G3 em $01A6E2.
+0x01CB98	0x01CB9C	instrucao_remontada	continuação da instrução em $01CB96. Sequência contextual idêntica no G3 em $01A6E8.
+0x01CB9C	0x01CBA0	instrucao_remontada	destino direto da instrução em $01CB8E. Sequência contextual idêntica no G3 em $01A6EC.
+0x01CBB8	0x01CBBC	instrucao_remontada	destino direto da instrução em $01CA0E. Sequência contextual idêntica no G3 em $01A708.
+0x01CBDC	0x01CBE0	instrucao_remontada	destino direto da instrução em $01CA14. Sequência contextual idêntica no G3 em $01A72C.
+0x01CC0C	0x01CC10	instrucao_remontada	destino direto da instrução em $01CA1A. Sequência contextual idêntica no G3 em $01A75C.
+0x01CC10	0x01CC14	instrucao_remontada	continuação da instrução recuperada em 0x01CC0C. Sequência contextual idêntica no G3 em $01A760.
+0x01CC20	0x01CC24	instrucao_remontada	destino direto da instrução em $01CC14. Sequência contextual idêntica no G3 em $01A770.
+0x01CC26	0x01CC2A	instrucao_remontada	continuação da instrução em $01CC24. Sequência contextual idêntica no G3 em $01A776.
+0x01CC3A	0x01CC3E	instrucao_remontada	continuação da instrução em $01CC38. Sequência contextual idêntica no G3 em $01A78A.
+0x01CC3E	0x01CC42	instrucao_remontada	destino direto da instrução em $01CC24. Sequência contextual idêntica no G3 em $01A78E.
+0x01CC5A	0x01CC5E	instrucao_remontada	destino direto da instrução em $01CA20. Sequência contextual idêntica no G3 em $01A7AA.
+0x01CC6E	0x01CC72	instrucao_remontada	continuação da instrução em $01CC6C. Sequência contextual idêntica no G3 em $01A7BE.
+0x01CC72	0x01CC76	instrucao_remontada	continuação da instrução recuperada em 0x01CC6E. Sequência contextual idêntica no G3 em $01A7C2.
+0x01CC8E	0x01CC92	instrucao_remontada	continuação da instrução em $01CC8A. Sequência contextual idêntica no G3 em $01A7DE.
+0x01CCA0	0x01CCA4	instrucao_remontada	continuação da instrução em $01CC9C. Sequência contextual idêntica no G3 em $01A7F0.
+0x01CCB0	0x01CCB4	instrucao_remontada	continuação da instrução em $01CCAC. Sequência contextual idêntica no G3 em $01A800.
+0x01CCC2	0x01CCC4	instrucao_remontada	destino direto da instrução em $01CA24. Sequência contextual idêntica no G3 em $01A812.
+0x01CDF6	0x01CDF8	instrucao_remontada	continuação da instrução em $01CDF4. Sequência contextual idêntica no G3 em $01A946.
+0x01CF54	0x01CF56	instrucao_remontada	continuação da instrução em $01CF52. Sequência contextual idêntica no G3 em $01AAA4.
+0x01CF72	0x01CF74	instrucao_remontada	continuação da instrução em $01CF70. Sequência contextual idêntica no G3 em $01AAC2.
+0x01D11E	0x01D120	instrucao_remontada	destino direto da instrução em $01CF9A. Sequência contextual idêntica no G3 em $01AC6E.
+0x01D17A	0x01D17E	instrucao_remontada	continuação da instrução em $01D176. Sequência contextual idêntica no G3 em $01ACCA.
+0x01D17E	0x01D182	instrucao_remontada	continuação da instrução recuperada em 0x01D17A. Sequência contextual idêntica no G3 em $01ACCE.
+0x01D1BA	0x01D1BE	instrucao_remontada	continuação da instrução em $01D1B6. Sequência contextual idêntica no G3 em $01AD0A.
+0x01D1BE	0x01D1C2	instrucao_remontada	continuação da instrução recuperada em 0x01D1BA. Sequência contextual idêntica no G3 em $01AD0E.
+0x01D2FC	0x01D300	instrucao_remontada	continuação da instrução em $01D2FA. Sequência contextual idêntica no G3 em $01AE4C.
+0x01D300	0x01D302	instrucao_remontada	continuação da instrução recuperada em 0x01D2FC. Sequência contextual idêntica no G3 em $01AE50.
+0x01D316	0x01D318	instrucao_remontada	continuação da instrução em $01D312. Sequência contextual idêntica no G3 em $01AE66.
+0x01D31A	0x01D322	instrucao_remontada	destino direto da instrução em $01D304. Sequência contextual idêntica no G3 em $01AE6A.
+0x01D5C2	0x01D5CA	instrucao_remontada	continuação da instrução em $01D5BE. Sequência contextual idêntica no G3 em $01B112.
+0x01D7D6	0x01D7D8	instrucao_remontada	continuação da instrução em $01D7D4. Sequência contextual idêntica no G3 em $01B326.
+0x01D9EA	0x01D9F0	instrucao_remontada	continuação da instrução em $01D9E8. Sequência contextual idêntica no G3 em $01B53A.
+0x01DA56	0x01DA58	instrucao_remontada	continuação da instrução em $01DA54.
+0x01DB5E	0x01DB64	instrucao_remontada	continuação da instrução em $01DB5A. Sequência contextual idêntica no G3 em $01B6EE.
+0x01DB76	0x01DB7C	instrucao_remontada	continuação da instrução em $01DB72. Sequência contextual idêntica no G3 em $01B706.
+0x01DB98	0x01DB9E	instrucao_remontada	continuação da instrução em $01DB96. Sequência contextual idêntica no G3 em $01B728.
+0x01DC66	0x01DC6C	instrucao_remontada	continuação da instrução em $01DC64. Sequência contextual idêntica no G3 em $01B7F6.
+0x01DCA8	0x01DCAE	instrucao_remontada	continuação da instrução em $01DCA4. Sequência contextual idêntica no G3 em $01B838.
+0x01DCBC	0x01DCC0	instrucao_remontada	continuação da instrução em $01DCBA. Sequência contextual idêntica no G3 em $01B84C.
+0x01DCC0	0x01DCC4	instrucao_remontada	continuação da instrução recuperada em 0x01DCBC. Sequência contextual idêntica no G3 em $01B850.
+0x01DD34	0x01DD3A	instrucao_remontada	continuação da instrução em $01DD30. Sequência contextual idêntica no G3 em $01B8C4.
+0x01DDC8	0x01DDCE	instrucao_remontada	continuação da instrução em $01DDC2. Sequência contextual idêntica no G3 em $01B958.
+0x01DED0	0x01DED2	instrucao_remontada	continuação da instrução em $01DECE. Sequência contextual idêntica no G3 em $01BA60.
+0x01DEDA	0x01DEDC	instrucao_remontada	destino direto da instrução em $01DEB4. Sequência contextual idêntica no G3 em $01BA6A.
+0x01DF0E	0x01DF14	instrucao_remontada	continuação da instrução em $01DF0A. Sequência contextual idêntica no G3 em $01BA9E.
+0x01DF70	0x01DF74	instrucao_remontada	continuação da instrução em $01DF6E. Sequência contextual idêntica no G3 em $01BB00.
+0x01DF74	0x01DF78	instrucao_remontada	continuação da instrução recuperada em 0x01DF70. Sequência contextual idêntica no G3 em $01BB04.
+0x01DFA0	0x01DFA4	instrucao_remontada	continuação da instrução em $01DF9C. Sequência contextual idêntica no G3 em $01BB30.
+0x01DFDC	0x01DFE2	instrucao_remontada	continuação da instrução em $01DFDA. Sequência contextual idêntica no G3 em $01BB6C.
+0x01E048	0x01E04E	instrucao_remontada	continuação da instrução em $01E044. Sequência contextual idêntica no G3 em $01BBD8.
+0x01E05A	0x01E05C	instrucao_remontada	destino direto da instrução em $01E042. Sequência contextual idêntica no G3 em $01BBEA.
+0x01E05C	0x01E05E	instrucao_remontada	continuação da instrução recuperada em 0x01E05A. Sequência contextual idêntica no G3 em $01BBEC.
+0x01E062	0x01E064	instrucao_remontada	continuação da instrução em $01E060. Sequência contextual idêntica no G3 em $01BBF2.
+0x01E0D0	0x01E0D4	instrucao_remontada	continuação da instrução em $01E0CC. Sequência contextual idêntica no G3 em $01BC60.
+0x01E0E2	0x01E0E6	instrucao_remontada	continuação da instrução em $01E0E0. Sequência contextual idêntica no G3 em $01BC72.
+0x01E0FE	0x01E102	instrucao_remontada	continuação da instrução em $01E0FA. Sequência contextual idêntica no G3 em $01BC8E.
+0x01E10C	0x01E110	instrucao_remontada	continuação da instrução em $01E10A. Sequência contextual idêntica no G3 em $01BC9C.
+0x01E124	0x01E128	instrucao_remontada	continuação da instrução em $01E122. Sequência contextual idêntica no G3 em $01BCB4.
+0x01E13A	0x01E13E	instrucao_remontada	continuação da instrução em $01E138. Sequência contextual idêntica no G3 em $01BCCA.
+0x01E1B4	0x01E1BA	instrucao_remontada	continuação da instrução em $01E1AE. Sequência contextual idêntica no G3 em $01BD44.
+0x01E1C6	0x01E1CC	instrucao_remontada	continuação da instrução em $01E1C0. Sequência contextual idêntica no G3 em $01BD56.
+0x01E1F6	0x01E1FC	instrucao_remontada	continuação da instrução em $01E1F4. Sequência contextual idêntica no G3 em $01BD86.
+0x01E288	0x01E290	instrucao_remontada	continuação da instrução em $01E286. Sequência contextual idêntica no G3 em $01BFB8.
+0x01E2FC	0x01E302	instrucao_remontada	continuação da instrução em $01E2FA. Sequência contextual idêntica no G3 em $01C02C.
+0x01E464	0x01E46A	instrucao_remontada	continuação da instrução em $01E460. Sequência contextual idêntica no G3 em $01C194.
+0x01E4C0	0x01E4C6	instrucao_remontada	continuação da instrução em $01E4BE. Sequência contextual idêntica no G3 em $01C1F0.
+0x01E52E	0x01E534	instrucao_remontada	continuação da instrução em $01E52A. Sequência contextual idêntica no G3 em $01C25E.
+0x01E55E	0x01E564	instrucao_remontada	continuação da instrução em $01E55A. Sequência contextual idêntica no G3 em $01C28E.
+0x01E59A	0x01E5A0	instrucao_remontada	continuação da instrução em $01E596. Sequência contextual idêntica no G3 em $01C2CA.
+0x01E5A2	0x01E5A8	instrucao_remontada	continuação da instrução em $01E5A0. Sequência contextual idêntica no G3 em $01C2D2.
+0x01E5D0	0x01E5D6	instrucao_remontada	continuação da instrução em $01E5CE. Sequência contextual idêntica no G3 em $01C300.
+0x01E5F0	0x01E5F6	instrucao_remontada	continuação da instrução em $01E5EE. Sequência contextual idêntica no G3 em $01C320.
+0x01E5F8	0x01E5FE	instrucao_remontada	continuação da instrução em $01E5F6. Sequência contextual idêntica no G3 em $01C328.
+0x01E620	0x01E626	instrucao_remontada	continuação da instrução em $01E61C.
+0x01E636	0x01E63E	instrucao_remontada	continuação da instrução em $01E632. Sequência contextual idêntica no G3 em $01C366.
+0x01E648	0x01E650	instrucao_remontada	continuação da instrução em $01E644. Sequência contextual idêntica no G3 em $01C378.
+0x01E692	0x01E69A	instrucao_remontada	continuação da instrução em $01E68E. Sequência contextual idêntica no G3 em $01C3CA.
+0x01E6DC	0x01E6E2	instrucao_remontada	continuação da instrução em $01E6D8. Sequência contextual idêntica no G3 em $01C414.
+0x01E6EC	0x01E6F2	instrucao_remontada	continuação da instrução em $01E6E8. Sequência contextual idêntica no G3 em $01C424.
+0x01E6F6	0x01E6FC	instrucao_remontada	continuação da instrução em $01E6F4. Sequência contextual idêntica no G3 em $01C42E.
+0x01E72E	0x01E736	instrucao_remontada	destino direto da instrução em $01E712. Sequência contextual idêntica no G3 em $01C466.
+0x01E74A	0x01E74E	instrucao_remontada	continuação da instrução em $01E748. Sequência contextual idêntica no G3 em $01C482.
+0x01E74E	0x01E756	instrucao_remontada	continuação da instrução recuperada em 0x01E74A. Sequência contextual idêntica no G3 em $01C486.
+0x01E7BC	0x01E7C2	instrucao_remontada	continuação da instrução em $01E7BA. Sequência contextual idêntica no G3 em $01C4F4.
+0x01E894	0x01E89A	instrucao_remontada	continuação da instrução em $01E892. Sequência contextual idêntica no G3 em $01C5CC.
+0x01E89C	0x01E8A2	instrucao_remontada	continuação da instrução em $01E89A. Sequência contextual idêntica no G3 em $01C5D4.
+0x01E910	0x01E916	instrucao_remontada	continuação da instrução em $01E90C. Sequência contextual idêntica no G3 em $01C648.
+0x01E9EA	0x01E9EC	instrucao_remontada	continuação da instrução em $01E9E6. Sequência contextual idêntica no G3 em $01C72A.
+0x01E9F2	0x01E9F8	instrucao_remontada	continuação da instrução em $01E9F0. Sequência contextual idêntica no G3 em $01C732.
+0x01EB40	0x01EB46	instrucao_remontada	continuação da instrução em $01EB3A. Sequência contextual idêntica no G3 em $01C880.
+0x01EBD6	0x01EBDC	instrucao_remontada	continuação da instrução em $01EBD0. Sequência contextual idêntica no G3 em $01C916.
+0x01EC70	0x01EC74	instrucao_remontada	continuação da instrução em $01EC6E. Sequência contextual idêntica no G3 em $01C9B0.
+0x01ED04	0x01ED0C	instrucao_remontada	continuação da instrução em $01ED02. Sequência contextual idêntica no G3 em $01CA44.
+0x01EDDA	0x01EDE0	instrucao_remontada	continuação da instrução em $01EDD8. Sequência contextual idêntica no G3 em $01CB2C.
+0x01EEE0	0x01EEE2	instrucao_remontada	continuação da instrução em $01EEDE. Sequência contextual idêntica no G3 em $01CC32.
+0x01EF12	0x01EF16	instrucao_remontada	continuação da instrução em $01EF10. Sequência contextual idêntica no G3 em $01CC64.
+0x01EF16	0x01EF1A	instrucao_remontada	continuação da instrução recuperada em 0x01EF12. Sequência contextual idêntica no G3 em $01CC68.
+0x01EF90	0x01EF92	instrucao_remontada	destino direto da instrução em $01EF5C. Sequência contextual idêntica no G3 em $01CCE2.
+0x01EF96	0x01EF9C	instrucao_remontada	continuação da instrução em $01EF92. Sequência contextual idêntica no G3 em $01CCE8.
+0x01EFB4	0x01EFBA	instrucao_remontada	continuação da instrução em $01EFAE. Sequência contextual idêntica no G3 em $01CD06.
+0x01F066	0x01F06A	instrucao_remontada	continuação da instrução em $01F062. Sequência contextual idêntica no G3 em $01CDB8.
+0x01F0D4	0x01F0D6	instrucao_remontada	destino direto da instrução em $01F0CE.
+0x01F100	0x01F102	instrucao_remontada	continuação da instrução em $01F0FE.
+0x01F152	0x01F154	instrucao_remontada	continuação da instrução em $01F150.
+0x01F172	0x01F174	instrucao_remontada	continuação da instrução em $01F170.
+0x01F5D6	0x01F5DA	instrucao_codificada	continuação da instrução em $01F5D2.
+0x01F642	0x01F646	instrucao_remontada	continuação da instrução em $01F63C. Sequência contextual idêntica no G3 em $01D87E.
+0x01F666	0x01F66A	instrucao_remontada	continuação da instrução em $01F664. Sequência contextual idêntica no G3 em $01D8A2.
+0x01F68E	0x01F692	instrucao_remontada	continuação da instrução em $01F68C. Sequência contextual idêntica no G3 em $01D8CA.
+0x01F7DC	0x01F7E2	instrucao_remontada	continuação da instrução em $01F7DA. Sequência contextual idêntica no G3 em $01DA10.
+0x01FA1E	0x01FA24	instrucao_remontada	continuação da instrução em $01FA1C. Sequência contextual idêntica no G3 em $01DC60.
+0x01FFE2	0x01FFE6	instrucao_remontada	continuação da instrução em $01FFE0. Sequência contextual idêntica no G3 em $01E242.
+0x01FFFE	0x020004	instrucao_remontada	continuação da instrução em $01FFFC. Sequência contextual idêntica no G3 em $01E25E.
+0x02034C	0x020350	instrucao_codificada	continuação da instrução em $020348. Sequência contextual idêntica no G3 em $01E5AC.
+0x020458	0x02045C	instrucao_codificada	continuação da instrução em $020454.
+0x02072A	0x02072E	instrucao_remontada	continuação da instrução em $020724.
+0x020834	0x020838	instrucao_remontada	continuação da instrução em $02082E.
+0x020A14	0x020A18	instrucao_remontada	continuação da instrução em $020A0E.
+0x020E42	0x020E48	instrucao_remontada	continuação da instrução em $020E40. Sequência contextual idêntica no G3 em $01EF62.
+0x020E52	0x020E58	instrucao_remontada	continuação da instrução em $020E50. Sequência contextual idêntica no G3 em $01EF72.
+0x020E6E	0x020E74	instrucao_remontada	continuação da instrução em $020E6C.
+0x020E8E	0x020E94	instrucao_remontada	continuação da instrução em $020E8C. Sequência contextual idêntica no G3 em $01EFAE.
+0x020EC2	0x020EC8	instrucao_remontada	continuação da instrução em $020EC0.
+0x020ED0	0x020ED6	instrucao_remontada	destino direto da instrução em $023CF2.
+0x020EFE	0x020F00	instrucao_remontada	destino direto da instrução em $020ED6.
+0x020F5E	0x020F62	instrucao_remontada	continuação da instrução em $020F5A.
+0x020F8E	0x020F92	instrucao_remontada	continuação da instrução em $020F8A.
+0x021262	0x021266	instrucao_remontada	destino direto da instrução em $0211E2.
+0x0213A2	0x0213A6	instrucao_remontada	destino direto da instrução em $021322.
+0x02178C	0x021790	instrucao_remontada	continuação da instrução em $02178A.
+0x02179C	0x0217A0	instrucao_remontada	continuação da instrução em $02179A.
+0x0217E6	0x0217EA	instrucao_remontada	continuação da instrução em $0217E4.
+0x021BEE	0x021BF0	instrucao_remontada	continuação da instrução em $021BEC.
+0x021BF0	0x021BF4	instrucao_remontada	continuação da instrução recuperada em 0x021BEE.
+0x021BF4	0x021BFA	instrucao_remontada	continuação da instrução recuperada em 0x021BF0.
+0x021BFA	0x021BFC	instrucao_remontada	continuação da instrução recuperada em 0x021BF4.
+0x021C1E	0x021C24	instrucao_codificada	continuação da instrução em $021C1A.
+0x021C2A	0x021C30	instrucao_codificada	continuação da instrução em $021C26.
+0x021C32	0x021C34	instrucao_remontada	continuação da instrução em $021C30.
+0x021C4A	0x021C50	instrucao_codificada	continuação da instrução em $021C48.
+0x021CCC	0x021CD2	instrucao_remontada	continuação da instrução em $021CC8.
+0x021D9A	0x021D9C	instrucao_remontada	continuação da instrução em $021D96.
+0x021DDA	0x021DDC	instrucao_remontada	continuação da instrução em $021DD6.
+0x021DE8	0x021DEA	instrucao_remontada	continuação da instrução em $021DE4.
+0x021E08	0x021E0A	instrucao_remontada	continuação da instrução em $021E04.
+0x021E38	0x021E3C	instrucao_remontada	continuação da instrução em $021E34.
+0x021EC4	0x021EC8	instrucao_remontada	continuação da instrução em $021EC2.
+0x021EFC	0x021F00	instrucao_remontada	continuação da instrução em $021EF8.
+0x021F0C	0x021F12	instrucao_remontada	continuação da instrução em $021F08.
+0x021F36	0x021F3C	instrucao_remontada	continuação da instrução em $021F32.
+0x021F48	0x021F4C	instrucao_remontada	continuação da instrução em $021F44.
+0x021FB8	0x021FBC	instrucao_remontada	continuação da instrução em $021FB6.
+0x022020	0x022024	instrucao_remontada	continuação da instrução em $02201E.
+0x022044	0x022048	instrucao_remontada	continuação da instrução em $022042.
+0x0220C8	0x0220CC	instrucao_remontada	continuação da instrução em $0220C6.
+0x0220EC	0x0220F0	instrucao_remontada	continuação da instrução em $0220EA.
+0x022142	0x022146	instrucao_remontada	continuação da instrução em $022140.
+0x022180	0x022184	instrucao_remontada	continuação da instrução em $02217E.
+0x022218	0x02221C	instrucao_remontada	continuação da instrução em $022216.
+0x0222D4	0x0222D8	instrucao_remontada	continuação da instrução em $0222D2.
+0x022352	0x022356	instrucao_remontada	continuação da instrução em $02234E.
+0x022358	0x02235E	instrucao_remontada	continuação da instrução em $022356.
+0x022364	0x022368	instrucao_remontada	continuação da instrução em $022360.
+0x0223E0	0x0223E4	instrucao_remontada	continuação da instrução em $0223DC.
+0x0223E6	0x0223EC	instrucao_remontada	continuação da instrução em $0223E4.
+0x0223F2	0x0223F6	instrucao_remontada	continuação da instrução em $0223EE.
+0x0224BE	0x0224C2	instrucao_remontada	continuação da instrução em $0224BC.
+0x022526	0x02252A	instrucao_remontada	continuação da instrução em $022524.
+0x0225A4	0x0225A8	instrucao_remontada	continuação da instrução em $0225A2.
+0x022610	0x022614	instrucao_remontada	continuação da instrução em $02260E.
+0x022686	0x022688	instrucao_remontada	continuação da instrução em $022682.
+0x022688	0x02268C	instrucao_remontada	continuação da instrução recuperada em 0x022686.
+0x022710	0x022712	instrucao_remontada	continuação da instrução em $02270C.
+0x022712	0x022716	instrucao_remontada	continuação da instrução recuperada em 0x022710.
+0x022890	0x022892	instrucao_remontada	continuação da instrução em $022888.
+0x0230AA	0x0230AC	instrucao_remontada	destino direto da instrução em $022A92.
+0x023244	0x023246	instrucao_remontada	continuação da instrução em $023242.
+0x023256	0x023258	instrucao_remontada	continuação da instrução em $023252.
+0x023356	0x023358	instrucao_remontada	continuação da instrução em $023354.
+0x023364	0x023366	instrucao_remontada	destino direto da instrução em $02335C.
+0x0234E2	0x0234E4	instrucao_remontada	continuação da instrução em $0234E0.
+0x0236D6	0x0236D8	instrucao_remontada	continuação da instrução em $0236D4.
+0x02379C	0x0237A0	instrucao_codificada	continuação da instrução em $02379A.
+0x0237DE	0x0237E2	instrucao_codificada	continuação da instrução em $0237DC.
+0x023834	0x023838	instrucao_codificada	continuação da instrução em $023832.
+0x023840	0x023844	instrucao_codificada	continuação da instrução em $02383E.
+0x02384C	0x023850	instrucao_codificada	continuação da instrução em $023848.
+0x023858	0x02385C	instrucao_codificada	continuação da instrução em $023854.
+0x023870	0x023874	instrucao_codificada	continuação da instrução em $02386C.
+0x02387C	0x023880	instrucao_codificada	continuação da instrução em $023878.
+0x023894	0x023898	instrucao_codificada	continuação da instrução em $023890.
+0x0238A0	0x0238A4	instrucao_codificada	continuação da instrução em $02389C.
+0x02396C	0x023972	instrucao_codificada	continuação da instrução em $02396A.
+0x023978	0x02397E	instrucao_remontada	continuação da instrução em $023976.
+0x023E1A	0x023E22	instrucao_remontada	continuação da instrução em $023E14.
+0x023E2E	0x023E36	instrucao_remontada	continuação da instrução em $023E2C.
+0x023EEC	0x023EEE	instrucao_remontada	continuação da instrução em $023EE8.
+0x023EF4	0x023EF6	instrucao_remontada	destino direto da instrução em $023EEE.
+0x023F2A	0x023F2E	instrucao_remontada	continuação da instrução em $023F26. Sequência contextual idêntica no G3 em $01F03A.
+0x023FF0	0x023FF4	instrucao_remontada	continuação da instrução em $023FEE. Sequência contextual idêntica no G3 em $01F100.
+0x023FF4	0x023FF6	instrucao_remontada	continuação da instrução recuperada em 0x023FF0. Sequência contextual idêntica no G3 em $01F104.
+0x02401A	0x02401C	instrucao_remontada	continuação da instrução em $024016.
+0x02403E	0x024042	instrucao_remontada	continuação da instrução em $02403A. Sequência contextual idêntica no G3 em $01F14E.
+0x02408C	0x024090	instrucao_remontada	continuação da instrução em $02408A. Sequência contextual idêntica no G3 em $01F19C.
+0x024098	0x02409C	instrucao_remontada	continuação da instrução em $024094. Sequência contextual idêntica no G3 em $01F1A8.
+0x0240FE	0x024102	instrucao_remontada	continuação da instrução em $0240FA. Sequência contextual idêntica no G3 em $01F20E.
+0x024150	0x024156	instrucao_remontada	destino direto da instrução em $023F22. Sequência contextual idêntica no G3 em $01F260.
+0x024A5E	0x024A60	instrucao_remontada	destino direto da instrução em $024A56. Sequência contextual idêntica no G3 em $01FB6E.
+0x024A9C	0x024AA0	instrucao_remontada	continuação da instrução em $024A9A. Sequência contextual idêntica no G3 em $01FBAC.
+0x024AA0	0x024AA4	instrucao_remontada	continuação da instrução recuperada em 0x024A9C. Sequência contextual idêntica no G3 em $01FBB0.
+0x024AB0	0x024AB4	instrucao_remontada	continuação da instrução em $024AAE. Sequência contextual idêntica no G3 em $01FBC0.
+0x024ACC	0x024ACE	instrucao_remontada	continuação da instrução em $024AC8. Sequência contextual idêntica no G3 em $01FBDC.
+0x024B3C	0x024B3E	instrucao_remontada	continuação da instrução em $024B3A. Sequência contextual idêntica no G3 em $01FC4C.
+0x024B46	0x024B48	instrucao_remontada	continuação da instrução em $024B44. Sequência contextual idêntica no G3 em $01FC56.
+0x024B60	0x024B62	instrucao_remontada	destino direto da instrução em $024B56. Sequência contextual idêntica no G3 em $01FC70.
+0x024B88	0x024B8A	instrucao_remontada	destino direto da instrução em $024B7E. Sequência contextual idêntica no G3 em $01FC98.
+0x024C46	0x024C48	instrucao_remontada	destino direto da instrução em $024C3E. Sequência contextual idêntica no G3 em $01FD56.
+0x024C50	0x024C54	instrucao_remontada	continuação da instrução em $024C4C. Sequência contextual idêntica no G3 em $01FD60.
+0x024D04	0x024D08	instrucao_remontada	continuação da instrução em $024D02. Sequência contextual idêntica no G3 em $01FE14.
+0x024D0E	0x024D12	instrucao_remontada	continuação da instrução em $024D0C. Sequência contextual idêntica no G3 em $01FE1E.
+0x024D5A	0x024D5E	instrucao_remontada	continuação da instrução em $024D56. Sequência contextual idêntica no G3 em $01FE6A.
+0x024DA4	0x024DAA	instrucao_remontada	continuação da instrução em $024DA0. Sequência contextual idêntica no G3 em $01FEB4.
+0x024E1E	0x024E20	instrucao_remontada	continuação da instrução em $024E1A. Sequência contextual idêntica no G3 em $01FF2E.
+0x024E32	0x024E34	instrucao_remontada	continuação da instrução em $024E30. Sequência contextual idêntica no G3 em $01FF42.
+0x024E5C	0x024E5E	instrucao_remontada	continuação da instrução em $024E5A. Sequência contextual idêntica no G3 em $01FF6C.
+0x024E5E	0x024E64	instrucao_remontada	continuação da instrução recuperada em 0x024E5C. Sequência contextual idêntica no G3 em $01FF6E.
+0x024E6C	0x024E6E	instrucao_remontada	destino direto da instrução em $024E66. Sequência contextual idêntica no G3 em $01FF7C.
+0x024E74	0x024E76	instrucao_remontada	continuação da instrução em $024E72. Sequência contextual idêntica no G3 em $01FF84.
+0x024F88	0x024F8C	instrucao_remontada	continuação da instrução em $024F84. Sequência contextual idêntica no G3 em $020098.
+0x024FA4	0x024FAA	instrucao_remontada	continuação da instrução em $024FA2. Sequência contextual idêntica no G3 em $0200B4.
+0x0250C8	0x0250CA	instrucao_remontada	continuação da instrução em $0250C6.
+0x0250F8	0x0250FA	instrucao_remontada	continuação da instrução em $0250F6.
+0x025130	0x025132	instrucao_remontada	continuação da instrução em $02512E.
+0x0252BE	0x0252C0	instrucao_remontada	continuação da instrução em $0252BC. Sequência contextual idêntica no G3 em $0203CE.
+0x025350	0x025352	instrucao_remontada	continuação da instrução em $02534C.
+0x025370	0x025374	instrucao_remontada	continuação da instrução em $02536E. Sequência contextual idêntica no G3 em $020480.
+0x02552A	0x02552C	instrucao_remontada	continuação da instrução em $025528.
+0x0257E8	0x0257EC	instrucao_remontada	continuação da instrução em $0257E2. Sequência contextual idêntica no G3 em $0208F8.
+0x025840	0x025844	instrucao_remontada	continuação da instrução em $02583E. Sequência contextual idêntica no G3 em $020950.
+0x025894	0x02589A	instrucao_remontada	continuação da instrução em $025892. Sequência contextual idêntica no G3 em $0209A4.
+0x0258E0	0x0258E4	instrucao_remontada	continuação da instrução em $0258DE. Sequência contextual idêntica no G3 em $0209F0.
+0x0258E8	0x0258EA	instrucao_remontada	continuação da instrução em $0258E4. Sequência contextual idêntica no G3 em $0209F8.
+0x0258EA	0x0258EE	instrucao_remontada	destino direto da instrução em $025866. Sequência contextual idêntica no G3 em $0209FA.
+0x0258F2	0x0258F6	instrucao_remontada	continuação da instrução em $0258F0. Sequência contextual idêntica no G3 em $020A02.
+0x02593C	0x025940	instrucao_remontada	continuação da instrução em $025938. Sequência contextual idêntica no G3 em $020A4C.
+0x025970	0x025974	instrucao_remontada	continuação da instrução em $02596C. Sequência contextual idêntica no G3 em $020A80.
+0x0259C2	0x0259C6	instrucao_remontada	continuação da instrução em $0259C0. Sequência contextual idêntica no G3 em $020AD2.
+0x025AA8	0x025AAC	instrucao_remontada	destino direto da instrução em $025AA2. Sequência contextual idêntica no G3 em $020BB8.
+0x025ADA	0x025ADE	instrucao_remontada	continuação da instrução em $025AD6. Sequência contextual idêntica no G3 em $020BEA.
+0x025AEE	0x025AF2	instrucao_remontada	continuação da instrução em $025AEC. Sequência contextual idêntica no G3 em $020BFE.
+0x025B02	0x025B06	instrucao_remontada	continuação da instrução em $025AFE. Sequência contextual idêntica no G3 em $020C12.
+0x025B36	0x025B3A	instrucao_remontada	continuação da instrução em $025B32. Sequência contextual idêntica no G3 em $020C46.
+0x025B4C	0x025B4E	instrucao_remontada	destino direto da instrução em $025A8C. Sequência contextual idêntica no G3 em $020C5C.
+0x025B6E	0x025B72	instrucao_remontada	continuação da instrução em $025B6C. Sequência contextual idêntica no G3 em $020C7E.
+0x025BAA	0x025BAE	instrucao_remontada	continuação da instrução em $025BA6. Sequência contextual idêntica no G3 em $020CBA.
+0x025BB6	0x025BBA	instrucao_remontada	continuação da instrução em $025BB4. Sequência contextual idêntica no G3 em $020CC6.
+0x025BBC	0x025BC0	instrucao_remontada	continuação da instrução em $025BBA. Sequência contextual idêntica no G3 em $020CCC.
+0x025CBE	0x025CC2	instrucao_remontada	continuação da instrução em $025CBC. Sequência contextual idêntica no G3 em $020DCE.
+0x025D44	0x025D48	instrucao_remontada	continuação da instrução em $025D40. Sequência contextual idêntica no G3 em $020E54.
+0x025D48	0x025D4C	instrucao_remontada	continuação da instrução recuperada em 0x025D44. Sequência contextual idêntica no G3 em $020E58.
+0x025D52	0x025D56	instrucao_remontada	continuação da instrução em $025D50.
+0x025D58	0x025D5C	instrucao_remontada	continuação da instrução em $025D56. Sequência contextual idêntica no G3 em $020E68.
+0x025D7A	0x025D7E	instrucao_remontada	continuação da instrução em $025D78. Sequência contextual idêntica no G3 em $020E8A.
+0x025DA2	0x025DA6	instrucao_remontada	continuação da instrução em $025DA0. Sequência contextual idêntica no G3 em $020EB2.
+0x025DB2	0x025DB6	instrucao_remontada	continuação da instrução em $025DB0. Sequência contextual idêntica no G3 em $020EC2.
+0x025DBC	0x025DC0	instrucao_remontada	destino direto da instrução em $025DB6. Sequência contextual idêntica no G3 em $020ECC.
+0x025E1A	0x025E1E	instrucao_remontada	destino direto da instrução em $025D5C. Sequência contextual idêntica no G3 em $020F2A.
+0x025E4A	0x025E4E	instrucao_remontada	continuação da instrução em $025E46. Sequência contextual idêntica no G3 em $020F5A.
+0x025E74	0x025E78	instrucao_remontada	continuação da instrução em $025E72. Sequência contextual idêntica no G3 em $020F84.
+0x02605C	0x026060	instrucao_remontada	continuação da instrução em $02605A. Sequência contextual idêntica no G3 em $02116C.
+0x026094	0x026098	instrucao_remontada	destino direto da instrução em $02608C. Sequência contextual idêntica no G3 em $0211A4.
+0x026098	0x02609C	instrucao_remontada	destino direto da instrução em $026080. Sequência contextual idêntica no G3 em $0211A8.
+0x0260EA	0x0260EE	instrucao_remontada	destino direto da instrução em $0260C6. Sequência contextual idêntica no G3 em $0211FA.
+0x0260F0	0x0260F4	instrucao_remontada	continuação da instrução em $0260EE. Sequência contextual idêntica no G3 em $021200.
+0x026120	0x026124	instrucao_remontada	continuação da instrução em $02611E. Sequência contextual idêntica no G3 em $021230.
+0x026148	0x02614C	instrucao_remontada	continuação da instrução em $026146. Sequência contextual idêntica no G3 em $021258.
+0x026158	0x02615C	instrucao_remontada	continuação da instrução em $026156. Sequência contextual idêntica no G3 em $021268.
+0x026170	0x026174	instrucao_remontada	continuação da instrução em $02616E. Sequência contextual idêntica no G3 em $021280.
+0x02618A	0x02618E	instrucao_remontada	continuação da instrução em $026188. Sequência contextual idêntica no G3 em $02129A.
+0x026192	0x026196	instrucao_remontada	destino direto da instrução em $0260FC. Sequência contextual idêntica no G3 em $0212A2.
+0x026222	0x026226	instrucao_remontada	destino direto da instrução em $0260F4. Sequência contextual idêntica no G3 em $021332.
+0x026738	0x02673A	instrucao_remontada	continuação da instrução em $026736.
+0x026768	0x02676A	instrucao_remontada	continuação da instrução em $026766.
+0x0267A0	0x0267A2	instrucao_remontada	continuação da instrução em $02679E.
+0x026934	0x026936	instrucao_remontada	continuação da instrução em $026932. Sequência contextual idêntica no G3 em $021A44.
+0x026BA0	0x026BA2	instrucao_remontada	continuação da instrução em $026B9E.
+0x027604	0x02760A	instrucao_remontada	continuação da instrução em $027602. Sequência contextual idêntica no G3 em $022714.
+0x027660	0x027664	instrucao_remontada	continuação da instrução em $02765C. Sequência contextual idêntica no G3 em $022770.
+0x027672	0x027678	instrucao_remontada	continuação da instrução em $027670. Sequência contextual idêntica no G3 em $022782.
+0x02770A	0x02770C	instrucao_remontada	continuação da instrução em $027708. Sequência contextual idêntica no G3 em $02281A.
+0x02771A	0x027720	instrucao_remontada	continuação da instrução em $027716. Sequência contextual idêntica no G3 em $02282A.
+0x02774E	0x027754	instrucao_remontada	continuação da instrução em $02774C. Sequência contextual idêntica no G3 em $02285E.
+0x0279A8	0x0279AA	instrucao_remontada	destino direto da instrução em $0279C6. Sequência contextual idêntica no G3 em $022AB8.
+0x027A1A	0x027A1C	instrucao_remontada	continuação da instrução em $027A18.
+0x027A6A	0x027A6C	instrucao_remontada	destino direto da instrução em $027A52. Sequência contextual idêntica no G3 em $022B7A.
+0x027E82	0x027E84	instrucao_remontada	continuação da instrução em $027E7E.
+0x027ED8	0x027EDA	instrucao_remontada	destino direto da instrução em $027ED0.
+0x027FCE	0x027FD2	instrucao_remontada	continuação da instrução em $027FCA.
+0x027FDE	0x027FE0	instrucao_remontada	continuação da instrução em $027FDC. Sequência contextual idêntica no G3 em $023282.
+0x027FE4	0x027FE8	instrucao_remontada	continuação da instrução em $027FE2. Sequência contextual idêntica no G3 em $023288.
+0x027FF6	0x027FFA	instrucao_remontada	continuação da instrução em $027FF4.
+0x028006	0x02800A	instrucao_remontada	continuação da instrução em $028002.
+0x028012	0x028016	instrucao_remontada	continuação da instrução em $02800E. Sequência contextual idêntica no G3 em $0232B6.
+0x028018	0x02801C	instrucao_remontada	continuação da instrução em $028016. Sequência contextual idêntica no G3 em $0232BC.
+0x028028	0x02802C	instrucao_remontada	destino direto da instrução em $027FD6.
+0x02805E	0x028062	instrucao_remontada	continuação da instrução em $02805C. Sequência contextual idêntica no G3 em $023302.
+0x028CC4	0x028CCA	instrucao_remontada	continuação da instrução em $028CC2. Sequência contextual idêntica no G3 em $023F68.
+0x028F02	0x028F08	instrucao_remontada	continuação da instrução em $028F00. Sequência contextual idêntica no G3 em $0241A6.
+0x028F3C	0x028F42	instrucao_remontada	continuação da instrução em $028F3A.
+0x028FBC	0x028FC0	instrucao_remontada	continuação da instrução em $028FBA. Sequência contextual idêntica no G3 em $024260.
+0x028FC4	0x028FC8	instrucao_remontada	continuação da instrução em $028FC0. Sequência contextual idêntica no G3 em $024268.
+0x02909A	0x02909C	instrucao_remontada	destino direto da instrução em $02908A. Sequência contextual idêntica no G3 em $02433E.
+0x02925A	0x02925C	instrucao_remontada	destino direto da instrução em $02924C. Sequência contextual idêntica no G3 em $0244FE.
+0x02935A	0x02935C	instrucao_remontada	destino direto da instrução em $029332.
+0x02938A	0x02938C	instrucao_remontada	continuação da instrução em $029388. Sequência contextual idêntica no G3 em $02462E.
+0x0293E6	0x0293E8	instrucao_remontada	destino direto da instrução em $0293C4. Sequência contextual idêntica no G3 em $02468A.
+0x0293F4	0x0293F6	instrucao_remontada	destino direto da instrução em $0293B8. Sequência contextual idêntica no G3 em $024698.
+0x02940E	0x029410	instrucao_remontada	continuação da instrução em $02940A. Sequência contextual idêntica no G3 em $0246B2.
+0x0299F4	0x0299FA	instrucao_remontada	continuação da instrução em $0299F0.
+0x029EBA	0x029EBC	instrucao_remontada	continuação da instrução em $029EB8.
+0x029ECC	0x029ECE	instrucao_remontada	continuação da instrução em $029ECA. Sequência contextual idêntica no G3 em $025170.
+0x029F68	0x029F6A	instrucao_remontada	continuação da instrução em $029F66. Sequência contextual idêntica no G3 em $02520C.
+0x02A1B4	0x02A1B6	instrucao_remontada	destino direto da instrução em $02A186. Sequência contextual idêntica no G3 em $025458.
+0x02A340	0x02A346	instrucao_remontada	continuação da instrução em $02A33C.
+0x02AD92	0x02AD94	instrucao_remontada	continuação da instrução em $02AD90. Sequência contextual idêntica no G3 em $026036.
+0x02B346	0x02B34A	instrucao_remontada	continuação da instrução em $02B340. Sequência contextual idêntica no G3 em $0265D6.
+0x02B3DE	0x02B3E4	instrucao_remontada	continuação da instrução em $02B3DA. Sequência contextual idêntica no G3 em $02666E.
+0x02B41A	0x02B41E	instrucao_remontada	continuação da instrução em $02B416.
+0x02B444	0x02B44A	instrucao_remontada	continuação da instrução em $02B442. Sequência contextual idêntica no G3 em $0266D4.
+0x02B45A	0x02B460	instrucao_remontada	continuação da instrução em $02B456. Sequência contextual idêntica no G3 em $0266EA.
+0x02B474	0x02B47A	instrucao_remontada	continuação da instrução em $02B470. Sequência contextual idêntica no G3 em $026704.
+0x02B4BC	0x02B4C2	instrucao_remontada	continuação da instrução em $02B4B8. Sequência contextual idêntica no G3 em $02674C.
+0x02B4CA	0x02B4CC	instrucao_remontada	continuação da instrução em $02B4C6. Sequência contextual idêntica no G3 em $02675A.
+0x02B4F8	0x02B4FE	instrucao_remontada	continuação da instrução em $02B4F4. Sequência contextual idêntica no G3 em $026788.
+0x02B500	0x02B506	instrucao_remontada	continuação da instrução em $02B4FE. Sequência contextual idêntica no G3 em $026790.
+0x02B52C	0x02B532	instrucao_remontada	continuação da instrução em $02B52A. Sequência contextual idêntica no G3 em $0267BC.
+0x02B5E8	0x02B5EA	instrucao_remontada	destino direto da instrução em $02B566. Sequência contextual idêntica no G3 em $026878.
+0x02B678	0x02B67A	instrucao_remontada	destino direto da instrução em $02B600. Sequência contextual idêntica no G3 em $026908.
+0x02B6AC	0x02B6B2	instrucao_remontada	continuação da instrução em $02B6AA. Sequência contextual idêntica no G3 em $02693C.
+0x02B738	0x02B73A	instrucao_remontada	destino direto da instrução em $02B71E. Sequência contextual idêntica no G3 em $0269C8.
+0x02B73C	0x02B73E	instrucao_remontada	destino direto da instrução em $02B718. Sequência contextual idêntica no G3 em $0269CC.
+0x02B8CC	0x02B8D0	instrucao_remontada	continuação da instrução em $02B8C8.
+0x02B926	0x02B92C	instrucao_remontada	continuação da instrução em $02B924. Sequência contextual idêntica no G3 em $026BB6.
+0x02BAA6	0x02BAAA	instrucao_remontada	destino direto da instrução em $02BA1A.
+0x02BD94	0x02BD98	instrucao_remontada	continuação da instrução em $02BD90.
+0x02BDA4	0x02BDAA	instrucao_remontada	continuação da instrução em $02BDA0.
+0x02BDEC	0x02BDEE	instrucao_remontada	destino direto da instrução em $02BDD4. Sequência contextual idêntica no G3 em $026EDC.
+0x02BF0A	0x02BF0E	instrucao_remontada	destino direto da instrução em $02BEEC.
+0x02BF5A	0x02BF5E	instrucao_remontada	continuação da instrução em $02BF56. Sequência contextual idêntica no G3 em $02704A.
+0x02BF7C	0x02BF80	instrucao_remontada	continuação da instrução em $02BF7A.
+0x02BFA6	0x02BFAA	instrucao_remontada	continuação da instrução em $02BFA0.
+0x02BFF4	0x02BFF8	instrucao_remontada	continuação da instrução em $02BFF2. Sequência contextual idêntica no G3 em $0270E4.
+0x02C022	0x02C028	instrucao_remontada	continuação da instrução em $02C01E. Sequência contextual idêntica no G3 em $027112.
+0x02C02A	0x02C02E	instrucao_remontada	continuação da instrução em $02C028. Sequência contextual idêntica no G3 em $02711A.
+0x02C030	0x02C034	instrucao_remontada	continuação da instrução em $02C02E.
+0x02C040	0x02C044	instrucao_remontada	continuação da instrução em $02C03E. Sequência contextual idêntica no G3 em $027130.
+0x02C052	0x02C056	instrucao_remontada	continuação da instrução em $02C050.
+0x02C05C	0x02C060	instrucao_remontada	continuação da instrução em $02C05A.
+0x02C078	0x02C07C	instrucao_remontada	continuação da instrução em $02C072.
+0x02C086	0x02C088	instrucao_remontada	continuação da instrução em $02C084.
+0x02C0F2	0x02C0F6	instrucao_remontada	destino direto da instrução em $02C0DA. Sequência contextual idêntica no G3 em $0271E2.
+0x02C1F8	0x02C1FC	instrucao_remontada	destino direto da instrução em $02C1EE.
+0x02C216	0x02C218	instrucao_remontada	continuação da instrução em $02C212. Sequência contextual idêntica no G3 em $027306.
+0x02C22E	0x02C232	instrucao_remontada	continuação da instrução em $02C228.
+0x02C256	0x02C25A	instrucao_remontada	continuação da instrução em $02C254.
+0x02C26A	0x02C270	instrucao_remontada	continuação da instrução em $02C268. Sequência contextual idêntica no G3 em $02735A.
+0x02C28A	0x02C28E	instrucao_remontada	continuação da instrução em $02C286.
+0x02C2AA	0x02C2AE	instrucao_remontada	continuação da instrução em $02C2A4.
+0x02C2BC	0x02C2BE	instrucao_remontada	continuação da instrução em $02C2BA. Sequência contextual idêntica no G3 em $0273AC.
+0x02C31C	0x02C320	instrucao_remontada	continuação da instrução em $02C31A.
+0x02C37A	0x02C37E	instrucao_remontada	continuação da instrução em $02C376.
+0x02C394	0x02C398	instrucao_remontada	continuação da instrução em $02C392.
+0x02C3AA	0x02C3B0	instrucao_remontada	continuação da instrução em $02C3A8. Sequência contextual idêntica no G3 em $02749A.
+0x02C3D0	0x02C3D4	instrucao_remontada	continuação da instrução em $02C3CC.
+0x02C3FA	0x02C3FE	instrucao_remontada	continuação da instrução em $02C3F8.
+0x02CAFE	0x02CB04	instrucao_remontada	continuação da instrução em $02CAFA. Sequência contextual idêntica no G3 em $027BEE.
+0x02CC18	0x02CC1A	instrucao_remontada	continuação da instrução em $02CC14. Sequência contextual idêntica no G3 em $027D08.
+0x02CC32	0x02CC34	instrucao_remontada	destino direto da instrução em $02CC10. Sequência contextual idêntica no G3 em $027D22.
+0x02CCD8	0x02CCDA	instrucao_remontada	destino direto da instrução em $02CC7E. Sequência contextual idêntica no G3 em $027DC8.
+0x02CDB6	0x02CDBC	instrucao_remontada	continuação da instrução em $02CDB4. Sequência contextual idêntica no G3 em $027EA6.
+0x02CDC2	0x02CDC4	instrucao_remontada	continuação da instrução em $02CDC0. Sequência contextual idêntica no G3 em $027EB2.
+0x02CE22	0x02CE24	instrucao_remontada	continuação da instrução em $02CE20. Sequência contextual idêntica no G3 em $027F12.
+0x02CE32	0x02CE34	instrucao_remontada	destino direto da instrução em $02CDDA. Sequência contextual idêntica no G3 em $027F22.
+0x02CEDA	0x02CEE0	instrucao_remontada	destino direto da instrução em $02CECE. Sequência contextual idêntica no G3 em $027FCA.
+0x02CFC0	0x02CFC6	instrucao_remontada	continuação da instrução em $02CFBE. Sequência contextual idêntica no G3 em $0280B0.
+0x02CFDA	0x02CFE0	instrucao_remontada	continuação da instrução em $02CFD6. Sequência contextual idêntica no G3 em $0280CA.
+0x02CFE2	0x02CFE8	instrucao_remontada	continuação da instrução em $02CFE0. Sequência contextual idêntica no G3 em $0280D2.
+0x02D00C	0x02D012	instrucao_remontada	destino direto da instrução em $02D006. Sequência contextual idêntica no G3 em $0280FC.
+0x02D086	0x02D088	instrucao_remontada	destino direto da instrução em $02CFE8. Sequência contextual idêntica no G3 em $028176.
+0x02D0D2	0x02D0D8	instrucao_remontada	continuação da instrução em $02D0D0. Sequência contextual idêntica no G3 em $0281C2.
+0x02D1CA	0x02D1D0	instrucao_remontada	continuação da instrução em $02D1C8. Sequência contextual idêntica no G3 em $0282BA.
+0x02D222	0x02D228	instrucao_remontada	continuação da instrução em $02D220. Sequência contextual idêntica no G3 em $028312.
+0x02D24A	0x02D250	instrucao_remontada	continuação da instrução em $02D248. Sequência contextual idêntica no G3 em $02833A.
+0x02D3C2	0x02D3C6	instrucao_remontada	destino direto da instrução em $02D3B0. Sequência contextual idêntica no G3 em $0284B2.
+0x02D416	0x02D41A	instrucao_remontada	destino direto da instrução em $02D3C6. Sequência contextual idêntica no G3 em $028506.
+0x02D452	0x02D456	instrucao_remontada	continuação da instrução em $02D44E. Sequência contextual idêntica no G3 em $028542.
+0x02D462	0x02D466	instrucao_remontada	destino direto da instrução em $02D456. Sequência contextual idêntica no G3 em $028552.
+0x02D47A	0x02D47E	instrucao_remontada	destino direto da instrução em $02D466. Sequência contextual idêntica no G3 em $02856A.
+0x02D496	0x02D49A	instrucao_remontada	destino direto da instrução em $02D47E. Sequência contextual idêntica no G3 em $028586.
+0x02D4AA	0x02D4B0	instrucao_remontada	continuação da instrução em $02D4A6. Sequência contextual idêntica no G3 em $02859A.
+0x02D4C8	0x02D4CC	instrucao_remontada	destino direto da instrução em $02D49A. Sequência contextual idêntica no G3 em $0285B8.
+0x02D4DC	0x02D4E2	instrucao_remontada	continuação da instrução em $02D4D8. Sequência contextual idêntica no G3 em $0285CC.
+0x02D4FA	0x02D4FE	instrucao_remontada	destino direto da instrução em $02D4CC. Sequência contextual idêntica no G3 em $0285EA.
+0x02D50E	0x02D512	instrucao_remontada	destino direto da instrução em $02D4FE. Sequência contextual idêntica no G3 em $0285FE.
+0x02D522	0x02D526	instrucao_remontada	destino direto da instrução em $02D512. Sequência contextual idêntica no G3 em $028612.
+0x02D534	0x02D538	instrucao_remontada	destino direto da instrução em $02D526. Sequência contextual idêntica no G3 em $028624.
+0x02D546	0x02D54A	instrucao_remontada	destino direto da instrução em $02D538. Sequência contextual idêntica no G3 em $028636.
+0x02D54C	0x02D552	instrucao_remontada	continuação da instrução em $02D54A. Sequência contextual idêntica no G3 em $02863C.
+0x02D566	0x02D56A	instrucao_remontada	destino direto da instrução em $02D54A. Sequência contextual idêntica no G3 em $028656.
+0x02D56C	0x02D572	instrucao_remontada	continuação da instrução em $02D56A. Sequência contextual idêntica no G3 em $02865C.
+0x02D586	0x02D58A	instrucao_remontada	destino direto da instrução em $02D56A. Sequência contextual idêntica no G3 em $028676.
+0x02D58C	0x02D592	instrucao_remontada	continuação da instrução em $02D58A. Sequência contextual idêntica no G3 em $02867C.
+0x02D5AC	0x02D5B0	instrucao_remontada	destino direto da instrução em $02D5A8. Sequência contextual idêntica no G3 em $02869C.
+0x02D5EE	0x02D5F2	instrucao_remontada	continuação da instrução em $02D5EC. Sequência contextual idêntica no G3 em $0286DE.
+0x02D5F4	0x02D5F8	instrucao_remontada	continuação da instrução em $02D5F2. Sequência contextual idêntica no G3 em $0286E4.
+0x02D610	0x02D614	instrucao_remontada	continuação da instrução em $02D60C. Sequência contextual idêntica no G3 em $028700.
+0x02D61C	0x02D620	instrucao_remontada	continuação da instrução em $02D618. Sequência contextual idêntica no G3 em $02870C.
+0x02D632	0x02D636	instrucao_remontada	continuação da instrução em $02D62E. Sequência contextual idêntica no G3 em $028722.
+0x02D638	0x02D63E	instrucao_remontada	continuação da instrução em $02D636. Sequência contextual idêntica no G3 em $028728.
+0x02D640	0x02D644	instrucao_remontada	continuação da instrução em $02D63E. Sequência contextual idêntica no G3 em $028730.
+0x02D658	0x02D65C	instrucao_remontada	continuação da instrução em $02D656. Sequência contextual idêntica no G3 em $028748.
+0x02D65E	0x02D664	instrucao_remontada	continuação da instrução em $02D65C. Sequência contextual idêntica no G3 em $02874E.
+0x02D666	0x02D66A	instrucao_remontada	destino direto da instrução em $02D656. Sequência contextual idêntica no G3 em $028756.
+0x02D66C	0x02D670	instrucao_remontada	continuação da instrução em $02D66A. Sequência contextual idêntica no G3 em $02875C.
+0x02D672	0x02D676	instrucao_remontada	destino direto da instrução em $02D66A. Sequência contextual idêntica no G3 em $028762.
+0x02D726	0x02D72A	instrucao_remontada	continuação da instrução em $02D722. Sequência contextual idêntica no G3 em $028816.
+0x02D750	0x02D752	instrucao_remontada	destino direto da instrução em $02D73C. Sequência contextual idêntica no G3 em $028840.
+0x02D752	0x02D756	instrucao_remontada	continuação da instrução recuperada em 0x02D750. Sequência contextual idêntica no G3 em $028842.
+0x02D75A	0x02D75E	instrucao_remontada	destino direto da instrução em $02D72A. Sequência contextual idêntica no G3 em $02884A.
+0x02D76C	0x02D76E	instrucao_remontada	continuação da instrução em $02D76A. Sequência contextual idêntica no G3 em $02885C.
+0x02D790	0x02D796	instrucao_remontada	destino direto da instrução em $02D77A. Sequência contextual idêntica no G3 em $028880.
+0x02D798	0x02D79E	instrucao_remontada	continuação da instrução em $02D796. Sequência contextual idêntica no G3 em $028888.
+0x02D7C6	0x02D7CC	instrucao_remontada	continuação da instrução em $02D7C2. Sequência contextual idêntica no G3 em $0288B6.
+0x02D866	0x02D868	instrucao_remontada	continuação da instrução em $02D864.
+0x02D86A	0x02D86C	instrucao_remontada	destino direto da instrução em $02D804.
+0x02D8BA	0x02D8BC	instrucao_remontada	destino direto da instrução em $02D88A.
+0x02D8FC	0x02D8FE	instrucao_remontada	destino direto da instrução em $02D8D2. Sequência contextual idêntica no G3 em $0289EC.
+0x02DA70	0x02DA72	instrucao_remontada	continuação da instrução em $02DA6E. Sequência contextual idêntica no G3 em $028B60.
+0x02DA86	0x02DA88	instrucao_remontada	destino direto da instrução em $02D960. Sequência contextual idêntica no G3 em $028B76.
+0x02DB3C	0x02DB40	instrucao_remontada	continuação da instrução em $02DB38. Sequência contextual idêntica no G3 em $028C2C.
+0x02DB8E	0x02DB92	instrucao_remontada	continuação da instrução em $02DB8C. Sequência contextual idêntica no G3 em $028C7E.
+0x02DC44	0x02DC48	instrucao_remontada	continuação da instrução em $02DC42.
+0x02DC94	0x02DC9A	instrucao_remontada	continuação da instrução em $02DC92. Sequência contextual idêntica no G3 em $028D84.
+0x02DD62	0x02DD68	instrucao_remontada	continuação da instrução em $02DD60. Sequência contextual idêntica no G3 em $028E52.
+0x02DD7A	0x02DD80	instrucao_remontada	continuação da instrução em $02DD78. Sequência contextual idêntica no G3 em $028E6A.
+0x02DDB4	0x02DDBA	instrucao_remontada	continuação da instrução em $02DDB2. Sequência contextual idêntica no G3 em $028EA4.
+0x02DDCC	0x02DDD2	instrucao_remontada	continuação da instrução em $02DDCA. Sequência contextual idêntica no G3 em $028EBC.
+0x02DDEE	0x02DDF4	instrucao_remontada	continuação da instrução em $02DDEA. Sequência contextual idêntica no G3 em $028EDE.
+0x02DDF6	0x02DDFC	instrucao_remontada	continuação da instrução em $02DDF4. Sequência contextual idêntica no G3 em $028EE6.
+0x02DE00	0x02DE06	instrucao_remontada	destino direto da instrução em $02DDF4. Sequência contextual idêntica no G3 em $028EF0.
+0x02DE70	0x02DE74	instrucao_remontada	continuação da instrução em $02DE6C.
+0x02DE94	0x02DE98	instrucao_remontada	continuação da instrução em $02DE90.
+0x02DFDC	0x02DFE0	instrucao_remontada	continuação da instrução em $02DFDA.
+0x02DFEC	0x02DFF0	instrucao_remontada	continuação da instrução em $02DFEA.
+0x02DFFC	0x02E000	instrucao_remontada	continuação da instrução em $02DFFA.
+0x02E038	0x02E03C	instrucao_remontada	continuação da instrução em $02E034.
+0x02E05A	0x02E05E	instrucao_remontada	continuação da instrução em $02E056.
+0x02E09A	0x02E09E	instrucao_remontada	continuação da instrução em $02E096.
+0x02E81E	0x02E820	instrucao_remontada	continuação da instrução em $02E81A. Sequência contextual idêntica no G3 em $02991E.
+0x02E930	0x02E934	instrucao_remontada	continuação da instrução em $02E92E. Sequência contextual idêntica no G3 em $029A30.
+0x02EA8E	0x02EA94	instrucao_remontada	continuação da instrução em $02EA88. Sequência contextual idêntica no G3 em $029B8E.
+0x02EAAC	0x02EAB0	instrucao_remontada	continuação da instrução em $02EAAA. Sequência contextual idêntica no G3 em $029BAC.
+0x02EB7C	0x02EB7E	instrucao_remontada	continuação da instrução em $02EB78.
+0x02EB8A	0x02EB90	instrucao_remontada	continuação da instrução em $02EB88.
+0x02EE0C	0x02EE10	instrucao_remontada	destino direto da instrução em $02EE2C.
+0x02EE12	0x02EE14	instrucao_remontada	continuação da instrução em $02EE10.
+0x02EF6A	0x02EF6E	instrucao_remontada	continuação da instrução em $02EF68. Sequência contextual idêntica no G3 em $02A06A.
+0x02F06C	0x02F06E	instrucao_remontada	continuação da instrução em $02F06A. Sequência contextual idêntica no G3 em $02A16C.
+0x02F0EA	0x02F0F0	instrucao_remontada	continuação da instrução em $02F0E6. Sequência contextual idêntica no G3 em $02A1EA.
+0x02F132	0x02F136	instrucao_remontada	destino direto da instrução em $02F14E. Sequência contextual idêntica no G3 em $02A232.
+0x02F3E0	0x02F3E2	instrucao_remontada	continuação da instrução em $02F3DE.
+0x02F3EA	0x02F3EC	instrucao_remontada	destino direto da instrução em $02F3CE.
+0x02F42E	0x02F430	instrucao_remontada	continuação da instrução em $02F42A.
+0x02F5C2	0x02F5C4	instrucao_remontada	continuação da instrução em $02F5C0. Sequência contextual idêntica no G3 em $02A6C2.
+0x02F65C	0x02F660	instrucao_remontada	continuação da instrução em $02F658. Sequência contextual idêntica no G3 em $02A75C.
+0x02F662	0x02F666	instrucao_remontada	continuação da instrução em $02F660. Sequência contextual idêntica no G3 em $02A762.
+0x02F778	0x02F77E	instrucao_remontada	continuação da instrução em $02F774. Sequência contextual idêntica no G3 em $02A878.
+0x02F7DC	0x02F7E0	instrucao_remontada	continuação da instrução em $02F7D8. Sequência contextual idêntica no G3 em $02A8DC.
+0x02F928	0x02F92E	instrucao_remontada	continuação da instrução em $02F924. Sequência contextual idêntica no G3 em $02AA28.
+0x02FB1E	0x02FB20	instrucao_remontada	continuação da instrução em $02FB1C. Sequência contextual idêntica no G3 em $02AC1E.
+0x02FD42	0x02FD48	instrucao_remontada	continuação da instrução em $02FD3C. Sequência contextual idêntica no G3 em $02AE42.
+0x02FD88	0x02FD8A	instrucao_remontada	continuação da instrução em $02FD86. Sequência contextual idêntica no G3 em $02AE88.
+0x02FD8E	0x02FD94	instrucao_remontada	continuação da instrução em $02FD8A. Sequência contextual idêntica no G3 em $02AE8E.
+0x02FDD0	0x02FDD4	instrucao_remontada	continuação da instrução em $02FDCA. Sequência contextual idêntica no G3 em $02AED0.
+0x02FF5C	0x02FF62	instrucao_remontada	continuação da instrução em $02FF58. Sequência contextual idêntica no G3 em $02B05C.
+0x02FF64	0x02FF6A	instrucao_remontada	continuação da instrução em $02FF62. Sequência contextual idêntica no G3 em $02B064.
+0x02FFBC	0x02FFC0	instrucao_remontada	continuação da instrução em $02FFBA. Sequência contextual idêntica no G3 em $02B0BC.
+0x0300BA	0x0300C0	instrucao_remontada	continuação da instrução em $0300B6. Sequência contextual idêntica no G3 em $02B1BA.
+0x0300D0	0x0300D6	instrucao_remontada	continuação da instrução em $0300CE. Sequência contextual idêntica no G3 em $02B1D0.
+0x030508	0x03050A	instrucao_remontada	destino direto da instrução em $0304D8. Sequência contextual idêntica no G3 em $02B608.
+0x03060C	0x03060E	instrucao_remontada	destino direto da instrução em $0305F6. Sequência contextual idêntica no G3 em $02B70C.
+0x030944	0x030946	instrucao_remontada	continuação da instrução em $030942. Sequência contextual idêntica no G3 em $02BA4A.
+0x0313CA	0x0313D0	instrucao_remontada	continuação da instrução em $0313C8. Sequência contextual idêntica no G3 em $02C4C0.
+0x03171A	0x031720	instrucao_remontada	continuação da instrução em $031716. Sequência contextual idêntica no G3 em $02C810.
+0x0318A4	0x0318AA	instrucao_remontada	continuação da instrução em $0318A2. Sequência contextual idêntica no G3 em $033C84.
+0x0318EA	0x0318F0	instrucao_remontada	continuação da instrução em $0318E6. Sequência contextual idêntica no G3 em $033CCA.
+0x031900	0x031906	instrucao_remontada	continuação da instrução em $0318FE. Sequência contextual idêntica no G3 em $033CE0.
+0x031922	0x031926	instrucao_remontada	continuação da instrução em $031920. Sequência contextual idêntica no G3 em $033D02.
+0x031952	0x031958	instrucao_remontada	continuação da instrução em $031950. Sequência contextual idêntica no G3 em $033D32.
+0x03199A	0x0319A0	instrucao_remontada	continuação da instrução em $031998. Sequência contextual idêntica no G3 em $033D7A.
+0x031AC0	0x031AC6	instrucao_remontada	continuação da instrução em $031ABC.
+0x031AC8	0x031ACC	instrucao_remontada	continuação da instrução em $031AC6.
+0x031ACC	0x031AD4	instrucao_remontada	continuação da instrução recuperada em 0x031AC8.
+0x031AF6	0x031AFA	instrucao_remontada	continuação da instrução em $031AF0.
+0x031B02	0x031B06	instrucao_remontada	continuação da instrução em $031AFC.
+0x031B0E	0x031B12	instrucao_remontada	continuação da instrução em $031B08.
+0x031E9C	0x031EA0	instrucao_remontada	continuação da instrução em $031E9A. Sequência contextual idêntica no G3 em $0341D6.
+0x031EC6	0x031ECA	instrucao_remontada	continuação da instrução em $031EC4. Sequência contextual idêntica no G3 em $034200.
+0x031F3E	0x031F42	instrucao_remontada	continuação da instrução em $031F3A. Sequência contextual idêntica no G3 em $034278.
+0x031F50	0x031F54	instrucao_remontada	continuação da instrução em $031F4E. Sequência contextual idêntica no G3 em $03428A.
+0x031F96	0x031F9C	instrucao_remontada	continuação da instrução em $031F92. Sequência contextual idêntica no G3 em $0342D0.
+0x032004	0x032008	instrucao_remontada	continuação da instrução em $032002. Sequência contextual idêntica no G3 em $03433E.
+0x03237A	0x032380	instrucao_remontada	continuação da instrução em $032378. Sequência contextual idêntica no G3 em $03469A.
+0x0323AC	0x0323AE	instrucao_remontada	continuação da instrução em $0323AA. Sequência contextual idêntica no G3 em $0346CC.
+0x0323B2	0x0323B4	instrucao_remontada	continuação da instrução em $0323AE. Sequência contextual idêntica no G3 em $0346D2.
+0x0323CC	0x0323CE	instrucao_remontada	continuação da instrução em $0323CA. Sequência contextual idêntica no G3 em $0346EC.
+0x0323DE	0x0323E0	instrucao_remontada	continuação da instrução em $0323DA. Sequência contextual idêntica no G3 em $0346FE.
+0x032402	0x032408	instrucao_remontada	continuação da instrução em $032400. Sequência contextual idêntica no G3 em $034722.
+0x032642	0x032644	instrucao_remontada	continuação da instrução em $03263E. Sequência contextual idêntica no G3 em $034962.
+0x03264A	0x03264C	instrucao_remontada	continuação da instrução em $032648. Sequência contextual idêntica no G3 em $03496A.
+0x032B38	0x032B3C	instrucao_remontada	continuação da instrução em $032B34.
+0x032BB2	0x032BB4	instrucao_remontada	destino direto da instrução em $032BA2. Sequência contextual idêntica no G3 em $034ED2.
+0x032C24	0x032C2A	instrucao_remontada	continuação da instrução em $032C22.
+0x032C36	0x032C3A	instrucao_remontada	continuação da instrução em $032C34.
+0x032CB0	0x032CBA	instrucao_remontada	continuação da instrução em $032CAE.
+0x032CE2	0x032CEC	instrucao_remontada	continuação da instrução em $032CE0.
+0x032CEC	0x032CF2	instrucao_remontada	continuação da instrução recuperada em 0x032CE2. Sequência contextual idêntica no G3 em $034F84.
+0x032CF4	0x032CFA	instrucao_remontada	continuação da instrução em $032CF2. Sequência contextual idêntica no G3 em $034F8C.
+0x032D3C	0x032D40	instrucao_remontada	continuação da instrução em $032D3A.
+0x032DC6	0x032DC8	instrucao_remontada	continuação da instrução em $032DC2.
+0x032E02	0x032E08	instrucao_remontada	continuação da instrução em $032E00.
+0x033040	0x033044	instrucao_remontada	continuação da instrução em $03303E.
+0x03307A	0x033080	instrucao_remontada	continuação da instrução em $033078.
+0x0330B4	0x0330BA	instrucao_remontada	continuação da instrução em $0330B0.
+0x0330EE	0x0330F4	instrucao_remontada	continuação da instrução em $0330EC. Sequência contextual idêntica no G3 em $03531C.
+0x033158	0x03315E	instrucao_remontada	continuação da instrução em $033156. Sequência contextual idêntica no G3 em $035386.
+0x0331B4	0x0331BA	instrucao_remontada	continuação da instrução em $0331B2. Sequência contextual idêntica no G3 em $0353E2.
+0x033B1C	0x033B1E	instrucao_remontada	continuação da instrução em $033B18. Sequência contextual idêntica no G3 em $035CEC.
+0x034E82	0x034E86	instrucao_remontada	continuação da instrução em $034E80. Sequência contextual idêntica no G3 em $037052.
+0x03511E	0x035120	instrucao_remontada	continuação da instrução em $03511C. Sequência contextual idêntica no G3 em $0372EE.
+0x03512E	0x035132	instrucao_remontada	continuação da instrução em $03512A. Sequência contextual idêntica no G3 em $0372FE.
+0x035134	0x035138	instrucao_remontada	continuação da instrução em $035132. Sequência contextual idêntica no G3 em $037304.
+0x035816	0x03581A	instrucao_remontada	continuação da instrução em $035812. Sequência contextual idêntica no G3 em $0379E6.
+0x03581E	0x035822	instrucao_remontada	continuação da instrução em $03581C. Sequência contextual idêntica no G3 em $0379EE.
+0x035914	0x035918	instrucao_remontada	continuação da instrução em $035910. Sequência contextual idêntica no G3 em $037AE4.
+0x0359D4	0x0359D6	instrucao_remontada	continuação da instrução em $0359D2. Sequência contextual idêntica no G3 em $037BA4.
+0x035A18	0x035A1A	instrucao_remontada	continuação da instrução em $035A16. Sequência contextual idêntica no G3 em $037BE8.
+0x035A32	0x035A34	instrucao_remontada	destino direto da instrução em $035A24. Sequência contextual idêntica no G3 em $037C02.
+0x035A86	0x035A8A	instrucao_remontada	continuação da instrução em $035A82. Sequência contextual idêntica no G3 em $037C56.
+0x035B18	0x035B1A	instrucao_remontada	continuação da instrução em $035B16. Sequência contextual idêntica no G3 em $037CE8.
+0x035F2E	0x035F32	instrucao_remontada	continuação da instrução em $035F2A. Sequência contextual idêntica no G3 em $0380FE.
+0x035F32	0x035F34	instrucao_remontada	continuação da instrução recuperada em 0x035F2E. Sequência contextual idêntica no G3 em $038102.
+0x035F62	0x035F64	instrucao_remontada	continuação da instrução em $035F60. Sequência contextual idêntica no G3 em $038132.
+0x035F92	0x035F94	instrucao_remontada	continuação da instrução em $035F90. Sequência contextual idêntica no G3 em $038162.
+0x035FA2	0x035FA6	instrucao_remontada	continuação da instrução em $035F9E. Sequência contextual idêntica no G3 em $038172.
+0x035FB8	0x035FBC	instrucao_remontada	continuação da instrução em $035FB4. Sequência contextual idêntica no G3 em $038188.
+0x035FBC	0x035FBE	instrucao_remontada	continuação da instrução recuperada em 0x035FB8. Sequência contextual idêntica no G3 em $03818C.
+0x0365DC	0x0365E0	instrucao_remontada	continuação da instrução em $0365D8. Sequência contextual idêntica no G3 em $0387AC.
+0x0365E4	0x0365E6	instrucao_remontada	continuação da instrução em $0365E2. Sequência contextual idêntica no G3 em $0387B4.
+0x037C18	0x037C1E	instrucao_remontada	continuação da instrução em $037C14. Sequência contextual idêntica no G3 em $039DE8.
+0x037D7C	0x037D7E	instrucao_remontada	continuação da instrução em $037D7A. Sequência contextual idêntica no G3 em $039F4C.
+0x037DB2	0x037DB4	instrucao_remontada	continuação da instrução em $037DAE. Sequência contextual idêntica no G3 em $039F82.
+0x038038	0x03803C	instrucao_remontada	continuação da instrução em $038034. Sequência contextual idêntica no G3 em $03A208.
+0x038374	0x038376	instrucao_remontada	continuação da instrução em $038372. Sequência contextual idêntica no G3 em $03A544.
+0x03837E	0x038380	instrucao_remontada	continuação da instrução em $03837C. Sequência contextual idêntica no G3 em $03A54E.
+0x038382	0x038384	instrucao_remontada	destino direto da instrução em $03837C. Sequência contextual idêntica no G3 em $03A552.
+0x0383A4	0x0383A8	instrucao_remontada	continuação da instrução em $0383A0. Sequência contextual idêntica no G3 em $03A574.
+0x038400	0x038402	instrucao_remontada	destino direto da instrução em $0383E4. Sequência contextual idêntica no G3 em $03A5D0.
+0x0385EC	0x0385F0	instrucao_remontada	continuação da instrução em $0385E8. Sequência contextual idêntica no G3 em $03A7BC.
+0x038712	0x038716	instrucao_remontada	continuação da instrução em $03870E. Sequência contextual idêntica no G3 em $03A8E2.
+0x038766	0x03876A	instrucao_remontada	continuação da instrução em $038764. Sequência contextual idêntica no G3 em $03A936.
+0x0387E6	0x0387EC	instrucao_remontada	continuação da instrução em $0387E0. Sequência contextual idêntica no G3 em $03A9B6.
+0x0389A4	0x0389A8	instrucao_remontada	continuação da instrução em $0389A2. Sequência contextual idêntica no G3 em $03AB74.
+0x038B7C	0x038B7E	instrucao_remontada	continuação da instrução em $038B7A.
+0x038BCC	0x038BCE	instrucao_remontada	continuação da instrução em $038BCA. Sequência contextual idêntica no G3 em $03AD9C.
+0x038CE2	0x038CE4	instrucao_remontada	continuação da instrução em $038CE0. Sequência contextual idêntica no G3 em $03AEB2.
+0x038D38	0x038D3A	instrucao_remontada	continuação da instrução em $038D36. Sequência contextual idêntica no G3 em $03AF08.
+0x038DF4	0x038DF8	instrucao_remontada	continuação da instrução em $038DF0. Sequência contextual idêntica no G3 em $03AFC4.
+0x038E02	0x038E06	instrucao_remontada	continuação da instrução em $038E00. Sequência contextual idêntica no G3 em $03AFD2.
+0x038E16	0x038E1A	instrucao_remontada	continuação da instrução em $038E14. Sequência contextual idêntica no G3 em $03AFE6.
+0x03949A	0x0394A0	instrucao_remontada	continuação da instrução em $039498. Sequência contextual idêntica no G3 em $03B66A.
+0x0394AC	0x0394B2	instrucao_remontada	continuação da instrução em $0394AA. Sequência contextual idêntica no G3 em $03B67C.
+0x0396E8	0x0396EC	instrucao_remontada	continuação da instrução em $0396E6. Sequência contextual idêntica no G3 em $03B8B8.
+0x039720	0x039722	instrucao_remontada	continuação da instrução em $03971E. Sequência contextual idêntica no G3 em $03B8F0.
+0x039722	0x039726	instrucao_remontada	continuação da instrução recuperada em 0x039720. Sequência contextual idêntica no G3 em $03B8F2.
+0x03972C	0x039730	instrucao_remontada	continuação da instrução em $03972A. Sequência contextual idêntica no G3 em $03B8FC.
+0x039730	0x039734	instrucao_remontada	continuação da instrução recuperada em 0x03972C. Sequência contextual idêntica no G3 em $03B900.
+0x03973E	0x039742	instrucao_remontada	continuação da instrução em $03973C. Sequência contextual idêntica no G3 em $03B90E.
+0x039742	0x039746	instrucao_remontada	continuação da instrução recuperada em 0x03973E. Sequência contextual idêntica no G3 em $03B912.
+0x03974C	0x039752	instrucao_remontada	continuação da instrução em $039748. Sequência contextual idêntica no G3 em $03B91C.
+0x0397DC	0x0397E0	instrucao_remontada	continuação da instrução em $0397DA. Sequência contextual idêntica no G3 em $03B9AC.
+0x0397E6	0x0397EA	instrucao_remontada	continuação da instrução em $0397E4. Sequência contextual idêntica no G3 em $03B9B6.
+0x0397EA	0x0397EE	instrucao_remontada	continuação da instrução recuperada em 0x0397E6. Sequência contextual idêntica no G3 em $03B9BA.
+0x039800	0x039808	instrucao_remontada	continuação da instrução em $0397FE. Sequência contextual idêntica no G3 em $03B9D0.
+0x039808	0x03980C	instrucao_remontada	continuação da instrução recuperada em 0x039800. Sequência contextual idêntica no G3 em $03B9D8.
+0x03980C	0x039810	instrucao_remontada	continuação da instrução recuperada em 0x039808. Sequência contextual idêntica no G3 em $03B9DC.
+0x039818	0x039820	instrucao_codificada	continuação da instrução em $039816. Sequência contextual idêntica no G3 em $03B9E8.
+0x039828	0x039830	instrucao_remontada	continuação da instrução em $039826. Sequência contextual idêntica no G3 em $03B9F8.
+0x039830	0x039834	instrucao_remontada	continuação da instrução recuperada em 0x039828. Sequência contextual idêntica no G3 em $03BA00.
+0x039B5E	0x039B60	instrucao_remontada	continuação da instrução em $039B5C. Sequência contextual idêntica no G3 em $03BD2E.
+0x039BE4	0x039BE6	instrucao_remontada	continuação da instrução em $039BE0. Sequência contextual idêntica no G3 em $03BDB4.
+0x039C42	0x039C44	instrucao_remontada	continuação da instrução em $039C3E. Sequência contextual idêntica no G3 em $03BE16.
+0x039C90	0x039C92	instrucao_remontada	continuação da instrução em $039C8C. Sequência contextual idêntica no G3 em $03BE64.
+0x039D08	0x039D0A	instrucao_remontada	continuação da instrução em $039D04.
+0x039D40	0x039D42	instrucao_remontada	continuação da instrução em $039D3C. Sequência contextual idêntica no G3 em $03BF10.
+0x039D9E	0x039DA2	instrucao_codificada	continuação da instrução em $039D9C.
+0x039EC6	0x039EC8	instrucao_remontada	continuação da instrução em $039EC2. Sequência contextual idêntica no G3 em $03C054.
+0x03A2E0	0x03A2E2	instrucao_remontada	continuação da instrução em $03A2DE.
+0x03A318	0x03A31A	instrucao_remontada	destino direto da instrução em $03A312. Sequência contextual idêntica no G3 em $03C630.
+0x03A33E	0x03A340	instrucao_remontada	continuação da instrução em $03A33C.
+0x03A34E	0x03A350	instrucao_remontada	continuação da instrução em $03A34C.
+0x03A382	0x03A384	instrucao_remontada	continuação da instrução em $03A380.
+0x03A38C	0x03A38E	instrucao_remontada	continuação da instrução em $03A38A. Sequência contextual idêntica no G3 em $03C6B0.
+0x03A3BC	0x03A3BE	instrucao_remontada	continuação da instrução em $03A3BA.
+0x03A3EC	0x03A3EE	instrucao_remontada	continuação da instrução em $03A3EA.
+0x03A584	0x03A586	instrucao_remontada	destino direto da instrução em $03A580.
+0x03A59A	0x03A59C	instrucao_remontada	continuação da instrução em $03A594.
+0x03A5BA	0x03A5BC	instrucao_remontada	continuação da instrução em $03A5B4.
+0x03A5FC	0x03A5FE	instrucao_remontada	continuação da instrução em $03A5F6.
+0x03A61A	0x03A620	instrucao_remontada	continuação da instrução em $03A616.
+0x03A64E	0x03A650	instrucao_remontada	continuação da instrução em $03A648.
+0x03A6DA	0x03A6DC	instrucao_remontada	continuação da instrução em $03A6D4.
+0x03A70A	0x03A70C	instrucao_remontada	continuação da instrução em $03A708.
+0x03A734	0x03A736	instrucao_remontada	continuação da instrução em $03A72E.
+0x03A752	0x03A758	instrucao_codificada	continuação da instrução em $03A74E. Sequência contextual idêntica no G3 em $03CB50.
+0x03A7D8	0x03A7DA	instrucao_remontada	continuação da instrução em $03A7D2.
+0x03A85A	0x03A85C	instrucao_remontada	continuação da instrução em $03A854.
+0x03A880	0x03A882	instrucao_remontada	continuação da instrução em $03A87A.
+0x03A88C	0x03A88E	instrucao_remontada	continuação da instrução em $03A88A.
+0x03A8BA	0x03A8BC	instrucao_remontada	continuação da instrução em $03A8B4.
+0x03A8D8	0x03A8DE	instrucao_codificada	continuação da instrução em $03A8D4. Sequência contextual idêntica no G3 em $03CD16.
+0x03A94C	0x03A94E	instrucao_remontada	continuação da instrução em $03A946.
+0x03A974	0x03A976	instrucao_remontada	continuação da instrução em $03A96E.
+0x03A988	0x03A98A	instrucao_remontada	continuação da instrução em $03A982.
+0x03A9F2	0x03A9F4	instrucao_remontada	continuação da instrução em $03A9EC.
+0x03AA1C	0x03AA1E	instrucao_remontada	continuação da instrução em $03AA16.
+0x03AAC6	0x03AAC8	instrucao_remontada	continuação da instrução em $03AAC0.
+0x03AADE	0x03AAE0	instrucao_remontada	continuação da instrução em $03AAD8.
+0x03AAEE	0x03AAF0	instrucao_remontada	continuação da instrução em $03AAE8.
+0x03AB28	0x03AB2A	instrucao_remontada	continuação da instrução em $03AB22.
+0x03AB8A	0x03AB8C	instrucao_remontada	continuação da instrução em $03AB84.
+0x03AB9C	0x03AB9E	instrucao_remontada	continuação da instrução em $03AB96.
+0x03ABDE	0x03ABE0	instrucao_remontada	continuação da instrução em $03ABD8.
+0x03AC02	0x03AC04	instrucao_remontada	continuação da instrução em $03AC00.
+0x03AC1E	0x03AC24	instrucao_remontada	continuação da instrução em $03AC1C.
+0x03AC32	0x03AC38	instrucao_remontada	continuação da instrução em $03AC2E.
+0x03AC46	0x03AC48	instrucao_remontada	continuação da instrução em $03AC40.
+0x03AC4E	0x03AC54	instrucao_remontada	continuação da instrução em $03AC4C.
+0x03AC62	0x03AC68	instrucao_remontada	continuação da instrução em $03AC60. Sequência contextual idêntica no G3 em $03D0F2.
+0x03ACB4	0x03ACBA	instrucao_remontada	continuação da instrução em $03ACB2. Sequência contextual idêntica no G3 em $03D14E.
+0x03ACBE	0x03ACC4	instrucao_remontada	continuação da instrução em $03ACBC. Sequência contextual idêntica no G3 em $03D158.
+0x03ACF0	0x03ACF6	instrucao_remontada	continuação da instrução em $03ACEC.
+0x03AD16	0x03AD18	instrucao_remontada	continuação da instrução em $03AD10.
+0x03AD8C	0x03AD8E	instrucao_remontada	continuação da instrução em $03AD86.
+0x03ADD4	0x03ADD6	instrucao_remontada	continuação da instrução em $03ADCE.
+0x03AE02	0x03AE04	instrucao_remontada	continuação da instrução em $03AE00.
+0x03AE28	0x03AE2A	instrucao_remontada	continuação da instrução em $03AE26.
+0x03AE4C	0x03AE4E	instrucao_remontada	continuação da instrução em $03AE4A. Sequência contextual idêntica no G3 em $03D324.
+0x03AF24	0x03AF26	instrucao_remontada	continuação da instrução em $03AF22.
+0x03AF70	0x03AF72	instrucao_remontada	continuação da instrução em $03AF6A.
+0x03AF9E	0x03AFA0	instrucao_remontada	continuação da instrução em $03AF98.
+0x03AFB0	0x03AFB2	instrucao_remontada	continuação da instrução em $03AFAA.
+0x03AFEA	0x03AFEC	instrucao_remontada	continuação da instrução em $03AFE4.
+0x03B012	0x03B014	instrucao_remontada	continuação da instrução em $03B00C.
+0x03B028	0x03B02E	instrucao_codificada	continuação da instrução em $03B024. Sequência contextual idêntica no G3 em $03D540.
+0x03B06A	0x03B06C	instrucao_remontada	continuação da instrução em $03B068. Sequência contextual idêntica no G3 em $03D58A.
+0x03B0A0	0x03B0A2	instrucao_remontada	continuação da instrução em $03B09A.
+0x03B0C4	0x03B0C6	instrucao_remontada	continuação da instrução em $03B0BE.
+0x03B0D0	0x03B0D6	instrucao_codificada	continuação da instrução em $03B0CC. Sequência contextual idêntica no G3 em $03D5FE.
+0x03B172	0x03B174	instrucao_remontada	continuação da instrução em $03B16C.
+0x03B186	0x03B188	instrucao_remontada	continuação da instrução em $03B180.
+0x03B198	0x03B19A	instrucao_remontada	continuação da instrução em $03B192.
+0x03B21A	0x03B21C	instrucao_remontada	continuação da instrução em $03B214.
+0x03B280	0x03B282	instrucao_remontada	continuação da instrução em $03B27A.
+0x03B296	0x03B298	instrucao_remontada	continuação da instrução em $03B290.
+0x03B2A2	0x03B2A4	instrucao_remontada	continuação da instrução em $03B2A0.
+0x03B2BE	0x03B2C4	instrucao_remontada	continuação da instrução em $03B2BC.
+0x03B2E0	0x03B2E2	instrucao_remontada	continuação da instrução em $03B2DA.
+0x03B31E	0x03B324	instrucao_remontada	continuação da instrução em $03B31C. Sequência contextual idêntica no G3 em $03D89E.
+0x03B33A	0x03B33C	instrucao_remontada	destino direto da instrução em $03B312.
+0x03B38A	0x03B38C	instrucao_remontada	continuação da instrução em $03B384.
+0x03B39E	0x03B3A0	instrucao_remontada	continuação da instrução em $03B398.
+0x03B4C0	0x03B4C2	instrucao_remontada	continuação da instrução em $03B4BE. Sequência contextual idêntica no G3 em $03DA90.
+0x03B540	0x03B542	instrucao_remontada	continuação da instrução em $03B53E. Sequência contextual idêntica no G3 em $03DB20.
+0x03B578	0x03B57A	instrucao_remontada	continuação da instrução em $03B572.
+0x03B5B2	0x03B5B4	instrucao_remontada	continuação da instrução em $03B5AC.
+0x03B608	0x03B60A	instrucao_remontada	continuação da instrução em $03B602.
+0x03B612	0x03B614	instrucao_remontada	continuação da instrução em $03B610.
+0x03B650	0x03B652	instrucao_remontada	continuação da instrução em $03B64A.
+0x03B6C6	0x03B6C8	instrucao_remontada	continuação da instrução em $03B6C0.
+0x03B6EA	0x03B6EC	instrucao_remontada	continuação da instrução em $03B6E4.
+0x03B746	0x03B748	instrucao_remontada	continuação da instrução em $03B740.
+0x03B75E	0x03B760	instrucao_remontada	continuação da instrução em $03B758.
+0x03B7A2	0x03B7A4	instrucao_remontada	continuação da instrução em $03B79C.
+0x03B80E	0x03B810	instrucao_remontada	continuação da instrução em $03B808.
+0x03B836	0x03B838	instrucao_remontada	continuação da instrução em $03B830.
+0x03B84E	0x03B850	instrucao_remontada	continuação da instrução em $03B848.
+0x03B890	0x03B892	instrucao_remontada	continuação da instrução em $03B88A.
+0x03B8F2	0x03B8F4	instrucao_remontada	continuação da instrução em $03B8EC.
+0x03B916	0x03B918	instrucao_remontada	continuação da instrução em $03B910.
+0x03B92E	0x03B930	instrucao_remontada	continuação da instrução em $03B928.
+0x03B970	0x03B972	instrucao_remontada	continuação da instrução em $03B96A.
+0x03B9C2	0x03B9C4	instrucao_remontada	continuação da instrução em $03B9BC.
+0x03B9E6	0x03B9E8	instrucao_remontada	continuação da instrução em $03B9E0.
+0x03B9FE	0x03BA00	instrucao_remontada	continuação da instrução em $03B9F8.
+0x03BA40	0x03BA42	instrucao_remontada	continuação da instrução em $03BA3A.
+0x03BA92	0x03BA94	instrucao_remontada	continuação da instrução em $03BA8C.
+0x03BAD6	0x03BAD8	instrucao_remontada	continuação da instrução em $03BAD0.
+0x03BAEE	0x03BAF0	instrucao_remontada	continuação da instrução em $03BAE8.
+0x03BB00	0x03BB02	instrucao_remontada	continuação da instrução em $03BAFA.
+0x03BB42	0x03BB44	instrucao_remontada	continuação da instrução em $03BB3C.
+0x03BB6C	0x03BB6E	instrucao_remontada	continuação da instrução em $03BB66.
+0x03BB74	0x03BB7A	instrucao_remontada	continuação da instrução em $03BB72.
+0x03BB88	0x03BB8E	instrucao_remontada	continuação da instrução em $03BB86.
+0x03BBE8	0x03BBEE	instrucao_remontada	continuação da instrução em $03BBE4. Sequência contextual idêntica no G3 em $03E2E4.
+0x03BC36	0x03BC38	instrucao_remontada	continuação da instrução em $03BC30.
+0x03BC4E	0x03BC50	instrucao_remontada	continuação da instrução em $03BC48.
+0x03BC98	0x03BC9A	instrucao_remontada	continuação da instrução em $03BC92.
+0x03BCC2	0x03BCC4	instrucao_remontada	continuação da instrução em $03BCBC.
+0x03BCCA	0x03BCD0	instrucao_remontada	continuação da instrução em $03BCC8.
+0x03BCDE	0x03BCE4	instrucao_remontada	continuação da instrução em $03BCDC.
+0x03BD24	0x03BD2A	instrucao_remontada	continuação da instrução em $03BD20. Sequência contextual idêntica no G3 em $03E448.
+0x03BD52	0x03BD54	instrucao_remontada	continuação da instrução em $03BD4C.
+0x03BD8E	0x03BD90	instrucao_remontada	continuação da instrução em $03BD88.
+0x03BDA2	0x03BDA4	instrucao_remontada	continuação da instrução em $03BD9C.
+0x03BDB2	0x03BDB4	instrucao_remontada	continuação da instrução em $03BDAC.
+0x03BE18	0x03BE1A	instrucao_remontada	continuação da instrução em $03BE12.
+0x03BE66	0x03BE68	instrucao_remontada	continuação da instrução em $03BE60.
+0x03BE7C	0x03BE7E	instrucao_remontada	continuação da instrução em $03BE76.
+0x03BEBA	0x03BEBC	instrucao_remontada	continuação da instrução em $03BEB4.
+0x03BEE6	0x03BEE8	instrucao_remontada	continuação da instrução em $03BEE0.
+0x03BF16	0x03BF18	instrucao_remontada	continuação da instrução em $03BF10.
+0x03BF2E	0x03BF30	instrucao_remontada	continuação da instrução em $03BF28.
+0x03BF6C	0x03BF6E	instrucao_remontada	continuação da instrução em $03BF66.
+0x03BFA8	0x03BFAA	instrucao_remontada	continuação da instrução em $03BFA2.
+0x03C09A	0x03C09C	instrucao_remontada	continuação da instrução em $03C094.
+0x03C0B2	0x03C0B4	instrucao_remontada	continuação da instrução em $03C0AC.
+0x03C0F6	0x03C0F8	instrucao_remontada	continuação da instrução em $03C0F0.
+0x03C1E6	0x03C1E8	instrucao_remontada	continuação da instrução em $03C1E0.
+0x03C23A	0x03C240	instrucao_remontada	continuação da instrução em $03C238.
+0x03C28E	0x03C294	instrucao_remontada	continuação da instrução em $03C28C. Sequência contextual idêntica no G3 em $03EAAE.
+0x03C4BA	0x03C4C0	instrucao_remontada	continuação da instrução em $03C4B6. Sequência contextual idêntica no G3 em $03ED0A.
+0x03C7FC	0x03C802	instrucao_remontada	continuação da instrução em $03C7FA. Sequência contextual idêntica no G3 em $03F04C.
+0x03C812	0x03C818	instrucao_remontada	continuação da instrução em $03C80C. Sequência contextual idêntica no G3 em $03F062.
+0x03C986	0x03C98C	instrucao_remontada	continuação da instrução em $03C984. Sequência contextual idêntica no G3 em $03F1D6.
+0x03C9E0	0x03C9E6	instrucao_remontada	continuação da instrução em $03C9DE. Sequência contextual idêntica no G3 em $03F230.
+0x03CADC	0x03CADE	instrucao_remontada	continuação da instrução em $03CADA.
+0x03CB28	0x03CB2A	instrucao_remontada	continuação da instrução em $03CB26.
+0x03CBA8	0x03CBAA	instrucao_remontada	continuação da instrução em $03CBA6.
+0x03CC1E	0x03CC20	instrucao_remontada	continuação da instrução em $03CC1C.
+0x03CC2A	0x03CC30	instrucao_remontada	continuação da instrução em $03CC28.
+0x03CC70	0x03CC76	instrucao_remontada	continuação da instrução em $03CC6C. Sequência contextual idêntica no G3 em $03F4C0.
+0x03CD3E	0x03CD44	instrucao_remontada	continuação da instrução em $03CD3C.
+0x03CD8C	0x03CD92	instrucao_remontada	continuação da instrução em $03CD8A. Sequência contextual idêntica no G3 em $03F5E0.
+0x03CDEE	0x03CDF4	instrucao_remontada	continuação da instrução em $03CDEC. Sequência contextual idêntica no G3 em $03F642.
+0x03CF9E	0x03CFA4	instrucao_remontada	continuação da instrução em $03CF9C. Sequência contextual idêntica no G3 em $03F7EE.
+0x03CFA4	0x03CFAA	instrucao_remontada	continuação da instrução recuperada em 0x03CF9E. Sequência contextual idêntica no G3 em $03F7F4.
+0x03D008	0x03D00E	instrucao_remontada	continuação da instrução em $03D006. Sequência contextual idêntica no G3 em $03F858.
+0x03D062	0x03D068	instrucao_remontada	continuação da instrução em $03D060. Sequência contextual idêntica no G3 em $03F8B2.
+0x03D068	0x03D06E	instrucao_remontada	continuação da instrução recuperada em 0x03D062. Sequência contextual idêntica no G3 em $03F8B8.
+0x03D094	0x03D09A	instrucao_remontada	continuação da instrução em $03D092. Sequência contextual idêntica no G3 em $03F8E4.
+0x03D0EC	0x03D0F2	instrucao_remontada	continuação da instrução em $03D0EA. Sequência contextual idêntica no G3 em $03F93C.
+0x03D11A	0x03D120	instrucao_remontada	continuação da instrução em $03D116. Sequência contextual idêntica no G3 em $03F96A.
+0x03D2A4	0x03D2AA	instrucao_remontada	continuação da instrução em $03D2A2. Sequência contextual idêntica no G3 em $03FAF4.
+0x03D2DE	0x03D2E0	instrucao_remontada	continuação da instrução em $03D2DA. Sequência contextual idêntica no G3 em $03FB2E.
+0x03D4C4	0x03D4CA	instrucao_remontada	continuação da instrução em $03D4C2. Sequência contextual idêntica no G3 em $03FD14.
+0x03D7AA	0x03D7B0	instrucao_codificada	continuação da instrução em $03D7A8. Sequência contextual idêntica no G3 em $03FFFA.
+0x03D7E6	0x03D7E8	instrucao_remontada	continuação da instrução em $03D7E4. Sequência contextual idêntica no G3 em $040046.
+0x03D7F8	0x03D7FE	instrucao_remontada	continuação da instrução em $03D7F6. Sequência contextual idêntica no G3 em $040058.
+0x03D818	0x03D81A	instrucao_remontada	continuação da instrução em $03D816. Sequência contextual idêntica no G3 em $040078.
+0x03D834	0x03D83A	instrucao_remontada	continuação da instrução em $03D832. Sequência contextual idêntica no G3 em $040094.
+0x03DA46	0x03DA4C	instrucao_remontada	continuação da instrução em $03DA44.
+0x03DBFC	0x03DC02	instrucao_remontada	continuação da instrução em $03DBF6. Sequência contextual idêntica no G3 em $0405AC.
+0x03DD62	0x03DD68	instrucao_remontada	continuação da instrução em $03DD5C.
+0x03DF1C	0x03DF22	instrucao_remontada	continuação da instrução em $03DF1A. Sequência contextual idêntica no G3 em $04074C.
+0x03E04E	0x03E054	instrucao_remontada	continuação da instrução em $03E04C. Sequência contextual idêntica no G3 em $04088E.
+0x03E068	0x03E06E	instrucao_remontada	continuação da instrução em $03E066. Sequência contextual idêntica no G3 em $0408A8.
+0x03E0D8	0x03E0DE	instrucao_remontada	continuação da instrução em $03E0D6. Sequência contextual idêntica no G3 em $040928.
+0x03E160	0x03E166	instrucao_remontada	continuação da instrução em $03E15C. Sequência contextual idêntica no G3 em $0409D0.
+0x03E1A6	0x03E1AC	instrucao_remontada	continuação da instrução em $03E1A4. Sequência contextual idêntica no G3 em $040A16.
+0x03E4FE	0x03E504	instrucao_remontada	continuação da instrução em $03E4FC. Sequência contextual idêntica no G3 em $040D5E.
+0x03E51A	0x03E520	instrucao_remontada	continuação da instrução em $03E518. Sequência contextual idêntica no G3 em $040D7A.
+0x03E5AA	0x03E5B0	instrucao_remontada	continuação da instrução em $03E5A8. Sequência contextual idêntica no G3 em $040E1A.
+0x03E74E	0x03E754	instrucao_codificada	continuação da instrução em $03E74C. Sequência contextual idêntica no G3 em $040FFE.
+0x03E754	0x03E756	instrucao_remontada	continuação da instrução recuperada em 0x03E74E. Sequência contextual idêntica no G3 em $041004.
+0x03E762	0x03E764	instrucao_remontada	continuação da instrução em $03E760. Sequência contextual idêntica no G3 em $041012.
+0x03E7E8	0x03E7EA	instrucao_remontada	continuação da instrução em $03E7E6.
+0x03E7F4	0x03E7FA	instrucao_remontada	continuação da instrução em $03E7F2. Sequência contextual idêntica no G3 em $0410A8.
+0x03E838	0x03E83E	instrucao_remontada	continuação da instrução em $03E836. Sequência contextual idêntica no G3 em $0410EC.
+0x03E86A	0x03E870	instrucao_remontada	continuação da instrução em $03E868. Sequência contextual idêntica no G3 em $04111E.
+0x03E8EC	0x03E8EE	instrucao_remontada	continuação da instrução em $03E8EA. Sequência contextual idêntica no G3 em $0411AC.
+0x03E8FA	0x03E8FC	instrucao_remontada	continuação da instrução em $03E8F8. Sequência contextual idêntica no G3 em $0411BA.
+0x03EB60	0x03EB66	instrucao_remontada	continuação da instrução em $03EB5C. Sequência contextual idêntica no G3 em $041498.
+0x03EB6C	0x03EB72	instrucao_remontada	continuação da instrução em $03EB68. Sequência contextual idêntica no G3 em $0414A4.
+0x03EC02	0x03EC08	instrucao_remontada	continuação da instrução em $03EBFE.
+0x03EC56	0x03EC5C	instrucao_remontada	continuação da instrução em $03EC54. Sequência contextual idêntica no G3 em $0415A2.
+0x03EC90	0x03EC92	instrucao_remontada	continuação da instrução em $03EC8E. Sequência contextual idêntica no G3 em $0415F4.
+0x03ECAE	0x03ECB0	instrucao_remontada	continuação da instrução em $03ECAC. Sequência contextual idêntica no G3 em $041612.
+0x03ECB4	0x03ECBA	instrucao_remontada	continuação da instrução em $03ECB2. Sequência contextual idêntica no G3 em $041618.
+0x03ECBE	0x03ECC4	instrucao_remontada	continuação da instrução em $03ECBC. Sequência contextual idêntica no G3 em $041622.
+0x03ECEC	0x03ECF2	instrucao_remontada	continuação da instrução em $03ECEA. Sequência contextual idêntica no G3 em $041650.
+0x03ED16	0x03ED18	instrucao_remontada	continuação da instrução em $03ED14. Sequência contextual idêntica no G3 em $041686.
+0x03EDEA	0x03EDEC	instrucao_remontada	continuação da instrução em $03EDE8. Sequência contextual idêntica no G3 em $04175A.
+0x03EEA0	0x03EEA2	instrucao_remontada	continuação da instrução em $03EE9E. Sequência contextual idêntica no G3 em $041810.
+0x03F004	0x03F00A	instrucao_remontada	continuação da instrução em $03F000. Sequência contextual idêntica no G3 em $0419A4.
+0x03F016	0x03F01C	instrucao_remontada	continuação da instrução em $03F014. Sequência contextual idêntica no G3 em $0419B6.
+0x03F15E	0x03F164	instrucao_remontada	continuação da instrução em $03F15C.
+0x03F192	0x03F198	instrucao_remontada	continuação da instrução em $03F190.
+0x03F1A4	0x03F1AA	instrucao_remontada	continuação da instrução em $03F1A2.
+0x03F212	0x03F218	instrucao_remontada	continuação da instrução em $03F210.
+0x03F224	0x03F22A	instrucao_remontada	continuação da instrução em $03F222.
+0x03F620	0x03F622	instrucao_remontada	continuação da instrução em $03F61E. Sequência contextual idêntica no G3 em $042200.
+0x03F640	0x03F642	instrucao_remontada	continuação da instrução em $03F63E. Sequência contextual idêntica no G3 em $042220.
+0x03F9E0	0x03F9E2	instrucao_remontada	continuação da instrução em $03F9DC. Sequência contextual idêntica no G3 em $045180.
+0x03FA80	0x03FA82	instrucao_remontada	continuação da instrução em $03FA7C. Sequência contextual idêntica no G3 em $045220.
+0x03FB2A	0x03FB2C	instrucao_remontada	continuação da instrução em $03FB26. Sequência contextual idêntica no G3 em $0452CA.
+0x03FBA8	0x03FBAA	instrucao_remontada	continuação da instrução em $03FBA4. Sequência contextual idêntica no G3 em $045348.
+0x03FE02	0x03FE04	instrucao_remontada	destino direto da instrução em $03FDFC. Sequência contextual idêntica no G3 em $0455A2.
+0x04000A	0x04000C	instrucao_remontada	continuação da instrução em $040006. Sequência contextual idêntica no G3 em $0457AA.
+0x040030	0x040032	instrucao_remontada	destino direto da instrução em $040014.
+0x0400CA	0x0400CC	instrucao_remontada	continuação da instrução em $0400C8. Sequência contextual idêntica no G3 em $04586A.
+0x040130	0x040132	instrucao_remontada	continuação da instrução em $04012E. Sequência contextual idêntica no G3 em $0458D0.
+0x040138	0x04013A	instrucao_remontada	destino direto da instrução em $04012E. Sequência contextual idêntica no G3 em $0458D8.
+0x040176	0x040178	instrucao_remontada	destino direto da instrução em $03FFAE. Sequência contextual idêntica no G3 em $045916.
+0x0401DC	0x0401DE	instrucao_remontada	continuação da instrução em $0401D8. Sequência contextual idêntica no G3 em $04597C.
+0x0401DE	0x0401E0	instrucao_remontada	continuação da instrução recuperada em 0x0401DC. Sequência contextual idêntica no G3 em $04597E.
+0x0401F4	0x0401F6	instrucao_remontada	destino direto da instrução em $0401EA. Sequência contextual idêntica no G3 em $045994.
+0x04020E	0x040210	instrucao_remontada	destino direto da instrução em $0401F8. Sequência contextual idêntica no G3 em $0459AE.
+0x040218	0x04021A	instrucao_remontada	continuação da instrução em $040216. Sequência contextual idêntica no G3 em $0459B8.
+0x0402EA	0x0402EC	instrucao_remontada	continuação da instrução em $0402E8. Sequência contextual idêntica no G3 em $045A8A.
+0x0403B6	0x0403BA	instrucao_remontada	continuação da instrução em $0403B2. Sequência contextual idêntica no G3 em $045B56.
+0x0403FA	0x0403FE	instrucao_remontada	continuação da instrução em $0403F6. Sequência contextual idêntica no G3 em $045B9A.
+0x040416	0x040418	instrucao_remontada	continuação da instrução em $040410. Sequência contextual idêntica no G3 em $045BB6.
+0x0404AC	0x0404AE	instrucao_remontada	continuação da instrução em $0404A8. Sequência contextual idêntica no G3 em $045C4C.
+0x040582	0x040584	instrucao_remontada	destino direto da instrução em $040540. Sequência contextual idêntica no G3 em $045D22.
+0x040592	0x040598	instrucao_codificada	continuação da instrução em $040590. Sequência contextual idêntica no G3 em $045D32.
+0x0406BA	0x0406BC	instrucao_remontada	continuação da instrução em $0406B8.
+0x040716	0x040718	instrucao_remontada	continuação da instrução em $040714.
+0x040748	0x04074A	instrucao_remontada	continuação da instrução em $040744. Sequência contextual idêntica no G3 em $045EE8.
+0x0407C0	0x0407C6	instrucao_remontada	continuação da instrução em $0407BE. Sequência contextual idêntica no G3 em $045F60.
+0x0409A0	0x0409A2	instrucao_remontada	continuação da instrução em $04099C. Sequência contextual idêntica no G3 em $046140.
+0x040A0E	0x040A10	instrucao_remontada	continuação da instrução em $040A0C. Sequência contextual idêntica no G3 em $0461AE.
+0x040A48	0x040A4E	instrucao_remontada	continuação da instrução em $040A46. Sequência contextual idêntica no G3 em $0461E8.
+0x040A88	0x040A8A	instrucao_remontada	continuação da instrução em $040A84. Sequência contextual idêntica no G3 em $046228.
+0x040AC4	0x040AC6	instrucao_remontada	continuação da instrução em $040AC0. Sequência contextual idêntica no G3 em $046264.
+0x040B90	0x040B92	instrucao_remontada	continuação da instrução em $040B8A.
+0x040CE0	0x040CE2	instrucao_remontada	continuação da instrução em $040CDE.
+0x040DB8	0x040DBA	instrucao_remontada	continuação da instrução em $040DB6.
+0x040E6E	0x040E70	instrucao_remontada	continuação da instrução em $040E6C.
+0x040ECC	0x040ECE	instrucao_remontada	continuação da instrução em $040EC8.
+0x040F10	0x040F12	instrucao_remontada	continuação da instrução em $040F0C. Sequência contextual idêntica no G3 em $046690.
+0x040F58	0x040F5A	instrucao_remontada	continuação da instrução em $040F54. Sequência contextual idêntica no G3 em $0466D8.
+0x0410C0	0x0410C2	instrucao_remontada	continuação da instrução em $0410BC. Sequência contextual idêntica no G3 em $046840.
+0x041114	0x04111A	instrucao_codificada	continuação da instrução em $041112. Sequência contextual idêntica no G3 em $046894.
+0x041154	0x04115A	instrucao_codificada	continuação da instrução em $041152. Sequência contextual idêntica no G3 em $0468D4.
+0x041198	0x04119A	instrucao_remontada	continuação da instrução em $041196. Sequência contextual idêntica no G3 em $046918.
+0x0411CC	0x0411CE	instrucao_remontada	continuação da instrução em $0411C8. Sequência contextual idêntica no G3 em $04694C.
+0x0411DC	0x0411DE	instrucao_remontada	continuação da instrução em $0411D8.
+0x041294	0x041296	instrucao_remontada	destino direto da instrução em $04128A. Sequência contextual idêntica no G3 em $046A14.
+0x0412BE	0x0412C2	instrucao_remontada	continuação da instrução em $0412BC. Sequência contextual idêntica no G3 em $046A3E.
+0x041334	0x041336	instrucao_remontada	continuação da instrução em $041332. Sequência contextual idêntica no G3 em $046AB4.
+0x041382	0x041388	instrucao_remontada	continuação da instrução em $04137E. Sequência contextual idêntica no G3 em $046B02.
+0x041396	0x041398	instrucao_remontada	continuação da instrução em $041392. Sequência contextual idêntica no G3 em $046B16.
+0x041406	0x041408	instrucao_remontada	continuação da instrução em $041402. Sequência contextual idêntica no G3 em $046B86.
+0x041520	0x041522	instrucao_remontada	continuação da instrução em $04151C.
+0x041766	0x041768	instrucao_remontada	continuação da instrução em $041762. Sequência contextual idêntica no G3 em $046EF6.
+0x04176E	0x041770	instrucao_remontada	continuação da instrução em $04176C. Sequência contextual idêntica no G3 em $046EFE.
+0x041944	0x041946	instrucao_remontada	continuação da instrução em $041940. Sequência contextual idêntica no G3 em $0470D4.
+0x041A5A	0x041A5C	instrucao_remontada	continuação da instrução em $041A56. Sequência contextual idêntica no G3 em $0471EA.
+0x041E30	0x041E32	instrucao_remontada	continuação da instrução em $041E2E. Sequência contextual idêntica no G3 em $0475C0.
+0x041F1A	0x041F1C	instrucao_remontada	continuação da instrução em $041F18. Sequência contextual idêntica no G3 em $0476AA.
+0x041F30	0x041F32	instrucao_remontada	continuação da instrução em $041F2E. Sequência contextual idêntica no G3 em $0476C0.
+0x041F4E	0x041F52	instrucao_remontada	continuação da instrução em $041F4A. Sequência contextual idêntica no G3 em $0476DE.
+0x041F68	0x041F6A	instrucao_remontada	continuação da instrução em $041F66. Sequência contextual idêntica no G3 em $0476F8.
+0x041F80	0x041F82	instrucao_remontada	continuação da instrução em $041F7E. Sequência contextual idêntica no G3 em $047710.
+0x042018	0x04201E	instrucao_remontada	continuação da instrução em $042012. Sequência contextual idêntica no G3 em $0477A8.
+0x042020	0x042024	instrucao_remontada	continuação da instrução em $04201E. Sequência contextual idêntica no G3 em $0477B0.
+0x042054	0x042056	instrucao_remontada	continuação da instrução em $042052. Sequência contextual idêntica no G3 em $0477E4.
+0x042062	0x042064	instrucao_remontada	continuação da instrução em $042060. Sequência contextual idêntica no G3 em $0477F2.
+0x04206E	0x042070	instrucao_remontada	continuação da instrução em $04206C. Sequência contextual idêntica no G3 em $0477FE.
+0x0420E4	0x0420E6	instrucao_remontada	continuação da instrução em $0420E2. Sequência contextual idêntica no G3 em $047874.
+0x042148	0x04214C	instrucao_remontada	continuação da instrução em $042144. Sequência contextual idêntica no G3 em $0478D8.
+0x04224A	0x04224C	instrucao_remontada	continuação da instrução em $042248. Sequência contextual idêntica no G3 em $0479DA.
+0x042278	0x04227A	instrucao_remontada	continuação da instrução em $042276. Sequência contextual idêntica no G3 em $047A08.
+0x0422A8	0x0422AA	instrucao_remontada	continuação da instrução em $0422A6. Sequência contextual idêntica no G3 em $047A38.
+0x0422F6	0x0422FA	instrucao_remontada	continuação da instrução em $0422F4. Sequência contextual idêntica no G3 em $047A86.
+0x0423D8	0x0423DA	instrucao_remontada	continuação da instrução em $0423D4. Sequência contextual idêntica no G3 em $047B68.
+0x042466	0x042468	instrucao_remontada	continuação da instrução em $042462. Sequência contextual idêntica no G3 em $047BF6.
+0x0424A4	0x0424A6	instrucao_remontada	continuação da instrução em $0424A0. Sequência contextual idêntica no G3 em $047C34.
+0x0424E2	0x0424E4	instrucao_remontada	continuação da instrução em $0424E0. Sequência contextual idêntica no G3 em $047C72.
+0x042522	0x042524	instrucao_remontada	continuação da instrução em $04251E. Sequência contextual idêntica no G3 em $047CB2.
+0x042570	0x042574	instrucao_remontada	continuação da instrução em $04256C. Sequência contextual idêntica no G3 em $047D00.
+0x042574	0x042576	instrucao_remontada	continuação da instrução recuperada em 0x042570. Sequência contextual idêntica no G3 em $047D04.
+0x0425FA	0x0425FC	instrucao_remontada	continuação da instrução em $0425F6. Sequência contextual idêntica no G3 em $047D8A.
+0x042644	0x042646	instrucao_remontada	continuação da instrução em $042640. Sequência contextual idêntica no G3 em $047DD4.
+0x0426AE	0x0426B0	instrucao_remontada	continuação da instrução em $0426AA. Sequência contextual idêntica no G3 em $047E3E.
+0x0426CC	0x0426CE	instrucao_remontada	continuação da instrução em $0426C8. Sequência contextual idêntica no G3 em $047E5C.
+0x04272A	0x04272C	instrucao_remontada	continuação da instrução em $042726. Sequência contextual idêntica no G3 em $047EBA.
+0x042836	0x042838	instrucao_remontada	continuação da instrução em $042834. Sequência contextual idêntica no G3 em $047FC6.
+0x04283A	0x04283C	instrucao_remontada	destino direto da instrução em $042834. Sequência contextual idêntica no G3 em $047FCA.
+0x042874	0x042876	instrucao_remontada	continuação da instrução em $042872. Sequência contextual idêntica no G3 em $048004.
+0x0428D0	0x0428D2	instrucao_remontada	continuação da instrução em $0428CC. Sequência contextual idêntica no G3 em $048060.
+0x0428F4	0x0428F6	instrucao_remontada	continuação da instrução em $0428F0. Sequência contextual idêntica no G3 em $048084.
+0x042972	0x042974	instrucao_remontada	continuação da instrução em $04296E. Sequência contextual idêntica no G3 em $048102.
+0x04298C	0x04298E	instrucao_remontada	continuação da instrução em $042988. Sequência contextual idêntica no G3 em $04811C.
+0x0429AC	0x0429AE	instrucao_remontada	continuação da instrução em $0429AA. Sequência contextual idêntica no G3 em $04813C.
+0x042A44	0x042A46	instrucao_remontada	continuação da instrução em $042A40. Sequência contextual idêntica no G3 em $0481D4.
+0x042A5E	0x042A60	instrucao_remontada	continuação da instrução em $042A5C. Sequência contextual idêntica no G3 em $0481EE.
+0x042A66	0x042A68	instrucao_remontada	continuação da instrução em $042A64. Sequência contextual idêntica no G3 em $0481F6.
+0x042B8A	0x042B8C	instrucao_remontada	continuação da instrução em $042B86.
+0x042CD8	0x042CDA	instrucao_remontada	continuação da instrução em $042CD4. Sequência contextual idêntica no G3 em $048508.
+0x042D34	0x042D36	instrucao_remontada	continuação da instrução em $042D30. Sequência contextual idêntica no G3 em $048564.
+0x042DA0	0x042DA2	instrucao_remontada	continuação da instrução em $042D9C. Sequência contextual idêntica no G3 em $0485D0.
+0x042E3A	0x042E3E	instrucao_remontada	continuação da instrução em $042E36. Sequência contextual idêntica no G3 em $04866A.
+0x042E3E	0x042E40	instrucao_remontada	continuação da instrução recuperada em 0x042E3A. Sequência contextual idêntica no G3 em $04866E.
+0x042E82	0x042E84	instrucao_remontada	continuação da instrução em $042E7E. Sequência contextual idêntica no G3 em $0486B2.
+0x042EBC	0x042EBE	instrucao_remontada	continuação da instrução em $042EB8.
+0x042F42	0x042F44	instrucao_remontada	continuação da instrução em $042F3E. Sequência contextual idêntica no G3 em $048772.
+0x042F7A	0x042F7C	instrucao_remontada	continuação da instrução em $042F76. Sequência contextual idêntica no G3 em $0487AA.
+0x0430B6	0x0430B8	instrucao_remontada	continuação da instrução em $0430B2. Sequência contextual idêntica no G3 em $0488D6.
+0x0430CE	0x0430D0	instrucao_remontada	continuação da instrução em $0430CC. Sequência contextual idêntica no G3 em $0488EE.
+0x0430F6	0x0430F8	instrucao_remontada	continuação da instrução em $0430F4. Sequência contextual idêntica no G3 em $048916.
+0x043128	0x04312A	instrucao_remontada	destino direto da instrução em $0430DE. Sequência contextual idêntica no G3 em $048948.
+0x04315A	0x04315C	instrucao_remontada	continuação da instrução em $043158. Sequência contextual idêntica no G3 em $04897A.
+0x043168	0x04316A	instrucao_remontada	continuação da instrução em $043166. Sequência contextual idêntica no G3 em $048988.
+0x04319A	0x04319C	instrucao_remontada	continuação da instrução em $043196. Sequência contextual idêntica no G3 em $0489BA.
+0x0431CC	0x0431CE	instrucao_remontada	continuação da instrução em $0431CA. Sequência contextual idêntica no G3 em $0489EC.
+0x0431D6	0x0431D8	instrucao_remontada	destino direto da instrução em $0431C2. Sequência contextual idêntica no G3 em $0489F6.
+0x043204	0x043206	instrucao_remontada	continuação da instrução em $043202. Sequência contextual idêntica no G3 em $048A24.
+0x0432B6	0x0432B8	instrucao_remontada	destino direto da instrução em $043292. Sequência contextual idêntica no G3 em $048AD6.
+0x04331C	0x04331E	instrucao_remontada	continuação da instrução em $043318. Sequência contextual idêntica no G3 em $048B3C.
+0x043382	0x043384	instrucao_remontada	continuação da instrução em $04337E. Sequência contextual idêntica no G3 em $048BA2.
+0x0434E2	0x0434E4	instrucao_remontada	continuação da instrução em $0434DE. Sequência contextual idêntica no G3 em $048D02.
+0x04353C	0x04353E	instrucao_remontada	continuação da instrução em $043538. Sequência contextual idêntica no G3 em $048D5C.
+0x0435BA	0x0435BC	instrucao_remontada	continuação da instrução em $0435B6. Sequência contextual idêntica no G3 em $048DDA.
+0x0436B0	0x0436B2	instrucao_remontada	continuação da instrução em $0436AC. Sequência contextual idêntica no G3 em $048ED0.
+0x043710	0x043712	instrucao_remontada	continuação da instrução em $04370C. Sequência contextual idêntica no G3 em $048F30.
+0x043774	0x043776	instrucao_remontada	continuação da instrução em $043770. Sequência contextual idêntica no G3 em $048F94.
+0x04380C	0x04380E	instrucao_remontada	continuação da instrução em $043808.
+0x043828	0x04382C	instrucao_remontada	continuação da instrução em $043824. Sequência contextual idêntica no G3 em $049038.
+0x04385C	0x04385E	instrucao_remontada	continuação da instrução em $04385A.
+0x04386E	0x043870	instrucao_remontada	continuação da instrução em $04386C. Sequência contextual idêntica no G3 em $04907E.
+0x043894	0x043896	instrucao_remontada	continuação da instrução em $043892.
+0x0438A6	0x0438A8	instrucao_remontada	continuação da instrução em $0438A4. Sequência contextual idêntica no G3 em $0490B6.
+0x043A10	0x043A12	instrucao_remontada	continuação da instrução em $043A0C. Sequência contextual idêntica no G3 em $049220.
+0x043AEA	0x043AEC	instrucao_remontada	continuação da instrução em $043AE8.
+0x043C7C	0x043C7E	instrucao_remontada	destino direto da instrução em $043C72. Sequência contextual idêntica no G3 em $04948C.
+0x043D60	0x043D62	instrucao_remontada	continuação da instrução em $043D5C. Sequência contextual idêntica no G3 em $049570.
+0x043D92	0x043D94	instrucao_remontada	continuação da instrução em $043D8E.
+0x043DA2	0x043DA4	instrucao_remontada	continuação da instrução em $043DA0.
+0x044072	0x044074	instrucao_remontada	continuação da instrução em $04406E.
+0x044082	0x044084	instrucao_remontada	continuação da instrução em $044080.
+0x0441CE	0x0441D0	instrucao_remontada	continuação da instrução em $0441CC. Sequência contextual idêntica no G3 em $049ADE.
+0x0441DA	0x0441DE	instrucao_remontada	continuação da instrução em $0441D6. Sequência contextual idêntica no G3 em $049AEA.
+0x04420C	0x04420E	instrucao_remontada	continuação da instrução em $04420A. Sequência contextual idêntica no G3 em $049B1C.
+0x044218	0x04421A	instrucao_remontada	continuação da instrução em $044216. Sequência contextual idêntica no G3 em $049B28.
+0x04429A	0x04429E	instrucao_remontada	continuação da instrução em $044294. Sequência contextual idêntica no G3 em $049BAA.
+0x0442A2	0x0442A6	instrucao_remontada	continuação da instrução em $04429E. Sequência contextual idêntica no G3 em $049BB2.
+0x044320	0x044322	instrucao_remontada	destino direto da instrução em $04430E.
+0x044330	0x044332	instrucao_remontada	continuação da instrução em $04432C.
+0x044360	0x044362	instrucao_remontada	continuação da instrução em $04435E.
+0x0443F2	0x0443F8	instrucao_remontada	continuação da instrução em $0443EE. Sequência contextual idêntica no G3 em $04A2A2.
+0x0444DE	0x0444E0	instrucao_remontada	continuação da instrução em $0444DC.
+0x0444F2	0x0444F4	instrucao_remontada	continuação da instrução em $0444EE. Sequência contextual idêntica no G3 em $04A392.
+0x0445A8	0x0445AA	instrucao_remontada	continuação da instrução em $0445A6.
+0x04467C	0x04467E	instrucao_remontada	continuação da instrução em $04467A. Sequência contextual idêntica no G3 em $04A50E.
+0x0446A4	0x0446A6	instrucao_remontada	continuação da instrução em $0446A0. Sequência contextual idêntica no G3 em $04A534.
+0x0446AA	0x0446AE	instrucao_remontada	continuação da instrução em $0446A6.
+0x04471C	0x04471E	instrucao_remontada	continuação da instrução em $044718. Sequência contextual idêntica no G3 em $04A5AC.
+0x0448D2	0x0448D4	instrucao_remontada	destino direto da instrução em $044984. Sequência contextual idêntica no G3 em $04A762.
+0x044A62	0x044A68	instrucao_remontada	continuação da instrução em $044A60.
+0x044B14	0x044B16	instrucao_remontada	continuação da instrução em $044B10.
+0x044B72	0x044B74	instrucao_remontada	continuação da instrução em $044B70.
+0x044B88	0x044B8A	instrucao_remontada	continuação da instrução em $044B86.
+0x044BD8	0x044BDA	instrucao_remontada	destino direto da instrução em $044BCA.
+0x044C38	0x044C3A	instrucao_remontada	continuação da instrução em $044C34. Sequência contextual idêntica no G3 em $04AAC8.
+0x044CAE	0x044CB0	instrucao_remontada	continuação da instrução em $044CAA.
+0x044DC8	0x044DCA	instrucao_remontada	continuação da instrução em $044DC6. Sequência contextual idêntica no G3 em $04B9B8.
+0x044E18	0x044E1A	instrucao_remontada	continuação da instrução em $044E14. Sequência contextual idêntica no G3 em $04BA08.
+0x044EEE	0x044EF2	instrucao_remontada	continuação da instrução em $044EEA. Sequência contextual idêntica no G3 em $04BADE.
+0x044EFA	0x044EFC	instrucao_remontada	destino direto da instrução em $044EF2. Sequência contextual idêntica no G3 em $04BAEA.
+0x044F9E	0x044FA2	instrucao_remontada	continuação da instrução em $044F9C. Sequência contextual idêntica no G3 em $04BB8E.
+0x044FD6	0x044FDA	instrucao_remontada	continuação da instrução em $044FD2. Sequência contextual idêntica no G3 em $04BBC6.
+0x0450C2	0x0450C8	instrucao_remontada	continuação da instrução em $0450BE. Sequência contextual idêntica no G3 em $04BCB2.
+0x0450CA	0x0450CC	instrucao_remontada	continuação da instrução em $0450C8. Sequência contextual idêntica no G3 em $04BCBA.
+0x0450DA	0x0450DC	instrucao_remontada	destino direto da instrução em $044EFC. Sequência contextual idêntica no G3 em $04BCCA.
+0x045138	0x04513E	instrucao_remontada	continuação da instrução em $045136. Sequência contextual idêntica no G3 em $04BD28.
+0x0454E6	0x0454EC	instrucao_remontada	continuação da instrução em $0454E4. Sequência contextual idêntica no G3 em $04C0D6.
+0x045572	0x045578	instrucao_remontada	continuação da instrução em $045570. Sequência contextual idêntica no G3 em $04C162.
+0x0455AC	0x0455B2	instrucao_remontada	continuação da instrução em $0455A6. Sequência contextual idêntica no G3 em $04C19C.
+0x045644	0x04564A	instrucao_remontada	continuação da instrução em $04563E. Sequência contextual idêntica no G3 em $04C234.
+0x0456BC	0x0456C2	instrucao_remontada	continuação da instrução em $0456B8. Sequência contextual idêntica no G3 em $04C2AC.
+0x0456CA	0x0456D0	instrucao_remontada	continuação da instrução em $0456C4. Sequência contextual idêntica no G3 em $04C2BA.
+0x045832	0x045838	instrucao_remontada	continuação da instrução em $04582C. Sequência contextual idêntica no G3 em $04C422.
+0x045BD2	0x045BD4	instrucao_remontada	continuação da instrução em $045BCE. Sequência contextual idêntica no G3 em $04C7C2.
+0x045C1A	0x045C1C	instrucao_remontada	continuação da instrução em $045C16. Sequência contextual idêntica no G3 em $04C80A.
+0x045C86	0x045C88	instrucao_remontada	continuação da instrução em $045C82. Sequência contextual idêntica no G3 em $04C876.
+0x045EEC	0x045EEE	instrucao_remontada	continuação da instrução em $045EE8. Sequência contextual idêntica no G3 em $04CADC.
+0x045F0A	0x045F0C	instrucao_remontada	continuação da instrução em $045F06. Sequência contextual idêntica no G3 em $04CAFA.
+0x045F9A	0x045F9C	instrucao_remontada	continuação da instrução em $045F96.
+0x045FE8	0x045FEA	instrucao_remontada	continuação da instrução em $045FE4. Sequência contextual idêntica no G3 em $04CBD8.
+0x046072	0x046074	instrucao_remontada	continuação da instrução em $04606E. Sequência contextual idêntica no G3 em $04CC62.
+0x0460E2	0x0460E4	instrucao_remontada	continuação da instrução em $0460DE. Sequência contextual idêntica no G3 em $04CCD2.
+0x04629A	0x04629E	instrucao_remontada	continuação da instrução em $046298. Sequência contextual idêntica no G3 em $04CE8E.
+0x046392	0x046394	instrucao_remontada	continuação da instrução em $04638E. Sequência contextual idêntica no G3 em $04CF86.
+0x0463C0	0x0463C2	instrucao_remontada	continuação da instrução em $0463BE. Sequência contextual idêntica no G3 em $04CFB0.
+0x0464B4	0x0464B8	instrucao_remontada	continuação da instrução em $0464B0. Sequência contextual idêntica no G3 em $04D0A4.
+0x0465E6	0x0465E8	instrucao_remontada	continuação da instrução em $0465E2. Sequência contextual idêntica no G3 em $04D1D6.
+0x0467AA	0x0467AC	instrucao_remontada	continuação da instrução em $0467A6.
+0x04681C	0x04681E	instrucao_remontada	continuação da instrução em $046818. Sequência contextual idêntica no G3 em $04D40C.
+0x0468B4	0x0468B6	instrucao_remontada	continuação da instrução em $0468B0. Sequência contextual idêntica no G3 em $04D4A4.
+0x046920	0x046922	instrucao_remontada	continuação da instrução em $04691C. Sequência contextual idêntica no G3 em $04D510.
+0x0469EC	0x0469EE	instrucao_remontada	continuação da instrução em $0469EA. Sequência contextual idêntica no G3 em $04D5DC.
+0x046A60	0x046A62	instrucao_remontada	continuação da instrução em $046A5C. Sequência contextual idêntica no G3 em $04D650.
+0x046B42	0x046B44	instrucao_remontada	continuação da instrução em $046B3E. Sequência contextual idêntica no G3 em $04D732.
+0x046B96	0x046B9A	instrucao_remontada	continuação da instrução em $046B94. Sequência contextual idêntica no G3 em $04D786.
+0x046BCA	0x046BCC	instrucao_remontada	continuação da instrução em $046BC6. Sequência contextual idêntica no G3 em $04D7BA.
+0x046C26	0x046C28	instrucao_remontada	continuação da instrução em $046C22. Sequência contextual idêntica no G3 em $04D816.
+0x046CF4	0x046CF6	instrucao_remontada	continuação da instrução em $046CF2. Sequência contextual idêntica no G3 em $04D8E8.
+0x046D68	0x046D6A	instrucao_remontada	continuação da instrução em $046D64.
+0x046DC6	0x046DC8	instrucao_remontada	continuação da instrução em $046DC2.
+0x046E6A	0x046E6C	instrucao_remontada	continuação da instrução em $046E66. Sequência contextual idêntica no G3 em $04DA5A.
+0x046FD0	0x046FD2	instrucao_remontada	continuação da instrução em $046FCC. Sequência contextual idêntica no G3 em $04DBC4.
+0x04703E	0x047040	instrucao_remontada	destino direto da instrução em $047010.
+0x047066	0x047068	instrucao_remontada	continuação da instrução em $047064.
+0x047078	0x04707A	instrucao_remontada	continuação da instrução em $047076. Sequência contextual idêntica no G3 em $04DC6A.
+0x04708E	0x047092	instrucao_remontada	continuação da instrução em $04708C. Sequência contextual idêntica no G3 em $04DC80.
+0x047092	0x047094	instrucao_remontada	continuação da instrução recuperada em 0x04708E. Sequência contextual idêntica no G3 em $04DC84.
+0x0470E4	0x0470E6	instrucao_remontada	continuação da instrução em $0470E2. Sequência contextual idêntica no G3 em $04DCD6.
+0x047110	0x047112	instrucao_remontada	destino direto da instrução em $0470FE. Sequência contextual idêntica no G3 em $04DD02.
+0x047122	0x047124	instrucao_remontada	continuação da instrução em $047120. Sequência contextual idêntica no G3 em $04DD14.
+0x04713E	0x047140	instrucao_remontada	continuação da instrução em $04713C.
+0x04718A	0x04718C	instrucao_remontada	continuação da instrução em $047188.
+0x0471E0	0x0471E2	instrucao_remontada	destino direto da instrução em $0470BE.
+0x04728A	0x04728C	instrucao_remontada	continuação da instrução em $047286.
+0x0472B6	0x0472B8	instrucao_remontada	continuação da instrução em $0472B2. Sequência contextual idêntica no G3 em $04DE86.
+0x047320	0x047322	instrucao_remontada	continuação da instrução em $04731C. Sequência contextual idêntica no G3 em $04DEF0.
+0x0473A2	0x0473A4	instrucao_remontada	continuação da instrução em $04739E. Sequência contextual idêntica no G3 em $04DF72.
+0x047580	0x047582	instrucao_remontada	continuação da instrução em $04757C. Sequência contextual idêntica no G3 em $04E150.
+0x0476B6	0x0476B8	instrucao_remontada	continuação da instrução em $0476B2. Sequência contextual idêntica no G3 em $04E286.
+0x0476FC	0x0476FE	instrucao_remontada	continuação da instrução em $0476F8. Sequência contextual idêntica no G3 em $04E2CC.
+0x047732	0x047734	instrucao_remontada	continuação da instrução em $04772E. Sequência contextual idêntica no G3 em $04E302.
+0x047804	0x047806	instrucao_remontada	continuação da instrução em $047802. Sequência contextual idêntica no G3 em $04E3D4.
+0x047858	0x04785A	instrucao_remontada	continuação da instrução em $047854.
+0x04786A	0x04786C	instrucao_remontada	continuação da instrução em $047868. Sequência contextual idêntica no G3 em $04E43E.
+0x047896	0x047898	instrucao_remontada	continuação da instrução em $047892. Sequência contextual idêntica no G3 em $04E46A.
+0x0478C0	0x0478C2	instrucao_remontada	continuação da instrução em $0478BE.
+0x04792C	0x04792E	instrucao_remontada	continuação da instrução em $04792A.
+0x047998	0x04799A	instrucao_remontada	continuação da instrução em $047996.
+0x047B6C	0x047B6E	instrucao_remontada	continuação da instrução em $047B68. Sequência contextual idêntica no G3 em $04E75C.
+0x047BA6	0x047BA8	instrucao_remontada	continuação da instrução em $047BA2. Sequência contextual idêntica no G3 em $04E796.
+0x047BDE	0x047BE0	instrucao_remontada	continuação da instrução em $047BDA. Sequência contextual idêntica no G3 em $04E7CE.
+0x047C20	0x047C22	instrucao_remontada	continuação da instrução em $047C1C. Sequência contextual idêntica no G3 em $04E810.
+0x047C96	0x047C98	instrucao_remontada	continuação da instrução em $047C92. Sequência contextual idêntica no G3 em $04E886.
+0x047D06	0x047D08	instrucao_remontada	continuação da instrução em $047D02. Sequência contextual idêntica no G3 em $04E8F6.
+0x047D3A	0x047D3E	instrucao_remontada	continuação da instrução em $047D36. Sequência contextual idêntica no G3 em $04E92A.
+0x047D3E	0x047D40	instrucao_remontada	continuação da instrução recuperada em 0x047D3A. Sequência contextual idêntica no G3 em $04E92E.
+0x047EC6	0x047EC8	instrucao_remontada	continuação da instrução em $047EC2. Sequência contextual idêntica no G3 em $04EAB6.
+0x047F36	0x047F38	instrucao_remontada	continuação da instrução em $047F32. Sequência contextual idêntica no G3 em $04EB26.
+0x047F68	0x047F6A	instrucao_remontada	continuação da instrução em $047F64.
+0x047F6A	0x047F6E	instrucao_remontada	continuação da instrução recuperada em 0x047F68.
+0x047F80	0x047F82	instrucao_remontada	continuação da instrução em $047F7C. Sequência contextual idêntica no G3 em $04EB70.
+0x047F8E	0x047F92	instrucao_remontada	continuação da instrução em $047F88. Sequência contextual idêntica no G3 em $04EB7E.
+0x047FAA	0x047FAE	instrucao_remontada	continuação da instrução em $047FA4. Sequência contextual idêntica no G3 em $04EB9A.
+0x047FD4	0x047FD8	instrucao_remontada	continuação da instrução em $047FD2. Sequência contextual idêntica no G3 em $04EBC4.
+0x048026	0x048028	instrucao_remontada	continuação da instrução em $048022. Sequência contextual idêntica no G3 em $04EC16.
+0x04806C	0x04806E	instrucao_remontada	continuação da instrução em $04806A. Sequência contextual idêntica no G3 em $04EC5C.
+0x0480A6	0x0480A8	instrucao_remontada	continuação da instrução em $0480A4. Sequência contextual idêntica no G3 em $04EC9A.
+0x0480C6	0x0480C8	instrucao_remontada	continuação da instrução em $0480C4. Sequência contextual idêntica no G3 em $04ECBA.
+0x04833C	0x04833E	instrucao_remontada	continuação da instrução em $048338.
+0x048398	0x04839A	instrucao_remontada	continuação da instrução em $048394. Sequência contextual idêntica no G3 em $04EFA8.
+0x0483C4	0x0483C6	instrucao_remontada	continuação da instrução em $0483C0. Sequência contextual idêntica no G3 em $04EFD4.
+0x0483CE	0x0483D0	instrucao_remontada	continuação da instrução em $0483CA. Sequência contextual idêntica no G3 em $04EFDE.
+0x048496	0x048498	instrucao_remontada	destino direto da instrução em $04847A. Sequência contextual idêntica no G3 em $04F0A6.
+0x0484C4	0x0484C6	instrucao_remontada	continuação da instrução em $0484C0. Sequência contextual idêntica no G3 em $04F0D4.
+0x048556	0x048558	instrucao_remontada	continuação da instrução em $048554.
+0x048570	0x048572	instrucao_remontada	continuação da instrução em $04856C. Sequência contextual idêntica no G3 em $04F180.
+0x048598	0x04859A	instrucao_remontada	destino direto da instrução em $04858C. Sequência contextual idêntica no G3 em $04F1A8.
+0x0485D8	0x0485DA	instrucao_remontada	continuação da instrução em $0485D4. Sequência contextual idêntica no G3 em $04F1E8.
+0x0486BC	0x0486BE	instrucao_remontada	continuação da instrução em $0486B8. Sequência contextual idêntica no G3 em $04F2CC.
+0x048768	0x04876A	instrucao_remontada	continuação da instrução em $048766. Sequência contextual idêntica no G3 em $04F378.
+0x0489DA	0x0489DC	instrucao_remontada	continuação da instrução em $0489D8. Sequência contextual idêntica no G3 em $04F5FA.
+0x048B86	0x048B88	instrucao_remontada	continuação da instrução em $048B84. Sequência contextual idêntica no G3 em $04F7A6.
+0x049C2E	0x049C30	instrucao_remontada	continuação da instrução em $049C2C.
+0x049C46	0x049C48	instrucao_remontada	continuação da instrução em $049C44. Sequência contextual idêntica no G3 em $050850.
+0x049D52	0x049D54	instrucao_remontada	continuação da instrução em $049D50.
+0x049E04	0x049E06	instrucao_remontada	continuação da instrução em $049DFE. Sequência contextual idêntica no G3 em $050A22.
+0x04A14A	0x04A14C	instrucao_remontada	continuação da instrução em $04A148. Sequência contextual idêntica no G3 em $050D6A.
+0x04A1BA	0x04A1BC	instrucao_remontada	continuação da instrução em $04A1B8. Sequência contextual idêntica no G3 em $050DDA.
+0x04A580	0x04A582	instrucao_remontada	destino direto da instrução em $04A570.
+0x04A8D8	0x04A8DE	instrucao_codificada	continuação da instrução em $04A8D6. Sequência contextual idêntica no G3 em $051A0A.
+0x04AE0C	0x04AE0E	instrucao_remontada	destino direto da instrução em $04ADFE.
+0x04AE34	0x04AE36	instrucao_remontada	continuação da instrução em $04AE30.
+0x04AE38	0x04AE3A	instrucao_remontada	continuação da instrução em $04AE36.
+0x04AEB0	0x04AEB2	instrucao_remontada	continuação da instrução em $04AEAC.
+0x04AEB4	0x04AEB6	instrucao_remontada	continuação da instrução em $04AEB2.
+0x04AF16	0x04AF18	instrucao_remontada	continuação da instrução em $04AF14.
+0x04AFB0	0x04AFB2	instrucao_remontada	destino direto da instrução em $04AF98.
+0x04AFE4	0x04AFE6	instrucao_remontada	destino direto da instrução em $04AFC8.
+0x04B11E	0x04B122	instrucao_remontada	continuação da instrução em $04B11A.
+0x04B12E	0x04B132	instrucao_remontada	continuação da instrução em $04B12C. Sequência contextual idêntica no G3 em $0529DE.
+0x04B1DA	0x04B1DE	instrucao_remontada	continuação da instrução em $04B1D8. Sequência contextual idêntica no G3 em $052A8A.
+0x04B28E	0x04B292	instrucao_remontada	continuação da instrução em $04B28C.
+0x04B6A4	0x04B6A8	instrucao_remontada	continuação da instrução em $04B6A0. Sequência contextual idêntica no G3 em $052F54.
+0x04B6D0	0x04B6D6	instrucao_remontada	continuação da instrução em $04B6CC. Sequência contextual idêntica no G3 em $052F80.
+0x04B75C	0x04B760	instrucao_remontada	continuação da instrução em $04B758. Sequência contextual idêntica no G3 em $05300C.
+0x04BC4C	0x04BC4E	instrucao_remontada	continuação da instrução em $04BC4A.
+0x04C004	0x04C008	instrucao_remontada	continuação da instrução em $04C000.
+0x04C008	0x04C00C	instrucao_remontada	continuação da instrução recuperada em 0x04C004.
+0x04C028	0x04C02C	instrucao_remontada	continuação da instrução em $04C024.
+0x04C02C	0x04C030	instrucao_remontada	continuação da instrução recuperada em 0x04C028.
+0x04C1AE	0x04C1B2	instrucao_remontada	continuação da instrução em $04C1AA.
+0x04C1B2	0x04C1B6	instrucao_remontada	continuação da instrução recuperada em 0x04C1AE.
+0x04C37E	0x04C382	instrucao_remontada	continuação da instrução em $04C37C.
+0x04C482	0x04C486	instrucao_remontada	continuação da instrução em $04C47E.
+0x04C486	0x04C48A	instrucao_remontada	continuação da instrução recuperada em 0x04C482.
+0x04C694	0x04C698	instrucao_remontada	continuação da instrução em $04C692. Sequência contextual idêntica no G3 em $0538D4.
+0x04CC08	0x04CC0C	instrucao_codificada	continuação da instrução em $04CC06. Sequência contextual idêntica no G3 em $053E6E.
+0x04CCD0	0x04CCD6	instrucao_codificada	continuação da instrução em $04CCCE. Sequência contextual idêntica no G3 em $053F40.
+0x04CD1E	0x04CD24	instrucao_codificada	continuação da instrução em $04CD1C. Sequência contextual idêntica no G3 em $053F8E.
+0x04CD76	0x04CD7C	instrucao_codificada	continuação da instrução em $04CD74. Sequência contextual idêntica no G3 em $053FE6.
+0x04CD88	0x04CD8E	instrucao_codificada	continuação da instrução em $04CD86. Sequência contextual idêntica no G3 em $053FF8.
+0x04CDA4	0x04CDAA	instrucao_codificada	continuação da instrução em $04CDA2. Sequência contextual idêntica no G3 em $054014.
+0x04CEB4	0x04CEB6	instrucao_remontada	continuação da instrução em $04CEB2.
+0x04DC5C	0x04DC62	instrucao_codificada	continuação da instrução em $04DC5A. Sequência contextual idêntica no G3 em $05431C.
+0x04DCC0	0x04DCC6	instrucao_codificada	continuação da instrução em $04DCBE. Sequência contextual idêntica no G3 em $054380.
+0x04DD1C	0x04DD22	instrucao_codificada	continuação da instrução em $04DD1A. Sequência contextual idêntica no G3 em $0543DC.
+0x04DD84	0x04DD8A	instrucao_codificada	continuação da instrução em $04DD82. Sequência contextual idêntica no G3 em $054444.
+0x04E1D2	0x04E1D4	instrucao_remontada	destino direto da instrução em $04E1C8.
+0x04E242	0x04E244	instrucao_remontada	destino direto da instrução em $04E238.
+0x04E6B2	0x04E6B8	instrucao_remontada	continuação da instrução em $04E6B0.
+0x04E83C	0x04E842	instrucao_remontada	continuação da instrução em $04E83A.
+0x04F320	0x04F322	instrucao_remontada	continuação da instrução em $04F31E.
+0x050270	0x050276	instrucao_codificada	continuação da instrução em $05026E. Sequência contextual idêntica no G3 em $054DD0.
+0x0502B8	0x0502BE	instrucao_codificada	continuação da instrução em $0502B6. Sequência contextual idêntica no G3 em $054E18.
+0x0504A8	0x0504AC	instrucao_remontada	continuação da instrução em $0504A4. Sequência contextual idêntica no G3 em $055008.
+0x050FC8	0x050FCA	instrucao_remontada	continuação da instrução em $050FC4. Sequência contextual idêntica no G3 em $055C18.
+0x051048	0x05104A	instrucao_remontada	continuação da instrução em $051046.
+0x0511D8	0x0511DE	instrucao_codificada	continuação da instrução em $0511D6. Sequência contextual idêntica no G3 em $055DAA.
+0x05134A	0x05134E	instrucao_remontada	continuação da instrução em $051348.
+0x05134E	0x051352	instrucao_remontada	continuação da instrução recuperada em 0x05134A.
+0x05144E	0x051454	instrucao_codificada	continuação da instrução em $05144C. Sequência contextual idêntica no G3 em $056020.
+0x051D40	0x051D44	instrucao_remontada	continuação da instrução em $051D3E.
+0x051D44	0x051D48	instrucao_remontada	continuação da instrução recuperada em 0x051D40.
+0x051DE6	0x051DE8	instrucao_remontada	continuação da instrução em $051DE4.
+0x051E5A	0x051E5E	instrucao_remontada	continuação da instrução em $051E58. Sequência contextual idêntica no G3 em $056BCA.
+0x051E68	0x051E6C	instrucao_remontada	continuação da instrução em $051E62. Sequência contextual idêntica no G3 em $056BD8.
+0x051E70	0x051E74	instrucao_remontada	continuação da instrução em $051E6E. Sequência contextual idêntica no G3 em $056BE0.
+0x05206E	0x052070	instrucao_remontada	continuação da instrução em $05206A. Sequência contextual idêntica no G3 em $056DDE.
+0x052168	0x05216A	instrucao_remontada	continuação da instrução em $052164. Sequência contextual idêntica no G3 em $056ED8.
+0x05217A	0x05217C	instrucao_remontada	continuação da instrução em $052176. Sequência contextual idêntica no G3 em $056EEA.
+0x0521BA	0x0521BC	instrucao_remontada	continuação da instrução em $0521B6. Sequência contextual idêntica no G3 em $056F2A.
+0x0521D8	0x0521DA	instrucao_remontada	continuação da instrução em $0521D6. Sequência contextual idêntica no G3 em $056F48.
+0x052238	0x05223A	instrucao_remontada	continuação da instrução em $052234. Sequência contextual idêntica no G3 em $056FA8.
+0x0524FA	0x0524FC	instrucao_remontada	continuação da instrução em $0524F8.
+0x05271A	0x05271C	instrucao_remontada	destino direto da instrução em $0526DA. Sequência contextual idêntica no G3 em $05749A.
+0x0527D2	0x0527D6	instrucao_codificada	continuação da instrução em $0527CE. Sequência contextual idêntica no G3 em $057556.
+0x052824	0x052826	instrucao_remontada	continuação da instrução em $052822. Sequência contextual idêntica no G3 em $0575A4.
+0x052908	0x05290A	instrucao_remontada	continuação da instrução em $052904. Sequência contextual idêntica no G3 em $057688.
+0x052ACA	0x052ACC	instrucao_remontada	destino direto da instrução em $052A54. Sequência contextual idêntica no G3 em $05784A.
+0x052BDC	0x052BDE	instrucao_remontada	continuação da instrução em $052BDA. Sequência contextual idêntica no G3 em $05795C.
+0x052C7E	0x052C82	instrucao_codificada	continuação da instrução em $052C7A. Sequência contextual idêntica no G3 em $0579FE.
+0x052C8E	0x052C92	instrucao_codificada	continuação da instrução em $052C8A. Sequência contextual idêntica no G3 em $057A0E.
+0x052CFC	0x052CFE	instrucao_remontada	continuação da instrução em $052CFA. Sequência contextual idêntica no G3 em $057A7C.
+0x052EDE	0x052EE0	instrucao_remontada	destino direto da instrução em $052E82. Sequência contextual idêntica no G3 em $057C5E.
+0x0532AC	0x0532AE	instrucao_remontada	continuação da instrução em $0532AA. Sequência contextual idêntica no G3 em $05802C.
+0x053472	0x053478	instrucao_codificada	continuação da instrução em $053470. Sequência contextual idêntica no G3 em $0581F2.
+0x053486	0x05348C	instrucao_codificada	continuação da instrução em $053482. Sequência contextual idêntica no G3 em $058206.
+0x0534C4	0x0534CA	instrucao_codificada	continuação da instrução em $0534C0. Sequência contextual idêntica no G3 em $058244.
+0x053574	0x05357A	instrucao_codificada	continuação da instrução em $053570. Sequência contextual idêntica no G3 em $0582F4.
+0x053870	0x053872	instrucao_remontada	continuação da instrução em $05386C. Sequência contextual idêntica no G3 em $0585F0.
+0x05389C	0x05389E	instrucao_remontada	destino direto da instrução em $053880. Sequência contextual idêntica no G3 em $05861C.
+0x0539D8	0x0539DA	instrucao_remontada	continuação da instrução em $0539D6. Sequência contextual idêntica no G3 em $058758.
+0x0539E0	0x0539E2	instrucao_remontada	continuação da instrução em $0539DE. Sequência contextual idêntica no G3 em $058760.
+0x053A8C	0x053A8E	instrucao_remontada	continuação da instrução em $053A8A. Sequência contextual idêntica no G3 em $05880C.
+0x053A96	0x053A98	instrucao_remontada	continuação da instrução em $053A94. Sequência contextual idêntica no G3 em $058816.
+0x053D18	0x053D1A	instrucao_remontada	destino direto da instrução em $053D0C. Sequência contextual idêntica no G3 em $058A98.
+0x053D34	0x053D38	instrucao_remontada	continuação da instrução em $053D32. Sequência contextual idêntica no G3 em $058AB4.
+0x053D80	0x053D82	instrucao_remontada	continuação da instrução em $053D7C. Sequência contextual idêntica no G3 em $058B00.
+0x053D96	0x053D9A	instrucao_remontada	continuação da instrução em $053D94. Sequência contextual idêntica no G3 em $058B16.
+0x053E62	0x053E66	instrucao_codificada	continuação da instrução em $053E5E. Sequência contextual idêntica no G3 em $058BE2.
+0x053F26	0x053F2A	instrucao_codificada	continuação da instrução em $053F22. Sequência contextual idêntica no G3 em $058CA6.
+0x053F2C	0x053F2E	instrucao_remontada	continuação da instrução em $053F2A. Sequência contextual idêntica no G3 em $058CAC.
+0x0541F8	0x0541FC	instrucao_remontada	continuação da instrução em $0541F6. Sequência contextual idêntica no G3 em $058F78.
+0x054236	0x05423A	instrucao_codificada	continuação da instrução em $054232. Sequência contextual idêntica no G3 em $058FB6.
+0x0542BA	0x0542BE	instrucao_codificada	continuação da instrução em $0542B6. Sequência contextual idêntica no G3 em $05903A.
+0x0543E0	0x0543E4	instrucao_codificada	continuação da instrução em $0543DC. Sequência contextual idêntica no G3 em $059160.
+0x0544C8	0x0544CC	instrucao_remontada	continuação da instrução em $0544C4.
+0x054508	0x05450C	instrucao_remontada	continuação da instrução em $054504. Sequência contextual idêntica no G3 em $059288.
+0x05451E	0x054522	instrucao_remontada	continuação da instrução em $05451A. Sequência contextual idêntica no G3 em $05929E.
+0x05452E	0x054532	instrucao_remontada	continuação da instrução em $05452C.
+0x054570	0x054574	instrucao_remontada	continuação da instrução em $05456E. Sequência contextual idêntica no G3 em $0592F0.
+0x05465C	0x05465E	instrucao_remontada	destino direto da instrução em $053F6E. Sequência contextual idêntica no G3 em $0593DC.
+0x054756	0x054758	instrucao_remontada	continuação da instrução em $054752.
+0x05491C	0x05491E	instrucao_remontada	continuação da instrução em $054916. Sequência contextual idêntica no G3 em $0596AC.
+0x054926	0x054928	instrucao_remontada	continuação da instrução em $054924. Sequência contextual idêntica no G3 em $0596B6.
+0x05494A	0x05494C	instrucao_remontada	continuação da instrução em $054948. Sequência contextual idêntica no G3 em $0596DA.
+0x054A1A	0x054A1C	instrucao_remontada	continuação da instrução em $054A14. Sequência contextual idêntica no G3 em $0597AA.
+0x054D22	0x054D26	instrucao_remontada	continuação da instrução em $054D20. Sequência contextual idêntica no G3 em $059AB2.
+0x054D2E	0x054D32	instrucao_remontada	continuação da instrução em $054D2C. Sequência contextual idêntica no G3 em $059ABE.
+0x054D5E	0x054D62	instrucao_remontada	continuação da instrução em $054D5A. Sequência contextual idêntica no G3 em $059AEE.
+0x054ECC	0x054ECE	instrucao_remontada	destino direto da instrução em $054E9A. Sequência contextual idêntica no G3 em $059C5C.
+0x055056	0x055058	instrucao_remontada	continuação da instrução em $055054. Sequência contextual idêntica no G3 em $059DE6.
+0x05538A	0x055390	instrucao_remontada	continuação da instrução em $055384. Sequência contextual idêntica no G3 em $05A120.
+0x055396	0x05539A	instrucao_remontada	continuação da instrução em $055392. Sequência contextual idêntica no G3 em $05A12C.
+0x055480	0x055484	instrucao_remontada	continuação da instrução em $05547E. Sequência contextual idêntica no G3 em $05A220.
+0x055770	0x055774	instrucao_codificada	continuação da instrução em $05576E. Sequência contextual idêntica no G3 em $05A510.
+0x05583C	0x055840	instrucao_remontada	continuação da instrução em $05583A. Sequência contextual idêntica no G3 em $05A5DC.
+0x05593A	0x05593E	instrucao_remontada	continuação da instrução em $055936. Sequência contextual idêntica no G3 em $05A6DA.
+0x055C38	0x055C3E	instrucao_codificada	continuação da instrução em $055C34. Sequência contextual idêntica no G3 em $05A9F8.
+0x055C86	0x055C8C	instrucao_remontada	continuação da instrução em $055C82. Sequência contextual idêntica no G3 em $05AA46.
+0x055C90	0x055C96	instrucao_codificada	continuação da instrução em $055C8C. Sequência contextual idêntica no G3 em $05AA50.
+0x055CCA	0x055CD0	instrucao_codificada	continuação da instrução em $055CC6. Sequência contextual idêntica no G3 em $05AA8A.
+0x055D14	0x055D1A	instrucao_remontada	continuação da instrução em $055D10. Sequência contextual idêntica no G3 em $05AAD4.
+0x055D1E	0x055D24	instrucao_codificada	continuação da instrução em $055D1A. Sequência contextual idêntica no G3 em $05AADE.
+0x055D82	0x055D84	instrucao_remontada	continuação da instrução em $055D80. Sequência contextual idêntica no G3 em $05AB42.
+0x055F50	0x055F52	instrucao_remontada	continuação da instrução em $055F4C. Sequência contextual idêntica no G3 em $05AD10.
+0x055F52	0x055F54	instrucao_remontada	continuação da instrução recuperada em 0x055F50. Sequência contextual idêntica no G3 em $05AD12.
+0x05639E	0x0563A0	instrucao_remontada	continuação da instrução em $05639C. Sequência contextual idêntica no G3 em $05B15E.
+0x0563AA	0x0563AC	instrucao_remontada	continuação da instrução em $0563A8. Sequência contextual idêntica no G3 em $05B16A.
+0x0564DC	0x0564E0	instrucao_remontada	continuação da instrução em $0564D8. Sequência contextual idêntica no G3 em $05B29C.
+0x0565F6	0x0565FA	instrucao_remontada	continuação da instrução em $0565F2. Sequência contextual idêntica no G3 em $05B3B6.
+0x0565FA	0x0565FE	instrucao_remontada	continuação da instrução recuperada em 0x0565F6. Sequência contextual idêntica no G3 em $05B3BA.

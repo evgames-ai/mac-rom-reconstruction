@@ -1,0 +1,74 @@
+start	end_exclusive	classification	evidence
+0x0B73EE	0x0B73F0	instrucao_remontada	vetor de perfil Dock instalado pelo laço $0B7514
+0x0B73F0	0x0B73F2	instrucao_remontada	fallthrough from 0x0b73ee
+0x0B73F2	0x0B73F4	instrucao_remontada	fallthrough from 0x0b73f0
+0x0B73F4	0x0B73FA	instrucao_remontada	fallthrough from 0x0b73f2
+0x0B73FA	0x0B73FC	instrucao_remontada	fallthrough from 0x0b73f4
+0x0B73FC	0x0B7400	instrucao_remontada	fallthrough from 0x0b73fa
+0x0B7400	0x0B7404	instrucao_remontada	fallthrough from 0x0b73fc
+0x0B7404	0x0B7406	instrucao_remontada	fallthrough from 0x0b7400
+0x0B7406	0x0B7408	instrucao_remontada	fallthrough from 0x0b7404
+0x0B7408	0x0B740A	instrucao_remontada	vetor de perfil Dock instalado pelo laço $0B7514
+0x0B740A	0x0B740C	instrucao_remontada	fallthrough from 0x0b7408
+0x0B740C	0x0B740E	instrucao_remontada	fallthrough from 0x0b740a
+0x0B740E	0x0B7410	instrucao_remontada	fallthrough from 0x0b740c
+0x0B7410	0x0B7414	instrucao_remontada	fallthrough from 0x0b740e
+0x0B7414	0x0B741A	instrucao_remontada	fallthrough from 0x0b7410
+0x0B741A	0x0B741C	instrucao_remontada	fallthrough from 0x0b7414
+0x0B741C	0x0B7420	instrucao_remontada	fallthrough from 0x0b741a
+0x0B7420	0x0B7422	instrucao_remontada	fallthrough from 0x0b741c
+0x0B7422	0x0B7428	instrucao_remontada	direct edge from 0x0b741a
+0x0B7428	0x0B742A	instrucao_remontada	fallthrough from 0x0b7422
+0x0B742A	0x0B742C	instrucao_remontada	fallthrough from 0x0b7428
+0x0B742C	0x0B742E	instrucao_remontada	fallthrough from 0x0b742a
+0x0B742E	0x0B7430	instrucao_remontada	fallthrough from 0x0b742c
+0x0B7430	0x0B7432	instrucao_remontada	fallthrough from 0x0b742e
+0x0B7432	0x0B7438	instrucao_remontada	direct edge from 0x0b7428
+0x0B7438	0x0B743A	instrucao_remontada	fallthrough from 0x0b7432
+0x0B743A	0x0B7440	instrucao_remontada	fallthrough from 0x0b7438
+0x0B7440	0x0B7442	instrucao_remontada	fallthrough from 0x0b743a
+0x0B7442	0x0B7444	instrucao_remontada	fallthrough from 0x0b7440
+0x0B7444	0x0B744A	instrucao_remontada	fallthrough from 0x0b7442
+0x0B744A	0x0B744C	instrucao_remontada	direct edge from 0x0b7420
+0x0B744C	0x0B744E	instrucao_remontada	fallthrough from 0x0b744a
+0x0B744E	0x0B7450	instrucao_remontada	direct edge from 0x0b742a
+0x0B7450	0x0B7454	instrucao_remontada	fallthrough from 0x0b744e
+0x0B7454	0x0B7458	instrucao_remontada	fallthrough from 0x0b7450
+0x0B7458	0x0B745C	instrucao_remontada	fallthrough from 0x0b7454
+0x0B745C	0x0B7460	instrucao_remontada	fallthrough from 0x0b7458
+0x0B7460	0x0B7462	instrucao_remontada	fallthrough from 0x0b745c
+0x0B7462	0x0B7464	instrucao_remontada	fallthrough from 0x0b7460
+0x0B747C	0x0B747E	instrucao_remontada	fallthrough from 0x0b7474
+0x0B747E	0x0B7480	instrucao_remontada	fallthrough from 0x0b747c
+0x0B7480	0x0B7482	instrucao_remontada	fallthrough from 0x0b747e
+0x0B7482	0x0B7486	instrucao_remontada	fallthrough from 0x0b7480
+0x0B7486	0x0B7488	instrucao_remontada	fallthrough from 0x0b7482
+0x0B7488	0x0B748A	instrucao_remontada	fallthrough from 0x0b7486
+0x0B748A	0x0B748C	instrucao_remontada	fallthrough from 0x0b7488
+0x0B7A4E	0x0B7A52	instrucao_remontada	vetor de perfil Dock instalado pelo laço $0B7514
+0x0B7A52	0x0B7A56	instrucao_remontada	fallthrough from 0x0b7a4e
+0x0B7A56	0x0B7A58	instrucao_remontada	fallthrough from 0x0b7a52
+0x0B7A58	0x0B7A5C	instrucao_remontada	fallthrough from 0x0b7a56
+0x0B7A5C	0x0B7A60	instrucao_remontada	fallthrough from 0x0b7a58
+0x0B7A60	0x0B7A64	instrucao_remontada	fallthrough from 0x0b7a5c
+0x0B7A64	0x0B7A68	instrucao_remontada	fallthrough from 0x0b7a60
+0x0B7A68	0x0B7A6A	instrucao_remontada	fallthrough from 0x0b7a64
+0x0B7A74	0x0B7A78	instrucao_remontada	vetor de perfil Dock instalado pelo laço $0B7514
+0x0B7A78	0x0B7A7C	instrucao_remontada	fallthrough from 0x0b7a74
+0x0B7A7C	0x0B7A7E	instrucao_remontada	fallthrough from 0x0b7a78
+0x0B7A7E	0x0B7A84	instrucao_remontada	fallthrough from 0x0b7a7c
+0x0B7A84	0x0B7A88	instrucao_remontada	fallthrough from 0x0b7a7e
+0x0B7A88	0x0B7A8C	instrucao_remontada	fallthrough from 0x0b7a84
+0x0B7A8C	0x0B7A92	instrucao_remontada	fallthrough from 0x0b7a88
+0x0B7A92	0x0B7A96	instrucao_remontada	fallthrough from 0x0b7a8c
+0x0B7A96	0x0B7A9A	instrucao_remontada	fallthrough from 0x0b7a92
+0x0B7A9A	0x0B7A9E	instrucao_remontada	fallthrough from 0x0b7a96
+0x0B7A9E	0x0B7AA0	instrucao_remontada	fallthrough from 0x0b7a9a
+0x0B7B5C	0x0B7B60	instrucao_remontada	direct edge from 0x0b7a60
+0x0B7B60	0x0B7B62	instrucao_remontada	fallthrough from 0x0b7b5c
+0x0B7B62	0x0B7B66	instrucao_remontada	fallthrough from 0x0b7b60
+0x0B7B66	0x0B7B68	instrucao_remontada	fallthrough from 0x0b7b62
+0x0B7B68	0x0B7B6A	trap_line_a	fallthrough from 0x0b7b66
+0x0B7B6A	0x0B7B6C	instrucao_remontada	fallthrough from 0x0b7b68
+0x0B7B6C	0x0B7B70	instrucao_remontada	fallthrough from 0x0b7b6a
+0x0B7B70	0x0B7B72	instrucao_remontada	fallthrough from 0x0b7b6c

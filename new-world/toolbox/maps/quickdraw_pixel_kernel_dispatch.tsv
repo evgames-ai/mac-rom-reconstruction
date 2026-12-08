@@ -1,0 +1,6 @@
+depth	setup_start	setup_end_exclusive	callback_start	callback_end_exclusive	evidence
+2	0x084E54	0x084E7C	0x085774	0x0858C8	Cinco endereços carregados por LEA e gravados em slots −$200, −$204, −$208, −$20C e −$210 no frame. As escolhas em $0854D0, $0854D8, $085508, $08551A e $08555A convergem para JSR em $08555E.
+4	0x084E8C	0x084EB4	0x085CC8	0x085E94	Mesmo despacho, cinco destinos para profundidade 4 conforme o teste em $084E80.
+16	0x084EC4	0x084EEC	0x085E94	0x085FBE	Mesmo despacho, três destinos compartilhados pelos cinco slots, com profundidade 16 habilitada em $084EB8.
+32	0x084EF4	0x084F1C	0x085FBE	0x0860E8	Mesmo despacho para o caso de pixels largos. Três destinos para os cinco slots, depois do desvio em $084EBC.
+2	0x098B92	0x098B9C	0x098F78	0x098F8E	SETUPSTRETCH retorna este destino quando o campo de profundidade empilhado é zero e a razão fixa é $8000. A rotina expande cada octeto pelo índice em $098F84 e escreve a word em A1.

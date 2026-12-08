@@ -1,0 +1,45 @@
+start	end_exclusive	classification	evidence
+0x0D5130	0x0D5138	dados_estruturados	pslt 32: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5138	0x0D513C	dados_estruturados	pslt 32: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5170	0x0D5178	dados_estruturados	pslt 29: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5178	0x0D517C	dados_estruturados	pslt 29: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D51B0	0x0D51B8	dados_estruturados	pslt 63: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D51B8	0x0D51BC	dados_estruturados	pslt 63: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D51F0	0x0D51F8	dados_estruturados	pslt 58: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D51F8	0x0D51FC	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D51FC	0x0D5200	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5200	0x0D5204	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5240	0x0D5248	dados_estruturados	pslt 53: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5248	0x0D524C	dados_estruturados	pslt 53: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5280	0x0D5288	dados_estruturados	pslt 52: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5288	0x0D528C	dados_estruturados	pslt 52: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D52C0	0x0D52C8	dados_estruturados	pslt 59: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D52C8	0x0D52CC	dados_estruturados	pslt 59: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D52CC	0x0D52D0	dados_estruturados	pslt 59: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D52D0	0x0D52D4	dados_estruturados	pslt 59: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5310	0x0D5318	dados_estruturados	pslt 58: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5318	0x0D531C	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D531C	0x0D5320	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5320	0x0D5324	dados_estruturados	pslt 58: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5360	0x0D5368	dados_estruturados	pslt 51: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5368	0x0D536C	dados_estruturados	pslt 51: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D536C	0x0D5370	dados_estruturados	pslt 51: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5370	0x0D5374	dados_estruturados	pslt 51: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D53B0	0x0D53B8	dados_estruturados	pslt 36: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D53B8	0x0D53BC	dados_estruturados	pslt 36: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D53BC	0x0D53C0	dados_estruturados	pslt 36: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D53C0	0x0D53C4	dados_estruturados	pslt 36: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5400	0x0D5408	dados_estruturados	pslt 35: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5408	0x0D540C	dados_estruturados	pslt 35: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D540C	0x0D5410	dados_estruturados	pslt 35: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5410	0x0D5414	dados_estruturados	pslt 35: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5450	0x0D5458	dados_estruturados	pslt 30: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D5458	0x0D545C	dados_estruturados	pslt 30: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D545C	0x0D5460	dados_estruturados	pslt 30: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D5460	0x0D5464	dados_estruturados	pslt 30: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D54A0	0x0D54A8	dados_estruturados	pslt 26: Cabeçalho de oito bytes com contagem, campo 0 ou 2 e long zero. O descritor de heap confirma 8 + 4 × contagem.
+0x0D54A8	0x0D54AC	dados_estruturados	pslt 26: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D54AC	0x0D54B0	dados_estruturados	pslt 26: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D54B0	0x0D54B4	dados_estruturados	pslt 26: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D54B4	0x0D54B8	dados_estruturados	pslt 26: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.
+0x0D54B8	0x0D54BC	dados_estruturados	pslt 26: Par de words: identificadores consecutivos encerram em 14 e índices consecutivos iniciam em 1. Consumidor ainda desconhecido.

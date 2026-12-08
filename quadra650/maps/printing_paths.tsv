@@ -1,0 +1,71 @@
+start	end_exclusive	classification	evidence
+0x026042	0x026062	tabela	MOVE.W indexado em $02603A usa 16 entradas; JMP em $02603E soma o deslocamento a $026042
+0x026062	0x026068	instrucao_remontada	índice 11 em $026058, salto indexado em $02603E
+0x026068	0x02606A	instrucao_remontada	continuação de $026062
+0x02606A	0x02606E	instrucao_remontada	continuação de $026068
+0x02606E	0x026072	instrucao_remontada	continuação de $02606A
+0x026072	0x026078	instrucao_remontada	índice 9 em $026054, salto indexado em $02603E
+0x026078	0x02607A	trap_line_a	continuação de $026072
+0x02607A	0x02607E	instrucao_remontada	continuação de $026078
+0x02607E	0x026080	instrucao_remontada	continuação de $02607A
+0x026080	0x026082	instrucao_remontada	continuação de $02607E
+0x026082	0x026084	instrucao_remontada	continuação de $026080
+0x026084	0x026086	instrucao_remontada	índice 10 em $026056, salto indexado em $02603E
+0x026086	0x02608A	instrucao_remontada	continuação de $026084
+0x02608A	0x02608C	instrucao_remontada	continuação de $026086
+0x02608C	0x02608E	instrucao_remontada	continuação de $02608A
+0x02608E	0x026092	instrucao_remontada	continuação de $02608C
+0x026092	0x026096	instrucao_remontada	continuação de $02608E
+0x026096	0x026098	instrucao_remontada	continuação de $026092
+0x026098	0x02609A	instrucao_remontada	continuação de $026096
+0x02609A	0x02609C	instrucao_remontada	continuação de $026098
+0x02609C	0x02609E	instrucao_remontada	continuação de $02609A
+0x02609E	0x0260A0	trap_line_a	continuação de $02609C
+0x0260A0	0x0260A4	instrucao_remontada	destino direto de $026096
+0x0260A4	0x0260A8	instrucao_remontada	destino direto de $02607E
+0x0260A8	0x0260AA	trap_line_a	índice 0 em $026042, salto indexado em $02603E
+0x0260AA	0x0260AC	instrucao_remontada	continuação de $0260A8
+0x0260AC	0x0260AE	trap_line_a	índice 1 em $026044, salto indexado em $02603E
+0x0260AE	0x0260B0	instrucao_remontada	continuação de $0260AC
+0x0260B0	0x0260B2	instrucao_remontada	índice 2 em $026046, salto indexado em $02603E
+0x0260B2	0x0260B6	instrucao_remontada	continuação de $0260B0
+0x0260B6	0x0260B8	instrucao_remontada	continuação de $0260B2
+0x0260B8	0x0260BA	instrucao_remontada	continuação de $0260B6
+0x0260BA	0x0260BC	instrucao_remontada	índice 3 em $026048, salto indexado em $02603E
+0x0260BC	0x0260BE	instrucao_remontada	continuação de $0260BA
+0x0260BE	0x0260C0	instrucao_remontada	continuação de $0260BC
+0x0260C0	0x0260C4	instrucao_remontada	continuação de $0260BE
+0x0260C4	0x0260C8	instrucao_remontada	continuação de $0260C0
+0x0260C8	0x0260CA	instrucao_remontada	continuação de $0260C4
+0x0260CA	0x0260CC	instrucao_remontada	continuação de $0260C8
+0x0260CC	0x0260D2	instrucao_remontada	índice 4 em $02604A, salto indexado em $02603E
+0x0260D2	0x0260D8	instrucao_remontada	continuação de $0260CC
+0x0260D8	0x0260DE	instrucao_remontada	continuação de $0260D2
+0x0260DE	0x0260E4	instrucao_remontada	continuação de $0260D8
+0x0260E4	0x0260E6	trap_line_a	continuação de $0260DE
+0x0260E6	0x0260E8	instrucao_remontada	continuação de $0260E4
+0x0260E8	0x0260EA	instrucao_remontada	índice 5 em $02604C, salto indexado em $02603E
+0x0260EA	0x0260EC	instrucao_remontada	continuação de $0260E8
+0x0260EC	0x0260F2	instrucao_remontada	continuação de $0260EA
+0x0260F2	0x0260F4	instrucao_remontada	continuação de $0260EC
+0x0260F4	0x0260F6	instrucao_remontada	continuação de $0260F2
+0x0260F6	0x0260F8	trap_line_a	continuação de $0260F4
+0x0260F8	0x0260FA	instrucao_remontada	continuação de $0260F6
+0x0260FA	0x0260FC	instrucao_remontada	índice 6 em $02604E, salto indexado em $02603E
+0x0260FC	0x0260FE	instrucao_remontada	continuação de $0260FA
+0x0260FE	0x026104	instrucao_remontada	continuação de $0260FC
+0x026104	0x026106	instrucao_remontada	continuação de $0260FE
+0x026106	0x026108	instrucao_remontada	continuação de $026104
+0x026108	0x02610A	trap_line_a	continuação de $026106
+0x02610A	0x02610C	instrucao_remontada	continuação de $026108
+0x02610C	0x026112	instrucao_remontada	destino direto de $0260B0
+0x026112	0x026114	trap_line_a	continuação de $02610C
+0x026114	0x026118	instrucao_remontada	continuação de $026112
+0x026118	0x02611A	instrucao_remontada	continuação de $026114
+0x02611A	0x02611E	instrucao_remontada	índice 7 em $026050, salto indexado em $02603E
+0x02611E	0x026122	instrucao_remontada	continuação de $02611A
+0x026122	0x026124	instrucao_remontada	continuação de $02611E
+0x026124	0x026128	instrucao_remontada	índice 8 em $026052, salto indexado em $02603E
+0x026128	0x02612C	instrucao_remontada	continuação de $026124
+0x02612C	0x026130	instrucao_remontada	continuação de $026128
+0x0261B6	0x0261BD	estrutura	PC_0261B6 é instalado em ioNamePtr +18 em $02601E–$026022, apontando para string Pascal .Print

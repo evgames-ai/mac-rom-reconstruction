@@ -1,0 +1,305 @@
+instruction	destination	decoded_operand	status
+0x011F12	0x011F1A	selector 0 via 0x011F0E	novo destino
+0x011F14	0x011F3C	selector 1 via 0x011F0E	novo destino
+0x011F16	0x011F3C	selector 2 via 0x011F0E	novo destino
+0x011F18	0x011F3C	selector 3 via 0x011F0E	novo destino
+0x011F20	0x011F36	bra.b $11f36	novo destino
+0x011F24	0x011F34	beq.b $11f34	novo destino
+0x011F2C	0x011EE0	jsr $11ee0(pc)	destino já mapeado
+0x011F38	0x011F22	bgt.b $11f22	novo destino
+0x011F3A	0x011F48	bra.b $11f48	destino já mapeado
+0x011F98	0x011FA0	selector 0 via 0x011F94	novo destino
+0x011F9A	0x011FC8	selector 1 via 0x011F94	novo destino
+0x011F9C	0x011FDE	selector 2 via 0x011F94	novo destino
+0x011F9E	0x011FF2	selector 3 via 0x011F94	novo destino
+0x011FA2	0x011FC2	bra.b $11fc2	novo destino
+0x011FA6	0x011FBE	beq.b $11fbe	novo destino
+0x011FB6	0x011F60	jsr $11f60(pc)	destino já mapeado
+0x011FC4	0x011FA4	bgt.b $11fa4	novo destino
+0x011FC6	0x011FFA	bra.b $11ffa	destino já mapeado
+0x011FCA	0x011FD8	bra.b $11fd8	novo destino
+0x011FCE	0x011FD4	beq.b $11fd4	novo destino
+0x011FDA	0x011FCC	blt.b $11fcc	novo destino
+0x011FDC	0x011FFA	bra.b $11ffa	destino já mapeado
+0x011FE0	0x011FE6	bra.b $11fe6	novo destino
+0x011FE8	0x011FE2	blt.b $11fe2	novo destino
+0x011FEA	0x011FFA	bra.b $11ffa	destino já mapeado
+0x011FF4	0x011FEC	bne.b $11fec	novo destino
+0x01BAEC	0x01BB3A	selector 0 via 0x01BAE8	novo destino
+0x01BAEE	0x01BAF8	selector 1 via 0x01BAE8	novo destino
+0x01BAF0	0x01BB16	selector 2 via 0x01BAE8	novo destino
+0x01BAF2	0x01BB06	selector 3 via 0x01BAE8	novo destino
+0x01BAF4	0x01BB26	selector 4 via 0x01BAE8	novo destino
+0x01BB04	0x01BB3A	bra.b $1bb3a	novo destino
+0x01BB0E	0x01A0C0	jsr $1a0c0(pc)	destino já mapeado
+0x01BB14	0x01BB3A	bra.b $1bb3a	novo destino
+0x01BB1E	0x01A090	jsr $1a090(pc)	destino já mapeado
+0x01BB24	0x01BB3A	bra.b $1bb3a	novo destino
+0x01BB34	0x01BB3A	bra.b $1bb3a	novo destino
+0x01BEB4	0x01BEC6	selector 0 via 0x01BEB0	novo destino
+0x01BEB6	0x01BECC	selector 1 via 0x01BEB0	novo destino
+0x01BEB8	0x01BED2	selector 2 via 0x01BEB0	novo destino
+0x01BEBA	0x01BED8	selector 3 via 0x01BEB0	novo destino
+0x01BEBC	0x01BEC2	selector 4 via 0x01BEB0	destino já mapeado
+0x01BEBE	0x01BEC2	selector 5 via 0x01BEB0	destino já mapeado
+0x01BEC0	0x01BEDC	selector 6 via 0x01BEB0	novo destino
+0x01BECA	0x01BEE0	bra.b $1bee0	destino já mapeado
+0x01BED0	0x01BEE0	bra.b $1bee0	destino já mapeado
+0x01BED6	0x01BEE0	bra.b $1bee0	destino já mapeado
+0x01BEDA	0x01BEE0	bra.b $1bee0	destino já mapeado
+0x03D22A	0x03D234	selector 0 via 0x03D226	novo destino
+0x03D22C	0x03D23A	selector 1 via 0x03D226	novo destino
+0x03D22E	0x03D1CC	selector 2 via 0x03D226	destino já mapeado
+0x03D230	0x03D24E	selector 3 via 0x03D226	novo destino
+0x03D232	0x03D24E	selector 4 via 0x03D226	novo destino
+0x03D236	0x03D2F8	bra.w $3d2f8	destino já mapeado
+0x03D242	0x03C620	jsr $3c620(pc)	destino já mapeado
+0x03D24A	0x03D2F8	bra.w $3d2f8	destino já mapeado
+0x03D260	0x03CF80	jsr $3cf80(pc)	destino já mapeado
+0x03D26C	0x03D274	beq.b $3d274	novo destino
+0x03D270	0x03D2F8	bra.w $3d2f8	destino já mapeado
+0x03D27A	0x03D29A	bne.b $3d29a	novo destino
+0x03D280	0x03D180	jsr $3d180(pc)	destino já mapeado
+0x03D290	0x03C620	jsr $3c620(pc)	destino já mapeado
+0x03D298	0x03D2F8	bra.b $3d2f8	destino já mapeado
+0x03D2AA	0x03D2B2	bne.b $3d2b2	novo destino
+0x03D2B0	0x03D29C	bge.b $3d29c	novo destino
+0x03D2B6	0x03D1CC	bne.w $3d1cc	destino já mapeado
+0x03D2BC	0x03D2C8	bne.b $3d2c8	novo destino
+0x03D2C6	0x03D2CC	beq.b $3d2cc	destino já mapeado
+0x03D2CA	0x03D2F8	bra.b $3d2f8	destino já mapeado
+0x03DB46	0x03DB50	selector 0 via 0x03DB42	novo destino
+0x03DB48	0x03DBA0	selector 1 via 0x03DB42	novo destino
+0x03DB4A	0x03DCDC	selector 2 via 0x03DB42	destino já mapeado
+0x03DB4C	0x03DBF6	selector 3 via 0x03DB42	novo destino
+0x03DB4E	0x03DBF6	selector 4 via 0x03DB42	novo destino
+0x03DB54	0x03DB58	bls.b $3db58	novo destino
+0x03DB60	0x03D5A0	jsr $3d5a0(pc)	destino já mapeado
+0x03DBAA	0x03C620	jsr $3c620(pc)	destino já mapeado
+0x03DBB6	0x03D5A0	jsr $3d5a0(pc)	destino já mapeado
+0x03DBE0	0x03DBF0	bne.b $3dbf0	novo destino
+0x03DBE6	0x03C3C0	jsr $3c3c0(pc)	destino já mapeado
+0x03DBF2	0x03DE8A	bra.w $3de8a	destino já mapeado
+0x03FFC4	0x03FFCE	selector 0 via 0x03FFC0	novo destino
+0x03FFC6	0x040006	selector 1 via 0x03FFC0	novo destino
+0x03FFC8	0x040072	selector 2 via 0x03FFC0	novo destino
+0x03FFCA	0x0400AC	selector 3 via 0x03FFC0	novo destino
+0x03FFCC	0x04012C	selector 4 via 0x03FFC0	novo destino
+0x03FFD4	0x03FFDE	bne.b $3ffde	novo destino
+0x03FFDA	0x03FFDE	bne.b $3ffde	novo destino
+0x03FFF2	0x0426A6	jsr $426a6(pc)	novo destino
+0x03FFFC	0x04017A	beq.w $4017a	novo destino
+0x040002	0x0401C0	bra.w $401c0	destino já mapeado
+0x040014	0x040030	beq.b $40030	novo destino
+0x040028	0x0430AE	jsr $430ae(pc)	destino já mapeado
+0x04002E	0x040032	bra.b $40032	novo destino
+0x040034	0x04003C	beq.b $4003c	novo destino
+0x040038	0x0401C0	bra.w $401c0	destino já mapeado
+0x040048	0x040066	bne.b $40066	novo destino
+0x04004E	0x040066	bne.b $40066	novo destino
+0x040058	0x03FBB0	jsr $3fbb0(pc)	destino já mapeado
+0x040062	0x040066	beq.b $40066	novo destino
+0x04006E	0x04017A	bra.w $4017a	novo destino
+0x04008A	0x040092	beq.b $40092	novo destino
+0x04008E	0x0401C0	bra.w $401c0	destino já mapeado
+0x040096	0x04017A	beq.w $4017a	novo destino
+0x0400A0	0x04017A	bne.w $4017a	novo destino
+0x0400A8	0x04017A	bra.w $4017a	novo destino
+0x0400BE	0x0428C8	jsr $428c8(pc)	destino já mapeado
+0x0400C8	0x040108	beq.b $40108	novo destino
+0x0400D0	0x0400F0	beq.b $400f0	novo destino
+0x0400E4	0x042A3C	jsr $42a3c(pc)	novo destino
+0x0400EE	0x040108	bra.b $40108	novo destino
+0x0400FE	0x04296A	jsr $4296a(pc)	novo destino
+0x04010C	0x040112	beq.b $40112	novo destino
+0x040110	0x040118	bne.b $40118	novo destino
+0x04011A	0x040122	beq.b $40122	novo destino
+0x04011E	0x0401C0	bra.w $401c0	destino já mapeado
+0x040124	0x03FE80	jsr $3fe80(pc)	destino já mapeado
+0x04012A	0x04017A	bra.b $4017a	novo destino
+0x04012E	0x040138	beq.b $40138	novo destino
+0x040136	0x04013E	bne.b $4013e	novo destino
+0x04013A	0x0401C0	bra.w $401c0	destino já mapeado
+0x04014A	0x042B82	jsr $42b82(pc)	novo destino
+0x040154	0x04015C	beq.b $4015c	novo destino
+0x04015A	0x040162	bne.b $40162	novo destino
+0x040164	0x040172	bne.b $40172	novo destino
+0x040170	0x04017A	bra.b $4017a	novo destino
+0x040174	0x0401C0	bra.b $401c0	destino já mapeado
+0x04017C	0x0401A6	bne.b $401a6	novo destino
+0x04019A	0x03FD40	jsr $3fd40(pc)	destino já mapeado
+0x0401A4	0x0401B6	bne.b $401b6	novo destino
+0x0401AC	0x03FDA0	jsr $3fda0(pc)	destino já mapeado
+0x0401B4	0x0401BE	bne.b $401be	novo destino
+0x0401B8	0x03FF00	jsr $3ff00(pc)	destino já mapeado
+0x04EF46	0x04EFFE	selector 0 via 0x04EF42	novo destino
+0x04EF48	0x04EF52	selector 1 via 0x04EF42	novo destino
+0x04EF4A	0x04EF68	selector 2 via 0x04EF42	novo destino
+0x04EF4C	0x04EF82	selector 3 via 0x04EF42	novo destino
+0x04EF4E	0x04EFD6	selector 4 via 0x04EF42	novo destino
+0x04EF50	0x04EFAC	selector 5 via 0x04EF42	novo destino
+0x04EF58	0x0488C2	jsr $488c2(pc)	destino já mapeado
+0x04EF64	0x04F084	bra.w $4f084	destino já mapeado
+0x04EF74	0x04EBF0	jsr $4ebf0(pc)	destino já mapeado
+0x04EF7E	0x04F084	bra.w $4f084	destino já mapeado
+0x04EF8E	0x04EC60	jsr $4ec60(pc)	destino já mapeado
+0x04EF98	0x04F084	bne.w $4f084	destino já mapeado
+0x04EF9E	0x04F084	bne.w $4f084	destino já mapeado
+0x04EFA8	0x04F084	bra.w $4f084	destino já mapeado
+0x04EFBA	0x04ECB0	jsr $4ecb0(pc)	destino já mapeado
+0x04EFC4	0x04F084	bne.w $4f084	destino já mapeado
+0x04EFCA	0x04F084	bne.w $4f084	destino já mapeado
+0x04EFD2	0x04F084	bra.w $4f084	destino já mapeado
+0x04EFE2	0x04EC60	jsr $4ec60(pc)	destino já mapeado
+0x04EFEC	0x04F084	bne.w $4f084	destino já mapeado
+0x04EFF2	0x04F084	bne.w $4f084	destino já mapeado
+0x04EFFA	0x04F084	bra.w $4f084	destino já mapeado
+0x04F006	0x04F084	bcs.b $4f084	destino já mapeado
+0x04F00E	0x04F084	bhi.b $4f084	destino já mapeado
+0x051178	0x05118A	selector 0 via 0x051174	novo destino
+0x05117A	0x051182	selector 1 via 0x051174	novo destino
+0x05117C	0x0511D0	selector 2 via 0x051174	novo destino
+0x05117E	0x051182	selector 3 via 0x051174	novo destino
+0x051180	0x0511A0	selector 4 via 0x051174	novo destino
+0x051186	0x05123E	bra.w $5123e	destino já mapeado
+0x05119C	0x05123E	bra.w $5123e	destino já mapeado
+0x052A66	0x052A6E	selector 0 via 0x052A62	novo destino
+0x052A68	0x052AC0	selector 1 via 0x052A62	novo destino
+0x052A6A	0x052A9C	selector 2 via 0x052A62	novo destino
+0x052A6C	0x052AB8	selector 3 via 0x052A62	novo destino
+0x052A74	0x052A7E	bne.b $52a7e	novo destino
+0x052A7C	0x052A84	bra.b $52a84	novo destino
+0x052A8C	0x052A94	beq.b $52a94	novo destino
+0x052A92	0x052ACC	bra.b $52acc	destino já mapeado
+0x052A9A	0x052ACC	bra.b $52acc	destino já mapeado
+0x052AB6	0x052ACC	bra.b $52acc	destino já mapeado
+0x052ABE	0x052ACC	bra.b $52acc	destino já mapeado
+0x052AC8	0x052ACC	bra.b $52acc	destino já mapeado
+0x0551A8	0x05521E	selector 0 via 0x0551A4	novo destino
+0x0551AA	0x055222	selector 1 via 0x0551A4	destino já mapeado
+0x0551AC	0x0551B2	selector 2 via 0x0551A4	novo destino
+0x0551AE	0x0551B2	selector 3 via 0x0551A4	novo destino
+0x0551B0	0x055216	selector 4 via 0x0551A4	novo destino
+0x0551BA	0x0551D4	beq.b $551d4	novo destino
+0x0551C8	0x05506A	jsr $5506a(pc)	destino já mapeado
+0x055204	0x0551E8	dbra d6, $551e8	novo destino
+0x055214	0x055224	bra.b $55224	destino já mapeado
+0x05521C	0x055224	bra.b $55224	destino já mapeado
+0x055220	0x055224	bra.b $55224	destino já mapeado
+0x0558C0	0x055978	selector 0 via 0x0558BC	novo destino
+0x0558C2	0x05597E	selector 1 via 0x0558BC	destino já mapeado
+0x0558C4	0x0558CC	selector 2 via 0x0558BC	novo destino
+0x0558C6	0x0558D4	selector 3 via 0x0558BC	novo destino
+0x0558C8	0x05591C	selector 4 via 0x0558BC	novo destino
+0x0558CA	0x055970	selector 5 via 0x0558BC	novo destino
+0x0558D2	0x0558A6	bra.b $558a6	destino já mapeado
+0x0558D8	0x055916	ble.b $55916	novo destino
+0x0558E2	0x0559A0	jsr $559a0(pc)	destino já mapeado
+0x055902	0x0559D0	jsr $559d0(pc)	destino já mapeado
+0x055914	0x055982	bra.b $55982	destino já mapeado
+0x05591A	0x0558A6	bra.b $558a6	destino já mapeado
+0x055920	0x055968	ble.b $55968	novo destino
+0x05592E	0x0559A0	jsr $559a0(pc)	destino já mapeado
+0x05594E	0x0559D0	jsr $559d0(pc)	destino já mapeado
+0x055966	0x055982	bra.b $55982	destino já mapeado
+0x05596C	0x0558A6	bra.w $558a6	destino já mapeado
+0x055974	0x0558A6	bra.w $558a6	destino já mapeado
+0x05597C	0x055982	bra.b $55982	destino já mapeado
+0x055B94	0x055B9C	selector 0 via 0x055B90	novo destino
+0x055B96	0x055B9C	selector 1 via 0x055B90	novo destino
+0x055B98	0x055BA2	selector 2 via 0x055B90	novo destino
+0x055B9A	0x055BA2	selector 3 via 0x055B90	novo destino
+0x055BA0	0x055BA6	bra.b $55ba6	destino já mapeado
+0x06836E	0x068454	selector 0 via 0x06836A	novo destino
+0x068370	0x0683F4	selector 1 via 0x06836A	novo destino
+0x068372	0x068424	selector 2 via 0x06836A	novo destino
+0x068374	0x068376	selector 3 via 0x06836A	novo destino
+0x068388	0x0611B0	jsr $611b0(pc)	destino já mapeado
+0x068390	0x068474	bne.w $68474	destino já mapeado
+0x0683A0	0x061220	jsr $61220(pc)	destino já mapeado
+0x0683AA	0x0683EE	bne.b $683ee	novo destino
+0x0683BC	0x0683D2	bne.b $683d2	novo destino
+0x0683D0	0x0683EE	bra.b $683ee	novo destino
+0x0683F0	0x068474	bra.w $68474	destino já mapeado
+0x068404	0x068474	bne.b $68474	destino já mapeado
+0x06841A	0x0611B0	jsr $611b0(pc)	destino já mapeado
+0x068422	0x068474	bra.b $68474	destino já mapeado
+0x068434	0x068474	bne.b $68474	destino já mapeado
+0x06844A	0x0611B0	jsr $611b0(pc)	destino já mapeado
+0x068452	0x068474	bra.b $68474	destino já mapeado
+0x068468	0x0611B0	jsr $611b0(pc)	destino já mapeado
+0x068470	0x068474	bne.b $68474	destino já mapeado
+0x0716CC	0x0716D4	selector 0 via 0x0716C8	novo destino
+0x0716CE	0x0716D4	selector 1 via 0x0716C8	novo destino
+0x0716D0	0x07171E	selector 2 via 0x0716C8	novo destino
+0x0716D2	0x071722	selector 3 via 0x0716C8	novo destino
+0x0716E0	0x0716F2	bne.b $716f2	novo destino
+0x0716E8	0x071D90	jsr $71d90(pc)	destino já mapeado
+0x0716F0	0x07174A	bra.b $7174a	destino já mapeado
+0x071720	0x071724	bra.b $71724	destino já mapeado
+0x0717D0	0x0717DE	selector 0 via 0x0717CC	novo destino
+0x0717D2	0x0717DE	selector 1 via 0x0717CC	novo destino
+0x0717D4	0x0717E2	selector 2 via 0x0717CC	novo destino
+0x0717D6	0x0717E2	selector 3 via 0x0717CC	novo destino
+0x0717D8	0x07182E	selector 4 via 0x0717CC	destino já mapeado
+0x0717DA	0x07182E	selector 5 via 0x0717CC	destino já mapeado
+0x0717DC	0x0717DE	selector 6 via 0x0717CC	novo destino
+0x0717E0	0x07182E	bra.b $7182e	destino já mapeado
+0x0717EC	0x0717FE	bne.b $717fe	novo destino
+0x0717F4	0x071D90	jsr $71d90(pc)	destino já mapeado
+0x0717FC	0x071850	bra.b $71850	destino já mapeado
+0x073070	0x073078	selector 0 via 0x07306C	novo destino
+0x073072	0x073084	selector 1 via 0x07306C	novo destino
+0x073074	0x07307E	selector 2 via 0x07306C	novo destino
+0x073076	0x07308A	selector 3 via 0x07306C	novo destino
+0x07307C	0x073094	bra.b $73094	destino já mapeado
+0x073082	0x073094	bra.b $73094	destino já mapeado
+0x073088	0x073094	bra.b $73094	destino já mapeado
+0x07308E	0x073094	bra.b $73094	destino já mapeado
+0x07F048	0x07F08A	selector 0 via 0x07F044	destino já mapeado
+0x07F04A	0x07F08A	selector 1 via 0x07F044	destino já mapeado
+0x07F04C	0x07F08A	selector 2 via 0x07F044	destino já mapeado
+0x07F04E	0x07F13E	selector 3 via 0x07F044	destino já mapeado
+0x07F050	0x07F13A	selector 4 via 0x07F044	destino já mapeado
+0x07F052	0x07F13A	selector 5 via 0x07F044	destino já mapeado
+0x07F054	0x07F13A	selector 6 via 0x07F044	destino já mapeado
+0x07F056	0x07F13E	selector 7 via 0x07F044	destino já mapeado
+0x07F058	0x07F13E	selector 8 via 0x07F044	destino já mapeado
+0x07F05A	0x07F13E	selector 9 via 0x07F044	destino já mapeado
+0x07F05C	0x07F13E	selector 10 via 0x07F044	destino já mapeado
+0x07F05E	0x07F062	selector 11 via 0x07F044	destino já mapeado
+0x07F060	0x07F076	selector 12 via 0x07F044	destino já mapeado
+0x0AB5E4	0x0AB5F4	selector 0 via 0x0AB5E0	novo destino
+0x0AB5E6	0x0AB5F8	selector 1 via 0x0AB5E0	novo destino
+0x0AB5E8	0x0AB5FE	selector 2 via 0x0AB5E0	novo destino
+0x0AB5EA	0x0AB5EC	selector 3 via 0x0AB5E0	novo destino
+0x0AB5F6	0x0AB602	bra.b $ab602	destino já mapeado
+0x0AB5FC	0x0AB602	bra.b $ab602	destino já mapeado
+0x0B2352	0x0B2402	selector 0 via 0x0B234E	destino já mapeado
+0x0B2354	0x0B2402	selector 1 via 0x0B234E	destino já mapeado
+0x0B2356	0x0B2402	selector 2 via 0x0B234E	destino já mapeado
+0x0B2358	0x0B2402	selector 3 via 0x0B234E	destino já mapeado
+0x0B235A	0x0B23F6	selector 4 via 0x0B234E	novo destino
+0x0B235C	0x0B23EA	selector 5 via 0x0B234E	novo destino
+0x0B235E	0x0B23DE	selector 6 via 0x0B234E	novo destino
+0x0B2360	0x0B23D2	selector 7 via 0x0B234E	novo destino
+0x0B2362	0x0B23C6	selector 8 via 0x0B234E	novo destino
+0x0B2364	0x0B23BA	selector 9 via 0x0B234E	novo destino
+0x0B2366	0x0B23AE	selector 10 via 0x0B234E	novo destino
+0x0B2368	0x0B23A2	selector 11 via 0x0B234E	novo destino
+0x0B236A	0x0B2396	selector 12 via 0x0B234E	novo destino
+0x0B236C	0x0B238A	selector 13 via 0x0B234E	novo destino
+0x0B236E	0x0B237E	selector 14 via 0x0B234E	novo destino
+0x0B2370	0x0B2372	selector 15 via 0x0B234E	novo destino
+0x0B237A	0x0B237E	bls.b $b237e	novo destino
+0x0B2386	0x0B238A	bls.b $b238a	novo destino
+0x0B2392	0x0B2396	bls.b $b2396	novo destino
+0x0B239E	0x0B23A2	bls.b $b23a2	novo destino
+0x0B23AA	0x0B23AE	bls.b $b23ae	novo destino
+0x0B23B6	0x0B23BA	bls.b $b23ba	novo destino
+0x0B23C2	0x0B23C6	bls.b $b23c6	novo destino
+0x0B23CE	0x0B23D2	bls.b $b23d2	novo destino
+0x0B23DA	0x0B23DE	bls.b $b23de	novo destino
+0x0B23E6	0x0B23EA	bls.b $b23ea	novo destino
+0x0B23F2	0x0B23F6	bls.b $b23f6	novo destino
+0x0B23FE	0x0B2402	bls.b $b2402	destino já mapeado

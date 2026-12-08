@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x0D7318	0x0D7364	estrutura	Registro de versão 127.0.3d2, palavra de país e textos Pascal de 9 e 59 bytes
+0x0D7400	0x0D7404	instrucao_remontada	Open usa o comprimento Pascal em 18(A1), arredonda a posição e lê a palavra logo após o nome
+0x0D7414	0x0D7418	instrucao_remontada	Repete o cálculo para 18(A0) e compara as duas palavras antes do BGE em $0D7418

@@ -1,0 +1,12 @@
+slot	record	target	consumer	evidence
+0x00	0x00BE34		$01162E–$01163C	O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x04	0x00BE38			O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x08	0x00BE3C			O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x0C	0x00BE40	0x00C684		O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x10	0x00BE44	0x00C70A		O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x14	0x00BE48	0x00BE60	$0004DE–$0004FA e $00D612–$00D61E	O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x18	0x00BE4C	0x00BEE0	$00D644–$00D650	O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x1C	0x00BE50	0x00C4C0	$0115EA–$0115F6	O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x20	0x00BE54	0x00C5B4	$011610–$01161C	O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x24	0x00BE58	0x00C940		O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.
+0x28	0x00BE5C	0x00C960		O campo +$44 do descritor Hnfo leva à base $00BE34; os consumidores somam a base ao valor do slot.

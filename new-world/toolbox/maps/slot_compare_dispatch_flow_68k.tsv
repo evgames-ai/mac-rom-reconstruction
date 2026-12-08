@@ -1,0 +1,60 @@
+instruction	destination	decoded_operand	status
+0x0244AE	0x024A64	selector default via PC-relative default callback supplied to the routine allocating the descriptor; exact G3 copy	novo destino
+0x024A3A	0x024A3E	bge.b $24a3e	novo destino
+0x024A42	0x024A40	dbne d2, $24a40	novo destino
+0x024A46	0x024A50	beq.b $24a50	novo destino
+0x024A48	0x024B54	bsr.w $24b54	novo destino
+0x024A4C	0x024AD2	bra.w $24ad2	novo destino
+0x024A52	0x024ADA	beq.w $24ada	novo destino
+0x024A56	0x024A5E	bcs.b $24a5e	novo destino
+0x024A5A	0x024AD2	bra.w $24ad2	novo destino
+0x024A60	0x024AD2	bra.w $24ad2	novo destino
+0x024A70	0x024A2E	beq.b $24a2e	novo destino
+0x024A7A	0x024AD2	beq.b $24ad2	novo destino
+0x024A86	0x024ADA	beq.b $24ada	novo destino
+0x024A8A	0x024A98	bne.b $24a98	novo destino
+0x024A96	0x024A84	bra.b $24a84	novo destino
+0x024AA0	0x024AE8	selector callback via LEA into A5 then JSR in helper	novo destino
+0x024AA8	0x024AC4	beq.b $24ac4	novo destino
+0x024AAE	0x024ABC	bne.b $24abc	novo destino
+0x024AB0	0x024ADE	selector callback via LEA into A5 then JSR in helper	novo destino
+0x024ABA	0x024AC4	bra.b $24ac4	novo destino
+0x024ACE	0x024AD2	bne.b $24ad2	novo destino
+0x024AD0	0x024A84	bra.b $24a84	novo destino
+0x024ADC	0x024AD2	bra.b $24ad2	novo destino
+0x024AF8	0x024B4E	selector 1 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024AFA	0x024B76	selector 2 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024AFC	0x024B08	selector 3 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024AFE	0x024B66	selector 4 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024B00	0x024B8E	selector 5 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024B02	0x024B6E	selector 6 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024B04	0x024B96	selector 7 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024B06	0x024B08	selector 8 via indexed offset load at 0x024AC8, JSR A3 at 0x024ACC; exact G3 copy	novo destino
+0x024B1A	0x024B2C	beq.b $24b2c	novo destino
+0x024B20	0x024B30	beq.b $24b30	novo destino
+0x024B26	0x024B34	beq.b $24b34	novo destino
+0x024B2A	0x024B36	bra.b $24b36	novo destino
+0x024B2E	0x024B36	bra.b $24b36	novo destino
+0x024B32	0x024B36	bra.b $24b36	novo destino
+0x024B36	0x024B4C	bne.b $24b4c	novo destino
+0x024B3A	0x024B40	beq.b $24b40	novo destino
+0x024B3E	0x024B0E	bra.b $24b0e	novo destino
+0x024B44	0x024B48	beq.b $24b48	novo destino
+0x024B50	0x024B4E	dbne d3, $24b4e	novo destino
+0x024B54	0x024B5C	bhi.b $24b5c	novo destino
+0x024B56	0x024B60	bcs.b $24b60	novo destino
+0x024B5A	0x024B62	bra.b $24b62	novo destino
+0x024B5E	0x024B62	bra.b $24b62	novo destino
+0x024B68	0x024B66	dbne d3, $24b66	novo destino
+0x024B6C	0x024B54	bra.b $24b54	novo destino
+0x024B70	0x024B6E	dbne d3, $24b6e	novo destino
+0x024B74	0x024B54	bra.b $24b54	novo destino
+0x024B78	0x024B76	dbne d3, $24b76	novo destino
+0x024B7C	0x024B84	bgt.b $24b84	novo destino
+0x024B7E	0x024B88	blt.b $24b88	novo destino
+0x024B82	0x024B8A	bra.b $24b8a	novo destino
+0x024B86	0x024B8A	bra.b $24b8a	novo destino
+0x024B90	0x024B8E	dbne d3, $24b8e	novo destino
+0x024B94	0x024B7C	bra.b $24b7c	novo destino
+0x024B98	0x024B96	dbne d3, $24b96	novo destino
+0x024B9C	0x024B7C	bra.b $24b7c	novo destino

@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x000012	0x000016	cabecalho	posição do campo de release no layout Quadra
+0x000016	0x00001E	cabecalho	offsets para ForeignOS e Resource Directory
+0x000022	0x000026	cabecalho	offset para Trap Stream
+0x00002E	0x00004E	cabecalho	campos em posições correspondentes ao layout Quadra e bytes de extensão de cabeçalho; significado parcialmente aberto
+0x00004E	0x00006A	tabela	sete longwords contíguos delimitados por referência em $000016 e BRA.L em $00006A; semântica individual aberta
+0x000070	0x0000B3	string	copyright ASCII terminado por NUL
+0x0000B3	0x0000B6	padding	três zeros entre copyright e inicialização

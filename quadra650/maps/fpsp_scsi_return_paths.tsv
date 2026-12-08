@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x08D932	0x08D946	instrucao_remontada	Continuidade do ORI em $08D92A. Restaura os registradores e o quadro FPU antes de UNLK e RTE.
+0x08F668	0x08F67C	instrucao_remontada	Segue a atribuição do máximo int32. Compara com 2147483647,5 e pode desviar a $08F7E0 ou $08F7D2.
+0x08F688	0x08F69C	instrucao_remontada	Segue a atribuição do mínimo int32. Compara com -2147483648,5 e pode desviar a $08F7E0 ou $08F7D2.
+0x0999CC	0x0999E4	instrucao_remontada	PEA $0999C4 instala o PC no quadro sintetizado para RTE $0999CA. Sequência idêntica ao retorno equivalente em $0D275A.

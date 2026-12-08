@@ -1,0 +1,13 @@
+start	end_exclusive	classification	evidence
+0x0BA07C	0x0BA07E	instrucao_remontada	rotina adjacente a STARTTIMER, acessa os mesmos registradores via A2 e continua em A6; chamador indeterminado
+0x0BA07E	0x0BA082	instrucao_remontada	continuação de $0BA07C
+0x0BA082	0x0BA088	instrucao_remontada	continuação de $0BA07E
+0x0BA088	0x0BA08A	instrucao_remontada	continuação de $0BA082
+0x0BA08A	0x0BA090	instrucao_remontada	continuação de $0BA088
+0x0BA090	0x0BA096	instrucao_remontada	continuação de $0BA08A
+0x0BA096	0x0BA09C	instrucao_remontada	continuação de $0BA090
+0x0BA09C	0x0BA09E	instrucao_remontada	continuação de $0BA096
+0x0BA09E	0x0BA0A0	instrucao_remontada	continuação de $0BA09C
+0x0BA0A0	0x0BA0A2	instrucao_remontada	continuação de $0BA09E
+0x0BA0A2	0x0BA0A6	instrucao_remontada	continuação de $0BA0A0
+0x0BA0A6	0x0BA0A8	instrucao_remontada	continuação de $0BA0A2

@@ -1,0 +1,6 @@
+start	end_exclusive	quadra_entry	role	g3_entry_evidence
+0x008A3E	0x008A44		Inicializa campo do frame e retorna	Chamador externo em aberto.
+0x008A44	0x008A94	0x086D32	Consulta registros TT0/TT1 ou DTT0/DTT1	Chamador externo em aberto.
+0x008A94	0x008B4A	0x086D82	Caminha descritores de páginas 68030	Chamador externo em aberto. JSR local $008AE4 chama validação abaixo.
+0x008B4A	0x008BE0	0x086E3C	Caminha descritores de páginas 68040	Chamador externo em aberto.
+0x008BE0	0x008BF4	0x086ED2	Valida índice contra o limite do descritor	JSR direto em $008AE4.

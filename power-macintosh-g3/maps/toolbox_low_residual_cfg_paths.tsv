@@ -1,0 +1,2331 @@
+start	end_exclusive	classification	evidence
+0x009E9E	0x009EA6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x014, cuja entrada da ROM é 0x0038E4.
+0x009EA6	0x009EA8	instrucao_remontada	Queda do fluxo de 0x009E9E (move).
+0x009EE0	0x009EE4	instrucao_remontada	Vetor inicial 0x0038E8 lido pelo veneer MOVE.L/RTS em 0x00A78C.
+0x009EE4	0x009EE8	instrucao_remontada	Queda do fluxo de 0x009EE0 (jsr).
+0x009EE8	0x009EEC	instrucao_remontada	Queda do fluxo de 0x009EE4 (tst).
+0x009EEC	0x009EF0	instrucao_remontada	Queda do fluxo de 0x009EE8 (bne).
+0x009EF0	0x009EF4	instrucao_remontada	Queda do fluxo de 0x009EEC (movea).
+0x009EF4	0x009EF8	instrucao_remontada	Queda do fluxo de 0x009EF0 (movea).
+0x009EF8	0x009EFA	instrucao_remontada	Queda do fluxo de 0x009EF4 (cmpi).
+0x009EFA	0x009EFE	instrucao_remontada	Queda do fluxo de 0x009EF8 (bne).
+0x009EFE	0x009F02	instrucao_remontada	Queda do fluxo de 0x009EFA (move).
+0x009F02	0x009F06	instrucao_remontada	Destino direto de 0x009EF8 (bne).
+0x009F06	0x009F08	instrucao_remontada	Queda do fluxo de 0x009F02 (cmpi).
+0x009F08	0x009F0E	instrucao_remontada	Queda do fluxo de 0x009F06 (bne).
+0x009F0E	0x009F12	instrucao_remontada	Queda do fluxo de 0x009F08 (move).
+0x00A75A	0x00A762	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x02C, cuja entrada da ROM é 0x0038FC.
+0x00A78C	0x00A794	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x018, cuja entrada da ROM é 0x0038E8.
+0x00A794	0x00A796	instrucao_remontada	Queda do fluxo de 0x00A78C (move).
+0x00B892	0x00B89A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x038, cuja entrada da ROM é 0x003908.
+0x00B89A	0x00B89C	instrucao_remontada	Queda do fluxo de 0x00B892 (move).
+0x00F180	0x00F184	instrucao_remontada	Vetor inicial 0x003970 lido pelo veneer MOVE.L/RTS em 0x00F856.
+0x00F184	0x00F186	instrucao_remontada	Queda do fluxo de 0x00F180 (movem).
+0x00F186	0x00F188	instrucao_remontada	Queda do fluxo de 0x00F184 (moveq).
+0x00F188	0x00F18A	instrucao_remontada	Queda do fluxo de 0x00F186 (moveq).
+0x00F18A	0x00F18E	instrucao_remontada	Queda do fluxo de 0x00F188 (move).
+0x00F18E	0x00F190	instrucao_remontada	Queda do fluxo de 0x00F18A (cmpi).
+0x00F190	0x00F194	instrucao_remontada	Queda do fluxo de 0x00F18E (bhi).
+0x00F194	0x00F198	instrucao_remontada	Queda do fluxo de 0x00F190 (move).
+0x00F198	0x00F19C	instrucao_remontada	Queda do fluxo de 0x00F194 (move).
+0x00F19C	0x00F19E	instrucao_remontada	Queda do fluxo de 0x00F198 (cmpi).
+0x00F1AE	0x00F1B0	instrucao_remontada	Destino direto de 0x00F1C6 (bne).
+0x00F1B0	0x00F1B2	instrucao_remontada	Queda do fluxo de 0x00F1AE (moveq).
+0x00F1B2	0x00F1B6	instrucao_remontada	Entrada 1 da tabela 0x00F1A8, usada por transferência PC-indexada em 0x00F1A4.
+0x00F1B6	0x00F1BA	instrucao_remontada	Queda do fluxo de 0x00F1B2 (move).
+0x00F1BA	0x00F1BC	instrucao_remontada	Queda do fluxo de 0x00F1B6 (movem).
+0x00F1C4	0x00F1C6	instrucao_remontada	Entrada 0 da tabela 0x00F1A8, usada por transferência PC-indexada em 0x00F1A4.
+0x00F1C6	0x00F1C8	instrucao_remontada	Queda do fluxo de 0x00F1C4 (tst).
+0x00F1C8	0x00F1CC	instrucao_remontada	Queda do fluxo de 0x00F1C6 (bne).
+0x00F1CC	0x00F1CE	instrucao_remontada	Queda do fluxo de 0x00F1C8 (movea).
+0x00F1CE	0x00F1D0	instrucao_remontada	Queda do fluxo de 0x00F1CC (move).
+0x00F1D0	0x00F1D6	instrucao_remontada	Queda do fluxo de 0x00F1CE (subq).
+0x00F1D6	0x00F1D8	instrucao_remontada	Queda do fluxo de 0x00F1D0 (move).
+0x00F1D8	0x00F1DE	instrucao_remontada	Queda do fluxo de 0x00F1D6 (move).
+0x00F1DE	0x00F1E0	trap_line_a	Queda do fluxo de 0x00F1D8 (move).
+0x00F1E0	0x00F1E2	instrucao_remontada	Queda do fluxo de 0x00F1DE (trap).
+0x00F1E2	0x00F1E4	instrucao_remontada	Queda do fluxo de 0x00F1E0 (move).
+0x00F1E4	0x00F1E6	instrucao_remontada	Queda do fluxo de 0x00F1E2 (beq).
+0x00F1E6	0x00F1E8	instrucao_remontada	Queda do fluxo de 0x00F1E4 (movea).
+0x00F1E8	0x00F1EA	instrucao_remontada	Queda do fluxo de 0x00F1E6 (movea).
+0x00F1EA	0x00F1EE	instrucao_remontada	Queda do fluxo de 0x00F1E8 (move).
+0x00F1EE	0x00F1F0	instrucao_remontada	Queda do fluxo de 0x00F1EA (ori).
+0x00F1F0	0x00F1F2	instrucao_remontada	Queda do fluxo de 0x00F1EE (movea).
+0x00F1F2	0x00F1F4	instrucao_remontada	Queda do fluxo de 0x00F1F0 (movea).
+0x00F1F4	0x00F1F8	instrucao_remontada	Queda do fluxo de 0x00F1F2 (movea).
+0x00F1F8	0x00F1FC	instrucao_remontada	Queda do fluxo de 0x00F1F4 (move).
+0x00F1FC	0x00F1FE	instrucao_remontada	Queda do fluxo de 0x00F1F8 (move).
+0x00F1FE	0x00F200	instrucao_remontada	Queda do fluxo de 0x00F1FC (moveq).
+0x00F200	0x00F202	instrucao_remontada	Queda do fluxo de 0x00F1FE (move).
+0x00F202	0x00F206	instrucao_remontada	Queda do fluxo de 0x00F200 (move).
+0x00F206	0x00F20A	instrucao_remontada	Queda do fluxo de 0x00F202 (dbra).
+0x00F20A	0x00F20C	instrucao_remontada	Queda do fluxo de 0x00F206 (move).
+0x00F20C	0x00F20E	instrucao_remontada	Queda do fluxo de 0x00F20A (move).
+0x00F20E	0x00F210	instrucao_remontada	Queda do fluxo de 0x00F20C (move).
+0x00F210	0x00F212	instrucao_remontada	Queda do fluxo de 0x00F20E (not).
+0x00F212	0x00F214	instrucao_remontada	Queda do fluxo de 0x00F210 (move).
+0x00F214	0x00F218	instrucao_remontada	Queda do fluxo de 0x00F212 (move).
+0x00F218	0x00F21A	instrucao_remontada	Queda do fluxo de 0x00F214 (dbne).
+0x00F21A	0x00F21E	instrucao_remontada	Queda do fluxo de 0x00F218 (bne).
+0x00F21E	0x00F220	instrucao_remontada	Queda do fluxo de 0x00F21A (move).
+0x00F220	0x00F222	instrucao_remontada	Queda do fluxo de 0x00F21E (move).
+0x00F222	0x00F226	instrucao_remontada	Queda do fluxo de 0x00F220 (move).
+0x00F226	0x00F228	instrucao_remontada	Queda do fluxo de 0x00F222 (dbne).
+0x00F228	0x00F22A	instrucao_remontada	Queda do fluxo de 0x00F226 (bne).
+0x00F22A	0x00F22C	instrucao_remontada	Queda do fluxo de 0x00F228 (movea).
+0x00F22C	0x00F22E	instrucao_remontada	Queda do fluxo de 0x00F22A (move).
+0x00F22E	0x00F230	instrucao_remontada	Queda do fluxo de 0x00F22C (beq).
+0x00F230	0x00F232	instrucao_remontada	Queda do fluxo de 0x00F22E (move).
+0x00F232	0x00F234	instrucao_remontada	Queda do fluxo de 0x00F230 (move).
+0x00F234	0x00F236	instrucao_remontada	Queda do fluxo de 0x00F232 (subq).
+0x00F236	0x00F238	instrucao_remontada	Queda do fluxo de 0x00F234 (bne).
+0x00F238	0x00F23A	instrucao_remontada	Queda do fluxo de 0x00F236 (move).
+0x00F23A	0x00F23C	instrucao_remontada	Queda do fluxo de 0x00F238 (move).
+0x00F23C	0x00F23E	instrucao_remontada	Queda do fluxo de 0x00F23A (move).
+0x00F23E	0x00F240	instrucao_remontada	Queda do fluxo de 0x00F23C (cmp).
+0x00F240	0x00F242	instrucao_remontada	Queda do fluxo de 0x00F23E (bne).
+0x00F242	0x00F244	instrucao_remontada	Queda do fluxo de 0x00F240 (subq).
+0x00F244	0x00F246	instrucao_remontada	Queda do fluxo de 0x00F242 (bne).
+0x00F246	0x00F24A	instrucao_remontada	Destino direto de 0x00F22C (beq).
+0x00F24A	0x00F24C	instrucao_remontada	Queda do fluxo de 0x00F246 (move).
+0x00F24C	0x00F24E	instrucao_remontada	Queda do fluxo de 0x00F24A (clr).
+0x00F24E	0x00F252	instrucao_remontada	Queda do fluxo de 0x00F24C (movea).
+0x00F252	0x00F254	instrucao_remontada	Queda do fluxo de 0x00F24E (move).
+0x00F254	0x00F258	instrucao_remontada	Queda do fluxo de 0x00F252 (moveq).
+0x00F258	0x00F25C	instrucao_remontada	Queda do fluxo de 0x00F254 (move).
+0x00F25C	0x00F260	instrucao_remontada	Queda do fluxo de 0x00F258 (cmpi).
+0x00F260	0x00F262	instrucao_remontada	Queda do fluxo de 0x00F25C (dbeq).
+0x00F262	0x00F264	instrucao_remontada	Destino direto de 0x00F218 (bne).
+0x00F264	0x00F268	instrucao_remontada	Queda do fluxo de 0x00F262 (move).
+0x00F268	0x00F26C	instrucao_remontada	Destino direto de 0x00F260 (beq).
+0x00F26C	0x00F26E	instrucao_remontada	Queda do fluxo de 0x00F268 (move).
+0x00F26E	0x00F270	instrucao_remontada	Queda do fluxo de 0x00F26C (addq).
+0x00F270	0x00F274	instrucao_remontada	Queda do fluxo de 0x00F26E (move).
+0x00F274	0x00F276	instrucao_remontada	Queda do fluxo de 0x00F270 (move).
+0x00F276	0x00F27A	instrucao_remontada	Queda do fluxo de 0x00F274 (move).
+0x00F2AA	0x00F2AE	instrucao_remontada	Vetor inicial 0x003974 lido pelo veneer MOVE.L/RTS em 0x00F84C.
+0x00F2AE	0x00F2B0	instrucao_remontada	Queda do fluxo de 0x00F2AA (movem).
+0x00F2B0	0x00F2B2	instrucao_remontada	Queda do fluxo de 0x00F2AE (moveq).
+0x00F2B2	0x00F2B6	instrucao_remontada	Queda do fluxo de 0x00F2B0 (moveq).
+0x00F2B6	0x00F2B8	instrucao_remontada	Queda do fluxo de 0x00F2B2 (lea).
+0x00F2B8	0x00F2BC	instrucao_remontada	Queda do fluxo de 0x00F2B6 (move).
+0x00F2BC	0x00F2BE	instrucao_remontada	Queda do fluxo de 0x00F2B8 (cmpi).
+0x00F2BE	0x00F2C2	instrucao_remontada	Queda do fluxo de 0x00F2BC (bhi).
+0x00F2C2	0x00F2C6	instrucao_remontada	Queda do fluxo de 0x00F2BE (movea).
+0x00F2C6	0x00F2C8	instrucao_remontada	Queda do fluxo de 0x00F2C2 (movea).
+0x00F2C8	0x00F2CA	instrucao_remontada	Queda do fluxo de 0x00F2C6 (move).
+0x00F2CA	0x00F2CE	instrucao_remontada	Queda do fluxo de 0x00F2C8 (beq).
+0x00F2CE	0x00F2D0	instrucao_remontada	Queda do fluxo de 0x00F2CA (move).
+0x00F2D0	0x00F2D2	instrucao_remontada	Queda do fluxo de 0x00F2CE (move).
+0x00F2D2	0x00F2D6	instrucao_remontada	Queda do fluxo de 0x00F2D0 (beq).
+0x00F2D6	0x00F2DA	instrucao_remontada	Destino direto de 0x00F2D0 (beq).
+0x00F2DA	0x00F2DC	instrucao_remontada	Queda do fluxo de 0x00F2D6 (cmpi).
+0x00F2DC	0x00F2E0	instrucao_remontada	Queda do fluxo de 0x00F2DA (bhi).
+0x00F2E0	0x00F2E2	instrucao_remontada	Queda do fluxo de 0x00F2DC (move).
+0x00F2E2	0x00F2E4	instrucao_remontada	Queda do fluxo de 0x00F2E0 (move).
+0x00F2E4	0x00F2E6	instrucao_remontada	Queda do fluxo de 0x00F2E2 (beq).
+0x00F2E6	0x00F2E8	instrucao_remontada	Queda do fluxo de 0x00F2E4 (cmp).
+0x00F2E8	0x00F2EA	instrucao_remontada	Queda do fluxo de 0x00F2E6 (bhi).
+0x00F2EA	0x00F2EC	instrucao_remontada	Queda do fluxo de 0x00F2E8 (move).
+0x00F2EC	0x00F2EE	instrucao_remontada	Queda do fluxo de 0x00F2EA (lsl).
+0x00F2EE	0x00F2F0	instrucao_remontada	Queda do fluxo de 0x00F2EC (moveq).
+0x00F2F0	0x00F2F2	instrucao_remontada	Queda do fluxo de 0x00F2EE (cmp).
+0x00F2F2	0x00F2F4	instrucao_remontada	Queda do fluxo de 0x00F2F0 (bcs).
+0x00F2F4	0x00F2F6	instrucao_remontada	Queda do fluxo de 0x00F2F2 (cmp).
+0x00F2F6	0x00F2FA	instrucao_remontada	Queda do fluxo de 0x00F2F4 (bcs).
+0x00F2FA	0x00F2FE	instrucao_remontada	Queda do fluxo de 0x00F2F6 (lea).
+0x00F306	0x00F308	instrucao_remontada	Destino direto de 0x00F2BC (bhi).
+0x00F35E	0x00F362	instrucao_remontada	Destino direto de 0x00F306 (bra).
+0x00F362	0x00F364	instrucao_remontada	Queda do fluxo de 0x00F35E (movem).
+0x00F39A	0x00F39E	instrucao_remontada	Vetor inicial 0x003978 lido pelo veneer MOVE.L/RTS em 0x00F842.
+0x00F39E	0x00F3A0	instrucao_remontada	Queda do fluxo de 0x00F39A (movem).
+0x00F3A0	0x00F3A2	instrucao_remontada	Queda do fluxo de 0x00F39E (moveq).
+0x00F3A2	0x00F3A4	instrucao_remontada	Queda do fluxo de 0x00F3A0 (moveq).
+0x00F3A4	0x00F3A8	instrucao_remontada	Queda do fluxo de 0x00F3A2 (move).
+0x00F3A8	0x00F3AA	instrucao_remontada	Queda do fluxo de 0x00F3A4 (cmpi).
+0x00F3AA	0x00F3AE	instrucao_remontada	Queda do fluxo de 0x00F3A8 (bhi).
+0x00F3AE	0x00F3B0	instrucao_remontada	Queda do fluxo de 0x00F3AA (move).
+0x00F3B0	0x00F3B4	instrucao_remontada	Queda do fluxo de 0x00F3AE (move).
+0x00F3B4	0x00F3B6	instrucao_remontada	Queda do fluxo de 0x00F3B0 (cmpi).
+0x00F3B6	0x00F3BA	instrucao_remontada	Queda do fluxo de 0x00F3B4 (bhi).
+0x00F3BA	0x00F3BE	instrucao_remontada	Queda do fluxo de 0x00F3B6 (movea).
+0x00F3BE	0x00F3C0	instrucao_remontada	Queda do fluxo de 0x00F3BA (movea).
+0x00F3C0	0x00F3C2	instrucao_remontada	Queda do fluxo de 0x00F3BE (move).
+0x00F3C2	0x00F3C6	instrucao_remontada	Queda do fluxo de 0x00F3C0 (beq).
+0x00F3C6	0x00F3C8	instrucao_remontada	Queda do fluxo de 0x00F3C2 (movea).
+0x00F3C8	0x00F3CA	instrucao_remontada	Queda do fluxo de 0x00F3C6 (movea).
+0x00F3CA	0x00F3CC	instrucao_remontada	Queda do fluxo de 0x00F3C8 (moveq).
+0x00F3CC	0x00F3CE	instrucao_remontada	Queda do fluxo de 0x00F3CA (move).
+0x00F3CE	0x00F3D0	instrucao_remontada	Queda do fluxo de 0x00F3CC (movea).
+0x00F3D0	0x00F3D2	instrucao_remontada	Queda do fluxo de 0x00F3CE (move).
+0x00F3D2	0x00F3D6	instrucao_remontada	Queda do fluxo de 0x00F3D0 (move).
+0x00F3D6	0x00F3D8	instrucao_remontada	Queda do fluxo de 0x00F3D2 (jsr).
+0x00F3D8	0x00F3DA	instrucao_remontada	Queda do fluxo de 0x00F3D6 (move).
+0x00F3DA	0x00F3DE	instrucao_remontada	Destino direto de 0x00F3A8 (bhi).
+0x00F3DE	0x00F3E0	instrucao_remontada	Queda do fluxo de 0x00F3DA (movem).
+0x00F414	0x00F418	instrucao_remontada	Entrada 0 da tabela 0x00F3E0, usada por transferência PC-indexada em 0x00F3D2.
+0x00F418	0x00F41A	instrucao_remontada	Queda do fluxo de 0x00F414 (cmpi).
+0x00F41A	0x00F41C	instrucao_remontada	Queda do fluxo de 0x00F418 (bls).
+0x00F41C	0x00F420	instrucao_remontada	Queda do fluxo de 0x00F41A (move).
+0x00F420	0x00F422	instrucao_remontada	Queda do fluxo de 0x00F41C (andi).
+0x00F422	0x00F424	instrucao_remontada	Queda do fluxo de 0x00F420 (beq).
+0x00F424	0x00F426	instrucao_remontada	Queda do fluxo de 0x00F422 (subq).
+0x00F426	0x00F42A	instrucao_remontada	Queda do fluxo de 0x00F424 (add).
+0x00F430	0x00F432	instrucao_remontada	Destino direto de 0x00F420 (beq).
+0x00F432	0x00F434	instrucao_remontada	Queda do fluxo de 0x00F430 (ror).
+0x00F434	0x00F436	instrucao_remontada	Queda do fluxo de 0x00F432 (moveq).
+0x00F436	0x00F438	instrucao_remontada	Queda do fluxo de 0x00F434 (and).
+0x00F438	0x00F43A	instrucao_remontada	Queda do fluxo de 0x00F436 (neg).
+0x00F43A	0x00F43E	instrucao_remontada	Queda do fluxo de 0x00F438 (lsr).
+0x00F456	0x00F458	instrucao_remontada	Destino direto de 0x00F45E (bcc).
+0x00F458	0x00F45A	instrucao_remontada	Queda do fluxo de 0x00F456 (bpl).
+0x00F45A	0x00F45C	instrucao_remontada	Destino direto de 0x00F456 (bpl).
+0x00F45C	0x00F45E	instrucao_remontada	Destino direto de 0x00F418 (bls).
+0x00F45E	0x00F460	instrucao_remontada	Queda do fluxo de 0x00F45C (roxr).
+0x00F460	0x00F462	instrucao_remontada	Queda do fluxo de 0x00F45E (bcc).
+0x00F462	0x00F464	instrucao_remontada	Queda do fluxo de 0x00F460 (bpl).
+0x00F464	0x00F466	instrucao_remontada	Destino direto de 0x00F460 (bpl).
+0x00F466	0x00F468	instrucao_remontada	Queda do fluxo de 0x00F464 (move).
+0x00F468	0x00F46C	instrucao_remontada	Entrada 1 da tabela 0x00F3E0, usada por transferência PC-indexada em 0x00F3D2.
+0x00F46C	0x00F46E	instrucao_remontada	Queda do fluxo de 0x00F468 (cmpi).
+0x00F46E	0x00F470	instrucao_remontada	Queda do fluxo de 0x00F46C (bls).
+0x00F470	0x00F474	instrucao_remontada	Queda do fluxo de 0x00F46E (move).
+0x00F474	0x00F476	instrucao_remontada	Queda do fluxo de 0x00F470 (andi).
+0x00F476	0x00F478	instrucao_remontada	Queda do fluxo de 0x00F474 (beq).
+0x00F478	0x00F47A	instrucao_remontada	Queda do fluxo de 0x00F476 (subq).
+0x00F47A	0x00F47E	instrucao_remontada	Queda do fluxo de 0x00F478 (add).
+0x00F484	0x00F486	instrucao_remontada	Destino direto de 0x00F474 (beq).
+0x00F486	0x00F488	instrucao_remontada	Queda do fluxo de 0x00F484 (ror).
+0x00F488	0x00F48A	instrucao_remontada	Queda do fluxo de 0x00F486 (moveq).
+0x00F48A	0x00F48C	instrucao_remontada	Queda do fluxo de 0x00F488 (and).
+0x00F48C	0x00F48E	instrucao_remontada	Queda do fluxo de 0x00F48A (neg).
+0x00F48E	0x00F492	instrucao_remontada	Queda do fluxo de 0x00F48C (lsr).
+0x00F4AA	0x00F4AC	instrucao_remontada	Destino direto de 0x00F4B2 (bcc).
+0x00F4AC	0x00F4AE	instrucao_remontada	Queda do fluxo de 0x00F4AA (bpl).
+0x00F4AE	0x00F4B0	instrucao_remontada	Destino direto de 0x00F4AA (bpl).
+0x00F4B0	0x00F4B2	instrucao_remontada	Destino direto de 0x00F46C (bls).
+0x00F4B2	0x00F4B4	instrucao_remontada	Queda do fluxo de 0x00F4B0 (roxr).
+0x00F4B4	0x00F4B6	instrucao_remontada	Queda do fluxo de 0x00F4B2 (bcc).
+0x00F4B6	0x00F4B8	instrucao_remontada	Queda do fluxo de 0x00F4B4 (bpl).
+0x00F4B8	0x00F4BA	instrucao_remontada	Destino direto de 0x00F4B4 (bpl).
+0x00F4BA	0x00F4BC	instrucao_remontada	Queda do fluxo de 0x00F4B8 (move).
+0x00F4BC	0x00F4C0	instrucao_remontada	Entrada 2 da tabela 0x00F3E0, usada por transferência PC-indexada em 0x00F3D2.
+0x00F4C0	0x00F4C2	instrucao_remontada	Queda do fluxo de 0x00F4BC (cmpi).
+0x00F4C2	0x00F4C4	instrucao_remontada	Queda do fluxo de 0x00F4C0 (bls).
+0x00F4C4	0x00F4C8	instrucao_remontada	Queda do fluxo de 0x00F4C2 (move).
+0x00F4C8	0x00F4CA	instrucao_remontada	Queda do fluxo de 0x00F4C4 (andi).
+0x00F4CA	0x00F4CC	instrucao_remontada	Queda do fluxo de 0x00F4C8 (beq).
+0x00F4CC	0x00F4CE	instrucao_remontada	Queda do fluxo de 0x00F4CA (subq).
+0x00F4CE	0x00F4D0	instrucao_remontada	Queda do fluxo de 0x00F4CC (add).
+0x00F4D0	0x00F4D2	instrucao_remontada	Queda do fluxo de 0x00F4CE (not).
+0x00F4D2	0x00F4D4	instrucao_remontada	Queda do fluxo de 0x00F4D0 (move).
+0x00F4D4	0x00F4D8	instrucao_remontada	Queda do fluxo de 0x00F4D2 (cmp).
+0x00F4D8	0x00F4DA	instrucao_remontada	Queda do fluxo de 0x00F4D4 (dbne).
+0x00F4DA	0x00F4DC	instrucao_remontada	Destino direto de 0x00F4C0 (bls).
+0x00F4DC	0x00F4DE	instrucao_remontada	Queda do fluxo de 0x00F4DA (moveq).
+0x00F4DE	0x00F4E0	instrucao_remontada	Queda do fluxo de 0x00F4DC (and).
+0x00F4E0	0x00F4E2	instrucao_remontada	Queda do fluxo de 0x00F4DE (lsr).
+0x00F4E2	0x00F4E4	instrucao_remontada	Queda do fluxo de 0x00F4E0 (beq).
+0x00F4E4	0x00F4E6	instrucao_remontada	Queda do fluxo de 0x00F4E2 (subq).
+0x00F4E6	0x00F4E8	instrucao_remontada	Queda do fluxo de 0x00F4E4 (move).
+0x00F4E8	0x00F4EC	instrucao_remontada	Queda do fluxo de 0x00F4E6 (cmp).
+0x00F4EC	0x00F4EE	instrucao_remontada	Queda do fluxo de 0x00F4E8 (dbne).
+0x00F4EE	0x00F4F0	instrucao_remontada	Destino direto de 0x00F4F2 (dbne).
+0x00F4F0	0x00F4F2	instrucao_remontada	Queda do fluxo de 0x00F4EE (move).
+0x00F4F2	0x00F4F6	instrucao_remontada	Destino direto de 0x00F4E0 (beq).
+0x00F4F6	0x00F4F8	instrucao_remontada	Queda do fluxo de 0x00F4F2 (dbne).
+0x00F4F8	0x00F4FA	instrucao_remontada	Queda do fluxo de 0x00F4F6 (sne).
+0x00F4FA	0x00F4FC	instrucao_remontada	Queda do fluxo de 0x00F4F8 (bls).
+0x00F4FC	0x00F4FE	instrucao_remontada	Destino direto de 0x00F4F8 (bls).
+0x00F6C2	0x00F6C4	instrucao_remontada	Vetor inicial 0x00397C lido pelo veneer MOVE.L/RTS em 0x00F838.
+0x00F6C4	0x00F6C8	instrucao_remontada	Queda do fluxo de 0x00F6C2 (movea).
+0x00F6C8	0x00F6CE	instrucao_remontada	Queda do fluxo de 0x00F6C4 (movea).
+0x00F838	0x00F840	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x0AC, cuja entrada da ROM é 0x00397C.
+0x00F840	0x00F842	instrucao_remontada	Queda do fluxo de 0x00F838 (move).
+0x00F842	0x00F84A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x0A8, cuja entrada da ROM é 0x003978.
+0x00F84A	0x00F84C	instrucao_remontada	Queda do fluxo de 0x00F842 (move).
+0x00F84C	0x00F854	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x0A4, cuja entrada da ROM é 0x003974.
+0x00F854	0x00F856	instrucao_remontada	Queda do fluxo de 0x00F84C (move).
+0x00F856	0x00F85E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2010+0x0A0, cuja entrada da ROM é 0x003970.
+0x00F85E	0x00F860	instrucao_remontada	Queda do fluxo de 0x00F856 (move).
+0x010990	0x010998	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x008, cuja entrada da ROM é 0x005478.
+0x010998	0x01099A	instrucao_remontada	Queda do fluxo de 0x010990 (move).
+0x01099A	0x0109A2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x004, cuja entrada da ROM é 0x005474.
+0x0109A2	0x0109A4	instrucao_remontada	Queda do fluxo de 0x01099A (move).
+0x01B672	0x01B67A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x0F0, cuja entrada da ROM é 0x005560.
+0x01B67A	0x01B67C	instrucao_remontada	Queda do fluxo de 0x01B672 (move).
+0x01B752	0x01B75A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x110, cuja entrada da ROM é 0x005580.
+0x01B75A	0x01B75C	instrucao_remontada	Queda do fluxo de 0x01B752 (move).
+0x01BC3E	0x01BC46	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x040, cuja entrada da ROM é 0x0054B0.
+0x01BC46	0x01BC48	instrucao_remontada	Queda do fluxo de 0x01BC3E (move).
+0x01BF62	0x01BF6A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x050, cuja entrada da ROM é 0x0054C0.
+0x01BF6A	0x01BF6C	instrucao_remontada	Queda do fluxo de 0x01BF62 (move).
+0x01C00A	0x01C012	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x054, cuja entrada da ROM é 0x0054C4.
+0x01C012	0x01C014	instrucao_remontada	Queda do fluxo de 0x01C00A (move).
+0x01C078	0x01C080	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x068, cuja entrada da ROM é 0x0054D8.
+0x01C080	0x01C082	instrucao_remontada	Queda do fluxo de 0x01C078 (move).
+0x01C6FA	0x01C702	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x080, cuja entrada da ROM é 0x0054F0.
+0x01C702	0x01C704	instrucao_remontada	Queda do fluxo de 0x01C6FA (move).
+0x01C840	0x01C848	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x206C+0x0C0, cuja entrada da ROM é 0x005530.
+0x01C848	0x01C84A	instrucao_remontada	Queda do fluxo de 0x01C840 (move).
+0x027BBE	0x027BC6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x298, cuja entrada da ROM é 0x0043E8.
+0x027BC6	0x027BC8	instrucao_remontada	Queda do fluxo de 0x027BBE (move).
+0x0292D2	0x0292DA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x210, cuja entrada da ROM é 0x004360.
+0x0292DA	0x0292DC	instrucao_remontada	Queda do fluxo de 0x0292D2 (move).
+0x029330	0x029338	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x214, cuja entrada da ROM é 0x004364.
+0x029338	0x02933A	instrucao_remontada	Queda do fluxo de 0x029330 (move).
+0x0293C0	0x0293C8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x218, cuja entrada da ROM é 0x004368.
+0x0293C8	0x0293CA	instrucao_remontada	Queda do fluxo de 0x0293C0 (move).
+0x029452	0x02945A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x21C, cuja entrada da ROM é 0x00436C.
+0x02945A	0x02945C	instrucao_remontada	Queda do fluxo de 0x029452 (move).
+0x0294F0	0x0294F8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x224, cuja entrada da ROM é 0x004374.
+0x0294F8	0x0294FA	instrucao_remontada	Queda do fluxo de 0x0294F0 (move).
+0x029562	0x02956A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x228, cuja entrada da ROM é 0x004378.
+0x02956A	0x02956C	instrucao_remontada	Queda do fluxo de 0x029562 (move).
+0x02962C	0x029634	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x234, cuja entrada da ROM é 0x004384.
+0x029634	0x029636	instrucao_remontada	Queda do fluxo de 0x02962C (move).
+0x029698	0x0296A0	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x238, cuja entrada da ROM é 0x004388.
+0x0296A0	0x0296A2	instrucao_remontada	Queda do fluxo de 0x029698 (move).
+0x0296DA	0x0296E2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x23C, cuja entrada da ROM é 0x00438C.
+0x0296E2	0x0296E4	instrucao_remontada	Queda do fluxo de 0x0296DA (move).
+0x029778	0x029780	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x240, cuja entrada da ROM é 0x004390.
+0x029780	0x029782	instrucao_remontada	Queda do fluxo de 0x029778 (move).
+0x0297C0	0x0297C8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x244, cuja entrada da ROM é 0x004394.
+0x0297C8	0x0297CA	instrucao_remontada	Queda do fluxo de 0x0297C0 (move).
+0x029BFC	0x029C04	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2030+0x25C, cuja entrada da ROM é 0x0043AC.
+0x029C04	0x029C06	instrucao_remontada	Queda do fluxo de 0x029BFC (move).
+0x02CDC6	0x02CDCE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x074, cuja entrada da ROM é 0x0048F4.
+0x02CDCE	0x02CDD0	instrucao_remontada	Queda do fluxo de 0x02CDC6 (move).
+0x02CDD0	0x02CDD4	instrucao_remontada	Vetor inicial 0x0048F8 lido pelo veneer MOVE.L/RTS em 0x02CDDA.
+0x02CDD4	0x02CDD8	instrucao_remontada	Queda do fluxo de 0x02CDD0 (move).
+0x02CDD8	0x02CDDA	instrucao_remontada	Queda do fluxo de 0x02CDD4 (lea).
+0x02CDDA	0x02CDE2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x078, cuja entrada da ROM é 0x0048F8.
+0x02CDE2	0x02CDE4	instrucao_remontada	Queda do fluxo de 0x02CDDA (move).
+0x032B00	0x032B02	instrucao_remontada	Vetor inicial 0x00488C lido pelo veneer MOVE.L/RTS em 0x032BAE.
+0x032B02	0x032B04	instrucao_remontada	Queda do fluxo de 0x032B00 (moveq).
+0x032B04	0x032B06	instrucao_remontada	Vetor inicial 0x004890 lido pelo veneer MOVE.L/RTS em 0x032BA4.
+0x032B06	0x032B08	instrucao_remontada	Queda do fluxo de 0x032B04 (moveq).
+0x032B08	0x032B0A	instrucao_remontada	Vetor inicial 0x004894 lido pelo veneer MOVE.L/RTS em 0x032B9A.
+0x032B0A	0x032B0C	instrucao_remontada	Queda do fluxo de 0x032B08 (moveq).
+0x032B0C	0x032B0E	instrucao_remontada	Vetor inicial 0x004898 lido pelo veneer MOVE.L/RTS em 0x032B86.
+0x032B0E	0x032B10	instrucao_remontada	Queda do fluxo de 0x032B0C (moveq).
+0x032B10	0x032B12	instrucao_remontada	Vetor inicial 0x00489C lido pelo veneer MOVE.L/RTS em 0x032B54.
+0x032B12	0x032B14	instrucao_remontada	Queda do fluxo de 0x032B10 (moveq).
+0x032B14	0x032B16	instrucao_remontada	Vetor inicial 0x0048A0 lido pelo veneer MOVE.L/RTS em 0x032B4A.
+0x032B16	0x032B18	instrucao_remontada	Queda do fluxo de 0x032B14 (moveq).
+0x032B18	0x032B1A	instrucao_remontada	Vetor inicial 0x0048A4 lido pelo veneer MOVE.L/RTS em 0x032B7C.
+0x032B1A	0x032B1C	instrucao_remontada	Queda do fluxo de 0x032B18 (moveq).
+0x032B20	0x032B22	instrucao_remontada	Vetor inicial 0x0048AC lido pelo veneer MOVE.L/RTS em 0x032B68.
+0x032B22	0x032B24	instrucao_remontada	Queda do fluxo de 0x032B20 (moveq).
+0x032B24	0x032B26	instrucao_remontada	Vetor inicial 0x0048B0 lido pelo veneer MOVE.L/RTS em 0x032B5E.
+0x032B26	0x032B28	instrucao_remontada	Queda do fluxo de 0x032B24 (moveq).
+0x032B28	0x032B2A	instrucao_remontada	Vetor inicial 0x0048B4 lido pelo veneer MOVE.L/RTS em 0x032B90.
+0x032B2A	0x032B2C	instrucao_remontada	Queda do fluxo de 0x032B28 (moveq).
+0x032B2C	0x032B2E	instrucao_remontada	Vetor inicial 0x0048B8 lido pelo veneer MOVE.L/RTS em 0x032B40.
+0x032B40	0x032B48	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x038, cuja entrada da ROM é 0x0048B8.
+0x032B48	0x032B4A	instrucao_remontada	Queda do fluxo de 0x032B40 (move).
+0x032B4A	0x032B52	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x020, cuja entrada da ROM é 0x0048A0.
+0x032B52	0x032B54	instrucao_remontada	Queda do fluxo de 0x032B4A (move).
+0x032B54	0x032B5C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x01C, cuja entrada da ROM é 0x00489C.
+0x032B5C	0x032B5E	instrucao_remontada	Queda do fluxo de 0x032B54 (move).
+0x032B5E	0x032B66	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x030, cuja entrada da ROM é 0x0048B0.
+0x032B66	0x032B68	instrucao_remontada	Queda do fluxo de 0x032B5E (move).
+0x032B68	0x032B70	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x02C, cuja entrada da ROM é 0x0048AC.
+0x032B70	0x032B72	instrucao_remontada	Queda do fluxo de 0x032B68 (move).
+0x032B7C	0x032B84	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x024, cuja entrada da ROM é 0x0048A4.
+0x032B84	0x032B86	instrucao_remontada	Queda do fluxo de 0x032B7C (move).
+0x032B86	0x032B8E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x018, cuja entrada da ROM é 0x004898.
+0x032B8E	0x032B90	instrucao_remontada	Queda do fluxo de 0x032B86 (move).
+0x032B90	0x032B98	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x034, cuja entrada da ROM é 0x0048B4.
+0x032B98	0x032B9A	instrucao_remontada	Queda do fluxo de 0x032B90 (move).
+0x032B9A	0x032BA2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x014, cuja entrada da ROM é 0x004894.
+0x032BA2	0x032BA4	instrucao_remontada	Queda do fluxo de 0x032B9A (move).
+0x032BA4	0x032BAC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x010, cuja entrada da ROM é 0x004890.
+0x032BAC	0x032BAE	instrucao_remontada	Queda do fluxo de 0x032BA4 (move).
+0x032BAE	0x032BB6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x00C, cuja entrada da ROM é 0x00488C.
+0x032BB6	0x032BB8	instrucao_remontada	Queda do fluxo de 0x032BAE (move).
+0x0335F4	0x0335FC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2050+0x2F0, cuja entrada da ROM é 0x004B70.
+0x0335FC	0x0335FE	instrucao_remontada	Queda do fluxo de 0x0335F4 (move).
+0x03553A	0x035542	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2068+0x004, cuja entrada da ROM é 0x005434.
+0x035542	0x035544	instrucao_remontada	Queda do fluxo de 0x03553A (move).
+0x03B25A	0x03B262	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x207C+0x074, cuja entrada da ROM é 0x005964.
+0x03B262	0x03B264	instrucao_remontada	Queda do fluxo de 0x03B25A (move).
+0x03BB00	0x03BB02	instrucao_remontada	Vetor inicial 0x003BBC lido pelo veneer MOVE.L/RTS em 0x03BB3C.
+0x03BB02	0x03BB04	trap_line_a	Queda do fluxo de 0x03BB00 (moveq).
+0x03BB04	0x03BB06	instrucao_remontada	Queda do fluxo de 0x03BB02 (trap).
+0x03BB3C	0x03BB44	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x201C+0x00C, cuja entrada da ROM é 0x003BBC.
+0x03C0B8	0x03C0BA	instrucao_remontada	Vetor inicial 0x005C70 lido pelo veneer MOVE.L/RTS em 0x03C578.
+0x03C0D4	0x03C0D6	instrucao_remontada	Vetor inicial 0x005C6C lido pelo veneer MOVE.L/RTS em 0x03C56E.
+0x03C0D6	0x03C0DA	instrucao_remontada	Queda do fluxo de 0x03C0D4 (move).
+0x03C0DA	0x03C0DC	instrucao_remontada	Queda do fluxo de 0x03C0D6 (jsr).
+0x03C0DC	0x03C0DE	instrucao_remontada	Queda do fluxo de 0x03C0DA (addq).
+0x03C0DE	0x03C0E2	instrucao_remontada	Vetor inicial 0x005C68 lido pelo veneer MOVE.L/RTS em 0x03C564.
+0x03C0E2	0x03C0E4	instrucao_remontada	Queda do fluxo de 0x03C0DE (jsr).
+0x03C0E4	0x03C0E8	instrucao_remontada	Vetor inicial 0x005C64 lido pelo veneer MOVE.L/RTS em 0x03C55A.
+0x03C0E8	0x03C0EA	instrucao_remontada	Queda do fluxo de 0x03C0E4 (jsr).
+0x03C0EA	0x03C0EE	instrucao_remontada	Vetor inicial 0x005C60 lido pelo veneer MOVE.L/RTS em 0x03C550.
+0x03C0EE	0x03C0F0	instrucao_remontada	Queda do fluxo de 0x03C0EA (jsr).
+0x03C0F0	0x03C0F2	instrucao_remontada	Queda do fluxo de 0x03C0EE (movea).
+0x03C0F2	0x03C0F4	instrucao_remontada	Queda do fluxo de 0x03C0F0 (sub).
+0x03C0F4	0x03C0F6	instrucao_remontada	Vetor inicial 0x005C5C lido pelo veneer MOVE.L/RTS em 0x03C546.
+0x03C0F6	0x03C0FA	instrucao_remontada	Queda do fluxo de 0x03C0F4 (move).
+0x03C126	0x03C128	instrucao_remontada	Vetor inicial 0x005C50 lido pelo veneer MOVE.L/RTS em 0x03C528.
+0x03C128	0x03C12C	instrucao_remontada	Queda do fluxo de 0x03C126 (move).
+0x03C12C	0x03C12E	instrucao_remontada	Queda do fluxo de 0x03C128 (jsr).
+0x03C12E	0x03C130	instrucao_remontada	Queda do fluxo de 0x03C12C (addq).
+0x03C130	0x03C132	instrucao_remontada	Vetor inicial 0x005C4C lido pelo veneer MOVE.L/RTS em 0x03C51E.
+0x03C132	0x03C136	instrucao_remontada	Queda do fluxo de 0x03C130 (move).
+0x03C136	0x03C138	instrucao_remontada	Queda do fluxo de 0x03C132 (jsr).
+0x03C138	0x03C13A	instrucao_remontada	Queda do fluxo de 0x03C136 (addq).
+0x03C13A	0x03C13C	instrucao_remontada	Vetor inicial 0x005C48 lido pelo veneer MOVE.L/RTS em 0x03C514.
+0x03C13C	0x03C13E	instrucao_remontada	Queda do fluxo de 0x03C13A (move).
+0x03C13E	0x03C142	instrucao_remontada	Queda do fluxo de 0x03C13C (move).
+0x03C142	0x03C144	instrucao_remontada	Queda do fluxo de 0x03C13E (jsr).
+0x03C144	0x03C146	instrucao_remontada	Queda do fluxo de 0x03C142 (addq).
+0x03C146	0x03C148	instrucao_remontada	Vetor inicial 0x005C44 lido pelo veneer MOVE.L/RTS em 0x03C50A.
+0x03C148	0x03C14A	instrucao_remontada	Queda do fluxo de 0x03C146 (subq).
+0x03C14A	0x03C14E	instrucao_remontada	Queda do fluxo de 0x03C148 (move).
+0x03C14E	0x03C152	instrucao_remontada	Queda do fluxo de 0x03C14A (pea).
+0x03C18C	0x03C18E	instrucao_remontada	Vetor inicial 0x005C34 lido pelo veneer MOVE.L/RTS em 0x03C4E2.
+0x03C18E	0x03C192	instrucao_remontada	Queda do fluxo de 0x03C18C (move).
+0x03C192	0x03C194	instrucao_remontada	Queda do fluxo de 0x03C18E (jsr).
+0x03C194	0x03C196	instrucao_remontada	Queda do fluxo de 0x03C192 (addq).
+0x03C196	0x03C198	instrucao_remontada	Vetor inicial 0x005C30 lido pelo veneer MOVE.L/RTS em 0x03C4D8.
+0x03C198	0x03C19C	instrucao_remontada	Queda do fluxo de 0x03C196 (move).
+0x03C19C	0x03C19E	instrucao_remontada	Queda do fluxo de 0x03C198 (jsr).
+0x03C19E	0x03C1A0	instrucao_remontada	Queda do fluxo de 0x03C19C (addq).
+0x03C1A0	0x03C1A2	instrucao_remontada	Vetor inicial 0x005C2C lido pelo veneer MOVE.L/RTS em 0x03C4CE.
+0x03C1A2	0x03C1A4	instrucao_remontada	Queda do fluxo de 0x03C1A0 (move).
+0x03C1A4	0x03C1A8	instrucao_remontada	Queda do fluxo de 0x03C1A2 (move).
+0x03C1A8	0x03C1AA	instrucao_remontada	Queda do fluxo de 0x03C1A4 (jsr).
+0x03C1AA	0x03C1AC	instrucao_remontada	Queda do fluxo de 0x03C1A8 (addq).
+0x03C1AC	0x03C1AE	instrucao_remontada	Vetor inicial 0x005C28 lido pelo veneer MOVE.L/RTS em 0x03C4C4.
+0x03C1AE	0x03C1B0	instrucao_remontada	Queda do fluxo de 0x03C1AC (subq).
+0x03C1B0	0x03C1B4	instrucao_remontada	Queda do fluxo de 0x03C1AE (move).
+0x03C1B4	0x03C1B8	instrucao_remontada	Queda do fluxo de 0x03C1B0 (pea).
+0x03C1B8	0x03C1BA	instrucao_remontada	Queda do fluxo de 0x03C1B4 (jsr).
+0x03C1BA	0x03C1BC	instrucao_remontada	Queda do fluxo de 0x03C1B8 (addq).
+0x03C1BC	0x03C1BE	instrucao_remontada	Queda do fluxo de 0x03C1BA (movea).
+0x03C1BE	0x03C1C0	instrucao_remontada	Vetor inicial 0x005C24 lido pelo veneer MOVE.L/RTS em 0x03C4BA.
+0x03C1C0	0x03C1C4	instrucao_remontada	Queda do fluxo de 0x03C1BE (move).
+0x03C1C4	0x03C1C6	instrucao_remontada	Queda do fluxo de 0x03C1C0 (jsr).
+0x03C1C6	0x03C1C8	instrucao_remontada	Queda do fluxo de 0x03C1C4 (addq).
+0x03C1C8	0x03C1CA	instrucao_remontada	Vetor inicial 0x005C20 lido pelo veneer MOVE.L/RTS em 0x03C4B0.
+0x03C1CA	0x03C1CC	instrucao_remontada	Queda do fluxo de 0x03C1C8 (subq).
+0x03C1CC	0x03C1CE	instrucao_remontada	Queda do fluxo de 0x03C1CA (pea).
+0x03C1CE	0x03C1D2	instrucao_remontada	Queda do fluxo de 0x03C1CC (move).
+0x03C1D2	0x03C1D4	instrucao_remontada	Queda do fluxo de 0x03C1CE (jsr).
+0x03C1D4	0x03C1D6	instrucao_remontada	Queda do fluxo de 0x03C1D2 (addq).
+0x03C1D6	0x03C1D8	instrucao_remontada	Queda do fluxo de 0x03C1D4 (movea).
+0x03C1D8	0x03C1DA	instrucao_remontada	Vetor inicial 0x005C1C lido pelo veneer MOVE.L/RTS em 0x03C4A6.
+0x03C1DA	0x03C1DC	instrucao_remontada	Queda do fluxo de 0x03C1D8 (move).
+0x03C1DC	0x03C1E0	instrucao_remontada	Queda do fluxo de 0x03C1DA (move).
+0x03C1E0	0x03C1E2	instrucao_remontada	Queda do fluxo de 0x03C1DC (jsr).
+0x03C1E2	0x03C1E4	instrucao_remontada	Queda do fluxo de 0x03C1E0 (addq).
+0x03C1E4	0x03C1E6	instrucao_remontada	Vetor inicial 0x005C18 lido pelo veneer MOVE.L/RTS em 0x03C49C.
+0x03C1E6	0x03C1E8	instrucao_remontada	Queda do fluxo de 0x03C1E4 (move).
+0x03C1E8	0x03C1EC	instrucao_remontada	Queda do fluxo de 0x03C1E6 (move).
+0x03C1EC	0x03C1EE	instrucao_remontada	Queda do fluxo de 0x03C1E8 (jsr).
+0x03C1EE	0x03C1F0	instrucao_remontada	Queda do fluxo de 0x03C1EC (addq).
+0x03C1F0	0x03C1F2	instrucao_remontada	Vetor inicial 0x005C14 lido pelo veneer MOVE.L/RTS em 0x03C492.
+0x03C1F2	0x03C1F4	instrucao_remontada	Queda do fluxo de 0x03C1F0 (move).
+0x03C1F4	0x03C1F8	instrucao_remontada	Queda do fluxo de 0x03C1F2 (move).
+0x03C1F8	0x03C1FA	instrucao_remontada	Queda do fluxo de 0x03C1F4 (jsr).
+0x03C1FA	0x03C1FC	instrucao_remontada	Queda do fluxo de 0x03C1F8 (addq).
+0x03C1FC	0x03C1FE	instrucao_remontada	Vetor inicial 0x005C10 lido pelo veneer MOVE.L/RTS em 0x03C488.
+0x03C1FE	0x03C202	instrucao_remontada	Queda do fluxo de 0x03C1FC (move).
+0x03C202	0x03C204	instrucao_remontada	Queda do fluxo de 0x03C1FE (jsr).
+0x03C204	0x03C206	instrucao_remontada	Queda do fluxo de 0x03C202 (addq).
+0x03C206	0x03C208	instrucao_remontada	Vetor inicial 0x005C0C lido pelo veneer MOVE.L/RTS em 0x03C47E.
+0x03C208	0x03C20C	instrucao_remontada	Queda do fluxo de 0x03C206 (move).
+0x03C20C	0x03C20E	instrucao_remontada	Queda do fluxo de 0x03C208 (jsr).
+0x03C20E	0x03C210	instrucao_remontada	Queda do fluxo de 0x03C20C (addq).
+0x03C210	0x03C212	instrucao_remontada	Vetor inicial 0x005C08 lido pelo veneer MOVE.L/RTS em 0x03C474.
+0x03C212	0x03C216	instrucao_remontada	Queda do fluxo de 0x03C210 (move).
+0x03C216	0x03C218	instrucao_remontada	Queda do fluxo de 0x03C212 (jsr).
+0x03C218	0x03C21A	instrucao_remontada	Queda do fluxo de 0x03C216 (addq).
+0x03C21A	0x03C21C	instrucao_remontada	Vetor inicial 0x005C04 lido pelo veneer MOVE.L/RTS em 0x03C46A.
+0x03C21C	0x03C220	instrucao_remontada	Queda do fluxo de 0x03C21A (move).
+0x03C220	0x03C222	instrucao_remontada	Queda do fluxo de 0x03C21C (jsr).
+0x03C222	0x03C224	instrucao_remontada	Queda do fluxo de 0x03C220 (addq).
+0x03C224	0x03C226	instrucao_remontada	Vetor inicial 0x005C00 lido pelo veneer MOVE.L/RTS em 0x03C460.
+0x03C226	0x03C22A	instrucao_remontada	Queda do fluxo de 0x03C224 (move).
+0x03C22A	0x03C22C	instrucao_remontada	Queda do fluxo de 0x03C226 (jsr).
+0x03C22C	0x03C22E	instrucao_remontada	Queda do fluxo de 0x03C22A (addq).
+0x03C22E	0x03C230	instrucao_remontada	Vetor inicial 0x005BFC lido pelo veneer MOVE.L/RTS em 0x03C456.
+0x03C230	0x03C234	instrucao_remontada	Queda do fluxo de 0x03C22E (move).
+0x03C234	0x03C236	instrucao_remontada	Queda do fluxo de 0x03C230 (jsr).
+0x03C236	0x03C238	instrucao_remontada	Queda do fluxo de 0x03C234 (addq).
+0x03C238	0x03C23A	instrucao_remontada	Vetor inicial 0x005BF8 lido pelo veneer MOVE.L/RTS em 0x03C44C.
+0x03C23A	0x03C23E	instrucao_remontada	Queda do fluxo de 0x03C238 (move).
+0x03C23E	0x03C240	instrucao_remontada	Queda do fluxo de 0x03C23A (jsr).
+0x03C240	0x03C242	instrucao_remontada	Queda do fluxo de 0x03C23E (addq).
+0x03C242	0x03C244	instrucao_remontada	Vetor inicial 0x005BF4 lido pelo veneer MOVE.L/RTS em 0x03C442.
+0x03C244	0x03C248	instrucao_remontada	Queda do fluxo de 0x03C242 (move).
+0x03C248	0x03C24A	instrucao_remontada	Queda do fluxo de 0x03C244 (jsr).
+0x03C24A	0x03C24C	instrucao_remontada	Queda do fluxo de 0x03C248 (addq).
+0x03C24C	0x03C24E	instrucao_remontada	Vetor inicial 0x005BF0 lido pelo veneer MOVE.L/RTS em 0x03C438.
+0x03C24E	0x03C252	instrucao_remontada	Queda do fluxo de 0x03C24C (move).
+0x03C252	0x03C254	instrucao_remontada	Queda do fluxo de 0x03C24E (jsr).
+0x03C254	0x03C256	instrucao_remontada	Queda do fluxo de 0x03C252 (addq).
+0x03C256	0x03C258	instrucao_remontada	Vetor inicial 0x005BEC lido pelo veneer MOVE.L/RTS em 0x03C42E.
+0x03C258	0x03C25A	instrucao_remontada	Queda do fluxo de 0x03C256 (subq).
+0x03C25A	0x03C25C	instrucao_remontada	Queda do fluxo de 0x03C258 (pea).
+0x03C25C	0x03C260	instrucao_remontada	Queda do fluxo de 0x03C25A (move).
+0x03C282	0x03C284	instrucao_remontada	Vetor inicial 0x005BE0 lido pelo veneer MOVE.L/RTS em 0x03C410.
+0x03C284	0x03C288	instrucao_remontada	Queda do fluxo de 0x03C282 (move).
+0x03C288	0x03C28A	instrucao_remontada	Queda do fluxo de 0x03C284 (jsr).
+0x03C28A	0x03C28C	instrucao_remontada	Queda do fluxo de 0x03C288 (addq).
+0x03C28C	0x03C28E	instrucao_remontada	Vetor inicial 0x005BDC lido pelo veneer MOVE.L/RTS em 0x03C406.
+0x03C28E	0x03C292	instrucao_remontada	Queda do fluxo de 0x03C28C (move).
+0x03C292	0x03C294	instrucao_remontada	Queda do fluxo de 0x03C28E (jsr).
+0x03C294	0x03C296	instrucao_remontada	Queda do fluxo de 0x03C292 (addq).
+0x03C296	0x03C298	instrucao_remontada	Vetor inicial 0x005BD8 lido pelo veneer MOVE.L/RTS em 0x03C3FC.
+0x03C298	0x03C29A	instrucao_remontada	Queda do fluxo de 0x03C296 (move).
+0x03C29A	0x03C29E	instrucao_remontada	Queda do fluxo de 0x03C298 (move).
+0x03C3FC	0x03C404	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x008, cuja entrada da ROM é 0x005BD8.
+0x03C404	0x03C406	instrucao_remontada	Queda do fluxo de 0x03C3FC (move).
+0x03C406	0x03C40E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x00C, cuja entrada da ROM é 0x005BDC.
+0x03C40E	0x03C410	instrucao_remontada	Queda do fluxo de 0x03C406 (move).
+0x03C410	0x03C418	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x010, cuja entrada da ROM é 0x005BE0.
+0x03C418	0x03C41A	instrucao_remontada	Queda do fluxo de 0x03C410 (move).
+0x03C41A	0x03C422	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x014, cuja entrada da ROM é 0x005BE4.
+0x03C422	0x03C424	instrucao_remontada	Queda do fluxo de 0x03C41A (move).
+0x03C424	0x03C42C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x018, cuja entrada da ROM é 0x005BE8.
+0x03C42C	0x03C42E	instrucao_remontada	Queda do fluxo de 0x03C424 (move).
+0x03C42E	0x03C436	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x01C, cuja entrada da ROM é 0x005BEC.
+0x03C436	0x03C438	instrucao_remontada	Queda do fluxo de 0x03C42E (move).
+0x03C438	0x03C440	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x020, cuja entrada da ROM é 0x005BF0.
+0x03C440	0x03C442	instrucao_remontada	Queda do fluxo de 0x03C438 (move).
+0x03C442	0x03C44A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x024, cuja entrada da ROM é 0x005BF4.
+0x03C44A	0x03C44C	instrucao_remontada	Queda do fluxo de 0x03C442 (move).
+0x03C44C	0x03C454	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x028, cuja entrada da ROM é 0x005BF8.
+0x03C454	0x03C456	instrucao_remontada	Queda do fluxo de 0x03C44C (move).
+0x03C456	0x03C45E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x02C, cuja entrada da ROM é 0x005BFC.
+0x03C45E	0x03C460	instrucao_remontada	Queda do fluxo de 0x03C456 (move).
+0x03C460	0x03C468	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x030, cuja entrada da ROM é 0x005C00.
+0x03C468	0x03C46A	instrucao_remontada	Queda do fluxo de 0x03C460 (move).
+0x03C46A	0x03C472	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x034, cuja entrada da ROM é 0x005C04.
+0x03C472	0x03C474	instrucao_remontada	Queda do fluxo de 0x03C46A (move).
+0x03C474	0x03C47C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x038, cuja entrada da ROM é 0x005C08.
+0x03C47C	0x03C47E	instrucao_remontada	Queda do fluxo de 0x03C474 (move).
+0x03C47E	0x03C486	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x03C, cuja entrada da ROM é 0x005C0C.
+0x03C486	0x03C488	instrucao_remontada	Queda do fluxo de 0x03C47E (move).
+0x03C488	0x03C490	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x040, cuja entrada da ROM é 0x005C10.
+0x03C490	0x03C492	instrucao_remontada	Queda do fluxo de 0x03C488 (move).
+0x03C492	0x03C49A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x044, cuja entrada da ROM é 0x005C14.
+0x03C49A	0x03C49C	instrucao_remontada	Queda do fluxo de 0x03C492 (move).
+0x03C49C	0x03C4A4	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x048, cuja entrada da ROM é 0x005C18.
+0x03C4A4	0x03C4A6	instrucao_remontada	Queda do fluxo de 0x03C49C (move).
+0x03C4A6	0x03C4AE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x04C, cuja entrada da ROM é 0x005C1C.
+0x03C4AE	0x03C4B0	instrucao_remontada	Queda do fluxo de 0x03C4A6 (move).
+0x03C4B0	0x03C4B8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x050, cuja entrada da ROM é 0x005C20.
+0x03C4B8	0x03C4BA	instrucao_remontada	Queda do fluxo de 0x03C4B0 (move).
+0x03C4BA	0x03C4C2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x054, cuja entrada da ROM é 0x005C24.
+0x03C4C2	0x03C4C4	instrucao_remontada	Queda do fluxo de 0x03C4BA (move).
+0x03C4C4	0x03C4CC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x058, cuja entrada da ROM é 0x005C28.
+0x03C4CC	0x03C4CE	instrucao_remontada	Queda do fluxo de 0x03C4C4 (move).
+0x03C4CE	0x03C4D6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x05C, cuja entrada da ROM é 0x005C2C.
+0x03C4D6	0x03C4D8	instrucao_remontada	Queda do fluxo de 0x03C4CE (move).
+0x03C4D8	0x03C4E0	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x060, cuja entrada da ROM é 0x005C30.
+0x03C4E0	0x03C4E2	instrucao_remontada	Queda do fluxo de 0x03C4D8 (move).
+0x03C4E2	0x03C4EA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x064, cuja entrada da ROM é 0x005C34.
+0x03C4EA	0x03C4EC	instrucao_remontada	Queda do fluxo de 0x03C4E2 (move).
+0x03C4EC	0x03C4F4	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x068, cuja entrada da ROM é 0x005C38.
+0x03C4F4	0x03C4F6	instrucao_remontada	Queda do fluxo de 0x03C4EC (move).
+0x03C4F6	0x03C4FE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x06C, cuja entrada da ROM é 0x005C3C.
+0x03C4FE	0x03C500	instrucao_remontada	Queda do fluxo de 0x03C4F6 (move).
+0x03C500	0x03C508	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x070, cuja entrada da ROM é 0x005C40.
+0x03C508	0x03C50A	instrucao_remontada	Queda do fluxo de 0x03C500 (move).
+0x03C50A	0x03C512	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x074, cuja entrada da ROM é 0x005C44.
+0x03C512	0x03C514	instrucao_remontada	Queda do fluxo de 0x03C50A (move).
+0x03C514	0x03C51C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x078, cuja entrada da ROM é 0x005C48.
+0x03C51C	0x03C51E	instrucao_remontada	Queda do fluxo de 0x03C514 (move).
+0x03C51E	0x03C526	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x07C, cuja entrada da ROM é 0x005C4C.
+0x03C526	0x03C528	instrucao_remontada	Queda do fluxo de 0x03C51E (move).
+0x03C528	0x03C530	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x080, cuja entrada da ROM é 0x005C50.
+0x03C530	0x03C532	instrucao_remontada	Queda do fluxo de 0x03C528 (move).
+0x03C532	0x03C53A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x084, cuja entrada da ROM é 0x005C54.
+0x03C53A	0x03C53C	instrucao_remontada	Queda do fluxo de 0x03C532 (move).
+0x03C53C	0x03C544	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x088, cuja entrada da ROM é 0x005C58.
+0x03C544	0x03C546	instrucao_remontada	Queda do fluxo de 0x03C53C (move).
+0x03C546	0x03C54E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x08C, cuja entrada da ROM é 0x005C5C.
+0x03C54E	0x03C550	instrucao_remontada	Queda do fluxo de 0x03C546 (move).
+0x03C550	0x03C558	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x090, cuja entrada da ROM é 0x005C60.
+0x03C558	0x03C55A	instrucao_remontada	Queda do fluxo de 0x03C550 (move).
+0x03C55A	0x03C562	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x094, cuja entrada da ROM é 0x005C64.
+0x03C562	0x03C564	instrucao_remontada	Queda do fluxo de 0x03C55A (move).
+0x03C564	0x03C56C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x098, cuja entrada da ROM é 0x005C68.
+0x03C56C	0x03C56E	instrucao_remontada	Queda do fluxo de 0x03C564 (move).
+0x03C56E	0x03C576	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x09C, cuja entrada da ROM é 0x005C6C.
+0x03C576	0x03C578	instrucao_remontada	Queda do fluxo de 0x03C56E (move).
+0x03C578	0x03C580	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0A0, cuja entrada da ROM é 0x005C70.
+0x03C580	0x03C582	instrucao_remontada	Queda do fluxo de 0x03C578 (move).
+0x03C95A	0x03C962	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0A8, cuja entrada da ROM é 0x005C78.
+0x03C962	0x03C964	instrucao_remontada	Queda do fluxo de 0x03C95A (move).
+0x03C9CE	0x03C9D6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0AC, cuja entrada da ROM é 0x005C7C.
+0x03C9D6	0x03C9D8	instrucao_remontada	Queda do fluxo de 0x03C9CE (move).
+0x03CA24	0x03CA2C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0B0, cuja entrada da ROM é 0x005C80.
+0x03CA2C	0x03CA2E	instrucao_remontada	Queda do fluxo de 0x03CA24 (move).
+0x03CA30	0x03CA34	instrucao_remontada	Vetor inicial 0x005C84 lido pelo veneer MOVE.L/RTS em 0x03CA48.
+0x03CA34	0x03CA36	instrucao_remontada	Queda do fluxo de 0x03CA30 (link).
+0x03CA36	0x03CA38	instrucao_remontada	Queda do fluxo de 0x03CA34 (moveq).
+0x03CA38	0x03CA3C	instrucao_remontada	Queda do fluxo de 0x03CA36 (move).
+0x03CA3C	0x03CA3E	instrucao_remontada	Queda do fluxo de 0x03CA38 (move).
+0x03CA3E	0x03CA42	instrucao_remontada	Queda do fluxo de 0x03CA3C (subq).
+0x03CA42	0x03CA44	instrucao_remontada	Queda do fluxo de 0x03CA3E (move).
+0x03CA44	0x03CA46	instrucao_remontada	Queda do fluxo de 0x03CA42 (move).
+0x03CA46	0x03CA48	instrucao_remontada	Queda do fluxo de 0x03CA44 (unlk).
+0x03CA48	0x03CA50	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0B4, cuja entrada da ROM é 0x005C84.
+0x03CA50	0x03CA52	instrucao_remontada	Queda do fluxo de 0x03CA48 (move).
+0x03CA60	0x03CA64	instrucao_remontada	Vetor inicial 0x005C88 lido pelo veneer MOVE.L/RTS em 0x03CA7A.
+0x03CA64	0x03CA68	instrucao_remontada	Queda do fluxo de 0x03CA60 (link).
+0x03CA68	0x03CA6C	instrucao_remontada	Queda do fluxo de 0x03CA64 (move).
+0x03CA6C	0x03CA6E	instrucao_remontada	Queda do fluxo de 0x03CA68 (move).
+0x03CA6E	0x03CA70	instrucao_remontada	Queda do fluxo de 0x03CA6C (moveq).
+0x03CA70	0x03CA74	instrucao_remontada	Queda do fluxo de 0x03CA6E (move).
+0x03CA74	0x03CA76	instrucao_remontada	Queda do fluxo de 0x03CA70 (move).
+0x03CA76	0x03CA78	instrucao_remontada	Queda do fluxo de 0x03CA74 (moveq).
+0x03CA78	0x03CA7A	instrucao_remontada	Queda do fluxo de 0x03CA76 (unlk).
+0x03CA7A	0x03CA82	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0B8, cuja entrada da ROM é 0x005C88.
+0x03CA82	0x03CA84	instrucao_remontada	Queda do fluxo de 0x03CA7A (move).
+0x03CF16	0x03CF1E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0C8, cuja entrada da ROM é 0x005C98.
+0x03CF1E	0x03CF20	instrucao_remontada	Queda do fluxo de 0x03CF16 (move).
+0x03CFE6	0x03CFEE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0CC, cuja entrada da ROM é 0x005C9C.
+0x03CFEE	0x03CFF0	instrucao_remontada	Queda do fluxo de 0x03CFE6 (move).
+0x03D1C2	0x03D1CA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0D0, cuja entrada da ROM é 0x005CA0.
+0x03D1CA	0x03D1CC	instrucao_remontada	Queda do fluxo de 0x03D1C2 (move).
+0x03D2AC	0x03D2B4	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0D4, cuja entrada da ROM é 0x005CA4.
+0x03D2B4	0x03D2B6	instrucao_remontada	Queda do fluxo de 0x03D2AC (move).
+0x03D72E	0x03D736	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0E4, cuja entrada da ROM é 0x005CB4.
+0x03D736	0x03D738	instrucao_remontada	Queda do fluxo de 0x03D72E (move).
+0x03D7A4	0x03D7AC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0E8, cuja entrada da ROM é 0x005CB8.
+0x03D7AC	0x03D7AE	instrucao_remontada	Queda do fluxo de 0x03D7A4 (move).
+0x03D8CE	0x03D8D6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0EC, cuja entrada da ROM é 0x005CBC.
+0x03D8D6	0x03D8D8	instrucao_remontada	Queda do fluxo de 0x03D8CE (move).
+0x03D952	0x03D95A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0F0, cuja entrada da ROM é 0x005CC0.
+0x03D95A	0x03D95C	instrucao_remontada	Queda do fluxo de 0x03D952 (move).
+0x03D9C2	0x03D9CA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0F4, cuja entrada da ROM é 0x005CC4.
+0x03D9CA	0x03D9CC	instrucao_remontada	Queda do fluxo de 0x03D9C2 (move).
+0x03DA6A	0x03DA72	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0F8, cuja entrada da ROM é 0x005CC8.
+0x03DA72	0x03DA74	instrucao_remontada	Queda do fluxo de 0x03DA6A (move).
+0x03DB06	0x03DB0E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x0FC, cuja entrada da ROM é 0x005CCC.
+0x03DB0E	0x03DB10	instrucao_remontada	Queda do fluxo de 0x03DB06 (move).
+0x03DBBE	0x03DBC6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x100, cuja entrada da ROM é 0x005CD0.
+0x03DBC6	0x03DBC8	instrucao_remontada	Queda do fluxo de 0x03DBBE (move).
+0x03DC7A	0x03DC82	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x104, cuja entrada da ROM é 0x005CD4.
+0x03DC82	0x03DC84	instrucao_remontada	Queda do fluxo de 0x03DC7A (move).
+0x03DD62	0x03DD6A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x108, cuja entrada da ROM é 0x005CD8.
+0x03DD6A	0x03DD6C	instrucao_remontada	Queda do fluxo de 0x03DD62 (move).
+0x03DE72	0x03DE7A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x10C, cuja entrada da ROM é 0x005CDC.
+0x03DE7A	0x03DE7C	instrucao_remontada	Queda do fluxo de 0x03DE72 (move).
+0x03DF74	0x03DF7C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x110, cuja entrada da ROM é 0x005CE0.
+0x03DF7C	0x03DF7E	instrucao_remontada	Queda do fluxo de 0x03DF74 (move).
+0x03E062	0x03E06A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x114, cuja entrada da ROM é 0x005CE4.
+0x03E06A	0x03E06C	instrucao_remontada	Queda do fluxo de 0x03E062 (move).
+0x03E152	0x03E15A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x118, cuja entrada da ROM é 0x005CE8.
+0x03E15A	0x03E15C	instrucao_remontada	Queda do fluxo de 0x03E152 (move).
+0x03E190	0x03E198	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x11C, cuja entrada da ROM é 0x005CEC.
+0x03E198	0x03E19A	instrucao_remontada	Queda do fluxo de 0x03E190 (move).
+0x03E318	0x03E320	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x120, cuja entrada da ROM é 0x005CF0.
+0x03E320	0x03E322	instrucao_remontada	Queda do fluxo de 0x03E318 (move).
+0x03E488	0x03E490	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x124, cuja entrada da ROM é 0x005CF4.
+0x03E490	0x03E492	instrucao_remontada	Queda do fluxo de 0x03E488 (move).
+0x03E534	0x03E53C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x128, cuja entrada da ROM é 0x005CF8.
+0x03E53C	0x03E53E	instrucao_remontada	Queda do fluxo de 0x03E534 (move).
+0x03E5BE	0x03E5C6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x12C, cuja entrada da ROM é 0x005CFC.
+0x03E5C6	0x03E5C8	instrucao_remontada	Queda do fluxo de 0x03E5BE (move).
+0x03E5D0	0x03E5D4	instrucao_remontada	Vetor inicial 0x005D00 lido pelo veneer MOVE.L/RTS em 0x03E600.
+0x03E5D4	0x03E5D6	instrucao_remontada	Queda do fluxo de 0x03E5D0 (link).
+0x03E5D6	0x03E5D8	instrucao_remontada	Queda do fluxo de 0x03E5D4 (move).
+0x03E5D8	0x03E5DA	instrucao_remontada	Queda do fluxo de 0x03E5D6 (subq).
+0x03E5DA	0x03E5DC	instrucao_remontada	Queda do fluxo de 0x03E5D8 (move).
+0x03E5DC	0x03E5DE	instrucao_remontada	Queda do fluxo de 0x03E5DA (move).
+0x03E5DE	0x03E5E0	instrucao_remontada	Queda do fluxo de 0x03E5DC (moveq).
+0x03E5E0	0x03E5E2	instrucao_remontada	Queda do fluxo de 0x03E5DE (add).
+0x03E5E2	0x03E5E4	instrucao_remontada	Queda do fluxo de 0x03E5E0 (moveq).
+0x03E5E4	0x03E5E6	instrucao_remontada	Queda do fluxo de 0x03E5E2 (and).
+0x03E5E6	0x03E5E8	instrucao_remontada	Queda do fluxo de 0x03E5E4 (move).
+0x03E5E8	0x03E5EA	instrucao_remontada	Queda do fluxo de 0x03E5E6 (moveq).
+0x03E5EA	0x03E5EE	instrucao_remontada	Queda do fluxo de 0x03E5E8 (move).
+0x03E5EE	0x03E5F0	instrucao_remontada	Queda do fluxo de 0x03E5EA (move).
+0x03E5F0	0x03E5F4	instrucao_remontada	Queda do fluxo de 0x03E5EE (subq).
+0x03E5F4	0x03E5F6	instrucao_remontada	Queda do fluxo de 0x03E5F0 (move).
+0x03E5F6	0x03E5F8	instrucao_remontada	Queda do fluxo de 0x03E5F4 (move).
+0x03E5F8	0x03E5FC	instrucao_remontada	Queda do fluxo de 0x03E5F6 (sub).
+0x03E5FC	0x03E5FE	instrucao_remontada	Queda do fluxo de 0x03E5F8 (move).
+0x03E5FE	0x03E600	instrucao_remontada	Queda do fluxo de 0x03E5FC (unlk).
+0x03E600	0x03E608	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x130, cuja entrada da ROM é 0x005D00.
+0x03E608	0x03E60A	instrucao_remontada	Queda do fluxo de 0x03E600 (move).
+0x03E79A	0x03E7A2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x138, cuja entrada da ROM é 0x005D08.
+0x03E7A2	0x03E7A4	instrucao_remontada	Queda do fluxo de 0x03E79A (move).
+0x03E872	0x03E87A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x13C, cuja entrada da ROM é 0x005D0C.
+0x03E87A	0x03E87C	instrucao_remontada	Queda do fluxo de 0x03E872 (move).
+0x03EA06	0x03EA0E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x140, cuja entrada da ROM é 0x005D10.
+0x03EA0E	0x03EA10	instrucao_remontada	Queda do fluxo de 0x03EA06 (move).
+0x03EAD6	0x03EADE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x148, cuja entrada da ROM é 0x005D18.
+0x03EADE	0x03EAE0	instrucao_remontada	Queda do fluxo de 0x03EAD6 (move).
+0x03EAF4	0x03EAFC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x14C, cuja entrada da ROM é 0x005D1C.
+0x03EAFC	0x03EAFE	instrucao_remontada	Queda do fluxo de 0x03EAF4 (move).
+0x03EB10	0x03EB18	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x150, cuja entrada da ROM é 0x005D20.
+0x03EB18	0x03EB1A	instrucao_remontada	Queda do fluxo de 0x03EB10 (move).
+0x03EB34	0x03EB3C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x154, cuja entrada da ROM é 0x005D24.
+0x03EB3C	0x03EB3E	instrucao_remontada	Queda do fluxo de 0x03EB34 (move).
+0x041300	0x041304	instrucao_remontada	Vetor inicial 0x005DA4 lido pelo veneer MOVE.L/RTS em 0x041308.
+0x041304	0x041306	instrucao_remontada	Queda do fluxo de 0x041300 (link).
+0x041306	0x041308	instrucao_remontada	Queda do fluxo de 0x041304 (unlk).
+0x041308	0x041310	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1D4, cuja entrada da ROM é 0x005DA4.
+0x041310	0x041312	instrucao_remontada	Queda do fluxo de 0x041308 (move).
+0x041320	0x041324	instrucao_remontada	Vetor inicial 0x005DA8 lido pelo veneer MOVE.L/RTS em 0x04132A.
+0x041324	0x041326	instrucao_remontada	Queda do fluxo de 0x041320 (link).
+0x041326	0x041328	instrucao_remontada	Queda do fluxo de 0x041324 (moveq).
+0x041328	0x04132A	instrucao_remontada	Queda do fluxo de 0x041326 (unlk).
+0x04132A	0x041332	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1D8, cuja entrada da ROM é 0x005DA8.
+0x041332	0x041334	instrucao_remontada	Queda do fluxo de 0x04132A (move).
+0x041394	0x04139C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1DC, cuja entrada da ROM é 0x005DAC.
+0x04139C	0x04139E	instrucao_remontada	Queda do fluxo de 0x041394 (move).
+0x041662	0x04166A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1E8, cuja entrada da ROM é 0x005DB8.
+0x04166A	0x04166C	instrucao_remontada	Queda do fluxo de 0x041662 (move).
+0x041722	0x04172A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1EC, cuja entrada da ROM é 0x005DBC.
+0x04172A	0x04172C	instrucao_remontada	Queda do fluxo de 0x041722 (move).
+0x0417F4	0x0417FC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1F0, cuja entrada da ROM é 0x005DC0.
+0x0417FC	0x0417FE	instrucao_remontada	Queda do fluxo de 0x0417F4 (move).
+0x041840	0x041848	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1F4, cuja entrada da ROM é 0x005DC4.
+0x041848	0x04184A	instrucao_remontada	Queda do fluxo de 0x041840 (move).
+0x041910	0x041918	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x1F8, cuja entrada da ROM é 0x005DC8.
+0x041918	0x04191A	instrucao_remontada	Queda do fluxo de 0x041910 (move).
+0x041A9A	0x041AA2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x200, cuja entrada da ROM é 0x005DD0.
+0x041AA2	0x041AA4	instrucao_remontada	Queda do fluxo de 0x041A9A (move).
+0x041B36	0x041B3E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x204, cuja entrada da ROM é 0x005DD4.
+0x041B3E	0x041B40	instrucao_remontada	Queda do fluxo de 0x041B36 (move).
+0x041BBE	0x041BC6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x208, cuja entrada da ROM é 0x005DD8.
+0x041BC6	0x041BC8	instrucao_remontada	Queda do fluxo de 0x041BBE (move).
+0x041D1E	0x041D22	instrucao_remontada	Vetor inicial 0x005DEC lido pelo veneer MOVE.L/RTS em 0x041F72.
+0x041D22	0x041D26	instrucao_remontada	Queda do fluxo de 0x041D1E (tst).
+0x041D26	0x041D2A	instrucao_remontada	Queda do fluxo de 0x041D22 (bmi).
+0x041D2A	0x041D2C	instrucao_remontada	Queda do fluxo de 0x041D26 (movem).
+0x041D2C	0x041D30	instrucao_remontada	Queda do fluxo de 0x041D2A (clr).
+0x041D30	0x041D32	instrucao_remontada	Queda do fluxo de 0x041D2C (movea).
+0x041D32	0x041D34	instrucao_remontada	Queda do fluxo de 0x041D30 (move).
+0x041DA8	0x041DAC	instrucao_remontada	Vetor inicial 0x005DE8 lido pelo veneer MOVE.L/RTS em 0x041F68.
+0x041DAC	0x041DAE	instrucao_remontada	Queda do fluxo de 0x041DA8 (tst).
+0x041DAE	0x041DB2	instrucao_remontada	Queda do fluxo de 0x041DAC (bne).
+0x041DB2	0x041DB6	instrucao_remontada	Destino direto de 0x041DAC (bne).
+0x041DB6	0x041DB8	instrucao_remontada	Queda do fluxo de 0x041DB2 (movea).
+0x041DB8	0x041DBA	instrucao_remontada	Queda do fluxo de 0x041DB6 (jsr).
+0x041DBA	0x041DBE	instrucao_remontada	Queda do fluxo de 0x041DB8 (bsr).
+0x041DBE	0x041DC0	instrucao_remontada	Queda do fluxo de 0x041DBA (movea).
+0x041E4E	0x041E52	instrucao_remontada	Vetor inicial 0x005DE4 lido pelo veneer MOVE.L/RTS em 0x041F5E.
+0x041E52	0x041E54	instrucao_remontada	Queda do fluxo de 0x041E4E (move).
+0x041E54	0x041E56	instrucao_remontada	Queda do fluxo de 0x041E52 (ble).
+0x041E56	0x041E58	instrucao_remontada	Queda do fluxo de 0x041E54 (movea).
+0x041E58	0x041E5E	instrucao_remontada	Destino direto de 0x041E52 (ble).
+0x041E5E	0x041E62	instrucao_remontada	Queda do fluxo de 0x041E58 (move).
+0x041E62	0x041E66	instrucao_remontada	Queda do fluxo de 0x041E5E (st).
+0x041E66	0x041E6C	instrucao_remontada	Queda do fluxo de 0x041E62 (clr).
+0x041E6C	0x041E70	instrucao_remontada	Queda do fluxo de 0x041E66 (move).
+0x041E70	0x041E72	instrucao_remontada	Queda do fluxo de 0x041E6C (st).
+0x041E72	0x041E74	instrucao_remontada	Queda do fluxo de 0x041E70 (moveq).
+0x041E74	0x041E78	instrucao_remontada	Queda do fluxo de 0x041E72 (clr).
+0x041E78	0x041E7A	instrucao_remontada	Queda do fluxo de 0x041E74 (dbra).
+0x041E7A	0x041E7E	instrucao_remontada	Queda do fluxo de 0x041E78 (movea).
+0x041E7E	0x041E80	instrucao_remontada	Queda do fluxo de 0x041E7A (move).
+0x041E80	0x041E82	instrucao_remontada	Queda do fluxo de 0x041E7E (beq).
+0x041E82	0x041E88	instrucao_remontada	Queda do fluxo de 0x041E80 (movea).
+0x041E88	0x041E8A	instrucao_remontada	Queda do fluxo de 0x041E82 (move).
+0x041E8A	0x041E8C	trap_line_a	Queda do fluxo de 0x041E88 (beq).
+0x041E8C	0x041E8E	instrucao_remontada	Destino direto de 0x041E88 (beq).
+0x041E8E	0x041E90	instrucao_remontada	Queda do fluxo de 0x041E8C (move).
+0x041E90	0x041E94	instrucao_remontada	Destino direto de 0x041E7E (beq).
+0x041E94	0x041E98	instrucao_remontada	Queda do fluxo de 0x041E90 (lea).
+0x041E98	0x041E9C	instrucao_remontada	Queda do fluxo de 0x041E94 (clr).
+0x041E9C	0x041EA0	instrucao_remontada	Queda do fluxo de 0x041E98 (clr).
+0x041EA0	0x041EA2	instrucao_remontada	Queda do fluxo de 0x041E9C (lea).
+0x041EA2	0x041EA4	instrucao_remontada	Queda do fluxo de 0x041EA0 (clr).
+0x041EA4	0x041EA6	instrucao_remontada	Queda do fluxo de 0x041EA2 (clr).
+0x041EA6	0x041EAA	instrucao_remontada	Queda do fluxo de 0x041EA4 (clr).
+0x041EAA	0x041EAE	instrucao_remontada	Queda do fluxo de 0x041EA6 (clr).
+0x041EAE	0x041EB2	instrucao_remontada	Queda do fluxo de 0x041EAA (clr).
+0x041EB2	0x041EB6	instrucao_remontada	Queda do fluxo de 0x041EAE (clr).
+0x041EB6	0x041EBC	instrucao_remontada	Queda do fluxo de 0x041EB2 (jsr).
+0x041EBC	0x041EBE	instrucao_remontada	Queda do fluxo de 0x041EB6 (bsr).
+0x041EBE	0x041EC0	instrucao_remontada	Queda do fluxo de 0x041EBC (bsr).
+0x041EC0	0x041EC6	instrucao_remontada	Queda do fluxo de 0x041EBE (bsr).
+0x041EC6	0x041ECA	instrucao_remontada	Queda do fluxo de 0x041EC0 (bsr).
+0x041ECA	0x041ECE	instrucao_remontada	Queda do fluxo de 0x041EC6 (movea).
+0x041ECE	0x041ED2	instrucao_remontada	Queda do fluxo de 0x041ECA (move).
+0x041ED2	0x041ED6	instrucao_remontada	Queda do fluxo de 0x041ECE (move).
+0x041ED6	0x041ED8	instrucao_remontada	Queda do fluxo de 0x041ED2 (move).
+0x041ED8	0x041EDC	instrucao_remontada	Destino direto de 0x041EBC (bsr).
+0x041EDC	0x041EDE	instrucao_remontada	Queda do fluxo de 0x041ED8 (movem).
+0x041EDE	0x041EE2	instrucao_remontada	Queda do fluxo de 0x041EDC (clr).
+0x041EE2	0x041EE4	instrucao_remontada	Queda do fluxo de 0x041EDE (movea).
+0x041EE4	0x041EE6	instrucao_remontada	Queda do fluxo de 0x041EE2 (move).
+0x041EE6	0x041EEA	instrucao_remontada	Queda do fluxo de 0x041EE4 (move).
+0x041EEA	0x041EEC	trap_line_a	Queda do fluxo de 0x041EE6 (move).
+0x041EEC	0x041EEE	instrucao_remontada	Queda do fluxo de 0x041EEA (trap).
+0x041EEE	0x041EF2	instrucao_remontada	Queda do fluxo de 0x041EEC (addq).
+0x041EF2	0x041EF4	instrucao_remontada	Queda do fluxo de 0x041EEE (movem).
+0x041EF4	0x041EF8	instrucao_remontada	Destino direto de 0x041EBE (bsr).
+0x041EF8	0x041EFC	instrucao_remontada	Queda do fluxo de 0x041EF4 (movea).
+0x041EFC	0x041EFE	instrucao_remontada	Queda do fluxo de 0x041EF8 (cmpa).
+0x041EFE	0x041F00	instrucao_remontada	Queda do fluxo de 0x041EFC (beq).
+0x041F00	0x041F02	instrucao_remontada	Queda do fluxo de 0x041EFE (movea).
+0x041F02	0x041F04	instrucao_remontada	Queda do fluxo de 0x041F00 (movea).
+0x041F04	0x041F06	instrucao_remontada	Queda do fluxo de 0x041F02 (move).
+0x041F06	0x041F08	instrucao_remontada	Destino direto de 0x041F0E (dbra).
+0x041F08	0x041F0C	instrucao_remontada	Queda do fluxo de 0x041F06 (move).
+0x041F0C	0x041F0E	instrucao_remontada	Queda do fluxo de 0x041F08 (jsr).
+0x041F0E	0x041F12	instrucao_remontada	Destino direto de 0x041F04 (bra).
+0x041F12	0x041F14	instrucao_remontada	Queda do fluxo de 0x041F0E (dbra).
+0x041F14	0x041F16	instrucao_remontada	Destino direto de 0x041F0C (beq).
+0x041F16	0x041F18	instrucao_remontada	Queda do fluxo de 0x041F14 (subq).
+0x041F18	0x041F1A	instrucao_remontada	Queda do fluxo de 0x041F16 (move).
+0x041F1A	0x041F1E	instrucao_remontada	Queda do fluxo de 0x041F18 (clr).
+0x041F1E	0x041F20	instrucao_remontada	Queda do fluxo de 0x041F1A (move).
+0x041F20	0x041F22	instrucao_remontada	Queda do fluxo de 0x041F1E (moveq).
+0x041F22	0x041F26	instrucao_remontada	Queda do fluxo de 0x041F20 (move).
+0x041F26	0x041F28	instrucao_remontada	Queda do fluxo de 0x041F22 (pea).
+0x041F28	0x041F2A	instrucao_remontada	Queda do fluxo de 0x041F26 (moveq).
+0x041F2A	0x041F2E	instrucao_remontada	Queda do fluxo de 0x041F28 (move).
+0x041F2E	0x041F30	instrucao_remontada	Queda do fluxo de 0x041F2A (pea).
+0x041F30	0x041F32	trap_line_a	Queda do fluxo de 0x041F2E (clr).
+0x041F32	0x041F34	instrucao_remontada	Queda do fluxo de 0x041F30 (trap).
+0x041F34	0x041F36	instrucao_remontada	Queda do fluxo de 0x041F32 (addq).
+0x041F36	0x041F38	instrucao_remontada	Destino direto de 0x041EFC (beq).
+0x041F38	0x041F3A	trap_line_a	Vetor inicial 0x005DE0 lido pelo veneer MOVE.L/RTS em 0x041F54.
+0x041F3A	0x041F3E	instrucao_remontada	Queda do fluxo de 0x041F38 (trap).
+0x041F3E	0x041F40	trap_line_a	Queda do fluxo de 0x041F3A (clr).
+0x041F40	0x041F44	instrucao_remontada	Queda do fluxo de 0x041F3E (trap).
+0x041F44	0x041F48	instrucao_remontada	Queda do fluxo de 0x041F40 (movea).
+0x041F48	0x041F4A	instrucao_remontada	Queda do fluxo de 0x041F44 (lea).
+0x041F4A	0x041F4C	instrucao_remontada	Queda do fluxo de 0x041F48 (moveq).
+0x041F4C	0x041F50	instrucao_remontada	Queda do fluxo de 0x041F4A (clr).
+0x041F50	0x041F52	instrucao_remontada	Queda do fluxo de 0x041F4C (dbra).
+0x041F52	0x041F54	instrucao_remontada	Vetor inicial 0x005DF0 lido pelo veneer MOVE.L/RTS em 0x041F7C.
+0x041F54	0x041F5C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x210, cuja entrada da ROM é 0x005DE0.
+0x041F5C	0x041F5E	instrucao_remontada	Queda do fluxo de 0x041F54 (move).
+0x041F5E	0x041F66	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x214, cuja entrada da ROM é 0x005DE4.
+0x041F66	0x041F68	instrucao_remontada	Queda do fluxo de 0x041F5E (move).
+0x041F68	0x041F70	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x218, cuja entrada da ROM é 0x005DE8.
+0x041F70	0x041F72	instrucao_remontada	Queda do fluxo de 0x041F68 (move).
+0x041F72	0x041F7A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x21C, cuja entrada da ROM é 0x005DEC.
+0x041F7A	0x041F7C	instrucao_remontada	Queda do fluxo de 0x041F72 (move).
+0x041F7C	0x041F84	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x220, cuja entrada da ROM é 0x005DF0.
+0x041F84	0x041F86	instrucao_remontada	Queda do fluxo de 0x041F7C (move).
+0x041F90	0x041F96	instrucao_remontada	Destino direto de 0x041EB2 (jsr).
+0x041FA0	0x041FA6	instrucao_remontada	Destino direto de 0x041F08 (jsr).
+0x041FB0	0x041FB2	instrucao_remontada	Vetor inicial 0x005DF4 lido pelo veneer MOVE.L/RTS em 0x042040.
+0x041FB2	0x041FB4	instrucao_remontada	Queda do fluxo de 0x041FB0 (moveq).
+0x041FB4	0x041FB6	instrucao_remontada	Queda do fluxo de 0x041FB2 (cmpa).
+0x041FB6	0x041FB8	instrucao_remontada	Queda do fluxo de 0x041FB4 (bcc).
+0x041FB8	0x041FBA	instrucao_remontada	Queda do fluxo de 0x041FB6 (and).
+0x041FBA	0x041FBC	instrucao_remontada	Queda do fluxo de 0x041FB8 (beq).
+0x041FBC	0x041FBE	instrucao_remontada	Queda do fluxo de 0x041FBA (sub).
+0x041FBE	0x041FC0	instrucao_remontada	Queda do fluxo de 0x041FBC (lsr).
+0x041FC0	0x041FC2	instrucao_remontada	Destino direto de 0x041FC8 (dbra).
+0x041FC2	0x041FC4	instrucao_remontada	Queda do fluxo de 0x041FC0 (move).
+0x041FC4	0x041FC6	instrucao_remontada	Queda do fluxo de 0x041FC2 (move).
+0x041FC6	0x041FC8	instrucao_remontada	Queda do fluxo de 0x041FC4 (move).
+0x041FC8	0x041FCC	instrucao_remontada	Destino direto de 0x041FBE (bra).
+0x041FCC	0x041FCE	instrucao_remontada	Destino direto de 0x041FB8 (beq).
+0x041FCE	0x041FD0	instrucao_remontada	Queda do fluxo de 0x041FCC (tst).
+0x041FD0	0x041FD2	instrucao_remontada	Queda do fluxo de 0x041FCE (beq).
+0x041FD2	0x041FD4	instrucao_remontada	Queda do fluxo de 0x041FD0 (lsr).
+0x041FD4	0x041FD6	instrucao_remontada	Queda do fluxo de 0x041FD2 (move).
+0x041FD6	0x041FD8	instrucao_remontada	Queda do fluxo de 0x041FD4 (move).
+0x041FD8	0x041FDA	instrucao_remontada	Queda do fluxo de 0x041FD6 (move).
+0x041FDA	0x041FDC	instrucao_remontada	Queda do fluxo de 0x041FD8 (move).
+0x041FDC	0x041FDE	instrucao_remontada	Queda do fluxo de 0x041FDA (move).
+0x041FDE	0x041FE0	instrucao_remontada	Queda do fluxo de 0x041FDC (move).
+0x041FE0	0x041FE2	instrucao_remontada	Queda do fluxo de 0x041FDE (move).
+0x041FE2	0x041FE4	instrucao_remontada	Queda do fluxo de 0x041FE0 (move).
+0x041FE4	0x041FE6	instrucao_remontada	Queda do fluxo de 0x041FE2 (move).
+0x041FE6	0x041FE8	instrucao_remontada	Queda do fluxo de 0x041FE4 (move).
+0x041FE8	0x041FEA	instrucao_remontada	Queda do fluxo de 0x041FE6 (move).
+0x041FEA	0x041FEC	instrucao_remontada	Queda do fluxo de 0x041FE8 (move).
+0x041FEC	0x041FEE	instrucao_remontada	Queda do fluxo de 0x041FEA (move).
+0x041FEE	0x041FF0	instrucao_remontada	Queda do fluxo de 0x041FEC (move).
+0x041FF0	0x041FF2	instrucao_remontada	Queda do fluxo de 0x041FEE (move).
+0x041FF2	0x041FF4	instrucao_remontada	Queda do fluxo de 0x041FF0 (move).
+0x041FF4	0x041FF6	instrucao_remontada	Queda do fluxo de 0x041FF2 (subq).
+0x041FF6	0x041FF8	instrucao_remontada	Queda do fluxo de 0x041FF4 (bne).
+0x041FF8	0x041FFA	instrucao_remontada	Destino direto de 0x041FB4 (bcc).
+0x041FFA	0x041FFC	instrucao_remontada	Queda do fluxo de 0x041FF8 (adda).
+0x041FFC	0x041FFE	instrucao_remontada	Queda do fluxo de 0x041FFA (adda).
+0x041FFE	0x042000	instrucao_remontada	Queda do fluxo de 0x041FFC (and).
+0x042000	0x042002	instrucao_remontada	Queda do fluxo de 0x041FFE (tst).
+0x042002	0x042004	instrucao_remontada	Queda do fluxo de 0x042000 (beq).
+0x042004	0x042006	instrucao_remontada	Queda do fluxo de 0x042002 (sub).
+0x042006	0x042008	instrucao_remontada	Queda do fluxo de 0x042004 (lsr).
+0x042008	0x04200A	instrucao_remontada	Destino direto de 0x042010 (dbra).
+0x04200A	0x04200C	instrucao_remontada	Queda do fluxo de 0x042008 (move).
+0x04200C	0x04200E	instrucao_remontada	Queda do fluxo de 0x04200A (move).
+0x04200E	0x042010	instrucao_remontada	Queda do fluxo de 0x04200C (move).
+0x042010	0x042014	instrucao_remontada	Destino direto de 0x042006 (bra).
+0x042014	0x042016	instrucao_remontada	Destino direto de 0x042000 (beq).
+0x042016	0x042018	instrucao_remontada	Queda do fluxo de 0x042014 (tst).
+0x042018	0x04201A	instrucao_remontada	Queda do fluxo de 0x042016 (beq).
+0x04201A	0x04201C	instrucao_remontada	Queda do fluxo de 0x042018 (lsr).
+0x04201C	0x04201E	instrucao_remontada	Queda do fluxo de 0x04201A (move).
+0x04201E	0x042020	instrucao_remontada	Queda do fluxo de 0x04201C (move).
+0x042020	0x042022	instrucao_remontada	Queda do fluxo de 0x04201E (move).
+0x042022	0x042024	instrucao_remontada	Queda do fluxo de 0x042020 (move).
+0x042024	0x042026	instrucao_remontada	Queda do fluxo de 0x042022 (move).
+0x042026	0x042028	instrucao_remontada	Queda do fluxo de 0x042024 (move).
+0x042028	0x04202A	instrucao_remontada	Queda do fluxo de 0x042026 (move).
+0x04202A	0x04202C	instrucao_remontada	Queda do fluxo de 0x042028 (move).
+0x04202C	0x04202E	instrucao_remontada	Queda do fluxo de 0x04202A (move).
+0x04202E	0x042030	instrucao_remontada	Queda do fluxo de 0x04202C (move).
+0x042030	0x042032	instrucao_remontada	Queda do fluxo de 0x04202E (move).
+0x042032	0x042034	instrucao_remontada	Queda do fluxo de 0x042030 (move).
+0x042034	0x042036	instrucao_remontada	Queda do fluxo de 0x042032 (move).
+0x042036	0x042038	instrucao_remontada	Queda do fluxo de 0x042034 (move).
+0x042038	0x04203A	instrucao_remontada	Queda do fluxo de 0x042036 (move).
+0x04203A	0x04203C	instrucao_remontada	Queda do fluxo de 0x042038 (move).
+0x04203C	0x04203E	instrucao_remontada	Queda do fluxo de 0x04203A (subq).
+0x04203E	0x042040	instrucao_remontada	Destino direto de 0x041FCE (beq).
+0x042040	0x042048	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x224, cuja entrada da ROM é 0x005DF4.
+0x042048	0x04204A	instrucao_remontada	Queda do fluxo de 0x042040 (move).
+0x042050	0x042052	instrucao_remontada	Vetor inicial 0x005DF8 lido pelo veneer MOVE.L/RTS em 0x0420D8.
+0x042052	0x042054	instrucao_remontada	Queda do fluxo de 0x042050 (cmpa).
+0x042054	0x042056	instrucao_remontada	Queda do fluxo de 0x042052 (bhi).
+0x042056	0x042058	instrucao_remontada	Queda do fluxo de 0x042054 (move).
+0x042058	0x04205A	instrucao_remontada	Queda do fluxo de 0x042056 (add).
+0x04205A	0x04205C	instrucao_remontada	Queda do fluxo de 0x042058 (cmpa).
+0x04205C	0x04205E	instrucao_remontada	Queda do fluxo de 0x04205A (bcc).
+0x04205E	0x042060	instrucao_remontada	Destino direto de 0x042052 (bhi).
+0x042060	0x042062	instrucao_remontada	Queda do fluxo de 0x04205E (moveq).
+0x042062	0x042064	instrucao_remontada	Queda do fluxo de 0x042060 (and).
+0x042064	0x042066	instrucao_remontada	Queda do fluxo de 0x042062 (beq).
+0x042066	0x042068	instrucao_remontada	Queda do fluxo de 0x042064 (sub).
+0x042068	0x04206A	instrucao_remontada	Queda do fluxo de 0x042066 (lsr).
+0x04206A	0x04206C	instrucao_remontada	Queda do fluxo de 0x042068 (nop).
+0x04206C	0x042070	instrucao_remontada	Destino direto de 0x042070 (dbra).
+0x042070	0x042074	instrucao_remontada	Destino direto de 0x04206A (bra).
+0x042074	0x042076	instrucao_remontada	Destino direto de 0x042062 (beq).
+0x042076	0x042078	instrucao_remontada	Queda do fluxo de 0x042074 (tst).
+0x042078	0x04207A	instrucao_remontada	Queda do fluxo de 0x042076 (beq).
+0x04207A	0x04207E	instrucao_remontada	Queda do fluxo de 0x042078 (lsr).
+0x04207E	0x042082	instrucao_remontada	Queda do fluxo de 0x04207A (move16).
+0x042082	0x042086	instrucao_remontada	Queda do fluxo de 0x04207E (move16).
+0x042086	0x042088	instrucao_remontada	Queda do fluxo de 0x042082 (move16).
+0x042088	0x04208C	instrucao_remontada	Queda do fluxo de 0x042086 (subq).
+0x04208C	0x04208E	instrucao_remontada	Queda do fluxo de 0x042088 (move16).
+0x04208E	0x042090	instrucao_remontada	Queda do fluxo de 0x04208C (bne).
+0x042090	0x042092	instrucao_remontada	Destino direto de 0x04205C (bra).
+0x042092	0x042094	instrucao_remontada	Queda do fluxo de 0x042090 (moveq).
+0x042094	0x042096	instrucao_remontada	Queda do fluxo de 0x042092 (adda).
+0x042096	0x042098	instrucao_remontada	Queda do fluxo de 0x042094 (adda).
+0x042098	0x04209A	instrucao_remontada	Queda do fluxo de 0x042096 (and).
+0x04209A	0x04209C	instrucao_remontada	Queda do fluxo de 0x042098 (beq).
+0x04209C	0x04209E	instrucao_remontada	Queda do fluxo de 0x04209A (sub).
+0x04209E	0x0420A0	instrucao_remontada	Queda do fluxo de 0x04209C (lsr).
+0x0420A0	0x0420A2	instrucao_remontada	Destino direto de 0x0420A8 (dbra).
+0x0420A2	0x0420A4	instrucao_remontada	Queda do fluxo de 0x0420A0 (move).
+0x0420A4	0x0420A6	instrucao_remontada	Queda do fluxo de 0x0420A2 (move).
+0x0420A6	0x0420A8	instrucao_remontada	Queda do fluxo de 0x0420A4 (move).
+0x0420A8	0x0420AC	instrucao_remontada	Destino direto de 0x04209E (bra).
+0x0420AC	0x0420AE	instrucao_remontada	Destino direto de 0x042098 (beq).
+0x0420AE	0x0420B0	instrucao_remontada	Queda do fluxo de 0x0420AC (tst).
+0x0420B0	0x0420B2	instrucao_remontada	Queda do fluxo de 0x0420AE (beq).
+0x0420B2	0x0420B4	instrucao_remontada	Queda do fluxo de 0x0420B0 (lsr).
+0x0420B4	0x0420B6	instrucao_remontada	Queda do fluxo de 0x0420B2 (move).
+0x0420B6	0x0420B8	instrucao_remontada	Queda do fluxo de 0x0420B4 (move).
+0x0420B8	0x0420BA	instrucao_remontada	Queda do fluxo de 0x0420B6 (move).
+0x0420BA	0x0420BC	instrucao_remontada	Queda do fluxo de 0x0420B8 (move).
+0x0420BC	0x0420BE	instrucao_remontada	Queda do fluxo de 0x0420BA (move).
+0x0420BE	0x0420C0	instrucao_remontada	Queda do fluxo de 0x0420BC (move).
+0x0420C0	0x0420C2	instrucao_remontada	Queda do fluxo de 0x0420BE (move).
+0x0420C2	0x0420C4	instrucao_remontada	Queda do fluxo de 0x0420C0 (move).
+0x0420C4	0x0420C6	instrucao_remontada	Queda do fluxo de 0x0420C2 (move).
+0x0420C6	0x0420C8	instrucao_remontada	Queda do fluxo de 0x0420C4 (move).
+0x0420C8	0x0420CA	instrucao_remontada	Queda do fluxo de 0x0420C6 (move).
+0x0420CA	0x0420CC	instrucao_remontada	Queda do fluxo de 0x0420C8 (move).
+0x0420CC	0x0420CE	instrucao_remontada	Queda do fluxo de 0x0420CA (move).
+0x0420CE	0x0420D0	instrucao_remontada	Queda do fluxo de 0x0420CC (move).
+0x0420D0	0x0420D2	instrucao_remontada	Queda do fluxo de 0x0420CE (move).
+0x0420D2	0x0420D4	instrucao_remontada	Queda do fluxo de 0x0420D0 (move).
+0x0420D4	0x0420D6	instrucao_remontada	Queda do fluxo de 0x0420D2 (subq).
+0x0420D6	0x0420D8	instrucao_remontada	Destino direto de 0x042076 (beq).
+0x0420D8	0x0420E0	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x228, cuja entrada da ROM é 0x005DF8.
+0x0420E0	0x0420E2	instrucao_remontada	Queda do fluxo de 0x0420D8 (move).
+0x042100	0x042108	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x22C, cuja entrada da ROM é 0x005DFC.
+0x042108	0x04210A	instrucao_remontada	Queda do fluxo de 0x042100 (move).
+0x042280	0x042284	instrucao_remontada	Vetor inicial 0x005E0C lido pelo veneer MOVE.L/RTS em 0x042290.
+0x042284	0x042288	instrucao_remontada	Queda do fluxo de 0x042280 (link).
+0x042288	0x04228C	instrucao_remontada	Queda do fluxo de 0x042284 (move).
+0x04228C	0x04228E	instrucao_remontada	Queda do fluxo de 0x042288 (jsr).
+0x04228E	0x042290	instrucao_remontada	Queda do fluxo de 0x04228C (unlk).
+0x042290	0x042298	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x23C, cuja entrada da ROM é 0x005E0C.
+0x042298	0x04229A	instrucao_remontada	Queda do fluxo de 0x042290 (move).
+0x0422BA	0x0422C2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x240, cuja entrada da ROM é 0x005E10.
+0x0422C2	0x0422C4	instrucao_remontada	Queda do fluxo de 0x0422BA (move).
+0x0423C2	0x0423CA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x244, cuja entrada da ROM é 0x005E14.
+0x0423CA	0x0423CC	instrucao_remontada	Queda do fluxo de 0x0423C2 (move).
+0x04245C	0x042464	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x248, cuja entrada da ROM é 0x005E18.
+0x042464	0x042466	instrucao_remontada	Queda do fluxo de 0x04245C (move).
+0x0424A4	0x0424AC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x24C, cuja entrada da ROM é 0x005E1C.
+0x0424AC	0x0424AE	instrucao_remontada	Queda do fluxo de 0x0424A4 (move).
+0x0424E4	0x0424EC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x250, cuja entrada da ROM é 0x005E20.
+0x0424EC	0x0424EE	instrucao_remontada	Queda do fluxo de 0x0424E4 (move).
+0x042568	0x042570	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x254, cuja entrada da ROM é 0x005E24.
+0x042570	0x042572	instrucao_remontada	Queda do fluxo de 0x042568 (move).
+0x0427EC	0x0427EE	trap_line_a	Vetor inicial 0x005E30 lido pelo veneer MOVE.L/RTS em 0x0437E2.
+0x0427EE	0x0427F2	instrucao_remontada	Queda do fluxo de 0x0427EC (trap).
+0x0427F2	0x0427F4	trap_line_a	Queda do fluxo de 0x0427EE (jsr).
+0x0427F4	0x0427F6	instrucao_remontada	Queda do fluxo de 0x0427F2 (trap).
+0x042818	0x04281A	instrucao_remontada	Vetor inicial 0x004708 lido pelo veneer MOVE.L/RTS em 0x0437D8.
+0x04281A	0x04281C	trap_line_a	Queda do fluxo de 0x042818 (move).
+0x04281C	0x042820	instrucao_remontada	Queda do fluxo de 0x04281A (trap).
+0x042820	0x042822	instrucao_remontada	Queda do fluxo de 0x04281C (clr).
+0x042822	0x042826	instrucao_remontada	Queda do fluxo de 0x042820 (move).
+0x042826	0x04282A	instrucao_remontada	Queda do fluxo de 0x042822 (sub).
+0x04282A	0x04282E	instrucao_remontada	Queda do fluxo de 0x042826 (move).
+0x04282E	0x042832	instrucao_remontada	Queda do fluxo de 0x04282A (move).
+0x042832	0x042834	instrucao_remontada	Queda do fluxo de 0x04282E (movea).
+0x042834	0x042838	instrucao_remontada	Queda do fluxo de 0x042832 (movea).
+0x042838	0x04283A	instrucao_remontada	Queda do fluxo de 0x042834 (tst).
+0x04283A	0x04283E	instrucao_remontada	Queda do fluxo de 0x042838 (bne).
+0x04283E	0x042840	instrucao_remontada	Queda do fluxo de 0x04283A (lea).
+0x042840	0x042844	instrucao_remontada	Destino direto de 0x042838 (bne).
+0x042844	0x042846	instrucao_remontada	Queda do fluxo de 0x042840 (lea).
+0x042846	0x04284A	instrucao_remontada	Queda do fluxo de 0x042844 (movea).
+0x04284A	0x04284C	instrucao_remontada	Queda do fluxo de 0x042846 (lea).
+0x04284C	0x04284E	instrucao_remontada	Queda do fluxo de 0x04284A (cmpa).
+0x04284E	0x042850	instrucao_remontada	Queda do fluxo de 0x04284C (bcs).
+0x042850	0x042852	instrucao_remontada	Destino direto de 0x04284C (bcs).
+0x042852	0x042856	instrucao_remontada	Queda do fluxo de 0x042850 (clr).
+0x042856	0x042858	instrucao_remontada	Queda do fluxo de 0x042852 (move).
+0x042858	0x04285A	instrucao_remontada	Queda do fluxo de 0x042856 (move).
+0x04285A	0x04285E	instrucao_remontada	Queda do fluxo de 0x042858 (move).
+0x04285E	0x042860	instrucao_remontada	Queda do fluxo de 0x04285A (move).
+0x042860	0x042862	trap_line_a	Queda do fluxo de 0x04285E (movea).
+0x042862	0x042866	instrucao_remontada	Queda do fluxo de 0x042860 (trap).
+0x042866	0x04286A	instrucao_remontada	Queda do fluxo de 0x042862 (lea).
+0x04286A	0x04286E	instrucao_remontada	Queda do fluxo de 0x042866 (movea).
+0x04286E	0x042870	instrucao_remontada	Queda do fluxo de 0x04286A (move).
+0x042870	0x042874	instrucao_remontada	Queda do fluxo de 0x04286E (moveq).
+0x042874	0x042876	instrucao_remontada	Queda do fluxo de 0x042870 (move).
+0x042876	0x042878	instrucao_remontada	Queda do fluxo de 0x042874 (movea).
+0x0437CE	0x0437D6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x25C, cuja entrada da ROM é 0x005E2C.
+0x0437D6	0x0437D8	instrucao_remontada	Queda do fluxo de 0x0437CE (move).
+0x0437D8	0x0437E0	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x088, cuja entrada da ROM é 0x004708.
+0x0437E0	0x0437E2	instrucao_remontada	Queda do fluxo de 0x0437D8 (move).
+0x0437E2	0x0437EA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2088+0x260, cuja entrada da ROM é 0x005E30.
+0x0437EA	0x0437EC	instrucao_remontada	Queda do fluxo de 0x0437E2 (move).
+0x043C8E	0x043C90	instrucao_remontada	Vetor inicial 0x004684 lido pelo veneer MOVE.L/RTS em 0x044E4A.
+0x043C90	0x043C92	instrucao_remontada	Queda do fluxo de 0x043C8E (move).
+0x043C92	0x043C94	instrucao_remontada	Queda do fluxo de 0x043C90 (clr).
+0x043C94	0x043C98	instrucao_remontada	Vetor inicial 0x004688 lido pelo veneer MOVE.L/RTS em 0x044E40.
+0x043C98	0x043C9A	instrucao_remontada	Queda do fluxo de 0x043C94 (move).
+0x043C9A	0x043C9C	instrucao_remontada	Queda do fluxo de 0x043C98 (clr).
+0x043C9C	0x043CA0	instrucao_remontada	Destino direto de 0x044C7E (bsr).
+0x043CA0	0x043CA2	instrucao_remontada	Queda do fluxo de 0x043C9C (movem).
+0x043CA2	0x043CA4	instrucao_remontada	Queda do fluxo de 0x043CA0 (movea).
+0x043CA4	0x043CA6	instrucao_remontada	Queda do fluxo de 0x043CA2 (adda).
+0x043CA6	0x043CA8	instrucao_remontada	Queda do fluxo de 0x043CA4 (tst).
+0x043CA8	0x043CAA	instrucao_remontada	Queda do fluxo de 0x043CA6 (bne).
+0x043CAA	0x043CAC	instrucao_remontada	Queda do fluxo de 0x043CA8 (cmpa).
+0x043CAC	0x043CB0	instrucao_remontada	Queda do fluxo de 0x043CAA (bcc).
+0x043CB0	0x043CB2	instrucao_remontada	Queda do fluxo de 0x043CAC (cmpa).
+0x043CB2	0x043CB6	instrucao_remontada	Queda do fluxo de 0x043CB0 (bne).
+0x043CB6	0x043CB8	instrucao_remontada	Destino direto de 0x043CB0 (bne).
+0x043CB8	0x043CBA	instrucao_remontada	Queda do fluxo de 0x043CB6 (add).
+0x043CBA	0x043CBC	instrucao_remontada	Queda do fluxo de 0x043CB8 (adda).
+0x043CBC	0x043CBE	instrucao_remontada	Destino direto de 0x043CA6 (bne).
+0x043CBE	0x043CC0	instrucao_remontada	Queda do fluxo de 0x043CBC (move).
+0x043CC0	0x043CC4	instrucao_remontada	Queda do fluxo de 0x043CBE (clr).
+0x043CC4	0x043CC6	instrucao_remontada	Queda do fluxo de 0x043CC0 (movem).
+0x043CC6	0x043CCA	instrucao_remontada	Destino direto de 0x044CA8 (bsr).
+0x043CCA	0x043CCC	instrucao_remontada	Queda do fluxo de 0x043CC6 (movem).
+0x043CCC	0x043CCE	instrucao_remontada	Queda do fluxo de 0x043CCA (movea).
+0x043CCE	0x043CD0	instrucao_remontada	Queda do fluxo de 0x043CCC (adda).
+0x043CD0	0x043CD2	instrucao_remontada	Queda do fluxo de 0x043CCE (tst).
+0x043CD2	0x043CD4	instrucao_remontada	Queda do fluxo de 0x043CD0 (bne).
+0x043CD4	0x043CD6	instrucao_remontada	Queda do fluxo de 0x043CD2 (cmpa).
+0x043CD6	0x043CDA	instrucao_remontada	Queda do fluxo de 0x043CD4 (bcc).
+0x043CDA	0x043CDC	instrucao_remontada	Queda do fluxo de 0x043CD6 (cmpa).
+0x043CDC	0x043CE0	instrucao_remontada	Queda do fluxo de 0x043CDA (bne).
+0x043CE0	0x043CE4	instrucao_remontada	Destino direto de 0x043CDA (bne).
+0x043CE4	0x043CE8	instrucao_remontada	Queda do fluxo de 0x043CE0 (add).
+0x043CE8	0x043CEA	instrucao_remontada	Queda do fluxo de 0x043CE4 (adda).
+0x043CEA	0x043CEE	instrucao_remontada	Destino direto de 0x043CD0 (bne).
+0x043CEE	0x043CF0	instrucao_remontada	Queda do fluxo de 0x043CEA (move).
+0x043CF0	0x043CF4	instrucao_remontada	Queda do fluxo de 0x043CEE (clr).
+0x043CF4	0x043CF6	instrucao_remontada	Queda do fluxo de 0x043CF0 (movem).
+0x043CF6	0x043CFA	instrucao_remontada	Vetor inicial 0x00468C lido pelo veneer MOVE.L/RTS em 0x044D1E.
+0x043CFA	0x043CFC	instrucao_remontada	Queda do fluxo de 0x043CF6 (btst).
+0x043CFC	0x043D02	instrucao_remontada	Queda do fluxo de 0x043CFA (bne).
+0x043D02	0x043D04	instrucao_remontada	Queda do fluxo de 0x043CFC (btst).
+0x043D04	0x043D06	instrucao_remontada	Queda do fluxo de 0x043D02 (bne).
+0x043D06	0x043D08	instrucao_remontada	Queda do fluxo de 0x043D04 (subq).
+0x043D08	0x043D0A	instrucao_remontada	Queda do fluxo de 0x043D06 (bsr).
+0x043D0A	0x043D0C	instrucao_remontada	Destino direto de 0x043D14 (bra).
+0x043D0C	0x043D0E	instrucao_remontada	Destino direto de 0x043D10 (bra).
+0x043D0E	0x043D10	instrucao_remontada	Destino direto de 0x043CFA (bne).
+0x043D10	0x043D12	instrucao_remontada	Queda do fluxo de 0x043D0E (moveq).
+0x043D12	0x043D14	instrucao_remontada	Destino direto de 0x043D02 (bne).
+0x043D14	0x043D16	instrucao_remontada	Queda do fluxo de 0x043D12 (clr).
+0x043D16	0x043D18	instrucao_remontada	Vetor inicial 0x004690 lido pelo veneer MOVE.L/RTS em 0x044D14.
+0x043D18	0x043D1A	instrucao_remontada	Queda do fluxo de 0x043D16 (move).
+0x043D1A	0x043D20	instrucao_remontada	Queda do fluxo de 0x043D18 (movea).
+0x043D20	0x043D22	instrucao_remontada	Queda do fluxo de 0x043D1A (btst).
+0x043D22	0x043D28	instrucao_remontada	Queda do fluxo de 0x043D20 (bne).
+0x043D28	0x043D2A	instrucao_remontada	Queda do fluxo de 0x043D22 (btst).
+0x043D2A	0x043D2E	instrucao_remontada	Queda do fluxo de 0x043D28 (bne).
+0x043D2E	0x043D30	instrucao_remontada	Queda do fluxo de 0x043D2A (suba).
+0x043D30	0x043D34	instrucao_remontada	Queda do fluxo de 0x043D2E (bsr).
+0x043D34	0x043D36	instrucao_remontada	Destino direto de 0x043D40 (bra).
+0x043D36	0x043D38	instrucao_remontada	Destino direto de 0x043D3C (bra).
+0x043D38	0x043D3A	instrucao_remontada	Queda do fluxo de 0x043D36 (movea).
+0x043D3A	0x043D3C	instrucao_remontada	Destino direto de 0x043D20 (bne).
+0x043D3C	0x043D3E	instrucao_remontada	Queda do fluxo de 0x043D3A (moveq).
+0x043D3E	0x043D40	instrucao_remontada	Destino direto de 0x043D28 (bne).
+0x043D40	0x043D42	instrucao_remontada	Queda do fluxo de 0x043D3E (clr).
+0x043D42	0x043D46	instrucao_remontada	Destino direto de 0x043D62 (bsr).
+0x043D46	0x043D48	instrucao_remontada	Queda do fluxo de 0x043D42 (tst).
+0x043D48	0x043D4C	instrucao_remontada	Queda do fluxo de 0x043D46 (beq).
+0x043D4C	0x043D4E	instrucao_remontada	Queda do fluxo de 0x043D48 (movem).
+0x043D4E	0x043D52	instrucao_remontada	Queda do fluxo de 0x043D4C (move).
+0x043D52	0x043D54	instrucao_remontada	Queda do fluxo de 0x043D4E (movea).
+0x043D54	0x043D58	instrucao_remontada	Queda do fluxo de 0x043D52 (jsr).
+0x043D58	0x043D5A	instrucao_remontada	Destino direto de 0x043D46 (beq).
+0x043D5A	0x043D5C	instrucao_remontada	Destino direto de 0x043D06 (bsr).
+0x043D5C	0x043D5E	instrucao_remontada	Queda do fluxo de 0x043D5A (move).
+0x043D5E	0x043D62	instrucao_remontada	Queda do fluxo de 0x043D5C (move).
+0x043D62	0x043D64	instrucao_remontada	Queda do fluxo de 0x043D5E (and).
+0x043D64	0x043D66	instrucao_remontada	Queda do fluxo de 0x043D62 (bsr).
+0x043D66	0x043D6A	instrucao_remontada	Queda do fluxo de 0x043D64 (clr).
+0x043D6A	0x043D6E	instrucao_remontada	Queda do fluxo de 0x043D66 (bsr).
+0x043D6E	0x043D70	instrucao_remontada	Queda do fluxo de 0x043D6A (bsr).
+0x043D70	0x043D72	instrucao_remontada	Queda do fluxo de 0x043D6E (move).
+0x043D72	0x043D74	instrucao_remontada	Destino direto de 0x043D2E (bsr).
+0x043D74	0x043D78	instrucao_remontada	Queda do fluxo de 0x043D72 (move).
+0x043D78	0x043D7A	instrucao_remontada	Queda do fluxo de 0x043D74 (move).
+0x043D7A	0x043D7C	instrucao_remontada	Queda do fluxo de 0x043D78 (bsr).
+0x043D7C	0x043D80	instrucao_remontada	Queda do fluxo de 0x043D7A (clr).
+0x043D80	0x043D84	instrucao_remontada	Queda do fluxo de 0x043D7C (bsr).
+0x043D84	0x043D86	instrucao_remontada	Queda do fluxo de 0x043D80 (bsr).
+0x043D86	0x043D88	instrucao_remontada	Queda do fluxo de 0x043D84 (move).
+0x043D88	0x043D8C	instrucao_remontada	Vetor inicial 0x004694 lido pelo veneer MOVE.L/RTS em 0x044E36.
+0x043D8C	0x043D8E	instrucao_remontada	Queda do fluxo de 0x043D88 (movem).
+0x043D8E	0x043D92	instrucao_remontada	Queda do fluxo de 0x043D8C (movea).
+0x043D92	0x043D98	instrucao_remontada	Queda do fluxo de 0x043D8E (lea).
+0x043D98	0x043D9A	instrucao_remontada	Queda do fluxo de 0x043D92 (btst).
+0x043D9A	0x043D9C	instrucao_remontada	Queda do fluxo de 0x043D98 (bne).
+0x043D9C	0x043D9E	instrucao_remontada	Queda do fluxo de 0x043D9A (movea).
+0x043D9E	0x043DA0	instrucao_remontada	Queda do fluxo de 0x043D9C (moveq).
+0x043DA0	0x043DA4	instrucao_remontada	Queda do fluxo de 0x043D9E (move).
+0x043DA4	0x043DA6	instrucao_remontada	Queda do fluxo de 0x043DA0 (and).
+0x043DA6	0x043DA8	instrucao_remontada	Queda do fluxo de 0x043DA4 (movea).
+0x043DA8	0x043DAA	instrucao_remontada	Queda do fluxo de 0x043DA6 (adda).
+0x043DAA	0x043DAC	instrucao_remontada	Queda do fluxo de 0x043DA8 (tst).
+0x043DAC	0x043DAE	instrucao_remontada	Queda do fluxo de 0x043DAA (beq).
+0x043DAE	0x043DB2	instrucao_remontada	Queda do fluxo de 0x043DAC (bpl).
+0x043DB2	0x043DB4	instrucao_remontada	Queda do fluxo de 0x043DAE (movea).
+0x043DB4	0x043DB6	instrucao_remontada	Queda do fluxo de 0x043DB2 (adda).
+0x043DB6	0x043DB8	instrucao_remontada	Queda do fluxo de 0x043DB4 (tst).
+0x043DB8	0x043DBC	instrucao_remontada	Queda do fluxo de 0x043DB6 (bmi).
+0x043DBC	0x043DBE	instrucao_remontada	Queda do fluxo de 0x043DB8 (btst).
+0x043DBE	0x043DC2	instrucao_remontada	Queda do fluxo de 0x043DBC (beq).
+0x043DC2	0x043DC4	instrucao_remontada	Queda do fluxo de 0x043DBE (cmpa).
+0x043DC4	0x043DC6	instrucao_remontada	Destino direto de 0x043DAA (beq).
+0x043DC6	0x043DC8	instrucao_remontada	Queda do fluxo de 0x043DC4 (add).
+0x043DC8	0x043DCA	instrucao_remontada	Queda do fluxo de 0x043DC6 (cmp).
+0x043DCA	0x043DCC	instrucao_remontada	Queda do fluxo de 0x043DC8 (bcs).
+0x043DCC	0x043DCE	instrucao_remontada	Destino direto de 0x043DAC (bpl).
+0x043DCE	0x043DD0	instrucao_remontada	Queda do fluxo de 0x043DCC (moveq).
+0x043DD0	0x043DD2	instrucao_remontada	Destino direto de 0x043DC8 (bcs).
+0x043DD2	0x043DD4	instrucao_remontada	Queda do fluxo de 0x043DD0 (cmpa).
+0x043DD4	0x043DD8	instrucao_remontada	Queda do fluxo de 0x043DD2 (bcs).
+0x043DD8	0x043DDC	instrucao_remontada	Queda do fluxo de 0x043DD4 (lea).
+0x043DDC	0x043DDE	instrucao_remontada	Queda do fluxo de 0x043DD8 (cmpa).
+0x043DDE	0x043DE2	instrucao_remontada	Queda do fluxo de 0x043DDC (beq).
+0x043DE2	0x043DE4	instrucao_remontada	Queda do fluxo de 0x043DDE (move).
+0x043DE4	0x043DE6	instrucao_remontada	Destino direto de 0x043D98 (bne).
+0x043DE6	0x043DE8	instrucao_remontada	Queda do fluxo de 0x043DE4 (movea).
+0x043DE8	0x043DEC	instrucao_remontada	Queda do fluxo de 0x043DE6 (move).
+0x043DEC	0x043DEE	instrucao_remontada	Queda do fluxo de 0x043DE8 (and).
+0x043DEE	0x043DF0	instrucao_remontada	Queda do fluxo de 0x043DEC (tst).
+0x043DF0	0x043DF4	instrucao_remontada	Queda do fluxo de 0x043DEE (bpl).
+0x043DF4	0x043DF6	instrucao_remontada	Queda do fluxo de 0x043DF0 (movea).
+0x043DF6	0x043DF8	instrucao_remontada	Queda do fluxo de 0x043DF4 (adda).
+0x043DF8	0x043DFA	instrucao_remontada	Queda do fluxo de 0x043DF6 (tst).
+0x043DFA	0x043DFE	instrucao_remontada	Queda do fluxo de 0x043DF8 (bmi).
+0x043DFE	0x043E00	instrucao_remontada	Queda do fluxo de 0x043DFA (btst).
+0x043E00	0x043E04	instrucao_remontada	Queda do fluxo de 0x043DFE (beq).
+0x043E04	0x043E06	instrucao_remontada	Queda do fluxo de 0x043E00 (bsr).
+0x043E06	0x043E08	instrucao_remontada	Queda do fluxo de 0x043E04 (cmp).
+0x043E08	0x043E0A	instrucao_remontada	Destino direto de 0x043DEE (bpl).
+0x043E0A	0x043E0E	instrucao_remontada	Queda do fluxo de 0x043E08 (adda).
+0x043E0E	0x043E10	instrucao_remontada	Queda do fluxo de 0x043E0A (move).
+0x043E10	0x043E12	instrucao_remontada	Queda do fluxo de 0x043E0E (cmpa).
+0x043E12	0x043E16	instrucao_remontada	Queda do fluxo de 0x043E10 (bcs).
+0x043E16	0x043E1A	instrucao_remontada	Queda do fluxo de 0x043E12 (bsr).
+0x043E1A	0x043E1C	instrucao_remontada	Queda do fluxo de 0x043E16 (movem).
+0x043E1C	0x043E20	instrucao_remontada	Vetor inicial 0x004698 lido pelo veneer MOVE.L/RTS em 0x044E2C.
+0x043E20	0x043E22	instrucao_remontada	Queda do fluxo de 0x043E1C (movem).
+0x043E22	0x043E26	instrucao_remontada	Queda do fluxo de 0x043E20 (movea).
+0x043E26	0x043E2C	instrucao_remontada	Queda do fluxo de 0x043E22 (lea).
+0x043E2C	0x043E2E	instrucao_remontada	Queda do fluxo de 0x043E26 (btst).
+0x043E2E	0x043E30	instrucao_remontada	Queda do fluxo de 0x043E2C (bne).
+0x043E30	0x043E32	instrucao_remontada	Queda do fluxo de 0x043E2E (movea).
+0x043E32	0x043E36	instrucao_remontada	Queda do fluxo de 0x043E30 (moveq).
+0x043E36	0x043E38	instrucao_remontada	Queda do fluxo de 0x043E32 (move).
+0x043E38	0x043E3A	instrucao_remontada	Queda do fluxo de 0x043E36 (movea).
+0x043E3A	0x043E3C	instrucao_remontada	Queda do fluxo de 0x043E38 (adda).
+0x043E3C	0x043E3E	instrucao_remontada	Queda do fluxo de 0x043E3A (tst).
+0x043E3E	0x043E40	instrucao_remontada	Queda do fluxo de 0x043E3C (beq).
+0x043E40	0x043E44	instrucao_remontada	Queda do fluxo de 0x043E3E (bpl).
+0x043E44	0x043E46	instrucao_remontada	Queda do fluxo de 0x043E40 (tst).
+0x043E46	0x043E4C	instrucao_remontada	Queda do fluxo de 0x043E44 (bmi).
+0x043E4C	0x043E4E	instrucao_remontada	Queda do fluxo de 0x043E46 (btst).
+0x043E4E	0x043E52	instrucao_remontada	Queda do fluxo de 0x043E4C (beq).
+0x043E52	0x043E54	instrucao_remontada	Queda do fluxo de 0x043E4E (cmpa).
+0x043E54	0x043E56	instrucao_remontada	Destino direto de 0x043E3C (beq).
+0x043E56	0x043E58	instrucao_remontada	Queda do fluxo de 0x043E54 (add).
+0x043E58	0x043E5A	instrucao_remontada	Queda do fluxo de 0x043E56 (cmp).
+0x043E5A	0x043E5C	instrucao_remontada	Queda do fluxo de 0x043E58 (bcs).
+0x043E5C	0x043E5E	instrucao_remontada	Destino direto de 0x043E3E (bpl).
+0x043E5E	0x043E60	instrucao_remontada	Queda do fluxo de 0x043E5C (moveq).
+0x043E60	0x043E62	instrucao_remontada	Destino direto de 0x043E58 (bcs).
+0x043E62	0x043E64	instrucao_remontada	Queda do fluxo de 0x043E60 (cmpa).
+0x043E64	0x043E68	instrucao_remontada	Queda do fluxo de 0x043E62 (bcs).
+0x043E68	0x043E6C	instrucao_remontada	Queda do fluxo de 0x043E64 (lea).
+0x043E6C	0x043E6E	instrucao_remontada	Queda do fluxo de 0x043E68 (cmpa).
+0x043E6E	0x043E72	instrucao_remontada	Queda do fluxo de 0x043E6C (beq).
+0x043E72	0x043E74	instrucao_remontada	Queda do fluxo de 0x043E6E (move).
+0x043E74	0x043E76	instrucao_remontada	Destino direto de 0x043E2C (bne).
+0x043E76	0x043E7A	instrucao_remontada	Queda do fluxo de 0x043E74 (movea).
+0x043E7A	0x043E7C	instrucao_remontada	Queda do fluxo de 0x043E76 (move).
+0x043E7C	0x043E7E	instrucao_remontada	Queda do fluxo de 0x043E7A (tst).
+0x043E7E	0x043E82	instrucao_remontada	Queda do fluxo de 0x043E7C (bpl).
+0x043E82	0x043E84	instrucao_remontada	Queda do fluxo de 0x043E7E (movea).
+0x043E84	0x043E88	instrucao_remontada	Queda do fluxo de 0x043E82 (adda).
+0x043E88	0x043E8A	instrucao_remontada	Queda do fluxo de 0x043E84 (tst).
+0x043E8A	0x043E90	instrucao_remontada	Queda do fluxo de 0x043E88 (bmi).
+0x043E90	0x043E92	instrucao_remontada	Queda do fluxo de 0x043E8A (btst).
+0x043E92	0x043E96	instrucao_remontada	Queda do fluxo de 0x043E90 (beq).
+0x043E96	0x043E98	instrucao_remontada	Queda do fluxo de 0x043E92 (bsr).
+0x043E98	0x043E9A	instrucao_remontada	Queda do fluxo de 0x043E96 (cmp).
+0x043E9A	0x043E9C	instrucao_remontada	Destino direto de 0x043E7C (bpl).
+0x043E9C	0x043EA0	instrucao_remontada	Queda do fluxo de 0x043E9A (adda).
+0x043EA0	0x043EA2	instrucao_remontada	Queda do fluxo de 0x043E9C (move).
+0x043EA2	0x043EA4	instrucao_remontada	Queda do fluxo de 0x043EA0 (cmpa).
+0x043EA4	0x043EA8	instrucao_remontada	Queda do fluxo de 0x043EA2 (bcs).
+0x043EA8	0x043EAC	instrucao_remontada	Queda do fluxo de 0x043EA4 (bsr).
+0x043EAC	0x043EAE	instrucao_remontada	Queda do fluxo de 0x043EA8 (movem).
+0x043EAE	0x043EB0	instrucao_remontada	Vetor inicial 0x00469C lido pelo veneer MOVE.L/RTS em 0x044E22.
+0x043EB0	0x043EB2	instrucao_remontada	Queda do fluxo de 0x043EAE (moveq).
+0x043EB2	0x043EB4	instrucao_remontada	Queda do fluxo de 0x043EB0 (move).
+0x043EB4	0x043EB8	instrucao_remontada	Queda do fluxo de 0x043EB2 (movea).
+0x043EB8	0x043EBA	instrucao_remontada	Queda do fluxo de 0x043EB4 (lea).
+0x043EBA	0x043EBC	instrucao_remontada	Queda do fluxo de 0x043EB8 (cmpa).
+0x043EBC	0x043EBE	instrucao_remontada	Queda do fluxo de 0x043EBA (bcc).
+0x043EBE	0x043EC2	instrucao_remontada	Queda do fluxo de 0x043EBC (move).
+0x043EC2	0x043EC4	instrucao_remontada	Queda do fluxo de 0x043EBE (and).
+0x043EC4	0x043EC6	instrucao_remontada	Queda do fluxo de 0x043EC2 (tst).
+0x043EC6	0x043EC8	instrucao_remontada	Queda do fluxo de 0x043EC4 (beq).
+0x043EC8	0x043ECC	instrucao_remontada	Queda do fluxo de 0x043EC6 (bpl).
+0x043ECC	0x043ECE	instrucao_remontada	Queda do fluxo de 0x043EC8 (movea).
+0x043ECE	0x043ED0	instrucao_remontada	Queda do fluxo de 0x043ECC (adda).
+0x043ED0	0x043ED2	instrucao_remontada	Queda do fluxo de 0x043ECE (tst).
+0x043ED2	0x043ED6	instrucao_remontada	Queda do fluxo de 0x043ED0 (bmi).
+0x043ED6	0x043ED8	instrucao_remontada	Queda do fluxo de 0x043ED2 (btst).
+0x043ED8	0x043EDA	instrucao_remontada	Destino direto de 0x043EC4 (beq).
+0x043EDA	0x043EDC	instrucao_remontada	Queda do fluxo de 0x043ED8 (add).
+0x043EDC	0x043EDE	instrucao_remontada	Queda do fluxo de 0x043EDA (adda).
+0x043EDE	0x043EE2	instrucao_remontada	Destino direto de 0x043EC6 (bpl).
+0x043EE2	0x043EE4	instrucao_remontada	Destino direto de 0x043EBA (bcc).
+0x043EE4	0x043EE6	instrucao_remontada	Queda do fluxo de 0x043EE2 (add).
+0x043EE6	0x043EE8	instrucao_remontada	Queda do fluxo de 0x043EE4 (cmpa).
+0x043EE8	0x043EEA	instrucao_remontada	Queda do fluxo de 0x043EE6 (bcc).
+0x043EEA	0x043EF0	instrucao_remontada	Destino direto de 0x043EE6 (bcc).
+0x043EF0	0x043EF2	instrucao_remontada	Queda do fluxo de 0x043EEA (cmpi).
+0x043EF2	0x043EF6	instrucao_remontada	Queda do fluxo de 0x043EF0 (blt).
+0x043EF6	0x043EF8	instrucao_remontada	Queda do fluxo de 0x043EF2 (tst).
+0x043EF8	0x043EFA	instrucao_remontada	Queda do fluxo de 0x043EF6 (bpl).
+0x043EFA	0x043EFE	instrucao_remontada	Queda do fluxo de 0x043EF8 (move).
+0x043EFE	0x043F00	instrucao_remontada	Queda do fluxo de 0x043EFA (andi).
+0x043F00	0x043F02	instrucao_remontada	Destino direto de 0x043EF0 (blt).
+0x043F02	0x043F04	instrucao_remontada	Queda do fluxo de 0x043F00 (moveq).
+0x043F04	0x043F06	instrucao_remontada	Vetor inicial 0x0046A0 lido pelo veneer MOVE.L/RTS em 0x044E18.
+0x043F06	0x043F08	instrucao_remontada	Queda do fluxo de 0x043F04 (moveq).
+0x043F08	0x043F0A	instrucao_remontada	Queda do fluxo de 0x043F06 (move).
+0x043F0A	0x043F0E	instrucao_remontada	Queda do fluxo de 0x043F08 (movea).
+0x043F0E	0x043F10	instrucao_remontada	Queda do fluxo de 0x043F0A (lea).
+0x043F10	0x043F12	instrucao_remontada	Queda do fluxo de 0x043F0E (cmpa).
+0x043F12	0x043F16	instrucao_remontada	Queda do fluxo de 0x043F10 (bcc).
+0x043F16	0x043F18	instrucao_remontada	Queda do fluxo de 0x043F12 (move).
+0x043F18	0x043F1A	instrucao_remontada	Queda do fluxo de 0x043F16 (tst).
+0x043F1A	0x043F1C	instrucao_remontada	Queda do fluxo de 0x043F18 (beq).
+0x043F1C	0x043F20	instrucao_remontada	Queda do fluxo de 0x043F1A (bpl).
+0x043F20	0x043F22	instrucao_remontada	Queda do fluxo de 0x043F1C (tst).
+0x043F22	0x043F28	instrucao_remontada	Queda do fluxo de 0x043F20 (bmi).
+0x043F28	0x043F2A	instrucao_remontada	Queda do fluxo de 0x043F22 (btst).
+0x043F2A	0x043F2C	instrucao_remontada	Destino direto de 0x043F18 (beq).
+0x043F2C	0x043F2E	instrucao_remontada	Queda do fluxo de 0x043F2A (add).
+0x043F2E	0x043F30	instrucao_remontada	Queda do fluxo de 0x043F2C (adda).
+0x043F30	0x043F34	instrucao_remontada	Destino direto de 0x043F1A (bpl).
+0x043F34	0x043F36	instrucao_remontada	Destino direto de 0x043F10 (bcc).
+0x043F36	0x043F38	instrucao_remontada	Queda do fluxo de 0x043F34 (add).
+0x043F38	0x043F3A	instrucao_remontada	Queda do fluxo de 0x043F36 (cmpa).
+0x043F3A	0x043F3C	instrucao_remontada	Queda do fluxo de 0x043F38 (bcc).
+0x043F3C	0x043F3E	instrucao_remontada	Destino direto de 0x043F38 (bcc).
+0x043F3E	0x043F42	instrucao_remontada	Queda do fluxo de 0x043F3C (move).
+0x043F42	0x043F44	instrucao_remontada	Queda do fluxo de 0x043F3E (andi).
+0x043F44	0x043F46	instrucao_remontada	Queda do fluxo de 0x043F42 (movea).
+0x043F46	0x043F48	instrucao_remontada	Queda do fluxo de 0x043F44 (moveq).
+0x043F48	0x043F4C	instrucao_remontada	Destino direto de 0x043FD8 (bsr).
+0x043F4C	0x043F4E	instrucao_remontada	Queda do fluxo de 0x043F48 (move).
+0x043F4E	0x043F52	instrucao_remontada	Queda do fluxo de 0x043F4C (beq).
+0x043F52	0x043F56	instrucao_remontada	Queda do fluxo de 0x043F4E (movem).
+0x043F56	0x043F58	instrucao_remontada	Queda do fluxo de 0x043F52 (movea).
+0x043F58	0x043F5A	instrucao_remontada	Queda do fluxo de 0x043F56 (clr).
+0x043F5A	0x043F5C	instrucao_remontada	Queda do fluxo de 0x043F58 (move).
+0x043F5C	0x043F5E	instrucao_remontada	Queda do fluxo de 0x043F5A (jsr).
+0x043F5E	0x043F62	instrucao_remontada	Queda do fluxo de 0x043F5C (move).
+0x043F62	0x043F64	instrucao_remontada	Destino direto de 0x043F4C (beq).
+0x043F64	0x043F68	instrucao_remontada	Vetor inicial 0x0046A4 lido pelo veneer MOVE.L/RTS em 0x044E0E.
+0x043F68	0x043F6C	instrucao_remontada	Queda do fluxo de 0x043F64 (movem).
+0x043F6C	0x043F6E	instrucao_remontada	Queda do fluxo de 0x043F68 (bsr).
+0x043F6E	0x043F70	instrucao_remontada	Queda do fluxo de 0x043F6C (cmp).
+0x043F70	0x043F74	instrucao_remontada	Queda do fluxo de 0x043F6E (bls).
+0x043F74	0x043F76	instrucao_remontada	Queda do fluxo de 0x043F70 (cmpa).
+0x043F76	0x043F78	instrucao_remontada	Queda do fluxo de 0x043F74 (bne).
+0x043F78	0x043F7A	instrucao_remontada	Queda do fluxo de 0x043F76 (tst).
+0x043F7A	0x043F7E	instrucao_remontada	Queda do fluxo de 0x043F78 (beq).
+0x043F7E	0x043F82	instrucao_remontada	Queda do fluxo de 0x043F7A (bsr).
+0x043F82	0x043F84	instrucao_remontada	Queda do fluxo de 0x043F7E (bsr).
+0x043F84	0x043F86	instrucao_remontada	Queda do fluxo de 0x043F82 (cmp).
+0x043F86	0x043F8A	instrucao_remontada	Destino direto de 0x043F74 (bne).
+0x043F8A	0x043F8C	instrucao_remontada	Queda do fluxo de 0x043F86 (bsr).
+0x043F8C	0x043F8E	instrucao_remontada	Queda do fluxo de 0x043F8A (cmp).
+0x043F8E	0x043F90	instrucao_remontada	Queda do fluxo de 0x043F8C (bls).
+0x043F90	0x043F92	instrucao_remontada	Queda do fluxo de 0x043F8E (tst).
+0x043F92	0x043F94	instrucao_remontada	Queda do fluxo de 0x043F90 (beq).
+0x043F94	0x043F98	instrucao_remontada	Queda do fluxo de 0x043F92 (bsr).
+0x043F98	0x043F9A	instrucao_remontada	Queda do fluxo de 0x043F94 (bsr).
+0x043F9A	0x043F9C	instrucao_remontada	Queda do fluxo de 0x043F98 (cmp).
+0x043F9C	0x043F9E	instrucao_remontada	Queda do fluxo de 0x043F9A (bls).
+0x043F9E	0x043FA0	instrucao_remontada	Queda do fluxo de 0x043F9C (tst).
+0x043FA0	0x043FA2	instrucao_remontada	Queda do fluxo de 0x043F9E (bne).
+0x043FA2	0x043FA4	instrucao_remontada	Destino direto de 0x043F6E (bls).
+0x043FA4	0x043FA8	instrucao_remontada	Queda do fluxo de 0x043FA2 (move).
+0x043FA8	0x043FAA	instrucao_remontada	Queda do fluxo de 0x043FA4 (movem).
+0x043FAA	0x043FAE	instrucao_remontada	Vetor inicial 0x0046A8 lido pelo veneer MOVE.L/RTS em 0x044E04.
+0x043FAE	0x043FB2	instrucao_remontada	Queda do fluxo de 0x043FAA (movem).
+0x043FB2	0x043FB4	instrucao_remontada	Queda do fluxo de 0x043FAE (bsr).
+0x043FB4	0x043FB6	instrucao_remontada	Queda do fluxo de 0x043FB2 (cmp).
+0x043FB6	0x043FBA	instrucao_remontada	Queda do fluxo de 0x043FB4 (bls).
+0x043FBA	0x043FBC	instrucao_remontada	Queda do fluxo de 0x043FB6 (cmpa).
+0x043FBC	0x043FBE	instrucao_remontada	Queda do fluxo de 0x043FBA (bne).
+0x043FBE	0x043FC0	instrucao_remontada	Queda do fluxo de 0x043FBC (tst).
+0x043FC0	0x043FC4	instrucao_remontada	Queda do fluxo de 0x043FBE (beq).
+0x043FC4	0x043FC8	instrucao_remontada	Queda do fluxo de 0x043FC0 (bsr).
+0x043FC8	0x043FCA	instrucao_remontada	Queda do fluxo de 0x043FC4 (bsr).
+0x043FCA	0x043FCC	instrucao_remontada	Queda do fluxo de 0x043FC8 (cmp).
+0x043FCC	0x043FD0	instrucao_remontada	Destino direto de 0x043FBA (bne).
+0x043FD0	0x043FD2	instrucao_remontada	Queda do fluxo de 0x043FCC (bsr).
+0x043FD2	0x043FD4	instrucao_remontada	Queda do fluxo de 0x043FD0 (cmp).
+0x043FD4	0x043FD6	instrucao_remontada	Queda do fluxo de 0x043FD2 (bls).
+0x043FD6	0x043FD8	instrucao_remontada	Queda do fluxo de 0x043FD4 (tst).
+0x043FD8	0x043FDC	instrucao_remontada	Queda do fluxo de 0x043FD6 (beq).
+0x043FDC	0x043FE0	instrucao_remontada	Queda do fluxo de 0x043FD8 (bsr).
+0x043FE0	0x043FE2	instrucao_remontada	Queda do fluxo de 0x043FDC (bsr).
+0x043FE2	0x043FE4	instrucao_remontada	Queda do fluxo de 0x043FE0 (cmp).
+0x043FE4	0x043FE6	instrucao_remontada	Queda do fluxo de 0x043FE2 (bls).
+0x043FE6	0x043FE8	instrucao_remontada	Queda do fluxo de 0x043FE4 (tst).
+0x043FE8	0x043FEA	instrucao_remontada	Queda do fluxo de 0x043FE6 (bne).
+0x043FEA	0x043FEC	instrucao_remontada	Destino direto de 0x043FB4 (bls).
+0x043FEC	0x043FF0	instrucao_remontada	Queda do fluxo de 0x043FEA (move).
+0x043FF0	0x043FF2	instrucao_remontada	Queda do fluxo de 0x043FEC (movem).
+0x043FF2	0x043FF6	instrucao_remontada	Destino direto de 0x0440BA (bsr).
+0x043FF6	0x043FFA	instrucao_remontada	Queda do fluxo de 0x043FF2 (movem).
+0x043FFA	0x043FFE	instrucao_remontada	Queda do fluxo de 0x043FF6 (move).
+0x043FFE	0x044004	instrucao_remontada	Queda do fluxo de 0x043FFA (lea).
+0x044004	0x044006	instrucao_remontada	Queda do fluxo de 0x043FFE (btst).
+0x044006	0x044008	instrucao_remontada	Queda do fluxo de 0x044004 (beq).
+0x044008	0x04400A	instrucao_remontada	Destino direto de 0x044004 (beq).
+0x04400A	0x04400C	instrucao_remontada	Queda do fluxo de 0x044008 (move).
+0x04400C	0x04400E	instrucao_remontada	Queda do fluxo de 0x04400A (movea).
+0x04400E	0x044012	instrucao_remontada	Queda do fluxo de 0x04400C (bne).
+0x044012	0x044014	instrucao_remontada	Destino direto de 0x04400C (bne).
+0x044014	0x044016	instrucao_remontada	Queda do fluxo de 0x044012 (cmpa).
+0x044016	0x044018	instrucao_remontada	Queda do fluxo de 0x044014 (bcc).
+0x044018	0x04401A	instrucao_remontada	Queda do fluxo de 0x044016 (move).
+0x04401A	0x04401C	instrucao_remontada	Queda do fluxo de 0x044018 (tst).
+0x04401C	0x04401E	instrucao_remontada	Queda do fluxo de 0x04401A (beq).
+0x04401E	0x044020	instrucao_remontada	Queda do fluxo de 0x04401C (and).
+0x044020	0x044022	instrucao_remontada	Queda do fluxo de 0x04401E (adda).
+0x044022	0x044024	instrucao_remontada	Destino direto de 0x04401A (beq).
+0x044024	0x044026	instrucao_remontada	Queda do fluxo de 0x044022 (movea).
+0x044026	0x044028	instrucao_remontada	Queda do fluxo de 0x044024 (adda).
+0x044028	0x04402A	instrucao_remontada	Queda do fluxo de 0x044026 (tst).
+0x04402A	0x04402C	instrucao_remontada	Queda do fluxo de 0x044028 (bne).
+0x04402C	0x04402E	instrucao_remontada	Queda do fluxo de 0x04402A (cmpa).
+0x04402E	0x044030	instrucao_remontada	Queda do fluxo de 0x04402C (bcc).
+0x044030	0x044032	instrucao_remontada	Queda do fluxo de 0x04402E (add).
+0x044032	0x044034	instrucao_remontada	Queda do fluxo de 0x044030 (move).
+0x044034	0x044036	instrucao_remontada	Destino direto de 0x044028 (bne).
+0x044036	0x044038	instrucao_remontada	Queda do fluxo de 0x044034 (cmp).
+0x044038	0x04403A	instrucao_remontada	Queda do fluxo de 0x044036 (bcs).
+0x04403A	0x04403C	instrucao_remontada	Queda do fluxo de 0x044038 (movea).
+0x04403C	0x04403E	instrucao_remontada	Destino direto de 0x044014 (bcc).
+0x04403E	0x044040	instrucao_remontada	Queda do fluxo de 0x04403C (tst).
+0x044040	0x044042	instrucao_remontada	Queda do fluxo de 0x04403E (beq).
+0x044042	0x044044	instrucao_remontada	Queda do fluxo de 0x044040 (clr).
+0x044044	0x044046	instrucao_remontada	Destino direto de 0x04403E (beq).
+0x044046	0x044048	instrucao_remontada	Queda do fluxo de 0x044044 (suba).
+0x044048	0x04404C	instrucao_remontada	Queda do fluxo de 0x044046 (move).
+0x04404C	0x04404E	instrucao_remontada	Queda do fluxo de 0x044048 (movem).
+0x04404E	0x044052	instrucao_remontada	Destino direto de 0x044108 (bsr).
+0x044052	0x044056	instrucao_remontada	Queda do fluxo de 0x04404E (movem).
+0x044056	0x04405A	instrucao_remontada	Queda do fluxo de 0x044052 (move).
+0x04405A	0x044060	instrucao_remontada	Queda do fluxo de 0x044056 (lea).
+0x044060	0x044062	instrucao_remontada	Queda do fluxo de 0x04405A (btst).
+0x044062	0x044064	instrucao_remontada	Queda do fluxo de 0x044060 (beq).
+0x044064	0x044066	instrucao_remontada	Destino direto de 0x044060 (beq).
+0x044066	0x044068	instrucao_remontada	Queda do fluxo de 0x044064 (move).
+0x044068	0x04406A	instrucao_remontada	Queda do fluxo de 0x044066 (movea).
+0x04406A	0x04406E	instrucao_remontada	Queda do fluxo de 0x044068 (bne).
+0x04406E	0x044070	instrucao_remontada	Destino direto de 0x044068 (bne).
+0x044070	0x044072	instrucao_remontada	Queda do fluxo de 0x04406E (cmpa).
+0x044072	0x044076	instrucao_remontada	Queda do fluxo de 0x044070 (bcc).
+0x044076	0x044078	instrucao_remontada	Queda do fluxo de 0x044072 (move).
+0x044078	0x04407A	instrucao_remontada	Queda do fluxo de 0x044076 (tst).
+0x04407A	0x04407C	instrucao_remontada	Queda do fluxo de 0x044078 (beq).
+0x04407C	0x04407E	instrucao_remontada	Queda do fluxo de 0x04407A (adda).
+0x04407E	0x044080	instrucao_remontada	Destino direto de 0x044078 (beq).
+0x044080	0x044082	instrucao_remontada	Queda do fluxo de 0x04407E (movea).
+0x044082	0x044084	instrucao_remontada	Queda do fluxo de 0x044080 (adda).
+0x044084	0x044086	instrucao_remontada	Queda do fluxo de 0x044082 (tst).
+0x044086	0x044088	instrucao_remontada	Queda do fluxo de 0x044084 (bne).
+0x044088	0x04408A	instrucao_remontada	Queda do fluxo de 0x044086 (cmpa).
+0x04408A	0x04408E	instrucao_remontada	Queda do fluxo de 0x044088 (bcc).
+0x04408E	0x044092	instrucao_remontada	Queda do fluxo de 0x04408A (add).
+0x044092	0x044094	instrucao_remontada	Queda do fluxo de 0x04408E (move).
+0x044094	0x044096	instrucao_remontada	Queda do fluxo de 0x044092 (clr).
+0x044096	0x044098	instrucao_remontada	Destino direto de 0x044084 (bne).
+0x044098	0x04409A	instrucao_remontada	Queda do fluxo de 0x044096 (cmp).
+0x04409A	0x04409C	instrucao_remontada	Queda do fluxo de 0x044098 (bcs).
+0x04409C	0x04409E	instrucao_remontada	Queda do fluxo de 0x04409A (movea).
+0x04409E	0x0440A0	instrucao_remontada	Destino direto de 0x044070 (bcc).
+0x0440A0	0x0440A2	instrucao_remontada	Queda do fluxo de 0x04409E (tst).
+0x0440A2	0x0440A4	instrucao_remontada	Queda do fluxo de 0x0440A0 (beq).
+0x0440A4	0x0440A6	instrucao_remontada	Queda do fluxo de 0x0440A2 (clr).
+0x0440A6	0x0440A8	instrucao_remontada	Destino direto de 0x0440A0 (beq).
+0x0440A8	0x0440AA	instrucao_remontada	Queda do fluxo de 0x0440A6 (suba).
+0x0440AA	0x0440AE	instrucao_remontada	Queda do fluxo de 0x0440A8 (move).
+0x0440AE	0x0440B0	instrucao_remontada	Queda do fluxo de 0x0440AA (movem).
+0x0440B0	0x0440B4	instrucao_remontada	Vetor inicial 0x0046AC lido pelo veneer MOVE.L/RTS em 0x044DFA.
+0x0440B4	0x0440B6	instrucao_remontada	Queda do fluxo de 0x0440B0 (movem).
+0x0440B6	0x0440BA	instrucao_remontada	Queda do fluxo de 0x0440B4 (move).
+0x0440BA	0x0440BE	instrucao_remontada	Queda do fluxo de 0x0440B6 (bsr).
+0x0440BE	0x0440C0	instrucao_remontada	Queda do fluxo de 0x0440BA (bsr).
+0x0440C0	0x0440C2	instrucao_remontada	Queda do fluxo de 0x0440BE (bne).
+0x0440C2	0x0440C6	instrucao_remontada	Queda do fluxo de 0x0440C0 (moveq).
+0x0440C6	0x0440C8	instrucao_remontada	Queda do fluxo de 0x0440C2 (bsr).
+0x0440C8	0x0440CA	instrucao_remontada	Queda do fluxo de 0x0440C6 (bne).
+0x0440CA	0x0440CC	instrucao_remontada	Queda do fluxo de 0x0440C8 (suba).
+0x0440CC	0x0440CE	instrucao_remontada	Destino direto de 0x0440BE (bne).
+0x0440CE	0x0440D0	instrucao_remontada	Queda do fluxo de 0x0440CC (move).
+0x0440D0	0x0440D2	instrucao_remontada	Queda do fluxo de 0x0440CE (move).
+0x0440D2	0x0440D4	instrucao_remontada	Queda do fluxo de 0x0440D0 (move).
+0x0440D4	0x0440D6	instrucao_remontada	Queda do fluxo de 0x0440D2 (beq).
+0x0440D6	0x0440D8	instrucao_remontada	Queda do fluxo de 0x0440D4 (sub).
+0x0440D8	0x0440DA	instrucao_remontada	Queda do fluxo de 0x0440D6 (moveq).
+0x0440DA	0x0440DC	instrucao_remontada	Queda do fluxo de 0x0440D8 (moveq).
+0x0440DC	0x0440DE	instrucao_remontada	Destino direto de 0x0440D2 (beq).
+0x0440DE	0x0440E0	instrucao_remontada	Queda do fluxo de 0x0440DC (move).
+0x0440E0	0x0440E2	instrucao_remontada	Queda do fluxo de 0x0440DE (moveq).
+0x0440E2	0x0440E6	instrucao_remontada	Queda do fluxo de 0x0440E0 (moveq).
+0x0440E6	0x0440EA	instrucao_remontada	Queda do fluxo de 0x0440E2 (bsr).
+0x0440EA	0x0440EC	instrucao_remontada	Queda do fluxo de 0x0440E6 (move).
+0x0440EC	0x0440EE	instrucao_remontada	Queda do fluxo de 0x0440EA (move).
+0x0440EE	0x0440F0	instrucao_remontada	Queda do fluxo de 0x0440EC (bsr).
+0x0440F0	0x0440F2	instrucao_remontada	Queda do fluxo de 0x0440EE (addq).
+0x0440F2	0x0440F4	instrucao_remontada	Queda do fluxo de 0x0440F0 (move).
+0x0440F4	0x0440F6	instrucao_remontada	Queda do fluxo de 0x0440F2 (beq).
+0x0440F6	0x0440F8	instrucao_remontada	Destino direto de 0x0440CA (bra).
+0x0440F8	0x0440FC	instrucao_remontada	Queda do fluxo de 0x0440F6 (move).
+0x0440FC	0x0440FE	instrucao_remontada	Queda do fluxo de 0x0440F8 (movem).
+0x0440FE	0x044102	instrucao_remontada	Vetor inicial 0x0046B0 lido pelo veneer MOVE.L/RTS em 0x044DF0.
+0x044102	0x044104	instrucao_remontada	Queda do fluxo de 0x0440FE (movem).
+0x044104	0x044108	instrucao_remontada	Queda do fluxo de 0x044102 (move).
+0x044108	0x04410C	instrucao_remontada	Queda do fluxo de 0x044104 (bsr).
+0x04410C	0x04410E	instrucao_remontada	Queda do fluxo de 0x044108 (bsr).
+0x04410E	0x044110	instrucao_remontada	Queda do fluxo de 0x04410C (bne).
+0x044110	0x044114	instrucao_remontada	Queda do fluxo de 0x04410E (moveq).
+0x044114	0x044116	instrucao_remontada	Queda do fluxo de 0x044110 (bsr).
+0x044116	0x044118	instrucao_remontada	Queda do fluxo de 0x044114 (bne).
+0x044118	0x04411A	instrucao_remontada	Queda do fluxo de 0x044116 (suba).
+0x04411A	0x04411C	instrucao_remontada	Destino direto de 0x04410C (bne).
+0x04411C	0x044120	instrucao_remontada	Queda do fluxo de 0x04411A (move).
+0x044120	0x044122	instrucao_remontada	Queda do fluxo de 0x04411C (move).
+0x044122	0x044124	instrucao_remontada	Queda do fluxo de 0x044120 (move).
+0x044124	0x044126	instrucao_remontada	Queda do fluxo de 0x044122 (beq).
+0x044126	0x044128	instrucao_remontada	Queda do fluxo de 0x044124 (sub).
+0x044128	0x04412A	instrucao_remontada	Queda do fluxo de 0x044126 (moveq).
+0x04412A	0x04412C	instrucao_remontada	Queda do fluxo de 0x044128 (moveq).
+0x04412C	0x04412E	instrucao_remontada	Destino direto de 0x044122 (beq).
+0x04412E	0x044130	instrucao_remontada	Queda do fluxo de 0x04412C (move).
+0x044130	0x044132	instrucao_remontada	Queda do fluxo de 0x04412E (moveq).
+0x044132	0x044136	instrucao_remontada	Queda do fluxo de 0x044130 (moveq).
+0x044136	0x04413A	instrucao_remontada	Queda do fluxo de 0x044132 (bsr).
+0x04413A	0x04413C	instrucao_remontada	Queda do fluxo de 0x044136 (move).
+0x04413C	0x04413E	instrucao_remontada	Queda do fluxo de 0x04413A (move).
+0x04413E	0x044142	instrucao_remontada	Queda do fluxo de 0x04413C (bsr).
+0x044142	0x044144	instrucao_remontada	Queda do fluxo de 0x04413E (adda).
+0x044144	0x044146	instrucao_remontada	Queda do fluxo de 0x044142 (move).
+0x044146	0x044148	instrucao_remontada	Queda do fluxo de 0x044144 (beq).
+0x044148	0x04414A	instrucao_remontada	Destino direto de 0x044118 (bra).
+0x04414A	0x04414E	instrucao_remontada	Queda do fluxo de 0x044148 (move).
+0x04414E	0x044150	instrucao_remontada	Queda do fluxo de 0x04414A (movem).
+0x044150	0x044152	instrucao_remontada	Destino direto de 0x0440EC (bsr).
+0x044152	0x044154	instrucao_remontada	Queda do fluxo de 0x044150 (move).
+0x044154	0x044158	instrucao_remontada	Queda do fluxo de 0x044152 (move).
+0x044158	0x04415A	instrucao_remontada	Queda do fluxo de 0x044154 (and).
+0x04415A	0x04415C	instrucao_remontada	Queda do fluxo de 0x044158 (subq).
+0x04415C	0x044160	instrucao_remontada	Queda do fluxo de 0x04415A (sub).
+0x044160	0x044164	instrucao_remontada	Queda do fluxo de 0x04415C (andi).
+0x044164	0x044166	instrucao_remontada	Queda do fluxo de 0x044160 (andi).
+0x044166	0x044168	instrucao_remontada	Queda do fluxo de 0x044164 (or).
+0x044168	0x04416A	instrucao_remontada	Queda do fluxo de 0x044166 (move).
+0x04416A	0x04416C	instrucao_remontada	Destino direto de 0x04413C (bsr).
+0x04416C	0x044170	instrucao_remontada	Queda do fluxo de 0x04416A (move).
+0x044170	0x044176	instrucao_remontada	Queda do fluxo de 0x04416C (move).
+0x044176	0x044178	instrucao_remontada	Queda do fluxo de 0x044170 (subi).
+0x044178	0x04417C	instrucao_remontada	Queda do fluxo de 0x044176 (sub).
+0x04417C	0x04417E	instrucao_remontada	Queda do fluxo de 0x044178 (move).
+0x04417E	0x044180	instrucao_remontada	Queda do fluxo de 0x04417C (move).
+0x044180	0x044184	instrucao_remontada	Destino direto de 0x0440E2 (bsr).
+0x044184	0x044186	instrucao_remontada	Queda do fluxo de 0x044180 (movem).
+0x044186	0x044188	instrucao_remontada	Queda do fluxo de 0x044184 (move).
+0x044188	0x04418A	instrucao_remontada	Queda do fluxo de 0x044186 (sub).
+0x04418A	0x044190	instrucao_remontada	Queda do fluxo de 0x044188 (movea).
+0x044190	0x044192	instrucao_remontada	Queda do fluxo de 0x04418A (cmpi).
+0x044192	0x044194	instrucao_remontada	Queda do fluxo de 0x044190 (bcs).
+0x044194	0x044196	instrucao_remontada	Queda do fluxo de 0x044192 (tst).
+0x044196	0x04419A	instrucao_remontada	Queda do fluxo de 0x044194 (beq).
+0x04419A	0x04419C	instrucao_remontada	Queda do fluxo de 0x044196 (tst).
+0x04419C	0x04419E	instrucao_remontada	Queda do fluxo de 0x04419A (bpl).
+0x04419E	0x0441A0	instrucao_remontada	Queda do fluxo de 0x04419C (adda).
+0x0441A0	0x0441A2	instrucao_remontada	Destino direto de 0x044194 (beq).
+0x0441A2	0x0441A6	instrucao_remontada	Queda do fluxo de 0x0441A0 (adda).
+0x0441A6	0x0441A8	instrucao_remontada	Queda do fluxo de 0x0441A2 (bsr).
+0x0441A8	0x0441AA	instrucao_remontada	Destino direto de 0x044190 (bcs).
+0x0441AA	0x0441AC	instrucao_remontada	Queda do fluxo de 0x0441A8 (move).
+0x0441AC	0x0441B0	instrucao_remontada	Queda do fluxo de 0x0441AA (move).
+0x0441B0	0x0441B2	instrucao_remontada	Queda do fluxo de 0x0441AC (bsr).
+0x0441B2	0x0441B4	instrucao_remontada	Queda do fluxo de 0x0441B0 (movea).
+0x0441B4	0x0441B6	instrucao_remontada	Queda do fluxo de 0x0441B2 (ror).
+0x0441B6	0x0441B8	instrucao_remontada	Queda do fluxo de 0x0441B4 (add).
+0x0441B8	0x0441BC	instrucao_remontada	Queda do fluxo de 0x0441B6 (move).
+0x0441BC	0x0441BE	instrucao_remontada	Queda do fluxo de 0x0441B8 (movem).
+0x0441BE	0x0441C2	instrucao_remontada	Destino direto de 0x044132 (bsr).
+0x0441C2	0x0441C4	instrucao_remontada	Queda do fluxo de 0x0441BE (movem).
+0x0441C4	0x0441C6	instrucao_remontada	Queda do fluxo de 0x0441C2 (move).
+0x0441C6	0x0441C8	instrucao_remontada	Queda do fluxo de 0x0441C4 (sub).
+0x0441C8	0x0441CE	instrucao_remontada	Queda do fluxo de 0x0441C6 (movea).
+0x0441CE	0x0441D0	instrucao_remontada	Queda do fluxo de 0x0441C8 (cmpi).
+0x0441D0	0x0441D2	instrucao_remontada	Queda do fluxo de 0x0441CE (bcs).
+0x0441D2	0x0441D4	instrucao_remontada	Queda do fluxo de 0x0441D0 (tst).
+0x0441D4	0x0441D8	instrucao_remontada	Queda do fluxo de 0x0441D2 (beq).
+0x0441D8	0x0441DA	instrucao_remontada	Queda do fluxo de 0x0441D4 (tst).
+0x0441DA	0x0441DC	instrucao_remontada	Queda do fluxo de 0x0441D8 (bpl).
+0x0441DC	0x0441DE	instrucao_remontada	Queda do fluxo de 0x0441DA (adda).
+0x0441DE	0x0441E0	instrucao_remontada	Destino direto de 0x0441D2 (beq).
+0x0441E0	0x0441E4	instrucao_remontada	Queda do fluxo de 0x0441DE (adda).
+0x0441E4	0x0441E6	instrucao_remontada	Queda do fluxo de 0x0441E0 (bsr).
+0x0441E6	0x0441E8	instrucao_remontada	Destino direto de 0x0441CE (bcs).
+0x0441E8	0x0441EA	instrucao_remontada	Queda do fluxo de 0x0441E6 (move).
+0x0441EA	0x0441EE	instrucao_remontada	Queda do fluxo de 0x0441E8 (move).
+0x0441EE	0x0441F0	instrucao_remontada	Queda do fluxo de 0x0441EA (bsr).
+0x0441F0	0x0441F2	instrucao_remontada	Queda do fluxo de 0x0441EE (movea).
+0x0441F2	0x0441F6	instrucao_remontada	Queda do fluxo de 0x0441F0 (ror).
+0x0441F6	0x0441F8	instrucao_remontada	Queda do fluxo de 0x0441F2 (move).
+0x0441F8	0x0441FC	instrucao_remontada	Queda do fluxo de 0x0441F6 (move).
+0x0441FC	0x0441FE	instrucao_remontada	Queda do fluxo de 0x0441F8 (movem).
+0x0441FE	0x044202	instrucao_remontada	Destino direto de 0x0442E8 (bsr).
+0x044202	0x044206	instrucao_remontada	Queda do fluxo de 0x0441FE (movem).
+0x044206	0x04420A	instrucao_remontada	Queda do fluxo de 0x044202 (bclr).
+0x04420A	0x04420C	instrucao_remontada	Queda do fluxo de 0x044206 (movea).
+0x04420C	0x044210	instrucao_remontada	Queda do fluxo de 0x04420A (jsr).
+0x044210	0x044212	instrucao_remontada	Queda do fluxo de 0x04420C (movem).
+0x044212	0x044216	instrucao_remontada	Vetor inicial 0x0046B4 lido pelo veneer MOVE.L/RTS em 0x044DB4.
+0x044216	0x044218	instrucao_remontada	Queda do fluxo de 0x044212 (movem).
+0x044218	0x04421A	instrucao_remontada	Queda do fluxo de 0x044216 (move).
+0x04421A	0x04421E	instrucao_remontada	Queda do fluxo de 0x044218 (moveq).
+0x04421E	0x044220	instrucao_remontada	Queda do fluxo de 0x04421A (lea).
+0x044220	0x044222	instrucao_remontada	Destino direto de 0x04422E (bne).
+0x044222	0x044226	instrucao_remontada	Queda do fluxo de 0x044220 (move).
+0x044226	0x044228	instrucao_remontada	Queda do fluxo de 0x044222 (and).
+0x044228	0x04422A	instrucao_remontada	Queda do fluxo de 0x044226 (adda).
+0x04422A	0x04422C	instrucao_remontada	Queda do fluxo de 0x044228 (cmpa).
+0x04422C	0x04422E	instrucao_remontada	Destino direto de 0x04421E (bra).
+0x04422E	0x044230	instrucao_remontada	Queda do fluxo de 0x04422C (tst).
+0x044230	0x044236	instrucao_remontada	Queda do fluxo de 0x04422E (bne).
+0x044236	0x044238	instrucao_remontada	Queda do fluxo de 0x044230 (btst).
+0x044238	0x04423A	instrucao_remontada	Queda do fluxo de 0x044236 (seq).
+0x04423A	0x04423C	instrucao_remontada	Queda do fluxo de 0x044238 (movea).
+0x04423C	0x04423E	instrucao_remontada	Queda do fluxo de 0x04423A (movea).
+0x04423E	0x044240	instrucao_remontada	Queda do fluxo de 0x04423C (moveq).
+0x044240	0x044242	instrucao_remontada	Queda do fluxo de 0x04423E (cmpa).
+0x044242	0x044244	instrucao_remontada	Queda do fluxo de 0x044240 (bcc).
+0x044244	0x044248	instrucao_remontada	Queda do fluxo de 0x044242 (move).
+0x044248	0x04424A	instrucao_remontada	Queda do fluxo de 0x044244 (and).
+0x04424A	0x04424C	instrucao_remontada	Queda do fluxo de 0x044248 (tst).
+0x04424C	0x04424E	instrucao_remontada	Queda do fluxo de 0x04424A (beq).
+0x04424E	0x044252	instrucao_remontada	Queda do fluxo de 0x04424C (bpl).
+0x044252	0x044254	instrucao_remontada	Queda do fluxo de 0x04424E (movea).
+0x044254	0x044256	instrucao_remontada	Queda do fluxo de 0x044252 (adda).
+0x044256	0x044258	instrucao_remontada	Queda do fluxo de 0x044254 (tst).
+0x044258	0x04425A	instrucao_remontada	Queda do fluxo de 0x044256 (bmi).
+0x04425A	0x04425C	instrucao_remontada	Queda do fluxo de 0x044258 (tst).
+0x04425C	0x044260	instrucao_remontada	Queda do fluxo de 0x04425A (bne).
+0x044260	0x044262	instrucao_remontada	Queda do fluxo de 0x04425C (lea).
+0x044262	0x044264	instrucao_remontada	Queda do fluxo de 0x044260 (move).
+0x044264	0x044266	instrucao_remontada	Queda do fluxo de 0x044262 (move).
+0x044266	0x044268	instrucao_remontada	Queda do fluxo de 0x044264 (move).
+0x044268	0x04426A	instrucao_remontada	Queda do fluxo de 0x044266 (bsr).
+0x04426A	0x04426C	instrucao_remontada	Queda do fluxo de 0x044268 (adda).
+0x04426C	0x04426E	instrucao_remontada	Destino direto de 0x04424A (beq).
+0x04426E	0x044270	instrucao_remontada	Queda do fluxo de 0x04426C (add).
+0x044270	0x044272	instrucao_remontada	Queda do fluxo de 0x04426E (movea).
+0x044272	0x044274	instrucao_remontada	Queda do fluxo de 0x044270 (cmp).
+0x044274	0x044276	instrucao_remontada	Queda do fluxo de 0x044272 (bcs).
+0x044276	0x044278	instrucao_remontada	Queda do fluxo de 0x044274 (tst).
+0x044278	0x04427A	instrucao_remontada	Queda do fluxo de 0x044276 (beq).
+0x04427A	0x04427C	instrucao_remontada	Queda do fluxo de 0x044278 (clr).
+0x04427C	0x04427E	instrucao_remontada	Queda do fluxo de 0x04427A (movea).
+0x04427E	0x044280	instrucao_remontada	Destino direto de 0x044272 (bcs).
+0x044280	0x044282	instrucao_remontada	Queda do fluxo de 0x04427E (adda).
+0x044282	0x044286	instrucao_remontada	Destino direto de 0x04424C (bpl).
+0x044286	0x044288	instrucao_remontada	Queda do fluxo de 0x044282 (bsr).
+0x044288	0x04428A	instrucao_remontada	Destino direto de 0x044240 (bcc).
+0x04428A	0x04428E	instrucao_remontada	Queda do fluxo de 0x044288 (suba).
+0x04428E	0x044290	instrucao_remontada	Queda do fluxo de 0x04428A (bsr).
+0x044290	0x044294	instrucao_remontada	Queda do fluxo de 0x04428E (movea).
+0x044294	0x044298	instrucao_remontada	Queda do fluxo de 0x044290 (move).
+0x044298	0x04429A	instrucao_remontada	Queda do fluxo de 0x044294 (movem).
+0x04429A	0x04429E	instrucao_remontada	Vetor inicial 0x0046B8 lido pelo veneer MOVE.L/RTS em 0x044DAA.
+0x04429E	0x0442A0	instrucao_remontada	Queda do fluxo de 0x04429A (movem).
+0x0442A0	0x0442A2	instrucao_remontada	Queda do fluxo de 0x04429E (move).
+0x0442A2	0x0442A6	instrucao_remontada	Queda do fluxo de 0x0442A0 (moveq).
+0x0442A6	0x0442A8	instrucao_remontada	Queda do fluxo de 0x0442A2 (lea).
+0x0442A8	0x0442AC	instrucao_remontada	Destino direto de 0x0442B4 (bne).
+0x0442AC	0x0442AE	instrucao_remontada	Queda do fluxo de 0x0442A8 (move).
+0x0442AE	0x0442B0	instrucao_remontada	Queda do fluxo de 0x0442AC (adda).
+0x0442B0	0x0442B2	instrucao_remontada	Queda do fluxo de 0x0442AE (cmpa).
+0x0442B2	0x0442B4	instrucao_remontada	Destino direto de 0x0442A6 (bra).
+0x0442B4	0x0442B6	instrucao_remontada	Queda do fluxo de 0x0442B2 (tst).
+0x0442B6	0x0442BC	instrucao_remontada	Queda do fluxo de 0x0442B4 (bne).
+0x0442BC	0x0442BE	instrucao_remontada	Queda do fluxo de 0x0442B6 (btst).
+0x0442BE	0x0442C0	instrucao_remontada	Queda do fluxo de 0x0442BC (seq).
+0x0442C0	0x0442C2	instrucao_remontada	Queda do fluxo de 0x0442BE (movea).
+0x0442C2	0x0442C4	instrucao_remontada	Queda do fluxo de 0x0442C0 (movea).
+0x0442C4	0x0442C6	instrucao_remontada	Queda do fluxo de 0x0442C2 (moveq).
+0x0442C6	0x0442C8	instrucao_remontada	Queda do fluxo de 0x0442C4 (cmpa).
+0x0442C8	0x0442CC	instrucao_remontada	Queda do fluxo de 0x0442C6 (bcc).
+0x0442CC	0x0442CE	instrucao_remontada	Queda do fluxo de 0x0442C8 (move).
+0x0442CE	0x0442D0	instrucao_remontada	Queda do fluxo de 0x0442CC (tst).
+0x0442D0	0x0442D2	instrucao_remontada	Queda do fluxo de 0x0442CE (beq).
+0x0442D2	0x0442D6	instrucao_remontada	Queda do fluxo de 0x0442D0 (bpl).
+0x0442D6	0x0442D8	instrucao_remontada	Queda do fluxo de 0x0442D2 (movea).
+0x0442D8	0x0442DC	instrucao_remontada	Queda do fluxo de 0x0442D6 (adda).
+0x0442DC	0x0442DE	instrucao_remontada	Queda do fluxo de 0x0442D8 (tst).
+0x0442DE	0x0442E0	instrucao_remontada	Queda do fluxo de 0x0442DC (bmi).
+0x0442E0	0x0442E2	instrucao_remontada	Queda do fluxo de 0x0442DE (tst).
+0x0442E2	0x0442E6	instrucao_remontada	Queda do fluxo de 0x0442E0 (bne).
+0x0442E6	0x0442E8	instrucao_remontada	Queda do fluxo de 0x0442E2 (lea).
+0x0442E8	0x0442EC	instrucao_remontada	Queda do fluxo de 0x0442E6 (move).
+0x0442EC	0x0442EE	instrucao_remontada	Queda do fluxo de 0x0442E8 (bsr).
+0x0442EE	0x0442F0	instrucao_remontada	Queda do fluxo de 0x0442EC (adda).
+0x0442F0	0x0442F2	instrucao_remontada	Destino direto de 0x0442CE (beq).
+0x0442F2	0x0442F4	instrucao_remontada	Queda do fluxo de 0x0442F0 (add).
+0x0442F4	0x0442F6	instrucao_remontada	Queda do fluxo de 0x0442F2 (movea).
+0x0442F6	0x0442F8	instrucao_remontada	Queda do fluxo de 0x0442F4 (cmp).
+0x0442F8	0x0442FA	instrucao_remontada	Queda do fluxo de 0x0442F6 (bcs).
+0x0442FA	0x0442FC	instrucao_remontada	Queda do fluxo de 0x0442F8 (tst).
+0x0442FC	0x0442FE	instrucao_remontada	Queda do fluxo de 0x0442FA (beq).
+0x0442FE	0x044300	instrucao_remontada	Queda do fluxo de 0x0442FC (clr).
+0x044300	0x044302	instrucao_remontada	Queda do fluxo de 0x0442FE (movea).
+0x044302	0x044304	instrucao_remontada	Destino direto de 0x0442F6 (bcs).
+0x044304	0x044306	instrucao_remontada	Queda do fluxo de 0x044302 (adda).
+0x044306	0x04430A	instrucao_remontada	Destino direto de 0x0442D0 (bpl).
+0x04430A	0x04430C	instrucao_remontada	Queda do fluxo de 0x044306 (bsr).
+0x04430C	0x04430E	instrucao_remontada	Destino direto de 0x0442C6 (bcc).
+0x04430E	0x044310	instrucao_remontada	Queda do fluxo de 0x04430C (suba).
+0x044310	0x044312	instrucao_remontada	Queda do fluxo de 0x04430E (bsr).
+0x044312	0x044316	instrucao_remontada	Queda do fluxo de 0x044310 (movea).
+0x044316	0x04431A	instrucao_remontada	Queda do fluxo de 0x044312 (move).
+0x04431A	0x04431C	instrucao_remontada	Queda do fluxo de 0x044316 (movem).
+0x04431C	0x04431E	instrucao_remontada	Destino direto de 0x04428A (bsr).
+0x04431E	0x044320	instrucao_remontada	Queda do fluxo de 0x04431C (tst).
+0x044320	0x044322	instrucao_remontada	Queda do fluxo de 0x04431E (beq).
+0x044322	0x044324	instrucao_remontada	Queda do fluxo de 0x044320 (tst).
+0x044324	0x044326	instrucao_remontada	Queda do fluxo de 0x044322 (bne).
+0x044326	0x044328	instrucao_remontada	Destino direto de 0x044322 (bne).
+0x044328	0x04432A	instrucao_remontada	Queda do fluxo de 0x044326 (cmp).
+0x04432A	0x04432C	instrucao_remontada	Queda do fluxo de 0x044328 (bcc).
+0x04432C	0x04432E	instrucao_remontada	Destino direto de 0x04431E (beq).
+0x04432E	0x044330	instrucao_remontada	Destino direto de 0x04430E (bsr).
+0x044330	0x044332	instrucao_remontada	Queda do fluxo de 0x04432E (tst).
+0x044332	0x044334	instrucao_remontada	Queda do fluxo de 0x044330 (beq).
+0x044334	0x044336	instrucao_remontada	Queda do fluxo de 0x044332 (tst).
+0x044336	0x044338	instrucao_remontada	Queda do fluxo de 0x044334 (bne).
+0x044338	0x04433C	instrucao_remontada	Queda do fluxo de 0x044336 (clr).
+0x04433C	0x04433E	instrucao_remontada	Destino direto de 0x044334 (bne).
+0x04433E	0x044340	instrucao_remontada	Queda do fluxo de 0x04433C (cmp).
+0x044340	0x044342	instrucao_remontada	Queda do fluxo de 0x04433E (bcc).
+0x044342	0x044344	instrucao_remontada	Destino direto de 0x044330 (beq).
+0x044344	0x044348	instrucao_remontada	Vetor inicial 0x0046BC lido pelo veneer MOVE.L/RTS em 0x044DD2.
+0x044348	0x04434C	instrucao_remontada	Queda do fluxo de 0x044344 (move).
+0x04434C	0x044350	instrucao_remontada	Vetor inicial 0x0046C0 lido pelo veneer MOVE.L/RTS em 0x044DE6.
+0x044350	0x044356	instrucao_remontada	Queda do fluxo de 0x04434C (andi).
+0x044356	0x044358	instrucao_remontada	Queda do fluxo de 0x044350 (cmpi).
+0x044358	0x04435C	instrucao_remontada	Queda do fluxo de 0x044356 (blt).
+0x04435C	0x04435E	instrucao_remontada	Queda do fluxo de 0x044358 (tst).
+0x04435E	0x044362	instrucao_remontada	Queda do fluxo de 0x04435C (bpl).
+0x044362	0x044364	instrucao_remontada	Destino direto de 0x044356 (blt).
+0x044364	0x044368	instrucao_remontada	Queda do fluxo de 0x044362 (move).
+0x044368	0x04436C	instrucao_remontada	Queda do fluxo de 0x044364 (and).
+0x04436C	0x044370	instrucao_remontada	Queda do fluxo de 0x044368 (sub).
+0x044370	0x044376	instrucao_remontada	Queda do fluxo de 0x04436C (andi).
+0x044376	0x044378	instrucao_remontada	Queda do fluxo de 0x044370 (cmpi).
+0x044378	0x04437C	instrucao_remontada	Queda do fluxo de 0x044376 (blt).
+0x04437C	0x04437E	instrucao_remontada	Queda do fluxo de 0x044378 (tst).
+0x04437E	0x044382	instrucao_remontada	Queda do fluxo de 0x04437C (bpl).
+0x044382	0x044384	instrucao_remontada	Destino direto de 0x044376 (blt).
+0x044384	0x044386	instrucao_remontada	Queda do fluxo de 0x044382 (cmp).
+0x044386	0x044388	instrucao_remontada	Queda do fluxo de 0x044384 (bcs).
+0x044388	0x04438A	instrucao_remontada	Destino direto de 0x044384 (bcs).
+0x04438A	0x04438E	instrucao_remontada	Vetor inicial 0x0046C4 lido pelo veneer MOVE.L/RTS em 0x044DDC.
+0x04438E	0x044390	instrucao_remontada	Queda do fluxo de 0x04438A (andi).
+0x044390	0x044394	instrucao_remontada	Queda do fluxo de 0x04438E (move).
+0x044394	0x044398	instrucao_remontada	Queda do fluxo de 0x044390 (sub).
+0x044398	0x04439A	instrucao_remontada	Queda do fluxo de 0x044394 (andi).
+0x04439A	0x04439C	instrucao_remontada	Queda do fluxo de 0x044398 (cmp).
+0x04439C	0x04439E	instrucao_remontada	Queda do fluxo de 0x04439A (bcs).
+0x04439E	0x0443A0	instrucao_remontada	Destino direto de 0x04439A (bcs).
+0x0443A0	0x0443A4	instrucao_remontada	Vetor inicial 0x0046C8 lido pelo veneer MOVE.L/RTS em 0x044DC8.
+0x0443A4	0x0443A6	instrucao_remontada	Queda do fluxo de 0x0443A0 (movem).
+0x0443A6	0x0443A8	instrucao_remontada	Queda do fluxo de 0x0443A4 (movea).
+0x0443A8	0x0443AA	instrucao_remontada	Queda do fluxo de 0x0443A6 (movea).
+0x0443AA	0x0443AC	instrucao_remontada	Queda do fluxo de 0x0443A8 (move).
+0x0443AC	0x0443B2	instrucao_remontada	Queda do fluxo de 0x0443AA (sub).
+0x0443B2	0x0443B6	instrucao_remontada	Queda do fluxo de 0x0443AC (move).
+0x0443B6	0x0443BA	instrucao_remontada	Queda do fluxo de 0x0443B2 (bsr).
+0x0443BA	0x0443BC	instrucao_remontada	Queda do fluxo de 0x0443B6 (bsr).
+0x0443BC	0x0443C0	instrucao_remontada	Queda do fluxo de 0x0443BA (move).
+0x0443C0	0x0443C2	instrucao_remontada	Queda do fluxo de 0x0443BC (movem).
+0x0443C2	0x0443C6	instrucao_remontada	Vetor inicial 0x0046CC lido pelo veneer MOVE.L/RTS em 0x044DBE.
+0x0443C6	0x0443C8	instrucao_remontada	Queda do fluxo de 0x0443C2 (movem).
+0x0443C8	0x0443CA	instrucao_remontada	Queda do fluxo de 0x0443C6 (movea).
+0x0443CA	0x0443CC	instrucao_remontada	Queda do fluxo de 0x0443C8 (movea).
+0x0443CC	0x0443CE	instrucao_remontada	Queda do fluxo de 0x0443CA (move).
+0x0443CE	0x0443D0	instrucao_remontada	Queda do fluxo de 0x0443CC (sub).
+0x0443D0	0x0443D8	instrucao_remontada	Queda do fluxo de 0x0443CE (clr).
+0x0443D8	0x0443DC	instrucao_remontada	Queda do fluxo de 0x0443D0 (move).
+0x0443DC	0x0443E0	instrucao_remontada	Queda do fluxo de 0x0443D8 (bsr).
+0x0443E0	0x0443E2	instrucao_remontada	Queda do fluxo de 0x0443DC (bsr).
+0x0443E2	0x0443E6	instrucao_remontada	Queda do fluxo de 0x0443E0 (move).
+0x0443E6	0x0443E8	instrucao_remontada	Queda do fluxo de 0x0443E2 (movem).
+0x0443E8	0x0443EC	instrucao_remontada	Destino direto de 0x043F7A (bsr).
+0x0443EC	0x0443F2	instrucao_remontada	Queda do fluxo de 0x0443E8 (movem).
+0x0443F2	0x0443F6	instrucao_remontada	Queda do fluxo de 0x0443EC (addi).
+0x0443F6	0x0443F8	instrucao_remontada	Queda do fluxo de 0x0443F2 (andi).
+0x0443F8	0x0443FC	instrucao_remontada	Queda do fluxo de 0x0443F6 (move).
+0x0443FC	0x044400	instrucao_remontada	Queda do fluxo de 0x0443F8 (move).
+0x044400	0x044404	instrucao_remontada	Queda do fluxo de 0x0443FC (bsr).
+0x044404	0x044406	instrucao_remontada	Queda do fluxo de 0x044400 (move).
+0x044406	0x044408	instrucao_remontada	Queda do fluxo de 0x044404 (cmp).
+0x044408	0x04440A	instrucao_remontada	Queda do fluxo de 0x044406 (bls).
+0x04440A	0x04440C	instrucao_remontada	Queda do fluxo de 0x044408 (add).
+0x04440C	0x04440E	instrucao_remontada	Queda do fluxo de 0x04440A (bcs).
+0x04440E	0x044410	instrucao_remontada	Queda do fluxo de 0x04440C (cmp).
+0x044410	0x044412	instrucao_remontada	Queda do fluxo de 0x04440E (bcs).
+0x044412	0x044414	instrucao_remontada	Queda do fluxo de 0x044410 (move).
+0x044414	0x044416	instrucao_remontada	Queda do fluxo de 0x044412 (moveq).
+0x044416	0x044418	instrucao_remontada	Destino direto de 0x04440E (bcs).
+0x044418	0x04441C	instrucao_remontada	Queda do fluxo de 0x044416 (move).
+0x04441C	0x044422	instrucao_remontada	Queda do fluxo de 0x044418 (sub).
+0x044422	0x044424	instrucao_remontada	Queda do fluxo de 0x04441C (cmpi).
+0x044424	0x044428	instrucao_remontada	Destino direto de 0x044414 (bra).
+0x044428	0x04442A	instrucao_remontada	Queda do fluxo de 0x044424 (move).
+0x04442A	0x04442E	instrucao_remontada	Queda do fluxo de 0x044428 (movea).
+0x04442E	0x044432	instrucao_remontada	Destino direto de 0x044406 (bls).
+0x044432	0x044434	instrucao_remontada	Queda do fluxo de 0x04442E (movem).
+0x044434	0x044438	instrucao_remontada	Destino direto de 0x043FC0 (bsr).
+0x044438	0x04443E	instrucao_remontada	Queda do fluxo de 0x044434 (movem).
+0x04443E	0x044442	instrucao_remontada	Queda do fluxo de 0x044438 (addi).
+0x044442	0x044444	instrucao_remontada	Queda do fluxo de 0x04443E (andi).
+0x044444	0x044448	instrucao_remontada	Queda do fluxo de 0x044442 (move).
+0x044448	0x04444C	instrucao_remontada	Queda do fluxo de 0x044444 (move).
+0x04444C	0x044450	instrucao_remontada	Queda do fluxo de 0x044448 (bsr).
+0x044450	0x044452	instrucao_remontada	Queda do fluxo de 0x04444C (move).
+0x044452	0x044454	instrucao_remontada	Queda do fluxo de 0x044450 (cmp).
+0x044454	0x044456	instrucao_remontada	Queda do fluxo de 0x044452 (bls).
+0x044456	0x044458	instrucao_remontada	Queda do fluxo de 0x044454 (add).
+0x044458	0x04445A	instrucao_remontada	Queda do fluxo de 0x044456 (bcs).
+0x04445A	0x04445C	instrucao_remontada	Queda do fluxo de 0x044458 (cmp).
+0x04445C	0x04445E	instrucao_remontada	Queda do fluxo de 0x04445A (bcs).
+0x04445E	0x044460	instrucao_remontada	Queda do fluxo de 0x04445C (move).
+0x044460	0x044462	instrucao_remontada	Queda do fluxo de 0x04445E (moveq).
+0x044462	0x044464	instrucao_remontada	Destino direto de 0x04445A (bcs).
+0x044464	0x044468	instrucao_remontada	Queda do fluxo de 0x044462 (move).
+0x044468	0x04446E	instrucao_remontada	Queda do fluxo de 0x044464 (sub).
+0x04446E	0x044470	instrucao_remontada	Queda do fluxo de 0x044468 (cmpi).
+0x044470	0x044474	instrucao_remontada	Destino direto de 0x044460 (bra).
+0x044474	0x044476	instrucao_remontada	Queda do fluxo de 0x044470 (move).
+0x044476	0x04447A	instrucao_remontada	Queda do fluxo de 0x044474 (movea).
+0x04447A	0x04447E	instrucao_remontada	Destino direto de 0x044452 (bls).
+0x04447E	0x044480	instrucao_remontada	Queda do fluxo de 0x04447A (movem).
+0x044480	0x044486	instrucao_remontada	Vetor inicial 0x0046D0 lido pelo veneer MOVE.L/RTS em 0x044DA0.
+0x044486	0x044488	instrucao_remontada	Queda do fluxo de 0x044480 (cmpi).
+0x044488	0x04448C	instrucao_remontada	Queda do fluxo de 0x044486 (blt).
+0x04448C	0x04448E	instrucao_remontada	Queda do fluxo de 0x044488 (tst).
+0x04448E	0x044494	instrucao_remontada	Queda do fluxo de 0x04448C (bpl).
+0x044494	0x044498	instrucao_remontada	Queda do fluxo de 0x04448E (addi).
+0x044498	0x04449E	instrucao_remontada	Queda do fluxo de 0x044494 (andi).
+0x04449E	0x0444A0	instrucao_remontada	Queda do fluxo de 0x044498 (cmpi).
+0x0444A0	0x0444A2	instrucao_remontada	Queda do fluxo de 0x04449E (bcc).
+0x0444A2	0x0444A4	instrucao_remontada	Queda do fluxo de 0x0444A0 (moveq).
+0x0444A4	0x0444A6	instrucao_remontada	Destino direto de 0x044486 (blt).
+0x0444A6	0x0444A8	instrucao_remontada	Queda do fluxo de 0x0444A4 (addq).
+0x0444A8	0x0444AC	instrucao_remontada	Queda do fluxo de 0x0444A6 (addq).
+0x0444AC	0x0444B2	instrucao_remontada	Queda do fluxo de 0x0444A8 (andi).
+0x0444B2	0x0444B4	instrucao_remontada	Queda do fluxo de 0x0444AC (cmpi).
+0x0444B4	0x0444B6	instrucao_remontada	Queda do fluxo de 0x0444B2 (bcc).
+0x0444B6	0x0444B8	instrucao_remontada	Destino direto de 0x0444B2 (bcc).
+0x0444B8	0x0444BE	instrucao_remontada	Vetor inicial 0x0046D4 lido pelo veneer MOVE.L/RTS em 0x044D96.
+0x0444BE	0x0444C2	instrucao_remontada	Queda do fluxo de 0x0444B8 (addi).
+0x0444C2	0x0444C8	instrucao_remontada	Queda do fluxo de 0x0444BE (andi).
+0x0444C8	0x0444CA	instrucao_remontada	Queda do fluxo de 0x0444C2 (cmpi).
+0x0444CA	0x0444CC	instrucao_remontada	Queda do fluxo de 0x0444C8 (bcc).
+0x0444CC	0x0444CE	instrucao_remontada	Destino direto de 0x0444C8 (bcc).
+0x0444CE	0x0444D0	instrucao_remontada	Destino direto de 0x044B5E (bsr).
+0x0444D0	0x0444D2	instrucao_remontada	Queda do fluxo de 0x0444CE (move).
+0x0444D2	0x0444D4	instrucao_remontada	Queda do fluxo de 0x0444D0 (subq).
+0x0444D4	0x0444D6	instrucao_remontada	Queda do fluxo de 0x0444D2 (moveq).
+0x0444D6	0x0444D8	instrucao_remontada	Queda do fluxo de 0x0444D4 (and).
+0x0444D8	0x0444DC	instrucao_remontada	Queda do fluxo de 0x0444D6 (move).
+0x0444DC	0x0444DE	instrucao_remontada	Queda do fluxo de 0x0444D8 (and).
+0x0444DE	0x0444E0	instrucao_remontada	Queda do fluxo de 0x0444DC (subq).
+0x0444E0	0x0444E2	instrucao_remontada	Queda do fluxo de 0x0444DE (sub).
+0x0444E2	0x0444E4	instrucao_remontada	Queda do fluxo de 0x0444E0 (addq).
+0x0444E4	0x0444E6	instrucao_remontada	Queda do fluxo de 0x0444E2 (move).
+0x0444E6	0x0444E8	instrucao_remontada	Destino direto de 0x044B90 (bsr).
+0x0444E8	0x0444EC	instrucao_remontada	Queda do fluxo de 0x0444E6 (move).
+0x0444EC	0x0444EE	instrucao_remontada	Queda do fluxo de 0x0444E8 (suba).
+0x0444EE	0x0444F2	instrucao_remontada	Queda do fluxo de 0x0444EC (moveq).
+0x0444F2	0x0444F6	instrucao_remontada	Queda do fluxo de 0x0444EE (move).
+0x0444F6	0x0444FC	instrucao_remontada	Queda do fluxo de 0x0444F2 (move).
+0x0444FC	0x0444FE	instrucao_remontada	Queda do fluxo de 0x0444F6 (subi).
+0x0444FE	0x044502	instrucao_remontada	Queda do fluxo de 0x0444FC (sub).
+0x044502	0x044504	instrucao_remontada	Queda do fluxo de 0x0444FE (adda).
+0x044504	0x044506	instrucao_remontada	Queda do fluxo de 0x044502 (move).
+0x044506	0x04450A	instrucao_remontada	Vetor inicial 0x0046D8 lido pelo veneer MOVE.L/RTS em 0x044D8C.
+0x04450A	0x04450E	instrucao_remontada	Queda do fluxo de 0x044506 (clr).
+0x04450E	0x044510	instrucao_remontada	Queda do fluxo de 0x04450A (clr).
+0x0448AE	0x0448B2	instrucao_remontada	Vetor inicial 0x0046DC lido pelo veneer MOVE.L/RTS em 0x044D82.
+0x0448B2	0x0448B4	instrucao_remontada	Queda do fluxo de 0x0448AE (add).
+0x0448B4	0x0448B6	instrucao_remontada	Queda do fluxo de 0x0448B2 (bcs).
+0x0448B6	0x0448B8	instrucao_remontada	Destino direto de 0x0448B2 (bcs).
+0x0448B8	0x0448BA	trap_line_a	Queda do fluxo de 0x0448B6 (moveq).
+0x0448BA	0x0448BC	instrucao_remontada	Queda do fluxo de 0x0448B8 (trap).
+0x0448BC	0x0448C0	instrucao_remontada	Destino direto de 0x0441EA (bsr).
+0x0448C0	0x0448C2	instrucao_remontada	Queda do fluxo de 0x0448BC (sub).
+0x0448C2	0x0448C4	instrucao_remontada	Queda do fluxo de 0x0448C0 (bcs).
+0x0448C4	0x0448C6	instrucao_remontada	Destino direto de 0x0448C0 (bcs).
+0x0448C6	0x0448C8	trap_line_a	Queda do fluxo de 0x0448C4 (moveq).
+0x0448C8	0x0448CC	instrucao_remontada	Vetor inicial 0x0046E0 lido pelo veneer MOVE.L/RTS em 0x044D78.
+0x0448CC	0x0448D0	instrucao_remontada	Queda do fluxo de 0x0448C8 (movem).
+0x0448D0	0x0448D2	instrucao_remontada	Queda do fluxo de 0x0448CC (movea).
+0x0448D2	0x0448D4	instrucao_remontada	Queda do fluxo de 0x0448D0 (move).
+0x0448D4	0x0448D6	instrucao_remontada	Queda do fluxo de 0x0448D2 (bne).
+0x0448D6	0x0448D8	instrucao_remontada	Queda do fluxo de 0x0448D4 (bsr).
+0x0448D8	0x0448DC	instrucao_remontada	Destino direto de 0x0448D2 (bne).
+0x0448DC	0x0448DE	instrucao_remontada	Queda do fluxo de 0x0448D8 (move).
+0x0448DE	0x0448E2	instrucao_remontada	Queda do fluxo de 0x0448DC (move).
+0x0448E2	0x0448E4	instrucao_remontada	Queda do fluxo de 0x0448DE (movem).
+0x0448E4	0x0448E8	instrucao_remontada	Vetor inicial 0x0046E4 lido pelo veneer MOVE.L/RTS em 0x044D6E.
+0x0448E8	0x0448EC	instrucao_remontada	Queda do fluxo de 0x0448E4 (movem).
+0x0448EC	0x0448EE	instrucao_remontada	Queda do fluxo de 0x0448E8 (movea).
+0x0448EE	0x0448F0	instrucao_remontada	Queda do fluxo de 0x0448EC (move).
+0x0448F0	0x0448F2	instrucao_remontada	Queda do fluxo de 0x0448EE (bne).
+0x0448F2	0x0448F4	instrucao_remontada	Queda do fluxo de 0x0448F0 (bsr).
+0x0448F4	0x0448F8	instrucao_remontada	Destino direto de 0x0448EE (bne).
+0x0448F8	0x0448FA	instrucao_remontada	Queda do fluxo de 0x0448F4 (move).
+0x0448FA	0x0448FE	instrucao_remontada	Queda do fluxo de 0x0448F8 (move).
+0x0448FE	0x044900	instrucao_remontada	Queda do fluxo de 0x0448FA (movem).
+0x044900	0x044904	instrucao_remontada	Vetor inicial 0x0046E8 lido pelo veneer MOVE.L/RTS em 0x044D64.
+0x044904	0x044908	instrucao_remontada	Queda do fluxo de 0x044900 (movem).
+0x044908	0x04490A	instrucao_remontada	Queda do fluxo de 0x044904 (move).
+0x04490A	0x04490C	instrucao_remontada	Queda do fluxo de 0x044908 (ext).
+0x04490C	0x04490E	instrucao_remontada	Queda do fluxo de 0x04490A (bgt).
+0x04490E	0x044910	instrucao_remontada	Destino direto de 0x04490A (bgt).
+0x044910	0x044912	instrucao_remontada	Queda do fluxo de 0x04490E (move).
+0x044912	0x044914	instrucao_remontada	Queda do fluxo de 0x044910 (asl).
+0x044914	0x044916	instrucao_remontada	Queda do fluxo de 0x044912 (bsr).
+0x044916	0x04491A	instrucao_remontada	Queda do fluxo de 0x044914 (suba).
+0x04491A	0x04491C	instrucao_remontada	Queda do fluxo de 0x044916 (bsr).
+0x04491C	0x04491E	instrucao_remontada	Queda do fluxo de 0x04491A (beq).
+0x04491E	0x044920	instrucao_remontada	Queda do fluxo de 0x04491C (movea).
+0x044920	0x044922	instrucao_remontada	Queda do fluxo de 0x04491E (bsr).
+0x044922	0x044924	instrucao_remontada	Queda do fluxo de 0x044920 (addq).
+0x044924	0x044926	instrucao_remontada	Queda do fluxo de 0x044922 (subq).
+0x044926	0x044928	instrucao_remontada	Queda do fluxo de 0x044924 (bne).
+0x044928	0x04492A	instrucao_remontada	Destino direto de 0x04491A (beq).
+0x04492A	0x04492E	instrucao_remontada	Queda do fluxo de 0x044928 (move).
+0x04492E	0x044930	instrucao_remontada	Queda do fluxo de 0x04492A (movem).
+0x044930	0x044934	instrucao_remontada	Vetor inicial 0x0046EC lido pelo veneer MOVE.L/RTS em 0x044D5A.
+0x044934	0x044938	instrucao_remontada	Queda do fluxo de 0x044930 (movem).
+0x044938	0x04493A	instrucao_remontada	Queda do fluxo de 0x044934 (move).
+0x04493A	0x04493C	instrucao_remontada	Queda do fluxo de 0x044938 (ext).
+0x04493C	0x04493E	instrucao_remontada	Queda do fluxo de 0x04493A (bgt).
+0x04493E	0x044940	instrucao_remontada	Destino direto de 0x04493A (bgt).
+0x044940	0x044942	instrucao_remontada	Queda do fluxo de 0x04493E (move).
+0x044942	0x044946	instrucao_remontada	Queda do fluxo de 0x044940 (asl).
+0x044946	0x044948	instrucao_remontada	Queda do fluxo de 0x044942 (bsr).
+0x044948	0x04494C	instrucao_remontada	Queda do fluxo de 0x044946 (suba).
+0x04494C	0x04494E	instrucao_remontada	Queda do fluxo de 0x044948 (bsr).
+0x04494E	0x044950	instrucao_remontada	Queda do fluxo de 0x04494C (beq).
+0x044950	0x044952	instrucao_remontada	Queda do fluxo de 0x04494E (movea).
+0x044952	0x044954	instrucao_remontada	Queda do fluxo de 0x044950 (bsr).
+0x044954	0x044956	instrucao_remontada	Queda do fluxo de 0x044952 (addq).
+0x044956	0x044958	instrucao_remontada	Queda do fluxo de 0x044954 (subq).
+0x044958	0x04495A	instrucao_remontada	Queda do fluxo de 0x044956 (bne).
+0x04495A	0x04495C	instrucao_remontada	Destino direto de 0x04494C (beq).
+0x04495C	0x044960	instrucao_remontada	Queda do fluxo de 0x04495A (move).
+0x044960	0x044962	instrucao_remontada	Queda do fluxo de 0x04495C (movem).
+0x044962	0x044966	instrucao_remontada	Vetor inicial 0x0046F0 lido pelo veneer MOVE.L/RTS em 0x044D50.
+0x044966	0x04496A	instrucao_remontada	Queda do fluxo de 0x044962 (move).
+0x04496A	0x04496C	instrucao_remontada	Queda do fluxo de 0x044966 (move).
+0x04496C	0x044970	instrucao_remontada	Vetor inicial 0x0046F4 lido pelo veneer MOVE.L/RTS em 0x044D46.
+0x044970	0x044974	instrucao_remontada	Queda do fluxo de 0x04496C (movem).
+0x044974	0x044976	instrucao_remontada	Queda do fluxo de 0x044970 (bsr).
+0x044976	0x04497A	instrucao_remontada	Queda do fluxo de 0x044974 (movea).
+0x04497A	0x04497C	instrucao_remontada	Queda do fluxo de 0x044976 (cmpa).
+0x04497C	0x044980	instrucao_remontada	Queda do fluxo de 0x04497A (seq).
+0x044980	0x044982	instrucao_remontada	Queda do fluxo de 0x04497C (lea).
+0x044982	0x044984	instrucao_remontada	Queda do fluxo de 0x044980 (movea).
+0x044984	0x044986	instrucao_remontada	Queda do fluxo de 0x044982 (movea).
+0x044986	0x044988	instrucao_remontada	Queda do fluxo de 0x044984 (moveq).
+0x044988	0x04498C	instrucao_remontada	Queda do fluxo de 0x044986 (move).
+0x04498C	0x04498E	instrucao_remontada	Queda do fluxo de 0x044988 (and).
+0x04498E	0x044990	instrucao_remontada	Queda do fluxo de 0x04498C (tst).
+0x044990	0x044992	instrucao_remontada	Queda do fluxo de 0x04498E (beq).
+0x044992	0x044996	instrucao_remontada	Queda do fluxo de 0x044990 (bpl).
+0x044996	0x044998	instrucao_remontada	Queda do fluxo de 0x044992 (movea).
+0x044998	0x04499A	instrucao_remontada	Queda do fluxo de 0x044996 (adda).
+0x04499A	0x04499C	instrucao_remontada	Queda do fluxo de 0x044998 (tst).
+0x04499C	0x04499E	instrucao_remontada	Destino direto de 0x04498E (beq).
+0x04499E	0x0449A0	instrucao_remontada	Queda do fluxo de 0x04499C (add).
+0x0449A0	0x0449A2	instrucao_remontada	Queda do fluxo de 0x04499E (adda).
+0x0449A2	0x0449A4	instrucao_remontada	Queda do fluxo de 0x0449A0 (cmp).
+0x0449A4	0x0449A8	instrucao_remontada	Queda do fluxo de 0x0449A2 (bcs).
+0x0449A8	0x0449AA	instrucao_remontada	Queda do fluxo de 0x0449A4 (bsr).
+0x0449AA	0x0449AC	instrucao_remontada	Queda do fluxo de 0x0449A8 (move).
+0x0449AC	0x0449B0	instrucao_remontada	Queda do fluxo de 0x0449AA (bne).
+0x0449B0	0x0449B2	instrucao_remontada	Queda do fluxo de 0x0449AC (lea).
+0x0449B2	0x0449B6	instrucao_remontada	Queda do fluxo de 0x0449B0 (move).
+0x0449B6	0x0449B8	instrucao_remontada	Queda do fluxo de 0x0449B2 (and).
+0x0449B8	0x0449BA	instrucao_remontada	Queda do fluxo de 0x0449B6 (adda).
+0x0449BA	0x0449BC	instrucao_remontada	Queda do fluxo de 0x0449B8 (tst).
+0x0449BC	0x0449C0	instrucao_remontada	Queda do fluxo de 0x0449BA (bpl).
+0x0449C0	0x0449C2	instrucao_remontada	Queda do fluxo de 0x0449BC (movea).
+0x0449C2	0x0449C4	instrucao_remontada	Queda do fluxo de 0x0449C0 (adda).
+0x0449C4	0x0449C6	instrucao_remontada	Queda do fluxo de 0x0449C2 (tst).
+0x0449C6	0x0449C8	instrucao_remontada	Destino direto de 0x0449BA (bpl).
+0x0449C8	0x0449CA	instrucao_remontada	Queda do fluxo de 0x0449C6 (cmpa).
+0x0449CA	0x0449CC	instrucao_remontada	Queda do fluxo de 0x0449C8 (bhi).
+0x0449CC	0x0449CE	instrucao_remontada	Queda do fluxo de 0x0449CA (cmpa).
+0x0449CE	0x0449D0	instrucao_remontada	Destino direto de 0x0449C8 (bhi).
+0x0449D0	0x0449D2	instrucao_remontada	Queda do fluxo de 0x0449CE (movea).
+0x0449D2	0x0449D4	instrucao_remontada	Destino direto de 0x0449AA (bne).
+0x0449D4	0x0449D6	instrucao_remontada	Queda do fluxo de 0x0449D2 (move).
+0x0449D6	0x0449D8	instrucao_remontada	Queda do fluxo de 0x0449D4 (bne).
+0x0449D8	0x0449DA	instrucao_remontada	Destino direto de 0x044990 (bpl).
+0x0449DA	0x0449DC	instrucao_remontada	Queda do fluxo de 0x0449D8 (adda).
+0x0449DC	0x0449DE	instrucao_remontada	Queda do fluxo de 0x0449DA (movea).
+0x0449DE	0x0449E0	instrucao_remontada	Destino direto de 0x0449A2 (bcs).
+0x0449E0	0x0449E2	instrucao_remontada	Queda do fluxo de 0x0449DE (cmpa).
+0x0449E2	0x0449E4	instrucao_remontada	Queda do fluxo de 0x0449E0 (bcs).
+0x0449E4	0x0449E6	instrucao_remontada	Queda do fluxo de 0x0449E2 (addq).
+0x0449E6	0x0449EA	instrucao_remontada	Queda do fluxo de 0x0449E4 (bne).
+0x0449EA	0x0449EC	instrucao_remontada	Queda do fluxo de 0x0449E6 (bsr).
+0x0449EC	0x0449EE	instrucao_remontada	Destino direto de 0x0449E4 (bne).
+0x0449EE	0x0449F2	instrucao_remontada	Queda do fluxo de 0x0449EC (suba).
+0x0449F2	0x0449F4	instrucao_remontada	Queda do fluxo de 0x0449EE (movem).
+0x0449F4	0x0449F8	instrucao_remontada	Vetor inicial 0x0046F8 lido pelo veneer MOVE.L/RTS em 0x044D3C.
+0x0449F8	0x0449FC	instrucao_remontada	Queda do fluxo de 0x0449F4 (movem).
+0x0449FC	0x0449FE	instrucao_remontada	Queda do fluxo de 0x0449F8 (bsr).
+0x0449FE	0x044A02	instrucao_remontada	Queda do fluxo de 0x0449FC (movea).
+0x044A02	0x044A04	instrucao_remontada	Queda do fluxo de 0x0449FE (cmpa).
+0x044A04	0x044A08	instrucao_remontada	Queda do fluxo de 0x044A02 (seq).
+0x044A08	0x044A0A	instrucao_remontada	Queda do fluxo de 0x044A04 (lea).
+0x044A0A	0x044A0C	instrucao_remontada	Queda do fluxo de 0x044A08 (movea).
+0x044A0C	0x044A0E	instrucao_remontada	Queda do fluxo de 0x044A0A (movea).
+0x044A0E	0x044A12	instrucao_remontada	Queda do fluxo de 0x044A0C (moveq).
+0x044A12	0x044A14	instrucao_remontada	Queda do fluxo de 0x044A0E (move).
+0x044A14	0x044A16	instrucao_remontada	Queda do fluxo de 0x044A12 (tst).
+0x044A16	0x044A18	instrucao_remontada	Queda do fluxo de 0x044A14 (beq).
+0x044A18	0x044A1C	instrucao_remontada	Queda do fluxo de 0x044A16 (bpl).
+0x044A1C	0x044A1E	instrucao_remontada	Queda do fluxo de 0x044A18 (tst).
+0x044A1E	0x044A20	instrucao_remontada	Destino direto de 0x044A14 (beq).
+0x044A20	0x044A22	instrucao_remontada	Queda do fluxo de 0x044A1E (add).
+0x044A22	0x044A24	instrucao_remontada	Queda do fluxo de 0x044A20 (adda).
+0x044A24	0x044A26	instrucao_remontada	Queda do fluxo de 0x044A22 (cmp).
+0x044A26	0x044A2A	instrucao_remontada	Queda do fluxo de 0x044A24 (bcs).
+0x044A2A	0x044A2C	instrucao_remontada	Queda do fluxo de 0x044A26 (bsr).
+0x044A2C	0x044A2E	instrucao_remontada	Queda do fluxo de 0x044A2A (move).
+0x044A2E	0x044A32	instrucao_remontada	Queda do fluxo de 0x044A2C (bne).
+0x044A32	0x044A36	instrucao_remontada	Queda do fluxo de 0x044A2E (lea).
+0x044A36	0x044A38	instrucao_remontada	Queda do fluxo de 0x044A32 (move).
+0x044A38	0x044A3A	instrucao_remontada	Queda do fluxo de 0x044A36 (adda).
+0x044A3A	0x044A3C	instrucao_remontada	Queda do fluxo de 0x044A38 (tst).
+0x044A3C	0x044A40	instrucao_remontada	Queda do fluxo de 0x044A3A (bpl).
+0x044A40	0x044A42	instrucao_remontada	Queda do fluxo de 0x044A3C (tst).
+0x044A42	0x044A44	instrucao_remontada	Destino direto de 0x044A3A (bpl).
+0x044A44	0x044A46	instrucao_remontada	Queda do fluxo de 0x044A42 (cmpa).
+0x044A46	0x044A48	instrucao_remontada	Queda do fluxo de 0x044A44 (bhi).
+0x044A48	0x044A4A	instrucao_remontada	Queda do fluxo de 0x044A46 (cmpa).
+0x044A4A	0x044A4C	instrucao_remontada	Destino direto de 0x044A44 (bhi).
+0x044A4C	0x044A4E	instrucao_remontada	Queda do fluxo de 0x044A4A (movea).
+0x044A4E	0x044A50	instrucao_remontada	Destino direto de 0x044A2C (bne).
+0x044A50	0x044A52	instrucao_remontada	Queda do fluxo de 0x044A4E (move).
+0x044A52	0x044A54	instrucao_remontada	Queda do fluxo de 0x044A50 (bne).
+0x044A54	0x044A56	instrucao_remontada	Destino direto de 0x044A16 (bpl).
+0x044A56	0x044A58	instrucao_remontada	Queda do fluxo de 0x044A54 (adda).
+0x044A58	0x044A5A	instrucao_remontada	Queda do fluxo de 0x044A56 (movea).
+0x044A5A	0x044A5C	instrucao_remontada	Destino direto de 0x044A24 (bcs).
+0x044A5C	0x044A5E	instrucao_remontada	Queda do fluxo de 0x044A5A (cmpa).
+0x044A5E	0x044A60	instrucao_remontada	Queda do fluxo de 0x044A5C (bcs).
+0x044A60	0x044A62	instrucao_remontada	Queda do fluxo de 0x044A5E (addq).
+0x044A62	0x044A66	instrucao_remontada	Queda do fluxo de 0x044A60 (bne).
+0x044A66	0x044A68	instrucao_remontada	Queda do fluxo de 0x044A62 (bsr).
+0x044A68	0x044A6A	instrucao_remontada	Destino direto de 0x044A60 (bne).
+0x044A6A	0x044A6E	instrucao_remontada	Queda do fluxo de 0x044A68 (suba).
+0x044A6E	0x044A70	instrucao_remontada	Queda do fluxo de 0x044A6A (movem).
+0x044A70	0x044A74	instrucao_remontada	Destino direto de 0x0449A4 (bsr).
+0x044A74	0x044A76	instrucao_remontada	Queda do fluxo de 0x044A70 (movem).
+0x044A76	0x044A78	instrucao_remontada	Queda do fluxo de 0x044A74 (move).
+0x044A78	0x044A7A	instrucao_remontada	Queda do fluxo de 0x044A76 (movea).
+0x044A7A	0x044A7C	instrucao_remontada	Queda do fluxo de 0x044A78 (moveq).
+0x044A7C	0x044A7E	instrucao_remontada	Queda do fluxo de 0x044A7A (cmp).
+0x044A7E	0x044A80	instrucao_remontada	Queda do fluxo de 0x044A7C (bcc).
+0x044A80	0x044A82	instrucao_remontada	Queda do fluxo de 0x044A7E (cmpa).
+0x044A82	0x044A84	instrucao_remontada	Queda do fluxo de 0x044A80 (bcc).
+0x044A84	0x044A86	instrucao_remontada	Queda do fluxo de 0x044A82 (tst).
+0x044A86	0x044A88	instrucao_remontada	Queda do fluxo de 0x044A84 (beq).
+0x044A88	0x044A8C	instrucao_remontada	Queda do fluxo de 0x044A86 (bpl).
+0x044A8C	0x044A8E	instrucao_remontada	Queda do fluxo de 0x044A88 (movea).
+0x044A8E	0x044A90	instrucao_remontada	Queda do fluxo de 0x044A8C (adda).
+0x044A90	0x044A92	instrucao_remontada	Queda do fluxo de 0x044A8E (move).
+0x044A92	0x044A96	instrucao_remontada	Queda do fluxo de 0x044A90 (bmi).
+0x044A96	0x044A98	instrucao_remontada	Queda do fluxo de 0x044A92 (bsr).
+0x044A98	0x044A9C	instrucao_remontada	Queda do fluxo de 0x044A96 (beq).
+0x044A9C	0x044A9E	instrucao_remontada	Queda do fluxo de 0x044A98 (btst).
+0x044A9E	0x044AA0	instrucao_remontada	Queda do fluxo de 0x044A9C (beq).
+0x044AA0	0x044AA2	instrucao_remontada	Queda do fluxo de 0x044A9E (movea).
+0x044AA2	0x044AA6	instrucao_remontada	Queda do fluxo de 0x044AA0 (subq).
+0x044AA6	0x044AA8	instrucao_remontada	Destino direto de 0x044A84 (beq).
+0x044AA8	0x044AAA	instrucao_remontada	Queda do fluxo de 0x044AA6 (movea).
+0x044AAA	0x044AB2	instrucao_remontada	Queda do fluxo de 0x044AA8 (move).
+0x044AB2	0x044AB6	instrucao_remontada	Queda do fluxo de 0x044AAA (andi).
+0x044AB6	0x044AB8	instrucao_remontada	Queda do fluxo de 0x044AB2 (cmpa).
+0x044AB8	0x044ABC	instrucao_remontada	Queda do fluxo de 0x044AB6 (bne).
+0x044ABC	0x044AC0	instrucao_remontada	Queda do fluxo de 0x044AB8 (and).
+0x044AC0	0x044AC2	instrucao_remontada	Destino direto de 0x044AB6 (bne).
+0x044AC2	0x044AC4	instrucao_remontada	Queda do fluxo de 0x044AC0 (add).
+0x044AC4	0x044AC6	instrucao_remontada	Queda do fluxo de 0x044AC2 (adda).
+0x044AC6	0x044ACA	instrucao_remontada	Destino direto de 0x044A7C (bcc).
+0x044ACA	0x044ACC	instrucao_remontada	Queda do fluxo de 0x044AC6 (and).
+0x044ACC	0x044ACE	instrucao_remontada	Queda do fluxo de 0x044ACA (beq).
+0x044ACE	0x044AD0	instrucao_remontada	Destino direto de 0x044ACA (beq).
+0x044AD0	0x044AD2	instrucao_remontada	Queda do fluxo de 0x044ACE (cmp).
+0x044AD2	0x044AD4	instrucao_remontada	Queda do fluxo de 0x044AD0 (bcc).
+0x044AD4	0x044AD8	instrucao_remontada	Destino direto de 0x044AD0 (bcc).
+0x044AD8	0x044ADC	instrucao_remontada	Queda do fluxo de 0x044AD4 (move).
+0x044ADC	0x044ADE	instrucao_remontada	Queda do fluxo de 0x044AD8 (movem).
+0x044ADE	0x044AE2	instrucao_remontada	Destino direto de 0x044A26 (bsr).
+0x044AE2	0x044AE4	instrucao_remontada	Queda do fluxo de 0x044ADE (movem).
+0x044AE4	0x044AE6	instrucao_remontada	Queda do fluxo de 0x044AE2 (move).
+0x044AE6	0x044AE8	instrucao_remontada	Queda do fluxo de 0x044AE4 (movea).
+0x044AE8	0x044AEA	instrucao_remontada	Queda do fluxo de 0x044AE6 (moveq).
+0x044AEA	0x044AEC	instrucao_remontada	Queda do fluxo de 0x044AE8 (cmp).
+0x044AEC	0x044AEE	instrucao_remontada	Queda do fluxo de 0x044AEA (bcc).
+0x044AEE	0x044AF0	instrucao_remontada	Queda do fluxo de 0x044AEC (cmpa).
+0x044AF0	0x044AF2	instrucao_remontada	Queda do fluxo de 0x044AEE (bcc).
+0x044AF2	0x044AF4	instrucao_remontada	Queda do fluxo de 0x044AF0 (tst).
+0x044AF4	0x044AF6	instrucao_remontada	Queda do fluxo de 0x044AF2 (beq).
+0x044AF6	0x044AFA	instrucao_remontada	Queda do fluxo de 0x044AF4 (bpl).
+0x044AFA	0x044AFC	instrucao_remontada	Queda do fluxo de 0x044AF6 (movea).
+0x044AFC	0x044B00	instrucao_remontada	Queda do fluxo de 0x044AFA (adda).
+0x044B00	0x044B02	instrucao_remontada	Queda do fluxo de 0x044AFC (move).
+0x044B02	0x044B04	instrucao_remontada	Queda do fluxo de 0x044B00 (bmi).
+0x044B04	0x044B06	instrucao_remontada	Queda do fluxo de 0x044B02 (bsr).
+0x044B06	0x044B0A	instrucao_remontada	Queda do fluxo de 0x044B04 (beq).
+0x044B0A	0x044B0C	instrucao_remontada	Queda do fluxo de 0x044B06 (btst).
+0x044B0C	0x044B0E	instrucao_remontada	Queda do fluxo de 0x044B0A (beq).
+0x044B0E	0x044B12	instrucao_remontada	Queda do fluxo de 0x044B0C (movea).
+0x044B12	0x044B16	instrucao_remontada	Queda do fluxo de 0x044B0E (suba).
+0x044B16	0x044B18	instrucao_remontada	Destino direto de 0x044AF2 (beq).
+0x044B18	0x044B1C	instrucao_remontada	Queda do fluxo de 0x044B16 (movea).
+0x044B1C	0x044B20	instrucao_remontada	Queda do fluxo de 0x044B18 (move).
+0x044B20	0x044B22	instrucao_remontada	Queda do fluxo de 0x044B1C (cmpa).
+0x044B22	0x044B26	instrucao_remontada	Queda do fluxo de 0x044B20 (bne).
+0x044B26	0x044B28	instrucao_remontada	Destino direto de 0x044B20 (bne).
+0x044B28	0x044B2A	instrucao_remontada	Queda do fluxo de 0x044B26 (add).
+0x044B2A	0x044B2C	instrucao_remontada	Queda do fluxo de 0x044B28 (adda).
+0x044B2C	0x044B2E	instrucao_remontada	Destino direto de 0x044AEA (bcc).
+0x044B2E	0x044B30	instrucao_remontada	Queda do fluxo de 0x044B2C (tst).
+0x044B30	0x044B32	instrucao_remontada	Queda do fluxo de 0x044B2E (beq).
+0x044B32	0x044B36	instrucao_remontada	Queda do fluxo de 0x044B30 (clr).
+0x044B36	0x044B38	instrucao_remontada	Destino direto de 0x044B2E (beq).
+0x044B38	0x044B3A	instrucao_remontada	Queda do fluxo de 0x044B36 (cmp).
+0x044B3A	0x044B3C	instrucao_remontada	Queda do fluxo de 0x044B38 (bcc).
+0x044B3C	0x044B40	instrucao_remontada	Destino direto de 0x044B38 (bcc).
+0x044B40	0x044B44	instrucao_remontada	Queda do fluxo de 0x044B3C (move).
+0x044B44	0x044B46	instrucao_remontada	Queda do fluxo de 0x044B40 (movem).
+0x044B46	0x044B48	instrucao_remontada	Destino direto de 0x044A92 (bsr).
+0x044B48	0x044B4A	instrucao_remontada	Queda do fluxo de 0x044B46 (move).
+0x044B4A	0x044B4C	instrucao_remontada	Queda do fluxo de 0x044B48 (move).
+0x044B4C	0x044B4E	instrucao_remontada	Queda do fluxo de 0x044B4A (beq).
+0x044B4E	0x044B54	instrucao_remontada	Queda do fluxo de 0x044B4C (move).
+0x044B54	0x044B58	instrucao_remontada	Queda do fluxo de 0x044B4E (ori).
+0x044B58	0x044B5C	instrucao_remontada	Queda do fluxo de 0x044B54 (move).
+0x044B5C	0x044B5E	instrucao_remontada	Destino direto de 0x044B4A (beq).
+0x044B5E	0x044B62	instrucao_remontada	Queda do fluxo de 0x044B5C (movea).
+0x044B62	0x044B64	instrucao_remontada	Queda do fluxo de 0x044B5E (bsr).
+0x044B64	0x044B66	instrucao_remontada	Queda do fluxo de 0x044B62 (bsr).
+0x044B66	0x044B68	instrucao_remontada	Queda do fluxo de 0x044B64 (movea).
+0x044B68	0x044B6A	instrucao_remontada	Queda do fluxo de 0x044B66 (move).
+0x044B6A	0x044B6C	instrucao_remontada	Queda do fluxo de 0x044B68 (beq).
+0x044B6C	0x044B70	instrucao_remontada	Queda do fluxo de 0x044B6A (move).
+0x044B70	0x044B72	instrucao_remontada	Destino direto de 0x044B68 (beq).
+0x044B72	0x044B74	instrucao_remontada	Queda do fluxo de 0x044B70 (move).
+0x044B74	0x044B76	instrucao_remontada	Queda do fluxo de 0x044B72 (movea).
+0x044B76	0x044B78	instrucao_remontada	Destino direto de 0x044B02 (bsr).
+0x044B78	0x044B7A	instrucao_remontada	Queda do fluxo de 0x044B76 (move).
+0x044B7A	0x044B7C	instrucao_remontada	Queda do fluxo de 0x044B78 (move).
+0x044B7C	0x044B80	instrucao_remontada	Queda do fluxo de 0x044B7A (beq).
+0x044B80	0x044B86	instrucao_remontada	Queda do fluxo de 0x044B7C (move).
+0x044B86	0x044B8A	instrucao_remontada	Queda do fluxo de 0x044B80 (move).
+0x044B8A	0x044B8E	instrucao_remontada	Queda do fluxo de 0x044B86 (move).
+0x044B8E	0x044B90	instrucao_remontada	Destino direto de 0x044B7A (beq).
+0x044B90	0x044B94	instrucao_remontada	Queda do fluxo de 0x044B8E (movea).
+0x044B94	0x044B96	instrucao_remontada	Queda do fluxo de 0x044B90 (bsr).
+0x044B96	0x044B98	instrucao_remontada	Queda do fluxo de 0x044B94 (bsr).
+0x044B98	0x044B9A	instrucao_remontada	Queda do fluxo de 0x044B96 (movea).
+0x044B9A	0x044B9C	instrucao_remontada	Queda do fluxo de 0x044B98 (move).
+0x044B9C	0x044B9E	instrucao_remontada	Queda do fluxo de 0x044B9A (beq).
+0x044B9E	0x044BA2	instrucao_remontada	Queda do fluxo de 0x044B9C (clr).
+0x044BA2	0x044BA6	instrucao_remontada	Queda do fluxo de 0x044B9E (move).
+0x044BA6	0x044BA8	instrucao_remontada	Destino direto de 0x044B9A (beq).
+0x044BA8	0x044BAA	instrucao_remontada	Queda do fluxo de 0x044BA6 (move).
+0x044BAA	0x044BAC	instrucao_remontada	Queda do fluxo de 0x044BA8 (movea).
+0x044BAC	0x044BB0	instrucao_remontada	Destino direto de 0x044B62 (bsr).
+0x044BB0	0x044BB2	instrucao_remontada	Queda do fluxo de 0x044BAC (movem).
+0x044BB2	0x044BB6	instrucao_remontada	Queda do fluxo de 0x044BB0 (movea).
+0x044BB6	0x044BB8	instrucao_remontada	Queda do fluxo de 0x044BB2 (move).
+0x044BB8	0x044BBA	instrucao_remontada	Queda do fluxo de 0x044BB6 (move).
+0x044BBA	0x044BBE	instrucao_remontada	Queda do fluxo de 0x044BB8 (suba).
+0x044BBE	0x044BC0	instrucao_remontada	Queda do fluxo de 0x044BBA (bsr).
+0x044BC0	0x044BC2	instrucao_remontada	Queda do fluxo de 0x044BBE (beq).
+0x044BC2	0x044BC4	instrucao_remontada	Queda do fluxo de 0x044BC0 (tst).
+0x044BC4	0x044BC6	instrucao_remontada	Queda do fluxo de 0x044BC2 (beq).
+0x044BC6	0x044BC8	instrucao_remontada	Queda do fluxo de 0x044BC4 (movea).
+0x044BC8	0x044BCC	instrucao_remontada	Queda do fluxo de 0x044BC6 (move).
+0x044BCC	0x044BCE	instrucao_remontada	Queda do fluxo de 0x044BC8 (and).
+0x044BCE	0x044BD2	instrucao_remontada	Queda do fluxo de 0x044BCC (movea).
+0x044BD2	0x044BD6	instrucao_remontada	Queda do fluxo de 0x044BCE (bsr).
+0x044BD6	0x044BD8	instrucao_remontada	Queda do fluxo de 0x044BD2 (bsr).
+0x044BD8	0x044BDA	instrucao_remontada	Queda do fluxo de 0x044BD6 (subq).
+0x044BDA	0x044BDC	instrucao_remontada	Queda do fluxo de 0x044BD8 (subq).
+0x044BDC	0x044BDE	instrucao_remontada	Queda do fluxo de 0x044BDA (moveq).
+0x044BDE	0x044BE0	instrucao_remontada	Queda do fluxo de 0x044BDC (and).
+0x044BE0	0x044BE2	instrucao_remontada	Queda do fluxo de 0x044BDE (eor).
+0x044BE2	0x044BE4	instrucao_remontada	Queda do fluxo de 0x044BE0 (moveq).
+0x044BE4	0x044BE6	instrucao_remontada	Queda do fluxo de 0x044BE2 (and).
+0x044BE6	0x044BE8	instrucao_remontada	Queda do fluxo de 0x044BE4 (eor).
+0x044BE8	0x044BEA	instrucao_remontada	Queda do fluxo de 0x044BE6 (or).
+0x044BEA	0x044BEC	instrucao_remontada	Queda do fluxo de 0x044BE8 (or).
+0x044BEC	0x044BEE	instrucao_remontada	Queda do fluxo de 0x044BEA (addq).
+0x044BEE	0x044BF0	instrucao_remontada	Queda do fluxo de 0x044BEC (addq).
+0x044BF0	0x044BF2	instrucao_remontada	Queda do fluxo de 0x044BEE (move).
+0x044BF2	0x044BF4	instrucao_remontada	Queda do fluxo de 0x044BF0 (move).
+0x044BF4	0x044BF6	instrucao_remontada	Queda do fluxo de 0x044BF2 (move).
+0x044BF6	0x044BF8	instrucao_remontada	Destino direto de 0x044BC2 (beq).
+0x044BF8	0x044BFA	instrucao_remontada	Queda do fluxo de 0x044BF6 (bsr).
+0x044BFA	0x044BFE	instrucao_remontada	Destino direto de 0x044C08 (bra).
+0x044BFE	0x044C02	instrucao_remontada	Queda do fluxo de 0x044BFA (clr).
+0x044C02	0x044C04	instrucao_remontada	Queda do fluxo de 0x044BFE (movem).
+0x044C04	0x044C06	instrucao_remontada	Destino direto de 0x044BBE (beq).
+0x044C06	0x044C08	instrucao_remontada	Queda do fluxo de 0x044C04 (move).
+0x044C08	0x044C0A	instrucao_remontada	Queda do fluxo de 0x044C06 (moveq).
+0x044C0A	0x044C0E	instrucao_remontada	Destino direto de 0x044B94 (bsr).
+0x044C0E	0x044C10	instrucao_remontada	Queda do fluxo de 0x044C0A (movem).
+0x044C10	0x044C14	instrucao_remontada	Queda do fluxo de 0x044C0E (movea).
+0x044C14	0x044C16	instrucao_remontada	Queda do fluxo de 0x044C10 (move).
+0x044C16	0x044C1A	instrucao_remontada	Queda do fluxo de 0x044C14 (suba).
+0x044C1A	0x044C1C	instrucao_remontada	Queda do fluxo de 0x044C16 (bsr).
+0x044C1C	0x044C1E	instrucao_remontada	Queda do fluxo de 0x044C1A (beq).
+0x044C1E	0x044C20	instrucao_remontada	Queda do fluxo de 0x044C1C (tst).
+0x044C20	0x044C22	instrucao_remontada	Queda do fluxo de 0x044C1E (beq).
+0x044C22	0x044C24	instrucao_remontada	Queda do fluxo de 0x044C20 (movea).
+0x044C24	0x044C28	instrucao_remontada	Queda do fluxo de 0x044C22 (movea).
+0x044C28	0x044C2C	instrucao_remontada	Queda do fluxo de 0x044C24 (bsr).
+0x044C2C	0x044C30	instrucao_remontada	Queda do fluxo de 0x044C28 (bsr).
+0x044C30	0x044C34	instrucao_remontada	Queda do fluxo de 0x044C2C (suba).
+0x044C34	0x044C36	instrucao_remontada	Queda do fluxo de 0x044C30 (suba).
+0x044C36	0x044C38	instrucao_remontada	Queda do fluxo de 0x044C34 (move).
+0x044C38	0x044C3A	instrucao_remontada	Queda do fluxo de 0x044C36 (move).
+0x044C3A	0x044C3C	instrucao_remontada	Queda do fluxo de 0x044C38 (move).
+0x044C3C	0x044C42	instrucao_remontada	Queda do fluxo de 0x044C3A (move).
+0x044C42	0x044C44	instrucao_remontada	Queda do fluxo de 0x044C3C (move).
+0x044C44	0x044C46	instrucao_remontada	Queda do fluxo de 0x044C42 (addq).
+0x044C46	0x044C48	instrucao_remontada	Queda do fluxo de 0x044C44 (addq).
+0x044C48	0x044C4A	instrucao_remontada	Queda do fluxo de 0x044C46 (move).
+0x044C4A	0x044C4C	instrucao_remontada	Queda do fluxo de 0x044C48 (move).
+0x044C4C	0x044C50	instrucao_remontada	Destino direto de 0x044C1E (beq).
+0x044C50	0x044C52	instrucao_remontada	Queda do fluxo de 0x044C4C (bsr).
+0x044C52	0x044C56	instrucao_remontada	Destino direto de 0x044C5E (bra).
+0x044C56	0x044C5A	instrucao_remontada	Queda do fluxo de 0x044C52 (clr).
+0x044C5A	0x044C5C	instrucao_remontada	Queda do fluxo de 0x044C56 (movem).
+0x044C5C	0x044C5E	instrucao_remontada	Destino direto de 0x044C1A (beq).
+0x044C5E	0x044C60	instrucao_remontada	Queda do fluxo de 0x044C5C (moveq).
+0x044C60	0x044C64	instrucao_remontada	Vetor inicial 0x0046FC lido pelo veneer MOVE.L/RTS em 0x044D32.
+0x044C64	0x044C66	instrucao_remontada	Queda do fluxo de 0x044C60 (movem).
+0x044C66	0x044C68	instrucao_remontada	Queda do fluxo de 0x044C64 (subq).
+0x044C68	0x044C6A	instrucao_remontada	Queda do fluxo de 0x044C66 (move).
+0x044C6A	0x044C6E	instrucao_remontada	Queda do fluxo de 0x044C68 (move).
+0x044C6E	0x044C70	instrucao_remontada	Queda do fluxo de 0x044C6A (and).
+0x044C70	0x044C72	instrucao_remontada	Queda do fluxo de 0x044C6E (eor).
+0x044C72	0x044C74	instrucao_remontada	Queda do fluxo de 0x044C70 (beq).
+0x044C74	0x044C78	instrucao_remontada	Queda do fluxo de 0x044C72 (bpl).
+0x044C78	0x044C7A	instrucao_remontada	Queda do fluxo de 0x044C74 (movea).
+0x044C7A	0x044C7E	instrucao_remontada	Queda do fluxo de 0x044C78 (adda).
+0x044C7E	0x044C82	instrucao_remontada	Destino direto de 0x044C72 (bpl).
+0x044C82	0x044C86	instrucao_remontada	Queda do fluxo de 0x044C7E (bsr).
+0x044C86	0x044C8A	instrucao_remontada	Destino direto de 0x044C70 (beq).
+0x044C8A	0x044C8C	instrucao_remontada	Queda do fluxo de 0x044C86 (movem).
+0x044C8C	0x044C90	instrucao_remontada	Vetor inicial 0x004700 lido pelo veneer MOVE.L/RTS em 0x044D28.
+0x044C90	0x044C94	instrucao_remontada	Queda do fluxo de 0x044C8C (movem).
+0x044C94	0x044C98	instrucao_remontada	Queda do fluxo de 0x044C90 (suba).
+0x044C98	0x044C9A	instrucao_remontada	Queda do fluxo de 0x044C94 (move).
+0x044C9A	0x044C9C	instrucao_remontada	Queda do fluxo de 0x044C98 (tst).
+0x044C9C	0x044C9E	instrucao_remontada	Queda do fluxo de 0x044C9A (beq).
+0x044C9E	0x044CA2	instrucao_remontada	Queda do fluxo de 0x044C9C (bpl).
+0x044CA2	0x044CA4	instrucao_remontada	Queda do fluxo de 0x044C9E (movea).
+0x044CA4	0x044CA8	instrucao_remontada	Queda do fluxo de 0x044CA2 (adda).
+0x044CA8	0x044CAC	instrucao_remontada	Destino direto de 0x044C9C (bpl).
+0x044CAC	0x044CB0	instrucao_remontada	Queda do fluxo de 0x044CA8 (bsr).
+0x044CB0	0x044CB4	instrucao_remontada	Destino direto de 0x044C9A (beq).
+0x044CB4	0x044CB6	instrucao_remontada	Queda do fluxo de 0x044CB0 (movem).
+0x044CB6	0x044CB8	instrucao_remontada	Vetor inicial 0x004704 lido pelo veneer MOVE.L/RTS em 0x044D0A.
+0x044CB8	0x044CBC	instrucao_remontada	Queda do fluxo de 0x044CB6 (movea).
+0x044CBC	0x044CC0	instrucao_remontada	Queda do fluxo de 0x044CB8 (lea).
+0x044CC0	0x044CC2	instrucao_remontada	Queda do fluxo de 0x044CBC (movem).
+0x044CC2	0x044CC4	instrucao_remontada	Queda do fluxo de 0x044CC0 (tst).
+0x044CC4	0x044CC6	instrucao_remontada	Queda do fluxo de 0x044CC2 (beq).
+0x044CC6	0x044CC8	instrucao_remontada	Queda do fluxo de 0x044CC4 (cmp).
+0x044CC8	0x044CCE	instrucao_remontada	Destino direto de 0x044CC2 (beq).
+0x044CCE	0x044CD0	instrucao_remontada	Queda do fluxo de 0x044CC8 (btst).
+0x044CD0	0x044CD2	instrucao_remontada	Queda do fluxo de 0x044CCE (bne).
+0x044CD2	0x044CD4	instrucao_remontada	Queda do fluxo de 0x044CD0 (move).
+0x044CD4	0x044CD6	instrucao_remontada	Queda do fluxo de 0x044CD2 (clr).
+0x044CD6	0x044CD8	instrucao_remontada	Queda do fluxo de 0x044CD4 (clr).
+0x044CD8	0x044CDC	instrucao_remontada	Queda do fluxo de 0x044CD6 (clr).
+0x044CDC	0x044CE0	instrucao_remontada	Queda do fluxo de 0x044CD8 (move).
+0x044CE0	0x044CE2	trap_line_a	Queda do fluxo de 0x044CDC (move).
+0x044CE2	0x044CE6	instrucao_remontada	Queda do fluxo de 0x044CE0 (trap).
+0x044CE6	0x044CEA	instrucao_remontada	Queda do fluxo de 0x044CE2 (move).
+0x044CEA	0x044CEC	instrucao_remontada	Queda do fluxo de 0x044CE6 (movem).
+0x044CEC	0x044CEE	instrucao_remontada	Queda do fluxo de 0x044CEA (tst).
+0x044CEE	0x044CF0	instrucao_remontada	Queda do fluxo de 0x044CEC (bmi).
+0x044CF0	0x044CF2	instrucao_remontada	Queda do fluxo de 0x044CEE (move).
+0x044CF2	0x044CF8	instrucao_remontada	Destino direto de 0x044CC6 (bne).
+0x044CF8	0x044CFA	instrucao_remontada	Queda do fluxo de 0x044CF2 (btst).
+0x044CFA	0x044CFC	instrucao_remontada	Destino direto de 0x044D02 (beq).
+0x044CFC	0x044CFE	instrucao_remontada	Queda do fluxo de 0x044CFA (addq).
+0x044CFE	0x044D02	instrucao_remontada	Destino direto de 0x044CCE (bne).
+0x044D02	0x044D04	instrucao_remontada	Queda do fluxo de 0x044CFE (move).
+0x044D04	0x044D06	instrucao_remontada	Queda do fluxo de 0x044D02 (beq).
+0x044D06	0x044D08	instrucao_remontada	Queda do fluxo de 0x044D04 (move).
+0x044D08	0x044D0A	instrucao_remontada	Queda do fluxo de 0x044D06 (move).
+0x044D0A	0x044D12	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x084, cuja entrada da ROM é 0x004704.
+0x044D12	0x044D14	instrucao_remontada	Queda do fluxo de 0x044D0A (move).
+0x044D14	0x044D1C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x010, cuja entrada da ROM é 0x004690.
+0x044D1C	0x044D1E	instrucao_remontada	Queda do fluxo de 0x044D14 (move).
+0x044D1E	0x044D26	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x00C, cuja entrada da ROM é 0x00468C.
+0x044D26	0x044D28	instrucao_remontada	Queda do fluxo de 0x044D1E (move).
+0x044D28	0x044D30	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x080, cuja entrada da ROM é 0x004700.
+0x044D30	0x044D32	instrucao_remontada	Queda do fluxo de 0x044D28 (move).
+0x044D32	0x044D3A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x07C, cuja entrada da ROM é 0x0046FC.
+0x044D3A	0x044D3C	instrucao_remontada	Queda do fluxo de 0x044D32 (move).
+0x044D3C	0x044D44	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x078, cuja entrada da ROM é 0x0046F8.
+0x044D44	0x044D46	instrucao_remontada	Queda do fluxo de 0x044D3C (move).
+0x044D46	0x044D4E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x074, cuja entrada da ROM é 0x0046F4.
+0x044D4E	0x044D50	instrucao_remontada	Queda do fluxo de 0x044D46 (move).
+0x044D50	0x044D58	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x070, cuja entrada da ROM é 0x0046F0.
+0x044D58	0x044D5A	instrucao_remontada	Queda do fluxo de 0x044D50 (move).
+0x044D5A	0x044D62	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x06C, cuja entrada da ROM é 0x0046EC.
+0x044D62	0x044D64	instrucao_remontada	Queda do fluxo de 0x044D5A (move).
+0x044D64	0x044D6C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x068, cuja entrada da ROM é 0x0046E8.
+0x044D6C	0x044D6E	instrucao_remontada	Queda do fluxo de 0x044D64 (move).
+0x044D6E	0x044D76	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x064, cuja entrada da ROM é 0x0046E4.
+0x044D76	0x044D78	instrucao_remontada	Queda do fluxo de 0x044D6E (move).
+0x044D78	0x044D80	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x060, cuja entrada da ROM é 0x0046E0.
+0x044D80	0x044D82	instrucao_remontada	Queda do fluxo de 0x044D78 (move).
+0x044D82	0x044D8A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x05C, cuja entrada da ROM é 0x0046DC.
+0x044D8A	0x044D8C	instrucao_remontada	Queda do fluxo de 0x044D82 (move).
+0x044D8C	0x044D94	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x058, cuja entrada da ROM é 0x0046D8.
+0x044D94	0x044D96	instrucao_remontada	Queda do fluxo de 0x044D8C (move).
+0x044D96	0x044D9E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x054, cuja entrada da ROM é 0x0046D4.
+0x044D9E	0x044DA0	instrucao_remontada	Queda do fluxo de 0x044D96 (move).
+0x044DA0	0x044DA8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x050, cuja entrada da ROM é 0x0046D0.
+0x044DA8	0x044DAA	instrucao_remontada	Queda do fluxo de 0x044DA0 (move).
+0x044DAA	0x044DB2	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x038, cuja entrada da ROM é 0x0046B8.
+0x044DB2	0x044DB4	instrucao_remontada	Queda do fluxo de 0x044DAA (move).
+0x044DB4	0x044DBC	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x034, cuja entrada da ROM é 0x0046B4.
+0x044DBC	0x044DBE	instrucao_remontada	Queda do fluxo de 0x044DB4 (move).
+0x044DBE	0x044DC6	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x04C, cuja entrada da ROM é 0x0046CC.
+0x044DC6	0x044DC8	instrucao_remontada	Queda do fluxo de 0x044DBE (move).
+0x044DC8	0x044DD0	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x048, cuja entrada da ROM é 0x0046C8.
+0x044DD0	0x044DD2	instrucao_remontada	Queda do fluxo de 0x044DC8 (move).
+0x044DD2	0x044DDA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x03C, cuja entrada da ROM é 0x0046BC.
+0x044DDA	0x044DDC	instrucao_remontada	Queda do fluxo de 0x044DD2 (move).
+0x044DDC	0x044DE4	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x044, cuja entrada da ROM é 0x0046C4.
+0x044DE4	0x044DE6	instrucao_remontada	Queda do fluxo de 0x044DDC (move).
+0x044DE6	0x044DEE	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x040, cuja entrada da ROM é 0x0046C0.
+0x044DEE	0x044DF0	instrucao_remontada	Queda do fluxo de 0x044DE6 (move).
+0x044DF0	0x044DF8	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x030, cuja entrada da ROM é 0x0046B0.
+0x044DF8	0x044DFA	instrucao_remontada	Queda do fluxo de 0x044DF0 (move).
+0x044DFA	0x044E02	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x02C, cuja entrada da ROM é 0x0046AC.
+0x044E02	0x044E04	instrucao_remontada	Queda do fluxo de 0x044DFA (move).
+0x044E04	0x044E0C	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x028, cuja entrada da ROM é 0x0046A8.
+0x044E0C	0x044E0E	instrucao_remontada	Queda do fluxo de 0x044E04 (move).
+0x044E0E	0x044E16	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x024, cuja entrada da ROM é 0x0046A4.
+0x044E16	0x044E18	instrucao_remontada	Queda do fluxo de 0x044E0E (move).
+0x044E18	0x044E20	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x020, cuja entrada da ROM é 0x0046A0.
+0x044E20	0x044E22	instrucao_remontada	Queda do fluxo de 0x044E18 (move).
+0x044E22	0x044E2A	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x01C, cuja entrada da ROM é 0x00469C.
+0x044E2A	0x044E2C	instrucao_remontada	Queda do fluxo de 0x044E22 (move).
+0x044E2C	0x044E34	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x018, cuja entrada da ROM é 0x004698.
+0x044E34	0x044E36	instrucao_remontada	Queda do fluxo de 0x044E2C (move).
+0x044E36	0x044E3E	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x014, cuja entrada da ROM é 0x004694.
+0x044E3E	0x044E40	instrucao_remontada	Queda do fluxo de 0x044E36 (move).
+0x044E40	0x044E48	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x008, cuja entrada da ROM é 0x004688.
+0x044E48	0x044E4A	instrucao_remontada	Queda do fluxo de 0x044E40 (move).
+0x044E4A	0x044E52	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2040+0x004, cuja entrada da ROM é 0x004684.
+0x044E52	0x044E54	instrucao_remontada	Queda do fluxo de 0x044E4A (move).
+0x04C84A	0x04C852	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x2020+0x008, cuja entrada da ROM é 0x003C18.
+0x04C852	0x04C854	instrucao_remontada	Queda do fluxo de 0x04C84A (move).
+0x04F4E2	0x04F4EA	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x208C+0x004, cuja entrada da ROM é 0x005E54.
+0x04F4EA	0x04F4EC	instrucao_remontada	Queda do fluxo de 0x04F4E2 (move).
+0x04FB3E	0x04FB46	instrucao_remontada	Veneer MOVE.L/RTS canônico: lê o slot RAM 0x208C+0x028, cuja entrada da ROM é 0x005E78.
+0x04FB46	0x04FB48	instrucao_remontada	Queda do fluxo de 0x04FB3E (move).

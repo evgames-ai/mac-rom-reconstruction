@@ -1,0 +1,265 @@
+start	end_exclusive	module	bytes	source_annotations	evidence
+0x000642	0x00064A	m68k_toolbox	4c 3c 70 07 00 00 00 03	m68k_toolbox.s:418 MULU.L #3,%d7	MULU.L imediato #3 em D7, equivalente à New World $000784. A extensão original 0x7007 é preservada.
+0x00104C	0x00104E	m68k_toolbox	66 66	m68k_toolbox.s:1188 bne.b $10b4	desmontagem anotada; codificação preservada por diretiva
+0x002AB4	0x002ABC	m68k_toolbox	48 70 81 e2 02 b6 01 74	m68k_toolbox.s:3045 pea.l ([$2b6], $174)	desmontagem anotada; codificação preservada por diretiva
+0x002AC2	0x002AC6	m68k_toolbox	61 00 01 42	m68k_toolbox.s:3048 bsr.w $2c06	desmontagem anotada; codificação preservada por diretiva
+0x00855E	0x008570	m68k_toolbox	f0 12 40 00 f0 00 24 00 f0 10 4c 00 f0 28 40 00 00 08	m68k_toolbox.s:7431 fmove.l (a2), fp0 | m68k_toolbox.s:7432 fmove fp0, fp1 | m68k_toolbox.s:7433 fmove.x invalid, fp0 | m68k_toolbox.s:7434 fmove.l $8(a0), fp0	desmontagem anotada; codificação preservada por diretiva
+0x010B22	0x010B28	m68k_toolbox	19 7c ff ff 00 11	m68k_toolbox.s:17525 G3 CFG	Continuidade após instrução estabelecida 0x010B1E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x010C96	0x010C9C	m68k_toolbox	d2 bc 00 08 00 00	m68k_toolbox.s:17654 G3 CFG	Continuidade após instrução estabelecida 0x010C92 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x010CCC	0x010CD2	m68k_toolbox	d2 bc 00 08 00 00	m68k_toolbox.s:17669 G3 CFG	Continuidade após instrução estabelecida 0x010CC8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0111D4	0x0111DA	m68k_toolbox	4e b0 81 61 00 0c	m68k_toolbox.s:18050 G3 CFG	Queda do fluxo de 0x0111D2 (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01148C	0x011490	m68k_toolbox	4e b1 81 51	m68k_toolbox.s:18255 G3 CFG	Continuidade após instrução estabelecida 0x01148A (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x011570	0x011576	m68k_toolbox	4e f0 81 61 00 10	m68k_toolbox.s:18329 G3 CFG	Queda do fluxo de 0x01156E (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x011C20	0x011C24	m68k_toolbox	4e b0 81 51	m68k_toolbox.s:18867 G3 CFG	Continuidade após instrução estabelecida 0x011C1E (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x012C32	0x012C34	m68k_toolbox	f4 f8	m68k_toolbox.s:20173 G3 CFG	Entrada instalada no vetor $06F4 por $012CD2–$012CDC. Opcode de emulador $F4F8 seguido de RTS. Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01422E	0x014234	m68k_toolbox	20 3c 00 00 00 01	m68k_toolbox.s:21365 G3 CFG	Continuidade após instrução estabelecida 0x01422C (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01423E	0x014244	m68k_toolbox	20 3c 00 00 00 02	m68k_toolbox.s:21369 G3 CFG	Continuidade após instrução estabelecida 0x01423A (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01424C	0x014252	m68k_toolbox	20 3c 00 00 00 0d	m68k_toolbox.s:21373 G3 CFG	Continuidade após instrução estabelecida 0x01424A (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x014254	0x01425A	m68k_toolbox	20 3c 00 00 00 03	m68k_toolbox.s:21375 G3 CFG	MOVE.L fornece seletor 3 ao opcode F-line $FE04 seguinte; New World $016704 confirma janela de contexto. Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x014262	0x014268	m68k_toolbox	20 3c 00 00 00 04	m68k_toolbox.s:21379 G3 CFG	Continuidade após instrução estabelecida 0x014260 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x014276	0x01427C	m68k_toolbox	20 3c 00 00 00 0f	m68k_toolbox.s:21385 G3 CFG	Continuidade após instrução estabelecida 0x014274 (beq). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x014340	0x014346	m68k_toolbox	20 3c 00 00 00 05	m68k_toolbox.s:21426 G3 CFG	Continuidade após instrução estabelecida 0x01433C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0148FC	0x014902	m68k_toolbox	20 3c 00 00 00 05	m68k_toolbox.s:21857 G3 CFG	Continuidade após instrução estabelecida 0x0148F8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0188E0	0x0188E6	m68k_toolbox	d0 bc 00 00 00 8e	m68k_toolbox.s:26988 G3 CFG	Continuidade após instrução estabelecida 0x0188DE (asl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01B39E	0x01B3A0	m68k_toolbox	66 66	m68k_toolbox.s:30296 bne.b $1b406	desmontagem anotada; codificação preservada por diretiva
+0x01CBF0	0x01CBF8	m68k_toolbox	43 f0 15 a6 0d 04 00 40	m68k_toolbox.s:32046 G3 CFG	Queda do fluxo de 0x01CBEA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01D80E	0x01D814	m68k_toolbox	d2 bc 00 00 00 f0	m68k_toolbox.s:33025 G3 CFG	Continuidade após instrução estabelecida 0x01D806 (muls). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01E5AC	0x01E5B0	m68k_toolbox	d0 7c 00 20	m68k_toolbox.s:34101 G3 CFG	Continuidade após instrução estabelecida 0x01E5A8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x01E6B8	0x01E6BC	m68k_toolbox	d0 7c 00 20	m68k_toolbox.s:34195 G3 CFG	Continuidade após instrução estabelecida 0x01E6B4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x025E0C	0x025E0E	m68k_toolbox	66 66	m68k_toolbox.s:44184 bne.b $25e74	desmontagem anotada; codificação preservada por diretiva
+0x0277F2	0x0277F8	m68k_toolbox	4c 2a 30 03 00 1c	m68k_toolbox.s:46304 mulu.l $1c(a2), d3	desmontagem anotada; codificação preservada por diretiva
+0x027880	0x027882	m68k_toolbox	66 66	m68k_toolbox.s:46350 bne.b $278e8	desmontagem anotada; codificação preservada por diretiva
+0x027892	0x027898	m68k_toolbox	4c 2a 20 02 00 1c	m68k_toolbox.s:46357 mulu.l $1c(a2), d2	desmontagem anotada; codificação preservada por diretiva
+0x0278CC	0x0278D0	m68k_toolbox	4c 06 30 03	m68k_toolbox.s:46377 mulu.l d6, d3	desmontagem anotada; codificação preservada por diretiva
+0x0278D8	0x0278DE	m68k_toolbox	4c 2a 60 06 00 1c	m68k_toolbox.s:46382 mulu.l $1c(a2), d6	desmontagem anotada; codificação preservada por diretiva
+0x03408C	0x03408E	m68k_toolbox	01 01	m68k_toolbox.s:62057 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x0340AA	0x0340AC	m68k_toolbox	01 01	m68k_toolbox.s:62069 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x039052	0x039054	m68k_toolbox	66 66	m68k_toolbox.s:69088 bne.b $390ba	desmontagem anotada; codificação preservada por diretiva
+0x040FFE	0x041004	m68k_toolbox	d0 bc 00 00 00 87	m68k_toolbox.s:80082 G3 CFG	Continuidade após instrução estabelecida 0x040FFC (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x045D32	0x045D38	m68k_toolbox	d0 bc 00 00 00 b4	m68k_toolbox.s:86828 G3 CFG	Continuidade após instrução estabelecida 0x045D30 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x046894	0x04689A	m68k_toolbox	80 bc 00 00 05 00	m68k_toolbox.s:87748 G3 CFG	Continuidade após instrução estabelecida 0x046892 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0468D4	0x0468DA	m68k_toolbox	80 bc 00 00 01 00	m68k_toolbox.s:87771 G3 CFG	Continuidade após instrução estabelecida 0x0468D2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x04A1F4	0x04A1FA	m68k_toolbox	c0 bc 00 00 40 00	m68k_toolbox.s:92605 G3 CFG	Continuidade após instrução estabelecida 0x04A1F2 (and). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x04AB9A	0x04ABA0	m68k_toolbox	d0 bc 00 00 07 08	m68k_toolbox.s:93446 G3 CFG	Continuidade após instrução estabelecida 0x04AB98 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x04AF70	0x04AF74	m68k_toolbox	18 bc ff ff	m68k_toolbox.s:93763 G3 CFG	Continuidade após instrução estabelecida 0x04AF6C (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x051A0A	0x051A10	m68k_toolbox	d0 bc 00 00 00 80	m68k_toolbox.s:102554 G3 CFG	Continuidade após instrução estabelecida 0x051A08 (asl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x051EB6	0x051EBC	m68k_toolbox	11 7c ff ff 00 28	m68k_toolbox.s:102923 G3 CFG	Continuidade após instrução estabelecida 0x051EB4 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x051EBE	0x051EC4	m68k_toolbox	11 7c ff ff 00 29	m68k_toolbox.s:102925 G3 CFG	Continuidade após instrução estabelecida 0x051EBC (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053E6E	0x053E72	m68k_toolbox	80 3c 00 10	m68k_toolbox.s:105466 G3 CFG	Continuidade após instrução estabelecida 0x053E6C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053F40	0x053F46	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105534 G3 CFG	Continuidade após instrução estabelecida 0x053F3E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053F8E	0x053F94	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105567 G3 CFG	Continuidade após instrução estabelecida 0x053F8C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053FE6	0x053FEC	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105594 G3 CFG	Continuidade após instrução estabelecida 0x053FE4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053FF8	0x053FFE	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105601 G3 CFG	Continuidade após instrução estabelecida 0x053FF6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054014	0x05401A	m68k_toolbox	d4 bc 00 00 04 00	m68k_toolbox.s:105611 G3 CFG	Continuidade após instrução estabelecida 0x054012 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05431C	0x054322	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105874 G3 CFG	Continuidade após instrução estabelecida 0x05431A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054380	0x054386	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105916 G3 CFG	Continuidade após instrução estabelecida 0x05437E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0543DC	0x0543E2	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105942 G3 CFG	Continuidade após instrução estabelecida 0x0543DA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054444	0x05444A	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:105981 G3 CFG	Continuidade após instrução estabelecida 0x054442 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054DD0	0x054DD6	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:106808 G3 CFG	Continuidade após instrução estabelecida 0x054DCE (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054E18	0x054E1E	m68k_toolbox	80 bc fe e0 00 00	m68k_toolbox.s:106834 G3 CFG	Continuidade após instrução estabelecida 0x054E16 (and). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x055DAA	0x055DB0	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:108025 G3 CFG	Continuidade após instrução estabelecida 0x055DA8 (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056020	0x056026	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:108223 G3 CFG	Continuidade após instrução estabelecida 0x05601E (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056AEC	0x056AF2	m68k_toolbox	19 7c ff ff 00 28	m68k_toolbox.s:109057 G3 CFG	Continuidade após instrução estabelecida 0x056AE6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056AF2	0x056AF8	m68k_toolbox	19 7c ff ff 00 29	m68k_toolbox.s:109058 G3 CFG	Queda do fluxo de 0x056AEC (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x057556	0x05755A	m68k_toolbox	c2 7c 00 01	m68k_toolbox.s:109918 G3 CFG	Continuidade após instrução estabelecida 0x057552 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0579FE	0x057A02	m68k_toolbox	c0 7c 00 80	m68k_toolbox.s:110305 G3 CFG	Continuidade após instrução estabelecida 0x0579FA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x057A0E	0x057A12	m68k_toolbox	c0 7c 00 10	m68k_toolbox.s:110309 G3 CFG	Continuidade após instrução estabelecida 0x057A0A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0581F2	0x0581F8	m68k_toolbox	c0 bc 00 00 08 00	m68k_toolbox.s:110935 G3 CFG	Continuidade após instrução estabelecida 0x0581F0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058206	0x05820C	m68k_toolbox	c0 bc 00 02 00 00	m68k_toolbox.s:110939 G3 CFG	Continuidade após instrução estabelecida 0x058202 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058244	0x05824A	m68k_toolbox	c0 bc 00 01 00 00	m68k_toolbox.s:110956 G3 CFG	Continuidade após instrução estabelecida 0x058240 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0582F4	0x0582FA	m68k_toolbox	c0 bc 00 04 00 00	m68k_toolbox.s:111008 G3 CFG	Continuidade após instrução estabelecida 0x0582F0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058BE2	0x058BE6	m68k_toolbox	c0 7c 80 00	m68k_toolbox.s:111732 G3 CFG	Continuidade após instrução estabelecida 0x058BDE (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058CA6	0x058CAA	m68k_toolbox	c0 7c 00 3c	m68k_toolbox.s:111797 G3 CFG	Continuidade após instrução estabelecida 0x058CA2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058FB6	0x058FBA	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:111978 G3 CFG	Continuidade após instrução estabelecida 0x058FB2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05903A	0x05903E	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:112014 G3 CFG	Continuidade após instrução estabelecida 0x059036 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x059160	0x059164	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:112106 G3 CFG	Continuidade após instrução estabelecida 0x05915C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05A510	0x05A514	m68k_toolbox	c0 7c 80 00	m68k_toolbox.s:113589 G3 CFG	Continuidade após instrução estabelecida 0x05A50E (ext). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05A9F8	0x05A9FE	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:113925 G3 CFG	Continuidade após instrução estabelecida 0x05A9F4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AA50	0x05AA56	m68k_toolbox	c0 bc 00 00 00 04	m68k_toolbox.s:113950 G3 CFG	Continuidade após instrução estabelecida 0x05AA4C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AA8A	0x05AA90	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:113966 G3 CFG	Continuidade após instrução estabelecida 0x05AA86 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AADE	0x05AAE4	m68k_toolbox	c0 bc 00 00 00 04	m68k_toolbox.s:113991 G3 CFG	Continuidade após instrução estabelecida 0x05AADA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05FAA4	0x05FAAA	m68k_toolbox	c0 bc 88 88 88 88	m68k_toolbox.s:119184 G3 CFG	Continuidade após instrução estabelecida 0x05FAA2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05FAB0	0x05FAB6	m68k_toolbox	c0 bc 22 22 22 22	m68k_toolbox.s:119188 G3 CFG	Continuidade após instrução estabelecida 0x05FAAE (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05FAFA	0x05FB00	m68k_toolbox	d0 bc 00 00 00 80	m68k_toolbox.s:119208 G3 CFG	Continuidade após instrução estabelecida 0x05FAF8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FB4	0x060FBA	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:121022 G3 CFG	Continuidade após instrução estabelecida 0x060FB0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FC6	0x060FCC	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:121027 G3 CFG	Continuidade após instrução estabelecida 0x060FC2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FD8	0x060FDE	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:121032 G3 CFG	Continuidade após instrução estabelecida 0x060FD4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x061334	0x061338	m68k_toolbox	d0 7c bf f8	m68k_toolbox.s:121325 G3 CFG	Continuidade após instrução estabelecida 0x061332 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x062B52	0x062B54	m68k_toolbox	62 62	m68k_toolbox.s:123391 bhi.b $62bb6	desmontagem anotada; codificação preservada por diretiva
+0x0631E8	0x0631EA	m68k_toolbox	66 66	m68k_toolbox.s:124032 bne.b $63250	desmontagem anotada; codificação preservada por diretiva
+0x0637F8	0x0637FE	m68k_toolbox	d2 bc 00 00 00 8a	m68k_toolbox.s:124577 G3 CFG	Continuidade após instrução estabelecida 0x0637F0 (muls). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x064B60	0x064B66	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:126249 G3 CFG	Continuidade após instrução estabelecida 0x064B5C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x064C88	0x064C8E	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:126345 G3 CFG	Continuidade após instrução estabelecida 0x064C84 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06537A	0x065380	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:126954 G3 CFG	Continuidade após instrução estabelecida 0x065376 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x065602	0x065606	m68k_toolbox	c0 7c 00 08	m68k_toolbox.s:127172 G3 CFG	Continuidade após instrução estabelecida 0x065600 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06566E	0x065672	m68k_toolbox	d0 7c 00 15	m68k_toolbox.s:127211 G3 CFG	Continuidade após instrução estabelecida 0x06566A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x069408	0x06940E	m68k_toolbox	d0 bc ff ff ff 36	m68k_toolbox.s:132455 G3 CFG	Continuidade após instrução estabelecida 0x069406 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06DBF2	0x06DBF8	m68k_toolbox	11 7c ff ff 00 28	m68k_toolbox.s:138716 G3 CFG	Continuidade após instrução estabelecida 0x06DBF0 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06DBFA	0x06DC00	m68k_toolbox	11 7c ff ff 00 29	m68k_toolbox.s:138718 G3 CFG	Continuidade após instrução estabelecida 0x06DBF8 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x070A30	0x070A34	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:142547 G3 CFG	Continuidade após instrução estabelecida 0x070A2E (sub). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x071098	0x07109C	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:143101 G3 CFG	Continuidade após instrução estabelecida 0x071094 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07119C	0x0711A0	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:143193 G3 CFG	Continuidade após instrução estabelecida 0x071198 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x079312	0x079318	m68k_toolbox	dc bc 00 00 01 00	m68k_toolbox.s:153578 G3 CFG	Continuidade após instrução estabelecida 0x079310 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x079870	0x079876	m68k_toolbox	dc bc 00 00 00 80	m68k_toolbox.s:153987 G3 CFG	Continuidade após instrução estabelecida 0x07986E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07A6DA	0x07A6DE	m68k_toolbox	d0 7c 00 4b	m68k_toolbox.s:155100 G3 CFG	Continuidade após instrução estabelecida 0x07A6D8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07C4C8	0x07C4CC	m68k_toolbox	d0 7c 00 4b	m68k_toolbox.s:157378 G3 CFG	Continuidade após instrução estabelecida 0x07C4C6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07DE1C	0x07DE20	m68k_toolbox	9a 7c 00 30	m68k_toolbox.s:159609 G3 CFG	Continuidade após instrução estabelecida 0x07DE1A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08A53E	0x08A540	m68k_toolbox	01 01	m68k_toolbox.s:175800 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x08CC52	0x08CC56	m68k_toolbox	4c 00 40 04	m68k_toolbox.s:178566 G3 CFG	Continuidade após instrução estabelecida 0x08CC50 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08DC80	0x08DC88	m68k_toolbox	2f 30 81 e2 20 54 03 28	m68k_toolbox.s:179825 move.l ([$2054],$328),-(a7)	desmontagem anotada; codificação preservada por diretiva
+0x08DCD8	0x08DCDC	m68k_toolbox	20 75 81 51	m68k_toolbox.s:179855 movea.l ([a5]), a0	desmontagem anotada; codificação preservada por diretiva
+0x08E1B0	0x08E1B4	m68k_toolbox	20 75 81 51	m68k_toolbox.s:180262 movea.l ([a5]), a0	desmontagem anotada; codificação preservada por diretiva
+0x08E1E6	0x08E1EA	m68k_toolbox	20 75 81 51	m68k_toolbox.s:180282 movea.l ([a5]), a0	desmontagem anotada; codificação preservada por diretiva
+0x08E892	0x08E896	m68k_toolbox	4c 06 58 05	m68k_toolbox.s:180830 muls.l d6, d5	desmontagem anotada; codificação preservada por diretiva
+0x08E8F4	0x08E8F8	m68k_toolbox	4c 00 58 05	m68k_toolbox.s:180862 muls.l d0, d5	desmontagem anotada; codificação preservada por diretiva
+0x08EABE	0x08EAC4	m68k_toolbox	41 f6 69 25 ff 78	m68k_toolbox.s:180990 lea.l ([$ff78, a6], d6.l), a0	desmontagem anotada; codificação preservada por diretiva
+0x08F478	0x08F47E	m68k_toolbox	2c 36 75 25 ff 78	m68k_toolbox.s:181828 G3 CFG	Continuidade após instrução estabelecida 0x08F474 (and). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F616	0x08F61C	m68k_toolbox	47 f6 75 25 ff 78	m68k_toolbox.s:181961 lea.l ([$ff78, a6], d7.w * 4), a3	desmontagem anotada; codificação preservada por diretiva
+0x08F752	0x08F758	m68k_toolbox	2c 36 75 25 ff 78	m68k_toolbox.s:182053 G3 CFG	Continuidade após instrução estabelecida 0x08F74E (andi). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F7AC	0x08F7B2	m68k_toolbox	47 f6 05 25 ff 78	m68k_toolbox.s:182079 lea.l ([$ff78, a6], d0.w * 4), a3	desmontagem anotada; codificação preservada por diretiva
+0x08F7F0	0x08F7F6	m68k_toolbox	47 f6 05 25 ff 78	m68k_toolbox.s:182100 G3 CFG	Continuidade após instrução estabelecida 0x08F7EC (andi). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F850	0x08F8AC	m68k_toolbox	00 00 11 48 00 00 09 90 00 00 08 40 00 00 0c 48 00 00 14 58 00 00 0d b0 00 00 0a f0 00 00 0e e8 00 00 10 30 00 00 10 8a 00 00 08 f4 00 00 07 cc 00 00 0b ac 00 00 14 04 00 00 0d 44 00 00 0a 7c 00 00 0e 7c 00 00 0f c4 00 00 12 00 00 00 12 00 00 00 12 00 00 00 12 00 00 00 12 d8	m68k_toolbox.s:182119 ori.b #$48, d0 | m68k_toolbox.s:182120 ori.b #$90, d0 | m68k_toolbox.s:182121 ori.b #$40, d0 | m68k_toolbox.s:182122 ori.b #$48, d0 | m68k_toolbox.s:182123 ori.b #$58, d0 | m68k_toolbox.s:182124 ori.b #$b0, d0 | m68k_toolbox.s:182125 ori.b #$f0, d0 | m68k_toolbox.s:182126 ori.b #$e8, d0 | m68k_toolbox.s:182127 ori.b #$30, d0 | m68k_toolbox.s:182129 ori.b #$8a, d0 | m68k_toolbox.s:182130 ori.b #$f4, d0 | m68k_toolbox.s:182131 ori.b #$cc, d0 | m68k_toolbox.s:182132 ori.b #$ac, d0 | m68k_toolbox.s:182133 ori.b #$4, d0 | m68k_toolbox.s:182134 ori.b #$44, d0 | m68k_toolbox.s:182135 ori.b #$7c, d0 | m68k_toolbox.s:182136 ori.b #$7c, d0 | m68k_toolbox.s:182137 ori.b #$c4, d0 | m68k_toolbox.s:182139 ori.b #$0, d0 | m68k_toolbox.s:182140 ori.b #$0, d0 | m68k_toolbox.s:182141 ori.b #$0, d0 | m68k_toolbox.s:182142 ori.b #$0, d0 | m68k_toolbox.s:182143 ori.b #$d8, d0	desmontagem anotada; codificação preservada por diretiva
+0x0924B0	0x0924BC	m68k_toolbox	00 00 0d b8 00 00 0d b8 00 00 0d b8	m68k_toolbox.s:186219 ori.b #$b8, d0 | m68k_toolbox.s:186220 ori.b #$b8, d0 | m68k_toolbox.s:186221 ori.b #$b8, d0	desmontagem anotada; codificação preservada por diretiva
+0x093B1E	0x093B20	m68k_toolbox	60 60	m68k_toolbox.s:188240 bra.b $93b80	desmontagem anotada; codificação preservada por diretiva
+0x096122	0x096124	m68k_toolbox	66 66	m68k_toolbox.s:191669 bne.b $9618a	desmontagem anotada; codificação preservada por diretiva
+0x09ECB8	0x09ECD4	m68k_toolbox	00 00 03 34 00 00 05 c4 00 00 0b 84 00 00 0b e4 00 00 0c bc 00 00 0c d4 00 00 0d 7c	m68k_toolbox.s:203186 ori.b #$34, d0 | m68k_toolbox.s:203187 ori.b #$c4, d0 | m68k_toolbox.s:203188 ori.b #$84, d0 | m68k_toolbox.s:203189 ori.b #$e4, d0 | m68k_toolbox.s:203190 ori.b #$bc, d0 | m68k_toolbox.s:203191 ori.b #$d4, d0 | m68k_toolbox.s:203192 ori.b #$7c, d0	desmontagem anotada; codificação preservada por diretiva
+0x09ECD8	0x09ECF4	m68k_toolbox	00 00 03 4c 00 00 05 dc 00 00 0b d8 00 00 0d 1e 00 00 0d 56 00 00 0d 14 00 00 0d 4c	m68k_toolbox.s:203194 ori.b #$4c, d0 | m68k_toolbox.s:203195 ori.b #$dc, d0 | m68k_toolbox.s:203196 ori.b #$d8, d0 | m68k_toolbox.s:203197 ori.b #$1e, d0 | m68k_toolbox.s:203198 ori.b #$56, d0 | m68k_toolbox.s:203199 ori.b #$14, d0 | m68k_toolbox.s:203200 ori.b #$4c, d0	desmontagem anotada; codificação preservada por diretiva
+0x09ECF8	0x09ED0C	m68k_toolbox	00 00 02 b4 00 00 05 c4 00 00 0a 6c 00 00 0b bc 00 00 0c 1c	m68k_toolbox.s:203203 ori.b #$b4, d0 | m68k_toolbox.s:203204 ori.b #$c4, d0 | m68k_toolbox.s:203205 ori.b #$6c, d0 | m68k_toolbox.s:203206 ori.b #$bc, d0 | m68k_toolbox.s:203207 ori.b #$1c, d0	desmontagem anotada; codificação preservada por diretiva
+0x0A1FF4	0x0A2024	m68k_toolbox	00 00 03 7c 00 00 04 0c 00 00 04 c4 00 00 05 64 00 00 07 94 00 00 08 cc 00 00 02 c4 00 00 02 cc 00 00 03 04 00 00 03 1c 00 00 03 3c 00 00 03 54	m68k_toolbox.s:207389 ori.b #$7c, d0 | m68k_toolbox.s:207390 ori.b #$c, d0 | m68k_toolbox.s:207391 ori.b #$c4, d0 | m68k_toolbox.s:207392 ori.b #$64, d0 | m68k_toolbox.s:207393 ori.b #$94, d0 | m68k_toolbox.s:207394 ori.b #$cc, d0 | m68k_toolbox.s:207396 ori.b #$c4, d0 | m68k_toolbox.s:207397 ori.b #$cc, d0 | m68k_toolbox.s:207398 ori.b #$4, d0 | m68k_toolbox.s:207399 ori.b #$1c, d0 | m68k_toolbox.s:207400 ori.b #$3c, d0 | m68k_toolbox.s:207401 ori.b #$54, d0	desmontagem anotada; codificação preservada por diretiva
+0x0A2034	0x0A2044	m68k_toolbox	00 00 01 dc 00 00 01 dc 00 00 01 04 00 00 01 04	m68k_toolbox.s:207407 ori.b #$dc, d0 | m68k_toolbox.s:207408 ori.b #$dc, d0 | m68k_toolbox.s:207409 ori.b #$4, d0 | m68k_toolbox.s:207410 ori.b #$4, d0	desmontagem anotada; codificação preservada por diretiva
+0x0A3D3C	0x0A3D3E	m68k_toolbox	01 01	m68k_toolbox.s:209899 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x0D5E40	0x0D5E42	m68k_toolbox	60 0a	m68k_toolbox.s:264535 bra.b $d5e4c	desmontagem anotada; codificação preservada por diretiva
+0x0D5E74	0x0D5E76	m68k_toolbox	62 0a	m68k_toolbox.s:264552 bhi.b $d5e80	desmontagem anotada; codificação preservada por diretiva
+0x0D6370	0x0D6372	m68k_toolbox	60 0a	m68k_toolbox.s:264627 bra.b $d637c	desmontagem anotada; codificação preservada por diretiva
+0x0D638A	0x0D638C	m68k_toolbox	62 2a	m68k_toolbox.s:264632 bhi.b $d63b6	desmontagem anotada; codificação preservada por diretiva
+0x0D7000	0x0D7002	m68k_toolbox	60 0a	m68k_toolbox.s:264788 bra.b $d700c	desmontagem anotada; codificação preservada por diretiva
+0x0D702E	0x0D7030	m68k_toolbox	66 04	m68k_toolbox.s:264803 bne.b $d7034	desmontagem anotada; codificação preservada por diretiva
+0x0D7044	0x0D7046	m68k_toolbox	62 08	m68k_toolbox.s:264811 bhi.b $d704e	desmontagem anotada; codificação preservada por diretiva
+0x0D8110	0x0D8112	m68k_toolbox	60 0a	m68k_toolbox.s:265013 bra.b $d811c	desmontagem anotada; codificação preservada por diretiva
+0x0D8158	0x0D815A	m68k_toolbox	62 08	m68k_toolbox.s:265031 bhi.b $d8162	desmontagem anotada; codificação preservada por diretiva
+0x0D816A	0x0D816C	m68k_toolbox	67 04	m68k_toolbox.s:265038 beq.b $d8170	desmontagem anotada; codificação preservada por diretiva
+0x0DD070	0x0DD072	m68k_toolbox	60 0a	m68k_toolbox.s:265806 bra.b $dd07c	desmontagem anotada; codificação preservada por diretiva
+0x0DD08E	0x0DD090	m68k_toolbox	62 4a	m68k_toolbox.s:265812 bhi.b $dd0da	desmontagem anotada; codificação preservada por diretiva
+0x0DD0A6	0x0DD0A8	m68k_toolbox	67 04	m68k_toolbox.s:265819 beq.b $dd0ac	desmontagem anotada; codificação preservada por diretiva
+0x0DD11C	0x0DD120	m68k_toolbox	51 c8 ff fc	m68k_toolbox.s:265862 dbra d0, $dd11a	desmontagem anotada; codificação preservada por diretiva
+0x0DD1A0	0x0DD1A4	m68k_toolbox	08 c7 00 00	m68k_toolbox.s:265904 bset.b #$0, d7	desmontagem anotada; codificação preservada por diretiva
+0x0DD226	0x0DD22A	m68k_toolbox	08 00 00 03	m68k_toolbox.s:265956 btst.b #$3, d0	desmontagem anotada; codificação preservada por diretiva
+0x0DD2FA	0x0DD2FC	m68k_toolbox	01 01	m68k_toolbox.s:266037 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x0DD30A	0x0DD310	m68k_toolbox	08 b8 00 00 0b 20	m68k_toolbox.s:266043 bclr.b #$0, $b20.w	desmontagem anotada; codificação preservada por diretiva
+0x0DD37C	0x0DD380	m68k_toolbox	45 fa 0c 70	m68k_toolbox.s:266086 lea.l $ddfee(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DD5A2	0x0DD5A6	m68k_toolbox	48 7a 09 6a	m68k_toolbox.s:266305 pea.l $ddf0e(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD5CE	0x0DD5D2	m68k_toolbox	48 7a 09 3e	m68k_toolbox.s:266323 pea.l $ddf0e(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD5EA	0x0DD5EE	m68k_toolbox	48 7a 04 a0	m68k_toolbox.s:266331 pea.l $dda8c(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD5FE	0x0DD602	m68k_toolbox	48 7a 04 7a	m68k_toolbox.s:266338 pea.l $dda7a(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD610	0x0DD616	m68k_toolbox	08 38 00 00 0b 20	m68k_toolbox.s:266345 btst.b #$0, $b20.w	desmontagem anotada; codificação preservada por diretiva
+0x0DD61A	0x0DD61E	m68k_toolbox	48 7a 04 5e	m68k_toolbox.s:266348 pea.l $dda7a(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD62E	0x0DD634	m68k_toolbox	08 38 00 00 0b 20	m68k_toolbox.s:266358 btst.b #$0, $b20.w	desmontagem anotada; codificação preservada por diretiva
+0x0DD638	0x0DD63C	m68k_toolbox	48 7a 04 52	m68k_toolbox.s:266361 pea.l $dda8c(pc)	desmontagem anotada; codificação preservada por diretiva
+0x0DD650	0x0DD652	m68k_toolbox	4e d0	m68k_toolbox.s:266372 jmp (a0)	desmontagem anotada; codificação preservada por diretiva
+0x0DD6C4	0x0DD6C6	m68k_toolbox	4e d0	m68k_toolbox.s:266411 jmp (a0)	desmontagem anotada; codificação preservada por diretiva
+0x0DD6F4	0x0DD6F8	m68k_toolbox	08 00 00 02	m68k_toolbox.s:266433 btst.b #$2, d0	desmontagem anotada; codificação preservada por diretiva
+0x0DD9BC	0x0DD9BE	m68k_toolbox	01 01	m68k_toolbox.s:266711 btst.l d0, d1	desmontagem anotada; codificação preservada por diretiva
+0x0DDA78	0x0DDA7A	m68k_toolbox	4e d0	m68k_toolbox.s:266776 jmp (a0)	desmontagem anotada; codificação preservada por diretiva
+0x0DDB3E	0x0DDB40	m68k_toolbox	72 ec	m68k_toolbox.s:266832 moveq #$ec, d1	desmontagem anotada; codificação preservada por diretiva
+0x0DDCBC	0x0DDCC0	m68k_toolbox	51 c8 ff e4	m68k_toolbox.s:266991 dbra d0, $ddca2	desmontagem anotada; codificação preservada por diretiva
+0x0DDCEA	0x0DDCEE	m68k_toolbox	45 fa 02 82	m68k_toolbox.s:267007 lea.l $ddf6e(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DDCF6	0x0DDCFA	m68k_toolbox	45 fa 02 94	m68k_toolbox.s:267011 lea.l $ddf8c(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DDD02	0x0DDD06	m68k_toolbox	45 fa 02 d6	m68k_toolbox.s:267015 lea.l $ddfda(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DDD14	0x0DDD18	m68k_toolbox	45 fa 02 88	m68k_toolbox.s:267022 lea.l $ddf9e(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DDE0C	0x0DDE10	m68k_toolbox	41 fa 01 60	m68k_toolbox.s:267119 lea.l $ddf6e(pc), a0	desmontagem anotada; codificação preservada por diretiva
+0x0DDE1E	0x0DDE20	m68k_toolbox	4e d0	m68k_toolbox.s:267125 jmp (a0)	desmontagem anotada; codificação preservada por diretiva
+0x0DDE4E	0x0DDE52	m68k_toolbox	41 fa 00 d0	m68k_toolbox.s:267144 lea.l $ddf20(pc), a0	desmontagem anotada; codificação preservada por diretiva
+0x0DDE68	0x0DDE6E	m68k_toolbox	4e d0 41 fa fe e4	m68k_toolbox.s:267156 jmp (a0) | m68k_toolbox.s:267158 lea.l $ddd50(pc), a0	desmontagem anotada; codificação preservada por diretiva
+0x0DDE80	0x0DDE82	m68k_toolbox	4e d0	m68k_toolbox.s:267169 jmp (a0)	desmontagem anotada; codificação preservada por diretiva
+0x0DDE98	0x0DDE9C	m68k_toolbox	45 fa 00 7c	m68k_toolbox.s:267179 lea.l $ddf16(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DDEE2	0x0DDEE6	m68k_toolbox	45 fa 01 2a	m68k_toolbox.s:267201 lea.l $de00e(pc), a2	desmontagem anotada; codificação preservada por diretiva
+0x0DE0D0	0x0DE0D2	m68k_toolbox	60 0a	m68k_toolbox.s:267241 bra.b $de0dc	desmontagem anotada; codificação preservada por diretiva
+0x0DE0EA	0x0DE0EE	m68k_toolbox	6e 00 00 ba	m68k_toolbox.s:267246 bgt.w $de1a6	desmontagem anotada; codificação preservada por diretiva
+0x0DE0F4	0x0DE0F8	m68k_toolbox	6b 00 00 b0	m68k_toolbox.s:267248 bmi.w $de1a6	desmontagem anotada; codificação preservada por diretiva
+0x0DE106	0x0DE10C	m68k_toolbox	62 34 61 00 00 b8	m68k_toolbox.s:267253 bhi.b $de13c | m68k_toolbox.s:267254 bsr.w $de1c2	desmontagem anotada; codificação preservada por diretiva
+0x0DE13A	0x0DE13C	m68k_toolbox	60 06	m68k_toolbox.s:267271 bra.b $de142	desmontagem anotada; codificação preservada por diretiva
+0x0DE158	0x0DE15A	m68k_toolbox	6c 0a	m68k_toolbox.s:267283 bge.b $de164	desmontagem anotada; codificação preservada por diretiva
+0x0DE184	0x0DE186	m68k_toolbox	64 06	m68k_toolbox.s:267301 bcc.b $de18c	desmontagem anotada; codificação preservada por diretiva
+0x0DE190	0x0DE192	m68k_toolbox	67 12	m68k_toolbox.s:267305 beq.b $de1a4	desmontagem anotada; codificação preservada por diretiva
+0x0DE1F0	0x0DE1F4	m68k_toolbox	51 c8 ff fc	m68k_toolbox.s:267338 dbra d0, $de1ee	desmontagem anotada; codificação preservada por diretiva
+0x0DF810	0x0DF812	m68k_toolbox	60 0c	m68k_toolbox.s:267530 bra.b $df81e	desmontagem anotada; codificação preservada por diretiva
+0x0DF832	0x0DF834	m68k_toolbox	67 34	m68k_toolbox.s:267538 beq.b $df868	desmontagem anotada; codificação preservada por diretiva
+0x0DF836	0x0DF83A	m68k_toolbox	67 22 6a 12	m68k_toolbox.s:267540 beq.b $df85a | m68k_toolbox.s:267541 bpl.b $df84c	desmontagem anotada; codificação preservada por diretiva
+0x0DF866	0x0DF868	m68k_toolbox	60 e4	m68k_toolbox.s:267556 bra.b $df84c	desmontagem anotada; codificação preservada por diretiva
+0x0DF870	0x0DF872	m68k_toolbox	67 14	m68k_toolbox.s:267559 beq.b $df886	desmontagem anotada; codificação preservada por diretiva
+0x0DF884	0x0DF886	m68k_toolbox	60 0c	m68k_toolbox.s:267566 bra.b $df892	desmontagem anotada; codificação preservada por diretiva
+0x0DF8AA	0x0DF8AE	m68k_toolbox	6f 00 00 b4	m68k_toolbox.s:267581 ble.w $df960	desmontagem anotada; codificação preservada por diretiva
+0x0DF8CE	0x0DF8D2	m68k_toolbox	6c 00 00 76	m68k_toolbox.s:267594 bge.w $df946	desmontagem anotada; codificação preservada por diretiva
+0x0DF8EC	0x0DF8EE	m68k_toolbox	67 02	m68k_toolbox.s:267605 beq.b $df8f0	desmontagem anotada; codificação preservada por diretiva
+0x0DF91E	0x0DF920	m68k_toolbox	67 14	m68k_toolbox.s:267625 beq.b $df934	desmontagem anotada; codificação preservada por diretiva
+0x0DF944	0x0DF946	m68k_toolbox	60 1a	m68k_toolbox.s:267643 bra.b $df960	desmontagem anotada; codificação preservada por diretiva
+0x0DF94A	0x0DF94C	m68k_toolbox	66 04	m68k_toolbox.s:267645 bne.b $df950	desmontagem anotada; codificação preservada por diretiva
+0x0DF94E	0x0DF950	m68k_toolbox	60 06	m68k_toolbox.s:267647 bra.b $df956	desmontagem anotada; codificação preservada por diretiva
+0x0DF96A	0x0DF972	m68k_toolbox	66 00 fe ee 60 00 fe dc	m68k_toolbox.s:267659 bne.w $df85a | m68k_toolbox.s:267660 bra.w $df84c	desmontagem anotada; codificação preservada por diretiva
+0x0DF9BE	0x0DF9C0	m68k_toolbox	67 16	m68k_toolbox.s:267669 beq.b $df9d6	desmontagem anotada; codificação preservada por diretiva
+0x0DF9C6	0x0DF9C8	m68k_toolbox	67 0e	m68k_toolbox.s:267671 beq.b $df9d6	desmontagem anotada; codificação preservada por diretiva
+0x0DF9DC	0x0DF9DE	m68k_toolbox	66 06	m68k_toolbox.s:267678 bne.b $df9e4	desmontagem anotada; codificação preservada por diretiva
+0x0DF9E8	0x0DF9EA	m68k_toolbox	67 de	m68k_toolbox.s:267682 beq.b $df9c8	desmontagem anotada; codificação preservada por diretiva
+0x0DFA20	0x0DFA22	m68k_toolbox	67 32	m68k_toolbox.s:267699 beq.b $dfa54	desmontagem anotada; codificação preservada por diretiva
+0x0DFA8A	0x0DFA8C	m68k_toolbox	67 5c	m68k_toolbox.s:267733 beq.b $dfae8	desmontagem anotada; codificação preservada por diretiva
+0x0DFAB2	0x0DFAB4	m68k_toolbox	6e 18	m68k_toolbox.s:267748 bgt.b $dfacc	desmontagem anotada; codificação preservada por diretiva
+0x0DFB06	0x0DFB0A	m68k_toolbox	6d 00 00 8a	m68k_toolbox.s:267775 blt.w $dfb92	desmontagem anotada; codificação preservada por diretiva
+0x0DFB10	0x0DFB12	m68k_toolbox	66 04	m68k_toolbox.s:267779 bne.b $dfb16	desmontagem anotada; codificação preservada por diretiva
+0x0DFB24	0x0DFB26	m68k_toolbox	66 28	m68k_toolbox.s:267788 bne.b $dfb4e	desmontagem anotada; codificação preservada por diretiva
+0x0DFB3C	0x0DFB40	m68k_toolbox	61 00 00 74	m68k_toolbox.s:267797 bsr.w $dfbb2	desmontagem anotada; codificação preservada por diretiva
+0x0DFB4E	0x0DFB52	m68k_toolbox	60 00 00 4a	m68k_toolbox.s:267804 bra.w $dfb9a	desmontagem anotada; codificação preservada por diretiva
+0x0DFB54	0x0DFB58	m68k_toolbox	67 00 fe 72	m68k_toolbox.s:267806 beq.w $df9c8	desmontagem anotada; codificação preservada por diretiva
+0x0DFB6C	0x0DFB70	m68k_toolbox	60 00 fe 5a	m68k_toolbox.s:267814 bra.w $df9c8	desmontagem anotada; codificação preservada por diretiva
+0x0DFB72	0x0DFB74	m68k_toolbox	67 1c	m68k_toolbox.s:267816 beq.b $dfb90	desmontagem anotada; codificação preservada por diretiva
+0x0DFB94	0x0DFB9A	m68k_toolbox	67 00 fe 32 61 18	m68k_toolbox.s:267829 beq.w $df9c8 | m68k_toolbox.s:267830 bsr.b $dfbb2	desmontagem anotada; codificação preservada por diretiva
+0x0DFBA0	0x0DFBA4	m68k_toolbox	66 b0 61 cc	m68k_toolbox.s:267832 bne.b $dfb52 | m68k_toolbox.s:267833 bsr.b $dfb70	desmontagem anotada; codificação preservada por diretiva
+0x0DFBA8	0x0DFBAA	m68k_toolbox	66 a8	m68k_toolbox.s:267835 bne.b $dfb52	desmontagem anotada; codificação preservada por diretiva
+0x0DFBAC	0x0DFBB2	m68k_toolbox	67 00 fe 1a 60 b2	m68k_toolbox.s:267837 beq.w $df9c8 | m68k_toolbox.s:267838 bra.b $dfb64	desmontagem anotada; codificação preservada por diretiva
+0x0DFBB8	0x0DFBBA	m68k_toolbox	67 04	m68k_toolbox.s:267841 beq.b $dfbbe	desmontagem anotada; codificação preservada por diretiva
+0x0F9D38	0x0F9D3A	m68k_toolbox	67 10	m68k_toolbox.s:271243 beq.b $f9d4a	desmontagem anotada; codificação preservada por diretiva
+0x0F9D3C	0x0F9D40	m68k_toolbox	67 00 00 ca	m68k_toolbox.s:271245 beq.w $f9e08	desmontagem anotada; codificação preservada por diretiva
+0x0F9D42	0x0F9D4A	m68k_toolbox	67 00 00 fc 60 00 01 00	m68k_toolbox.s:271247 beq.w $f9e40 | m68k_toolbox.s:271248 bra.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9D50	0x0F9D54	m68k_toolbox	67 00 00 b2	m68k_toolbox.s:271251 beq.w $f9e04	desmontagem anotada; codificação preservada por diretiva
+0x0F9D5C	0x0F9D5E	m68k_toolbox	66 40	m68k_toolbox.s:271255 bne.b $f9d9e	desmontagem anotada; codificação preservada por diretiva
+0x0F9D60	0x0F9D62	m68k_toolbox	66 0c	m68k_toolbox.s:271257 bne.b $f9d6e	desmontagem anotada; codificação preservada por diretiva
+0x0F9D6A	0x0F9D6E	m68k_toolbox	60 00 00 dc	m68k_toolbox.s:271261 bra.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9D72	0x0F9D74	m68k_toolbox	66 0c	m68k_toolbox.s:271263 bne.b $f9d80	desmontagem anotada; codificação preservada por diretiva
+0x0F9D7C	0x0F9D80	m68k_toolbox	60 00 00 ca	m68k_toolbox.s:271267 bra.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9D84	0x0F9D86	m68k_toolbox	66 0c	m68k_toolbox.s:271269 bne.b $f9d92	desmontagem anotada; codificação preservada por diretiva
+0x0F9D8E	0x0F9D92	m68k_toolbox	60 00 00 b8	m68k_toolbox.s:271273 bra.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9D96	0x0F9D9E	m68k_toolbox	66 00 00 b0 60 00 00 ac	m68k_toolbox.s:271275 bne.w $f9e48 | m68k_toolbox.s:271276 bra.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9DAA	0x0F9DAC	m68k_toolbox	66 3a	m68k_toolbox.s:271281 bne.b $f9de6	desmontagem anotada; codificação preservada por diretiva
+0x0F9DAE	0x0F9DB2	m68k_toolbox	66 00 00 98	m68k_toolbox.s:271283 bne.w $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9DE4	0x0F9DE6	m68k_toolbox	60 62	m68k_toolbox.s:271304 bra.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9DE8	0x0F9DEA	m68k_toolbox	66 5e	m68k_toolbox.s:271306 bne.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E02	0x0F9E04	m68k_toolbox	60 44	m68k_toolbox.s:271317 bra.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E06	0x0F9E08	m68k_toolbox	60 40	m68k_toolbox.s:271319 bra.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E10	0x0F9E12	m68k_toolbox	67 36	m68k_toolbox.s:271323 beq.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E2A	0x0F9E2C	m68k_toolbox	66 1c	m68k_toolbox.s:271332 bne.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E3A	0x0F9E3C	m68k_toolbox	67 0c	m68k_toolbox.s:271338 beq.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x0F9E3E	0x0F9E40	m68k_toolbox	60 08	m68k_toolbox.s:271340 bra.b $f9e48	desmontagem anotada; codificação preservada por diretiva
+0x3051FC	0x305200	ppc_exceptions	b9 10 00 00	ppc_exceptions.s:3119 lmw r8, 0(r16)	desmontagem anotada; codificação preservada por diretiva
+0x30520C	0x305210	ppc_exceptions	b9 91 40 00	ppc_exceptions.s:3123 lmw r12, 0x4000(r17)	desmontagem anotada; codificação preservada por diretiva
+0x313798	0x31379C	ppc_nanokernel	7e a1 02 a7	ppc_nanokernel.s:3291 mfspr, GPR 21, SPR 1, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x31382C	0x313830	ppc_nanokernel	7e a8 02 a7	ppc_nanokernel.s:3328 mfspr, GPR 21, SPR 8, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x31383C	0x313840	ppc_nanokernel	7e a9 02 a7	ppc_nanokernel.s:3332 mfspr, GPR 21, SPR 9, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138A8	0x3138AC	ppc_nanokernel	7e bf 42 a7	ppc_nanokernel.s:3359 mfspr, GPR 21, SPR 287, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138B0	0x3138B4	ppc_nanokernel	7e b8 ea a7	ppc_nanokernel.s:3361 mfspr, GPR 21, SPR 952, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138B8	0x3138BC	ppc_nanokernel	7e b9 ea a7	ppc_nanokernel.s:3363 mfspr, GPR 21, SPR 953, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138C0	0x3138C4	ppc_nanokernel	7e ba ea a7	ppc_nanokernel.s:3365 mfspr, GPR 21, SPR 954, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138C8	0x3138CC	ppc_nanokernel	7e bb ea a7	ppc_nanokernel.s:3367 mfspr, GPR 21, SPR 955, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138D0	0x3138D4	ppc_nanokernel	7e bc ea a7	ppc_nanokernel.s:3369 mfspr, GPR 21, SPR 956, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138D8	0x3138DC	ppc_nanokernel	7e bd ea a7	ppc_nanokernel.s:3371 mfspr, GPR 21, SPR 957, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138E0	0x3138E4	ppc_nanokernel	7e be ea a7	ppc_nanokernel.s:3373 mfspr, GPR 21, SPR 958, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3138E8	0x3138EC	ppc_nanokernel	7e bf ea a7	ppc_nanokernel.s:3375 mfspr, GPR 21, SPR 959, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313988	0x31398C	ppc_nanokernel	7e 21 03 a7	ppc_nanokernel.s:3415 mtspr, GPR 17, SPR 1, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313998	0x31399C	ppc_nanokernel	7e 28 03 a7	ppc_nanokernel.s:3419 mtspr, GPR 17, SPR 8, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x3139A4	0x3139A8	ppc_nanokernel	7e 29 03 a7	ppc_nanokernel.s:3422 mtspr, GPR 17, SPR 9, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A04	0x313A08	ppc_nanokernel	7e 38 eb a7	ppc_nanokernel.s:3446 mtspr, GPR 17, SPR 952, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A0C	0x313A10	ppc_nanokernel	7e 39 eb a7	ppc_nanokernel.s:3448 mtspr, GPR 17, SPR 953, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A14	0x313A18	ppc_nanokernel	7e 3a eb a7	ppc_nanokernel.s:3450 mtspr, GPR 17, SPR 954, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A1C	0x313A20	ppc_nanokernel	7e 3b eb a7	ppc_nanokernel.s:3452 mtspr, GPR 17, SPR 955, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A24	0x313A28	ppc_nanokernel	7e 3c eb a7	ppc_nanokernel.s:3454 mtspr, GPR 17, SPR 956, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A2C	0x313A30	ppc_nanokernel	7e 3d eb a7	ppc_nanokernel.s:3456 mtspr, GPR 17, SPR 957, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A34	0x313A38	ppc_nanokernel	7e 3e eb a7	ppc_nanokernel.s:3458 mtspr, GPR 17, SPR 958, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.
+0x313A3C	0x313A40	ppc_nanokernel	7e 3f eb a7	ppc_nanokernel.s:3460 mtspr, GPR 17, SPR 959, bit baixo 1	Fluxo direto chega à palavra, mas o GNU assembler não produziu codificação idêntica.

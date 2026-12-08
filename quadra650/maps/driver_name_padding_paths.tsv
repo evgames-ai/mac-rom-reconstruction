@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x08BBF0	0x08BBFB	string	Nome Pascal .Backlight com comprimento 10
+0x08BBFB	0x08BC00	zeros	Cinco zeros entre string e rotina
+0x0B8738	0x0B8743	string	Nome Pascal .Backlight com comprimento 10
+0x0B8743	0x0B8744	zeros	Um zero antes de instrução alinhada
+0x0093C0	0x0093C2	instrucao_sem_entrada_confirmada	RTS isolado após BRA; não foi demonstrado um chamador
+0x0093C2	0x0093CE	preenchimento	Seis palavras $4E71 antes de SLOWCOMP

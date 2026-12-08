@@ -1,0 +1,29 @@
+start	end_exclusive	classification	evidence
+0x051D70	0x051D8B	estrutura	recurso DRVR 49 .netBOOT; flags, delay, máscara, menu, vetores e nome Pascal
+0x051D70	0x052530	driver_68k_misto	recurso DRVR 49 .netBOOT; cinco vetores relativos dentro do payload
+0x052560	0x05257A	estrutura	recurso DRVR 50 .ATBOOT; flags, delay, máscara, menu, vetores e nome Pascal
+0x052560	0x0568EA	driver_68k_misto	recurso DRVR 50 .ATBOOT; cinco vetores relativos dentro do payload
+0x056920	0x056BA0	zeros	recurso free 0, preenchido integralmente com zero
+0x059530	0x05A760	zeros	recurso free 1, preenchido integralmente com zero
+0x0600B0	0x06AB58	zeros	recurso free 2, preenchido integralmente com zero
+0x06C3E0	0x06C3F8	estrutura	recurso DRVR 4 .Sony; flags, delay, máscara, menu, vetores e nome Pascal
+0x06C3E0	0x072CA0	driver_68k_misto	recurso DRVR 4 .Sony; cinco vetores relativos dentro do payload
+0x0D3CB0	0x0D3CCD	estrutura	recurso DRVR -16511 .Backlight; flags, delay, máscara, menu, vetores e nome Pascal
+0x0D3CB0	0x0D50F6	driver_68k_misto	recurso DRVR -16511 .Backlight; cinco vetores relativos dentro do payload
+0x0D5B00	0x0D5B18	estrutura	recurso enet 46 .ENET; flags, delay, máscara, menu, vetores e nome Pascal
+0x0D5B00	0x0D72D0	driver_68k_misto	recurso enet 46 .ENET; cinco vetores relativos dentro do payload
+0x0D7300	0x0D7318	estrutura	recurso DRVR 127 .ENET; flags, delay, máscara, menu, vetores e nome Pascal
+0x0D7300	0x0D780C	driver_68k_misto	recurso DRVR 127 .ENET; cinco vetores relativos dentro do payload
+0x0DD3B0	0x0DD3C7	estrutura	recurso drvr 9 .MPP; flags, delay, máscara, menu, vetores e nome Pascal
+0x0DD3B0	0x0E0AFE	driver_68k_misto	recurso drvr 9 .MPP; cinco vetores relativos dentro do payload
+0x0E2910	0x0E2927	estrutura	recurso DRVR 40 .XPP; flags, delay, máscara, menu, vetores e nome Pascal
+0x0E2910	0x0E3654	driver_68k_misto	recurso DRVR 40 .XPP; cinco vetores relativos dentro do payload
+0x0E3690	0x0E36A7	estrutura	recurso DRVR 10 .ATP; flags, delay, máscara, menu, vetores e nome Pascal
+0x0E3690	0x0E465A	driver_68k_misto	recurso DRVR 10 .ATP; cinco vetores relativos dentro do payload
+0x0E4690	0x0E46A7	estrutura	recurso DRVR 9 .MPP; flags, delay, máscara, menu, vetores e nome Pascal
+0x0E4690	0x0E59BA	driver_68k_misto	recurso DRVR 9 .MPP; cinco vetores relativos dentro do payload
+0x0E59F0	0x0E5A09	estrutura	recurso DRVR 3 .Sound; flags, delay, máscara, menu, vetores e nome Pascal
+0x0E59F0	0x0E6370	driver_68k_misto	recurso DRVR 3 .Sound; cinco vetores relativos dentro do payload
+0x0E63A0	0x0E74D0	zeros	recurso free 4, preenchido integralmente com zero
+0x0E7500	0x0E7519	estrutura	recurso DRVR 51 .EDisk; flags, delay, máscara, menu, vetores e nome Pascal
+0x0E7500	0x0E7F90	driver_68k_misto	recurso DRVR 51 .EDisk; cinco vetores relativos dentro do payload

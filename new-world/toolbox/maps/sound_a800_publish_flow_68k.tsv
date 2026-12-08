@@ -1,0 +1,6 @@
+instruction	destination	decoded_operand	status
+0x05469A	0x058B54	selector 0x08 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer	destino já mapeado
+0x0546AC	0x058C28	selector 0x18 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer	destino já mapeado
+0x0546BE	0x058B90	selector 0x14 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer	novo destino
+0x054744	0x058AC4	selector 0x10 via A800 outer 0 + secondary 4 -> 0589B4 -> 058A10 stores pointer	destino já mapeado
+0x058B92	0x058B9E	bne.b $58b9e	novo destino

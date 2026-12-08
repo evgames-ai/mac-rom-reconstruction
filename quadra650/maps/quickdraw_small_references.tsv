@@ -1,0 +1,22 @@
+start	end_exclusive	symbol	evidence
+0x025874	0x025878	TextRecordIndexedAddress	Fluxo normal a partir de $025872. Calcula A0 + 20 + D0.W após o índice ser multiplicado por quatro.
+0x026202	0x026206	PackSystemError	INITALLPACKS em $0261F8–$0261FC instala a entrada no vetor $0A4C e o dispatcher de recurso a chama indiretamente em $074BD8 e $074F5C. Executa SYSTEMERROR com código 16.
+0x027774	0x02777A	FontSkippedDoubleRowWord	Duas instruções que leem e duplicam a word +24. O BRA em $027772 desvia para $02777A. Nenhuma entrada PC-relativa direta confirmada.
+0x027B9C	0x027BA0	FontSkippedStackCleanup	Após o RTD em $027B98, sequência preservada ajusta SP em quatro e salta para a limpeza do handle em $027B88. Nenhuma entrada direta confirmada.
+0x02E280	0x02E28A	padding	Dez zeros entre o despachante de apagamento e o stub preservado.
+0x02E28A	0x02E290	CursorErasePreservedClear	Limpa $08CD e retorna. ERASECURSOR em $02E27A despacha via vetor em $1FBC. Nenhuma referência direta ao stub foi confirmada.
+0x02E2DA	0x02E2DC	padding	Dois zeros contíguos ao preenchimento anterior.
+0x02E2DC	0x02E2E2	CursorDrawPreservedClear	Limpa $08CD e retorna. DRAWCURSOR em $02E2BC despacha via vetor em $1FB8. Nenhuma referência direta ao stub foi confirmada.
+0x02F0C2	0x02F0CA	Translate24To32PageMap	MOVE.B em $02F0AA usa base PC com deslocamento word e D1.W para remapear o byte de página: $40, $F9–$FE e $50.
+0x02F0CA	0x02F0D0	padding	Seis zeros após a tabela, antes da entrada STUFFHEX.
+0x030436	0x030446	QuickDrawOneBitPaletteContinuation	PEA em $03040A empilha o endereço antes da chamada via $0644. O bloco monta um ponteiro para os dados de paleta e salta a FILLONEBIT. A transferência de controle pelo vetor $0644 para esse destino não foi observada nas variantes estáticas inspecionadas.
+0x03A3CC	0x03A3D2	ScaleRegionFirstCallback	O BRA em $03A42E entra no bloco em $03A3BE. A chamada usa o ponteiro no frame −28(A6).
+0x03A3EA	0x03A3F0	ScaleRegionSubtractCallback	Continuação do mesmo bloco usa o ponteiro em −24(A6) com a word de passo −4 em −120(A6).
+0x03A3FA	0x03A400	ScaleRegionAddCallback	Continuação do mesmo bloco usa o ponteiro em −24(A6) com a word de passo 4 em −120(A6).
+0x03A526	0x03A52A	ScaleIndexedColorLongword	Fallthrough de $03A524. Busca longword pelo índice D1.W multiplicado por oito e deslocamento 10 em A5.
+0x03A536	0x03A53A	ScaleIndexedColorByte	Fallthrough de $03A534. Busca byte na mesma entrada, deslocamento 14 em A5.
+0x03A692	0x03A69A	CopyOneToEightSkippedAdvance	Atualiza ponteiro de destino no frame. BRA em $03A690 contorna o trecho preservado. Nenhuma referência direta confirmada.
+0x03A8F2	0x03A8FA	CopyEightToEightSkippedAdvance	Mesma atualização. BRA em $03A8F0 contorna o trecho preservado. Nenhuma referência direta confirmada.
+0x03AA40	0x03AA44	CopyEightToEightSkippedStep	Avança A4 e salta para $03A9E8. BRA em $03AA3C contorna o trecho preservado. Nenhuma referência direta confirmada.
+0x03AC80	0x03AC88	CopyEightToOneSkippedAdvance	Mesma atualização de ponteiro de destino. BRA em $03AC7E contorna o trecho preservado. Nenhuma referência direta confirmada.
+0x03AD6C	0x03AD70	CopyEightToOneSkippedStep	Avança A4 e salta para $03AD14. BRA em $03AD68 contorna o trecho preservado. Nenhuma referência direta confirmada.

@@ -1,0 +1,17 @@
+selector	record	target	symbol	evidence
+0x00	0x024222	0x024262	OS_A08E_Selector00	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x01	0x024226	0x02443A	OS_A08E_Selector01	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x02	0x02422A	0x024516	OS_A08E_Selector02	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x03	0x02422E	0x024596	OS_A08E_Selector03	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x04	0x024232	0x0245CA	OS_A08E_Selector04	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x05	0x024236	0x024620	OS_A08E_Selector05	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x06	0x02423A	0x024664	OS_A08E_Selector06	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x07	0x02423E	0x0246E6	OS_A08E_Selector07	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x08	0x024242	0x02479E	OS_A08E_Selector08	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x09	0x024246	0x0247C8	OS_A08E_Selector09	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0A	0x02424A	0x024838	OS_A08E_Selector0A	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0B	0x02424E	0x024854	OS_A08E_Selector0B	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0C	0x024252	0x0248DA	OS_A08E_Selector0C	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0D	0x024256	0x024912	OS_A08E_Selector0D	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0E	0x02425A	0x02493C	OS_A08E_Selector0E	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.
+0x0F	0x02425E	0x024962	OS_A08E_Selector0F	Trap $A08E valida seletor 0–15, multiplica por 4 e salta sobre JMPs PC-relativos em $024222; também vetor $2030+0xD4 da tabela no boot.

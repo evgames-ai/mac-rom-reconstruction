@@ -1,0 +1,51 @@
+selector	entry	target	dispatcher
+install	0x058960	0x0589B4	A51E allocates 13 pointers; initializer writes LEA result into the table
+install	0x058968	0x0589CC	A51E allocates 13 pointers; initializer writes LEA result into the table
+install	0x058972	0x0589E0	A51E allocates 13 pointers; initializer writes LEA result into the table
+install	0x058978	0x058A10	A51E allocates 13 pointers; initializer writes LEA result into the table
+install	0x05897E	0x058A50	A51E allocates 13 pointers; initializer writes LEA result into the table
+install	0x058984	0x058A80	A51E allocates 13 pointers; initializer writes LEA result into the table
+0	0x058ACE	0x058AB0	inline PC-relative JMP stub; four-byte boundaries examined
+4	0x058ACE	0x058AB4	inline PC-relative JMP stub; four-byte boundaries examined
+8	0x058ACE	0x058AB8	inline PC-relative JMP stub; four-byte boundaries examined
+12	0x058ACE	0x058ABC	inline PC-relative JMP stub; four-byte boundaries examined
+16	0x058ACE	0x058AC0	inline PC-relative JMP stub; four-byte boundaries examined
+0	0x058B5E	0x058B30	inline PC-relative JMP stub; four-byte boundaries examined
+4	0x058B5E	0x058B34	inline PC-relative JMP stub; four-byte boundaries examined
+8	0x058B5E	0x058B38	inline PC-relative JMP stub; four-byte boundaries examined
+12	0x058B5E	0x058B3C	inline PC-relative JMP stub; four-byte boundaries examined
+16	0x058B5E	0x058B40	inline PC-relative JMP stub; four-byte boundaries examined
+20	0x058B5E	0x058B44	inline PC-relative JMP stub; four-byte boundaries examined
+24	0x058B5E	0x058B48	inline PC-relative JMP stub; four-byte boundaries examined
+28	0x058B5E	0x058B4C	inline PC-relative JMP stub; four-byte boundaries examined
+32	0x058B5E	0x058B50	inline PC-relative JMP stub; four-byte boundaries examined
+0	0x058C32	0x058BC0	inline PC-relative JMP stub; four-byte boundaries examined
+4	0x058C32	0x058BC4	inline PC-relative JMP stub; four-byte boundaries examined
+8	0x058C32	0x058BC8	inline PC-relative JMP stub; four-byte boundaries examined
+12	0x058C32	0x058BCC	inline PC-relative JMP stub; four-byte boundaries examined
+16	0x058C32	0x058BD0	inline PC-relative JMP stub; four-byte boundaries examined
+20	0x058C32	0x058BD4	inline PC-relative JMP stub; four-byte boundaries examined
+24	0x058C32	0x058BD8	inline PC-relative JMP stub; four-byte boundaries examined
+28	0x058C32	0x058BDC	inline PC-relative JMP stub; four-byte boundaries examined
+32	0x058C32	0x058BE0	inline PC-relative JMP stub; four-byte boundaries examined
+36	0x058C32	0x058BE4	inline PC-relative JMP stub; four-byte boundaries examined
+40	0x058C32	0x058BE8	inline PC-relative JMP stub; four-byte boundaries examined
+44	0x058C32	0x058BEC	inline PC-relative JMP stub; four-byte boundaries examined
+48	0x058C32	0x058BF0	inline PC-relative JMP stub; four-byte boundaries examined
+52	0x058C32	0x058BF4	inline PC-relative JMP stub; four-byte boundaries examined
+56	0x058C32	0x058BF8	inline PC-relative JMP stub; four-byte boundaries examined
+60	0x058C32	0x058BFC	inline PC-relative JMP stub; four-byte boundaries examined
+64	0x058C32	0x058C00	inline PC-relative JMP stub; four-byte boundaries examined
+68	0x058C32	0x058C04	inline PC-relative JMP stub; four-byte boundaries examined
+72	0x058C32	0x058C08	inline PC-relative JMP stub; four-byte boundaries examined
+76	0x058C32	0x058C0C	inline PC-relative JMP stub; four-byte boundaries examined
+80	0x058C32	0x058C10	inline PC-relative JMP stub; four-byte boundaries examined
+84	0x058C32	0x058C14	inline PC-relative JMP stub; four-byte boundaries examined
+88	0x058C32	0x058C18	inline PC-relative JMP stub; four-byte boundaries examined
+92	0x058C32	0x058C1C	inline PC-relative JMP stub; four-byte boundaries examined
+96	0x058C32	0x058C20	inline PC-relative JMP stub; four-byte boundaries examined
+100	0x058C32	0x058C24	inline PC-relative JMP stub; four-byte boundaries examined
+dispatcher	0x058AC4	0x058AC4	selector check and indexed transfer in sound jump block
+dispatcher	0x058B54	0x058B54	selector check and indexed transfer in sound jump block
+dispatcher	0x058C28	0x058C28	selector check and indexed transfer in sound jump block
+dispatcher	0x058B04	0x058B04	selector check and indexed transfer in sound jump block

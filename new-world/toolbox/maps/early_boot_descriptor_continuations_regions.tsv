@@ -1,0 +1,47 @@
+start	end_exclusive	classification	evidence
+0x008672	0x008676	instrucao_remontada	Destino direto ou queda de 0x00866E conferido no módulo.
+0x00B552	0x00B556	instrucao_remontada	LEA duplo em 0x031AF0, D0 = 2; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B68A	0x00B68E	instrucao_remontada	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B7BE	0x00B7C0	instrucao_remontada	LEA duplo em 0x031AFC, D0 não nulo, não 2 e não 8; publica a base no campo +0x48 do descritor em 0x031B18.
+0x00B7C0	0x00B7C2	instrucao_remontada	Continuação de 0x00B7BE.
+0x00BE8A	0x00BE8C	instrucao_remontada	LEA 0x00BE80 carrega A6; BRA para 0x0C247C; JMP (A6) em 0x0C248C transfere ao endereço de retorno. Retorno direto quando o slot indicado do descritor Clock/PRAM é zero.
+0x00BE8C	0x00BE8E	instrucao_remontada	Continuação de 0x00BE8A.
+0x00BE8E	0x00BE90	instrucao_remontada	Continuação de 0x00BE8C.
+0x00BE90	0x00BE92	instrucao_remontada	Continuação de 0x00BE8E.
+0x00BE92	0x00BE96	instrucao_remontada	Continuação de 0x00BE90.
+0x00BE96	0x00BE9C	instrucao_remontada	Continuação de 0x00BE92.
+0x00BE9C	0x00BE9E	instrucao_remontada	LEA 0x00BE92 carrega A6; BRA para 0x0C2458; JMP (A6) em 0x0C2468 transfere ao endereço de retorno. Retorno direto quando o slot indicado do descritor Clock/PRAM é zero.
+0x00BE9E	0x00BEA0	instrucao_remontada	Continuação de 0x00BE9C.
+0x00BEA0	0x00BEA2	instrucao_remontada	Continuação de 0x00BE9E.
+0x00BEA2	0x00BEA6	instrucao_remontada	Continuação de 0x00BEA0.
+0x00BEA6	0x00BEAA	instrucao_remontada	Continuação de 0x00BEA2.
+0x00BEAA	0x00BEAC	instrucao_remontada	Continuação de 0x00BEA6.
+0x00BEAC	0x00BEB0	instrucao_remontada	Continuação de 0x00BEAA.
+0x00BEB0	0x00BEB2	instrucao_remontada	Continuação de 0x00BEAC.
+0x00BEB2	0x00BEB4	instrucao_remontada	Continuação de 0x00BEB0.
+0x00BEB4	0x00BEB6	instrucao_remontada	Desvio direto de 0x00BEAA.
+0x00BF96	0x00BF98	instrucao_remontada	LEA 0x00BF8C carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x00BF98	0x00BF9A	instrucao_remontada	Continuação de 0x00BF96.
+0x00BF9A	0x00BF9E	instrucao_remontada	Continuação de 0x00BF98.
+0x00BF9E	0x00BFA4	instrucao_remontada	Continuação de 0x00BF9A.
+0x00BFA4	0x00BFA6	instrucao_remontada	LEA 0x00BF9A carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x00BFA6	0x00BFA8	instrucao_remontada	Continuação de 0x00BFA4.
+0x00BFA8	0x00BFAC	instrucao_remontada	Continuação de 0x00BFA6.
+0x00BFAC	0x00BFB2	instrucao_remontada	Continuação de 0x00BFA8.
+0x00BFB2	0x00BFB4	instrucao_remontada	LEA 0x00BFA8 carrega A5; BRA para 0x0C0EE2; JMP (A5) em 0x0C0F46 transfere ao endereço de retorno.
+0x00BFB4	0x00BFB6	instrucao_remontada	Continuação de 0x00BFB2.
+0x00BFB6	0x00BFB8	instrucao_remontada	Continuação de 0x00BFB4.
+0x00BFB8	0x00BFBC	instrucao_remontada	Continuação de 0x00BFB6.
+0x00BFBC	0x00BFC2	instrucao_remontada	Continuação de 0x00BFB8.
+0x00BFFA	0x00BFFC	instrucao_remontada	LEA 0x00BFF0 carrega A5; BRA para 0x0C0F48; JMP (A5) em 0x0C0FE8 transfere ao endereço de retorno.
+0x00BFFC	0x00C000	instrucao_remontada	Continuação de 0x00BFFA.
+0x00C000	0x00C002	instrucao_remontada	Continuação de 0x00BFFC.
+0x00C002	0x00C006	instrucao_remontada	Continuação de 0x00C000.
+0x00C006	0x00C00C	instrucao_remontada	Continuação de 0x00C002.
+0x00C00C	0x00C00E	instrucao_remontada	LEA 0x00C002 carrega A5; BRA para 0x0C0F48; JMP (A5) em 0x0C0FE8 transfere ao endereço de retorno.
+0x00C00E	0x00C012	instrucao_remontada	Continuação de 0x00C00C.
+0x00C012	0x00C018	instrucao_remontada	Continuação de 0x00C00E.
+0x00EBE6	0x00EBEC	instrucao_remontada	LEA 0x00EBDC carrega A5; BRA para 0x00ECA2; JMP (A5) em 0x00ECAC transfere ao endereço de retorno.
+0x00EBEC	0x00EBEE	instrucao_remontada	Continuação de 0x00EBE6.
+0x010792	0x010794	instrucao_remontada	LEA 0x010788 carrega A6; BRA para 0x010894; JMP (A6) em 0x01089E transfere ao endereço de retorno.
+0x010794	0x010798	instrucao_remontada	Continuação de 0x010792.

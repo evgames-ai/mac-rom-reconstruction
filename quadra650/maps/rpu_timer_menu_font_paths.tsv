@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x0049BE	0x0049C0	zeros	word zero antes da primeira configuração
+0x0049C0	0x0049C8	tabela	LEA em $004976 seleciona valores padrão lidos por MOVE.W em $00498C
+0x0049C8	0x0049D0	tabela	MOVE.W indexado em $004994 grava valor em $50F0E034
+0x0049D0	0x0049D4	tabela	OR.B indexado em $0049AA combina byte com o registrador $50F18000
+0x0049D4	0x0049DC	tabela	MOVE.W indexado em $0049B2 fornece valor a $50F18600
+0x0049DC	0x0049F0	tabela	TST.W em $004960 testa terminal, CMP.B em $00496E compara byte baixo e MOVE.B em $00497A testa byte alto
+0x0049F0	0x0049F8	tabela	LEA em $004982 seleciona valores alternativos lidos por MOVE.W em $00498C
+0x00B02C	0x00B052	instrucao_remontada	INITTIMEMGR instala ponteiro em $01A6 em $00B0DA–$00B0DE; a rotina despacha callback da fila via A0
+0x016DEA	0x016E12	instrucao_sem_entrada_confirmada	dois JSRs internos em $016DEC/$016DF6 e traps GETFONTINFO/SETPORT demonstram fluxo de fonte; RTS anterior em $016DE8 e nenhuma entrada externa demonstrada

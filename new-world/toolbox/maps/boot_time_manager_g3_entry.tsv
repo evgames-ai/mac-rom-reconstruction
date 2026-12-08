@@ -1,0 +1,4 @@
+selector	entry	target	dispatcher
+timer-1	0x00D264	0x00D264	entrada de rotina idêntica à G3 $008D74; chamador em aberto
+timer-2	0x00D2F2	0x00D2F2	entrada de rotina idêntica à G3 $008E02; chamador em aberto
+timer-3	0x00D33A	0x00D33A	entrada de rotina idêntica à G3 $008E4A; chamador em aberto

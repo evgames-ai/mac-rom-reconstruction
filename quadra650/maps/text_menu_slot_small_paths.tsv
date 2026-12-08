@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x0065F0	0x006600	tabela	GETTYPESRSRC carrega quatro máscaras long em $00658E; seletores nas leituras $006594/$0065A0
+0x00686A	0x00687C	instrucao_remontada	PEA em $00685C fornece continuação após despacho indireto por RTS em $006868
+0x011DA4	0x011DB4	instrucao_remontada	seletores 16/17 da tabela TFSDISPATCH em $00EF80/$00EF82 apontam para $011DA4
+0x017E20	0x017E28	tabela	o analisador de itens do menu em $017E84–$017E90 procura oito caracteres especiais
+0x017E28	0x017E2D	tabela	a leitura indexada em $017E48 procura cinco caracteres de estilo e BSET em $017E5C escolhe o bit
+0x017E2D	0x017E2E	preenchimento	zero após cinco caracteres de estilo
+0x0219F4	0x0219FE	estrutura	PEA em $0216DE usa constante extended 100
+0x0219FE	0x021A00	preenchimento	dois zeros após constante de dez bytes
+0x022A70	0x022A86	instrucao_remontada	TEINIT instala $022A70 no vetor $0A70 em $021F9E–$021FA2; DOTEXT despacha pelo RTS em $022A6E
+0x0240B4	0x0240C6	instrucao_remontada	TEINIT instala $0240B4 em $0AF6 e estado TextEdit +64; os inicializadores copiam o vetor para registro +38 e JSR ocorre em $0240AC
+0x001278	0x001281	estrutura	nome Pascal .netBOOT usado por GETNAMEDRESOURCE em $001260 e por OPEN em $00126C–$001274
+0x001281	0x001282	preenchimento	um byte de alinhamento após .netBOOT
+0x002478	0x002488	estrutura	dois ColorSpec de oito bytes. CRITERR passa endereço em $0023C4–$0023C8 e chama Control com csCode 3 em $0023DA
+0x0027E6	0x0027F0	estrutura	região retangular de dez bytes copiada de trás para frente para $01E4–$01ED em $0027D6–$0027E2
+0x004A70	0x004A76	instrucao_remontada	LEA em $004A68 fornece continuação em A6 para TESTFORSCSI96
+0x004A8A	0x004A90	instrucao_remontada	LEA em $004A82 fornece continuação em A6 para TESTFORRPU

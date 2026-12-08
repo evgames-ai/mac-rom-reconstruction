@@ -1,0 +1,20 @@
+start	end_exclusive	classification	evidence
+0x086C82	0x086C86	instrucao_remontada	continuação após as duas PMOVE no caminho 68030 de GETMMUINFO
+0x086C86	0x086C88	instrucao_remontada	continuação de $086C82
+0x086C88	0x086C8C	instrucao_remontada	continuação de $086C86
+0x086C8C	0x086C90	instrucao_remontada	continuação de $086C88
+0x086C90	0x086C92	instrucao_remontada	continuação de $086C8C
+0x086C92	0x086C96	instrucao_remontada	continuação de $086C90
+0x086C96	0x086C9A	instrucao_remontada	continuação de $086C92
+0x086C9A	0x086C9C	instrucao_remontada	continuação de $086C96
+0x086C9C	0x086CA0	instrucao_remontada	continuação de $086C9A
+0x086CA0	0x086CA4	instrucao_remontada	continuação de $086C9C
+0x086CA4	0x086CA6	instrucao_remontada	continuação de $086CA0
+0x086CA6	0x086CAA	instrucao_remontada	continuação de $086CA4
+0x086CAA	0x086CAE	instrucao_remontada	continuação de $086CA6
+0x086CAE	0x086CB0	instrucao_remontada	continuação de $086CAA
+0x086CB0	0x086CB4	instrucao_remontada	continuação de $086CAE
+0x086CB4	0x086CB8	instrucao_remontada	continuação de $086CB0
+0x086CB8	0x086CBA	instrucao_remontada	continuação de $086CB4
+0x086C76	0x086C7C	instrucao_remontada	PMOVE CRP do caminho 68030; assembler .chip 68030
+0x086C7C	0x086C82	instrucao_remontada	PMOVE TC; fonte dos cinco campos extraídos em $086C88–$086CB4

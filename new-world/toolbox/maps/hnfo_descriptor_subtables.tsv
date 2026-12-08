@@ -1,0 +1,7 @@
+start	end_exclusive	symbol	evidence
+0x014CE0	0x014D3C	Hnfo_ConfigField04	Campo +$04 da configuração; relocação em $0105AE–$0105B8; conteúdo preservado.
+0x014D3C	0x014D6E	Hnfo_SlotParameters	Campo +$08; consumidores de +$04/+$08 em $01DF88–$01DF8C e $01F06C/$01F072; de +$0C em $01E270; de +$10 em $009E40 e $009E6E para Slot Manager $A06E seletor 12. Motivo dos demais bytes indeterminado.
+0x014D6E	0x014D7E	Hnfo_SlotFlags	Campo +$0C; o índice de slot vem de +$31(A0) em $01D5D8. $01D5F2 e $01D604 testam, respectivamente, bits 3 e 5.
+0x014D7E	0x014DCE	Hnfo_ConfigFlags	Campo +$5C; $0107C4 passa ponteiro a $010974, que lê e seta bit 7 do primeiro byte. Conteúdo subsequente preservado.
+0x014E04	0x014ECE	Hnfo_BootProbeParameters	Campo +$60; $010756–$010760 passam ponteiro a $010894; byte +$C0 comparado com 4. A região coincide com os planos do ícone .Sony da Quadra a partir de $06D930; a relação com o teste de boot continua em aberto.
+0x015960	0x015970	Hnfo_TimeManagerCallback	$015946 carrega endereço do callback, $01594A grava ponteiro +6 do bloco alocado; $015950 instala a tarefa por $A458 e $01595A programa 1.000 ms. O callback incrementa Time ($020C) e usa PrimeTime para programar a próxima execução.

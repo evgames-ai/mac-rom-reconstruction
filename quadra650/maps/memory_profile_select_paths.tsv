@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x0D0022	0x0D0026	instrucao_remontada	destino por seletor limitado em $0D000A e offset lido em $0D0014
+0x0D0026	0x0D002A	instrucao_remontada	fallthrough from 0x0d0022
+0x0D002A	0x0D002C	instrucao_remontada	fallthrough from 0x0d0026
+0x0D002C	0x0D002E	instrucao_remontada	fallthrough from 0x0d002a
+0x0D002E	0x0D0030	instrucao_remontada	fallthrough from 0x0d002c
+0x0D0030	0x0D0032	instrucao_remontada	fallthrough from 0x0d002e
+0x0D0032	0x0D0036	instrucao_remontada	destino por seletor limitado em $0D000A e offset lido em $0D0014
+0x0D0036	0x0D003A	instrucao_remontada	fallthrough from 0x0d0032
+0x0D003A	0x0D003C	instrucao_remontada	fallthrough from 0x0d0036
+0x0D003C	0x0D003E	instrucao_remontada	fallthrough from 0x0d003a
+0x0D003E	0x0D0040	instrucao_remontada	fallthrough from 0x0d003c
+0x0D0040	0x0D0042	instrucao_remontada	fallthrough from 0x0d003e
+0x0D0018	0x0D001C	instrucao_remontada	JMP indexado soma D0.W à base PC $0D001A
+0x0D001C	0x0D0022	tabela_de_despacho	Três offsets lidos em $0D0014; seletores 1 e 2 depois da subtração usam o mesmo destino

@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x00D1DA	0x00D1E4	string	Pascal .BCScreen; $00D15A carrega endereço para parâmetro de Open em $00D162
+0x00D560	0x00D572	tabela	nove words de parâmetros; $00D54A lê por D1 escalado e $00D556 chama Control

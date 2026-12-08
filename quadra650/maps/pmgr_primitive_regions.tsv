@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x0B4420	0x0B445A	estrutura	PMGR seletor 9: contagem 14 e offsets relativos à base após a contagem
+0x0B44E4	0x0B451E	estrutura	PMGR seletor 10: contagem 14 e offsets relativos à base após a contagem
+0x0B470C	0x0B4746	estrutura	PMGR seletor 12: contagem 14 e offsets relativos à base após a contagem
+0x0B43D0	0x0B43E2	tabela	PMGRPRIMLOOKUP: três pares de seletor e offset relativo ao registro
+0x0B47F6	0x0B4806	tabela	quatro pares selecionados por dois bits; leituras em $0B47E0 e $0B47F0
+0x0B4468	0x0B448C	tabela	PMGR 9, campo 5: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B448C	0x0B44A4	tabela	PMGR 9, campo 6: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B452C	0x0B455C	tabela	PMGR 10, campo 5: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B455C	0x0B4580	tabela	PMGR 10, campo 6: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B4754	0x0B4780	tabela	PMGR 12, campo 5: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B4780	0x0B47A8	tabela	PMGR 12, campo 6: offsets de 32 bits relativos à própria entrada; palavras finais zeradas preservadas
+0x0B5204	0x0B520E	tabela	contagem 2 e dois deslocamentos; referenciada pelo campo 13 do descritor PMGR 9
+0x0B4F4C	0x0B4F57	dados_textuais	nome Pascal .Backlight referenciado por LEA em $0B4F32 antes de _Open
+0x0B49A6	0x0B49BE	tabela	seis offsets de 32 bits relativos a $0B49A6; campo 2 do descritor PMGR 10 aponta para a base
+0x0B47A8	0x0B47B2	tabela	contagem 2 e dois offsets relativos à base; destinos $0B4866 e $0B48A2
+0x0B47B2	0x0B47CA	tabela	seis offsets relativos à base; cinco convergem com a tabela do seletor 10 e um aponta para $0B4808
+0x0B45A8	0x0B45C8	tabela	oito palavras longas; MOVE.L indexado em $0B458A usa os três bits baixos do campo +60
+0x0B498E	0x0B49A6	tabela	seis deslocamentos relativos à base; cinco destinos coincidem com as tabelas dos seletores 10 e 12

@@ -1,0 +1,17 @@
+start	end_exclusive	classification	evidence
+0x000AAC	0x000AE6	tabela	LEA $000A64 aponta a 14 pares de words (índice da característica e endereço RAM) e à sentinela -1. O laço em $000A68–$000AAA usa três máscaras, lê o longword do hardware e o grava no endereço escolhido.
+0x00F17C	0x00F180	zeros	Quatro zeros entre JMP (A6) em $00F17A e o prólogo no vetor inicial de ROM $003970.
+0x00F1AC	0x00F1AE	tabela	Terceiro seletor do despacho $00F1A4. BHI em $00F18E rejeita apenas valores maiores que 2, e o deslocamento $0014 aponta para $00F1BC.
+0x00F2FE	0x00F306	tabela	CMP.W/BHI $00F2D6–$00F2DA aceita seletores 0–3. MOVE.W $00F2DC e JMP $00F2FA usam os quatro offsets.
+0x00F3E6	0x00F3E8	tabela	Quarto seletor da tabela $00F3E0. BHI em $00F3A8 rejeita valores maiores que 3. O deslocamento 8 aponta a $00F3E8, destino do JSR $00F3D2.
+0x012D06	0x012D10	zeros	Dez zeros entre o BRA $012D00 e a primeira entrada examinada pelo seletor em $00EAE4.
+0x012D10	0x012D1C	tabela	Laço $00EAE2–$00EAF2 usa a entrada $012D10 e soma seu deslocamento +$0C para obter $012D1C. A entrada seguinte zero termina esse laço. O caminho $00EB4A lê inicialmente $012D18, que também é zero.
+0x012D1C	0x012D88	estrutura	Selecionado pelo laço $00EAE2–$00EAF2 e diretamente por $00EB6C/$00EB72. $00EAEE lê o ID em +$58, $000160 publica A1 em $0DD8 e $0133C0–$0133CC usa +$50 para localizar a tabela de funções.
+0x012DB8	0x012DE0	estrutura	Base somada a partir do campo +0 do Hnfo $012D1C. O código $000A5E–$000AA6 lê longwords desta estrutura por índice e copia os selecionados aos slots de memória baixa.
+0x012E18	0x012EA8	estrutura	Série de 36 longwords com endereços MMIO e posições repetidas nas três instâncias. Na primeira, corresponde a +$60 da base $012DB8 e $000AEC lê esse campo. A seleção das outras duas instâncias segue em aberto.
+0x012F3C	0x012FCC	estrutura	Série de 36 longwords com endereços MMIO e posições repetidas nas três instâncias. Na primeira, corresponde a +$60 da base $012DB8 e $000AEC lê esse campo. A seleção das outras duas instâncias segue em aberto.
+0x013064	0x0130F4	estrutura	Série de 36 longwords com endereços MMIO e posições repetidas nas três instâncias. Na primeira, corresponde a +$60 da base $012DB8 e $000AEC lê esse campo. A seleção das outras duas instâncias segue em aberto.
+0x0130F4	0x013104	estrutura	Campo +$04 do descritor aponta a esta faixa e o campo +$08 delimita o próximo registro.
+0x013104	0x01315C	estrutura	Campo +$08 aponta ao bloco com prefixo que reaparece em New World $014D16. O alvo seguinte do descritor, +$0C, delimita a faixa.
+0x01315C	0x01317C	tabela	Campo +$0C aponta a 32 bytes de flags com duas séries. O alvo do campo +$5C começa imediatamente depois.
+0x013B1A	0x013B6E	tabela	Campo +$50 em $012D6C leva a esta base. Os thunks $0133C0 e $013408 somam os offsets e saltam. Os 21 campos aqui apontam a entradas 68k, e o registro seguinte muda de formato em $013B6E.

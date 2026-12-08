@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x08D862	0x08D86E	instrucao_remontada	Continua MOVEM de $08D85C, salva registradores FPU antes da chamada $08D86E.
+0x08D8A4	0x08D8B2	instrucao_remontada	Continua MOVEM de $08D89E, restaura registradores e quadro FPU.
+0x08D8F8	0x08D906	instrucao_remontada	Continua MOVEM de $08D8F2, restaura registradores e quadro FPU.
+0x09119A	0x0911A8	instrucao_remontada	Segue FMOVEMX na entrada sslognp1. Compara com -1, separa domínio regular e polo.
+0x089AF6	0x089B02	instrucao_remontada	JSR indexado em $089AD8 usa base $089AF4 mais D6.W. O seletor 2 da variante VIA alcança este bloco.

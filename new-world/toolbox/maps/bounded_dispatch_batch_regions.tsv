@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x01CFAC	0x01CFB6	tabela	5 offsets assinados lidos em 0x01CFA4, limite em 0x01CF96
+0x02103E	0x021046	tabela	4 offsets assinados lidos em 0x021036, limite em 0x02102A
+0x021DBA	0x021DC6	tabela	6 offsets assinados lidos em 0x021DB2, limite em 0x021DA6
+0x023D10	0x023D18	tabela	4 offsets assinados lidos em 0x023D08, limite em 0x023CFC
+0x04F01A	0x04F026	tabela	6 offsets assinados lidos em 0x04F012, limite em 0x04F008
+0x071702	0x07170A	tabela	4 offsets assinados lidos em 0x0716FA, limite em 0x0716F2
+0x07180E	0x071816	tabela	4 offsets assinados lidos em 0x071806, limite em 0x0717FE
+0x07DFB8	0x07DFD6	tabela	15 offsets assinados lidos em 0x07DFB0, limite em 0x07DFA6
+0x07E93A	0x07E954	tabela	13 offsets assinados lidos em 0x07E932, limite em 0x07E928

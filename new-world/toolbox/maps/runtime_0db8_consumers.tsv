@@ -1,0 +1,104 @@
+reader	slot	initial_target	conditional_target	evidence
+0x01D5B4	0x00F0	0x01E940		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D636	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D646	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D656	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D7B8	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D7FA	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D86A	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D8AC	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D8F4	0x00DC	0x01ECBC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01D9A0	0x00E0	0x01ECC6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DA2A	0x00E0	0x01ECC6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DB2C	0x00E0	0x01ECC6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DCC4	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DCEA	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DDDA	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DE0A	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DF18	0x002C	0x01E9C2		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E47A	0x00D8	0x01E92C		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E4EC	0x00D8	0x01E92C		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E546	0x00D0	0x01E954		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E586	0x00D4	0x01E94A		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E6BC	0x00D8	0x01E92C		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E74E	0x00F0	0x01E940		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01E762	0x00D4	0x01E94A		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EB5C	0x00DC	0x01ECBC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EBEA	0x00DC	0x01ECBC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EC44	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EC74	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EDA6	0x0080	0x01DADA		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EDB4	0x00A4	0x01DAC6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EDC2	0x0094	0x01DABC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EDEA	0x0084	0x01DAB2		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EE0A	0x003C	0x01DBB8		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EE4C	0x00F4	0x01E936		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EE5C	0x00D8	0x01E92C		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EE84	0x00C4	0x01E97C		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EF1A	0x00E8	0x01F0B6		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EF2A	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EF3E	0x00EC	0x01F0AC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EF70	0x0044	0x01E2DA		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01EFD2	0x00DC	0x01ECBC		MOVE.L ([$0DB8],slot),-(SP); RTS
+0x01DBE6	0x0000	0x01DC1C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0004	0x01DC4C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0008	0x01DC7E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x000C	0x01DD24		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0010	0x01DBF4		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0014	0x01DD76		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0018	0x01DD8C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x001C	0x01DE26		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0020	0x01E44E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0024	0x01E95E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0028	0x01E99A		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x002C	0x01E9C2		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0030	0x01E9AE		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0034	0x01DBF4		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0038	0x01DBF4		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x003C	0x01DBB8		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0040	0x01DE54		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0044	0x01E2DA		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0048	0x01E2D0		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x004C	0x01E402		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0050	0x01E922		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0054	0x01E9B8		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0058	0x01E972		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x005C	0x01DE74		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0060	0x01E42E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0064	0x01DEF2		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0068	0x01E986		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x006C	0x01DFC6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0070	0x01DFC6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0074	0x01E348		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0078	0x01DA9E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x007C	0x01DA94		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0080	0x01DADA		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0084	0x01DAB2		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0088	0x01DFEA		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x008C	0x01E0AE		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0090	0x01EBA0		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0094	0x01DABC		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x0098	0x01EC18		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x009C	0x01DAA8		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00A0	0x01EB00		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00A4	0x01DAC6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00A8	0x01E990		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00AC	0x01E9A4		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00B0	0x01E150		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00B4	0x01E232		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00B8	0x01E3B0		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00BC	0x01E30C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00C0	0x01E33E		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00C4	0x01E97C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00C8	0x01DBC2		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00CC	0x01E2C6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00D0	0x01E954		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00D4	0x01E94A		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00D8	0x01E92C		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00DC	0x01ECBC		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00E0	0x01ECC6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00E4	0x01F07A	0x01ED42	A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00E8	0x01F0B6		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00EC	0x01F0AC		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00F0	0x01E940		A06E bounds D0 to 0..61, jumps through indexed slot
+0x01DBE6	0x00F4	0x01E936		A06E bounds D0 to 0..61, jumps through indexed slot

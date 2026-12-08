@@ -1,0 +1,28 @@
+start	end_exclusive	classification	evidence
+0x0F534E	0x0F543E	nubus_diretorio	lista relativa com terminador; destino do campo $7E em quatro descritores de placa
+0x0F543E	0x0F5492	nubus_diretorio	lista relativa com terminador; lista adjacente de IDs $80–$93, todos apontando a registros de comprimento consistente
+0x0F5492	0x0F55A0	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 270; corpo interno preservado
+0x0F55A0	0x0F56AE	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 270; corpo interno preservado
+0x0F56AE	0x0F57EA	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F57EA	0x0F58F8	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 270; corpo interno preservado
+0x0F58F8	0x0F5A06	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 270; corpo interno preservado
+0x0F5A06	0x0F5AE6	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 224; corpo interno preservado
+0x0F5AE6	0x0F5C22	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F5C22	0x0F5D5E	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F5D5E	0x0F5E9A	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F5E9A	0x0F5FD6	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F5FD6	0x0F6112	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F6112	0x0F624E	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F624E	0x0F632E	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 224; corpo interno preservado
+0x0F632E	0x0F640E	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 224; corpo interno preservado
+0x0F640E	0x0F654A	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F654A	0x0F6686	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 316; corpo interno preservado
+0x0F6686	0x0F6766	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 224; corpo interno preservado
+0x0F6766	0x0F6846	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F534E, tamanho declarado 224; corpo interno preservado
+0x0F6846	0x0F6862	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 28; corpo interno preservado
+0x0F6862	0x0F6880	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 30; corpo interno preservado
+0x0F6880	0x0F689E	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 30; corpo interno preservado
+0x0F689E	0x0F68BC	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 30; corpo interno preservado
+0x0F68BC	0x0F68DA	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 30; corpo interno preservado
+0x0F68DA	0x0F68F8	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 30; corpo interno preservado
+0x0F68F8	0x0F6914	nubus_rom_declaracao	registro de vídeo referenciado por 0x0F543E, tamanho declarado 28; corpo interno preservado

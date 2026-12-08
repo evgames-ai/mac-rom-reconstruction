@@ -1,0 +1,12 @@
+rom_offset	instruction_or_field	effect
+0x310188	lis r12,0x5254	metade alta da assinatura RTAS
+0x31018C	ori r12,r12,0x4153	forma a assinatura RTAS
+0x310190	cmpw r7,r12	compara o argumento R7 com RTAS
+0x310194	bne 0x3101C0	ignora esta cópia se a assinatura não corresponder
+0x3101A4	addi r11,r1,0x0b80	base de destino no bloco do nanokernel
+0x3101A8	li r10,0x00a0	comprimento copiado de HWInfo
+0x3101AC	addic. r10,r10,-4	o laço copia offsets de 0x9c até zero inclusive
+0x3101B0	lwzx r12,r9,r10	lê HWInfo+0x18 na iteração correspondente
+0x3101B4	stwx r12,r11,r10	copia HWInfo+0x18 para KDP+0x0b98
+0x316F10	lwz r2,0x0b98(r1)	carrega a base OpenPIC usada pelo tratador
+0x31705C	lwbrx r6,r2,r6	lê a palavra em OpenPIC+0x200a0

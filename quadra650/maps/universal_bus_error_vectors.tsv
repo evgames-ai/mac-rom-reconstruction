@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x003D00	0x003D10	tabela	UNIVERSAL em $002E06–$002E1C varre os quatro endereços em ordem inversa, compara com GOTBUSERROR em execução e fixa VBR a oito bytes antes do vetor correspondente

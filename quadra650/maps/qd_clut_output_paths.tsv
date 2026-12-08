@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x03D466	0x03D46A	instrucao_remontada	BEQ $03D3C6 entra aqui e salva A1 para o epílogo $03D46A.
+0x03E10A	0x03E10F	zeros	Cinco zeros após RTD de DISPOSEPALETTE e antes da base indexada em GETCLUT.
+0x03E10F	0x03E119	tabela	GETCLUT carrega a base em $03E154 e deriva o índice do campo de profundidade e do flag de configuração.
+0x03E119	0x03E120	tabela	GETCLUT usa o índice anterior para ler o ID da CLUT em $03E184. O mesmo ID é usado no caminho de recurso clut $03E1A2–$03E1A8.
+0x03EE58	0x03EE5E	zeros	Seis zeros entre o RTD em $03EE54 e a base indexada pelo leitor $03EF08.
+0x03EE5E	0x03EE68	tabela	$03EEF2–$03EF08 soma o bit baixo do campo de flags à profundidade do PixMap e indexa esta tabela. O laço testa o bit resultante em $03EF1E e marca o bit 15 da cópia dos flags quando ele está ativo.

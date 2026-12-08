@@ -1,0 +1,9 @@
+offset	symbol	evidence
+0x303000	G3BoardBoot	Entrada do reset por $30011C/$300128 e $300160/$300174.
+0x304AE0	G3LocateConfigInfo	Obtém base da ROM por BL/MFLR e soma a palavra em $300080.
+0x304D64	G3StartNanokernel	Carrega KernelCodeOffset de ConfigInfo e transfere por LR em $304D84.
+0x3144FC	G3KernelRequestDispatch	Calcula o destino a partir do seletor r3, base do nanokernel e halfword da tabela.
+0x316088	G3LookupInterruptHandler	Resolve manipulador de interrupção a partir do tipo de placa em ConfigInfo.
+0x312F28	G3LoadFPRDispatch	Veneers LFD indexados por $31162C–$311654.
+0x313028	G3StoreFPRDispatch	Veneers STFD indexados por $31141C–$311438.
+0x310000	PPC_NANOKERNEL	Destino resolvido do boot por ConfigInfo.

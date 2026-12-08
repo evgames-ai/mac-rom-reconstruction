@@ -1,0 +1,24 @@
+start	end_exclusive	name	layout	evidence
+0x085074	0x0850B4	QDExpand8NibbleA	16 × 4 B	Expande 4 bits para quatro máscaras FF. Leitores indexados $08502A, $085038, $085048 e $085054.
+0x085574	0x085774	QDExpand2Octet	256 × 2 B	Expande 8 bits para oito pares binários 00/11. $085774 e $085796 procuram a base com LEA.
+0x0858C8	0x085CC8	QDExpand4OctetA	256 × 4 B	Expande 8 bits para oito máscaras 0/F. $085CCA, $085CF4 e $085D3E carregam a base.
+0x08FC1A	0x08FC2A	QDPatternNibbleExpand2	16 × 1 B	Leitores $08FBD0 e $08FBD8 usam nibbles alto e baixo. Cada bit replica para 00 ou 11.
+0x08FC2A	0x08FC3A	QDPatternNibbleExpandSparse	16 × 1 B	Leitores $08FBFC e $08FC04 usam nibbles alto e baixo. Cada bit se expande para 00 ou 01.
+0x0927EC	0x09280C	QDGrayDitherPatterns	8 × 4 B	PUTGRAY lê uma longword via base em $0927D8 e a grava duas vezes, formando padrão 8 × 8.
+0x097B9A	0x097BB2	QDStretchPhaseOffsets	6 × 4 B	LEAs $0976A0 e $0976C0 usam deslocamentos por índice de fase, multiplicado por quatro.
+0x097BB2	0x097BBE	QDStretchAuxOffsets	3 × 4 B	LEA $0976DC soma deslocamentos de 32 bits relativos a esta base, com três entradas que resolvem em $097BBE/$097C36/$097CF8.
+0x098F28	0x098F38	QDExpandNibblePacked	16 × 1 B	Leitores $098EEE, $098EF8, $098F04 e $098F0E expandem nibble para máscaras de bits agrupadas.
+0x0991E4	0x0991EC	QDExpand3First	8 × 1 B	Primeira de três tabelas que expandem um octeto em 3 bytes. Leitura $0991C8 pelos bits 7–5.
+0x0991EC	0x0991FC	QDExpand3Middle	16 × 1 B	Segunda tabela, índice formado pelos bits 5–2 e leitura $0991D2.
+0x0991FC	0x099204	QDExpand3Last	8 × 1 B	Última tabela, índice formado pelos bits 2–0 e leitura $0991DA.
+0x09927C	0x09967C	QDExpand4OctetB	256 × 4 B	Segunda tabela de expansão em nibbles. Leituras indexadas $099212, $099232 e $099262.
+0x09967C	0x099680		padding	Zeros após a tabela de 256 longwords e antes do próximo leitor.
+0x0996AC	0x0996BC	QDExpand6First	8 × 2 B	Primeira tabela do fluxo de oito máscaras de seis bits. Leitura $09968A.
+0x0996BC	0x0996DC	QDExpand6Middle	16 × 2 B	Tabela intermediária, leitura $099696.
+0x0996DC	0x0996EC	QDExpand6Last	8 × 2 B	Última tabela, leitura $0996A2.
+0x0996EC	0x0996F0		padding	Zeros após o último grupo de expansão em seis bits.
+0x099784	0x0997C4	QDExpand8NibbleB	16 × 4 B	Tabela de expansão em bytes, lida em $099724, $099738 e $09976A.
+0x09C620	0x09C660	QDExpand8NibbleC	16 × 4 B	Tabela de expansão em bytes, lida via índice PC-relativo em $09C2C0/$09C2CA e LEAs $09C500/$09C590.
+0x09D4F6	0x09D506	QDLegacyColorByRGBBits	8 × 2 B	RGB2OLD carrega a base em $09D4EA e lê uma word por índice dos bits altos RGB.
+0x09DB5E	0x09DB70	QDGrayColorTableSteps	9 × 2 B	O fallback de GETCTABLE em $09DB92 lê a word de passo RGB, depois replica a word em longword.
+0x0A1542	0x0A1563	QDDepthShiftTable	33 × 1 B	Leitores $0A119A, $0A180C e $0A2524. Profundidades 1, 2, 4, 8, 16 e 32 retornam log2 e demais índices retornam FF.

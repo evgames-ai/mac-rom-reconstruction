@@ -1,0 +1,50 @@
+start	end_exclusive	classification	evidence
+0x0FB718	0x0FB71A	estrutura	palavra após nome Pascal, antes da tabela de paleta; significado pendente
+0x0FB71A	0x0FB71F	tabela	limites por modo lidos em $0FBC3E e $0FC37C, base selecionada em $0FBC38/$0FC360
+0x0FB71F	0x0FB726	tabela	segundo conjunto de limites por modo, bases $0FBC32/$0FC366; finalidade do último $00 não determinada
+0x0FB726	0x0FB73A	tabela	cinco padrões de preenchimento long, base selecionada em $0FC9D8 e indexada em $0FC9DC
+0x0FB73A	0x0FB752	tabela	seis padrões de preenchimento long, base selecionada em $0FC99E e indexada em $0FC9A2
+0x0FB752	0x0FB761	tabela	contagem DBRA 12 e 13 códigos de monitor; leitor em $0FC1FC–$0FC208
+0x0FB761	0x0FB762	zeros	zero após lista de códigos, antes de tabela word
+0x0FB762	0x0FB786	tabela	três linhas de seis words; linha selecionada por multiplicação por 12 em $0FC8A4, ajuste aplicado a 360(A2)
+0x0FB786	0x0FB78C	tabela	três words indexadas em $0FC8BC e somadas em $0FC8C0–$0FC8C8
+0x0FCBD8	0x0FCBDA	instrucao_remontada	LEA $0FBF3A, gravação em $0FBF44 e instalação no Slot Manager em $0FBF4E
+0x0FCBDA	0x0FCBDC	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBDC	0x0FCBDE	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBDE	0x0FCBE4	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBE4	0x0FCBE6	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBE6	0x0FCBEA	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBEA	0x0FCBEE	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBEE	0x0FCBF2	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBF2	0x0FCBF6	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBF6	0x0FCBF8	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBF8	0x0FCBFA	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCBFA	0x0FCC00	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC00	0x0FCC02	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC02	0x0FCC08	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC08	0x0FCC0A	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC0A	0x0FCC0C	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC0C	0x0FCC0E	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCC0E	0x0FCC10	instrucao_remontada	continuação do callback em $0FCBD8
+0x0FCF6E	0x0FCF70	estrutura	palavra entre nomes Pascal do cabeçalho e do driver auxiliar; finalidade pendente
+0x0FCF70	0x0FCF7B	metadados	nome Pascal .Backlight; LEA em $0FCFEC e $0FD01C antes das operações de driver
+0x0FCF7B	0x0FCF7C	zeros	um zero entre nome Pascal e tabela longword
+0x0FCF7C	0x0FCF94	tabela	três registros de oito bytes com padrão long, contagem de repetições e contagem de linhas; $0FD334–$0FD34C
+0x0FD054	0x0FD056	tabela	limite inclusivo 7 da tabela de seletores Control; base da word em $0FD04C
+0x0FD066	0x0FD06C	tabela	par seletor 133 e offset de handler, seguido da sentinela zero; despacho esparso de Control
+0x0FD074	0x0FD076	tabela	limite inclusivo 9 da tabela de seletores Status; base da word em $0FD06C
+0x0FD08A	0x0FD08C	tabela	sentinela zero termina a lista esparsa de Status
+0x0FD2F6	0x0FD30E	tabela	oito triplas; índice 3 × (registrador 1 & 7) + D1 em $0FD2CC–$0FD2D6, destino 8(A0)
+0x0FD30E	0x0FD326	tabela	oito triplas indexadas pelo mesmo D2 em $0FD2DE, destino 10(A0)
+0x0FD396	0x0FD398	instrucao_remontada	LEA $0FCFCC grava endereço em 26(A3) em $0FCFD0; tarefa a partir de 20(A3) é instalada pelo trap $A458 em $0FCFDE
+0x0FD398	0x0FD39A	instrucao_remontada	continuação do callback em $0FD396
+0x0FD39A	0x0FD39E	instrucao_remontada	continuação do callback em $0FD396
+0x0FD39E	0x0FD3A0	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3A0	0x0FD3A2	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3A2	0x0FD3A6	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3A6	0x0FD3A8	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3A8	0x0FD3AA	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3AA	0x0FD3B0	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3B0	0x0FD3B4	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3B4	0x0FD3B6	instrucao_remontada	continuação do callback em $0FD396
+0x0FD3B6	0x0FD3B8	instrucao_remontada	continuação do callback em $0FD396

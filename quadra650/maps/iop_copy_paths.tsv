@@ -1,0 +1,124 @@
+start	end_exclusive	classification	evidence
+0x004F18	0x004F20	tabela_de_despacho	Quatro offsets assinados; CMP #3 em $004EDC, leitura em $004EE2, JSR em $004F0A.
+0x004F20	0x004F22	instrucao_remontada	destino da tabela de despacho em $004F18
+0x004F22	0x004F26	instrucao_remontada	fallthrough from 0x004f20
+0x004F26	0x004F2A	instrucao_remontada	fallthrough from 0x004f22
+0x004F2A	0x004F2C	instrucao_remontada	fallthrough from 0x004f26
+0x004F2C	0x004F2E	instrucao_remontada	fallthrough from 0x004f2a
+0x004F2E	0x004F30	instrucao_remontada	fallthrough from 0x004f2c
+0x004F30	0x004F32	instrucao_remontada	fallthrough from 0x004f2e
+0x004F32	0x004F34	instrucao_remontada	fallthrough from 0x004f30
+0x004F34	0x004F36	instrucao_remontada	fallthrough from 0x004f32
+0x004F36	0x004F38	instrucao_remontada	fallthrough from 0x004f34
+0x004F38	0x004F3A	instrucao_remontada	fallthrough from 0x004f36
+0x004F3A	0x004F3C	instrucao_remontada	fallthrough from 0x004f38
+0x004F3C	0x004F3E	instrucao_remontada	fallthrough from 0x004f3a
+0x004F3E	0x004F40	instrucao_remontada	fallthrough from 0x004f3c
+0x004F40	0x004F42	instrucao_remontada	fallthrough from 0x004f3e
+0x004F42	0x004F44	instrucao_remontada	fallthrough from 0x004f40
+0x004F44	0x004F46	instrucao_remontada	direct edge from 0x004f38
+0x004F46	0x004F48	instrucao_remontada	fallthrough from 0x004f44
+0x004F48	0x004F4A	instrucao_remontada	fallthrough from 0x004f46
+0x004F4A	0x004F4C	instrucao_remontada	fallthrough from 0x004f48
+0x004F4C	0x004F50	instrucao_remontada	destino da tabela de despacho em $004F18
+0x004F50	0x004F52	instrucao_remontada	fallthrough from 0x004f4c
+0x004F52	0x004F54	instrucao_remontada	fallthrough from 0x004f50
+0x004F54	0x004F58	instrucao_remontada	fallthrough from 0x004f52
+0x004F58	0x004F5A	instrucao_remontada	fallthrough from 0x004f54
+0x004F5A	0x004F5C	instrucao_remontada	fallthrough from 0x004f58
+0x004F5C	0x004F5E	instrucao_remontada	fallthrough from 0x004f5a
+0x004F5E	0x004F62	instrucao_remontada	fallthrough from 0x004f5c
+0x004F62	0x004F64	instrucao_remontada	JMP indexado em $004F5E, D1.W entre -3 e -1
+0x004F64	0x004F66	instrucao_remontada	fallthrough from 0x004f62
+0x004F66	0x004F68	instrucao_remontada	fallthrough from 0x004f64
+0x004F68	0x004F6A	instrucao_remontada	direct edge from 0x004f58
+0x004F6A	0x004F6C	instrucao_remontada	fallthrough from 0x004f68
+0x004F6C	0x004F6E	instrucao_remontada	fallthrough from 0x004f6a
+0x004F6E	0x004F70	instrucao_remontada	fallthrough from 0x004f6c
+0x004F70	0x004F72	instrucao_remontada	fallthrough from 0x004f6e
+0x004F72	0x004F76	instrucao_remontada	fallthrough from 0x004f70
+0x004F76	0x004F78	instrucao_remontada	direct edge from 0x004f86
+0x004F78	0x004F7A	instrucao_remontada	JMP indexado em $004F72, D1.W entre -7 e 0
+0x004F7A	0x004F7C	instrucao_remontada	fallthrough from 0x004f78
+0x004F7C	0x004F7E	instrucao_remontada	fallthrough from 0x004f7a
+0x004F7E	0x004F80	instrucao_remontada	fallthrough from 0x004f7c
+0x004F80	0x004F82	instrucao_remontada	fallthrough from 0x004f7e
+0x004F82	0x004F84	instrucao_remontada	fallthrough from 0x004f80
+0x004F84	0x004F86	instrucao_remontada	fallthrough from 0x004f82
+0x004F86	0x004F8A	instrucao_remontada	fallthrough from 0x004f84
+0x004F8A	0x004F8C	instrucao_remontada	fallthrough from 0x004f86
+0x004F8C	0x004F8E	instrucao_remontada	fallthrough from 0x004f8a
+0x004F8E	0x004F90	instrucao_remontada	direct edge from 0x004f96
+0x004F90	0x004F92	instrucao_remontada	fallthrough from 0x004f8e
+0x004F92	0x004F94	instrucao_remontada	fallthrough from 0x004f90
+0x004F94	0x004F96	instrucao_remontada	direct edge from 0x004f50
+0x004F96	0x004F98	instrucao_remontada	fallthrough from 0x004f94
+0x004F98	0x004F9A	instrucao_remontada	fallthrough from 0x004f96
+0x004F9A	0x004F9C	instrucao_remontada	fallthrough from 0x004f98
+0x004F9C	0x004F9E	instrucao_remontada	fallthrough from 0x004f9a
+0x004F9E	0x004FA0	instrucao_remontada	fallthrough from 0x004f9c
+0x004FA0	0x004FA4	instrucao_remontada	destino da tabela de despacho em $004F18
+0x004FA4	0x004FA6	instrucao_remontada	fallthrough from 0x004fa0
+0x004FA6	0x004FA8	instrucao_remontada	fallthrough from 0x004fa4
+0x004FA8	0x004FAC	instrucao_remontada	fallthrough from 0x004fa6
+0x004FAC	0x004FAE	instrucao_remontada	fallthrough from 0x004fa8
+0x004FAE	0x004FB0	instrucao_remontada	fallthrough from 0x004fac
+0x004FB0	0x004FB2	instrucao_remontada	fallthrough from 0x004fae
+0x004FB2	0x004FB6	instrucao_remontada	fallthrough from 0x004fb0
+0x004FB6	0x004FB8	instrucao_remontada	JMP indexado em $004FB2, D1.W entre -3 e -1
+0x004FB8	0x004FBA	instrucao_remontada	fallthrough from 0x004fb6
+0x004FBA	0x004FBC	instrucao_remontada	fallthrough from 0x004fb8
+0x004FBC	0x004FBE	instrucao_remontada	direct edge from 0x004fac
+0x004FBE	0x004FC0	instrucao_remontada	fallthrough from 0x004fbc
+0x004FC0	0x004FC2	instrucao_remontada	fallthrough from 0x004fbe
+0x004FC2	0x004FC4	instrucao_remontada	fallthrough from 0x004fc0
+0x004FC4	0x004FC6	instrucao_remontada	fallthrough from 0x004fc2
+0x004FC6	0x004FCA	instrucao_remontada	fallthrough from 0x004fc4
+0x004FCA	0x004FCC	instrucao_remontada	direct edge from 0x004fda
+0x004FCC	0x004FCE	instrucao_remontada	JMP indexado em $004FC6, D1.W entre -7 e 0
+0x004FCE	0x004FD0	instrucao_remontada	fallthrough from 0x004fcc
+0x004FD0	0x004FD2	instrucao_remontada	fallthrough from 0x004fce
+0x004FD2	0x004FD4	instrucao_remontada	fallthrough from 0x004fd0
+0x004FD4	0x004FD6	instrucao_remontada	fallthrough from 0x004fd2
+0x004FD6	0x004FD8	instrucao_remontada	fallthrough from 0x004fd4
+0x004FD8	0x004FDA	instrucao_remontada	fallthrough from 0x004fd6
+0x004FDA	0x004FDE	instrucao_remontada	fallthrough from 0x004fd8
+0x004FDE	0x004FE0	instrucao_remontada	fallthrough from 0x004fda
+0x004FE0	0x004FE2	instrucao_remontada	fallthrough from 0x004fde
+0x004FE2	0x004FE4	instrucao_remontada	direct edge from 0x004fea
+0x004FE4	0x004FE6	instrucao_remontada	fallthrough from 0x004fe2
+0x004FE6	0x004FE8	instrucao_remontada	fallthrough from 0x004fe4
+0x004FE8	0x004FEA	instrucao_remontada	direct edge from 0x004fa4
+0x004FEA	0x004FEC	instrucao_remontada	fallthrough from 0x004fe8
+0x004FEC	0x004FEE	instrucao_remontada	fallthrough from 0x004fea
+0x004FEE	0x004FF0	instrucao_remontada	fallthrough from 0x004fec
+0x004FF0	0x004FF2	instrucao_remontada	fallthrough from 0x004fee
+0x004FF2	0x004FF4	instrucao_remontada	fallthrough from 0x004ff0
+0x004FF4	0x004FF8	instrucao_remontada	destino da tabela de despacho em $004F18
+0x004FF8	0x004FFA	instrucao_remontada	fallthrough from 0x004ff4
+0x004FFA	0x004FFC	instrucao_remontada	fallthrough from 0x004ff8
+0x004FFC	0x005000	instrucao_remontada	fallthrough from 0x004ffa
+0x005000	0x005002	instrucao_remontada	fallthrough from 0x004ffc
+0x005002	0x005004	instrucao_remontada	fallthrough from 0x005000
+0x005004	0x005006	instrucao_remontada	fallthrough from 0x005002
+0x005006	0x005008	instrucao_remontada	fallthrough from 0x005004
+0x005008	0x00500A	instrucao_remontada	fallthrough from 0x005006
+0x00500A	0x00500C	instrucao_remontada	fallthrough from 0x005008
+0x00500C	0x005010	instrucao_remontada	fallthrough from 0x00500a
+0x005010	0x005012	instrucao_remontada	fallthrough from 0x00500c
+0x005012	0x005014	instrucao_remontada	fallthrough from 0x005010
+0x005014	0x005016	instrucao_remontada	fallthrough from 0x005012
+0x005016	0x005018	instrucao_remontada	fallthrough from 0x005014
+0x005018	0x00501A	instrucao_remontada	fallthrough from 0x005016
+0x00501A	0x00501C	instrucao_remontada	fallthrough from 0x005018
+0x00501C	0x00501E	instrucao_remontada	fallthrough from 0x00501a
+0x00501E	0x005020	instrucao_remontada	fallthrough from 0x00501c
+0x005020	0x005024	instrucao_remontada	fallthrough from 0x00501e
+0x005024	0x005026	instrucao_remontada	fallthrough from 0x005020
+0x005026	0x005028	instrucao_remontada	direct edge from 0x00502a
+0x005028	0x00502A	instrucao_remontada	fallthrough from 0x005026
+0x00502A	0x00502E	instrucao_remontada	direct edge from 0x005018
+0x00502E	0x005030	instrucao_remontada	direct edge from 0x005010
+0x005030	0x005032	instrucao_remontada	fallthrough from 0x00502e
+0x005032	0x005034	instrucao_remontada	fallthrough from 0x005030
+0x005034	0x005036	instrucao_remontada	fallthrough from 0x005032

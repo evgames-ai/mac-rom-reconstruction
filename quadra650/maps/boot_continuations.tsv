@@ -1,0 +1,18 @@
+transfer	callee_entry	exit_site	destination	condition	evidence
+0x000094	0x004052	0x0040A2	0x00009C		STARTBOOT carrega A6 em $000090; ambos os caminhos de DISABLEMMUPATCH convergem em JMP (A6)
+0x0000A2	0x002E00	0x0049F8	0x0000A6	caminho que preserva A4	UNIVERSAL copia A6 para A4 em $002E04; MEMORYCTRLINITPATCH termina com JMP (A4)
+0x0000B0	0x08AC00	0x08AEB8	0x0000B4	bit 24 de D2 limpo	base PC $0000AA mais A0 $0008AB56; PORTABLECHECK segue diretamente para JMP (A6)
+0x0000C2	0x002F34	0x00307A	0x0000C6	caminho que preserva A6	A6 carregado em $0000BE; saída de CHECKFEATURES via JMP (A6)
+0x0000D2	0x002E8C	0x002F24	0x0000D6	primeira saída de INITVIAS	A6 carregado em $0000CE; JMP (A6) em $002F24
+0x0000D2	0x002E8C	0x002F32	0x0000D6	segunda saída de INITVIAS	A6 carregado em $0000CE; JMP (A6) em $002F32
+0x0000F2	0x00B27C	0x00B308	0x0000F6	epílogo de VALIDATEPRAM	base PC $0000EC mais A5 $0000B190; entrada empilha A6, epílogo usa RTS
+0x002FCE	0x0046D8	0x0046FE	0x002FD2	retorno normal de TESTFORRVIER	LEA em $002FCA fixa A6; BEQ testa Z antes de limpar os bits 13 e 14 de D0
+0x002FF0	0x0046AA	0x0046D6	0x002FF4	retorno normal de TESTFORVIER	LEA em $002FEC fixa A6; bit 11 de D0 restaurado se Z=1
+0x00300A	0x00477C	0x0047AE	0x00300E	primeira chamada a TESTFORIOP	LEA em $003006 fixa A6; a continuação ajusta os bits 5 e 16 de D0 se Z=1
+0x003028	0x00477C	0x0047AE	0x00302C	segunda chamada a TESTFORIOP	LEA em $003024 fixa A6; a continuação ajusta os bits 17, 3 e 4 de D0 se Z=1
+0x00304A	0x004700	0x004706	0x00304E	retorno normal de TESTFORSCSIDMA	LEA em $003046 fixa A6; a continuação ajusta os bits 15, 8, 9 e 10 de D0 se Z=1
+0x002F8A	0x0047C8	0x004860	0x002F8E	retorno normal de GETVIAINPUTS	LEA em $002F86 fixa A6; a continuação compara o identificador e os bits de D1 mascarados com os campos do descritor
+0x004B14	0x004B80	0x003D16	0x004B18	erro de barramento no teste inicial com GOTBUSERROR instalado	A6 recebe $4B18, A5 guarda SP e D7 bit 27 está setado; GOTBUSERROR limpa Z via BTST, restaura SP e salta por A6
+0x004B14	0x004B80	0x004BA0	0x004B18	retorno normal do teste inicial	A6 recebe $4B18; a comparação do teste determina Z
+0x004B50	0x0047C8	0x004860	0x004B54	retorno normal da leitura das VIAs	A6 recebe $4B54; a continuação restaura A6 a partir de A3
+0x004B6E	0x004B80	0x004BA0	0x004B72	retorno normal durante a busca pelo identificador	A6 recebe $4B72; a continuação restaura o cursor da tabela e volta a $4B2C

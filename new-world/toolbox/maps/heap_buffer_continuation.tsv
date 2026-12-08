@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x07BB2C	0x07BB50	instrucao_remontada	PEA em $07BB1E empilha a continuação $07BB2C. MaxBlock consulta o maior bloco e as comparações selecionam o tamanho do buffer.
+0x07BB50	0x07BB76	instrucao_remontada	Trap $A11E aloca o buffer. Se houver erro, BNE em $07BB52 segue para $07BBE6.
+0x07BB76	0x07BBA4	instrucao_remontada	O laço repete via BNE em $07BBA2 até consumir D7. Chamadas diretas levam a $07B06E, $07B0C8 e $07B0BE.
+0x07BBA4	0x07BBC4	instrucao_remontada	Atualiza os campos de estado e libera o buffer por DisposePtr em $07BBC2. Cai na continuação já remontada em $07BBC4.
+0x03ED3C	0x03EDB2	instrucao_remontada	Continuação do trap $A02E em $03ED3A. Atualiza os campos de blocos de memória, consulta Gestalt com seletor vm e termina no RTS em $03EDB0.
+0x03EDB2	0x03EDC0	preenchimento	14 bytes zero entre RTS em $03EDB0 e LINK em $03EDC0.

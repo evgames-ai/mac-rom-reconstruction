@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x07F7F4	0x07F83C	dados_estruturados	18 pares de words com primeiro campo alinhado em quatro e estritamente crescente entre $01C0 e $0208; bloco idêntico na G3 a partir de $085874; formato do segundo campo e leitor em aberto

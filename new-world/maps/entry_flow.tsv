@@ -1,0 +1,5 @@
+instruction	target_file_offset	evidence
+0x008884	0x00888C	BL saves 0x208788 in LR; inline address at file 0x8888
+0x008890	0x0092E8	LWZ reads descriptor address 0x001000E8, mapped into RW segment
+0x0088A8	0x0091B0	B enters function descriptor trampoline
+0x0091C0	0x000BD0	CTR receives 0x00200AD0 from descriptor, translated through executable segment

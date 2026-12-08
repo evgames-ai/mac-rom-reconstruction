@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x01442A	0x014432	tabela	$014422 desloca D0 em 5 e $014424 lê o mapa. $014444–$01444C limita o índice a 7 e consulta o mesmo mapa para a operação inversa.
+0x01473C	0x014744	tabela	Caso $28 de $A09E lê seletor em (A0), exige valor abaixo de 4 e usa offsets relativos ao início da tabela em $014750/$014754. Casos copiam campos de A2 a +2(A0).
+0x00C4C0	0x00C78C	instrucao_remontada	Entradas $00C4C0/$00C5B4/$00C684/$00C70A vêm de $00BE50/$00BE54/$00BE40/$00BE44. $00C4DC segue desvio condicional em $00C4D0.

@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x038F1C	0x038F2C	tabela	Leitura $038EFA usa índice em bytes (entrada & $E0) >> 4. Expande os bits 7 e 6 em máscaras de 6 bits, mais quatro bits da máscara do bit 5.
+0x038F2C	0x038F4C	tabela	Leitura $038F06 usa índice em bytes (entrada & $3C) >> 1. Expande o restante do bit 5, os bits 4 e 3 e os primeiros dois bits do bit 2.
+0x038F4C	0x038F5C	tabela	Leitura $038F12 usa índice em bytes 2 × (entrada & $07). Expande a parte restante do bit 2 e os bits 1 e 0 em máscaras do mesmo fluxo.
+0x038F5C	0x038F60	zeros	A tabela termina após sua oitava word e o despacho seguinte começa em $038F60.
+0x027422	0x02742A	tabela	$0273F8 lê por índice D7 inicializado em 7 e reduzido até zero em $0273FC. Soma peso dos bits selecionados para comparar candidatos.
+0x02742A	0x02742E	estrutura	MOVE.L PC-relativo em $0270CE e $02765C usa esse valor no cálculo de escala.
+0x02742E	0x02744A	estrutura	$02721A aponta à base e BlockMove em $027220 copia 28 bytes para $09B2. Primeiras duas words valem 80.

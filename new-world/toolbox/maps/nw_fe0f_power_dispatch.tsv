@@ -1,0 +1,11 @@
+source	destination	evidence
+0x3FF078	0x36D94C	Entrada do opcode 68k FE0F na tabela. O desvio é a segunda palavra, em 0x3FF07C.
+0x36E79C	0x360000	O instalador retém a metade superior do endereço do emulador em R30 pelo clrrwi de 0x36E7A0. 0x36E7EC chama sua rotina de inicialização 0x36DAA4.
+0x36DB18	0x36DC1E	Loop de 151 entradas, iniciado em tabela - 2 e estado R31 + 0x7FC. LHZU incrementa 2 e STWU incrementa 4 antes da leitura/escrita. A entrada de índice 103 grava R31 + 0x99C.
+0x36DC1E	0x36E754	Halfword 0xE754 combinado com a base R30 pelo OR de 0x36DB2C antes de gravar o ponteiro.
+0x36D960	0x36E754	O handler carrega R31+0x99C em 0x36D94C e instala LR em 0x36D958. BCLRL usa o destino quando CR2.EQ está limpo.
+0x36E754	0x300700	TWUI r31,5 gera exceção de programa; a seção do emulador está mapeada em 0x68060000.
+0x300700	0x3143C0	O vetor lê SPRG3+0x1C. Ambos os bancos recebem o mesmo destino em 0x313F2C–0x313F34.
+0x3143FC	0x314424	SRR0 XOR (ConfigInfo.LA_EmulatorCode + EmKernelTrapTableOffset) dá 0x6806E754 XOR 0x6806E740 = 0x14. O valor seleciona KDP+0x5F0+0x14.
+0x313FD8	0x315440	O instalador grava a entrada +0x14 com base do NanoKernel + 0x5440. A base é carregada em 0x313EB0 e originada em 0x31025C–0x310268.
+0x314430	0x315440	O tratador instala LR com o ponteiro da tabela e transfere em 0x314440. A entrada PowerDispatch testa os seletores 11, 8 e 9 de NKPowerCalls.s.

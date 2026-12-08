@@ -1,0 +1,121 @@
+start	end_exclusive	classification	evidence
+0x046EFC	0x046F00	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F00	0x046F02	instrucao_remontada	fallthrough from 0x046efc
+0x046F02	0x046F04	instrucao_remontada	fallthrough from 0x046f00
+0x046F04	0x046F06	instrucao_remontada	fallthrough from 0x046f02
+0x046F06	0x046F0A	instrucao_remontada	direct edge from 0x046f00
+0x046F0A	0x046F0C	instrucao_remontada	fallthrough from 0x046f06
+0x046F0C	0x046F10	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F10	0x046F12	instrucao_remontada	fallthrough from 0x046f0c
+0x046F12	0x046F16	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F16	0x046F18	instrucao_remontada	fallthrough from 0x046f12
+0x046F18	0x046F1C	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F1C	0x046F1E	instrucao_remontada	fallthrough from 0x046f18
+0x046F1E	0x046F22	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F22	0x046F24	instrucao_remontada	fallthrough from 0x046f1e
+0x046F24	0x046F28	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F28	0x046F2A	instrucao_remontada	fallthrough from 0x046f24
+0x046F2A	0x046F2E	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F2E	0x046F30	instrucao_remontada	fallthrough from 0x046f2a
+0x046F30	0x046F34	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F34	0x046F36	instrucao_remontada	fallthrough from 0x046f30
+0x046F36	0x046F3A	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F3A	0x046F3C	instrucao_remontada	fallthrough from 0x046f36
+0x046F3C	0x046F40	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F40	0x046F42	instrucao_remontada	fallthrough from 0x046f3c
+0x046F42	0x046F46	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F46	0x046F48	instrucao_remontada	fallthrough from 0x046f42
+0x046F48	0x046F4C	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F4C	0x046F4E	instrucao_remontada	fallthrough from 0x046f48
+0x046F4E	0x046F52	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F52	0x046F54	instrucao_remontada	fallthrough from 0x046f4e
+0x046F54	0x046F58	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F58	0x046F5A	instrucao_remontada	fallthrough from 0x046f54
+0x046F5A	0x046F5E	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F5E	0x046F60	instrucao_remontada	fallthrough from 0x046f5a
+0x046F60	0x046F64	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F64	0x046F66	instrucao_remontada	fallthrough from 0x046f60
+0x046F66	0x046F6A	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F6A	0x046F6C	instrucao_remontada	fallthrough from 0x046f66
+0x046F6C	0x046F70	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F70	0x046F72	instrucao_remontada	fallthrough from 0x046f6c
+0x046F72	0x046F76	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F76	0x046F78	instrucao_remontada	fallthrough from 0x046f72
+0x046F78	0x046F7C	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F7C	0x046F80	instrucao_remontada	fallthrough from 0x046f78
+0x046F80	0x046F84	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046F84	0x046F86	instrucao_remontada	fallthrough from 0x046f80
+0x046F86	0x046F8A	instrucao_remontada	fallthrough from 0x046f84
+0x046F8A	0x046F8E	instrucao_remontada	fallthrough from 0x046f86
+0x046F8E	0x046F92	instrucao_remontada	continuacao carregada em $046F86 antes do salto $046F8A
+0x046F92	0x046F98	instrucao_remontada	fallthrough from 0x046f8e
+0x046F98	0x046F9C	instrucao_remontada	fallthrough from 0x046f92
+0x046F9C	0x046F9E	instrucao_remontada	fallthrough from 0x046f98
+0x046FA0	0x046FA4	instrucao_remontada	destino dos vetores de STARTTEST1
+0x046FA4	0x046FA6	instrucao_remontada	fallthrough from 0x046fa0
+0x046FA6	0x046FAC	instrucao_remontada	fallthrough from 0x046fa4
+0x046FAC	0x046FAE	instrucao_remontada	fallthrough from 0x046fa6
+0x046FAE	0x046FB0	instrucao_remontada	fallthrough from 0x046fac
+0x046FB0	0x046FB4	instrucao_remontada	fallthrough from 0x046fae
+0x046FB4	0x046FB6	instrucao_remontada	fallthrough from 0x046fb0
+0x046FB6	0x046FBC	instrucao_remontada	fallthrough from 0x046fb4
+0x046FBC	0x046FBE	instrucao_remontada	fallthrough from 0x046fb6
+0x046FBE	0x046FC0	instrucao_remontada	fallthrough from 0x046fbc
+0x046FC0	0x046FC6	instrucao_remontada	fallthrough from 0x046fbe
+0x046FC6	0x046FCA	instrucao_remontada	fallthrough from 0x046fc0
+0x046FCA	0x046FCC	instrucao_remontada	fallthrough from 0x046fc6
+0x046FCC	0x046FD0	instrucao_remontada	fallthrough from 0x046fca
+0x046FD0	0x046FD2	instrucao_remontada	fallthrough from 0x046fcc
+0x046FD2	0x046FD6	instrucao_remontada	fallthrough from 0x046fd0
+0x046FD6	0x046FD8	instrucao_remontada	fallthrough from 0x046fd2
+0x046FD8	0x046FDA	instrucao_remontada	fallthrough from 0x046fd6
+0x046FDA	0x046FE0	instrucao_remontada	direct edge from 0x046fac
+0x046FE0	0x046FE2	instrucao_remontada	fallthrough from 0x046fda
+0x046FE2	0x046FE4	instrucao_remontada	fallthrough from 0x046fe0
+0x046FE4	0x046FE8	instrucao_remontada	fallthrough from 0x046fe2
+0x046FE8	0x046FEC	instrucao_remontada	fallthrough from 0x046fe4
+0x046FEC	0x046FF0	instrucao_remontada	fallthrough from 0x046fe8
+0x046FF0	0x046FF2	instrucao_remontada	fallthrough from 0x046fec
+0x046FF2	0x046FF6	instrucao_remontada	fallthrough from 0x046ff0
+0x046FF6	0x046FFA	instrucao_remontada	fallthrough from 0x046ff2
+0x046FFA	0x046FFC	instrucao_remontada	fallthrough from 0x046ff6
+0x046FFC	0x047000	instrucao_remontada	fallthrough from 0x046ffa
+0x047000	0x047002	instrucao_remontada	fallthrough from 0x046ffc
+0x047002	0x047004	instrucao_remontada	fallthrough from 0x047000
+0x047004	0x047008	instrucao_remontada	direct edge from 0x046fa4
+0x047008	0x04700C	instrucao_remontada	fallthrough from 0x047004
+0x04700C	0x047010	instrucao_remontada	fallthrough from 0x047008
+0x047010	0x047012	instrucao_remontada	fallthrough from 0x04700c
+0x047012	0x047016	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047016	0x04701A	instrucao_remontada	fallthrough from 0x047012
+0x04701A	0x04701C	instrucao_remontada	fallthrough from 0x047016
+0x04701C	0x047020	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047020	0x047024	instrucao_remontada	fallthrough from 0x04701c
+0x047024	0x047026	instrucao_remontada	fallthrough from 0x047020
+0x047026	0x04702A	instrucao_remontada	destino dos vetores de STARTTEST1
+0x04702A	0x04702E	instrucao_remontada	fallthrough from 0x047026
+0x04702E	0x047030	instrucao_remontada	fallthrough from 0x04702a
+0x047030	0x047034	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047034	0x047038	instrucao_remontada	fallthrough from 0x047030
+0x047038	0x04703A	instrucao_remontada	fallthrough from 0x047034
+0x04703A	0x04703E	instrucao_remontada	destino dos vetores de STARTTEST1
+0x04703E	0x047042	instrucao_remontada	fallthrough from 0x04703a
+0x047042	0x047044	instrucao_remontada	fallthrough from 0x04703e
+0x047044	0x047048	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047048	0x04704C	instrucao_remontada	fallthrough from 0x047044
+0x04704C	0x04704E	instrucao_remontada	fallthrough from 0x047048
+0x04704E	0x047052	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047052	0x047056	instrucao_remontada	fallthrough from 0x04704e
+0x047056	0x047058	instrucao_remontada	fallthrough from 0x047052
+0x047058	0x04705C	instrucao_remontada	destino dos vetores de STARTTEST1
+0x04705C	0x047060	instrucao_remontada	fallthrough from 0x047058
+0x047060	0x047062	instrucao_remontada	fallthrough from 0x04705c
+0x047062	0x047066	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047066	0x04706A	instrucao_remontada	fallthrough from 0x047062
+0x04706A	0x04706C	instrucao_remontada	fallthrough from 0x047066
+0x04706C	0x047070	instrucao_remontada	destino dos vetores de STARTTEST1
+0x047070	0x047074	instrucao_remontada	fallthrough from 0x04706c
+0x047074	0x047078	instrucao_remontada	fallthrough from 0x047070
+0x047078	0x04707A	instrucao_remontada	fallthrough from 0x047074
+0x04707A	0x04707E	instrucao_remontada	fallthrough from 0x047078
+0x04707E	0x047082	instrucao_remontada	fallthrough from 0x04707a

@@ -1,0 +1,56 @@
+start	end_exclusive	classification	evidence
+0x047682	0x047684	instrucao_remontada	retorno em A5 fixado por LEA $04767A antes de USTPMGRSENDBYTE
+0x047684	0x047686	instrucao_remontada	fallthrough from 0x047682
+0x047686	0x047688	instrucao_remontada	fallthrough from 0x047684
+0x047688	0x04768A	instrucao_remontada	fallthrough from 0x047686
+0x04768A	0x04768C	instrucao_remontada	fallthrough from 0x047688
+0x04768C	0x047690	instrucao_remontada	fallthrough from 0x04768a
+0x047690	0x047694	instrucao_remontada	fallthrough from 0x04768c
+0x047694	0x047696	instrucao_remontada	continuacao carregada em $04768C antes do salto $047690
+0x047696	0x047698	instrucao_remontada	direct edge from 0x04768a
+0x047698	0x04769A	instrucao_remontada	fallthrough from 0x047696
+0x04769A	0x04769C	instrucao_remontada	fallthrough from 0x047698
+0x04769C	0x0476A0	instrucao_remontada	fallthrough from 0x04769a
+0x0476A0	0x0476A4	instrucao_remontada	fallthrough from 0x04769c
+0x0476A4	0x0476A6	instrucao_remontada	continuacao carregada em $04769C antes do salto $0476A0
+0x0476A6	0x0476A8	instrucao_remontada	fallthrough from 0x0476a4
+0x0476A8	0x0476AA	instrucao_remontada	fallthrough from 0x0476a6
+0x0476AA	0x0476AC	instrucao_remontada	fallthrough from 0x0476a8
+0x0476AC	0x0476AE	instrucao_remontada	fallthrough from 0x0476aa
+0x0476AE	0x0476B0	instrucao_remontada	fallthrough from 0x0476ac
+0x0476B0	0x0476B4	instrucao_remontada	fallthrough from 0x0476ae
+0x0476B4	0x0476B8	instrucao_remontada	fallthrough from 0x0476b0
+0x048258	0x04825A	instrucao_remontada	$0480EE–$0480F2 instala temporariamente o endereço na tabela de vetores
+0x04825A	0x04825E	instrucao_remontada	fallthrough from 0x048258
+0x04825E	0x048262	instrucao_remontada	fallthrough from 0x04825a
+0x048262	0x048266	instrucao_remontada	fallthrough from 0x04825e
+0x048266	0x04826A	instrucao_remontada	fallthrough from 0x048262
+0x04826A	0x04826C	instrucao_remontada	fallthrough from 0x048266
+0x04826C	0x048270	instrucao_remontada	fallthrough from 0x04826a
+0x048270	0x048274	instrucao_remontada	fallthrough from 0x04826c
+0x048274	0x048276	instrucao_remontada	fallthrough from 0x048270
+0x048276	0x04827A	instrucao_remontada	fallthrough from 0x048274
+0x04827A	0x04827C	instrucao_remontada	fallthrough from 0x048276
+0x04827C	0x048280	instrucao_remontada	direct edge from 0x04826a
+0x048280	0x048282	instrucao_remontada	fallthrough from 0x04827c
+0x048282	0x048284	instrucao_remontada	fallthrough from 0x048280
+0x048284	0x048288	instrucao_remontada	fallthrough from 0x048282
+0x048288	0x04828A	instrucao_remontada	fallthrough from 0x048284
+0x04828A	0x04828C	instrucao_remontada	fallthrough from 0x048288
+0x04828C	0x048290	instrucao_remontada	fallthrough from 0x04828a
+0x048290	0x048292	instrucao_remontada	fallthrough from 0x04828c
+0x048292	0x048294	instrucao_remontada	fallthrough from 0x048290
+0x048294	0x048296	instrucao_remontada	fallthrough from 0x048292
+0x048296	0x048298	instrucao_remontada	fallthrough from 0x048294
+0x04A6CA	0x04A6CE	instrucao_remontada	retorno em A6 fixado por LEA $04A6C2 antes de JGETHARDWAREINFO
+0x04A6CE	0x04A6D2	instrucao_remontada	fallthrough from 0x04a6ca
+0x04A6D2	0x04A6D6	instrucao_remontada	fallthrough from 0x04a6ce
+0x04A6D6	0x04A6D8	instrucao_remontada	fallthrough from 0x04a6d2
+0x04A6D8	0x04A6DA	instrucao_remontada	fallthrough from 0x04a6d6
+0x04A6DA	0x04A6DE	instrucao_remontada	fallthrough from 0x04a6d8
+0x04A6E4	0x04A6E8	instrucao_remontada	fallthrough from 0x04a6de
+0x04A6E8	0x04A6EE	instrucao_remontada	continuacao carregada em $04A6DA antes do salto $04A6E4
+0x04A6EE	0x04A6F2	instrucao_remontada	fallthrough from 0x04a6e8
+0x04A6F2	0x04A6F8	instrucao_remontada	direct edge from 0x04a6d6
+0x03B760	0x03B7A0	tabela	16 longs de expansão; $03B66C/$03B674/$03B71A/$03B722 leem pelo índice D6 multiplicado por quatro
+0x0497EC	0x049830	tabela	$0497A4 lê longs; $0497A6 encerra em zero, $0497A8/$0497AA separam parâmetros, $0497AC consulta o registrador

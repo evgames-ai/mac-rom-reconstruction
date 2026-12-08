@@ -1,0 +1,621 @@
+instruction	destination	decoded_operand	status
+0x04C5BE	0x04AB3A	selector 3 via JMP at $0769EC	novo destino
+0x04C5C0	0x0488C2	selector 4 via JMP at $0769EC	novo destino
+0x04C5C2	0x049AEA	selector 5 via JMP at $0769EC	novo destino
+0x04C5C4	0x049A36	selector 6 via JMP at $0769EC	novo destino
+0x04C5C6	0x048E76	selector 7 via JMP at $0769EC	novo destino
+0x04C5C8	0x048F1E	selector 8 via JMP at $0769EC	novo destino
+0x04C5CA	0x04968E	selector 9 via JMP at $0769EC	novo destino
+0x04C5CC	0x04996A	selector 10 via JMP at $0769EC	novo destino
+0x04C5CE	0x0496D4	selector 11 via JMP at $0769EC	novo destino
+0x04C5D0	0x0499C6	selector 12 via JMP at $0769EC	novo destino
+0x04C5D2	0x049B4E	selector 13 via JMP at $0769EC	novo destino
+0x04C5D4	0x049BB6	selector 14 via JMP at $0769EC	novo destino
+0x04C5D6	0x049444	selector 15 via JMP at $0769EC	novo destino
+0x04C5D8	0x0494BC	selector 16 via JMP at $0769EC	novo destino
+0x04C5DA	0x050D5A	selector 17 via JMP at $0769EC	novo destino
+0x04C5DC	0x050E4A	selector 18 via JMP at $0769EC	novo destino
+0x04C5DE	0x050F2E	selector 19 via JMP at $0769EC	novo destino
+0x04C5E0	0x04C5A0	selector 20 via JMP at $0769EC	novo destino
+0x04C5E2	0x049BFA	selector 21 via JMP at $0769EC	novo destino
+0x04C5E4	0x049C72	selector 22 via JMP at $0769EC	novo destino
+0x04C5E6	0x049CBA	selector 23 via JMP at $0769EC	novo destino
+0x04C5E8	0x04A6A4	selector 24 via JMP at $0769EC	novo destino
+0x04C5EA	0x05124E	selector 25 via JMP at $0769EC	novo destino
+0x04C5EC	0x05157E	selector 26 via JMP at $0769EC	novo destino
+0x04C5EE	0x04C5A0	selector 27 via JMP at $0769EC	novo destino
+0x04C5F0	0x04C5A0	selector 28 via JMP at $0769EC	novo destino
+0x04C5F2	0x04ADD6	selector 29 via JMP at $0769EC	novo destino
+0x04C5F4	0x04A770	selector 30 via JMP at $0769EC	novo destino
+0x04C5F6	0x04A7E8	selector 31 via JMP at $0769EC	novo destino
+0x04C5F8	0x0508A4	selector 32 via JMP at $0769EC	novo destino
+0x04C5FA	0x0508F4	selector 33 via JMP at $0769EC	novo destino
+0x04C5FC	0x050944	selector 34 via JMP at $0769EC	novo destino
+0x04C5FE	0x050998	selector 35 via JMP at $0769EC	novo destino
+0x04C600	0x0509F8	selector 36 via JMP at $0769EC	novo destino
+0x04C602	0x050A54	selector 37 via JMP at $0769EC	novo destino
+0x04C604	0x050AB2	selector 38 via JMP at $0769EC	novo destino
+0x04C606	0x050B12	selector 39 via JMP at $0769EC	novo destino
+0x04C608	0x050B72	selector 40 via JMP at $0769EC	novo destino
+0x04C60A	0x050BD6	selector 41 via JMP at $0769EC	novo destino
+0x04C60C	0x050C34	selector 42 via JMP at $0769EC	novo destino
+0x04C60E	0x050C92	selector 43 via JMP at $0769EC	novo destino
+0x04C610	0x04A460	selector 44 via JMP at $0769EC	novo destino
+0x04C612	0x04CC24	selector 45 via JMP at $0769EC	novo destino
+0x04C614	0x04C6D6	selector 46 via JMP at $0769EC	novo destino
+0x04C616	0x04C81A	selector 47 via JMP at $0769EC	novo destino
+0x04C618	0x04E2CC	selector 48 via JMP at $0769EC	novo destino
+0x04C61A	0x04E31C	selector 49 via JMP at $0769EC	novo destino
+0x05A04E	0x05A182	selector 0 via JMP at $0769EC	novo destino
+0x05A050	0x05AB0A	selector 1 via JMP at $0769EC	novo destino
+0x05A052	0x05AC0E	selector 2 via JMP at $0769EC	novo destino
+0x05A054	0x05A178	selector 3 via JMP at $0769EC	novo destino
+0x05A056	0x05A9A6	selector 4 via JMP at $0769EC	novo destino
+0x05A058	0x05A266	selector 5 via JMP at $0769EC	novo destino
+0x05A05A	0x05A16E	selector 6 via JMP at $0769EC	novo destino
+0x05A05C	0x05A94E	selector 7 via JMP at $0769EC	destino já mapeado
+0x05A05E	0x05A30A	selector 8 via JMP at $0769EC	novo destino
+0x05A060	0x05A300	selector 9 via JMP at $0769EC	novo destino
+0x05A062	0x05AA84	selector 10 via JMP at $0769EC	destino já mapeado
+0x05A064	0x05C636	selector 11 via JMP at $0769EC	novo destino
+0x05A066	0x05C798	selector 12 via JMP at $0769EC	novo destino
+0x05A068	0x05A206	selector 13 via JMP at $0769EC	novo destino
+0x05A06A	0x05A1FC	selector 14 via JMP at $0769EC	novo destino
+0x05A06C	0x05A2D8	selector 15 via JMP at $0769EC	novo destino
+0x05A06E	0x05A1F2	selector 16 via JMP at $0769EC	novo destino
+0x05A070	0x05A1E8	selector 17 via JMP at $0769EC	novo destino
+0x05A072	0x05A2CE	selector 18 via JMP at $0769EC	novo destino
+0x05A074	0x05A1B4	selector 19 via JMP at $0769EC	novo destino
+0x05A076	0x05A1AA	selector 20 via JMP at $0769EC	novo destino
+0x05A078	0x05A296	selector 21 via JMP at $0769EC	novo destino
+0x05A07A	0x05AB50	selector 22 via JMP at $0769EC	novo destino
+0x05A07C	0x05AB7A	selector 23 via JMP at $0769EC	novo destino
+0x05A07E	0x05A41A	selector 24 via JMP at $0769EC	novo destino
+0x05A080	0x05A3CC	selector 25 via JMP at $0769EC	novo destino
+0x05A082	0x05A3C2	selector 26 via JMP at $0769EC	novo destino
+0x05A084	0x05A3B8	selector 27 via JMP at $0769EC	novo destino
+0x05A086	0x05A3AE	selector 28 via JMP at $0769EC	novo destino
+0x05A088	0x05C848	selector 29 via JMP at $0769EC	novo destino
+0x05A08A	0x05C888	selector 30 via JMP at $0769EC	novo destino
+0x05A08C	0x05CD16	selector 31 via JMP at $0769EC	novo destino
+0x05A08E	0x05A410	selector 32 via JMP at $0769EC	novo destino
+0x05E92E	0x05E930	selector 0 via JMP at $0769EC	novo destino
+0x05E956	0x05E960	bcc.b $5e960	novo destino
+0x05E95E	0x05E94E	bne.b $5e94e	novo destino
+0x060070	0x06015C	beq.w $6015c	novo destino
+0x060086	0x0636D0	jsr $636d0(pc)	destino já mapeado
+0x06008C	0x060154	bne.w $60154	novo destino
+0x060098	0x060138	bra.w $60138	novo destino
+0x0600BC	0x0600BA	dbra d0, $600ba	novo destino
+0x0600CA	0x05FC10	jsr $5fc10(pc)	destino já mapeado
+0x0600D2	0x060134	beq.b $60134	novo destino
+0x0600D8	0x060134	beq.b $60134	novo destino
+0x0600F2	0x060134	bne.b $60134	novo destino
+0x0600FC	0x060134	bhi.b $60134	novo destino
+0x060114	0x05FC60	jsr $5fc60(pc)	destino já mapeado
+0x06011E	0x060130	bne.b $60130	novo destino
+0x06012A	0x063790	jsr $63790(pc)	destino já mapeado
+0x060132	0x060142	bne.b $60142	novo destino
+0x06013E	0x06009C	bhi.w $6009c	novo destino
+0x060144	0x060154	beq.b $60154	novo destino
+0x06014E	0x063890	jsr $63890(pc)	destino já mapeado
+0x0601BA	0x0638C0	jsr $638c0(pc)	destino já mapeado
+0x060548	0x060470	jsr $60470(pc)	destino já mapeado
+0x060578	0x060470	jsr $60470(pc)	destino já mapeado
+0x060658	0x060590	jsr $60590(pc)	destino já mapeado
+0x060688	0x060590	jsr $60590(pc)	destino já mapeado
+0x0606F4	0x062840	jsr $62840(pc)	destino já mapeado
+0x0606FE	0x06071E	beq.b $6071e	novo destino
+0x060708	0x060716	beq.b $60716	novo destino
+0x06070C	0x0629B0	jsr $629b0(pc)	destino já mapeado
+0x060714	0x06071E	bra.b $6071e	novo destino
+0x060720	0x060778	bne.b $60778	novo destino
+0x06072C	0x060778	beq.b $60778	novo destino
+0x060732	0x060778	beq.b $60778	novo destino
+0x060738	0x060778	beq.b $60778	novo destino
+0x060744	0x060770	bra.b $60770	novo destino
+0x060750	0x060766	beq.b $60766	novo destino
+0x060754	0x0629B0	jsr $629b0(pc)	destino já mapeado
+0x060764	0x060770	bra.b $60770	novo destino
+0x060776	0x060746	bne.b $60746	novo destino
+0x060CF0	0x060D2E	bne.b $60d2e	novo destino
+0x060D00	0x061570	jsr $61570(pc)	destino já mapeado
+0x060D24	0x061570	jsr $61570(pc)	destino já mapeado
+0x061C5C	0x061A70	jsr $61a70(pc)	destino já mapeado
+0x0626B2	0x062702	beq.b $62702	novo destino
+0x0626B8	0x0626FE	beq.b $626fe	novo destino
+0x0626BA	0x0626D0	bra.b $626d0	novo destino
+0x0626C4	0x0626CC	bne.b $626cc	novo destino
+0x0626CA	0x0626D8	bra.b $626d8	novo destino
+0x0626D6	0x0626BC	bne.b $626bc	novo destino
+0x0626DA	0x062702	bne.b $62702	novo destino
+0x0626E0	0x062702	beq.b $62702	novo destino
+0x0626FC	0x062702	bra.b $62702	novo destino
+0x062BA0	0x062BB6	bne.b $62bb6	novo destino
+0x062BB0	0x062BB6	bne.b $62bb6	novo destino
+0x063408	0x063672	bne.w $63672	novo destino
+0x06342C	0x062FB0	jsr $62fb0(pc)	destino já mapeado
+0x063432	0x063444	bne.b $63444	novo destino
+0x06343E	0x063030	jsr $63030(pc)	destino já mapeado
+0x063446	0x063456	bne.b $63456	novo destino
+0x06344E	0x0631D0	jsr $631d0(pc)	destino já mapeado
+0x063458	0x063658	bne.w $63658	novo destino
+0x063468	0x063628	bra.w $63628	novo destino
+0x06348C	0x0630F0	jsr $630f0(pc)	destino já mapeado
+0x063492	0x06361A	bne.w $6361a	novo destino
+0x063498	0x0634C6	bne.b $634c6	novo destino
+0x06349C	0x0634C6	bne.b $634c6	novo destino
+0x0634A6	0x062B90	jsr $62b90(pc)	novo destino
+0x0634AE	0x0634C0	bne.b $634c0	novo destino
+0x0634C2	0x0634C6	bne.b $634c6	novo destino
+0x0634C8	0x063512	beq.b $63512	novo destino
+0x0634E0	0x0634EC	bne.b $634ec	novo destino
+0x0634EA	0x063512	beq.b $63512	novo destino
+0x0634F4	0x062B90	jsr $62b90(pc)	novo destino
+0x0634FC	0x063512	bne.b $63512	novo destino
+0x06352A	0x063130	jsr $63130(pc)	destino já mapeado
+0x063530	0x063546	bne.b $63546	novo destino
+0x06353C	0x061220	jsr $61220(pc)	destino já mapeado
+0x063548	0x06356E	bne.b $6356e	novo destino
+0x063570	0x063598	bne.b $63598	novo destino
+0x063578	0x061370	jsr $61370(pc)	destino já mapeado
+0x063580	0x063598	bne.b $63598	novo destino
+0x06358A	0x063598	beq.b $63598	novo destino
+0x063592	0x061300	jsr $61300(pc)	destino já mapeado
+0x0635A8	0x063310	jsr $63310(pc)	destino já mapeado
+0x0635B8	0x063290	jsr $63290(pc)	destino já mapeado
+0x0635C0	0x06361A	bne.b $6361a	novo destino
+0x0635C6	0x06361A	beq.b $6361a	novo destino
+0x0635CC	0x0635E2	bne.b $635e2	novo destino
+0x0635D6	0x0635E2	bne.b $635e2	novo destino
+0x0635E0	0x06361A	beq.b $6361a	novo destino
+0x0635EA	0x062B90	jsr $62b90(pc)	novo destino
+0x0635F2	0x06361A	bne.b $6361a	novo destino
+0x06362A	0x06346C	bne.w $6346c	novo destino
+0x063632	0x063658	beq.b $63658	novo destino
+0x06363C	0x062B90	jsr $62b90(pc)	novo destino
+0x063644	0x063658	bne.b $63658	novo destino
+0x063660	0x062BD0	jsr $62bd0(pc)	destino já mapeado
+0x06366A	0x063672	beq.b $63672	novo destino
+0x0639BE	0x069A50	selector -21 via JMP at $0769EC	novo destino
+0x0639C0	0x068140	selector -20 via JMP at $0769EC	destino já mapeado
+0x0639C2	0x0680F0	selector -19 via JMP at $0769EC	novo destino
+0x0639C4	0x067FD0	selector -18 via JMP at $0769EC	novo destino
+0x0639C6	0x067A00	selector -17 via JMP at $0769EC	novo destino
+0x0639C8	0x067CF0	selector -16 via JMP at $0769EC	novo destino
+0x0639CA	0x067760	selector -15 via JMP at $0769EC	destino já mapeado
+0x0639CC	0x067100	selector -14 via JMP at $0769EC	novo destino
+0x0639CE	0x061C40	selector -13 via JMP at $0769EC	novo destino
+0x0639D0	0x063A60	selector -12 via JMP at $0769EC	novo destino
+0x0639D2	0x063DE0	selector -11 via JMP at $0769EC	novo destino
+0x0639D4	0x0648E0	selector -10 via JMP at $0769EC	destino já mapeado
+0x0639D6	0x0648D0	selector -9 via JMP at $0769EC	novo destino
+0x0639D8	0x063A60	selector -8 via JMP at $0769EC	novo destino
+0x0639DA	0x064D30	selector -7 via JMP at $0769EC	destino já mapeado
+0x0639DC	0x0648F0	selector -6 via JMP at $0769EC	novo destino
+0x0639DE	0x063A60	selector -5 via JMP at $0769EC	novo destino
+0x0639E0	0x063A60	selector -4 via JMP at $0769EC	novo destino
+0x0639E2	0x063A60	selector -3 via JMP at $0769EC	novo destino
+0x0639E4	0x064390	selector -2 via JMP at $0769EC	destino já mapeado
+0x0639E6	0x063F00	selector -1 via JMP at $0769EC	novo destino
+0x0639E8	0x063EC0	selector 0 via JMP at $0769EC	novo destino
+0x0639EA	0x063E80	selector 1 via JMP at $0769EC	destino já mapeado
+0x0639EC	0x0646C0	selector 2 via JMP at $0769EC	destino já mapeado
+0x0639EE	0x064720	selector 3 via JMP at $0769EC	destino já mapeado
+0x0639F0	0x063A60	selector 4 via JMP at $0769EC	novo destino
+0x0639F2	0x063A60	selector 5 via JMP at $0769EC	novo destino
+0x0639F4	0x067220	selector 6 via JMP at $0769EC	novo destino
+0x0639F6	0x067430	selector 7 via JMP at $0769EC	novo destino
+0x0639F8	0x066220	selector 8 via JMP at $0769EC	destino já mapeado
+0x0639FA	0x066A90	selector 9 via JMP at $0769EC	destino já mapeado
+0x0639FC	0x066760	selector 10 via JMP at $0769EC	destino já mapeado
+0x0639FE	0x066BB0	selector 11 via JMP at $0769EC	destino já mapeado
+0x063A00	0x066560	selector 12 via JMP at $0769EC	novo destino
+0x063A02	0x063A60	selector 13 via JMP at $0769EC	novo destino
+0x063A04	0x063A60	selector 14 via JMP at $0769EC	novo destino
+0x063A06	0x063A60	selector 15 via JMP at $0769EC	novo destino
+0x063A08	0x065EC0	selector 16 via JMP at $0769EC	novo destino
+0x063A0A	0x066DF0	selector 17 via JMP at $0769EC	destino já mapeado
+0x063A0C	0x0674B0	selector 18 via JMP at $0769EC	destino já mapeado
+0x063A0E	0x066D30	selector 19 via JMP at $0769EC	destino já mapeado
+0x063A10	0x0679E0	selector 20 via JMP at $0769EC	destino já mapeado
+0x063A12	0x067C00	selector 21 via JMP at $0769EC	destino já mapeado
+0x063A14	0x068590	selector 22 via JMP at $0769EC	destino já mapeado
+0x063A16	0x0685D0	selector 23 via JMP at $0769EC	novo destino
+0x063A18	0x068650	selector 24 via JMP at $0769EC	destino já mapeado
+0x063A1A	0x068680	selector 25 via JMP at $0769EC	novo destino
+0x063A1C	0x0689E0	selector 26 via JMP at $0769EC	novo destino
+0x063A1E	0x068CE0	selector 27 via JMP at $0769EC	destino já mapeado
+0x063A20	0x068D60	selector 28 via JMP at $0769EC	destino já mapeado
+0x063A22	0x068DE0	selector 29 via JMP at $0769EC	destino já mapeado
+0x063A24	0x067F00	selector 30 via JMP at $0769EC	destino já mapeado
+0x063A26	0x062680	selector 31 via JMP at $0769EC	novo destino
+0x063A28	0x062610	selector 32 via JMP at $0769EC	destino já mapeado
+0x063A2A	0x067F80	selector 33 via JMP at $0769EC	destino já mapeado
+0x063A2C	0x067F40	selector 34 via JMP at $0769EC	destino já mapeado
+0x063A2E	0x0664E0	selector 35 via JMP at $0769EC	novo destino
+0x063A30	0x0666D0	selector 36 via JMP at $0769EC	novo destino
+0x063A32	0x0680E0	selector 37 via JMP at $0769EC	destino já mapeado
+0x063A34	0x067BD0	selector 38 via JMP at $0769EC	destino já mapeado
+0x063A36	0x05FE60	selector 39 via JMP at $0769EC	destino já mapeado
+0x063A38	0x05FEA0	selector 40 via JMP at $0769EC	destino já mapeado
+0x063A3A	0x05FEE0	selector 41 via JMP at $0769EC	destino já mapeado
+0x063A3C	0x05FF20	selector 42 via JMP at $0769EC	destino já mapeado
+0x063A3E	0x060170	selector 43 via JMP at $0769EC	destino já mapeado
+0x063A40	0x0601B0	selector 44 via JMP at $0769EC	novo destino
+0x063A42	0x0601D0	selector 45 via JMP at $0769EC	destino já mapeado
+0x063A44	0x060530	selector 46 via JMP at $0769EC	novo destino
+0x063A46	0x060640	selector 47 via JMP at $0769EC	novo destino
+0x063A48	0x064F00	selector 48 via JMP at $0769EC	destino já mapeado
+0x063A4A	0x0606E0	selector 49 via JMP at $0769EC	novo destino
+0x063A4C	0x05EDE0	selector 50 via JMP at $0769EC	destino já mapeado
+0x063A4E	0x060560	selector 51 via JMP at $0769EC	novo destino
+0x063A50	0x060040	selector 52 via JMP at $0769EC	novo destino
+0x063A52	0x060670	selector 53 via JMP at $0769EC	novo destino
+0x063A54	0x068180	selector 54 via JMP at $0769EC	destino já mapeado
+0x063A56	0x068280	selector 55 via JMP at $0769EC	novo destino
+0x063A58	0x060790	selector 56 via JMP at $0769EC	destino já mapeado
+0x063A5A	0x068490	selector 57 via JMP at $0769EC	destino já mapeado
+0x063A5C	0x068320	selector 58 via JMP at $0769EC	destino já mapeado
+0x063A78	0x063AC2	bne.b $63ac2	novo destino
+0x063A80	0x063AC2	beq.b $63ac2	novo destino
+0x063A92	0x063AC2	bne.b $63ac2	novo destino
+0x063AAC	0x063AB4	beq.b $63ab4	novo destino
+0x063BB8	0x063BEA	bne.b $63bea	novo destino
+0x063BC0	0x063BEA	beq.b $63bea	novo destino
+0x063BCE	0x063BD8	beq.b $63bd8	novo destino
+0x063ED8	0x060BF0	jsr $60bf0(pc)	destino já mapeado
+0x063EE0	0x063EEE	bne.b $63eee	novo destino
+0x063F26	0x063F50	bne.b $63f50	novo destino
+0x063F2E	0x063F50	beq.b $63f50	novo destino
+0x063F42	0x063F50	bne.b $63f50	novo destino
+0x063F4A	0x063F50	bge.b $63f50	novo destino
+0x063F4E	0x063F5C	bra.b $63f5c	novo destino
+0x063F54	0x061080	jsr $61080(pc)	destino já mapeado
+0x063F5E	0x0641C4	bne.w $641c4	novo destino
+0x063F64	0x0641C4	beq.w $641c4	novo destino
+0x063F72	0x063F86	beq.b $63f86	novo destino
+0x063F82	0x064160	bcc.w $64160	novo destino
+0x063F9A	0x063FA4	beq.b $63fa4	novo destino
+0x063FA8	0x063FB6	bne.b $63fb6	novo destino
+0x063FB4	0x063FBA	bra.b $63fba	novo destino
+0x063FBC	0x06415C	beq.w $6415c	novo destino
+0x063FC4	0x064006	beq.b $64006	novo destino
+0x063FC8	0x064006	bne.b $64006	novo destino
+0x063FE0	0x063FFC	beq.b $63ffc	novo destino
+0x063FF0	0x063FF4	bra.b $63ff4	novo destino
+0x063FFA	0x063FF2	bcc.b $63ff2	novo destino
+0x064010	0x064088	bne.b $64088	novo destino
+0x064074	0x068530	jsr $68530(pc)	destino já mapeado
+0x064090	0x0641E0	jsr $641e0(pc)	destino já mapeado
+0x064096	0x060CE0	jsr $60ce0(pc)	novo destino
+0x06409C	0x0640AE	beq.b $640ae	novo destino
+0x0640A0	0x06413C	beq.w $6413c	novo destino
+0x0640A6	0x064148	beq.w $64148	novo destino
+0x0640AA	0x064148	bra.w $64148	novo destino
+0x0640BC	0x060AF0	jsr $60af0(pc)	destino já mapeado
+0x0640D0	0x06410E	bne.b $6410e	novo destino
+0x0640D8	0x061570	jsr $61570(pc)	destino já mapeado
+0x064108	0x061570	jsr $61570(pc)	destino já mapeado
+0x064132	0x06413C	bne.b $6413c	novo destino
+0x064134	0x063BB0	jsr $63bb0(pc)	novo destino
+0x064138	0x063A70	jsr $63a70(pc)	novo destino
+0x064142	0x069C50	jsr $69c50(pc)	destino já mapeado
+0x06414C	0x064160	beq.b $64160	novo destino
+0x064152	0x064160	beq.b $64160	novo destino
+0x06415A	0x064160	bra.b $64160	novo destino
+0x064162	0x064192	bne.b $64192	novo destino
+0x064174	0x064192	beq.b $64192	novo destino
+0x064194	0x0641C4	bne.b $641c4	novo destino
+0x0641A6	0x0641C4	beq.b $641c4	novo destino
+0x064900	0x0644E0	jsr $644e0(pc)	destino já mapeado
+0x064908	0x064AFA	beq.w $64afa	novo destino
+0x064914	0x064AFA	beq.w $64afa	novo destino
+0x064924	0x064940	beq.b $64940	novo destino
+0x06492A	0x064940	beq.b $64940	novo destino
+0x064930	0x064940	beq.b $64940	novo destino
+0x064936	0x064940	beq.b $64940	novo destino
+0x06493C	0x064940	beq.b $64940	novo destino
+0x064972	0x060F80	jsr $60f80(pc)	destino já mapeado
+0x06498A	0x0649B0	beq.b $649b0	novo destino
+0x0649A4	0x0649B0	beq.b $649b0	novo destino
+0x0649B2	0x064AF2	beq.w $64af2	novo destino
+0x0649C4	0x064A12	beq.b $64a12	novo destino
+0x0649D4	0x0649E6	bne.b $649e6	novo destino
+0x0649F0	0x0649FC	beq.b $649fc	novo destino
+0x0649FC	0x064490	jsr $64490(pc)	destino já mapeado
+0x064A10	0x064A2E	bra.b $64a2e	novo destino
+0x064A30	0x064AF2	beq.w $64af2	novo destino
+0x064A42	0x060D40	jsr $60d40(pc)	destino já mapeado
+0x064A4C	0x064A5C	bne.b $64a5c	novo destino
+0x064A52	0x060DD0	jsr $60dd0(pc)	destino já mapeado
+0x064A7E	0x061520	jsr $61520(pc)	destino já mapeado
+0x064A86	0x064A94	beq.b $64a94	novo destino
+0x064A9C	0x061010	jsr $61010(pc)	destino já mapeado
+0x065EE0	0x065EE4	bne.b $65ee4	novo destino
+0x065EE6	0x065F0C	bne.b $65f0c	novo destino
+0x065EEC	0x066210	jsr $66210(pc)	destino já mapeado
+0x065EFA	0x065F0C	bne.b $65f0c	novo destino
+0x065F02	0x066210	jsr $66210(pc)	destino já mapeado
+0x065F08	0x065F0C	beq.b $65f0c	novo destino
+0x065F0E	0x065F20	bne.b $65f20	novo destino
+0x065F22	0x065F30	bne.b $65f30	novo destino
+0x065F24	0x065DC0	jsr $65dc0(pc)	destino já mapeado
+0x065F2A	0x065F30	bne.b $65f30	novo destino
+0x065F32	0x065F3C	bne.b $65f3c	novo destino
+0x065F38	0x065F3C	bne.b $65f3c	novo destino
+0x065F48	0x065E00	jsr $65e00(pc)	destino já mapeado
+0x065F52	0x065F68	bne.b $65f68	novo destino
+0x065F6A	0x065FA6	bne.b $65fa6	novo destino
+0x065F6E	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x065F76	0x065FA2	beq.b $65fa2	novo destino
+0x065F7A	0x060BB0	jsr $60bb0(pc)	destino já mapeado
+0x065F82	0x065FA6	bne.b $65fa6	novo destino
+0x065F98	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x065FA0	0x065FA6	bra.b $65fa6	novo destino
+0x065FA8	0x066034	bne.w $66034	novo destino
+0x065FAC	0x067C90	jsr $67c90(pc)	destino já mapeado
+0x066006	0x066034	bne.b $66034	novo destino
+0x06602A	0x060840	jsr $60840(pc)	destino já mapeado
+0x066036	0x0661DA	bne.w $661da	destino já mapeado
+0x066050	0x06607E	bra.b $6607e	destino já mapeado
+0x066510	0x066300	jsr $66300(pc)	destino já mapeado
+0x06651A	0x06653E	beq.b $6653e	novo destino
+0x066570	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x066578	0x06657C	bne.b $6657c	novo destino
+0x066588	0x065E00	jsr $65e00(pc)	destino já mapeado
+0x066592	0x0665A8	bne.b $665a8	novo destino
+0x0665AA	0x06662E	bne.w $6662e	novo destino
+0x0665AE	0x067C90	jsr $67c90(pc)	destino já mapeado
+0x0665C8	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x0665D2	0x066622	bne.b $66622	novo destino
+0x0665D6	0x066622	beq.b $66622	novo destino
+0x0665E0	0x06661E	bne.b $6661e	novo destino
+0x0665EA	0x0665F2	beq.b $665f2	novo destino
+0x0665F0	0x066622	bra.b $66622	novo destino
+0x0665F4	0x066622	bra.b $66622	novo destino
+0x0665F8	0x06660E	bne.b $6660e	novo destino
+0x06660C	0x066622	bra.b $66622	novo destino
+0x066620	0x0665F6	bne.b $665f6	novo destino
+0x066628	0x067CC0	jsr $67cc0(pc)	destino já mapeado
+0x06663A	0x065E70	jsr $65e70(pc)	destino já mapeado
+0x0666E4	0x060BF0	jsr $60bf0(pc)	destino já mapeado
+0x0666EC	0x06674C	beq.b $6674c	novo destino
+0x066702	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x06670A	0x066728	beq.b $66728	novo destino
+0x066720	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x06672A	0x06674C	bne.b $6674c	novo destino
+0x06672E	0x06674C	beq.b $6674c	novo destino
+0x066740	0x0629B0	jsr $629b0(pc)	destino já mapeado
+0x066746	0x066420	jsr $66420(pc)	destino já mapeado
+0x06710C	0x067116	beq.b $67116	novo destino
+0x067114	0x06711A	bra.b $6711a	novo destino
+0x06711E	0x0671FE	bne.w $671fe	novo destino
+0x06712C	0x067176	beq.b $67176	novo destino
+0x067132	0x067176	beq.b $67176	novo destino
+0x067138	0x06716E	bra.b $6716e	novo destino
+0x067156	0x067154	dbra d0, $67154	novo destino
+0x067166	0x064CE0	jsr $64ce0(pc)	destino já mapeado
+0x067174	0x06713A	bne.b $6713a	novo destino
+0x067184	0x0671A6	bne.b $671a6	novo destino
+0x06718E	0x0620E0	jsr $620e0(pc)	destino já mapeado
+0x0671A8	0x0671EC	bne.b $671ec	novo destino
+0x0671AA	0x064490	jsr $64490(pc)	destino já mapeado
+0x0671C6	0x0671EC	bne.b $671ec	novo destino
+0x0671CA	0x0671D4	beq.b $671d4	novo destino
+0x0671D2	0x0671E4	bra.b $671e4	novo destino
+0x0671EE	0x0671FE	beq.b $671fe	novo destino
+0x0671F4	0x0670C0	jsr $670c0(pc)	destino já mapeado
+0x067200	0x067208	beq.b $67208	novo destino
+0x067262	0x06726A	beq.b $6726a	novo destino
+0x067278	0x06734A	bra.w $6734a	novo destino
+0x06727E	0x067338	beq.w $67338	novo destino
+0x06728E	0x061220	jsr $61220(pc)	destino já mapeado
+0x067298	0x067338	bne.w $67338	novo destino
+0x0672BC	0x0614B0	jsr $614b0(pc)	destino já mapeado
+0x0672C4	0x067338	bne.b $67338	novo destino
+0x0672CE	0x067338	bne.b $67338	novo destino
+0x0672D8	0x067338	bne.b $67338	novo destino
+0x0672F0	0x067338	bne.b $67338	novo destino
+0x067302	0x067338	bne.b $67338	novo destino
+0x06731A	0x067338	bne.b $67338	novo destino
+0x06734E	0x06727C	bne.w $6727c	novo destino
+0x067440	0x067498	beq.b $67498	novo destino
+0x06744E	0x067498	bne.b $67498	novo destino
+0x06745C	0x067468	beq.b $67468	novo destino
+0x067462	0x0633F0	jsr $633f0(pc)	novo destino
+0x06746A	0x067240	jsr $67240(pc)	novo destino
+0x067476	0x05F630	jsr $5f630(pc)	destino já mapeado
+0x06747A	0x067360	jsr $67360(pc)	destino já mapeado
+0x067480	0x0657B0	jsr $657b0(pc)	destino já mapeado
+0x067490	0x0670C0	jsr $670c0(pc)	destino já mapeado
+0x067A22	0x067850	jsr $67850(pc)	destino já mapeado
+0x067D12	0x067C90	jsr $67c90(pc)	destino já mapeado
+0x067FEA	0x067FF6	bne.b $67ff6	novo destino
+0x067FEE	0x067FF6	beq.b $67ff6	novo destino
+0x067FF2	0x0680CA	bra.w $680ca	novo destino
+0x067FF8	0x0680C6	beq.w $680c6	novo destino
+0x068000	0x06800A	beq.b $6800a	novo destino
+0x068006	0x0680BA	bra.w $680ba	novo destino
+0x068016	0x0680BA	bra.w $680ba	novo destino
+0x068022	0x062720	jsr $62720(pc)	destino já mapeado
+0x06802C	0x068064	bne.b $68064	novo destino
+0x068030	0x068036	beq.b $68036	novo destino
+0x068034	0x06803E	bra.b $6803e	novo destino
+0x06804E	0x062A20	jsr $62a20(pc)	destino já mapeado
+0x068056	0x062910	jsr $62910(pc)	destino já mapeado
+0x068062	0x068086	bra.b $68086	novo destino
+0x068066	0x06806C	beq.b $6806c	novo destino
+0x06806A	0x068084	beq.b $68084	novo destino
+0x06806E	0x068074	beq.b $68074	novo destino
+0x068072	0x06807C	bra.b $6807c	novo destino
+0x06807E	0x068084	beq.b $68084	novo destino
+0x068088	0x0680A0	beq.b $680a0	novo destino
+0x06809A	0x0680A0	bne.b $680a0	novo destino
+0x0680A4	0x0680AC	beq.b $680ac	novo destino
+0x0680AA	0x0680BA	bra.b $680ba	novo destino
+0x0680BC	0x0680CA	beq.b $680ca	novo destino
+0x0680C0	0x06801A	beq.w $6801a	novo destino
+0x0680C4	0x0680CA	bra.b $680ca	novo destino
+0x068106	0x068126	beq.b $68126	novo destino
+0x06810C	0x06811C	beq.b $6811c	novo destino
+0x068114	0x0633F0	jsr $633f0(pc)	novo destino
+0x06811A	0x06811E	bra.b $6811e	novo destino
+0x06811E	0x063D70	jsr $63d70(pc)	novo destino
+0x068122	0x063CE0	jsr $63ce0(pc)	destino já mapeado
+0x068296	0x068260	jsr $68260(pc)	novo destino
+0x0682A6	0x063840	jsr $63840(pc)	destino já mapeado
+0x0682AE	0x0682D6	bne.b $682d6	novo destino
+0x0682C2	0x0682F0	jsr $682f0(pc)	novo destino
+0x0682F0	0x0BFE20	bra.l $bfe20	preservado
+0x0685E2	0x065DC0	jsr $65dc0(pc)	destino já mapeado
+0x0685E8	0x068634	beq.b $68634	novo destino
+0x0685F8	0x068634	bne.b $68634	novo destino
+0x0685FE	0x068634	beq.b $68634	novo destino
+0x068610	0x068634	bne.b $68634	novo destino
+0x06861E	0x060C70	jsr $60c70(pc)	destino já mapeado
+0x06862C	0x068634	bne.b $68634	novo destino
+0x068690	0x067C90	jsr $67c90(pc)	destino já mapeado
+0x06869C	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x0686A4	0x0686B2	beq.b $686b2	novo destino
+0x0686A8	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x0686B0	0x0686B4	bne.b $686b4	novo destino
+0x0686C0	0x065E00	jsr $65e00(pc)	destino já mapeado
+0x0686CA	0x068990	bne.w $68990	destino já mapeado
+0x0686EA	0x068990	beq.w $68990	destino já mapeado
+0x0686FA	0x068990	bne.w $68990	destino já mapeado
+0x068716	0x062680	jsr $62680(pc)	novo destino
+0x06871C	0x068730	bne.b $68730	novo destino
+0x06872A	0x062680	jsr $62680(pc)	novo destino
+0x068732	0x068990	bne.w $68990	destino já mapeado
+0x06873A	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x068744	0x060BB0	jsr $60bb0(pc)	destino já mapeado
+0x06874C	0x06875E	bne.b $6875e	novo destino
+0x068762	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x06876C	0x060BB0	jsr $60bb0(pc)	destino já mapeado
+0x068774	0x068786	bne.b $68786	novo destino
+0x06878A	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x068794	0x060B30	jsr $60b30(pc)	destino já mapeado
+0x0687A2	0x0627B0	jsr $627b0(pc)	destino já mapeado
+0x0687B2	0x0627B0	jsr $627b0(pc)	destino já mapeado
+0x0687C2	0x068990	beq.w $68990	destino já mapeado
+0x0687CA	0x068990	beq.w $68990	destino já mapeado
+0x0688A6	0x0688AC	beq.b $688ac	novo destino
+0x0688AA	0x0688AE	bra.b $688ae	novo destino
+0x0688BA	0x0688C2	beq.b $688c2	novo destino
+0x0688C0	0x0688C4	bra.b $688c4	novo destino
+0x06892E	0x0659C0	jsr $659c0(pc)	destino já mapeado
+0x0689F0	0x060B60	jsr $60b60(pc)	destino já mapeado
+0x0689F8	0x0689FC	bne.b $689fc	novo destino
+0x0689FE	0x068CCA	bne.w $68cca	destino já mapeado
+0x068A1A	0x065E00	jsr $65e00(pc)	destino já mapeado
+0x068A24	0x068C88	bne.w $68c88	destino já mapeado
+0x068A3E	0x068C88	beq.w $68c88	destino já mapeado
+0x068A48	0x060C50	jsr $60c50(pc)	destino já mapeado
+0x068A50	0x068C88	beq.w $68c88	destino já mapeado
+0x068A5A	0x062720	jsr $62720(pc)	destino já mapeado
+0x068A64	0x068C88	beq.w $68c88	destino já mapeado
+0x068A6E	0x068C88	beq.w $68c88	destino já mapeado
+0x068A72	0x067C90	jsr $67c90(pc)	destino já mapeado
+0x068A7C	0x068AA2	beq.b $68aa2	novo destino
+0x068AA2	0x064450	jsr $64450(pc)	destino já mapeado
+0x068AA8	0x068AAC	beq.b $68aac	novo destino
+0x069A62	0x068E70	jsr $68e70(pc)	destino já mapeado
+0x069A66	0x069300	jsr $69300(pc)	destino já mapeado
+0x069A6A	0x069910	jsr $69910(pc)	destino já mapeado
+0x069A6E	0x069760	jsr $69760(pc)	destino já mapeado
+0x069A7A	0x068F70	jsr $68f70(pc)	destino já mapeado
+0x069A86	0x068FC0	jsr $68fc0(pc)	destino já mapeado
+0x069AA8	0x068F80	jsr $68f80(pc)	destino já mapeado
+0x069AB6	0x069B00	bne.b $69b00	novo destino
+0x069ABA	0x069B00	bne.b $69b00	novo destino
+0x069AC8	0x068FA0	jsr $68fa0(pc)	destino já mapeado
+0x069AD2	0x069AFC	beq.b $69afc	novo destino
+0x069ADC	0x069700	jsr $69700(pc)	destino já mapeado
+0x069AE4	0x069B00	bne.b $69b00	novo destino
+0x069AF2	0x0694C0	jsr $694c0(pc)	destino já mapeado
+0x069AFA	0x069B00	bra.b $69b00	novo destino
+0x069B04	0x069A82	beq.w $69a82	novo destino
+0x069B0C	0x068FD0	jsr $68fd0(pc)	destino já mapeado
+0x069B12	0x0697C0	jsr $697c0(pc)	destino já mapeado
+0x06BA0E	0x06C2AC	selector -10 via JMP at $0769EC	novo destino
+0x06BA10	0x06D394	selector -9 via JMP at $0769EC	novo destino
+0x06BA12	0x06CBD0	selector -8 via JMP at $0769EC	novo destino
+0x06BA14	0x06CC8E	selector -7 via JMP at $0769EC	destino já mapeado
+0x06BA16	0x06C6D6	selector -6 via JMP at $0769EC	novo destino
+0x06BA18	0x06CAC6	selector -5 via JMP at $0769EC	novo destino
+0x06BA1A	0x06CF8E	selector -4 via JMP at $0769EC	destino já mapeado
+0x06BA1C	0x06D624	selector -3 via JMP at $0769EC	novo destino
+0x06BA1E	0x06D668	selector -2 via JMP at $0769EC	destino já mapeado
+0x06BA20	0x06CCCC	selector -1 via JMP at $0769EC	novo destino
+0x06BA22	0x06CDB8	selector 0 via JMP at $0769EC	destino já mapeado
+0x06BA24	0x06C9C8	selector 1 via JMP at $0769EC	destino já mapeado
+0x06BA26	0x06C670	selector 2 via JMP at $0769EC	novo destino
+0x06BA28	0x06C9EE	selector 3 via JMP at $0769EC	novo destino
+0x06BA2A	0x06CA6E	selector 4 via JMP at $0769EC	destino já mapeado
+0x06BA2C	0x06CAA0	selector 5 via JMP at $0769EC	destino já mapeado
+0x06BA2E	0x06CAD0	selector 6 via JMP at $0769EC	destino já mapeado
+0x06BA30	0x06B574	selector 7 via JMP at $0769EC	novo destino
+0x06BA32	0x06C146	selector 8 via JMP at $0769EC	novo destino
+0x06BA34	0x06C24A	selector 9 via JMP at $0769EC	novo destino
+0x06BA36	0x06C3F2	selector 10 via JMP at $0769EC	novo destino
+0x06BA38	0x06C594	selector 11 via JMP at $0769EC	novo destino
+0x06BA3A	0x06C666	selector 12 via JMP at $0769EC	novo destino
+0x06BA3C	0x06D88C	selector 13 via JMP at $0769EC	novo destino
+0x06C680	0x06C68C	beq.b $6c68c	novo destino
+0x06C688	0x06C68C	bne.b $6c68c	novo destino
+0x06F38E	0x06F460	selector -6 via JMP at $0769EC	novo destino
+0x06F390	0x06F450	selector -5 via JMP at $0769EC	novo destino
+0x06F392	0x06F416	selector -4 via JMP at $0769EC	novo destino
+0x06F394	0x06F406	selector -3 via JMP at $0769EC	novo destino
+0x06F396	0x06F3F6	selector -2 via JMP at $0769EC	novo destino
+0x06F398	0x06F3E6	selector -1 via JMP at $0769EC	novo destino
+0x06F39A	0x06F7AE	selector 0 via JMP at $0769EC	novo destino
+0x06F39C	0x06F778	selector 1 via JMP at $0769EC	novo destino
+0x06F46C	0x06F476	blt.b $6f476	novo destino
+0x06F472	0x06F476	bgt.b $6f476	novo destino
+0x06F7EE	0x06F8C0	selector 1 via JMP at $0769EC	novo destino
+0x06F7F0	0x06FA84	selector 2 via JMP at $0769EC	novo destino
+0x06F7F2	0x06FBCA	selector 3 via JMP at $0769EC	novo destino
+0x06F7F4	0x06FC56	selector 4 via JMP at $0769EC	novo destino
+0x06F7F6	0x06FC84	selector 5 via JMP at $0769EC	novo destino
+0x06F7F8	0x06FD52	selector 6 via JMP at $0769EC	novo destino
+0x06F7FA	0x06FDE0	selector 7 via JMP at $0769EC	novo destino
+0x06F7FC	0x06FE60	selector 8 via JMP at $0769EC	novo destino
+0x06F7FE	0x06FEA6	selector 9 via JMP at $0769EC	novo destino
+0x07892E	0x078994	selector -5 via JMP at $0769EC	novo destino
+0x078930	0x078984	selector -4 via JMP at $0769EC	novo destino
+0x078932	0x078974	selector -3 via JMP at $0769EC	novo destino
+0x078934	0x078964	selector -2 via JMP at $0769EC	novo destino
+0x078936	0x078954	selector -1 via JMP at $0769EC	novo destino
+0x078938	0x0769FC	selector 0 via JMP at $0769EC	novo destino
+0x07893A	0x0789B8	selector 1 via JMP at $0769EC	novo destino
+0x07893C	0x078A5E	selector 2 via JMP at $0769EC	novo destino
+0x07893E	0x078A88	selector 3 via JMP at $0769EC	novo destino
+0x078940	0x078AC8	selector 4 via JMP at $0769EC	novo destino
+0x078942	0x078B08	selector 5 via JMP at $0769EC	novo destino
+0x078944	0x078B46	selector 6 via JMP at $0769EC	novo destino
+0x078946	0x078E06	selector 7 via JMP at $0769EC	novo destino
+0x078948	0x078E6E	selector 8 via JMP at $0769EC	novo destino
+0x07B10E	0x07B79A	selector -4 via JMP at $0769EC	novo destino
+0x07B110	0x07B340	selector -3 via JMP at $0769EC	novo destino
+0x07B112	0x07B88C	selector -2 via JMP at $0769EC	novo destino
+0x07B114	0x07B9A4	selector -1 via JMP at $0769EC	novo destino
+0x07B116	0x07BA44	selector 0 via JMP at $0769EC	novo destino
+0x07B118	0x07BA7A	selector 1 via JMP at $0769EC	novo destino
+0x07B11A	0x07BACA	selector 2 via JMP at $0769EC	novo destino
+0x07B11C	0x07BBF2	selector 3 via JMP at $0769EC	novo destino
+0x07B11E	0x07BD00	selector 4 via JMP at $0769EC	novo destino
+0x07B120	0x07BDD2	selector 5 via JMP at $0769EC	novo destino
+0x07B122	0x07BDE0	selector 6 via JMP at $0769EC	novo destino
+0x07B124	0x07BE48	selector 7 via JMP at $0769EC	novo destino
+0x07B126	0x07BE88	selector 8 via JMP at $0769EC	novo destino
+0x07B128	0x07BECE	selector 9 via JMP at $0769EC	novo destino
+0x07B12A	0x07BF7A	selector 10 via JMP at $0769EC	novo destino
+0x07BDF2	0x07BE18	beq.b $7be18	novo destino
+0x07BDFE	0x07BE08	beq.b $7be08	novo destino
+0x07BE02	0x07BE0A	bne.b $7be0a	novo destino
+0x07BE06	0x07BE0A	bra.b $7be0a	novo destino
+0x07BE0E	0x07BDF0	bne.b $7bdf0	novo destino
+0x07BE16	0x07BE1E	bra.b $7be1e	novo destino
+0x07BE1A	0x07BE1E	bne.b $7be1e	novo destino

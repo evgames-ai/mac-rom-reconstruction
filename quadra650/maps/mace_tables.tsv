@@ -1,0 +1,6 @@
+table	start	end_exclusive	example_read	layout
+DELTA_TABLE	0x044AC0	0x044BC0	0x044072	128 signed words
+MIN2_TABLE	0x044BC0	0x044BD0	0x04417C	four state increments and four zero words
+IQUADEL2_TABLE	0x044BD0	0x0453D0	0x044152	128 rows of four quantizer values and four zero words
+MIN3_TABLE	0x0453D0	0x0453E0	0x0440F0	eight state increments
+IQUADEL3_TABLE	0x0453E0	0x045BE0	0x0440C6	128 rows of eight quantizer values

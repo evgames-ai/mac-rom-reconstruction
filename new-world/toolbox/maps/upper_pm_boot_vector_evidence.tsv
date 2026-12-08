@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x0A0FB0	0x0A0FE4	tabela	Trap $AAA2 limita o seletor a 0–25; $0A0FEC carrega base, $0A0FF4 lê word de offset e $0A0FF8 soma a base. Idêntica no G3 em $0A7020.
+0x0A1016	0x0A107A	instrucao_remontada	Thunk $0A108C aponta via vetor inicial $006D74 para a entrada $0A1010. $0A1010/$0A1014 limitam D0 a 0–23, e $0A1016 indexa JMPs de 4 bytes. Idêntico no G3 em $0A7086.
+0x0C07B0	0x0C07C8	strings	Comprimento Pascal 23 seguido pela descrição ASCII de teste da ROM.
+0x0C0842	0x0C084F	strings	Comprimento Pascal seguido pela descrição ASCII de teste da ROM.
+0x0C0850	0x0C0866	strings	Comprimento Pascal seguido pela descrição ASCII de teste da ROM.
+0x0C0867	0x0C0871	strings	Comprimento Pascal seguido pela descrição ASCII de teste da ROM.
+0x0C0872	0x0C0876	strings	Comprimento Pascal seguido pela descrição ASCII de teste da ROM.
+0x0C08B4	0x0C09B0	tabela	63 endereços alinhados ao início de instruções em $0C09B0–$0C0B36, usando base de ROM $FFC00000. Consumidor ainda não identificado.
+0x0C09B0	0x0C09B4	instrucao_remontada	Segundo vetor da tabela em $0C08B8 contém endereço absoluto $FFCC09B0; condição consumida pelo BEQ em $0C09B4.

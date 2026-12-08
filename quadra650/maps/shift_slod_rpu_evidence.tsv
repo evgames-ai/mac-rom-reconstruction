@@ -1,0 +1,7 @@
+start	end_exclusive	name	evidence
+0x03FF3A	0x03FF5B	SHIFTTABLE	$03FBCA–$03FBD4, $0401C6–$0401D0 e $040D50–$040D5A leem um byte indexado diretamente pela profundidade. 1, 2, 4, 8, 16 e 32 retornam log2 da profundidade. Outros índices de 0 a 32 retornam $FF e caem no erro de profundidade.
+0x03FF5B	0x03FF60	padding	Cinco zeros após o índice de 32 bits, antes de FINDINVERSETABLE.
+0x043A5A	0x043A7C	SLODMULTIPLIERS	A leitura $0422E4 usa índice zero como valor direto. $0422EC–$042310 percorre índices 1–16 e chama CALCULATESLOD, que calcula (word × 2656) / word[$0D00], quando o recurso slod não existe.
+0x043A7C	0x043A80	padding	Quatro zeros depois da última word alcançada pela iteração, antes de CALCULATESLOD.
+0x0498DE	0x0498EE	RpuTestAfterEnabledAccess	A6 recebe $0498DE em $0498D4. O vetor STARTTEST em $046FA0–$047002 seleciona testes em andamento pelo bit 27 de D7 e reconhece RPU pelo valor $52505570 em D0 antes de saltar via A6. Aqui o código limpa o bit 24 do registrador em A3 e arma a continuação $0498EE.
+0x0498EE	0x049900	RpuTestAfterDisabledAccess	A6 recebe $0498EE em $0498E6 antes da segunda leitura. Este bloco arma $049900 como continuação, grava e testa o padrão em A4, roda o bit em D4 e repete até 32 padrões via DBF em $0498F8. Se o laço conclui, D6 torna-se zero.

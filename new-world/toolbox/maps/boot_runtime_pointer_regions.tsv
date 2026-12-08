@@ -1,0 +1,27 @@
+start	end_exclusive	classification	evidence
+0x005E00	0x005F20	ponteiro	Base instalada por 0x005DF4 em 0x2010. Sequência de 72 endereços ROM alinhados até primeiro valor fora da faixa.
+0x005F30	0x005F60	ponteiro	Base instalada por 0x005F24 em 0x2014. Sequência de 12 endereços ROM alinhados até primeiro valor fora da faixa.
+0x005F70	0x0060A8	ponteiro	Base instalada por 0x005F64 em 0x2018. Sequência de 78 endereços ROM alinhados até primeiro valor fora da faixa.
+0x0060C0	0x006108	ponteiro	Base instalada por 0x0060B4 em 0x201C. Sequência de 18 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006120	0x006218	ponteiro	Base instalada por 0x006114 em 0x2020. Sequência de 62 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006230	0x00623C	ponteiro	Base instalada por 0x006224 em 0x2024. Sequência de 3 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006250	0x006324	ponteiro	Base instalada por 0x006244 em 0x2028. Sequência de 53 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006340	0x006650	ponteiro	Base instalada por 0x006334 em 0x202C. Sequência de 196 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006660	0x0069E0	ponteiro	Base instalada por 0x006654 em 0x2030. Sequência de 224 endereços ROM alinhados até primeiro valor fora da faixa.
+0x0069F0	0x006A20	ponteiro	Base instalada por 0x0069E4 em 0x2034. Sequência de 12 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006A30	0x006B80	ponteiro	Base instalada por 0x006A24 em 0x2038. Sequência de 84 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006B90	0x006C18	ponteiro	Base instalada por 0x006B84 em 0x2044. Sequência de 34 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006C30	0x006C38	ponteiro	Base instalada por 0x006C24 em 0x2048. Sequência de 2 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006C50	0x006CD8	ponteiro	Base instalada por 0x006C44 em 0x204C. Sequência de 34 endereços ROM alinhados até primeiro valor fora da faixa.
+0x006CF0	0x0070AC	ponteiro	Base instalada por 0x006CE4 em 0x2054. Sequência de 239 endereços ROM alinhados até primeiro valor fora da faixa.
+0x0070C0	0x007154	ponteiro	Base instalada por 0x0070B4 em 0x2058. Sequência de 37 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007170	0x007358	ponteiro	Base instalada por 0x007164 em 0x2060. Sequência de 122 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007370	0x00737C	ponteiro	Base instalada por 0x007364 em 0x2064. Sequência de 3 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007390	0x0073C0	ponteiro	Base instalada por 0x007384 em 0x2068. Sequência de 12 endereços ROM alinhados até primeiro valor fora da faixa.
+0x0073D0	0x0074E8	ponteiro	Base instalada por 0x0073C4 em 0x206C. Sequência de 70 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007500	0x0076EC	ponteiro	Base instalada por 0x0074F4 em 0x2070. Sequência de 123 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007700	0x00783C	ponteiro	Base instalada por 0x0076F4 em 0x2078. Sequência de 79 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007850	0x007900	ponteiro	Base instalada por 0x007844 em 0x207C. Sequência de 44 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007910	0x007928	ponteiro	Base instalada por 0x007904 em 0x2080. Sequência de 6 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007940	0x007B18	ponteiro	Base instalada por 0x007934 em 0x2084. Sequência de 118 endereços ROM alinhados até primeiro valor fora da faixa.
+0x007B30	0x007D54	ponteiro	Base instalada por 0x007B24 em 0x208C. Sequência de 137 endereços ROM alinhados até primeiro valor fora da faixa.

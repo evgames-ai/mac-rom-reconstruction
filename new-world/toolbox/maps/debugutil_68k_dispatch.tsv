@@ -1,0 +1,5 @@
+selector	record	target	evidence
+0	0x0152F8	0x015300	$0152E0–$0152EE testa máximo 3 e indexa deslocamento de 16 bits desde $0152F8.
+1	0x0152FA	0x015306	$0152E0–$0152EE testa máximo 3 e indexa deslocamento de 16 bits desde $0152F8.
+2	0x0152FC	0x01530A	$0152E0–$0152EE testa máximo 3 e indexa deslocamento de 16 bits desde $0152F8.
+3	0x0152FE	0x01530E	$0152E0–$0152EE testa máximo 3 e indexa deslocamento de 16 bits desde $0152F8.

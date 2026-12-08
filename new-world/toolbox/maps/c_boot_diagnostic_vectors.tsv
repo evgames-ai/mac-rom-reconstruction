@@ -1,0 +1,26 @@
+table	index	rom_slot	delta	target
+BootDiagnosticIndexedJumps	0	0x0C3C28	-306	0x0C3AF6
+BootDiagnosticIndexedJumps	1	0x0C3C2C	-204	0x0C3B5C
+BootDiagnosticIndexedJumps	2	0x0C3C30	-290	0x0C3B06
+BootDiagnosticIndexedJumps	3	0x0C3C34	-170	0x0C3B7E
+BootDiagnosticIndexedJumps	4	0x0C3C38	-170	0x0C3B7E
+BootDiagnosticIndexedJumps	5	0x0C3C3C	-290	0x0C3B06
+BootDiagnosticIndexedJumps	6	0x0C3C40	-290	0x0C3B06
+BootDiagnosticCommandOffsets	0	0x0C3C44	0	
+BootDiagnosticCommandOffsets	1	0x0C3C48	16	0x0C3C54
+BootDiagnosticCommandOffsets	2	0x0C3C4C	106	0x0C3CAE
+BootDiagnosticCommandOffsets	3	0x0C3C50	174	0x0C3CF2
+BootDeviceDiagnosticOffsets	0	0x0C28BC	-4628	0x0C16A8
+BootDeviceDiagnosticOffsets	1	0x0C28C0	-4808	0x0C15F4
+BootDeviceDiagnosticOffsets	2	0x0C28C4	-4534	0x0C1706
+BootDeviceDiagnosticOffsets	3	0x0C28C8	-4298	0x0C17F2
+BootServiceOffsets	0	0x0C32B8	244	0x0C33AC
+BootServiceOffsets	1	0x0C32BC	40	0x0C32E0
+BootExtendedServiceOffsets	0	0x0C32C0	4560	0x0C4490
+BootExtendedServiceOffsets	1	0x0C32C4	4832	0x0C45A0
+BootExtendedServiceOffsets	2	0x0C32C8	4848	0x0C45B0
+BootExtendedServiceOffsets	3	0x0C32CC	4880	0x0C45D0
+BootExtendedServiceOffsets	4	0x0C32D0	4912	0x0C45F0
+BootExtendedServiceOffsets	5	0x0C32D4	4928	0x0C4600
+BootExtendedServiceOffsets	6	0x0C32D8	4944	0x0C4610
+BootExtendedServiceOffsets	7	0x0C32DC	4800	0x0C4580

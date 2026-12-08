@@ -1,0 +1,7 @@
+selector	entry	target	dispatcher
+0	0x00C16A	0x00C174	PC-relative LEA loads continuation register; 116 exact bytes at G3 0x007C7C
+1	0x00C23E	0x00C244	PC-relative LEA loads continuation register; 96 exact bytes at G3 0x007D4C
+2	0x00F610	0x00F61A	PC-relative LEA loads continuation register; 104 exact bytes at G3 0x00B1FA
+3	0x00D218	0x00D21A	instruction sequence after previous terminal transfer; external entry unproved; 350 exact bytes at G3 0x008D2A
+4	0x00D3E6	0x00D3E8	instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x008EF8
+5	0x00FBA8	0x00FBAE	instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x00B78E

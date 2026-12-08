@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x0345D0	0x0345E0	instrucao_remontada	O vetor Toolbox AB28 em RAM $1AA0 chama STDDEVLOOP em $02C1E0. Callback de limites vem de +8(A6), recebe o destino por PEA em $02C258, é chamado em $02C25E e copia o Rect apontado por +12 no frame de STDRRECT.
+0x0345E0	0x034626	instrucao_remontada	O callback desenhador vem de +12(A6) e é chamado em $02C38E. Para o verbo zero atualiza a região de gravação quando presente via PUTOVAL (AB1A). Passa por PUSHVERB (AB18) e por DRAWARC (AB09) com início zero e varredura 360.
+0x034626	0x034630	zeros	Dez bytes zero após RTS.
+0x035EB6	0x035ECC	instrucao_remontada	Callback de limites de STDDEVLOOP que desreferencia o handle em +8 no frame de STDRGN e copia o Rect em +2 nos dados da região.
+0x035ECC	0x035F02	instrucao_remontada	O callback passa por PUSHVERB (AB18); para o verbo zero grava quando aplicável via PUTRGN (AB1B) e chama FRRGN em $035FC0; para os demais chama DRAWRGN em $035F60.
+0x035F02	0x035F10	zeros	Quatorze bytes zero após RTS.

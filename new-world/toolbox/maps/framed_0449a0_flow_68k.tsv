@@ -1,0 +1,22 @@
+instruction	destination	decoded_operand	status
+0x0449B6	0x044AEE	beq.w $44aee	destino já mapeado
+0x0449E8	0x044ADE	bne.w $44ade	novo destino
+0x044A06	0x044AD4	bne.w $44ad4	novo destino
+0x044A20	0x043A20	jsr $43a20(pc)	destino já mapeado
+0x044A2A	0x044A40	bne.b $44a40	novo destino
+0x044A32	0x044AE6	beq.w $44ae6	destino já mapeado
+0x044A3C	0x044AE6	beq.w $44ae6	destino já mapeado
+0x044A5A	0x042F3A	jsr $42f3a(pc)	destino já mapeado
+0x044A68	0x044A74	bne.b $44a74	novo destino
+0x044A70	0x044A74	bne.b $44a74	novo destino
+0x044A78	0x044AB6	beq.b $44ab6	novo destino
+0x044A7C	0x044A8C	bne.b $44a8c	novo destino
+0x044A86	0x044A8C	beq.b $44a8c	novo destino
+0x044A8A	0x044AB6	beq.b $44ab6	novo destino
+0x044A9E	0x044AB0	bne.b $44ab0	novo destino
+0x044AA2	0x044AAE	beq.b $44aae	novo destino
+0x044AAC	0x044AB0	beq.b $44ab0	novo destino
+0x044AB4	0x044AE6	bra.b $44ae6	destino já mapeado
+0x044AD2	0x044AE6	bra.b $44ae6	destino já mapeado
+0x044ADC	0x044AE6	bra.b $44ae6	destino já mapeado
+0x044AF8	0x0449A0	selector frame via LINK A6 and MOVEM registers match restoration at 0x044AF2; UNLK A6 and RTD 12; external caller unproved	novo destino

@@ -1,0 +1,21 @@
+start	end_exclusive	classification	evidence
+0x0D22FC	0x0D233C	instrucao_remontada	32 leituras long do mesmo endereço A1 com avanço de A2; salto indexado em $0D22F8 entra no sufixo e DBF em $0D233C repete o bloco
+0x0D233C	0x0D2340	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2340	0x0D2342	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2342	0x0D2346	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2346	0x0D2348	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2348	0x0D234E	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D234E	0x0D2350	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2350	0x0D2352	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2352	0x0D2358	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2358	0x0D235A	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D235A	0x0D235E	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D235E	0x0D2360	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2360	0x0D2366	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2366	0x0D2368	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2368	0x0D236C	instrucao_remontada	Continuação da cópia: DBF, leitura opcional de word/byte e testes de status
+0x0D2DA4	0x0D2DB4	estrutura	Quatro offsets relativos ao início do registro para os mesmos destinos que o registro vizinho: Niagara, sondagem de RAM, vídeo e flags de slots
+0x0D2DB4	0x0D2DE4	estrutura	Mesmo formato de registro de 64 bytes que os descritores anteriores; máscara de sondagem em +32, valor de comparação em +36 e ID de produto em +60; demais campos preservados
+0x0D2DE4	0x0D2DF4	estrutura	Quatro offsets relativos ao início do registro para os mesmos destinos que o registro vizinho: Niagara, sondagem de RAM, vídeo e flags de slots
+0x0D2DF4	0x0D2E24	estrutura	Mesmo formato de registro de 64 bytes que os descritores anteriores; máscara de sondagem em +32, valor de comparação em +36 e ID de produto em +60; demais campos preservados
+0x0D2E24	0x0D2E34	zeros	Dezesseis bytes zero entre descritores e flags do registro MSC

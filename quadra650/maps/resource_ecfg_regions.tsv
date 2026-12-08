@@ -1,0 +1,97 @@
+start	end_exclusive	classification	evidence
+0x0D54F0	0x0D54FC	dados_estruturados	ecfg 63: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D54FC	0x0D5504	dados_estruturados	ecfg 63: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5504	0x0D5508	dados_estruturados	ecfg 63: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5508	0x0D550A	dados_estruturados	ecfg 63: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D550A	0x0D5510	dados_estruturados	ecfg 63: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5510	0x0D5514	dados_estruturados	ecfg 63: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5550	0x0D555C	dados_estruturados	ecfg 62: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D555C	0x0D5564	dados_estruturados	ecfg 62: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5564	0x0D5568	dados_estruturados	ecfg 62: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5568	0x0D556A	dados_estruturados	ecfg 62: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D556A	0x0D5570	dados_estruturados	ecfg 62: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5570	0x0D5574	dados_estruturados	ecfg 62: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D55B0	0x0D55BC	dados_estruturados	ecfg 59: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D55BC	0x0D55C4	dados_estruturados	ecfg 59: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D55C4	0x0D55C8	dados_estruturados	ecfg 59: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D55C8	0x0D55CA	dados_estruturados	ecfg 59: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D55CA	0x0D55D0	dados_estruturados	ecfg 59: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D55D0	0x0D55D4	dados_estruturados	ecfg 59: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5610	0x0D561C	dados_estruturados	ecfg 58: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D561C	0x0D5624	dados_estruturados	ecfg 58: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5624	0x0D5628	dados_estruturados	ecfg 58: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5628	0x0D562A	dados_estruturados	ecfg 58: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D562A	0x0D5630	dados_estruturados	ecfg 58: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5630	0x0D5634	dados_estruturados	ecfg 58: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5680	0x0D568C	dados_estruturados	ecfg 57: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D568C	0x0D5694	dados_estruturados	ecfg 57: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5694	0x0D5698	dados_estruturados	ecfg 57: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5698	0x0D569A	dados_estruturados	ecfg 57: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D569A	0x0D56A0	dados_estruturados	ecfg 57: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D56A0	0x0D56A4	dados_estruturados	ecfg 57: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D56E0	0x0D56EC	dados_estruturados	ecfg 53: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D56EC	0x0D56F4	dados_estruturados	ecfg 53: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D56F4	0x0D56F8	dados_estruturados	ecfg 53: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D56F8	0x0D56FA	dados_estruturados	ecfg 53: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D56FA	0x0D5700	dados_estruturados	ecfg 53: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5700	0x0D5704	dados_estruturados	ecfg 53: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5740	0x0D574C	dados_estruturados	ecfg 52: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D574C	0x0D5754	dados_estruturados	ecfg 52: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5754	0x0D5758	dados_estruturados	ecfg 52: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5758	0x0D575A	dados_estruturados	ecfg 52: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D575A	0x0D5760	dados_estruturados	ecfg 52: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5760	0x0D5764	dados_estruturados	ecfg 52: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D57A0	0x0D57AC	dados_estruturados	ecfg 51: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D57AC	0x0D57B4	dados_estruturados	ecfg 51: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D57B4	0x0D57B8	dados_estruturados	ecfg 51: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D57B8	0x0D57BA	dados_estruturados	ecfg 51: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D57BA	0x0D57C0	dados_estruturados	ecfg 51: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D57C0	0x0D57C4	dados_estruturados	ecfg 51: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5800	0x0D580C	dados_estruturados	ecfg 36: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D580C	0x0D5814	dados_estruturados	ecfg 36: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5814	0x0D5818	dados_estruturados	ecfg 36: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5818	0x0D581A	dados_estruturados	ecfg 36: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D581A	0x0D5820	dados_estruturados	ecfg 36: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5820	0x0D5824	dados_estruturados	ecfg 36: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5860	0x0D586C	dados_estruturados	ecfg 35: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D586C	0x0D5874	dados_estruturados	ecfg 35: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5874	0x0D5878	dados_estruturados	ecfg 35: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5878	0x0D587A	dados_estruturados	ecfg 35: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D587A	0x0D5880	dados_estruturados	ecfg 35: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5880	0x0D5884	dados_estruturados	ecfg 35: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D58C0	0x0D58CC	dados_estruturados	ecfg 30: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D58CC	0x0D58D4	dados_estruturados	ecfg 30: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D58D4	0x0D58D8	dados_estruturados	ecfg 30: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D58D8	0x0D58DA	dados_estruturados	ecfg 30: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D58DA	0x0D58E0	dados_estruturados	ecfg 30: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D58E0	0x0D58E4	dados_estruturados	ecfg 30: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5920	0x0D592C	dados_estruturados	ecfg 27: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D592C	0x0D5934	dados_estruturados	ecfg 27: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5934	0x0D5938	dados_estruturados	ecfg 27: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5938	0x0D593A	dados_estruturados	ecfg 27: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D593A	0x0D5940	dados_estruturados	ecfg 27: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5940	0x0D5944	dados_estruturados	ecfg 27: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5980	0x0D598C	dados_estruturados	ecfg 26: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D598C	0x0D5994	dados_estruturados	ecfg 26: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5994	0x0D5998	dados_estruturados	ecfg 26: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5998	0x0D599A	dados_estruturados	ecfg 26: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D599A	0x0D59A0	dados_estruturados	ecfg 26: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D59A0	0x0D59A4	dados_estruturados	ecfg 26: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D59E0	0x0D59EC	dados_estruturados	ecfg 22: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D59EC	0x0D59F4	dados_estruturados	ecfg 22: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D59F4	0x0D59F8	dados_estruturados	ecfg 22: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D59F8	0x0D59FA	dados_estruturados	ecfg 22: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D59FA	0x0D5A00	dados_estruturados	ecfg 22: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5A00	0x0D5A04	dados_estruturados	ecfg 22: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5A40	0x0D5A4C	dados_estruturados	ecfg 20: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D5A4C	0x0D5A54	dados_estruturados	ecfg 20: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5A54	0x0D5A58	dados_estruturados	ecfg 20: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5A58	0x0D5A5A	dados_estruturados	ecfg 20: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D5A5A	0x0D5A60	dados_estruturados	ecfg 20: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5A60	0x0D5A64	dados_estruturados	ecfg 20: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers
+0x0D5AA0	0x0D5AAC	dados_estruturados	ecfg 19: Três endereços de hardware; $0D668C escolhe uma das duas primeiras bases usando $0CB2 e $0D6686 lê a terceira
+0x0D5AAC	0x0D5AB4	dados_estruturados	ecfg 19: Dois valores de configuração de 32 bits; o primeiro é transferido ao bloco de inicialização em $0D5D84
+0x0D5AB4	0x0D5AB8	dados_estruturados	ecfg 19: Valor de 32 bits lido em $0D5D7C e transferido por word a 250(A0)
+0x0D5AB8	0x0D5ABA	dados_estruturados	ecfg 19: Dois bytes de configuração, consultados em $0D65EC e $0D5C9C
+0x0D5ABA	0x0D5AC0	dados_estruturados	ecfg 19: Endereço Ethernet opcional, verificado em $0D5C18–$0D5C2A e copiado em $0D5C2C–$0D5C30
+0x0D5AC0	0x0D5AC4	dados_estruturados	ecfg 19: Dois limites de alocação, lidos em $0D5C38 e $0D5C4A e usados no dimensionamento dos buffers

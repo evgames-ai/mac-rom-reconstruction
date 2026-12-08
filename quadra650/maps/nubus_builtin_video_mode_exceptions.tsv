@@ -1,0 +1,2 @@
+start	declared_size	declared_end	overlapping_mode	evidence
+0x0F849A	480	0x0F867A	0x0F84C8	declared size overlaps separately referenced and terminated video mode directories; extent left unclassified

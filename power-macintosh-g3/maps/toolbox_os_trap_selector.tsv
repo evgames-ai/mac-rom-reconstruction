@@ -1,0 +1,7 @@
+offset	role	evidence
+0x012C4A	base_rom	A3 recebe a base em RAM $02AE. A2 soma o deslocamento de cabeçalho +$22, $0CE370.
+0x012C5C	instala_toolbox	1024 offsets lidos em sequência. A2 termina em $0CF370, tabela principal de sistema.
+0x012C6C	teste_politica	O teste em $0DD4 pode saltar diretamente à instalação em $012CB2, sem alterar A2.
+0x012C98	seleciona_suplementar	O bit 2 de $2409 leva a $012CA8. Se não for ativo, o teste do bit 5 de $1EFC pode levar a $012CB2 sem alterar A2.
+0x012CAE	ponteiro_suplementar	Adiciona $0400 a A2, chegando a $0CF770.
+0x012CB2	instala_sistema	Instala 256 offsets em RAM $0400. Deslocamento zero usa BadTrap, os demais ganham a base de A3.

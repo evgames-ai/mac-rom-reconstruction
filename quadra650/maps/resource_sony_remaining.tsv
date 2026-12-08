@@ -1,0 +1,7 @@
+start	end_exclusive	bytes	evidence
+0x06D3D8	0x06D3E8	16	Remontagem confirmada. A rotina usa a mesma tabela referenciada pela entrada em $06D3E8, mas a entrada própria não está demonstrada.
+0x06EC08	0x06EC18	16	Consumo não demonstrado. O RTS em $06EC06 impede queda. As LEAs em $071B46 e $071B50 carregam $06EC18/$06EC28 em A2. As leituras em $06EBD4/$06EBF0 usam D0=15 inicialmente e decrescem até 0; $071B7C/$071BA2 usam D0=3 inicialmente e decrescem até 0. Nenhuma dessas quatro leituras alcança o intervalo. A varredura de transferências diretas e bases PC-relativas não encontrou referência; o possível offset $2228 a partir de $06C9E0 coincide com opcode em $06C65E, fora da tabela de vetores.
+0x06ECEC	0x06ED00	20	Dezesseis bytes formam quatro quartetos repetidos e terminam com SWC!. A função dos quartetos e a referência à sequência ainda não foram demonstradas.
+0x070662	0x070664	2	Palavra decodifica como BPL. A transferência anterior é um BRA e não foi demonstrado outro acesso ao endereço.
+0x07088E	0x0708F0	98	Remontagem confirmada. Traps de fila e temporizador e callback $070BC6 também usado em $070AFE. Nenhum chamador ou registro para a entrada demonstrado.
+0x071BDC	0x071BEA	14	A sequência decodifica como teste de I/O seguido de RTS. A transferência anterior é um BRA e não foi demonstrado outro acesso ao endereço.

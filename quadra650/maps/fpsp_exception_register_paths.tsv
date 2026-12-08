@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x08D8BA	0x08D8BE	instrucao_remontada	Destino de BEQ $08D878. Lê o byte local usado em AND e ANDI nas instruções seguintes.
+0x08D90E	0x08D914	instrucao_remontada	Destino de BEQ $08D8C6. Limpa bit 1 do quadro local.
+0x08D94A	0x08D95C	instrucao_remontada	Destino de BEQ $08D914. Restaura registradores inteiros, FP0–FP3 e controles da FPU antes de UNLK e RTE.

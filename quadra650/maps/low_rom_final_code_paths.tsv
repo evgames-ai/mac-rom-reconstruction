@@ -1,0 +1,51 @@
+start	end_exclusive	classification	evidence
+0x005562	0x005568	instrucao_remontada	ramo de despacho de memória na sequência de trampolins, termina em NEWLOCKMEMORYCONTIGUOUS
+0x0055C4	0x0055C8	instrucao_remontada	entrada $0055C2 selecionada em $005596/$0055D8
+0x00566C	0x005670	instrucao_remontada	queda após teste em $00566A
+0x005676	0x00567C	instrucao_remontada	continuação da operação de bloco em $005670
+0x005684	0x005688	instrucao_remontada	queda após teste em $005682
+0x0056C2	0x0056C8	instrucao_remontada	continuação da operação de bloco em $0056BC
+0x0056CC	0x0056D0	instrucao_remontada	continuação em $0056C8
+0x005E84	0x005E88	instrucao_remontada	continuação empilhada pelo Slot Manager
+0x005E88	0x005E90	instrucao_remontada	continuação empilhada pelo Slot Manager
+0x006574	0x006576	instrucao_remontada	PEA em $006566 fornece continuação
+0x0065E6	0x0065E8	instrucao_remontada	PEA em $0065D8 fornece continuação
+0x0065E8	0x0065EA	instrucao_remontada	PEA em $0065D8 fornece continuação
+0x006642	0x006644	instrucao_remontada	PEA em $006634 fornece continuação
+0x006682	0x006684	instrucao_remontada	PEA em $006674 fornece continuação
+0x0067C6	0x0067C8	instrucao_remontada	PEA em $0067B8 fornece continuação
+0x0067C8	0x0067CC	instrucao_remontada	PEA em $0067B8 fornece continuação
+0x006856	0x006858	instrucao_remontada	PEA em $006848 fornece continuação
+0x006858	0x00685C	instrucao_remontada	PEA em $006848 fornece continuação
+0x00704E	0x007050	instrucao_remontada	LEA em $007046 fornece continuação em A6
+0x007050	0x007052	instrucao_remontada	LEA em $007046 fornece continuação em A6
+0x0075EE	0x0075F0	instrucao_remontada	continuação da carga de destino em $0075EA
+0x008A9C	0x008AA2	instrucao_remontada	PEA em $008A94 fornece continuação
+0x008AA2	0x008AA8	preenchimento	seis zeros após salto de continuação
+0x00D0A0	0x00D0A2	instrucao_remontada	PEA em $00D08C fornece continuação
+0x00D0A2	0x00D0A4	instrucao_remontada	PEA em $00D08C fornece continuação
+0x00D0A4	0x00D0A6	instrucao_remontada	PEA em $00D08C fornece continuação
+0x00D0A6	0x00D0A8	instrucao_remontada	PEA em $00D08C fornece continuação
+0x0146CC	0x0146D2	instrucao_remontada	LEA em $0146A2 carrega endereço do callback
+0x0146D2	0x0146D4	instrucao_remontada	LEA em $0146A2 carrega endereço do callback
+0x0146FA	0x0146FE	instrucao_remontada	PEA em $0146D8 fornece continuação
+0x0146FE	0x014700	instrucao_remontada	PEA em $0146D8 fornece continuação
+0x01A2E4	0x01A2E6	instrucao_remontada	PEA em $01A2D8 fornece continuação
+0x01A2E6	0x01A2E8	instrucao_remontada	PEA em $01A2D8 fornece continuação
+0x01A2E8	0x01A2EA	instrucao_remontada	PEA em $01A2D8 fornece continuação
+0x01A2EA	0x01A2EE	instrucao_remontada	PEA em $01A2D8 fornece continuação
+0x022690	0x022694	instrucao_remontada	LEA em $02240E prepara callback
+0x022694	0x022696	instrucao_remontada	LEA em $02240E prepara callback
+0x02285A	0x02285E	instrucao_remontada	LEA em $0223F8 prepara callback
+0x02285E	0x022860	instrucao_remontada	LEA em $0223F8 prepara callback
+0x022884	0x022886	instrucao_remontada	LEA em $0223FE prepara callback
+0x022886	0x022888	instrucao_remontada	LEA em $0223FE prepara callback
+0x022888	0x02288A	instrucao_remontada	LEA em $0223FE prepara callback
+0x02288A	0x02288C	trap_line_a	LEA em $0223FE prepara callback
+0x02288C	0x02288E	instrucao_remontada	LEA em $0223FE prepara callback
+0x023896	0x02389A	instrucao_remontada	LEA em $022406 prepara callback
+0x02389A	0x02389C	instrucao_remontada	LEA em $022406 prepara callback
+0x0247F2	0x0247F4	instrucao_remontada	seletor zero da tabela de TEDISPATCH
+0x0247F4	0x0247F6	instrucao_remontada	seletor zero da tabela de TEDISPATCH
+0x0247F6	0x0247F8	instrucao_remontada	seletor zero da tabela de TEDISPATCH
+0x0247F8	0x0247FC	instrucao_remontada	seletor zero da tabela de TEDISPATCH

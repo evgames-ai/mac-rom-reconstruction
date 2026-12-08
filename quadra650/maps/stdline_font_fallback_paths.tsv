@@ -1,0 +1,9 @@
+start	end_exclusive	owner	entry_evidence	role
+0x029626	0x02965A	STDLINE	PEA em $029612 e JSR em $029616 pelo vetor AB28. STDDEVLOOP chama callback de limites em $02C25E.	Compara as coordenadas do ponto final e da posição da caneta, soma largura e altura da caneta aos máximos e grava o retângulo de limites.
+0x02965A	0x029666	STDLINE	PEA em $02960E e JSR em $029616. STDDEVLOOP chama callback de desenho em $02C38E.	Passa o ponto final a DOLINE (AB10, slot $1A40).
+0x029666	0x029670	STDLINE	RTS em $029664 e LINETO em $029670.	Dez bytes zero, incluindo os dois já identificados em $02966E.
+0x027184	0x02718E	FMSWAPFONT	$027158 lê o byte de tentativa em $015E, $027168 incrementa em dois, $02716C seleciona deslocamento e $027170 chama o destino.	Palavras de deslocamento para os cinco índices em bytes 0, 2, 4, 6 e 8. Destinos $02718E, $0271B4, $0271C4 e $0271DC duas vezes.
+0x02718E	0x0271B4	FMSWAPFONT	Entrada do índice 0 na tabela. O índice 4 também compartilha a lógica de comparação a partir de $027192.	Compara faixas de identificadores após shift de nove e subtração limitada inferiormente a zero. Reinicia seleção em $027152 se as faixas diferem; seleciona o identificador de $0984 quando coincidem.
+0x0271B4	0x0271C4	FMSWAPFONT	Entrada do índice 2 na tabela.	Para identificador igual ou maior que $4000 preserva os bits de faixa via AND $FE00. Para os demais seleciona família 3.
+0x0271C4	0x0271CA	FMSWAPFONT	Entrada do índice 4 na tabela.	Lê o identificador em $0BA6 e usa o comparador de faixa compartilhado em $027192.
+0x0271DC	0x0271EC	FMSWAPFONT	Entradas dos índices 6 e 8 na tabela.	Guarda valor de $0A5A no frame, carrega $0A58 em $0A5A e seleciona família 0.

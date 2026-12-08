@@ -1,0 +1,3 @@
+instruction	destination	decoded_operand	status
+0x07803E	0x078050	PEA followed by RTS	novo destino
+0x078050	0x05D9DE	bra.l $5d9de	novo destino

@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x0D275A	0x0D2772	instrucao_remontada	PEA em $0D2752 coloca este PC no quadro sintetizado para RTE em $0D2758. A continuação devolve D0=9 por padrão ou D0=5 se os bits testados nos registradores do controlador estiverem ativos.

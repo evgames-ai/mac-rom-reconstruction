@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x0873EC	0x0873F0	instrucao_remontada	Destino de BEQ $0873E4 quando o tipo de CPU em $0CB1 é 5. Executa PFLUSHA e retorna.
+0x087870	0x08787A	instrucao_remontada	$087866 seleciona o handler e $08786A instala o endereço no vetor de erro de barramento $8. Define A0 e D0 como -1 e avança o PC salvo em dois.
+0x08787A	0x087882	instrucao_remontada	Entrada alternativa selecionada em $087846 e instalada no vetor $8 em $08784A. Zera D0 e avança o PC salvo em quatro.
+0x08841A	0x088424	tabela	$08840C lê a trap de origem BADTRAP. O laço $088410–$088416 aplica seu endereço às três traps seguintes e termina na word zero.

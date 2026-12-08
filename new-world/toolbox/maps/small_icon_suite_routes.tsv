@@ -1,0 +1,4 @@
+start	end_exclusive	evidence
+0x080AE6	0x080AF0	Thunk que lê o slot $160 de RAM $2060 e retorna através do endereço carregado. A tabela inicial em $007170+0x160 contém endereço virtual $FFC809A0.
+0x080AF0	0x080B08	Seis tipos em três pares kcs#/ics#, kcs4/ics4, kcs8/ics8. LEA em $08105A carrega a base, D6=2 em $08105E alimenta as três iterações até $0810AC e os dois incrementos de quatro bytes delimitam cada par.
+0x080B08	0x081042	Entrada alcançada pelo thunk $081480. LEA em $007160 instala $007170 em RAM $2060, e o slot $104 em $007274 resolve para endereço virtual $FFC80B08.

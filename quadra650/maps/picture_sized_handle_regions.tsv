@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x032AE6	0x032B12	instrucao_remontada	BSR.W em $032052, $0325D2, $0325DA, $03261C, $032624 e $0326E2. Lê o tamanho via GETWORD, aloca e trava o handle, guarda a palavra de tamanho e lê os demais bytes via GETPICDATA antes de destravar. Usado por Clip e pelos caminhos de polígono, região e máscara de bitmap.
+0x032B12	0x032B16	instrucao_remontada	BRA.W em $032434, $032504, $03252E, $032560, $03258A, $0325C0 e $0329BA. Chama o procedimento em A0 e salta ao epílogo de PICITEM1.
+0x032B16	0x032B1A	instrucao_remontada	BRA.W em $03260A, $032654 e $0329DE. Chama o procedimento em A0 e segue para liberar os dados temporários.
+0x032B1A	0x032B20	instrucao_remontada	BRA.W em $0327C6. Libera o handle extra do frame em −8(A6), antes da limpeza comum.
+0x032B20	0x032B3A	instrucao_remontada	BRA.W em $0320B0 e BEQ.W em $0327C2. Libera o buffer temporário em −12(A6) quando presente via AB1E. O outro caminho libera o handle em −4(A6).
+0x032B3A	0x032B48	instrucao_remontada	BNE.B em $032AF2 e branches em $0327FC, $032812 e $03281E. Recupera SP salvo pelo prólogo de PICITEM1 em $031F68, limpa o resultado em +12(A6), grava −145 em $0D6E e prossegue para $032B48.

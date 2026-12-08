@@ -1,0 +1,40 @@
+start	end_exclusive	classification	evidence
+0x00083E	0x000840	instrucao_remontada	LEA em $000838 fornece a primeira continuação via A2
+0x000840	0x000842	instrucao_remontada	continuação em $000840 dentro do caminho de medição
+0x000842	0x000844	instrucao_remontada	continuação em $000842 dentro do caminho de medição
+0x000844	0x000848	instrucao_remontada	continuação em $000844 dentro do caminho de medição
+0x000848	0x00084C	instrucao_remontada	continuação em $000848 dentro do caminho de medição
+0x00084C	0x00084E	instrucao_remontada	continuação em $00084C dentro do caminho de medição
+0x00084E	0x000850	instrucao_remontada	LEA em $000844 fornece a continuação de medição via A2
+0x000850	0x000852	instrucao_remontada	continuação em $000850 dentro do caminho de medição
+0x000852	0x000854	instrucao_remontada	continuação em $000852 dentro do caminho de medição
+0x000854	0x000856	instrucao_remontada	continuação em $000854 dentro do caminho de medição
+0x000856	0x000858	instrucao_remontada	continuação em $000856 dentro do caminho de medição
+0x000858	0x00085E	instrucao_remontada	continuação em $000858 dentro do caminho de medição
+0x00085E	0x000860	instrucao_remontada	continuação em $00085E dentro do caminho de medição
+0x000860	0x000864	instrucao_remontada	continuação em $000860 dentro do caminho de medição
+0x000864	0x000866	instrucao_remontada	continuação em $000864 dentro do caminho de medição
+0x000866	0x00086A	instrucao_remontada	LEA em $000826 instala rotina no vetor $0064 em $00082A
+0x00086A	0x00086C	instrucao_remontada	continuação em $00086A dentro do caminho de medição
+0x00086C	0x00086E	instrucao_remontada	continuação em $00086C dentro do caminho de medição
+0x00086E	0x000880	tabela	pares de deslocamento relativo ao registro e endereço RAM; lidos pelos JMP indiretos e MOVEA.W em $000850
+0x000880	0x000884	instrucao_remontada	deslocamento relativo ao registro em $00086E; ADDAs em $000834/$000840, JMPs em $00083C/$00084C
+0x000884	0x000888	instrucao_remontada	continuação em $000884 dentro do caminho de medição
+0x000888	0x00088C	instrucao_remontada	continuação em $000888 dentro do caminho de medição
+0x00088C	0x00088E	instrucao_remontada	continuação em $00088C dentro do caminho de medição
+0x00088E	0x000892	instrucao_remontada	deslocamento relativo ao registro em $000872; ADDAs em $000834/$000840, JMPs em $00083C/$00084C
+0x000892	0x000896	instrucao_remontada	continuação em $000892 dentro do caminho de medição
+0x000896	0x00089A	instrucao_remontada	continuação em $000896 dentro do caminho de medição
+0x00089A	0x00089E	instrucao_remontada	continuação em $00089A dentro do caminho de medição
+0x00089E	0x0008A2	instrucao_remontada	continuação em $00089E dentro do caminho de medição
+0x0008A2	0x0008A4	instrucao_remontada	continuação em $0008A2 dentro do caminho de medição
+0x0008A4	0x0008AA	instrucao_remontada	deslocamento relativo ao registro em $000876; ADDAs em $000834/$000840, JMPs em $00083C/$00084C
+0x0008AA	0x0008BC	preenchimento	zeros entre caminhos de medição
+0x0008BC	0x0008C0	instrucao_remontada	deslocamento relativo ao registro em $00087A; ADDAs em $000834/$000840, JMPs em $00083C/$00084C
+0x0008C0	0x0008C4	instrucao_remontada	continuação em $0008C0 dentro do caminho de medição
+0x0008C4	0x0008C8	instrucao_remontada	continuação em $0008C4 dentro do caminho de medição
+0x0008C8	0x0008CA	instrucao_remontada	continuação em $0008C8 dentro do caminho de medição
+0x0008CA	0x0008CE	instrucao_remontada	continuação em $0008CA dentro do caminho de medição
+0x0008CE	0x0008D2	instrucao_remontada	continuação em $0008CE dentro do caminho de medição
+0x0008D2	0x0008D4	instrucao_remontada	continuação em $0008D2 dentro do caminho de medição
+0x0008D4	0x0008E0	preenchimento	zeros após JMP (A2)

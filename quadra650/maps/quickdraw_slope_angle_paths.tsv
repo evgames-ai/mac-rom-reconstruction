@@ -1,0 +1,15 @@
+start	end_exclusive	classification	evidence
+0x03CE42	0x03CE46	instrucao_remontada	ANGLEFROMSLOPE carrega A0 em $03CE34 e despacha pela rotina SLOPEFROMANGLE no JMP $03CEAE
+0x03CE46	0x03CE48	instrucao_remontada	fallthrough from 0x03ce42
+0x03CE48	0x03CE4A	instrucao_remontada	fallthrough from 0x03ce46
+0x03CE4A	0x03CE4E	instrucao_remontada	fallthrough from 0x03ce48
+0x03CE4E	0x03CE50	instrucao_remontada	fallthrough from 0x03ce4a
+0x03CE50	0x03CE52	instrucao_remontada	fallthrough from 0x03ce4e
+0x03CE52	0x03CE54	instrucao_remontada	fallthrough from 0x03ce50
+0x03CE54	0x03CE56	instrucao_remontada	fallthrough from 0x03ce52
+0x03CE56	0x03CE58	instrucao_remontada	fallthrough from 0x03ce54
+0x03CE58	0x03CE5C	instrucao_remontada	fallthrough from 0x03ce56
+0x03CE5C	0x03CE5E	instrucao_remontada	fallthrough from 0x03ce58
+0x03CEB0	0x03CECC	tabela	byte alto calculado em $03CE92 para ângulos 64..90. Entrada inicial corresponde a 63, fornecido pelo caminho imediato em $03CE8A
+0x03CECC	0x03CF82	tabela	91 palavras baixas da inclinação fixa 16.16, indexadas por 2 × ângulo dobrado em $03CE9E/$03CEA0
+0x03CF82	0x03CF88	zeros	seis bytes zero após a tabela de inclinação

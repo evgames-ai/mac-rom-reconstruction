@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x08DE5A	0x08DE6C	tabela	$08DF4A busca o primeiro bit no byte de exceções, com índice ajustado por $08DF52. A word relativa lida em $08DF56 determina o salto. O nono slot cobre byte zero.
+0x08DF5C	0x08DF7C	instrucao_remontada	A tabela $08DE5A aponta para $08DF5C, $08DF60 e $08DF68. Os trechos testam ou ajustam bits de exceção e convergem em $08DF7C, $08DF96 ou $08E07E.
+0x08E526	0x08E52E	instrucao_codificada	O laço volta de DBRA $08E536. Multiplica o acumulador por 10 antes de somar o próximo dígito extraído por BFEXTU.

@@ -1,0 +1,40 @@
+start	end_exclusive	classification	evidence
+0x013960	0x013962	trap_line_a	Opcode $A039 de ReadDateTime no fluxo remontado.
+0x03ED90	0x03ED92	trap_line_a	Opcode $A1AD de Gestalt no fluxo remontado.
+0x03EDA6	0x03EDA8	trap_line_a	Opcode $A05C de MemoryDispatch no fluxo remontado.
+0x0590B4	0x0590B6	trap_line_a	Opcode $AB1D de QDExtDispatcher no fluxo remontado.
+0x0590F4	0x0590F6	trap_line_a	Opcode $A122 de NewHandle no fluxo remontado.
+0x05911E	0x059120	trap_line_a	Opcode $A746 de GetTrapAddress no fluxo remontado.
+0x059126	0x059128	trap_line_a	Opcode $A346 de GetTrapAddress no fluxo remontado.
+0x059134	0x059136	trap_line_a	Opcode $A346 de GetTrapAddress no fluxo remontado.
+0x05927A	0x05927C	trap_line_a	Opcode $A81F de Get1Resource no fluxo remontado.
+0x05928E	0x059290	trap_line_a	Opcode $A9A3 de ReleaseResource no fluxo remontado.
+0x07BB32	0x07BB34	trap_line_a	Opcode $A061 de MaxBlock no fluxo remontado.
+0x07BB50	0x07BB52	trap_line_a	Opcode $A11E de NewPtr no fluxo remontado.
+0x07BBC2	0x07BBC4	trap_line_a	Opcode $A01F de DisposePtr no fluxo remontado.
+0x012466	0x012468	trap_line_a	Opcode $A085 de PMgrOp no fluxo remontado.
+0x012482	0x012484	trap_line_a	Opcode $A085 de PMgrOp no fluxo remontado.
+0x01248C	0x01248E	trap_line_a	Opcode $A085 de PMgrOp no fluxo remontado.
+0x014744	0x014746	preenchimento	Palavra zero indicada como preenchimento no fonte.
+0x0152F4	0x0152F8	tabela	Limite de seletor documentado no fonte.
+0x06AA5A	0x06AA5E	trap_line_a	Opcodes $A9C9 e $A025 no fluxo de carregamento de WindowDefinition.
+0x08C626	0x08C628	zeros	Palavra zero entre blocos de código.
+0x08EB2E	0x08EB30	zeros	Palavra zero entre blocos de código.
+0x008418	0x00841A	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009714	0x009716	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x00971A	0x00971C	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009720	0x009722	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009726	0x009728	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x00972C	0x00972E	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009732	0x009734	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009B08	0x009B0A	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x009B48	0x009B4A	trap_line_f	Opcode $FE0F de serviço do emulador 68k.
+0x00AC08	0x00AC0A	trap_line_f	Opcode $FE0C de serviço do emulador 68k.
+0x00AC0C	0x00AC0E	trap_line_f	Opcode $FE20 de serviço do emulador 68k.
+0x015BCA	0x015BCC	trap_line_f	Opcode $FE0C de serviço do emulador 68k.
+0x015BCE	0x015BD0	trap_line_f	Opcode $FE20 de serviço do emulador 68k.
+0x0C0D2E	0x0C0D30	trap_line_f	Opcode $FE0A de serviço do emulador 68k.
+0x0C0D3C	0x0C0D3E	trap_line_f	Opcode $FE0A de serviço do emulador 68k.
+0x0C0D4A	0x0C0D4C	trap_line_f	Opcode $FE0A de serviço do emulador 68k.
+0x0C0D6C	0x0C0D6E	trap_line_f	Opcode $FE0A de serviço do emulador 68k.
+0x0C0D7A	0x0C0D7C	trap_line_f	Opcode $FE0A de serviço do emulador 68k.

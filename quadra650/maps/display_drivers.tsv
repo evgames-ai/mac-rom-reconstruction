@@ -1,0 +1,9 @@
+driver	start	end_exclusive	entry	handler_offset
+.Display_Video_Apple_MDC	0x095960	0x097380	open	0x0964CA
+.Display_Video_Apple_MDC	0x095960	0x097380	control	0x096740
+.Display_Video_Apple_MDC	0x095960	0x097380	status	0x096CE2
+.Display_Video_Apple_MDC	0x095960	0x097380	close	0x096CB8
+.Display_Video_Apple_TFB	0x097B80	0x0984CE	open	0x097BAE
+.Display_Video_Apple_TFB	0x097B80	0x0984CE	control	0x097C9E
+.Display_Video_Apple_TFB	0x097B80	0x0984CE	status	0x09810E
+.Display_Video_Apple_TFB	0x097B80	0x0984CE	close	0x097C6A

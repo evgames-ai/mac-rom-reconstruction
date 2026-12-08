@@ -1,0 +1,180 @@
+start	end_exclusive	classification	evidence	assembly_symbol
+0x0F2CAC	0x0F2CC0	nubus_diretorio	descritor de placa referenciado pelo diretório raiz 0x0F2CA4	NuBus_Builtin_Decl_0F2CAC
+0x0F2CC0	0x0F2CD2	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2CC0
+0x0F2CDA	0x0F2D36	nubus_diretorio	lista de IDs com offsets relativos; registros apontados iniciam com tipo e nome	NuBus_Builtin_Decl_0F2CDA
+0x0F2D36	0x0F2F0E	nubus_diretorio	lista de IDs com offsets relativos; registros apontados iniciam com tipo e nome	NuBus_Builtin_Decl_0F2D36
+0x0F2F0E	0x0F2F26	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2F0E
+0x0F2F26	0x0F2F33	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2F26
+0x0F2F34	0x0F2F48	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2F34
+0x0F2F48	0x0F2F56	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2F48
+0x0F2F56	0x0F2F6A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2F56
+0x0F2F6A	0x0F2F79	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2F6A
+0x0F2F7A	0x0F2F8E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2F7A
+0x0F2F8E	0x0F2F9E	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2F8E
+0x0F2F9E	0x0F2FB2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2F9E
+0x0F2FB2	0x0F2FD0	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2FB2
+0x0F2FD0	0x0F2FE4	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2FD0
+0x0F2FE4	0x0F2FF3	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F2FE4
+0x0F2FF4	0x0F3008	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F2FF4
+0x0F3008	0x0F3023	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F3008
+0x0F3024	0x0F3038	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3024
+0x0F3038	0x0F3053	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F3038
+0x0F3054	0x0F3078	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3054
+0x0F3078	0x0F3093	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F3078
+0x0F3094	0x0F30B0	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3094
+0x0F30B0	0x0F30CB	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F30B0
+0x0F30CC	0x0F30F0	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F30CC
+0x0F30F0	0x0F310B	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F30F0
+0x0F310C	0x0F3130	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F310C
+0x0F3130	0x0F314B	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F3130
+0x0F314C	0x0F3168	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F314C
+0x0F3168	0x0F3183	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F3168
+0x0F3184	0x0F31A8	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3184
+0x0F31A8	0x0F31C3	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F31A8
+0x0F31C4	0x0F31E0	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F31C4
+0x0F31E0	0x0F31FB	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F31E0
+0x0F327A	0x0F3362	nubus_diretorio	diretório de monitor indicado pelo ID 0x41 da placa	NuBus_Builtin_Decl_0F327A
+0x0F33B6	0x0F33D8	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F33B6
+0x0F33D8	0x0F33F4	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F33D8
+0x0F33F4	0x0F3416	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F33F4
+0x0F3416	0x0F3438	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3416
+0x0F3438	0x0F3458	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3438
+0x0F3458	0x0F3472	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3458
+0x0F3472	0x0F3492	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3472
+0x0F3492	0x0F34AE	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3492
+0x0F34AE	0x0F34D0	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F34AE
+0x0F34D0	0x0F34E4	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F34D0
+0x0F34E4	0x0F34F8	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F34E4
+0x0F34F8	0x0F350A	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F34F8
+0x0F350A	0x0F351C	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F350A
+0x0F351C	0x0F353A	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F351C
+0x0F353A	0x0F3558	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F353A
+0x0F3558	0x0F3574	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3558
+0x0F3574	0x0F3590	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3574
+0x0F3590	0x0F35A6	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F3590
+0x0F35CE	0x0F35D6	nubus_diretorio	diretório de monitor indicado pelo ID 0x41 da placa	NuBus_Builtin_Decl_0F35CE
+0x0F35D6	0x0F35E6	nubus_diretorio	diretório de monitor indicado pelo ID 0x41 da placa	NuBus_Builtin_Decl_0F35D6
+0x0F35E6	0x0F3602	estrutura	descritor de monitor com comprimento, indicado pelo diretório ID $41	NuBus_Builtin_Decl_0F35E6
+0x0F3602	0x0F360A	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F3602
+0x0F360A	0x0F361E	nubus_diretorio	diretório de fabricante indicado pelo ID $24	NuBus_Builtin_Decl_0F360A
+0x0F361E	0x0F3633	dados_textuais	texto indicado pelo diretório de fabricante $0F360A	NuBus_Builtin_Decl_0F361E
+0x0F3636	0x0F364F	dados_textuais	texto indicado pelo diretório de fabricante $0F360A	NuBus_Builtin_Decl_0F3636
+0x0F3652	0x0F3661	dados_textuais	texto indicado pelo diretório de fabricante $0F360A	NuBus_Builtin_Decl_0F3652
+0x0F3662	0x0F366C	dados_textuais	texto indicado pelo diretório de fabricante $0F360A	NuBus_Builtin_Decl_0F3662
+0x0F366C	0x0F3680	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F366C
+0x0F3680	0x0F3694	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3680
+0x0F3694	0x0F369C	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F3694
+0x0F369C	0x0F36A4	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F369C
+0x0F36A4	0x0F36BC	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F36A4
+0x0F36BC	0x0F36C6	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F36BC
+0x0F36D6	0x0F3706	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F36D6
+0x0F3706	0x0F3732	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3706
+0x0F3732	0x0F375A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3732
+0x0F375A	0x0F377E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F375A
+0x0F377E	0x0F37AA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F377E
+0x0F37AA	0x0F37D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F37AA
+0x0F37D2	0x0F37F6	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F37D2
+0x0F37F6	0x0F3826	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F37F6
+0x0F3826	0x0F3852	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3826
+0x0F3852	0x0F387A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3852
+0x0F387A	0x0F389E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F387A
+0x0F389E	0x0F38CE	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F389E
+0x0F38CE	0x0F38FA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F38CE
+0x0F38FA	0x0F3922	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F38FA
+0x0F3922	0x0F3946	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3922
+0x0F3946	0x0F397A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3946
+0x0F397A	0x0F39AA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F397A
+0x0F39AA	0x0F39DA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F39AA
+0x0F39DA	0x0F3A06	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F39DA
+0x0F3A06	0x0F3A36	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3A06
+0x0F3A36	0x0F3A62	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3A36
+0x0F3A62	0x0F3A8E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3A62
+0x0F3A8E	0x0F3AB6	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3A8E
+0x0F3AB6	0x0F3AE6	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3AB6
+0x0F3AE6	0x0F3B1A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3AE6
+0x0F3B1A	0x0F3B52	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3B1A
+0x0F3B52	0x0F3B82	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3B52
+0x0F3B82	0x0F3BB6	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3B82
+0x0F3BB6	0x0F3BE6	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3BB6
+0x0F3BE6	0x0F3C1A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3BE6
+0x0F3C1A	0x0F3C4E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3C1A
+0x0F3C4E	0x0F3C86	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3C4E
+0x0F3C86	0x0F3CBE	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3C86
+0x0F3CBE	0x0F3CFA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3CBE
+0x0F3CFA	0x0F3D2E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3CFA
+0x0F3D2E	0x0F3D66	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3D2E
+0x0F3D66	0x0F3DA2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3D66
+0x0F3DA2	0x0F3DDA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3DA2
+0x0F3DDA	0x0F3E0E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3DDA
+0x0F3E0E	0x0F3E46	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3E0E
+0x0F3E46	0x0F3E7E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3E46
+0x0F3E7E	0x0F3EBA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3E7E
+0x0F3EBA	0x0F3EEE	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3EBA
+0x0F3EEE	0x0F3F26	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3EEE
+0x0F3F26	0x0F3F5E	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3F26
+0x0F3F5E	0x0F3F9A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3F5E
+0x0F3F9A	0x0F3FCA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3F9A
+0x0F3FCA	0x0F3FFE	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3FCA
+0x0F3FFE	0x0F4036	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F3FFE
+0x0F4036	0x0F4066	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4036
+0x0F4066	0x0F409A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4066
+0x0F409A	0x0F40D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F409A
+0x0F40D2	0x0F4102	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F40D2
+0x0F4102	0x0F4136	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4102
+0x0F4136	0x0F416A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4136
+0x0F416A	0x0F41A2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F416A
+0x0F41A2	0x0F41D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F41A2
+0x0F41D2	0x0F4202	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F41D2
+0x0F4202	0x0F4236	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4202
+0x0F4236	0x0F426A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4236
+0x0F426A	0x0F42A2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F426A
+0x0F42A2	0x0F42D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F42A2
+0x0F42D2	0x0F4302	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F42D2
+0x0F4302	0x0F4336	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4302
+0x0F4336	0x0F436A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4336
+0x0F436A	0x0F43A2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F436A
+0x0F43A2	0x0F43D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F43A2
+0x0F43D2	0x0F4402	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F43D2
+0x0F4402	0x0F4436	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4402
+0x0F4436	0x0F446A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F4436
+0x0F446A	0x0F44A2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F446A
+0x0F44A2	0x0F44D2	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F44A2
+0x0F44D2	0x0F44FA	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F44D2
+0x0F44FA	0x0F452A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F44FA
+0x0F452A	0x0F455A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F452A
+0x0F455A	0x0F4582	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F455A
+0x0F4582	0x0F45AE	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4582
+0x0F45AE	0x0F45DE	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F45AE
+0x0F45DE	0x0F4612	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F45DE
+0x0F4612	0x0F4646	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4612
+0x0F4646	0x0F467E	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4646
+0x0F467E	0x0F46B2	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F467E
+0x0F46B2	0x0F46EA	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F46B2
+0x0F46EA	0x0F4716	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F46EA
+0x0F4716	0x0F4746	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4716
+0x0F4746	0x0F477A	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4746
+0x0F477A	0x0F47AA	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F477A
+0x0F47AA	0x0F47DE	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F47AA
+0x0F47DE	0x0F4816	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F47DE
+0x0F4816	0x0F484A	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4816
+0x0F484A	0x0F4882	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F484A
+0x0F4882	0x0F48AE	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F4882
+0x0F48AE	0x0F48E2	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F48AE
+0x0F48E2	0x0F48FA	nubus_diretorio	descritor referenciado pelo índice 0x0F2CDA	NuBus_Builtin_Decl_0F48E2
+0x0F48FA	0x0F490A	nubus_diretorio	descritor referenciado pelo índice 0x0F2D36	NuBus_Builtin_Decl_0F48FA
+0x0F490A	0x0F4912	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F490A
+0x0F4912	0x0F491A	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F4912
+0x0F491A	0x0F4922	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F491A
+0x0F4922	0x0F492A	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F4922
+0x0F492A	0x0F4932	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F492A
+0x0F4932	0x0F493A	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F4932
+0x0F493A	0x0F4942	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F493A
+0x0F4942	0x0F494A	estrutura	descritor sRsrcType indicado pelo ID $01	NuBus_Builtin_Decl_0F4942
+0x0F494A	0x0F4963	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F494A
+0x0F4966	0x0F497D	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F4966
+0x0F497E	0x0F4996	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F497E
+0x0F4996	0x0F49AF	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F4996
+0x0F49B2	0x0F49CD	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F49B2
+0x0F49CE	0x0F49E9	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F49CE
+0x0F49EA	0x0F4A07	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F49EA
+0x0F4A0A	0x0F4A2B	dados_textuais	nome terminado em NUL indicado pelo ID $02	NuBus_Builtin_Decl_0F4A0A

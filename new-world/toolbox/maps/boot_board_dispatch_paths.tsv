@@ -1,0 +1,97 @@
+start	end_exclusive	classification	evidence
+0x0C0C0E	0x0C0C14	instrucao_remontada	LEA em $0C0C04 instala continuação de BRA.L em $0C0C08
+0x0C0C14	0x0C0C18	instrucao_remontada	continuação de 0x0C0C0E
+0x0C0C18	0x0C0C1A	instrucao_remontada	continuação de 0x0C0C14
+0x0C0C1A	0x0C0C1C	instrucao_remontada	continuação de 0x0C0C18
+0x0C0C1C	0x0C0C1E	instrucao_remontada	continuação de 0x0C0C1A
+0x0C1B80	0x0C1B84	instrucao_remontada	BEQ.W em $0C0C14
+0x0C1B84	0x0C1B8A	instrucao_remontada	continuação de 0x0C1B80
+0x0C1B8A	0x0C1B8E	instrucao_remontada	LEA em $0C1B80 carrega a continuação em A6 antes de BRA.L
+0x0C1B8E	0x0C1B94	instrucao_remontada	continuação de 0x0C1B8A
+0x0C1B94	0x0C1B98	instrucao_remontada	LEA em $0C1B8A carrega a continuação em A6 antes de BRA.L
+0x0C1B98	0x0C1B9C	instrucao_remontada	continuação de 0x0C1B94
+0x0C1B9C	0x0C1B9E	instrucao_remontada	continuação de 0x0C1B98
+0x0C1B9E	0x0C1BA0	instrucao_remontada	continuação de 0x0C1B9C
+0x0C1BA0	0x0C1BA2	instrucao_remontada	continuação de 0x0C1B9E
+0x0C1BA2	0x0C1BA6	instrucao_remontada	continuação de 0x0C1BA0
+0x0C1BA6	0x0C1BA8	instrucao_remontada	continuação de 0x0C1BA2
+0x0C1BA8	0x0C1BAA	instrucao_remontada	continuação de 0x0C1BA6
+0x0C1BAA	0x0C1BAC	instrucao_remontada	continuação de 0x0C1BA8
+0x0C1BAC	0x0C1BAE	instrucao_remontada	continuação de 0x0C1BAA
+0x0C1BAE	0x0C1BB0	instrucao_remontada	continuação de 0x0C1BAC
+0x0C1BB0	0x0C1BB2	instrucao_remontada	continuação de 0x0C1BAE
+0x0C1BB2	0x0C1BB6	instrucao_remontada	continuação de 0x0C1BB0
+0x0C1BB6	0x0C1BBC	instrucao_remontada	continuação de 0x0C1BB2
+0x0C1BBC	0x0C1BBE	instrucao_remontada	LEA em $0C1BB2 carrega a continuação em A6 antes de BRA.L
+0x0C1BBE	0x0C1BC2	instrucao_remontada	continuação de 0x0C1BBC
+0x0C1BC2	0x0C1BC4	instrucao_remontada	continuação de 0x0C1BBE
+0x0C1BC4	0x0C1BC6	instrucao_remontada	continuação de 0x0C1BC2
+0x0C1BC6	0x0C1BC8	instrucao_remontada	fluxo direto de 0x0C1BA6
+0x0C1BC8	0x0C1BCA	instrucao_remontada	continuação de 0x0C1BC6
+0x0C1BCA	0x0C1BCE	instrucao_remontada	continuação de 0x0C1BC8
+0x0C1BCE	0x0C1BD4	instrucao_remontada	continuação de 0x0C1BCA
+0x0C1BD4	0x0C1BD8	instrucao_remontada	LEA em $0C1BCA carrega a continuação em A6 antes de BRA.L
+0x0C1BD8	0x0C1BDC	instrucao_remontada	continuação de 0x0C1BD4
+0x0C1BDC	0x0C1BE0	instrucao_remontada	continuação de 0x0C1BD8
+0x0C1BE0	0x0C1BE4	instrucao_remontada	continuação de 0x0C1BDC
+0x0C1BE4	0x0C1BE8	instrucao_remontada	continuação de 0x0C1BE0
+0x0C1BE8	0x0C1BEC	instrucao_remontada	continuação de 0x0C1BE4
+0x0C1BEC	0x0C1BF2	instrucao_remontada	continuação de 0x0C1BE8
+0x0C1BF2	0x0C1BF6	instrucao_remontada	continuação de 0x0C1BEC
+0x0C1BF6	0x0C1BFC	instrucao_remontada	continuação de 0x0C1BF2
+0x0C1BFC	0x0C1C00	instrucao_remontada	continuação de 0x0C1BF6
+0x0C1C00	0x0C1C02	instrucao_remontada	continuação de 0x0C1BFC
+0x0C1C02	0x0C1C06	instrucao_remontada	continuação de 0x0C1C00
+0x0C1C06	0x0C1C0C	instrucao_remontada	continuação de 0x0C1C02
+0x0C1C0C	0x0C1C12	instrucao_remontada	LEA em $0C1C02 carrega a continuação em A6 antes de BRA.L
+0x0C1C12	0x0C1C16	instrucao_remontada	continuação de 0x0C1C0C
+0x0C1C16	0x0C1C1C	instrucao_remontada	continuação de 0x0C1C12
+0x0C1C1C	0x0C1C1E	instrucao_remontada	LEA em $0C1C12 carrega a continuação em A6 antes de BRA.L
+0x0C1C1E	0x0C1C24	instrucao_remontada	continuação de 0x0C1C1C
+0x0C1C24	0x0C1C26	instrucao_remontada	continuação de 0x0C1C1E
+0x0C1C26	0x0C1C28	instrucao_remontada	continuação de 0x0C1C24
+0x0C1C28	0x0C1C2C	instrucao_remontada	continuação de 0x0C1C26
+0x0C1C2C	0x0C1C2E	instrucao_remontada	continuação de 0x0C1C28
+0x0C1C2E	0x0C1C34	instrucao_remontada	fluxo direto de 0x0C1C24
+0x0C1C34	0x0C1C36	instrucao_remontada	continuação de 0x0C1C2E
+0x0C1C36	0x0C1C38	instrucao_remontada	continuação de 0x0C1C34
+0x0C1C38	0x0C1C3A	instrucao_remontada	continuação de 0x0C1C36
+0x0C1C3A	0x0C1C3E	instrucao_remontada	continuação de 0x0C1C38
+0x0C1C3E	0x0C1C44	instrucao_remontada	continuação de 0x0C1C3A
+0x0C1C44	0x0C1C46	instrucao_remontada	LEA em $0C1C3A carrega a continuação em A6 antes de BRA.L
+0x0C490E	0x0C4946	tabela	$0C4900 duplica D2 baixo, $0C4904 lê word indexada e $0C490A soma offset à base. 28 offsets iguais apontam para $0C4B12. A word zero seguinte permanece sem classificação.
+0x0C48FA	0x0C48FC	instrucao_remontada	LEA em $0C48F0 instala continuação de BRA.L em $0C48F4
+0x0C48FC	0x0C4900	instrucao_remontada	continuação de 0x0C48FA
+0x0C4900	0x0C4902	instrucao_remontada	continuação de 0x0C48FC
+0x0C4902	0x0C4904	instrucao_remontada	continuação de 0x0C4900
+0x0C4904	0x0C4908	instrucao_remontada	continuação de 0x0C4902
+0x0C4908	0x0C490A	instrucao_remontada	continuação de 0x0C4904
+0x0C490A	0x0C490E	instrucao_remontada	continuação de 0x0C4908
+0x0C4B04	0x0C4B06	instrucao_remontada	fluxo direto de 0x0C4B2A
+0x0C4B06	0x0C4B08	instrucao_remontada	continuação de 0x0C4B04
+0x0C4B08	0x0C4B0A	instrucao_remontada	continuação de 0x0C4B06
+0x0C4B0A	0x0C4B0C	instrucao_remontada	continuação de 0x0C4B08
+0x0C4B0C	0x0C4B0E	instrucao_remontada	continuação de 0x0C4B0A
+0x0C4B0E	0x0C4B10	instrucao_remontada	continuação de 0x0C4B0C
+0x0C4B10	0x0C4B12	instrucao_remontada	continuação de 0x0C4B0E
+0x0C4B12	0x0C4B14	instrucao_remontada	Entrada da tabela $0C490E, JMP indexado em $0C490A
+0x0C4B14	0x0C4B16	instrucao_remontada	continuação de 0x0C4B12
+0x0C4B16	0x0C4B18	instrucao_remontada	continuação de 0x0C4B14
+0x0C4B18	0x0C4B1A	instrucao_remontada	continuação de 0x0C4B16
+0x0C4B1A	0x0C4B1C	instrucao_remontada	continuação de 0x0C4B18
+0x0C4B1C	0x0C4B1E	instrucao_remontada	continuação de 0x0C4B1A
+0x0C4B1E	0x0C4B20	instrucao_remontada	continuação de 0x0C4B1C
+0x0C4B20	0x0C4B22	instrucao_remontada	continuação de 0x0C4B1E
+0x0C4B22	0x0C4B24	instrucao_remontada	continuação de 0x0C4B20
+0x0C4B24	0x0C4B26	instrucao_remontada	continuação de 0x0C4B22
+0x0C4B26	0x0C4B2A	instrucao_remontada	continuação de 0x0C4B24
+0x0C4B2A	0x0C4B2C	instrucao_remontada	continuação de 0x0C4B26
+0x0C4B2C	0x0C4B2E	instrucao_remontada	LEA em $0C4B26 carrega a continuação em A6 antes de BRA.L
+0x0C4B2E	0x0C4B30	instrucao_remontada	continuação de 0x0C4B2C
+0x0C4B30	0x0C4B32	instrucao_remontada	continuação de 0x0C4B2E
+0x0C4B32	0x0C4B34	instrucao_remontada	fluxo direto de 0x0C4B24
+0x0C4B34	0x0C4B36	instrucao_remontada	continuação de 0x0C4B32
+0x0C4B36	0x0C4B38	instrucao_remontada	continuação de 0x0C4B34
+0x0C4B38	0x0C4B3A	instrucao_remontada	continuação de 0x0C4B36
+0x0C4B3A	0x0C4B3C	instrucao_remontada	continuação de 0x0C4B38
+0x0C4B3C	0x0C4B3E	instrucao_remontada	continuação de 0x0C4B3A

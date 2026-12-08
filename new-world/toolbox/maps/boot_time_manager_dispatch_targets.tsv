@@ -1,0 +1,5 @@
+selector	table_slot	target	evidence
+8	0x00D3AC	0x00D44E	decrementa o campo de três bits em $0208 se maior que zero
+9	0x00D3B0	0x00D45A	incrementa o campo de três bits em $0208 se menor que sete
+10	0x00D3B4	0x00D3E8	lê o valor por $00D578 e reduz em passos de 4 com pisos 54 ou 86
+11	0x00D3B8	0x00D42C	lê o valor por $00D578 e aumenta em passos de 4 com teto 255

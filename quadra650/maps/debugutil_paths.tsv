@@ -1,0 +1,20 @@
+start	end_exclusive	classification	evidence
+0x00A110	0x00A114	instrucao_remontada	destino de DEBUGUTIL: tabela $00A108 e JMP $00A0FE
+0x00A114	0x00A116	instrucao_remontada	fallthrough from 0x00a110
+0x00A116	0x00A118	instrucao_remontada	destino de DEBUGUTIL: tabela $00A108 e JMP $00A0FE
+0x00A118	0x00A11A	instrucao_remontada	fallthrough from 0x00a116
+0x00A11A	0x00A11C	instrucao_remontada	destino de DEBUGUTIL: tabela $00A108 e JMP $00A0FE
+0x00A11C	0x00A11E	instrucao_remontada	fallthrough from 0x00a11a
+0x00A11E	0x00A120	instrucao_remontada	destino de DEBUGUTIL: tabela $00A108 e JMP $00A0FE
+0x00A120	0x00A124	instrucao_remontada	fallthrough from 0x00a11e
+0x00A124	0x00A128	instrucao_remontada	fallthrough from 0x00a120
+0x00A128	0x00A12C	instrucao_remontada	fallthrough from 0x00a124
+0x00A12C	0x00A130	instrucao_remontada	fallthrough from 0x00a128
+0x00A130	0x00A132	instrucao_remontada	fallthrough from 0x00a12c
+0x00A132	0x00A134	instrucao_remontada	fallthrough from 0x00a130
+0x00A134	0x00A136	instrucao_remontada	fallthrough from 0x00a132
+0x00A136	0x00A13A	instrucao_remontada	fallthrough from 0x00a134
+0x00A13A	0x00A13C	instrucao_remontada	fallthrough from 0x00a136
+0x00A13C	0x00A13E	instrucao_remontada	fallthrough from 0x00a13a
+0x00A104	0x00A110	tabela_de_despacho	Limite 3 lido por CMP.L em $00A0F4 e quatro offsets usados pelo JMP $00A0FE
+0x00A13E	0x00A14C	zeros	Quatorze bytes zero após RTS e antes da sequência de zeros adjacente

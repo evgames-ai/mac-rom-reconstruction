@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x0B70D2	0x0B72D4	tabela	LEA em 0x0B709E retorna base quando o seletor calculado vale 1; extensão física de 514 bytes até a próxima tabela ou código
+0x0B72D4	0x0B74D6	tabela	LEA em 0x0B70A8 retorna base quando o seletor calculado vale 2; extensão física de 514 bytes até a próxima tabela ou código
+0x0B74D6	0x0B76D8	tabela	LEA em 0x0B70B2 retorna base quando o seletor calculado vale 3; extensão física de 514 bytes até a próxima tabela ou código
+0x0B76D8	0x0B78DA	tabela	LEA em 0x0B70BC retorna base quando o seletor calculado vale 25; extensão física de 514 bytes até a próxima tabela ou código

@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x030A18	0x030A28	tabela	PATEXPAND. Leituras $0309CE e $0309D6 usam respectivamente nibbles alto e baixo. Cada bit replica para o par 00 ou 11. O teste em $0309AA escolhe esse caso para valor 2 no dispositivo.
+0x030A28	0x030A38	tabela	PATEXPAND. Leituras $0309FA e $030A02 usam nibbles alto e baixo. Cada bit se expande para 00 ou 01. Caminho escolhido pelo teste de −2 em $0309A4.
+0x0330CC	0x0330EC	tabela	PUTGRAY. $0330A0–$0330B6 calcula soma ponderada RGB e usa seus três bits altos como índice. $0330B8–$0330C6 lê a longword do padrão e a grava duas vezes, produzindo o padrão monocromático de 8 × 8.
+0x03CC32	0x03CC3E	zeros	GETCTABLE. Entre RTD em $03CC2E e a base procurada em $03CC72.
+0x03CC3E	0x03CC50	tabela	GETCTABLE. GETCTABLE em $03CD98–$03CDB0 admite os índices 1, 2, 4 e 8 para IDs $21, $22, $24 e $28. Lê word em $03CC76, replica em longword e decrementa os componentes de branco até o preto em $03CCAA–$03CCB0.

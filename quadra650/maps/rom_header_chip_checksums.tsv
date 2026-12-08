@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x00002E	0x000030	estrutura	ROMLOC em $2E no mapa MPW da Quadra 800 e na estrutura StartInit.a documentada por mac_rom. Ambos os bytes valem zero nesta imagem.
+0x000030	0x000040	tabela	As quatro longwords coincidem exatamente com as somas de bytes nos endereços módulo quatro 0, 1, 2 e 3 após zerar $000000–$000003 e $000030–$00003F antes da soma.
+0x000012	0x00001A	estrutura	Os campos de release e offset da tabela para sistemas externos constam no layout StartInit.a citado em mac_rom/se/boot/vectors.s. O segundo long aponta a $000044, início da tabela de offsets de entrada. O significado dos subcampos do release não foi confirmado.
+0x000012	0x000014	estrutura	O Test Manager lê a primeira word do campo release. LEA $0B9ED0 e $0B9ED6 calculam $000012, MOVE.W $0B9EDA carrega $23F2 e $0BA140 recebe o parâmetro.

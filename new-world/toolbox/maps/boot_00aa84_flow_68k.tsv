@@ -1,0 +1,5 @@
+instruction	destination	decoded_operand	status
+0x00AA82	0x00AA84	selector fallthrough via return from trap A085	novo destino
+0x00AA9E	0x00AAC2	beq.b $aac2	novo destino
+0x00AAA6	0x014980	bsr.l $14980	destino já mapeado
+0x00AABC	0x0149A0	bsr.l $149a0	destino já mapeado

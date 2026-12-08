@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x058100	0x058300	tabela	attx 1, 128 entradas de 4 bytes: expansao exata de sete bits em campos de 4 bits, deslocamento de 0 bits; igual ao prefixo da tabela QuickDraw TABLE4 em $038AE8
+0x058300	0x058500	tabela	attx 1, 128 entradas de 4 bytes: complemento de expansao exata de sete bits em campos de 4 bits, deslocamento de 0 bits
+0x058500	0x058900	tabela	attx 1, 128 entradas de 8 bytes: expansao exata de sete bits em campos de 8 bits, deslocamento de 8 bits
+0x058900	0x058D00	tabela	attx 1, 128 entradas de 8 bytes: complemento de expansao exata de sete bits em campos de 8 bits, deslocamento de 8 bits
+0x058D00	0x059100	tabela	attx 1, 128 entradas de 8 bytes: expansao exata de sete bits em campos de 8 bits, deslocamento de 0 bits
+0x059100	0x059500	tabela	attx 1, 128 entradas de 8 bytes: complemento de expansao exata de sete bits em campos de 8 bits, deslocamento de 0 bits

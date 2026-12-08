@@ -1,0 +1,451 @@
+start	end_exclusive	classification	evidence
+0x050562	0x05056A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x03C; entrada inicial da tabela em 0x005E8C. Chamador local em aberto.
+0x05056A	0x05056C	instrucao_remontada	Queda do fluxo de 0x050562 (move).
+0x05074E	0x050756	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x04C; entrada inicial da tabela em 0x005E9C. Chamador local em aberto.
+0x050756	0x050758	instrucao_remontada	Queda do fluxo de 0x05074E (move).
+0x0507F8	0x050800	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x008; entrada inicial da tabela em 0x005E58. Chamador local em aberto.
+0x050800	0x050802	instrucao_remontada	Queda do fluxo de 0x0507F8 (move).
+0x050874	0x05087C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x00C; entrada inicial da tabela em 0x005E5C. Chamador local em aberto.
+0x05087C	0x05087E	instrucao_remontada	Queda do fluxo de 0x050874 (move).
+0x0508B8	0x0508C0	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x010; entrada inicial da tabela em 0x005E60. Chamador local em aberto.
+0x0508C0	0x0508C2	instrucao_remontada	Queda do fluxo de 0x0508B8 (move).
+0x05149A	0x0514A2	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x01C; entrada inicial da tabela em 0x005E6C. Chamador local em aberto.
+0x0514A2	0x0514A4	instrucao_remontada	Queda do fluxo de 0x05149A (move).
+0x051EE0	0x051EE4	instrucao_remontada	Vetor de inicialização da ROM 0x005E70, índice 0x020, instala destino inicial 0x051EE0 em tabela de low memory.
+0x051EE4	0x051EE8	instrucao_remontada	Queda do fluxo de 0x051EE0 (link).
+0x051EE8	0x051EEC	instrucao_remontada	Queda do fluxo de 0x051EE4 (movem).
+0x051EEC	0x051EF0	instrucao_remontada	Queda do fluxo de 0x051EE8 (lea).
+0x051EF0	0x051EF4	instrucao_remontada	Queda do fluxo de 0x051EEC (move).
+0x051EF4	0x051EF6	instrucao_remontada	Queda do fluxo de 0x051EF0 (tst).
+0x051EF6	0x051EF8	instrucao_remontada	Queda do fluxo de 0x051EF4 (seq).
+0x051EF8	0x051EFA	instrucao_remontada	Queda do fluxo de 0x051EF6 (neg).
+0x0525E6	0x0525EE	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x09C; entrada inicial da tabela em 0x005EEC. Chamador local em aberto.
+0x0525EE	0x0525F0	instrucao_remontada	Queda do fluxo de 0x0525E6 (move).
+0x05536A	0x055372	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x054; entrada inicial da tabela em 0x005EA4. Chamador local em aberto.
+0x055372	0x055374	instrucao_remontada	Queda do fluxo de 0x05536A (move).
+0x055374	0x055380	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x0553EA	0x0553F2	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x058; entrada inicial da tabela em 0x005EA8. Chamador local em aberto.
+0x0553F2	0x0553F4	instrucao_remontada	Queda do fluxo de 0x0553EA (move).
+0x0554CE	0x0554D6	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x060; entrada inicial da tabela em 0x005EB0. Chamador local em aberto.
+0x0554D6	0x0554D8	instrucao_remontada	Queda do fluxo de 0x0554CE (move).
+0x05553E	0x055546	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x064; entrada inicial da tabela em 0x005EB4. Chamador local em aberto.
+0x055546	0x055548	instrucao_remontada	Queda do fluxo de 0x05553E (move).
+0x055628	0x055630	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x06C; entrada inicial da tabela em 0x005EBC. Chamador local em aberto.
+0x055630	0x055632	instrucao_remontada	Queda do fluxo de 0x055628 (move).
+0x0556A8	0x0556B0	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x070; entrada inicial da tabela em 0x005EC0. Chamador local em aberto.
+0x0556B0	0x0556B2	instrucao_remontada	Queda do fluxo de 0x0556A8 (move).
+0x055728	0x055730	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x074; entrada inicial da tabela em 0x005EC4. Chamador local em aberto.
+0x055730	0x055732	instrucao_remontada	Queda do fluxo de 0x055728 (move).
+0x05582C	0x055834	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x07C; entrada inicial da tabela em 0x005ECC. Chamador local em aberto.
+0x055834	0x055836	instrucao_remontada	Queda do fluxo de 0x05582C (move).
+0x0558A8	0x0558B0	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x080; entrada inicial da tabela em 0x005ED0. Chamador local em aberto.
+0x0558B0	0x0558B2	instrucao_remontada	Queda do fluxo de 0x0558A8 (move).
+0x05598C	0x055994	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x084; entrada inicial da tabela em 0x005ED4. Chamador local em aberto.
+0x055994	0x055996	instrucao_remontada	Queda do fluxo de 0x05598C (move).
+0x055A8C	0x055A94	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x088; entrada inicial da tabela em 0x005ED8. Chamador local em aberto.
+0x055A94	0x055A96	instrucao_remontada	Queda do fluxo de 0x055A8C (move).
+0x055B80	0x055B88	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x08C; entrada inicial da tabela em 0x005EDC. Chamador local em aberto.
+0x055B88	0x055B8A	instrucao_remontada	Queda do fluxo de 0x055B80 (move).
+0x055D4A	0x055D54	tabela	Cinco deslocamentos de 16 bits consumidos pelo despacho em 0x055D46; base de destinos 0x055D48.
+0x055D54	0x055D58	instrucao_remontada	Seletor 1 de JMP 0x055D46, deslocamento em 0x055D4C, base 0x055D48.
+0x055D58	0x055D5C	instrucao_remontada	Queda do fluxo de 0x055D54 (move).
+0x055E18	0x055E20	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x090; entrada inicial da tabela em 0x005EE0. Chamador local em aberto.
+0x055E20	0x055E22	instrucao_remontada	Queda do fluxo de 0x055E18 (move).
+0x055ED0	0x055ED4	instrucao_remontada	Vetor de inicialização da ROM 0x005EE4, índice 0x094, instala destino inicial 0x055ED0 em tabela de low memory.
+0x055ED4	0x055ED8	instrucao_remontada	Queda do fluxo de 0x055ED0 (link).
+0x055ED8	0x055EDC	instrucao_remontada	Queda do fluxo de 0x055ED4 (movem).
+0x055EDC	0x055EE0	instrucao_remontada	Queda do fluxo de 0x055ED8 (lea).
+0x055EE0	0x055EE2	instrucao_remontada	Queda do fluxo de 0x055EDC (move).
+0x055EE2	0x055EE6	instrucao_remontada	Queda do fluxo de 0x055EE0 (subq).
+0x055EE6	0x055EEA	instrucao_remontada	Queda do fluxo de 0x055EE2 (pea).
+0x055EEA	0x055EEC	instrucao_remontada	Queda do fluxo de 0x055EE6 (jsr).
+0x055EEC	0x055EEE	instrucao_remontada	Queda do fluxo de 0x055EEA (move).
+0x055EEE	0x055EF4	instrucao_remontada	Queda do fluxo de 0x055EEC (beq).
+0x055EF4	0x055EF8	instrucao_remontada	Queda do fluxo de 0x055EEE (move).
+0x055EF8	0x055EFC	instrucao_remontada	Destino direto de 0x055EEC (beq).
+0x055EFC	0x055F00	instrucao_remontada	Queda do fluxo de 0x055EF8 (pea).
+0x055F00	0x055F02	instrucao_remontada	Queda do fluxo de 0x055EFC (jsr).
+0x055F02	0x055F06	instrucao_remontada	Queda do fluxo de 0x055F00 (addq).
+0x055F06	0x055F08	instrucao_remontada	Queda do fluxo de 0x055F02 (move).
+0x055F08	0x055F0C	instrucao_remontada	Queda do fluxo de 0x055F06 (move).
+0x055F0C	0x055F0E	instrucao_remontada	Queda do fluxo de 0x055F08 (jsr).
+0x055F0E	0x055F10	instrucao_remontada	Queda do fluxo de 0x055F0C (move).
+0x05613A	0x056142	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x094; entrada inicial da tabela em 0x005EE4. Chamador local em aberto.
+0x056142	0x056144	instrucao_remontada	Queda do fluxo de 0x05613A (move).
+0x056C04	0x056C0C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2034+0x004; entrada inicial da tabela em 0x0044E4. Chamador local em aberto.
+0x056C0C	0x056C0E	instrucao_remontada	Queda do fluxo de 0x056C04 (move).
+0x056C0E	0x056C10	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x057A42	0x057A4A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x17C; entrada inicial da tabela em 0x00571C. Chamador local em aberto.
+0x057AB0	0x057AB8	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x194; entrada inicial da tabela em 0x005734. Chamador local em aberto.
+0x057AE0	0x057AE8	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x190; entrada inicial da tabela em 0x005730. Chamador local em aberto.
+0x057B12	0x057B1A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1A4; entrada inicial da tabela em 0x005744. Chamador local em aberto.
+0x057B6E	0x057B76	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1A0; entrada inicial da tabela em 0x005740. Chamador local em aberto.
+0x057C70	0x057C78	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x148; entrada inicial da tabela em 0x0056E8. Chamador local em aberto.
+0x057EFC	0x057F04	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x13C; entrada inicial da tabela em 0x0056DC. Chamador local em aberto.
+0x058070	0x058078	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x15C; entrada inicial da tabela em 0x0056FC. Chamador local em aberto.
+0x0580A0	0x0580A8	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x134; entrada inicial da tabela em 0x0056D4. Chamador local em aberto.
+0x058372	0x05837A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x154; entrada inicial da tabela em 0x0056F4. Chamador local em aberto.
+0x058448	0x058450	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x164; entrada inicial da tabela em 0x005704. Chamador local em aberto.
+0x058450	0x058452	instrucao_remontada	Queda do fluxo de 0x058448 (move).
+0x0585C2	0x0585CA	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x144; entrada inicial da tabela em 0x0056E4. Chamador local em aberto.
+0x0585CA	0x0585CC	instrucao_remontada	Queda do fluxo de 0x0585C2 (move).
+0x0585CC	0x0585D0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x058658	0x058660	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x150; entrada inicial da tabela em 0x0056F0. Chamador local em aberto.
+0x058660	0x058662	instrucao_remontada	Queda do fluxo de 0x058658 (move).
+0x05868C	0x058694	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x170; entrada inicial da tabela em 0x005710. Chamador local em aberto.
+0x058734	0x05873C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x160; entrada inicial da tabela em 0x005700. Chamador local em aberto.
+0x0588AC	0x0588B4	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x168; entrada inicial da tabela em 0x005708. Chamador local em aberto.
+0x058920	0x058928	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1B4; entrada inicial da tabela em 0x005754. Chamador local em aberto.
+0x058980	0x058988	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1B8; entrada inicial da tabela em 0x005758. Chamador local em aberto.
+0x0589EA	0x0589F2	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1BC; entrada inicial da tabela em 0x00575C. Chamador local em aberto.
+0x058A5A	0x058A62	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1C0; entrada inicial da tabela em 0x005760. Chamador local em aberto.
+0x059FC4	0x059FCC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x0A8; entrada inicial da tabela em 0x005648. Chamador local em aberto.
+0x05A36A	0x05A372	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1E4; entrada inicial da tabela em 0x005784. Chamador local em aberto.
+0x05A408	0x05A410	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x1E8; entrada inicial da tabela em 0x005788. Chamador local em aberto.
+0x05A482	0x05A48A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x110; entrada inicial da tabela em 0x0056B0. Chamador local em aberto.
+0x05A72E	0x05A736	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x0A4; entrada inicial da tabela em 0x005644. Chamador local em aberto.
+0x05A99C	0x05A9A4	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2070+0x048; entrada inicial da tabela em 0x0055E8. Chamador local em aberto.
+0x05DC72	0x05DC78	tabela	Três últimas entradas da tabela com quatro deslocamentos de 16 bits consumida em 0x05DC6C; base de destinos 0x05DC70.
+0x05DC78	0x05DC7A	instrucao_remontada	Seletor 0 de JMP 0x05DC6C, deslocamento em 0x05DC70, base 0x05DC70.
+0x05DC7A	0x05DC7C	instrucao_remontada	Queda do fluxo de 0x05DC78 (subq).
+0x05DC7C	0x05DC80	instrucao_remontada	Queda do fluxo de 0x05DC7A (move).
+0x05DC80	0x05DC84	instrucao_remontada	Queda do fluxo de 0x05DC7C (pea).
+0x05DCAE	0x05DCB0	instrucao_remontada	Seletor 3 de JMP 0x05DC6C, deslocamento em 0x05DC76, base 0x05DC70.
+0x05DCD6	0x05DCE6	tabela	Quatro deslocamentos de 32 bits consumidos pelo JMP em 0x05DCC0; base de destinos 0x05DCD6.
+0x05DD88	0x05DDAA	tabela	Mapa de códigos de teclado; 0x05DD6C lê 0x021E, LEA de 0x05DD70 estabelece base e 0x05DD76 lê bytes até achar valor ou sentinela zero.
+0x05E704	0x05E70C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2010+0x06C; entrada inicial da tabela em 0x00393C. Chamador local em aberto.
+0x05E78E	0x05E790	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x05E790	0x05E794	instrucao_remontada	Vetor de inicialização da ROM 0x0039DC, índice 0x10C, instala destino inicial 0x05E790 em tabela de low memory.
+0x05E794	0x05E798	instrucao_remontada	Queda do fluxo de 0x05E790 (link).
+0x05E798	0x05E79C	instrucao_remontada	Queda do fluxo de 0x05E794 (movem).
+0x05E79C	0x05E7A0	instrucao_remontada	Queda do fluxo de 0x05E798 (move).
+0x05E7A0	0x05E7A4	instrucao_remontada	Queda do fluxo de 0x05E79C (move).
+0x05E7A4	0x05E7A6	instrucao_remontada	Queda do fluxo de 0x05E7A0 (move).
+0x05E7A6	0x05E7AA	instrucao_remontada	Queda do fluxo de 0x05E7A4 (moveq).
+0x05E7AA	0x05E7AE	instrucao_remontada	Queda do fluxo de 0x05E7A6 (move).
+0x05EB44	0x05EB4C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2010+0x0FC; entrada inicial da tabela em 0x0039CC. Chamador local em aberto.
+0x05EB4C	0x05EB4E	instrucao_remontada	Queda do fluxo de 0x05EB44 (move).
+0x05EB74	0x05EB7C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2010+0x100; entrada inicial da tabela em 0x0039D0. Chamador local em aberto.
+0x05EB7C	0x05EB7E	instrucao_remontada	Queda do fluxo de 0x05EB74 (move).
+0x05EBFE	0x05EC06	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2010+0x104; entrada inicial da tabela em 0x0039D4. Chamador local em aberto.
+0x05EC06	0x05EC08	instrucao_remontada	Queda do fluxo de 0x05EBFE (move).
+0x05ED06	0x05ED10	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x05ED10	0x05ED14	instrucao_remontada	Vetor de inicialização da ROM 0x004528, índice 0x008, instala destino inicial 0x05ED10 em tabela de low memory.
+0x05EDB2	0x05EDBA	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x010; entrada inicial da tabela em 0x004530. Chamador local em aberto.
+0x05EDE4	0x05EDEC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x01C; entrada inicial da tabela em 0x00453C. Chamador local em aberto.
+0x05EF08	0x05EF10	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x044; entrada inicial da tabela em 0x004564. Chamador local em aberto.
+0x05EF3A	0x05EF42	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x048; entrada inicial da tabela em 0x004568. Chamador local em aberto.
+0x05EFFC	0x05F004	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x054; entrada inicial da tabela em 0x004574. Chamador local em aberto.
+0x05F04A	0x05F052	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2038+0x068; entrada inicial da tabela em 0x004588. Chamador local em aberto.
+0x062D40	0x062D44	instrucao_remontada	Vetor de inicialização da ROM 0x0058D8, índice 0x138, instala destino inicial 0x062D40 em tabela de low memory.
+0x062D44	0x062D4C	instrucao_remontada	Queda do fluxo de 0x062D40 (movea).
+0x062D4C	0x062D54	instrucao_remontada	Queda do fluxo de 0x062D44 (move).
+0x06E9B0	0x06E9B8	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2084+0x0EC; entrada inicial da tabela em 0x005ACC. Chamador local em aberto.
+0x06ECB0	0x06ECB2	instrucao_remontada	Vetor de inicialização da ROM 0x005AF8, índice 0x118, instala destino inicial 0x06ECB0 em tabela de low memory.
+0x06F094	0x06F0A0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x06F0A0	0x06F0A4	instrucao_remontada	Vetor de inicialização da ROM 0x005B18, índice 0x138, instala destino inicial 0x06F0A0 em tabela de low memory.
+0x06F0A4	0x06F0A8	instrucao_remontada	Queda do fluxo de 0x06F0A0 (movem).
+0x06F0A8	0x06F0AC	instrucao_remontada	Queda do fluxo de 0x06F0A4 (movea).
+0x06F0AC	0x06F0AE	instrucao_remontada	Queda do fluxo de 0x06F0A8 (bsr).
+0x06F0AE	0x06F0B0	instrucao_remontada	Queda do fluxo de 0x06F0AC (bsr).
+0x06F0B0	0x06F0B4	instrucao_remontada	Queda do fluxo de 0x06F0AE (subq).
+0x06F0B4	0x06F0B6	instrucao_remontada	Queda do fluxo de 0x06F0B0 (jsr).
+0x06F0B6	0x06F0B8	instrucao_remontada	Queda do fluxo de 0x06F0B4 (move).
+0x06F0B8	0x06F0BA	trap_line_a	Queda do fluxo de 0x06F0B6 (clr).
+0x06F0BA	0x06F0BC	instrucao_remontada	Queda do fluxo de 0x06F0B8 (trap).
+0x06F0BC	0x06F0BE	trap_line_a	Queda do fluxo de 0x06F0BA (move).
+0x06F0BE	0x06F0C0	instrucao_remontada	Queda do fluxo de 0x06F0BC (trap).
+0x06F0C0	0x06F0C4	instrucao_remontada	Queda do fluxo de 0x06F0BE (moveq).
+0x06F380	0x06F382	instrucao_remontada	Vetor de inicialização da ROM 0x005B2C, índice 0x14C, instala destino inicial 0x06F380 em tabela de low memory.
+0x06F382	0x06F384	instrucao_remontada	Queda do fluxo de 0x06F380 (move).
+0x06F384	0x06F386	instrucao_remontada	Queda do fluxo de 0x06F382 (subq).
+0x06F386	0x06F388	instrucao_remontada	Queda do fluxo de 0x06F384 (move).
+0x06F388	0x06F38C	instrucao_remontada	Queda do fluxo de 0x06F386 (subq).
+0x06F38C	0x06F38E	instrucao_remontada	Queda do fluxo de 0x06F388 (move).
+0x06F38E	0x06F392	instrucao_remontada	Queda do fluxo de 0x06F38C (movea).
+0x06F612	0x06F620	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x06F620	0x06F624	instrucao_remontada	Vetor de inicialização da ROM 0x005B38, índice 0x158, instala destino inicial 0x06F620 em tabela de low memory.
+0x06F624	0x06F626	instrucao_remontada	Queda do fluxo de 0x06F620 (movem).
+0x06F626	0x06F628	instrucao_remontada	Queda do fluxo de 0x06F624 (moveq).
+0x06F628	0x06F62A	instrucao_remontada	Queda do fluxo de 0x06F626 (moveq).
+0x06F850	0x06F852	instrucao_remontada	Vetor de inicialização da ROM 0x005B50, índice 0x170, instala destino inicial 0x06F850 em tabela de low memory.
+0x06F852	0x06F854	instrucao_remontada	Queda do fluxo de 0x06F850 (moveq).
+0x06F854	0x06F856	instrucao_remontada	Queda do fluxo de 0x06F852 (moveq).
+0x06F856	0x06F85A	instrucao_remontada	Queda do fluxo de 0x06F854 (move).
+0x06F85A	0x06F85C	instrucao_remontada	Queda do fluxo de 0x06F856 (bsr).
+0x06F874	0x06F876	instrucao_remontada	Vetor de inicialização da ROM 0x005B54, índice 0x174, instala destino inicial 0x06F874 em tabela de low memory.
+0x06F876	0x06F87A	instrucao_remontada	Queda do fluxo de 0x06F874 (subq).
+0x06F99C	0x06F9A0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x06F9A0	0x06F9A4	instrucao_remontada	Vetor de inicialização da ROM 0x005B64, índice 0x184, instala destino inicial 0x06F9A0 em tabela de low memory.
+0x06FFD6	0x06FFE0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x06FFE0	0x06FFE2	instrucao_remontada	Vetor de inicialização da ROM 0x005B78, índice 0x198, instala destino inicial 0x06FFE0 em tabela de low memory.
+0x06FFE2	0x06FFE4	instrucao_remontada	Queda do fluxo de 0x06FFE0 (move).
+0x06FFE4	0x06FFE6	instrucao_remontada	Queda do fluxo de 0x06FFE2 (moveq).
+0x06FFE6	0x06FFEA	instrucao_remontada	Queda do fluxo de 0x06FFE4 (move).
+0x06FFF8	0x070000	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x070000	0x070004	instrucao_remontada	Vetor de inicialização da ROM 0x005B7C, índice 0x19C, instala destino inicial 0x070000 em tabela de low memory.
+0x070004	0x070006	instrucao_remontada	Queda do fluxo de 0x070000 (move).
+0x070006	0x070008	instrucao_remontada	Queda do fluxo de 0x070004 (subq).
+0x070008	0x07000A	trap_line_a	Queda do fluxo de 0x070006 (move).
+0x07000A	0x07000C	instrucao_remontada	Queda do fluxo de 0x070008 (trap).
+0x07000C	0x070010	instrucao_remontada	Queda do fluxo de 0x07000A (move).
+0x070062	0x070070	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x070070	0x070072	instrucao_remontada	Vetor de inicialização da ROM 0x005B80, índice 0x1A0, instala destino inicial 0x070070 em tabela de low memory.
+0x070072	0x070076	instrucao_remontada	Queda do fluxo de 0x070070 (subq).
+0x070076	0x070078	instrucao_remontada	Queda do fluxo de 0x070072 (move).
+0x070078	0x07007C	instrucao_remontada	Queda do fluxo de 0x070076 (move).
+0x07033E	0x070346	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2084+0x1AC; entrada inicial da tabela em 0x005B8C. Chamador local em aberto.
+0x0703BA	0x0703C0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x0703C0	0x0703C2	instrucao_remontada	Vetor de inicialização da ROM 0x005B94, índice 0x1B4, instala destino inicial 0x0703C0 em tabela de low memory.
+0x0703C2	0x0703C4	instrucao_remontada	Queda do fluxo de 0x0703C0 (movea).
+0x0703C4	0x0703C6	instrucao_remontada	Queda do fluxo de 0x0703C2 (move).
+0x0703C6	0x0703CA	instrucao_remontada	Queda do fluxo de 0x0703C4 (move).
+0x070408	0x070410	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x070410	0x070412	instrucao_remontada	Vetor de inicialização da ROM 0x005B9C, índice 0x1BC, instala destino inicial 0x070410 em tabela de low memory.
+0x070412	0x070416	instrucao_remontada	Queda do fluxo de 0x070410 (move).
+0x070416	0x07041A	instrucao_remontada	Queda do fluxo de 0x070412 (movea).
+0x072980	0x072982	instrucao_remontada	Vetor de inicialização da ROM 0x004744, índice 0x024, instala destino inicial 0x072980 em tabela de low memory.
+0x07357E	0x073580	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x073580	0x073582	instrucao_remontada	Vetor de inicialização da ROM 0x00474C, índice 0x02C, instala destino inicial 0x073580 em tabela de low memory.
+0x074B1C	0x074B20	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x074B20	0x074B22	instrucao_remontada	Vetor de inicialização da ROM 0x004790, índice 0x070, instala destino inicial 0x074B20 em tabela de low memory.
+0x074B22	0x074B24	trap_line_a	Queda do fluxo de 0x074B20 (moveq).
+0x075D8E	0x075D90	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x075D90	0x075D92	instrucao_remontada	Chamada direta de 0x075DF8 e rotina de remoção de lista integralmente idêntica a New World 0x010F20–0x010F68 e Quadra 0x009956–0x00999E.
+0x075D92	0x075D96	instrucao_remontada	Queda do fluxo de 0x075D90 (move).
+0x075D96	0x075D9A	instrucao_remontada	Queda do fluxo de 0x075D92 (movem).
+0x075D9A	0x075D9E	instrucao_remontada	Queda do fluxo de 0x075D96 (ori).
+0x075D9E	0x075DA0	instrucao_remontada	Queda do fluxo de 0x075D9A (movea).
+0x075DA0	0x075DA2	instrucao_remontada	Queda do fluxo de 0x075D9E (movea).
+0x075DA2	0x075DA4	instrucao_remontada	Queda do fluxo de 0x075DA0 (cmpa).
+0x075DA4	0x075DA6	instrucao_remontada	Queda do fluxo de 0x075DA2 (beq).
+0x075DA6	0x075DA8	instrucao_remontada	Queda do fluxo de 0x075DA4 (movea).
+0x075DA8	0x075DAC	instrucao_remontada	Queda do fluxo de 0x075DA6 (movea).
+0x075DAC	0x075DAE	instrucao_remontada	Queda do fluxo de 0x075DA8 (cmpa).
+0x075DAE	0x075DB0	instrucao_remontada	Queda do fluxo de 0x075DAC (bne).
+0x075DB0	0x075DB2	instrucao_remontada	Queda do fluxo de 0x075DAE (moveq).
+0x075DB2	0x075DB4	instrucao_remontada	Destino direto de 0x075DA2 (beq).
+0x075DB4	0x075DB6	instrucao_remontada	Queda do fluxo de 0x075DB2 (cmpa).
+0x075DB6	0x075DBA	instrucao_remontada	Queda do fluxo de 0x075DB4 (bne).
+0x075DBA	0x075DBC	instrucao_remontada	Queda do fluxo de 0x075DB6 (move).
+0x075DBC	0x075DC0	instrucao_remontada	Queda do fluxo de 0x075DBA (bne).
+0x075DC0	0x075DC2	instrucao_remontada	Destino direto de 0x075DBA (bne).
+0x075DC2	0x075DC6	instrucao_remontada	Queda do fluxo de 0x075DC0 (moveq).
+0x075DC6	0x075DC8	instrucao_remontada	Queda do fluxo de 0x075DC2 (movem).
+0x075DC8	0x075DCA	instrucao_remontada	Queda do fluxo de 0x075DC6 (move).
+0x075DCA	0x075DCC	instrucao_remontada	Destino direto de 0x075DB4 (bne).
+0x075DCC	0x075DD0	instrucao_remontada	Queda do fluxo de 0x075DCA (move).
+0x075DD0	0x075DD2	instrucao_remontada	Queda do fluxo de 0x075DCC (cmpa).
+0x075DD2	0x075DD6	instrucao_remontada	Queda do fluxo de 0x075DD0 (bne).
+0x075DD6	0x075DD8	instrucao_remontada	Queda do fluxo de 0x075DD2 (move).
+0x075DE0	0x075DE4	instrucao_remontada	Início antes do laço do callback em 0x075E08. Alvo de BNE de 0x075E3C. Origem externa em aberto.
+0x075DE4	0x075DE8	instrucao_remontada	Queda do fluxo de 0x075DE0 (movea).
+0x075DE8	0x075DEE	instrucao_remontada	Queda do fluxo de 0x075DE4 (movea).
+0x075DEE	0x075DF0	instrucao_remontada	Queda do fluxo de 0x075DE8 (bset).
+0x075DF0	0x075DF2	instrucao_remontada	Queda do fluxo de 0x075DEE (bne).
+0x075DF2	0x075DF4	instrucao_remontada	Destino direto de 0x075E1A (bne).
+0x075DF4	0x075DF8	instrucao_remontada	Queda do fluxo de 0x075DF2 (movea).
+0x075DF8	0x075DFC	instrucao_remontada	Queda do fluxo de 0x075DF4 (lea).
+0x075DFC	0x075E00	instrucao_remontada	Queda do fluxo de 0x075DF8 (jsr).
+0x075E00	0x075E04	instrucao_remontada	Queda do fluxo de 0x075DFC (movea).
+0x075E04	0x075E08	instrucao_remontada	Queda do fluxo de 0x075E00 (movea).
+0x075E08	0x075E0A	instrucao_remontada	Queda do fluxo de 0x075E04 (andi).
+0x075E0A	0x075E0E	instrucao_remontada	Queda do fluxo de 0x075E08 (jsr).
+0x075E0E	0x075E12	instrucao_remontada	Queda do fluxo de 0x075E0A (movea).
+0x075E12	0x075E16	instrucao_remontada	Destino direto de 0x075DF0 (bra).
+0x075E16	0x075E1A	instrucao_remontada	Queda do fluxo de 0x075E12 (ori).
+0x075E1A	0x075E1C	instrucao_remontada	Queda do fluxo de 0x075E16 (move).
+0x075E1C	0x075E22	instrucao_remontada	Queda do fluxo de 0x075E1A (bne).
+0x075E22	0x075E26	instrucao_remontada	Destino direto de 0x075DEE (bne).
+0x075E26	0x075E28	instrucao_remontada	Queda do fluxo de 0x075E22 (movea).
+0x075E28	0x075E2C	instrucao_remontada	Queda do fluxo de 0x075E26 (jsr).
+0x075E2C	0x075E30	instrucao_remontada	Queda do fluxo de 0x075E28 (movea).
+0x075E30	0x075E36	instrucao_remontada	Queda do fluxo de 0x075E2C (movea).
+0x075E36	0x075E38	instrucao_remontada	Queda do fluxo de 0x075E30 (btst).
+0x075E38	0x075E3C	instrucao_remontada	Queda do fluxo de 0x075E36 (bne).
+0x075E3C	0x075E3E	instrucao_remontada	Queda do fluxo de 0x075E38 (tst).
+0x075E3E	0x075E40	instrucao_remontada	Destino direto de 0x075E36 (bne).
+0x07782A	0x077832	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1D8; entrada inicial da tabela em 0x006028. Chamador local em aberto.
+0x077832	0x077834	instrucao_remontada	Queda do fluxo de 0x07782A (move).
+0x07790A	0x077912	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1E4; entrada inicial da tabela em 0x006034. Chamador local em aberto.
+0x077912	0x077914	instrucao_remontada	Queda do fluxo de 0x07790A (move).
+0x077DE2	0x077DEA	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1DC; entrada inicial da tabela em 0x00602C. Chamador local em aberto.
+0x077DEA	0x077DEC	instrucao_remontada	Queda do fluxo de 0x077DE2 (move).
+0x077E26	0x077E32	tabela	Seis deslocamentos de 16 bits consumidos pelo despacho em 0x077E22; base de destinos 0x077E24.
+0x077E32	0x077E34	instrucao_remontada	Seletor 1 de JMP 0x077E22, deslocamento em 0x077E28, base 0x077E24.
+0x077E34	0x077E38	instrucao_remontada	Queda do fluxo de 0x077E32 (subq).
+0x077E38	0x077E3C	instrucao_remontada	Queda do fluxo de 0x077E34 (pea).
+0x077E3C	0x077E3E	trap_line_a	Queda do fluxo de 0x077E38 (move).
+0x07824C	0x078254	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1FC; entrada inicial da tabela em 0x00604C. Chamador local em aberto.
+0x078254	0x078256	instrucao_remontada	Queda do fluxo de 0x07824C (move).
+0x0786FA	0x078702	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1BC; entrada inicial da tabela em 0x00600C. Chamador local em aberto.
+0x078702	0x078704	instrucao_remontada	Queda do fluxo de 0x0786FA (move).
+0x078812	0x07881A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1C8; entrada inicial da tabela em 0x006018. Chamador local em aberto.
+0x07881A	0x07881C	instrucao_remontada	Queda do fluxo de 0x078812 (move).
+0x07898E	0x078996	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1F8; entrada inicial da tabela em 0x006048. Chamador local em aberto.
+0x078996	0x078998	instrucao_remontada	Queda do fluxo de 0x07898E (move).
+0x078A26	0x078A2E	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x200; entrada inicial da tabela em 0x006050. Chamador local em aberto.
+0x078A2E	0x078A30	instrucao_remontada	Queda do fluxo de 0x078A26 (move).
+0x07B944	0x07B950	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07B950	0x07B954	instrucao_remontada	Vetor de inicialização da ROM 0x005F9C, índice 0x14C, instala destino inicial 0x07B950 em tabela de low memory.
+0x07B954	0x07B958	instrucao_remontada	Queda do fluxo de 0x07B950 (link).
+0x07B958	0x07B95C	instrucao_remontada	Queda do fluxo de 0x07B954 (movem).
+0x07BAFA	0x07BB02	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x14C; entrada inicial da tabela em 0x005F9C. Chamador local em aberto.
+0x07BB02	0x07BB04	instrucao_remontada	Queda do fluxo de 0x07BAFA (move).
+0x07BC42	0x07BC4A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x16C; entrada inicial da tabela em 0x005FBC. Chamador local em aberto.
+0x07BC4A	0x07BC4C	instrucao_remontada	Queda do fluxo de 0x07BC42 (move).
+0x07BC4C	0x07BC50	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07BC50	0x07BC54	instrucao_remontada	Vetor de inicialização da ROM 0x005FA4, índice 0x154, instala destino inicial 0x07BC50 em tabela de low memory.
+0x07BC54	0x07BC58	instrucao_remontada	Queda do fluxo de 0x07BC50 (link).
+0x07BE36	0x07BE3E	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x154; entrada inicial da tabela em 0x005FA4. Chamador local em aberto.
+0x07BE3E	0x07BE40	instrucao_remontada	Queda do fluxo de 0x07BE36 (move).
+0x07C098	0x07C0A0	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x158; entrada inicial da tabela em 0x005FA8. Chamador local em aberto.
+0x07C0A0	0x07C0A2	instrucao_remontada	Queda do fluxo de 0x07C098 (move).
+0x07C23E	0x07C240	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07C240	0x07C244	instrucao_remontada	Vetor de inicialização da ROM 0x005FF0, índice 0x1A0, instala destino inicial 0x07C240 em tabela de low memory.
+0x07C244	0x07C248	instrucao_remontada	Queda do fluxo de 0x07C240 (link).
+0x07C248	0x07C24C	instrucao_remontada	Queda do fluxo de 0x07C244 (movem).
+0x07C24C	0x07C250	instrucao_remontada	Queda do fluxo de 0x07C248 (move).
+0x07C250	0x07C254	instrucao_remontada	Queda do fluxo de 0x07C24C (movea).
+0x07C254	0x07C256	instrucao_remontada	Queda do fluxo de 0x07C250 (pea).
+0x07C256	0x07C258	instrucao_remontada	Queda do fluxo de 0x07C254 (ext).
+0x07C258	0x07C25C	instrucao_remontada	Queda do fluxo de 0x07C256 (move).
+0x07C25C	0x07C25E	instrucao_remontada	Queda do fluxo de 0x07C258 (jsr).
+0x07C25E	0x07C260	instrucao_remontada	Queda do fluxo de 0x07C25C (move).
+0x07C260	0x07C262	instrucao_remontada	Queda do fluxo de 0x07C25E (addq).
+0x07C262	0x07C264	instrucao_remontada	Queda do fluxo de 0x07C260 (beq).
+0x07C264	0x07C268	instrucao_remontada	Queda do fluxo de 0x07C262 (move).
+0x07C552	0x07C55A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1A4; entrada inicial da tabela em 0x005FF4. Chamador local em aberto.
+0x07C55A	0x07C55C	instrucao_remontada	Queda do fluxo de 0x07C552 (move).
+0x07C822	0x07C82A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x184; entrada inicial da tabela em 0x005FD4. Chamador local em aberto.
+0x07C82A	0x07C82C	instrucao_remontada	Queda do fluxo de 0x07C822 (move).
+0x07C944	0x07C94C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x18C; entrada inicial da tabela em 0x005FDC. Chamador local em aberto.
+0x07C94C	0x07C94E	instrucao_remontada	Queda do fluxo de 0x07C944 (move).
+0x07C990	0x07C998	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1B4; entrada inicial da tabela em 0x006004. Chamador local em aberto.
+0x07C998	0x07C99A	instrucao_remontada	Queda do fluxo de 0x07C990 (move).
+0x07C9E2	0x07C9EA	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x208C+0x1B0; entrada inicial da tabela em 0x006000. Chamador local em aberto.
+0x07C9EA	0x07C9EC	instrucao_remontada	Queda do fluxo de 0x07C9E2 (move).
+0x07E0D0	0x07E0D2	instrucao_remontada	Vetor de inicialização da ROM 0x003DAC, índice 0x06C, instala destino inicial 0x07E0D0 em tabela de low memory.
+0x07E0D2	0x07E0D4	trap_line_a	Queda do fluxo de 0x07E0D0 (moveq).
+0x07E9C0	0x07E9C4	instrucao_remontada	Vetor de inicialização da ROM 0x003D44, índice 0x004, instala destino inicial 0x07E9C0 em tabela de low memory.
+0x07E9C4	0x07E9CC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2028+0x004; entrada inicial da tabela em 0x003D44. Chamador local em aberto.
+0x07E9CC	0x07E9CE	instrucao_remontada	Queda do fluxo de 0x07E9C4 (move).
+0x07E9CE	0x07E9D0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07E9D0	0x07E9D4	instrucao_remontada	Vetor de inicialização da ROM 0x003D48, índice 0x008, instala destino inicial 0x07E9D0 em tabela de low memory.
+0x07E9D4	0x07E9DC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2028+0x008; entrada inicial da tabela em 0x003D48. Chamador local em aberto.
+0x07E9DC	0x07E9DE	instrucao_remontada	Queda do fluxo de 0x07E9D4 (move).
+0x07E9DE	0x07E9E0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07E9E0	0x07E9E4	instrucao_remontada	Vetor de inicialização da ROM 0x003D4C, índice 0x00C, instala destino inicial 0x07E9E0 em tabela de low memory.
+0x07E9E4	0x07E9EC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2028+0x00C; entrada inicial da tabela em 0x003D4C. Chamador local em aberto.
+0x07E9EC	0x07E9EE	instrucao_remontada	Queda do fluxo de 0x07E9E4 (move).
+0x07E9EE	0x07E9F0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07E9F0	0x07E9F4	instrucao_remontada	Vetor de inicialização da ROM 0x003D50, índice 0x010, instala destino inicial 0x07E9F0 em tabela de low memory.
+0x07E9F4	0x07E9FC	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2028+0x010; entrada inicial da tabela em 0x003D50. Chamador local em aberto.
+0x07E9FC	0x07E9FE	instrucao_remontada	Queda do fluxo de 0x07E9F4 (move).
+0x07E9FE	0x07EA00	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x07EA00	0x07EA04	instrucao_remontada	Vetor de inicialização da ROM 0x003D54, índice 0x014, instala destino inicial 0x07EA00 em tabela de low memory.
+0x07EA04	0x07EA0C	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2028+0x014; entrada inicial da tabela em 0x003D54. Chamador local em aberto.
+0x07EA0C	0x07EA0E	instrucao_remontada	Queda do fluxo de 0x07EA04 (move).
+0x07EA0E	0x07EA10	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x08115A	0x081162	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x008; entrada inicial da tabela em 0x004F78. Chamador local em aberto.
+0x081ACE	0x081AD0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081AD0	0x081AD4	instrucao_remontada	Vetor de inicialização da ROM 0x004FE0, índice 0x070, instala destino inicial 0x081AD0 em tabela de low memory.
+0x081AD4	0x081AD8	instrucao_remontada	Queda do fluxo de 0x081AD0 (jsr).
+0x081AD8	0x081ADC	instrucao_remontada	Queda do fluxo de 0x081AD4 (movea).
+0x081ADC	0x081ADE	instrucao_remontada	Queda do fluxo de 0x081AD8 (jsr).
+0x081ADE	0x081AE2	instrucao_remontada	Queda do fluxo de 0x081ADC (bne).
+0x081AE2	0x081AE4	instrucao_remontada	Queda do fluxo de 0x081ADE (jsr).
+0x081AE4	0x081AE8	instrucao_remontada	Queda do fluxo de 0x081AE2 (addq).
+0x081AE8	0x081AEC	instrucao_remontada	Queda do fluxo de 0x081AE4 (add).
+0x081AEC	0x081AF0	instrucao_remontada	Queda do fluxo de 0x081AE8 (move).
+0x081AF0	0x081AF4	instrucao_remontada	Queda do fluxo de 0x081AEC (move).
+0x081AF4	0x081AF6	instrucao_remontada	Destino direto de 0x081ADC (bne).
+0x081AF6	0x081AFA	instrucao_remontada	Queda do fluxo de 0x081AF4 (moveq).
+0x081AFA	0x081B02	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x070; entrada inicial da tabela em 0x004FE0. Chamador local em aberto.
+0x081B02	0x081B04	instrucao_remontada	Queda do fluxo de 0x081AFA (move).
+0x081B04	0x081B10	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081B10	0x081B14	instrucao_remontada	Vetor de inicialização da ROM 0x004FE4, índice 0x074, instala destino inicial 0x081B10 em tabela de low memory.
+0x081B14	0x081B18	instrucao_remontada	Queda do fluxo de 0x081B10 (jsr).
+0x081B18	0x081B1C	instrucao_remontada	Queda do fluxo de 0x081B14 (movea).
+0x081B1C	0x081B1E	instrucao_remontada	Queda do fluxo de 0x081B18 (jsr).
+0x081B1E	0x081B20	instrucao_remontada	Queda do fluxo de 0x081B1C (bne).
+0x081B20	0x081B24	instrucao_remontada	Queda do fluxo de 0x081B1E (movea).
+0x081B24	0x081B26	instrucao_remontada	Queda do fluxo de 0x081B20 (tst).
+0x081B26	0x081B2A	instrucao_remontada	Queda do fluxo de 0x081B24 (bmi).
+0x081B2A	0x081B2C	instrucao_remontada	Queda do fluxo de 0x081B26 (jsr).
+0x081B2C	0x081B30	instrucao_remontada	Queda do fluxo de 0x081B2A (addq).
+0x081B30	0x081B34	instrucao_remontada	Queda do fluxo de 0x081B2C (add).
+0x081B34	0x081B38	instrucao_remontada	Queda do fluxo de 0x081B30 (move).
+0x081B38	0x081B3C	instrucao_remontada	Queda do fluxo de 0x081B34 (move).
+0x081B3C	0x081B3E	instrucao_remontada	Queda do fluxo de 0x081B38 (jsr).
+0x081B3E	0x081B44	instrucao_remontada	Destino direto de 0x081B24 (bmi).
+0x081B44	0x081B46	instrucao_remontada	Destino direto de 0x081B1C (bne).
+0x081B46	0x081B4A	instrucao_remontada	Queda do fluxo de 0x081B44 (moveq).
+0x081B4A	0x081B52	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x074; entrada inicial da tabela em 0x004FE4. Chamador local em aberto.
+0x081B52	0x081B54	instrucao_remontada	Queda do fluxo de 0x081B4A (move).
+0x081B54	0x081B60	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081B60	0x081B64	instrucao_remontada	Vetor de inicialização da ROM 0x004FE8, índice 0x078, instala destino inicial 0x081B60 em tabela de low memory.
+0x081B64	0x081B68	instrucao_remontada	Queda do fluxo de 0x081B60 (jsr).
+0x081B68	0x081B6C	instrucao_remontada	Queda do fluxo de 0x081B64 (movea).
+0x081C72	0x081C7A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x078; entrada inicial da tabela em 0x004FE8. Chamador local em aberto.
+0x081C7A	0x081C7C	instrucao_remontada	Queda do fluxo de 0x081C72 (move).
+0x081C7C	0x081C80	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081C80	0x081C84	instrucao_remontada	Vetor de inicialização da ROM 0x004FEC, índice 0x07C, instala destino inicial 0x081C80 em tabela de low memory.
+0x081D80	0x081D88	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x07C; entrada inicial da tabela em 0x004FEC. Chamador local em aberto.
+0x081D88	0x081D8A	instrucao_remontada	Queda do fluxo de 0x081D80 (move).
+0x081D8A	0x081D90	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081D90	0x081D94	instrucao_remontada	Vetor de inicialização da ROM 0x004FF0, índice 0x080, instala destino inicial 0x081D90 em tabela de low memory.
+0x081E52	0x081E5A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x080; entrada inicial da tabela em 0x004FF0. Chamador local em aberto.
+0x081E5A	0x081E5C	instrucao_remontada	Queda do fluxo de 0x081E52 (move).
+0x081E5C	0x081E60	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081ED2	0x081EE0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081EE0	0x081EE4	instrucao_remontada	Vetor de inicialização da ROM 0x004FF8, índice 0x088, instala destino inicial 0x081EE0 em tabela de low memory.
+0x081F08	0x081F10	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x088; entrada inicial da tabela em 0x004FF8. Chamador local em aberto.
+0x081F10	0x081F12	instrucao_remontada	Queda do fluxo de 0x081F08 (move).
+0x081F12	0x081F20	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x081F20	0x081F24	instrucao_remontada	Vetor de inicialização da ROM 0x004FFC, índice 0x08C, instala destino inicial 0x081F20 em tabela de low memory.
+0x081F4E	0x081F56	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2058+0x08C; entrada inicial da tabela em 0x004FFC. Chamador local em aberto.
+0x081F56	0x081F58	instrucao_remontada	Queda do fluxo de 0x081F4E (move).
+0x082020	0x082022	instrucao_remontada	Vetor de inicialização da ROM 0x00526C, índice 0x05C, instala destino inicial 0x082020 em tabela de low memory.
+0x082378	0x082380	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x05C; entrada inicial da tabela em 0x00526C. Chamador local em aberto.
+0x08256C	0x082570	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x082570	0x082572	instrucao_remontada	Vetor de inicialização da ROM 0x005350, índice 0x140, instala destino inicial 0x082570 em tabela de low memory.
+0x082572	0x08257A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x140; entrada inicial da tabela em 0x005350. Chamador local em aberto.
+0x08257A	0x08257C	instrucao_remontada	Queda do fluxo de 0x082572 (move).
+0x08257C	0x082580	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x083642	0x08364A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x188; entrada inicial da tabela em 0x005398. Chamador local em aberto.
+0x084E4C	0x084E54	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x1C4; entrada inicial da tabela em 0x0053D4. Chamador local em aberto.
+0x084E54	0x084E56	instrucao_remontada	Queda do fluxo de 0x084E4C (move).
+0x084E56	0x084E60	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x0855CE	0x0855D6	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x1D4; entrada inicial da tabela em 0x0053E4. Chamador local em aberto.
+0x0855D6	0x0855D8	instrucao_remontada	Queda do fluxo de 0x0855CE (move).
+0x085ACE	0x085AD6	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x014; entrada inicial da tabela em 0x005224. Chamador local em aberto.
+0x085C2A	0x085C32	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x01C; entrada inicial da tabela em 0x00522C. Chamador local em aberto.
+0x085D2C	0x085D34	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x024; entrada inicial da tabela em 0x005234. Chamador local em aberto.
+0x085F1A	0x085F22	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x02C; entrada inicial da tabela em 0x00523C. Chamador local em aberto.
+0x086250	0x086254	instrucao_remontada	Vetor de inicialização da ROM 0x005260, índice 0x050, instala destino inicial 0x086250 em tabela de low memory.
+0x086A0C	0x086A14	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x15C; entrada inicial da tabela em 0x00536C. Chamador local em aberto.
+0x0874F6	0x0874FE	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x108; entrada inicial da tabela em 0x005318. Chamador local em aberto.
+0x0874FE	0x087500	instrucao_remontada	Queda do fluxo de 0x0874F6 (move).
+0x087500	0x087508	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x104; entrada inicial da tabela em 0x005314. Chamador local em aberto.
+0x087508	0x08750A	instrucao_remontada	Queda do fluxo de 0x087500 (move).
+0x08808C	0x088094	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x0B8; entrada inicial da tabela em 0x0052C8. Chamador local em aberto.
+0x08826C	0x088274	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x0D0; entrada inicial da tabela em 0x0052E0. Chamador local em aberto.
+0x088274	0x088276	instrucao_remontada	Queda do fluxo de 0x08826C (move).
+0x08853A	0x088542	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x0E8; entrada inicial da tabela em 0x0052F8. Chamador local em aberto.
+0x0891CE	0x0891D6	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x120; entrada inicial da tabela em 0x005330. Chamador local em aberto.
+0x0891D6	0x0891D8	instrucao_remontada	Queda do fluxo de 0x0891CE (move).
+0x0891D8	0x0891E0	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x11C; entrada inicial da tabela em 0x00532C. Chamador local em aberto.
+0x0891E0	0x0891E2	instrucao_remontada	Queda do fluxo de 0x0891D8 (move).
+0x089352	0x08935A	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x124; entrada inicial da tabela em 0x005334. Chamador local em aberto.
+0x0897D0	0x0897D8	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2060+0x1E0; entrada inicial da tabela em 0x0053F0. Chamador local em aberto.
+0x08A4D2	0x08A4DA	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2054+0x05C; entrada inicial da tabela em 0x004BFC. Chamador local em aberto.
+0x08A4DA	0x08A4DC	instrucao_remontada	Queda do fluxo de 0x08A4D2 (move).
+0x08A4DC	0x08A4E0	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.
+0x08B104	0x08B114	tabela	Expansão de quatro bits para quatro bytes 00/FF, leituras indexadas em 0x08B0BA, 0x08B0C8, 0x08B0D8 e 0x08B0E4. Igual a New World e Quadra 650.
+0x08B114	0x08B124	tabela	Expansão de quatro bits para quatro bytes 00/FF, leituras indexadas em 0x08B0BA, 0x08B0C8, 0x08B0D8 e 0x08B0E4. Igual a New World e Quadra 650.
+0x08B124	0x08B134	tabela	Expansão de quatro bits para quatro bytes 00/FF, leituras indexadas em 0x08B0BA, 0x08B0C8, 0x08B0D8 e 0x08B0E4. Igual a New World e Quadra 650.
+0x08B134	0x08B144	tabela	Expansão de quatro bits para quatro bytes 00/FF, leituras indexadas em 0x08B0BA, 0x08B0C8, 0x08B0D8 e 0x08B0E4. Igual a New World e Quadra 650.
+0x08E37C	0x08E384	instrucao_remontada	Trampolim MOVE.L para pilha e RTS usando tabela 0x2054+0x0F8; entrada inicial da tabela em 0x004C98. Chamador local em aberto.
+0x08E384	0x08E386	instrucao_remontada	Queda do fluxo de 0x08E37C (move).
+0x08E386	0x08E390	zeros	Sequência de zeros entre código ou metadados adjacentes e início de instrução identificado. Função do preenchimento em aberto.

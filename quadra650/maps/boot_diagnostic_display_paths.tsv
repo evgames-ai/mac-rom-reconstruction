@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x0016AE	0x0016B4	instrucao_remontada	SHOWSUCCESS carrega continuação via LEA em $0016A6 e HAPPYMAC salta por A6 em $00175A
+0x0016B4	0x0016C0	preenchimento	doze zeros após RTS em $0016B2
+0x002450	0x002466	instrucao_remontada	LEA em $002448 instala $002450 em A6; desenho dos dígitos retorna por JMP (A6) em $0024CC
+0x002466	0x00246E	instrucao_remontada	LEA em $00245E instala $002466 em A6; JMP em $00246A inicia o bitmap, que retorna a $00246E via JMP (A6) em $002522
+0x0024CE	0x0024FE	tabela	ROT.L/AND.B limitam a um nibble em $002492–$002496; MULU #3 e LEA indexado em $002498–$00249C selecionam 16 glifos de três bytes; laço $0024A4–$0024B8 escreve seis linhas por glifo

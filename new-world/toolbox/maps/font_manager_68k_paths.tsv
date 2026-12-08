@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x0BDFA0	0x0BE150	fluxo_toolbox	Trap $A8FE FONTMANAGER, entrada nativa InitFonts; testa $0D42 e inicializa handles e estado; $0BE050 segue fallback e $0BE056 chama SYSERROR com 25.
+0x0BE150	0x0BE290	fluxo_toolbox	Trap $A901 FMSWAPFONT; verifica handle $0B2A, chama $A8FE se zero, copia família do pedido para $8C do registro do processo e fornece ponteiro $0998 à saída. Fluxo segue para $0BE2A0 e $0BEFA6 além do recorte.
+0x0BF760	0x0BF7D4	fluxo_toolbox	Trap $A8FF GETFONTNAME; desvios locais e chamadas de Resource Manager nomeados no Assembly.
+0x0BF7D4	0x0BF82E	fluxo_toolbox	Trap $A902 REALFONT; prólogo e desvios de busca remontados no recorte.
+0x088090	0x088138	fluxo_toolbox	Trap $A88B GETFONTINFO; restaurados desvios de controle na vizinhança da entrada.

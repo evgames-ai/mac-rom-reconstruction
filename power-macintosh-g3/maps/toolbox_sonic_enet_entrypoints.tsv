@@ -1,0 +1,6 @@
+entry	record	relative_offset	target	evidence
+Open	0x00C344	0x0088	0x00C3C4	Cabeçalho .ENET em $00C33C.
+Prime	0x00C346	0x11E2	0x00D51E	Cabeçalho .ENET em $00C33C. Prime e Status compartilham a mesma rotina.
+Control	0x00C348	0x06E6	0x00CA22	Cabeçalho .ENET em $00C33C.
+Status	0x00C34A	0x11E2	0x00D51E	Cabeçalho .ENET em $00C33C. Prime e Status compartilham a mesma rotina.
+Close	0x00C34C	0x114A	0x00D486	Cabeçalho .ENET em $00C33C.

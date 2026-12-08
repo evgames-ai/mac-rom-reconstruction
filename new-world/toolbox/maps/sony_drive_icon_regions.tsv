@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x014DCE	0x014ED0	bitmap	Dois planos de 32x32 e word zero; igual à Quadra em $06D930. O offset interno $014E04 também está referenciado pelo campo Hnfo +$60.
+0x014ED0	0x014FD2	bitmap	Dois planos 32x32 de 1 bit e word zero; idêntico ao ícone .Sony da Quadra em 0x071626
+0x014FD2	0x0150D4	bitmap	Dois planos 32x32 de 1 bit e word zero; idêntico ao ícone .Sony da Quadra em 0x071728
+0x0150D4	0x0151D6	bitmap	Dois planos 32x32 de 1 bit e word zero; idêntico ao ícone .Sony da Quadra em 0x07182A

@@ -1,0 +1,4 @@
+new_world_entry	table_entry	evidence
+0x00D264	0x00D264	selector timer-1 via entrada de rotina idêntica à G3 $008D74; chamador em aberto
+0x00D2F2	0x00D2F2	selector timer-2 via entrada de rotina idêntica à G3 $008E02; chamador em aberto
+0x00D33A	0x00D33A	selector timer-3 via entrada de rotina idêntica à G3 $008E4A; chamador em aberto

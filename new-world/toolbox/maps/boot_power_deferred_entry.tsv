@@ -1,0 +1,3 @@
+selector	entry	target	dispatcher
+power-service	0x006AD8	0x0093BA	prólogo e caminho comparados à G3 $006AD8; chamador direto em aberto
+deferred-callback	0x00945C	0x009482	PEA em $00945C carrega callback passado à requisição do trap $A082 em $00946A

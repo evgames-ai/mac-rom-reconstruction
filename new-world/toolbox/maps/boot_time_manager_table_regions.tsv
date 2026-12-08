@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x00D388	0x00D38C	estrutura	longword 16 coincide com os 16 slots até a rotina em $00D3CC
+0x00D38C	0x00D3CC	tabela	16 offsets longos; $00D294 e $00D34E indexam por D1; $00D2A6 e $00D356 chamam destinos não nulos

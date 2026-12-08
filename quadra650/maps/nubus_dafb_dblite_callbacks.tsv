@@ -1,0 +1,8 @@
+transfer	register_or_slot	target	evidence
+0x0FBF4E	tarefa Slot Manager	0x0FCBD8	$0FBF3A carrega A2 e $0FBF44 grava no registro entregue ao trap $A075
+0x0FCBDE	0x0DBC		INITMMUGLOBALS grava em $003E4A; $003E3C e a tabela em $003E50 fornecem os destinos por configuração
+0x0FCBFA	0x0DBC		INITMMUGLOBALS grava em $003E4A; $003E3C e a tabela em $003E50 fornecem os destinos por configuração
+0x0FCC02	0x0D28	0x00A332	INITVBLQS grava DOVBLTASK em $00A354
+0x0FCFDE	tarefa Time Manager	0x0FD396	$0FCFCC carrega e $0FCFD0 grava endereço em 26(A3); $0FCFD4 passa tarefa em 20(A3) ao trap $A458
+0x0FD39E	0x0D28	0x00A332	INITVBLQS grava DOVBLTASK em $00A354
+0x0FD3B4	0x0568		vetor de agendamento para tarefa em A0, chamado com D0 = -16626; endereço armazenado em execução

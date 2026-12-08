@@ -1,0 +1,5 @@
+new_world_entry	table_entry	evidence
+0x009B5A	0x009B56	selector state-a0 via A0 vem de [$0D18]+$12 e o JMP continua o caminho de $009B4A
+0x009B72	0x009B76	selector state-2ca via encadeamento idêntico no G3 $007276; chamador não localizado
+0x009B84	0x009B86	selector state-sara via prólogo e teste idênticos no G3 $007288; chamador não localizado
+0x009BFC	0x009C00	selector state-mmu via restauração de estado idêntica no G3 $007300; chamador não localizado

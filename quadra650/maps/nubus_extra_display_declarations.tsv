@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x0F2CD2	0x0F2CDA	nubus_diretorio	Entradas $15/$16 do diretório principal apontam para $0F31FC/$0F3240.
+0x0F31FB	0x0F31FC	zeros	Padding após nome Macintosh J Built-In Video.
+0x0F31FC	0x0F3224	nubus_diretorio	Descritor $15 com ícone $0F4A2C, inicialização $0F9E4C/$0FA504, monitores $0F3362 e diretório auxiliar $0F543E.
+0x0F3224	0x0F3240	dados_textuais	Nome NUL-terminado Macintosh AA Built-In Video, referenciado em $0F3200.
+0x0F3240	0x0F3264	nubus_diretorio	Descritor $16 com ícone $0F4A2C, inicialização $0FA504, monitores $0F3362 e diretório auxiliar $0F543E.
+0x0F3264	0x0F327A	dados_textuais	Nome NUL-terminado Death of a Macintosh!, referenciado em $0F3244.
+0x0F3362	0x0F33B6	nubus_diretorio	Entradas $80–$93 apontam para oito descritores de monitor antes do terminador $FF. ID $41 em $0F3218/$0F3258 aponta para o diretório.
+0x0F35A6	0x0F35B8	estrutura	Descritor de comprimento $12, modo $0093 e nome NUL 560x384 RGB. IDs $85/$86.
+0x0F35B8	0x0F35CE	estrutura	Descritor de comprimento $16, modo $0097 e nome NUL 640x400 Hi-Res com padding. IDs $8D/$8E.

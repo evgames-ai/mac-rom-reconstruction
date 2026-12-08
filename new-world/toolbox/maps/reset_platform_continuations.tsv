@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x0001F6	0x000200	instrucao_remontada	$0001EC carrega $0001F6 em A5; $00CAF4 guarda em D3 e $00CB42–$00CB44 restaura e salta
+0x000200	0x00020A	instrucao_remontada	A6 recebe $00020A antes do salto ao instalador de vetores em $005570
+0x00020A	0x000224	instrucao_remontada	continuação em A6; testa byte $012F antes de escolher o valor de CACR
+0x00CB10	0x00CB28	instrucao_remontada	$00CB06 carrega $00CB10 em A6 antes da consulta $0C246A; o segundo salto carrega $00CB28
+0x00CB28	0x00CB42	instrucao_remontada	ramo em $00CB18 ou continuação da consulta; A6 recebe $00CB42 antes do salto a $00CB46
+0x00CB42	0x00CB46	instrucao_remontada	restaura A5 de D3 e transfere controle para a continuação do chamador
+0x0C2C4C	0x0C2C50	instrucao_remontada	PMOVE montado no modo 68030 após teste do bit 13 do CACR

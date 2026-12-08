@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x046040	0x046074	estrutura	Dois descritores de 24 bytes sob símbolo USTTESTS; campos +8 resolvem para os nomes Pascal e registro seguinte inicia com $FFFFFFFF
+0x046074	0x046088	zeros	Vinte bytes zero após terminador e antes dos nomes
+0x046088	0x0460C6	string	Nomes Pascal delimitados pelos comprimentos 23 e 34, referidos pelos offsets $48/$61 relativos a USTTESTS
+0x0460C6	0x04639A	estrutura	Trinta descritores de 24 bytes seguidos de $FFFFFFFF; campo +8 de cada registro aponta para um nome Pascal relativo à base USTSUBTESTS; demais campos preservados sem semântica uniforme atribuída

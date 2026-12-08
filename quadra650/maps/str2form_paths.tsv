@@ -1,0 +1,160 @@
+start	end_exclusive	classification	evidence
+0x0204E8	0x020506	tabela	MOVEM indexado em $0204E0 usa 15 entradas; JMP em $0204E4 soma o deslocamento a $0204E6
+0x020506	0x02050A	instrucao_remontada	índice 0 em $0204E8, salto indexado em $0204E4
+0x02050A	0x02050E	instrucao_remontada	continuação de $020506
+0x02050E	0x020512	instrucao_remontada	continuação de $02050A
+0x020512	0x020514	instrucao_remontada	continuação de $02050E
+0x020514	0x020518	instrucao_remontada	continuação de $020512
+0x020518	0x02051A	instrucao_remontada	continuação de $020514
+0x02051A	0x02051E	instrucao_remontada	continuação de $020518
+0x02051E	0x020522	instrucao_remontada	continuação de $02051A
+0x020522	0x020526	instrucao_remontada	continuação de $02051E
+0x020526	0x02052A	instrucao_remontada	continuação de $020522
+0x02052A	0x02052C	instrucao_remontada	continuação de $020526
+0x02052C	0x02052E	instrucao_remontada	continuação de $02052A
+0x02052E	0x020532	instrucao_remontada	destino direto de $020512
+0x020532	0x020534	instrucao_remontada	continuação de $02052E
+0x020534	0x020538	instrucao_remontada	continuação de $020532
+0x020538	0x02053C	instrucao_remontada	continuação de $020534
+0x02053C	0x02053E	instrucao_remontada	continuação de $020538
+0x02053E	0x020542	instrucao_remontada	continuação de $02053C
+0x020542	0x020546	instrucao_remontada	continuação de $02053E
+0x020546	0x02054A	instrucao_remontada	continuação de $020542
+0x02054A	0x02054E	instrucao_remontada	continuação de $020546
+0x02054E	0x020550	instrucao_remontada	continuação de $02054A
+0x020550	0x020552	instrucao_remontada	continuação de $02054E
+0x020552	0x020558	instrucao_remontada	destino direto de $020532
+0x020558	0x02055C	instrucao_remontada	continuação de $020552
+0x02055C	0x020562	instrucao_remontada	índice 1 em $0204EA, salto indexado em $0204E4
+0x020562	0x020566	instrucao_remontada	continuação de $02055C
+0x020566	0x020568	instrucao_remontada	índice 4 em $0204F0, salto indexado em $0204E4
+0x020568	0x02056C	instrucao_remontada	continuação de $020566
+0x02056C	0x020570	instrucao_remontada	continuação de $020568
+0x020570	0x020574	instrucao_remontada	índice 2 em $0204EC, salto indexado em $0204E4
+0x020574	0x020578	instrucao_remontada	continuação de $020570
+0x020578	0x02057C	instrucao_remontada	continuação de $020574
+0x02057C	0x020582	instrucao_remontada	índice 13 em $020502, salto indexado em $0204E4
+0x020582	0x020584	instrucao_remontada	continuação de $02057C
+0x020584	0x02058A	instrucao_remontada	continuação de $020582
+0x02058A	0x02058C	instrucao_remontada	continuação de $020584
+0x02058C	0x020590	instrucao_remontada	destino direto de $020582
+0x020590	0x020596	instrucao_remontada	continuação de $02058C
+0x020596	0x02059A	instrucao_remontada	continuação de $020590
+0x02059A	0x02059C	instrucao_remontada	continuação de $020596
+0x02059C	0x02059E	instrucao_remontada	continuação de $02059A
+0x02059E	0x0205A4	instrucao_remontada	continuação de $02059C
+0x0205A4	0x0205A8	instrucao_remontada	continuação de $02059E
+0x0205A8	0x0205AE	instrucao_remontada	continuação de $0205A4
+0x0205AE	0x0205B2	instrucao_remontada	destino direto de $02058A
+0x0205B2	0x0205B8	instrucao_remontada	índice 6 em $0204F4, salto indexado em $0204E4
+0x0205B8	0x0205BA	instrucao_remontada	continuação de $0205B2
+0x0205BA	0x0205C0	instrucao_remontada	continuação de $0205B8
+0x0205C0	0x0205C2	instrucao_remontada	continuação de $0205BA
+0x0205C2	0x0205C8	instrucao_remontada	destino direto de $0205B8
+0x0205C8	0x0205CC	instrucao_remontada	continuação de $0205C2
+0x0205CC	0x0205D0	instrucao_remontada	continuação de $0205C8
+0x0205D0	0x0205D4	instrucao_remontada	continuação de $0205CC
+0x0205D4	0x0205D8	instrucao_remontada	destino direto de $0205C0
+0x0205D8	0x0205DE	instrucao_remontada	índice 11 em $0204FE, salto indexado em $0204E4
+0x0205DE	0x0205E0	instrucao_remontada	continuação de $0205D8
+0x0205E0	0x0205E6	instrucao_remontada	continuação de $0205DE
+0x0205E6	0x0205E8	instrucao_remontada	continuação de $0205E0
+0x0205E8	0x0205EC	instrucao_remontada	destino direto de $0205DE
+0x0205EC	0x0205EE	instrucao_remontada	continuação de $0205E8
+0x0205EE	0x0205F0	instrucao_remontada	continuação de $0205EC
+0x0205F0	0x0205F4	instrucao_remontada	continuação de $0205EE
+0x0205F4	0x0205FA	instrucao_remontada	continuação de $0205F0
+0x0205FA	0x0205FC	instrucao_remontada	continuação de $0205F4
+0x0205FC	0x020602	instrucao_remontada	continuação de $0205FA
+0x020602	0x020606	instrucao_remontada	destino direto de $0205FA
+0x020606	0x02060A	instrucao_remontada	continuação de $020602
+0x02060A	0x02060C	instrucao_remontada	continuação de $020606
+0x02060C	0x020610	instrucao_remontada	continuação de $02060A
+0x020610	0x020614	instrucao_remontada	continuação de $02060C
+0x020614	0x020616	instrucao_remontada	continuação de $020610
+0x020616	0x02061A	instrucao_remontada	continuação de $020614
+0x02061A	0x02061E	instrucao_remontada	continuação de $020616
+0x02061E	0x020620	instrucao_remontada	continuação de $02061A
+0x020620	0x020624	instrucao_remontada	destino direto de $020614
+0x020624	0x020628	instrucao_remontada	continuação de $020620
+0x020628	0x02062C	instrucao_remontada	continuação de $020624
+0x02062C	0x020632	instrucao_remontada	destino direto de $02060A
+0x020632	0x020636	instrucao_remontada	continuação de $02062C
+0x020636	0x020638	instrucao_remontada	continuação de $020632
+0x020638	0x02063A	instrucao_remontada	continuação de $020636
+0x02063A	0x020640	instrucao_remontada	continuação de $020638
+0x020640	0x020642	instrucao_remontada	continuação de $02063A
+0x020642	0x020648	instrucao_remontada	destino direto de $020638
+0x020648	0x02064C	instrucao_remontada	continuação de $020642
+0x02064C	0x02064E	instrucao_remontada	continuação de $020648
+0x02064E	0x020650	instrucao_remontada	continuação de $02064C
+0x020650	0x020656	instrucao_remontada	continuação de $02064E
+0x020656	0x02065A	instrucao_remontada	destino direto de $0205E6
+0x02065A	0x02065E	instrucao_remontada	índice 7 em $0204F6, salto indexado em $0204E4
+0x02065E	0x020662	instrucao_remontada	continuação de $02065A
+0x020662	0x020666	instrucao_remontada	continuação de $02065E
+0x020666	0x02066A	instrucao_remontada	continuação de $020662
+0x02066A	0x020670	instrucao_remontada	índice 3 em $0204EE, salto indexado em $0204E4
+0x020670	0x020674	instrucao_remontada	continuação de $02066A
+0x020674	0x020676	instrucao_remontada	índice 14 em $020504, salto indexado em $0204E4
+0x020676	0x02067A	instrucao_remontada	continuação de $020674
+0x02067A	0x02067E	instrucao_remontada	continuação de $020676
+0x02067E	0x020682	instrucao_remontada	continuação de $02067A
+0x020682	0x020684	instrucao_remontada	continuação de $02067E
+0x020684	0x020686	instrucao_remontada	continuação de $020682
+0x020686	0x020688	instrucao_remontada	continuação de $020684
+0x020688	0x02068C	instrucao_remontada	continuação de $020686
+0x02068C	0x020690	instrucao_remontada	continuação de $020688
+0x020690	0x020694	instrucao_remontada	continuação de $02068C
+0x020694	0x020696	instrucao_remontada	continuação de $020690
+0x020696	0x02069A	instrucao_remontada	continuação de $020694
+0x02069A	0x02069E	instrucao_remontada	continuação de $020696
+0x02069E	0x0206A0	instrucao_remontada	continuação de $02069A
+0x0206A0	0x0206A2	instrucao_remontada	continuação de $02069E
+0x0206A2	0x0206A4	instrucao_remontada	continuação de $0206A0
+0x0206A4	0x0206A6	instrucao_remontada	continuação de $0206A2
+0x0206A6	0x0206AA	instrucao_remontada	continuação de $0206A4
+0x0206AA	0x0206AE	instrucao_remontada	continuação de $0206A6
+0x0206AE	0x0206B2	instrucao_remontada	continuação de $0206AA
+0x0206B2	0x0206B4	instrucao_remontada	continuação de $0206AE
+0x0206B4	0x0206B8	instrucao_remontada	continuação de $0206B2
+0x0206B8	0x0206BC	instrucao_remontada	continuação de $0206B4
+0x0206BC	0x0206BE	instrucao_remontada	continuação de $0206B8
+0x0206BE	0x0206C0	instrucao_remontada	continuação de $0206BC
+0x0206C0	0x0206C2	instrucao_remontada	continuação de $0206BE
+0x0206C2	0x0206C8	instrucao_remontada	continuação de $0206C0
+0x0206C8	0x0206CA	instrucao_remontada	destino direto de $0206A2
+0x0206CA	0x0206CC	instrucao_remontada	destino direto de $020684
+0x0206CC	0x0206D0	instrucao_remontada	continuação de $0206CA
+0x0206D0	0x0206D4	instrucao_remontada	continuação de $0206CC
+0x0206D4	0x0206D8	instrucao_remontada	continuação de $0206D0
+0x0206D8	0x0206DA	instrucao_remontada	continuação de $0206D4
+0x0206DA	0x0206DC	instrucao_remontada	continuação de $0206D8
+0x0206DC	0x0206DE	instrucao_remontada	continuação de $0206DA
+0x0206DE	0x0206E2	instrucao_remontada	continuação de $0206DC
+0x0206E2	0x0206E6	instrucao_remontada	continuação de $0206DE
+0x0206E6	0x0206E8	instrucao_remontada	continuação de $0206E2
+0x0206E8	0x0206EA	instrucao_remontada	continuação de $0206E6
+0x0206EA	0x0206EC	instrucao_remontada	continuação de $0206E8
+0x0206EC	0x0206F0	instrucao_remontada	continuação de $0206EA
+0x0206F0	0x0206F4	instrucao_remontada	continuação de $0206EC
+0x0206F4	0x0206F6	instrucao_remontada	continuação de $0206F0
+0x0206F6	0x0206F8	instrucao_remontada	continuação de $0206F4
+0x0206F8	0x0206FA	instrucao_remontada	continuação de $0206F6
+0x0206FA	0x020700	instrucao_remontada	continuação de $0206F8
+0x020700	0x020702	instrucao_remontada	destino direto de $0206F8
+0x020702	0x020706	instrucao_remontada	destino direto de $0206DA
+0x020706	0x02070A	instrucao_remontada	continuação de $020702
+0x02070A	0x02070C	instrucao_remontada	continuação de $020706
+0x02070C	0x02070E	instrucao_remontada	continuação de $02070A
+0x02070E	0x020710	instrucao_remontada	continuação de $02070C
+0x020710	0x020714	instrucao_remontada	continuação de $02070E
+0x020714	0x020716	instrucao_remontada	continuação de $020710
+0x020716	0x020718	instrucao_remontada	continuação de $020714
+0x020718	0x02071C	instrucao_remontada	continuação de $020716
+0x02071C	0x020720	instrucao_remontada	continuação de $020718
+0x020720	0x020724	instrucao_remontada	continuação de $02071C
+0x020724	0x020728	instrucao_remontada	continuação de $020720
+0x020728	0x02072A	instrucao_remontada	continuação de $020724
+0x02072A	0x02072C	instrucao_remontada	continuação de $020728
+0x02072C	0x020732	instrucao_remontada	destino direto de $02070A

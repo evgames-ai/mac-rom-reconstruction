@@ -1,0 +1,12 @@
+start	end_exclusive	classification	evidence
+0x00C0BC	0x00C0FC	tabela	LEA $00BF7E aponta para a tabela de 64 bytes. Cópia $00BF84–$00BF98 converte 15 offsets em ponteiros. $00BFAA publica e $00C090 despacha. O primeiro long é cabeçalho.
+0x00C2C0	0x00C2DD	string_c	Nome ASCII terminado por NUL na área que precede o DRVR .ENET. Acesso direto a cada cadeia ainda em aberto.
+0x00C2F0	0x00C303	string_c	Nome ASCII terminado por NUL na área que precede o DRVR .ENET. Acesso direto a cada cadeia ainda em aberto.
+0x00C33C	0x00C34E	estrutura	Cabeçalho DRVR .ENET de nove words. Flags $4400, delay, máscara de eventos, menu e cinco offsets Open/Prime/Control/Status/Close.
+0x00C34E	0x00C354	string_pascal	Nome Pascal do cabeçalho DRVR, após os cinco offsets.
+0x00C354	0x00C35A	estrutura	Dois campos de versão e país entre o nome DRVR e as duas cadeias Pascal de versão.
+0x00C35A	0x00C360	string_pascal	Cadeia de versão do Sonic Ethernet após os campos de versão.
+0x00C360	0x00C3B2	string_pascal	Cadeia de versão do Sonic Ethernet após os campos de versão.
+0x00C3B6	0x00C3BB	string_pascal	Marcador Pascal mdr seguido de espaço. Aparece duas vezes no conjunto .ENET, antes de código 68k. Papel dos campos seguintes não demonstrado.
+0x00D802	0x00D807	string_pascal	Marcador Pascal mdr seguido de espaço. Aparece duas vezes no conjunto .ENET, antes de código 68k. Papel dos campos seguintes não demonstrado.
+0x012244	0x0122F8	estrutura	O descritor imediatamente anterior em $01223C tem tipo 1 e tamanho 180. O formato de 45 longwords segue o laço do relocador $010C38–$010C4C; seleção desta instância em aberto.

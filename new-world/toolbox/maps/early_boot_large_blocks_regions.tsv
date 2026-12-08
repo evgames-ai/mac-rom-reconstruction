@@ -1,0 +1,387 @@
+start	end_exclusive	classification	evidence
+0x002DEE	0x002DF2	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DF2	0x002DF4	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DF4	0x002DF6	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DF6	0x002DFA	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DFA	0x002DFC	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DFC	0x002DFE	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002DFE	0x002E04	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E04	0x002E08	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E08	0x002E0A	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E0A	0x002E0C	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E0C	0x002E0E	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E0E	0x002E12	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E12	0x002E14	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E14	0x002E18	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E18	0x002E1A	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E1A	0x002E20	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E20	0x002E24	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E24	0x002E26	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E26	0x002E2A	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E2A	0x002E2C	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E2C	0x002E30	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E30	0x002E32	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E32	0x002E34	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E34	0x002E36	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E36	0x002E38	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E38	0x002E3A	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E3A	0x002E3C	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E3C	0x002E3E	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E3E	0x002E40	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x002E40	0x002E42	instrucao_sem_entrada_confirmada	Endereço carregado em A3 por LEA em $002A96; rotina chama $0048A0 e retorna. O uso de A3 precisa de confirmação.
+0x008654	0x00865A	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00865A	0x00865E	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00865E	0x008662	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008662	0x008666	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008666	0x008668	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008668	0x00866E	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00866E	0x008672	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008676	0x00867A	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00867A	0x00867C	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00867C	0x008680	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008680	0x008684	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008684	0x008688	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008688	0x00868E	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00868E	0x008692	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008692	0x008696	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x008696	0x00869A	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00869A	0x00869C	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x00869C	0x0086A0	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x0086A0	0x0086A2	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x0086A2	0x0086A6	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x0086A6	0x0086A8	instrucao_sem_entrada_confirmada	Bloco PMgr prepara campo +0xA do pedido e testa o estado em +0xF e +0x21E. Entrada externa em aberto.
+0x0086E4	0x0086E8	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086E8	0x0086EA	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086EA	0x0086EE	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086EE	0x0086F2	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086F2	0x0086F4	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086F4	0x0086F8	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086F8	0x0086FC	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x0086FC	0x008700	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008700	0x008702	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008702	0x008704	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008704	0x008708	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008708	0x00870C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00870C	0x00870E	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00870E	0x008710	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008710	0x008714	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008714	0x008716	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008716	0x00871A	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00871A	0x00871C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00871C	0x008720	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008720	0x008722	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008722	0x008726	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008726	0x00872A	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00872A	0x00872E	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00872E	0x008732	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008732	0x008734	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008734	0x008736	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008736	0x008738	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008738	0x00873A	trap_line_a	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00873A	0x00873C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00873C	0x00873E	trap_line_a	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00873E	0x008740	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008740	0x008744	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008744	0x008746	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008746	0x00874A	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00874A	0x00874C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00874C	0x008750	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008750	0x008752	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008752	0x008756	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008756	0x008758	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008758	0x00875C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00875C	0x008762	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008762	0x008766	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008766	0x008768	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008768	0x00876C	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x00876C	0x00876E	instrucao_sem_entrada_confirmada	Quatro blocos fecham com JMP (A1). Salvam e restauram o estado $0DD8 / $01D4 e executam A09E ou chamada relativa a $00AFF0. Origem do registrador A1 em aberto.
+0x008D08	0x008D0C	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D0C	0x008D0E	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D0E	0x008D12	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D12	0x008D16	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D16	0x008D18	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D18	0x008D1A	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D1A	0x008D1E	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D1E	0x008D22	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D22	0x008D24	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D24	0x008D2A	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D2A	0x008D2C	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D2C	0x008D30	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D30	0x008D34	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D34	0x008D36	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D36	0x008D3A	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D3A	0x008D40	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D40	0x008D42	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D42	0x008D46	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D46	0x008D48	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D48	0x008D4A	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D4A	0x008D4E	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D4E	0x008D50	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D50	0x008D54	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D54	0x008D58	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D58	0x008D5A	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x008D5A	0x008D5C	instrucao_sem_entrada_confirmada	Bloco manipula flags e registros de PMgr via base $0DD8. Entrada externa em aberto.
+0x00A36E	0x00A372	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A372	0x00A376	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A376	0x00A37C	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A37C	0x00A380	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A380	0x00A382	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A382	0x00A384	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A384	0x00A386	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A386	0x00A38C	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A38C	0x00A390	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A390	0x00A394	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A394	0x00A396	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A396	0x00A39A	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A39A	0x00A39C	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3A2	0x00A3A6	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3A6	0x00A3A8	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3A8	0x00A3AC	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3AC	0x00A3AE	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3AE	0x00A3B0	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3B0	0x00A3B2	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3B2	0x00A3B6	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3B6	0x00A3B8	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3B8	0x00A3BC	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A3BC	0x00A3BE	instrucao_sem_entrada_confirmada	Bloco PMgr testa flag, empacota campo e transfere a $012730 ou retorna. Entrada externa em aberto.
+0x00A966	0x00A968	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A968	0x00A96C	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A96C	0x00A96E	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A96E	0x00A972	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A972	0x00A974	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A974	0x00A976	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A976	0x00A978	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A978	0x00A97A	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A97A	0x00A97C	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A97C	0x00A980	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A980	0x00A982	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A982	0x00A984	trap_line_a	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A984	0x00A986	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A986	0x00A988	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A988	0x00A98A	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A98A	0x00A98C	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A98C	0x00A990	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A990	0x00A994	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A994	0x00A996	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A996	0x00A998	trap_line_a	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A998	0x00A99A	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A99A	0x00A99E	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A99E	0x00A9A4	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9A4	0x00A9A6	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9A6	0x00A9A8	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9A8	0x00A9AA	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9AA	0x00A9AE	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9AE	0x00A9B0	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9B0	0x00A9B2	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9B2	0x00A9B4	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9B4	0x00A9B6	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9B6	0x00A9BA	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9BA	0x00A9BC	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9BC	0x00A9C0	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9C0	0x00A9C2	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9C2	0x00A9C4	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9C4	0x00A9C6	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9C6	0x00A9C8	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9C8	0x00A9CA	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9CA	0x00A9CE	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9CE	0x00A9D2	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9D2	0x00A9D4	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9D4	0x00A9D6	trap_line_a	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9D6	0x00A9DA	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9DA	0x00A9DC	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9DC	0x00A9DE	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9DE	0x00A9E0	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9E0	0x00A9E4	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9E4	0x00A9EA	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9EA	0x00A9EC	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9EC	0x00A9EE	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00A9EE	0x00A9F0	instrucao_sem_entrada_confirmada	Dois blocos terminados por RTS, com os modos de comando 1/2 e trap A085. Entrada externa em aberto.
+0x00AC08	0x00AC0A	trap_line_f	Opcode $FE0C de serviço do emulador 68k. Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC0A	0x00AC0C	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC0C	0x00AC0E	trap_line_f	Opcode $FE20 de serviço do emulador 68k. Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC0E	0x00AC16	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC16	0x00AC18	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC18	0x00AC1C	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC1C	0x00AC20	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC20	0x00AC26	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC26	0x00AC2C	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC2C	0x00AC32	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC32	0x00AC38	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC38	0x00AC3E	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC3E	0x00AC40	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC40	0x00AC42	trap_line_a	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC42	0x00AC46	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC46	0x00AC48	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC48	0x00AC4A	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC4A	0x00AC4C	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC4C	0x00AC52	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC52	0x00AC54	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC54	0x00AC58	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC58	0x00AC5C	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC5C	0x00AC5E	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00AC5E	0x00AC60	instrucao_remontada	Queda após $00AC06; os splices FE0C/FE20 têm entradas no mapa opcodes.tsv. O bloco converge a RTS.
+0x00B804	0x00B806	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B806	0x00B80C	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B80C	0x00B80E	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B80E	0x00B810	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B810	0x00B812	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B812	0x00B814	trap_line_a	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B814	0x00B818	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B818	0x00B81C	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B81C	0x00B81E	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B81E	0x00B820	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B828	0x00B82A	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B82E	0x00B830	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B830	0x00B832	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B832	0x00B834	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B83C	0x00B842	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B842	0x00B848	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B848	0x00B84C	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B856	0x00B85A	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00B85A	0x00B85C	instrucao_sem_entrada_confirmada	Bloco testa o estado no campo 0x2A0, usa A059, salva registradores e converge ao RTS $00B85A. Entrada externa em aberto.
+0x00C24A	0x00C250	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C250	0x00C252	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C252	0x00C258	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C258	0x00C25A	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C25A	0x00C25E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C25E	0x00C260	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C260	0x00C262	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C262	0x00C266	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C266	0x00C26A	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C26A	0x00C26E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C26E	0x00C274	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C274	0x00C278	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C278	0x00C27E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C27E	0x00C282	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C282	0x00C286	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C286	0x00C28A	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C28A	0x00C28E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C28E	0x00C292	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C292	0x00C294	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C294	0x00C296	trap_line_a	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C296	0x00C29A	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C29A	0x00C29E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C29E	0x00C2A2	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C2A2	0x00C2A4	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C2A4. Os 90 bytes coincidem integralmente com a G3 em 0x007D52.
+0x00C358	0x00C35E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C35E	0x00C360	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C360	0x00C366	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C366	0x00C368	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C368	0x00C36C	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C36C	0x00C36E	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C36E	0x00C370	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C370	0x00C374	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C374	0x00C378	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C378	0x00C37C	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C37C	0x00C382	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C382	0x00C386	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C386	0x00C38A	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C38A	0x00C390	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C390	0x00C394	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C394	0x00C398	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C398	0x00C39C	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C39C	0x00C3A0	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3A0	0x00C3A4	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3A4	0x00C3A6	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3A6	0x00C3A8	trap_line_a	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3A8	0x00C3AC	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3AC	0x00C3B0	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3B0	0x00C3B2	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00C3B2	0x00C3B4	instrucao_sem_entrada_confirmada	Caminho serial valida SP, estado $0DE0 e VBR. A execução prepara parâmetros para A092 ou converge a $00C3B2. Os 92 bytes coincidem integralmente com a G3 em 0x007E60.
+0x00FA60	0x00FA62	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA62	0x00FA64	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA64	0x00FA66	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA66	0x00FA6A	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA6A	0x00FA70	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA70	0x00FA72	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA72	0x00FA74	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA74	0x00FA7A	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA7A	0x00FA80	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA80	0x00FA82	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA82	0x00FA88	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA88	0x00FA8A	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA8A	0x00FA90	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA90	0x00FA94	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA94	0x00FA98	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA98	0x00FA9A	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA9A	0x00FA9E	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FA9E	0x00FAA0	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FAA0	0x00FAA2	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FAA2	0x00FAA4	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FAA4	0x00FAA6	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FAA6	0x00FAAC	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FAAC	0x00FAAE	instrucao_sem_entrada_confirmada	Caminhos de continuação por A5 e A6; $00FA66 instala $00FA70 antes de BRA a $01047E.
+0x00FBF8	0x00FBFC	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FBFC	0x00FC02	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC02	0x00FC08	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC08	0x00FC0A	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC0A	0x00FC0C	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC0C	0x00FC10	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC10	0x00FC12	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC12	0x00FC16	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC16	0x00FC18	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC18	0x00FC1A	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC1A	0x00FC1E	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC1E	0x00FC20	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC20	0x00FC24	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC24	0x00FC2A	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC2A	0x00FC2C	trap_line_a	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC2C	0x00FC30	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC30	0x00FC34	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC34	0x00FC3A	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC3A	0x00FC3E	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC3E	0x00FC40	trap_line_a	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC40	0x00FC44	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC44	0x00FC46	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC46	0x00FC48	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC48	0x00FC4C	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x00FC4C	0x00FC4E	instrucao_sem_entrada_confirmada	Caminho testa nível de modo de barramento em $0DD4, prepara bloco para comando e restaura o frame antes de retornar. Os 86 bytes coincidem integralmente com a G3 em 0x00B7D8.
+0x012C7E	0x012C82	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C82	0x012C84	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C84	0x012C88	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C88	0x012C8A	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C8A	0x012C8C	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C8C	0x012C90	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C90	0x012C94	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C94	0x012C98	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C98	0x012C9A	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C9A	0x012C9E	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012C9E	0x012CA0	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CA0	0x012CA2	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CA2	0x012CA4	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CA4	0x012CA8	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CA8	0x012CAA	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CAA	0x012CAE	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CAE	0x012CB0	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CB6	0x012CB8	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CB8	0x012CBA	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CBA	0x012CBC	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CBC	0x012CC0	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CC0	0x012CC4	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CC4	0x012CC8	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CC8	0x012CCA	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CCA	0x012CCC	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CCC	0x012CCE	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CCE	0x012CD0	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CD0	0x012CD2	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CD2	0x012CD6	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CD6	0x012CD8	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CD8	0x012CDC	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CDC	0x012CDE	instrucao_sem_entrada_confirmada	O primeiro bloco lê estado PMgr; os próximos selecionam callbacks nos campos +0x10 e +0x20 do descritor. Os 96 bytes coincidem integralmente com a G3 em 0x01153E.
+0x012CE0	0x012CE6	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CE6	0x012CEC	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CEC	0x012CEE	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CEE	0x012CF0	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CF0	0x012CF6	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CF6	0x012CF8	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CF8	0x012CFA	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CFA	0x012CFE	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012CFE	0x012D02	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D02	0x012D04	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D04	0x012D08	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D08	0x012D0C	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D0C	0x012D12	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D12	0x012D14	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D14	0x012D18	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D18	0x012D1A	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.
+0x012D1A	0x012D1C	instrucao_remontada	Destino dos seletores 0, 1 e 2 em $012CD8. A tabela tipo 1 comum aos dois descritores parte de $0090F8.

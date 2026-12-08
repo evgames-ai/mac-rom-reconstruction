@@ -1,0 +1,43 @@
+start	end_exclusive	classification	evidence
+0x0135AA	0x0135B4	instrucao_remontada	Entrada gravada em $019E após LEA em $01367E. G3 $011964–$01196E, 10 bytes idênticos. Quadra $088DF8 também coincide.
+0x013606	0x013614	instrucao_remontada	Queda após restauração em $013602. Desarma bit 6 e calcula callback $01361A. G3 $0119C0–$0119CE, 14 bytes idênticos. Quadra $088E38 também coincide.
+0x01361A	0x013624	instrucao_remontada	LEA de $013610 registra o callback em $019E por $013614. G3 $0119D4–$0119DE, 10 bytes idênticos. Quadra $088E4C também coincide.
+0x013674	0x013682	instrucao_remontada	Queda após restaurar registradores em $013670. BSET/LEA cadastra callback $0135AA. Os 14 bytes coincidem com G3 $011A2E. Quadra preserva o padrão e usa outro deslocamento no LEA.
+0x01373A	0x013746	instrucao_remontada	Continua após BSR $013736. Limpa bit zero em dois campos. G3 $011AE6–$011AF2, 12 bytes idênticos.
+0x013792	0x0137B2	instrucao_sem_entrada_confirmada	Prova de instruções pelo fluxo de teste SARA e vizinhança G3 $011B3A. Coincidem os 26 primeiros bytes, com deslocamento relativo distinto no BSR. Sem entrada externa demonstrada na New World.
+0x013810	0x01381C	instrucao_remontada	Queda de BNE.W em $01380C. Limpa bit zero em dois campos. G3 $011BB8–$011BC4, 12 bytes idênticos.
+0x013BB4	0x013BCA	instrucao_sem_entrada_confirmada	Trecho Open/Close com parâmetro +$12. Últimos 16 bytes idênticos em G3 $011ED6 e Quadra $0895DC. Entrada externa ou seleção em aberto.
+0x014806	0x014818	instrucao_sem_entrada_confirmada	G3 $00AA30 coincide nos 18 bytes. Rama após teste e chama operação com D0=shut. Entrada após RTS anterior ainda em aberto.
+0x0167F0	0x0167F6	instrucao_codificada	Queda do fluxo anterior. MOVE.L imediato retém a extensão original de 32 bits que GNU as encurta para MOVEQ. G3 $014340–$014346, 6 bytes idênticos.
+0x0167F6	0x0167F8	trap_line_f	FE04 selecionado com D0=5. G3 $014346–$014348, 2 bytes idênticos.
+0x0167F8	0x0167FA	instrucao_remontada	Continuação do trap FE04, copia A0 para A4. G3 $014348–$01434A, 2 bytes idênticos.
+0x016B04	0x016B1F	string_pascal	Texto de configuração do Debugger Nub com comprimento explícito. A mesma cadeia ocorre no G3. Consumidor específico desta cópia segue em aberto.
+0x016B6E	0x016B87	string_pascal	Texto de configuração do Debugger Nub com comprimento explícito. A mesma cadeia ocorre no G3. Consumidor específico desta cópia segue em aberto.
+0x016DAC	0x016DB2	instrucao_codificada	Queda do fluxo anterior. MOVE.L imediato retém a extensão original de 32 bits que GNU as encurta para MOVEQ. G3 $0148FC–$014902, 6 bytes idênticos.
+0x016DB2	0x016DB4	trap_line_f	FE04 selecionado com D0=5. G3 $014902–$014904, 2 bytes idênticos.
+0x016DB4	0x016DB6	instrucao_remontada	Continuação do trap FE04, copia A0 para A4. G3 $014904–$014906, 2 bytes idênticos.
+0x01AC7C	0x01AC86	instrucao_remontada	Queda após $01AC78, prepara bloco na pilha. G3 $0187CC–$0187D6, 10 bytes idênticos.
+0x01D418	0x01D424	instrucao_remontada	Queda do BNE anterior e grava callback no slot +$E4. Últimos 8 bytes iguais a G3 $01AF6C e Quadra $08BCA2.
+0x01DBCC	0x01DBD0	zeros	Quatro zeros à frente da identificação ASCII.
+0x01DBD0	0x01DBE0	ascii	Identificador ASCII de 16 bytes anterior à entrada de Slot Manager. Bloco idêntico no G3 $01B75C–$01B770.
+0x01E654	0x01E664	instrucao_remontada	Queda após gravar $FF01 em $01E650, decrementa e lê contador em -$12 do bloco $0CBC. G3 $01C384–$01C394, 16 bytes idênticos. Quadra $006748 também coincide.
+0x01ED12	0x01ED26	instrucao_remontada	Queda em $01ED12 após subir máscara de interrupções. Salva vetor $0008 e instala rotina indicada por +$E4 do Slot Manager. G3 $01CA5C–$01CA70, 20 bytes idênticos. Quadra $006D0C também coincide.
+0x01ED32	0x01ED3C	instrucao_remontada	Queda após elevar máscara de interrupções. Restaura vetor $0008 pelo slot temporário em $0CBC. G3 $01CA84–$01CA8E, 10 bytes idênticos. Quadra $006D36 também coincide.
+0x01EE42	0x01EE4C	instrucao_remontada	Queda em $01EE42. Empilha continuação em $01EE56 para o vetor +$F4. G3 $01CB94–$01CB9E, 10 bytes idênticos. Quadra $08BF7E também coincide.
+0x01EF04	0x01EF10	instrucao_remontada	Queda após $01EF02, guarda referência em tabela pós-indexada. G3 $01CC56–$01CC62, 12 bytes idênticos. Quadra $08C034 também coincide.
+0x01EF6C	0x01EF78	instrucao_remontada	Empilha retorno local $01EF7A e endereço do vetor +$44 do Slot Manager. G3 $01CCBE–$01CCCA, 12 bytes idênticos. Quadra $08C09A também coincide.
+0x01EFCE	0x01EFDA	instrucao_remontada	Empilha retorno local $01EFDC e endereço do vetor +$DC do Slot Manager. G3 $01C898–$01C8A4, 12 bytes idênticos. Quadra $006B98 também coincide.
+0x0258D4	0x0258DE	instrucao_remontada	Queda de $0258D0 e teste para BEQ em $0258DE. G3 $0209E4–$0209EE, 10 bytes idênticos.
+0x02631E	0x02632A	instrucao_remontada	Queda de $02631A. Limpa três flags. G3 $02142E–$02143A, 12 bytes idênticos. Quadra $013788 também coincide.
+0x028CB8	0x028CC2	instrucao_remontada	Queda de $028CB4. Testa bit zero após limpar um bit na memória baixa $0376. G3 $023F5C–$023F66, 10 bytes idênticos. Quadra $0100DC também coincide.
+0x028F2A	0x028F36	instrucao_remontada	Queda do BCS em $028F28. Ramos $028F16/$028F22 confirmam segunda entrada $028F30. G3 $023FDC–$023FE8, 12 bytes idênticos. Quadra $01015C também coincide.
+0x02970E	0x02976A	instrucao_sem_entrada_confirmada	Rotina análoga a LegacyGetVolInfo da Quadra $01086E. G3 $0249B2 tem 86 bytes iguais e correspondência do fluxo inteiro, com duas diferenças no deslocamento de BSR inicial e BRA final. Entrada externa continua sem prova nas duas ROMs.
+0x02A9FE	0x02AA28	instrucao_sem_entrada_confirmada	G3 $025CA2 preserva fluxo, últimos 34 bytes coincidem e só o BSR inicial difere no deslocamento. BRA precedente salta a faixa nas duas ROMs. Entrada externa em aberto.
+0x02CAE6	0x02CAEE	instrucao_remontada	LEA em $02CAEA carga callback $02CB06, que é armazenado em +$C(A0) em $02CAEE.
+0x02CB06	0x02CB24	instrucao_remontada	Entrada de callback pelo LEA em $02CAEA. G3 $027BFE coincide nos últimos 22 bytes.
+0x02CD28	0x02CD3A	instrucao_remontada	Continua após A050 em $02CD26. Restaura A0/A1 e atualiza estado. G3 $027E18–$027E2A, 18 bytes idênticos.
+0x02D3A0	0x02D3AC	instrucao_remontada	Queda do BNE em $02D39C, seguida de teste para BEQ em $02D3AC. G3 $028490–$02849C, 12 bytes idênticos.
+0x02DB5A	0x02DB64	instrucao_remontada	Queda após JSR $02DB56. Seta bit antes do JSR em $02DB64. G3 $028C4A–$028C54, 10 bytes idênticos.
+0x02DC28	0x02DC32	instrucao_remontada	Queda do BNE em $02DC26. Limpa bit antes do JSR em $02DC32. G3 $028D18–$028D22, 10 bytes idênticos.
+0x02F0C6	0x02F0CE	instrucao_remontada	LEA em $02F0CA carrega callback $02F0F2. MOVEL em $02F0CE escreve no campo de conclusão +$C(A0).
+0x02F0F2	0x02F114	instrucao_remontada	Callback referenciado por $02F0CA, coincidência dos bytes com G3 $02A1F2 salvo deslocamento da chamada em $02F0F6.

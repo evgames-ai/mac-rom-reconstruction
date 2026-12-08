@@ -1,0 +1,14 @@
+start	end_exclusive	classification	evidence
+0x000000	0x00009E	documento_chrp	Cabeçalho, descrição e declaração de compatibilidade
+0x00009E	0x0020F9	bitmap_rgb332_chrp	Imagem de boot de 64 × 64 em hexadecimal, convertida em PPM
+0x0020F9	0x002732	script_chrp	Validação da plataforma via propriedades model e compatible; publicação de supports-bootinfo
+0x002732	0x002C69	script_chrp	Limites do ELF e Toolbox LZSS; alocação, mapeamento e cópia
+0x002C69	0x002DE8	script_chrp	Criação de /rom/macos e da propriedade AAPL,toolbox-image,lzss
+0x002DE8	0x002FEC	script_chrp	Cópia do ELF para load-base, init-program e go
+0x002FEC	0x002FED	residuo_sem_consumidor	Byte $04 após a última quebra CR do documento; finalidade sem confirmação
+0x002FED	0x003FED	zeros	4096 bytes nulos preservados até a configuração FSPlusAPIs
+0x003FED	0x003FFA	dados_textuais	Texto FSPlusAPIs=0 seguido de CR
+0x003FFA	0x003FFD	residuo_sem_consumidor	Três bytes $6A9BD0; finalidade sem confirmação
+0x003FFD	0x004000	zeros	Três bytes nulos antes do carregador
+0x004000	0x010DB0	carregador_elf32	ELF32 PowerPC big-endian; elf-offset e elf-size do script CHRP
+0x010DB0	0x1DB092	toolbox_lzss	Imagem Toolbox comprimida; lzss-offset e lzss-size do script CHRP

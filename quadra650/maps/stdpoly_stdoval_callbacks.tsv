@@ -1,0 +1,7 @@
+owner	push_bounds	push_render	stddevloop_call	callback	start	end_exclusive	evidence
+STDPOLY	0x033B60	0x033B5C	0x033B64	bounds	0x033B74	0x033BA2	O vetor Toolbox AB28 em RAM $1AA0 chama STDDEVLOOP em $02C1E0. O callback de limites vem de +8(A6), recebe o destino por PEA em $02C258 e é chamado em $02C25E. Copia o retângulo a partir de +2 na estrutura Poly e aplica o deslocamento inverso do ponto do port via INSETRECT (A8A9).
+STDPOLY	0x033B60	0x033B5C	0x033B64	render	0x033BA2	0x033BEA	O callback desenhador vem de +12(A6) e é chamado em $02C38E. O verbo zero chama FRPOLY em $033D80. Os demais testam as regiões via RSECT (AB21) e passam por PUSHVERB (AB18) antes de DRAWPOLY em $034410.
+STDPOLY	0x033B60	0x033B5C	0x033B64	padding	0x033BEA	0x033BF0	Seis bytes zero após RTS, antes da próxima entrada alinhada.
+STDOVAL	0x03BA50	0x03BA4C	0x03BA54	bounds	0x03BA64	0x03BA74	O callback de limites recebe um ponteiro para copiar o retângulo e retorna pelo endereço salvo em D0 e transferido para A0.
+STDOVAL	0x03BA50	0x03BA4C	0x03BA54	render	0x03BA74	0x03BAD2	O callback recebe o retângulo pelo frame de STDOVAL, calcula largura e altura, usa PUTOVAL (AB1A) quando aplicável e chama DRAWARC pelo slot AB09 com ângulo inicial zero e varredura de 360 graus.
+STDOVAL	0x03BA50	0x03BA4C	0x03BA54	padding	0x03BAD2	0x03BAE0	Quatorze bytes zero após RTS, antes da próxima entrada alinhada.

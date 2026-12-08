@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x0F4A2B	0x0F4A2C	zeros	Byte zero após o nome NUL-terminado de FeatureCard referenciado por $0F48FE
+0x0F4A2C	0x0F4AAC	bitmap	32 linhas de quatro bytes, bit mais significativo à esquerda; silhuetas de três monitores. ID $03 dos descritores $15/$16 em $0F3204 e $0F3248.
+0x0F4AAC	0x0F4B2C	bitmap	32 linhas de quatro bytes, bit mais significativo à esquerda; máquina com teclado e seta. A tabela de drivers começa em $0F4B2C. ID $03 de Macintosh D Built-In Video em $0F309C.

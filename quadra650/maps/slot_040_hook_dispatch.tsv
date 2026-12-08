@@ -1,0 +1,2 @@
+selector	ram_byte_offset	default_target	override_target	condition	install	evidence
+57	0xE4	0x006CB0	0x08BCB2	CPUFlag == 4	0x08BCA2	INITJMPTBL instala a tabela base em $0DB8; INITJMPTBLPATCH substitui o vetor +$E4 após testar $012F

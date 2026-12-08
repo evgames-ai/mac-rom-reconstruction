@@ -1,0 +1,19 @@
+new_world_entry	table_entry	evidence
+0x02E1E2	0x02E130	selector 2 via JMP at $0769EC
+0x02E240	0x02E132	selector 3 via JMP at $0769EC
+0x02E2D0	0x02E134	selector 4 via JMP at $0769EC
+0x02E362	0x02E136	selector 5 via JMP at $0769EC
+0x02E3A6	0x02E138	selector 6 via JMP at $0769EC
+0x02E400	0x02E13A	selector 7 via JMP at $0769EC
+0x02E472	0x02E13C	selector 8 via JMP at $0769EC
+0x02E4B6	0x02E13E	selector 9 via JMP at $0769EC
+0x02E4F6	0x02E140	selector 10 via JMP at $0769EC
+0x02E53C	0x02E142	selector 11 via JMP at $0769EC
+0x02E5A8	0x02E144	selector 12 via JMP at $0769EC
+0x02E5EA	0x02E146	selector 13 via JMP at $0769EC
+0x02E682	0x02E148	selector 14 via JMP at $0769EC
+0x02E6C0	0x02E12E	selector 1 via JMP at $0769EC
+0x02E70C	0x02E14C	selector 16 via JMP at $0769EC
+0x02E73C	0x02E14E	selector 17 via JMP at $0769EC
+0x02E76C	0x02E150	selector 18 via JMP at $0769EC
+0x02EAFC	0x02E14A	selector 15 via JMP at $0769EC

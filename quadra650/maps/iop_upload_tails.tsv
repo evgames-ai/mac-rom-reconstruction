@@ -1,0 +1,3 @@
+resource_id	terminator_rom	following_byte_rom	following_byte	proof	remaining_question
+1	0x05D589	0x05D58A	0x80	$004D64 lê o comprimento zero, $004D66 desvia para $004D80. A0 só volta a ser usado como destino em $004DBA, e nenhum operando lê o byte seguinte nessa via.	A finalidade do byte $80 e eventual leitor fora desta via continuam desconhecidos.
+0	0x06007B	0x06007C	0x80	$004D64 lê o comprimento zero, $004D66 desvia para $004D80. A0 só volta a ser usado como destino em $004DBA, e nenhum operando lê o byte seguinte nessa via.	A finalidade do byte $80 e eventual leitor fora desta via continuam desconhecidos.

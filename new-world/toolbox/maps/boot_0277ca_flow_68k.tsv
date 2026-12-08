@@ -1,0 +1,140 @@
+instruction	destination	decoded_operand	status
+0x0277CA	0x02B29C	selector 0 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277CE	0x02B1CA	selector 1 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277D2	0x02B1C0	selector 2 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277D6	0x02B1B6	selector 3 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277DA	0x02B1AC	selector 4 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277DE	0x02B17A	selector 5 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277E2	0x02B184	selector 6 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277E6	0x02B1A2	selector 7 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277EA	0x02B166	selector 8 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277EE	0x02B15C	selector 9 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277F2	0x02B152	selector 10 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277F6	0x02B13E	selector 11 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277FA	0x02B2A6	selector 12 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0277FE	0x02B2B0	selector 13 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027802	0x02B2BA	selector 14 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027806	0x02B2C4	selector 15 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02780A	0x02B2CE	selector 16 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02780E	0x02B2D8	selector 17 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027812	0x02B10C	selector 18 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027816	0x027A2A	selector 19 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02781A	0x02DACC	selector 20 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02781E	0x02DAC2	selector 21 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027822	0x02DAB8	selector 22 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027826	0x02DAAE	selector 23 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02782A	0x02D7DC	selector 24 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02782E	0x02D6AE	selector 25 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027832	0x02B170	selector 26 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027836	0x02EC44	selector 27 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02783A	0x027A2A	selector 28 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02783E	0x027A2A	selector 29 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027842	0x027A2A	selector 30 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027846	0x027A2A	selector 31 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02784A	0x02FA64	selector 32 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02784E	0x02FAE4	selector 33 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027852	0x02FC02	selector 34 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027856	0x02FCA4	selector 35 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02785A	0x02FD60	selector 36 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02785E	0x02FFF0	selector 37 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027862	0x030118	selector 38 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027866	0x0301E2	selector 39 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02786A	0x030264	selector 40 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02786E	0x030336	selector 41 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027872	0x0302E4	selector 42 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027876	0x030386	selector 43 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02787A	0x0304A0	selector 44 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02787E	0x0305C0	selector 45 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027882	0x02FA3E	selector 46 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027886	0x030516	selector 47 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02788A	0x02B26A	selector 48 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02788E	0x0279B0	selector 49 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027892	0x0279B0	selector 50 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027896	0x0279B0	selector 51 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02789A	0x0279B0	selector 52 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02789E	0x0279B0	selector 53 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278A2	0x0279B0	selector 54 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278A6	0x0279B0	selector 55 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278AA	0x0279F0	selector 56 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278AE	0x0279F0	selector 57 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278B2	0x0279B0	selector 58 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278B6	0x0279B0	selector 59 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278BA	0x0279B0	selector 60 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278BE	0x0279B0	selector 61 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278C2	0x0279B0	selector 62 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278C6	0x0279B0	selector 63 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278CA	0x0279B0	selector 64 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278CE	0x027A2A	selector 65 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278D2	0x0279B0	selector 66 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278D6	0x0279B0	selector 67 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0278DA	0x027A2A	selector 68 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278DE	0x027A2A	selector 69 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278E2	0x027A2A	selector 70 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278E6	0x027A2A	selector 71 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278EA	0x027A2A	selector 72 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278EE	0x027A2A	selector 73 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278F2	0x027A2A	selector 74 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278F6	0x027A2A	selector 75 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278FA	0x027A2A	selector 76 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x0278FE	0x027A2A	selector 77 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027902	0x027A2A	selector 78 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027906	0x027A2A	selector 79 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02790A	0x02976A	selector 80 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02790E	0x0279C8	selector 81 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027912	0x0279C8	selector 82 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027916	0x0279C8	selector 83 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02791A	0x0279C8	selector 84 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02791E	0x0279C8	selector 85 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027922	0x0279C8	selector 86 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027926	0x0279C8	selector 87 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02792A	0x0279C8	selector 88 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02792E	0x0279C8	selector 89 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027932	0x0279C8	selector 90 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027936	0x0279C8	selector 91 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02793A	0x0279C8	selector 92 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02793E	0x0279C8	selector 93 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027942	0x0279C8	selector 94 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027946	0x0279C8	selector 95 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02794A	0x0279B0	selector 96 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02794E	0x0279B0	selector 97 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027952	0x02B288	selector 98 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x027956	0x02B292	selector 99 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	destino já mapeado
+0x02795A	0x0279B0	selector 100 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02795E	0x0279B0	selector 101 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027962	0x0279B0	selector 102 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027966	0x0279B0	selector 103 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02796A	0x0279B0	selector 104 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02796E	0x0279B0	selector 105 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027972	0x0279B0	selector 106 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027976	0x0279B0	selector 107 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02797A	0x0279B0	selector 108 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x02797E	0x0279B0	selector 109 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027982	0x0279B0	selector 110 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x027986	0x0279B0	selector 111 via unsigned bound 112 at 0x0277A8, ADD and JMP A2 at 0x0277C4	novo destino
+0x0279AA	0x027B42	bra.l $27b42	destino já mapeado
+0x0279B0	0x027A78	jsr $27a78(pc)	destino já mapeado
+0x0279B4	0x028AE4	jsr $28ae4(pc)	destino já mapeado
+0x0279B8	0x027B42	bne.w $27b42	destino já mapeado
+0x0279C4	0x0279A0	bne.b $279a0	novo destino
+0x0279C6	0x0279A8	bra.b $279a8	novo destino
+0x0279C8	0x027A78	jsr $27a78(pc)	destino já mapeado
+0x0279D0	0x027A4A	jsr $27a4a(pc)	destino já mapeado
+0x0279D4	0x027B42	bne.w $27b42	destino já mapeado
+0x0279EC	0x0279A0	bne.b $279a0	novo destino
+0x0279EE	0x0279A8	bra.b $279a8	novo destino
+0x0279F0	0x027A78	jsr $27a78(pc)	destino já mapeado
+0x0279F4	0x028AE4	jsr $28ae4(pc)	destino já mapeado
+0x0279F8	0x027B42	bne.w $27b42	destino já mapeado
+0x027A04	0x0279A8	beq.b $279a8	novo destino
+0x027A06	0x027E48	bsr.w $27e48	destino já mapeado
+0x027A0A	0x0297BE	jsr $297be(pc)	destino já mapeado
+0x027A12	0x027A24	beq.b $27a24	novo destino
+0x027A14	0x0297C6	jsr $297c6(pc)	destino já mapeado
+0x027A18	0x027A0E	bcs.b $27a0e	novo destino
+0x027A20	0x027B42	bra.w $27b42	destino já mapeado
+0x027A26	0x0279A0	bra.w $279a0	novo destino
+0x02976A	0x027A78	jsr $27a78(pc)	destino já mapeado
+0x029774	0x027A4A	bsr.w $27a4a	destino já mapeado
+0x029778	0x029786	bmi.b $29786	novo destino
+0x02977C	0x02978A	bsr.w $2978a	destino já mapeado
+0x029786	0x027B42	jmp $27b42(pc)	destino já mapeado

@@ -1,0 +1,34 @@
+start	end_exclusive	classification	evidence
+0x04F0EC	0x04F130	string	Aviso de copyright terminado em NUL
+0x0D50F6	0x0D5100	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x06
+0x0D5204	0x0D5210	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x7C
+0x0D52D4	0x0D52E0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x1C
+0x0D5324	0x0D5330	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x6C
+0x0D5374	0x0D5380	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x24
+0x0D53C4	0x0D53D0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x74
+0x0D5414	0x0D5420	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x2C
+0x0D5464	0x0D5470	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x7C
+0x0D5514	0x0D5520	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x94
+0x0D5574	0x0D5580	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x5C
+0x0D55D4	0x0D55E0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x24
+0x0D5634	0x0D5640	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x84
+0x0D56A4	0x0D56B0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x5C
+0x0D5704	0x0D5710	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x24
+0x0D5764	0x0D5770	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x84
+0x0D57C4	0x0D57D0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x4C
+0x0D5824	0x0D5830	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x14
+0x0D5884	0x0D5890	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x74
+0x0D58E4	0x0D58F0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x3C
+0x0D5944	0x0D5950	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x04
+0x0D59A4	0x0D59B0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x64
+0x0D5A04	0x0D5A10	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x2C
+0x0D5A64	0x0D5A70	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x8C
+0x0D5AC4	0x0D5AD0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x54
+0x0D9488	0x0D9490	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x80
+0x0DA6D8	0x0DA6E0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x68
+0x0DB9C8	0x0DB9D0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x58
+0x0DBCB8	0x0DBCC0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x50
+0x0DCC94	0x0DCCA0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x24
+0x0E28D4	0x0E28E0	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x5C
+0x0E3654	0x0E3660	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x34
+0x0F2C88	0x0F2C94	preenchimento	Coincidência integral com padrão periódico de $98 bytes que começa em $0F0000, fase 0x00

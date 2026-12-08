@@ -1,0 +1,4 @@
+selector	pointer_push	call_or_jump	target	evidence
+0	0x0DD292	0x0DD29A	0x0DD2AE	ABCA callback
+6	0x0DD94C	0x0DD954	0x0DD970	ABCA callback
+6	0x0DDA32	0x0DDBFA	0x0DDAB0	stack continuation

@@ -1,0 +1,110 @@
+start	end_exclusive	classification	evidence
+0x063AC4	0x063AD0	dados_estruturados	LEA $063A82 e $063A96 fornecem o início do modelo copiado por BlockMove em $063A9C. A diferença até $063BA8 dá o tamanho $E4. Os papéis individuais dos três longs seguem indeterminados.
+0x06F774	0x06F776	string_pascal	PEA $06F700 empilha a cadeia de um espaço para InsertMenuItem, trap $A826 em $06F706.
+0x06F776	0x06F778	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0714D0	0x0714D2	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071554	0x071560	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0715E7	0x0715F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071670	0x071672	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07176F	0x071772	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071877	0x071880	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0718E6	0x0718F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071934	0x071940	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071A03	0x071A10	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071A4C	0x071A50	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071B52	0x071B60	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071BCC	0x071BD0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071C1D	0x071C20	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071D16	0x071D20	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071D83	0x071D90	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071E6E	0x071E70	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071EA9	0x071EAE	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071EFB	0x071F00	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x071F6A	0x071F6E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07204C	0x07204E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0720D5	0x0720E0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072107	0x07210E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072157	0x072160	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072230	0x07223C	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07241B	0x072420	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072502	0x07250E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072611	0x072620	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07269D	0x0726A0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07281E	0x072820	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072931	0x072940	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072AFB	0x072B00	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072B46	0x072B50	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072B81	0x072B90	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072CA6	0x072CB0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072CD7	0x072CE0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x072FC3	0x072FD0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073038	0x073040	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0730CB	0x0730D0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0730F3	0x0730FE	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073123	0x07312E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0731ED	0x0731F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0732B8	0x0732C0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073320	0x07332E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0733E6	0x0733E8	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0734EE	0x0734F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0735E1	0x0735E4	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07364C	0x073650	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073877	0x07387A	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073A94	0x073A96	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073B6E	0x073B70	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073C75	0x073C7A	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073D2B	0x073D30	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073DCD	0x073DD0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073E0B	0x073E10	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x073E65	0x073E70	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0743AD	0x0743B0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074418	0x07441E	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0744A1	0x0744AE	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074683	0x07468C	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0746D6	0x0746D8	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07478A	0x07478C	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0748EB	0x0748F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074955	0x074960	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0749E5	0x0749F0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074A5A	0x074A60	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074AC0	0x074AC2	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074B86	0x074B88	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074C94	0x074C9A	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074CCF	0x074CDE	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074D48	0x074D50	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074E04	0x074E06	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074E99	0x074EA0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074EF2	0x074EFA	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x074FFA	0x075000	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0750E2	0x0750EA	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075172	0x075180	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075303	0x075306	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075544	0x075550	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075648	0x07564C	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075860	0x075866	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075B45	0x075B48	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075D35	0x075D38	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075E2C	0x075E30	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x075F93	0x075F96	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07611F	0x076122	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076359	0x07635C	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07643D	0x076440	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076615	0x076618	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076656	0x076658	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076728	0x07672A	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076852	0x076854	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07689E	0x0768A0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0768EF	0x0768F2	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076932	0x076934	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x076A88	0x076A90	zeros	Oito zeros precedem o Rect endereçado por PlotCIcon e PlotIcon.
+0x076A90	0x076A98	dados_estruturados	PEA $076BAC e $076BC2 passam os quatro campos QuickDraw top,left,bottom,right para PlotCIcon $AA1F e PlotIcon $A94B.
+0x076A98	0x076A99	string_pascal	PEA $076B62 empilha a cadeia vazia logo após o Rect da nova janela para NewDialog $A97D.
+0x076A99	0x076A9A	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x07BFA2	0x07BFA8	string_pascal	Cadeia Pascal Roman, com comprimento 5. Registro idêntico na G3 $082022 e Quadra $01D922. Leitor direto local não confirmado.
+0x07C5C4	0x07C5DC	dados_estruturados	Constantes de calendário 86400 e 4294967295 em ponto flutuante estendido. Mesmas sequências G3 $082644 e Quadra $01E784, onde a fonte identifica SECSINDAYX e MAXOLDDATE.
+0x08242E	0x082436	dados_estruturados	Quatro words com mesma ordem da tabela LocaleStringTableOffsets da Quadra e da G3 $0884AE. Consumidor direto na New World não confirmado.
+0x08D3A5	0x08D3B0	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x090934	0x090938	dados_estruturados	Par de words assinado (1,1) QDInitialArrowHotspot no fim do registro de cursor QuickDraw, idêntico à Quadra $03168C.
+0x09A78A	0x09A79A	dados_estruturados	Duas permutações de 0 a 7, idênticas à G3 $0A07FA. O papel dos elementos e o leitor na New World seguem indeterminados.
+0x0A1563	0x0A1564	zeros	Bytes integralmente zerados na ROM expandida. Nenhuma função associada inferida.
+0x0BF6F2	0x0BF6F6	dados_estruturados	Padrão 16.16 de 1.0 idêntico ao da Quadra em fonts_quickdraw.s e à G3 $0C58D6, junto às tabelas do Font Manager. Referência direta New World ainda indeterminada.

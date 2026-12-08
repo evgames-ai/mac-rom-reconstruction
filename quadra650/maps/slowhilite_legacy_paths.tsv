@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x02BFD4	0x02C05A	instrucao_sem_entrada_confirmada	trap AB70 aponta para RSLOWHILITE em $02BFD0, cujo BRA.W salta para $02ABA6; corpo coerente, desvia a $02ABA6/$02AB3C, sem entrada demonstrada
+0x02C05A	0x02C060	preenchimento	seis zeros entre BRA para $02C008 e RTRANSPARENT

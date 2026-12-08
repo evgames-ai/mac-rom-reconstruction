@@ -1,0 +1,11 @@
+start	end_exclusive	classification	evidence
+0x02AB6E	0x02AB7E	instrucao_remontada	RegionPatternOffsetBody. Sequência de atualização com os offsets de frame −144, −142 e −138. O BRA.B em $02AB6C salta o bloco. Busca estática de branches, DBcc e referências PC-relativas ou absolutas não confirmou entrada externa. O final converge em $02AB8A.
+0x02AB7E	0x02AB8A	instrucao_remontada	RegionPatternRingBody. Incrementa D7 módulo 16 e carrega longword pelo ponteiro em −136(A6). A leitura usa o mesmo endereço indexado de $02AA42; a busca estática não confirmou entrada externa para o corpo preservado. Continua em $02AB8A.
+0x027342	0x02734A	tabela	FontStyleFallbackWeights. $027372 soma os oito pesos de acordo com os bits do estilo. $02736A e DBRA em $027376 delimitam índice 7 a 0.
+0x028EF6	0x028EFE	tabela	TextPictureLegacyMode. $028ED0 lê uma de oito entradas e $028EDC grava opcode PICT 5 quando o modo de texto muda.
+0x029B1E	0x029B26	tabela	LineLegacyModeMap. $029B0A limita índice a 0–7; $029B10 carrega modo de composição; byte negativo é rejeitado pelo BMI em $029B14.
+0x032E18	0x032E20	tabela	PatternPictureLegacyMode. $032DCE mascara índice com 7 e $032DD2 converte modo de padrão na gravação PICT.
+0x033FBC	0x033FC4	tabela	RectangleLegacyModeMap. $033FA8 limita índice e $033FAE busca modo de composição equivalente do retângulo, rejeitando entradas negativas.
+0x0347BC	0x0347C4	tabela	ArcLegacyModeMap. $0347A8 limita índice e $0347AE busca modo de composição equivalente do arco, rejeitando entradas negativas.
+0x03511E	0x035126	tabela	BitsPictureLegacyMode. $035172 mascara índice e $035176 converte o modo escrito por PUTPICWORD em $03517C.
+0x03D780	0x03D798	estrutura	SYSCOLORS. O fallback em $03E2DC–$03E2E2 copia exatamente 24 bytes via PTRTOHAND. NEWPALETTE em $03E2F6 recebe dois como número explícito de cores e usa os dois ColorSpecs branco e preto. A word nominal ctSize $000F foi preservada.

@@ -1,0 +1,26 @@
+start	end_exclusive	classification	evidence
+0x073940	0x0764C0	recurso_68k_misto	entrada do recurso PACK 4 em $073940; codigo alcancado por fluxo direto
+0x07397E	0x0739B8	tabela	offsets de 16 bits lidos em $07395E; base $073946
+0x0739B8	0x0739D6	tabela	offsets de 16 bits lidos em $073974; base $073946
+0x079DE0	0x07A340	recurso_68k_misto	entrada do recurso PACK 7 em $079DE0; codigo alcancado por fluxo direto
+0x079DE2	0x079DEC	estrutura	BRA pula cabecalho interno PACK 7, assinatura e ID concordam com o diretorio
+0x0D7840	0x0D886E	recurso_68k_misto	entrada do recurso atlk 10 em $0D7840; codigo alcancado por fluxo direto
+0x0D94C0	0x0D977A	recurso_68k_misto	entrada do recurso atlk 3 em $0D94C0; codigo alcancado por fluxo direto
+0x0D94C4	0x0D9516	metadados	dados entre os dois stubs BRA e o primeiro destino em $0D9516; incluem texto de identificacao
+0x0D97B0	0x0DA6D8	recurso_68k_misto	entrada do recurso ltlk 2 em $0D97B0; codigo alcancado por fluxo direto
+0x0D97CE	0x0D97E4	tabela	offsets de 16 bits lidos em $0D97C6; base $0D97CE
+0x0DA710	0x0DADAC	recurso_68k_misto	entrada do recurso ltlk 3 em $0DA710; codigo alcancado por fluxo direto
+0x0DA716	0x0DA768	metadados	dados entre os dois stubs BRA e o primeiro destino em $0DA768; incluem texto de identificacao
+0x0DBA00	0x0DBCB8	recurso_68k_misto	entrada do recurso atlk 1 em $0DBA00; codigo alcancado por fluxo direto
+0x0DBA04	0x0DBA56	metadados	dados entre os dois stubs BRA e o primeiro destino em $0DBA56; incluem texto de identificacao
+0x0DBCF0	0x0DCC94	recurso_68k_misto	entrada do recurso ltlk 0 em $0DBCF0; codigo alcancado por fluxo direto
+0x0DBD0E	0x0DBD24	tabela	offsets de 16 bits lidos em $0DBD06; base $0DBD0E
+0x0DCCD0	0x0DD37C	recurso_68k_misto	entrada do recurso ltlk 1 em $0DCCD0; codigo alcancado por fluxo direto
+0x0DCCD6	0x0DCD28	metadados	dados entre os dois stubs BRA e o primeiro destino em $0DCD28; incluem texto de identificacao
+0x0E0B30	0x0E271A	recurso_68k_misto	entrada do recurso lmgr 0 em $0E0B30; codigo alcancado por fluxo direto
+0x0E0B34	0x0E0B7A	metadados	dados entre os dois stubs BRA e o primeiro destino em $0E0B7A; incluem texto de identificacao
+0x0E7FC0	0x0E99F0	recurso_68k_misto	entrada do recurso PACK 5 em $0E7FC0; codigo alcancado por fluxo direto
+0x0E9A20	0x0EDC70	recurso_68k_misto	entrada do recurso PACK 4 em $0E9A20; codigo alcancado por fluxo direto
+0x0E9A22	0x0E9A2C	estrutura	BRA pula cabecalho interno PACK 4, assinatura e ID concordam com o diretorio
+0x0EDCA0	0x0F0000	recurso_68k_misto	entrada do recurso PACK 5 em $0EDCA0; codigo alcancado por fluxo direto
+0x0EDCA2	0x0EDCAC	estrutura	BRA pula cabecalho interno PACK 5, assinatura e ID concordam com o diretorio

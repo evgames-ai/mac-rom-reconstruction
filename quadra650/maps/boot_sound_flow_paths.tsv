@@ -1,0 +1,133 @@
+start	end_exclusive	classification	evidence
+0x004260	0x004264	instrucao_remontada	continuação A6 carregada em $004258 pelo chamador INITSNDHW
+0x004264	0x004266	instrucao_remontada	fallthrough from 0x004260
+0x004278	0x00427C	instrucao_remontada	continuação A6 carregada por INITSNDNORAM em $00426A antes do salto em $004274
+0x00427C	0x004280	instrucao_remontada	fallthrough from 0x004278
+0x004280	0x004284	instrucao_remontada	fallthrough from 0x00427c
+0x004284	0x00428A	instrucao_remontada	fallthrough from 0x004280
+0x00428A	0x00428E	instrucao_remontada	fallthrough from 0x004284
+0x00428E	0x004292	instrucao_remontada	continuacao carregada em $004280 antes do salto $00428A
+0x004292	0x004294	instrucao_remontada	fallthrough from 0x00428e
+0x004294	0x004296	instrucao_remontada	fallthrough from 0x004292
+0x004296	0x004298	instrucao_remontada	fallthrough from 0x004294
+0x004298	0x00429C	instrucao_remontada	direct edge from 0x004292
+0x00429C	0x0042A0	instrucao_remontada	fallthrough from 0x004298
+0x0042A0	0x0042A6	instrucao_remontada	fallthrough from 0x00429c
+0x0042A6	0x0042AA	instrucao_remontada	fallthrough from 0x0042a0
+0x0042AA	0x0042AE	instrucao_remontada	direct edge from 0x004296
+0x0042AE	0x0042B0	instrucao_remontada	fallthrough from 0x0042aa
+0x0042B0	0x0042B6	instrucao_remontada	fallthrough from 0x0042ae
+0x0042B6	0x0042B8	instrucao_remontada	fallthrough from 0x0042b0
+0x0042B8	0x0042BC	instrucao_remontada	fallthrough from 0x0042b6
+0x0042BC	0x0042BE	instrucao_remontada	fallthrough from 0x0042b8
+0x0042BE	0x0042C0	instrucao_remontada	fallthrough from 0x0042bc
+0x0042C0	0x0042C4	instrucao_remontada	fallthrough from 0x0042be
+0x0042C4	0x0042CA	instrucao_remontada	fallthrough from 0x0042c0
+0x0042CA	0x0042CE	instrucao_remontada	fallthrough from 0x0042c4
+0x0042CE	0x0042D0	instrucao_remontada	continuacao carregada em $0042C0 antes do salto $0042CA
+0x0042D0	0x0042D4	instrucao_remontada	fallthrough from 0x0042ce
+0x0042D4	0x0042D8	instrucao_remontada	fallthrough from 0x0042d0
+0x0042D8	0x0042DA	instrucao_remontada	continuacao carregada em $0042D0 antes do salto $0042D4
+0x0042DA	0x0042DC	instrucao_remontada	fallthrough from 0x0042d8
+0x0BD27E	0x0BD282	instrucao_remontada	LEA $0BD270 grava A6 antes do salto $0BD27A a GETHARDWAREINFO
+0x0BD282	0x0BD286	instrucao_remontada	fallthrough from 0x0bd27e
+0x0BD286	0x0BD28A	instrucao_remontada	fallthrough from 0x0bd282
+0x0BD28A	0x0BD290	instrucao_remontada	fallthrough from 0x0bd286
+0x0BD290	0x0BD294	instrucao_remontada	fallthrough from 0x0bd28a
+0x0BD294	0x0BD298	instrucao_remontada	continuacao carregada em $0BD286 antes do salto $0BD290
+0x0BD298	0x0BD29A	instrucao_remontada	fallthrough from 0x0bd294
+0x0BD29A	0x0BD29C	instrucao_remontada	fallthrough from 0x0bd298
+0x0BD29C	0x0BD29E	instrucao_remontada	fallthrough from 0x0bd29a
+0x0BD29E	0x0BD2A2	instrucao_remontada	direct edge from 0x0bd298
+0x0BD2A2	0x0BD2A6	instrucao_remontada	fallthrough from 0x0bd29e
+0x0BD2A6	0x0BD2AC	instrucao_remontada	fallthrough from 0x0bd2a2
+0x0BD2AC	0x0BD2B0	instrucao_remontada	fallthrough from 0x0bd2a6
+0x0BD2CE	0x0BD2D0	instrucao_remontada	LEA $0BD2C0 grava A5 antes do salto $0BD2CA a INITSNDNORAM
+0x0BD2D0	0x0BD2D2	instrucao_remontada	fallthrough from 0x0bd2ce
+0x0BD2D2	0x0BD2D6	instrucao_remontada	fallthrough from 0x0bd2d0
+0x0BD2D6	0x0BD2DA	instrucao_remontada	fallthrough from 0x0bd2d2
+0x0BD2DA	0x0BD2DE	instrucao_remontada	fallthrough from 0x0bd2d6
+0x0BD2DE	0x0BD2E4	instrucao_remontada	fallthrough from 0x0bd2da
+0x0BD2E4	0x0BD2E6	instrucao_remontada	fallthrough from 0x0bd2de
+0x0BD2E6	0x0BD2EA	instrucao_remontada	fallthrough from 0x0bd2e4
+0x0BD2EA	0x0BD2EE	instrucao_remontada	fallthrough from 0x0bd2e6
+0x0BD2EE	0x0BD2F0	instrucao_remontada	fallthrough from 0x0bd2ea
+0x0BD2F0	0x0BD2F4	instrucao_remontada	fallthrough from 0x0bd2ee
+0x0BD2F4	0x0BD2F6	instrucao_remontada	fallthrough from 0x0bd2f0
+0x0BD2F6	0x0BD2FC	instrucao_remontada	direct edge from 0x0bd2e4
+0x0BD2FC	0x0BD2FE	instrucao_remontada	fallthrough from 0x0bd2f6
+0x0BD2FE	0x0BD302	instrucao_remontada	fallthrough from 0x0bd2fc
+0x0BD302	0x0BD306	instrucao_remontada	fallthrough from 0x0bd2fe
+0x0BD306	0x0BD308	instrucao_remontada	fallthrough from 0x0bd302
+0x0BD308	0x0BD30C	instrucao_remontada	fallthrough from 0x0bd306
+0x0BD30C	0x0BD30E	instrucao_remontada	fallthrough from 0x0bd308
+0x0BD30E	0x0BD314	instrucao_remontada	direct edge from 0x0bd2fc
+0x0BD314	0x0BD318	instrucao_remontada	fallthrough from 0x0bd30e
+0x0BD318	0x0BD31A	instrucao_remontada	fallthrough from 0x0bd314
+0x0BD31A	0x0BD31E	instrucao_remontada	fallthrough from 0x0bd318
+0x0BD31E	0x0BD320	instrucao_remontada	fallthrough from 0x0bd31a
+0x0BD320	0x0BD324	instrucao_remontada	fallthrough from 0x0bd31e
+0x0BD324	0x0BD328	instrucao_codificada	fallthrough from 0x0bd320
+0x0BD328	0x0BD32C	instrucao_remontada	fallthrough from 0x0bd324
+0x0BD32C	0x0BD330	instrucao_remontada	fallthrough from 0x0bd328
+0x0BD330	0x0BD334	instrucao_remontada	fallthrough from 0x0bd32c
+0x0BD334	0x0BD336	instrucao_remontada	direct edge from 0x0bd2f4
+0x0BD336	0x0BD338	instrucao_remontada	fallthrough from 0x0bd334
+0x0BD338	0x0BD33C	instrucao_remontada	fallthrough from 0x0bd336
+0x0BD33C	0x0BD340	instrucao_remontada	fallthrough from 0x0bd338
+0x0BD340	0x0BD342	instrucao_remontada	fallthrough from 0x0bd33c
+0x0BD342	0x0BD34A	instrucao_remontada	fallthrough from 0x0bd340
+0x0BD34A	0x0BD352	instrucao_remontada	fallthrough from 0x0bd342
+0x0BD352	0x0BD356	instrucao_remontada	fallthrough from 0x0bd34a
+0x0BD356	0x0BD35A	instrucao_remontada	fallthrough from 0x0bd352
+0x0BD35A	0x0BD35E	instrucao_remontada	fallthrough from 0x0bd356
+0x0BD35E	0x0BD360	instrucao_remontada	fallthrough from 0x0bd35a
+0x0BD360	0x0BD362	instrucao_remontada	fallthrough from 0x0bd35e
+0x0BD362	0x0BD364	instrucao_remontada	fallthrough from 0x0bd360
+0x0BD364	0x0BD368	instrucao_remontada	direct edge from 0x0bd35e
+0x0BD368	0x0BD36A	instrucao_remontada	fallthrough from 0x0bd364
+0x0BD36A	0x0BD36C	instrucao_remontada	fallthrough from 0x0bd368
+0x0BD36C	0x0BD36E	instrucao_remontada	fallthrough from 0x0bd36a
+0x0BD36E	0x0BD370	instrucao_remontada	direct edge from 0x0bd368
+0x0BD370	0x0BD374	instrucao_remontada	direct edge from 0x0bd362
+0x0BD374	0x0BD378	instrucao_remontada	fallthrough from 0x0bd370
+0x0BD378	0x0BD37C	instrucao_remontada	fallthrough from 0x0bd374
+0x0BD37C	0x0BD37E	instrucao_remontada	direct edge from 0x0bd340
+0x0BD37E	0x0BD382	instrucao_remontada	fallthrough from 0x0bd37c
+0x0BD382	0x0BD384	instrucao_remontada	fallthrough from 0x0bd37e
+0x0BD384	0x0BD388	instrucao_remontada	fallthrough from 0x0bd382
+0x0BD388	0x0BD38A	instrucao_remontada	fallthrough from 0x0bd384
+0x0BD38A	0x0BD390	instrucao_remontada	fallthrough from 0x0bd388
+0x0BD390	0x0BD392	instrucao_remontada	fallthrough from 0x0bd38a
+0x0BD392	0x0BD394	instrucao_remontada	fallthrough from 0x0bd390
+0x0BD394	0x0BD39A	instrucao_remontada	fallthrough from 0x0bd392
+0x0BD39A	0x0BD39C	instrucao_remontada	fallthrough from 0x0bd394
+0x0BD39C	0x0BD39E	instrucao_remontada	fallthrough from 0x0bd39a
+0x0BD39E	0x0BD3A0	instrucao_remontada	fallthrough from 0x0bd39c
+0x0BD3A0	0x0BD3A4	instrucao_remontada	fallthrough from 0x0bd39e
+0x0BD3A4	0x0BD3A6	instrucao_remontada	fallthrough from 0x0bd3a0
+0x0BD3A6	0x0BD3A8	instrucao_remontada	fallthrough from 0x0bd3a4
+0x0BD3A8	0x0BD3AA	instrucao_remontada	fallthrough from 0x0bd3a6
+0x0BD3AA	0x0BD3AC	instrucao_remontada	fallthrough from 0x0bd3a8
+0x0BD3AC	0x0BD3AE	instrucao_remontada	fallthrough from 0x0bd3aa
+0x0BD3AE	0x0BD3B0	instrucao_remontada	fallthrough from 0x0bd3ac
+0x0BD3B0	0x0BD3B2	instrucao_remontada	fallthrough from 0x0bd3ae
+0x0BD3B2	0x0BD3B6	instrucao_remontada	direct edge from 0x0bd3c8
+0x0BD3B6	0x0BD3B8	instrucao_remontada	fallthrough from 0x0bd3b2
+0x0BD3B8	0x0BD3BA	instrucao_remontada	fallthrough from 0x0bd3b6
+0x0BD3BA	0x0BD3BC	instrucao_remontada	fallthrough from 0x0bd3b8
+0x0BD3BC	0x0BD3BE	instrucao_remontada	fallthrough from 0x0bd3ba
+0x0BD3BE	0x0BD3C2	instrucao_remontada	fallthrough from 0x0bd3bc
+0x0BD3C2	0x0BD3C6	instrucao_remontada	fallthrough from 0x0bd3be
+0x0BD3C6	0x0BD3C8	instrucao_remontada	fallthrough from 0x0bd3c2
+0x0BD3C8	0x0BD3CC	instrucao_remontada	direct edge from 0x0bd3b0
+0x0BD3CC	0x0BD3D0	instrucao_remontada	fallthrough from 0x0bd3c8
+0x0BD3D0	0x0BD3D2	instrucao_remontada	fallthrough from 0x0bd3cc
+0x0BD3D2	0x0BD3D6	instrucao_remontada	fallthrough from 0x0bd3d0
+0x0BD3D6	0x0BD3D8	instrucao_remontada	fallthrough from 0x0bd3d2
+0x0BD3D8	0x0BD3DA	instrucao_remontada	fallthrough from 0x0bd3d6
+0x0BD3DA	0x0BD3DE	instrucao_remontada	fallthrough from 0x0bd3d8
+0x0BD3DE	0x0BD3E4	instrucao_remontada	fallthrough from 0x0bd3da
+0x0BD3E4	0x0BD3E8	instrucao_remontada	fallthrough from 0x0bd3de
+0x0BD3E8	0x0BD3EA	instrucao_remontada	direct edge from 0x0bd2d6
+0x0BD3EA	0x0BD3EC	instrucao_remontada	fallthrough from 0x0bd3e8

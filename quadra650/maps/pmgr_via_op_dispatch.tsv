@@ -1,0 +1,10 @@
+configuration	record	mask	match	relative_base	displacement	target	symbol	behavior
+bit 4 de 0x0DD5	0x089B6E	0xFF	0x10	0x089B70	+252	0x089C6C	PMgrViaSetPowerFlags	chama DockingDispatch pctl se disponível e atualiza campos de estado
+bit 4 de 0x0DD5	0x089B74	0xFF	0x18	0x089B76	+388	0x089CFA	PMgrViaGetPowerFlags	combina DockingDispatch powr, PMgrOp 0x1F e campos de estado em resposta de um byte
+bit 4 de 0x0DD5	0x089B7A	0xFF	0x1F	0x089B7C	+492	0x089D68	PMgrViaTranslateCmd1F	subtrai 7 do comando antes de continuar
+bit 4 de 0x0DD5	0x089B80	0xFE	0x68	0x089B82	+168	0x089C2A	PMgrViaBatteryReply	executa PMgrOp 0x6B e formata resposta de três bytes
+bit 4 de 0x0DD5	0x089B86	0xFF	0x90	0x089B88	+484	0x089D6C	PMgrViaSetMode	grava a opção de dois bits via tabela de quatro valores e zera tamanho de resposta
+bit 4 de 0x0DD5	0x089B8C	0xFF	0x98	0x089B8E	+508	0x089D8A	PMgrViaGetMode	lê bits 0 e 6 do modo e os reempacota em uma resposta
+bit 5 de 0x0DD5 com bit 4 limpo	0x089BD8	0xF0	0x50	0x089BDA	+5090	0x08AFBC	DARTMODEMCMDS	rotina DART: tratamento especial para comando 0x50
+bit 5 de 0x0DD5 com bit 4 limpo	0x089BDE	0xF7	0x71	0x089BE0	+5094	0x08AFC6	DARTSPI	rotina DART: tratamento SPI comum
+bit 5 de 0x0DD5 com bit 4 limpo	0x089BE4	0xF0	0xA0	0x089BE6	+5088	0x08AFC6	DARTSPI	rotina DART: tratamento SPI comum

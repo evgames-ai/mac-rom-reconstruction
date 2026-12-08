@@ -1,0 +1,7 @@
+new_world_entry	table_entry	evidence
+0x00C174	0x00C16A	selector 0 via PC-relative LEA loads continuation register; 116 exact bytes at G3 0x007C7C
+0x00C244	0x00C23E	selector 1 via PC-relative LEA loads continuation register; 96 exact bytes at G3 0x007D4C
+0x00D21A	0x00D218	selector 3 via instruction sequence after previous terminal transfer; external entry unproved; 350 exact bytes at G3 0x008D2A
+0x00D3E8	0x00D3E6	selector 4 via instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x008EF8
+0x00F61A	0x00F610	selector 2 via PC-relative LEA loads continuation register; 104 exact bytes at G3 0x00B1FA
+0x00FBAE	0x00FBA8	selector 5 via instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x00B78E

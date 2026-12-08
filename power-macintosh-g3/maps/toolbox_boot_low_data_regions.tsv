@@ -1,0 +1,22 @@
+start	end_exclusive	classification	evidence
+0x000000	0x00000A	cabecalho	Checksum, ponteiro para Reset_Entry e versão.
+0x00000A	0x000012	instrucao_remontada	Duas entradas JMP do cabeçalho para $000074, verificadas na montagem.
+0x000012	0x00001E	cabecalho	Campo de release e ponteiros para ForeignOS e Resource Directory, em posições equivalentes às da New World.
+0x00001E	0x000022	instrucao_remontada	Entrada JMP do cabeçalho para o trampoline ForeignOS $00006A.
+0x000022	0x000026	cabecalho	Ponteiro para Trap_Stream, lido por $012C4A.
+0x000026	0x00002A	instrucao_remontada	Entrada JMP do cabeçalho para $002C70.
+0x00002E	0x00004E	cabecalho	Campos antes de ForeignOS, em posições equivalentes às da New World. Interpretação individual parcial.
+0x00004E	0x00006A	tabela	Sete offsets da estrutura ForeignOS. O primeiro leva ao instalador em $012C46 e o último a InitRomVectors em $0062F0.
+0x00006A	0x000070	instrucao_remontada	BRA.L do cabeçalho ForeignOS, alcançado pelo JMP $00001E.
+0x000070	0x000074	zeros	Quatro zeros entre o BRA.L e o início de reset $000074.
+0x0063AC	0x0063B0	zeros	Quatro zeros após RTS $0063AA, imediatamente antes do cabeçalho do registro selecionado.
+0x0063B0	0x0063F8	estrutura	Campo Hnfo +$4C dá a base de payload $0063B8. $010FE2–$010FEC a passa ao carregador; $010B58–$010B6E recua oito bytes e lê tipo 0/tamanho $40, e $010B92–$010B9C reloca 16 referências.
+0x0063F8	0x006488	estrutura	Primeiro offset em $0063B8 é +$48, para payload $006400. Cabeçalho tipo 1/tamanho $88; primeiros dados incluem +$154, cujo destino é $006554.
+0x0064B8	0x0064F0	estrutura	Um dos offsets do registro tipo 0 em $0063B8 aponta para este payload. O cabeçalho tipo 1 determina o tamanho e a largura longword, lida pelo laço $010C3C–$010C4A.
+0x0064F0	0x00650C	estrutura	Um dos offsets do registro tipo 0 em $0063B8 aponta para este payload. O cabeçalho tipo 1 determina o tamanho e a largura longword, lida pelo laço $010C3C–$010C4A.
+0x00650C	0x006524	estrutura	Um dos offsets do registro tipo 0 em $0063B8 aponta para este payload. O cabeçalho tipo 1 determina o tamanho e a largura longword, lida pelo laço $010C3C–$010C4A.
+0x007A00	0x007A30	tabela	Contagem 11 seguida de 11 offsets longword; três instâncias contíguas. Para a terceira, Hnfo +$44 aponta ao payload $007A64 e $00049C–$0004B8 lê o slot +$14 e chama $007A90. Seleção das duas primeiras em aberto.
+0x007A30	0x007A60	tabela	Contagem 11 seguida de 11 offsets longword; três instâncias contíguas. Para a terceira, Hnfo +$44 aponta ao payload $007A64 e $00049C–$0004B8 lê o slot +$14 e chama $007A90. Seleção das duas primeiras em aberto.
+0x007A60	0x007A90	tabela	Contagem 11 seguida de 11 offsets longword; três instâncias contíguas. Para a terceira, Hnfo +$44 aponta ao payload $007A64 e $00049C–$0004B8 lê o slot +$14 e chama $007A90. Seleção das duas primeiras em aberto.
+0x0089C6	0x0089FE	tabela	MOVE.W $0089BE lê pelo seletor do frame e JMP $0089C2 usa a mesma base. As 28 words 0x003A ou 0x003E levam a $008A00 ou $008A04. Limite externo do seletor em aberto.
+0x0089FE	0x008A00	zeros	Word zero entre as 28 entradas regulares e o primeiro destino explícito. Uso da word final em aberto.

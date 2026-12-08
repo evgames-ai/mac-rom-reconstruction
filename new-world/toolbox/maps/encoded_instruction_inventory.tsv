@@ -1,0 +1,194 @@
+start	end_exclusive	module	bytes	source_annotations	evidence
+0x000784	0x00078C	m68k_toolbox	4c 3c 70 07 00 00 00 03	m68k_toolbox.s:628 MULU.L #3,%d7 with original extension 0x7007	MULU.L de 32 bits para D7. Extensão de instrução 0x7007 repete D7 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x001B4C	0x001B52	m68k_toolbox	c0 bc 40 00 00 00	m68k_toolbox.s:2152 andl #1073741824,%d0	Continuação de 0x001B48. A forma andl #1073741824,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x002502	0x002504	m68k_toolbox	fe 07	m68k_toolbox.s:2925	Trecho do debugger PPC com trap FE07. Os 24 bytes coincidem integralmente com a G3 em 0x001950.
+0x002954	0x00295C	m68k_toolbox	7f 83 18 08 4e 80 00 20	m68k_toolbox.s:3129	Duas instruções PowerPC TW 28,r3,r3 e BLR no módulo misto, verificadas pelo objdump PowerPC e idênticas à G3 em $001DB4. Módulo 68k não aceita os mnemônicos PowerPC.
+0x0035C4	0x0035CA	m68k_toolbox	8c bc ff ff 00 00	m68k_toolbox.s:4084 orl #-65536,%d6	Continuação de 0x0035C2. A forma orl #-65536,%d6 reconstruída pelo assembler canônico difere da palavra original.
+0x003A60	0x003A64	m68k_toolbox	90 7c 00 20	m68k_toolbox.s:4448 subw #32,%d0	Continuação de 0x003A5E. A forma subw #32,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x004114	0x004118	m68k_toolbox	90 7c 00 30	m68k_toolbox.s:4990 subw #48,%d0	Continuação de 0x004112. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00412E	0x004132	m68k_toolbox	90 7c 00 37	m68k_toolbox.s:5000 subw #55,%d0	Continuação de 0x00412C. A forma subw #55,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x004148	0x00414C	m68k_toolbox	90 7c 00 57	m68k_toolbox.s:5010 subw #87,%d0	Continuação de 0x004146. A forma subw #87,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00463E	0x004642	m68k_toolbox	90 7c 00 30	m68k_toolbox.s:5420 subw #48,%d0	Continuação de 0x00463C. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00468C	0x004690	m68k_toolbox	90 7c 00 30	m68k_toolbox.s:5453 subw #48,%d0	Continuação de 0x00468A. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x004E20	0x004E26	m68k_toolbox	d2 bc 00 00 02 00	m68k_toolbox.s:6053 addl #512,%d1	Continuação de 0x004E1E. A forma addl #512,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x004E3E	0x004E44	m68k_toolbox	d0 bc 00 00 02 00	m68k_toolbox.s:6064 addl #512,%d0	Continuação de 0x004E3C. A forma addl #512,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00848E	0x008490	m68k_toolbox	fe 0f	m68k_toolbox.s:9795	Continuação de 0x00848C.
+0x0084A0	0x0084A2	m68k_toolbox	fe e0		Continuação de 0x00849A.
+0x008554	0x008556	m68k_toolbox	fe 0f	m68k_toolbox.s:9852	Continuação de 0x008552.
+0x008564	0x008566	m68k_toolbox	fe 0f	m68k_toolbox.s:9859	Continuação de 0x008562.
+0x0087EE	0x0087F0	m68k_toolbox	fe 0f	m68k_toolbox.s:10050	Continuação de 0x0087EC.
+0x0087F6	0x0087F8	m68k_toolbox	fe 0f	m68k_toolbox.s:10054	Continuação de 0x0087F4.
+0x00930A	0x00930C	m68k_toolbox	fe 11	m68k_toolbox.s:10809	Continuação de 0x009304.
+0x00937E	0x009380	m68k_toolbox	fe 11	m68k_toolbox.s:10841	Continuação de 0x009378.
+0x00A0BE	0x00A0C6	m68k_toolbox	4c 3c 10 01 00 00 00 64	m68k_toolbox.s:11867 mulul #100,%d1	Continuação de 0x00A0BA. A forma mulul #100,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A120	0x00A128	m68k_toolbox	4c 3c 10 01 00 00 00 64	m68k_toolbox.s:11895 mulul #100,%d1	Continuação de 0x00A11C. A forma mulul #100,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A1C2	0x00A1C6	m68k_toolbox	4c 03 10 01	m68k_toolbox.s:11940 mulul %d3,%d1	Continuação de 0x00A1C0. A forma mulul %d3,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A202	0x00A206	m68k_toolbox	4c 02 10 01	m68k_toolbox.s:11963 mulul %d2,%d1	Continuação de 0x00A1FE. A forma mulul %d2,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A222	0x00A22A	m68k_toolbox	4c 3c 10 01 00 00 0e 10	m68k_toolbox.s:11973 mulul #3600,%d1	Continuação de 0x00A21E. A forma mulul #3600,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A270	0x00A278	m68k_toolbox	4c 3c 10 01 00 00 0e 10	m68k_toolbox.s:12001 mulul #3600,%d1	Continuação de 0x00A26E. A forma mulul #3600,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A5DA	0x00A5E2	m68k_toolbox	4c 3c 10 01 00 0d bb a0	m68k_toolbox.s:12291 mulul #900000,%d1	Continuação de 0x00A5D6. A forma mulul #900000,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00AD52	0x00AD54	m68k_toolbox	fe 0c	m68k_toolbox.s:12922	Continuação de 0x00AD50.
+0x00AD56	0x00AD58	m68k_toolbox	fe 20	m68k_toolbox.s:12924	Continuação de 0x00AD54.
+0x00AE90	0x00AE96	m68k_toolbox	80 bc 1f 00 00 00	m68k_toolbox.s:13010 orl #520093696,%d0	Continuação de 0x00AE8E. A forma orl #520093696,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00AF54	0x00AF5A	m68k_toolbox	80 bc 1f 00 00 00	m68k_toolbox.s:13075 orl #520093696,%d0	Continuação de 0x00AF52. A forma orl #520093696,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00B1F2	0x00B1F8	m68k_toolbox	d2 bc 00 01 10 00	m68k_toolbox.s:13294 addl #69632,%d1	Continuação de 0x00B1EE. A forma addl #69632,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00C910	0x00C912	m68k_toolbox	fe 0c	m68k_toolbox.s:15033	Continuação de 0x00C90E.
+0x00C916	0x00C918	m68k_toolbox	fe 20	m68k_toolbox.s:15036	Continuação de 0x00C914.
+0x00D0C6	0x00D0C8	m68k_toolbox	fe 0a	m68k_toolbox.s:15592	Continuação de 0x00D0C4.
+0x00D110	0x00D112	m68k_toolbox	fe 0a	m68k_toolbox.s:15619	Continuação de 0x00D10E.
+0x00D11E	0x00D120	m68k_toolbox	fe 0a	m68k_toolbox.s:15625	Continuação de 0x00D11C.
+0x00FE58	0x00FE5A	m68k_toolbox	fe 0a	m68k_toolbox.s:19131	Continuação de 0x00FE56.
+0x0102BA	0x0102BC	m68k_toolbox	fe 0a	m68k_toolbox.s:19489	Continuação de 0x0102B8.
+0x0102C8	0x0102CA	m68k_toolbox	fe 0a	m68k_toolbox.s:19495	Continuação de 0x0102C6.
+0x0102E2	0x0102E4	m68k_toolbox	fe 0a	m68k_toolbox.s:19503	Continuação de 0x0102DE.
+0x012022	0x012028	m68k_toolbox	d2 bc 00 08 00 00	m68k_toolbox.s:21592 addl #524288,%d1	Continuação de 0x01201E. A forma addl #524288,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x012058	0x01205E	m68k_toolbox	d2 bc 00 08 00 00	m68k_toolbox.s:21607 addl #524288,%d1	Continuação de 0x012054. A forma addl #524288,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x0167F0	0x0167F6	m68k_toolbox	20 3c 00 00 00 05	m68k_toolbox.s:26833 MOVE.L #5,%d0 with original long immediate	Queda do fluxo anterior. MOVE.L imediato retém a extensão original de 32 bits que GNU as encurta para MOVEQ. G3 $014340–$014346, 6 bytes idênticos.
+0x016DAC	0x016DB2	m68k_toolbox	20 3c 00 00 00 05	m68k_toolbox.s:27264 MOVE.L #5,%d0 with original long immediate	Queda do fluxo anterior. MOVE.L imediato retém a extensão original de 32 bits que GNU as encurta para MOVEQ. G3 $0148FC–$014902, 6 bytes idênticos.
+0x01AD90	0x01AD96	m68k_toolbox	d0 bc 00 00 00 8e	m68k_toolbox.s:32392 addl #142,%d0	continuação da instrução em $01AD8E. Sequência contextual idêntica no G3 em $0188E0.
+0x01F5D6	0x01F5DA	m68k_toolbox	d2 7c 00 f0	m68k_toolbox.s:38033 addw #240,%d1	continuação da instrução em $01F5D2.
+0x02034C	0x020350	m68k_toolbox	d0 7c 00 20	m68k_toolbox.s:39087 addw #32,%d0	continuação da instrução em $020348. Sequência contextual idêntica no G3 em $01E5AC.
+0x020458	0x02045C	m68k_toolbox	d0 7c 00 20	m68k_toolbox.s:39181 addw #32,%d0	continuação da instrução em $020454.
+0x021C1E	0x021C24	m68k_toolbox	c0 bc 00 10 00 00	m68k_toolbox.s:40989 andl #1048576,%d0	continuação da instrução em $021C1A.
+0x021C2A	0x021C30	m68k_toolbox	c0 bc 02 00 00 00	m68k_toolbox.s:40992 andl #33554432,%d0	continuação da instrução em $021C26.
+0x021C4A	0x021C50	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:41001 addl #32768,%d0	continuação da instrução em $021C48.
+0x02379C	0x0237A0	m68k_toolbox	d0 7c 00 60	m68k_toolbox.s:43223 addw #96,%d0	continuação da instrução em $02379A.
+0x0237DE	0x0237E2	m68k_toolbox	d0 7c 00 64	m68k_toolbox.s:43248 addw #100,%d0	continuação da instrução em $0237DC.
+0x023834	0x023838	m68k_toolbox	90 7c 00 40	m68k_toolbox.s:43281 subw #64,%d0	continuação da instrução em $023832.
+0x023840	0x023844	m68k_toolbox	90 7c 00 40	m68k_toolbox.s:43285 subw #64,%d0	continuação da instrução em $02383E.
+0x02384C	0x023850	m68k_toolbox	d0 7c 00 3c	m68k_toolbox.s:43288 addw #60,%d0	continuação da instrução em $023848.
+0x023858	0x02385C	m68k_toolbox	d0 7c 00 3c	m68k_toolbox.s:43291 addw #60,%d0	continuação da instrução em $023854.
+0x023870	0x023874	m68k_toolbox	d0 7c 00 35	m68k_toolbox.s:43296 addw #53,%d0	continuação da instrução em $02386C.
+0x02387C	0x023880	m68k_toolbox	d0 7c 00 35	m68k_toolbox.s:43299 addw #53,%d0	continuação da instrução em $023878.
+0x023894	0x023898	m68k_toolbox	d0 7c 00 3e	m68k_toolbox.s:43304 addw #62,%d0	continuação da instrução em $023890.
+0x0238A0	0x0238A4	m68k_toolbox	d0 7c 00 3e	m68k_toolbox.s:43307 addw #62,%d0	continuação da instrução em $02389C.
+0x02396C	0x023972	m68k_toolbox	92 bc 00 00 00 a8	m68k_toolbox.s:43368 subl #168,%d1	continuação da instrução em $02396A.
+0x02C5EA	0x02C5EE	m68k_toolbox	4c 00 40 04	m68k_toolbox.s:55319 MULU.L %d0,%d4 with original extension 0x4004	MULU.L de 32 bits para D4. Extensão de instrução 0x4004 repete D4 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C702	0x02C708	m68k_toolbox	4c 2a 30 03 00 1c	m68k_toolbox.s:55405 MULU.L 0x1c(%a2),%d3 with original extension 0x3003	MULU.L de 32 bits para D3. Extensão de instrução 0x3003 repete D3 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7A2	0x02C7A8	m68k_toolbox	4c 2a 20 02 00 1c	m68k_toolbox.s:55459 MULU.L 0x1c(%a2),%d2 with original extension 0x2002	MULU.L de 32 bits para D2. Extensão de instrução 0x2002 repete D2 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7DC	0x02C7E0	m68k_toolbox	4c 06 30 03	m68k_toolbox.s:55479 MULU.L %d6,%d3 with original extension 0x3003	MULU.L de 32 bits para D3. Extensão de instrução 0x3003 repete D3 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7E8	0x02C7EE	m68k_toolbox	4c 2a 60 06 00 1c	m68k_toolbox.s:55484 MULU.L 0x1c(%a2),%d6 with original extension 0x6006	MULU.L de 32 bits para D6. Extensão de instrução 0x6006 repete D6 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C82A	0x02C82E	m68k_toolbox	4c 00 50 05	m68k_toolbox.s:55509 MULU.L %d0,%d5 with original extension 0x5005	MULU.L de 32 bits para D5. Extensão de instrução 0x5005 repete D5 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x039818	0x039820	m68k_toolbox	f2 3c 44 b8 7f bf ff ff	m68k_toolbox.s:73263 fcmps #0enan,%fp1	continuação da instrução em $039816. Sequência contextual idêntica no G3 em $03B9E8.
+0x039D9E	0x039DA2	m68k_toolbox	de 7c 81 00	m68k_toolbox.s:73714 addw #-32512,%d7	continuação da instrução em $039D9C.
+0x03A752	0x03A758	m68k_toolbox	d0 bc ab 00 00 00	m68k_toolbox.s:74675 addl #-1426063360,%d0	continuação da instrução em $03A74E. Sequência contextual idêntica no G3 em $03CB50.
+0x03A8D8	0x03A8DE	m68k_toolbox	d0 bc ab 00 00 00	m68k_toolbox.s:74810 addl #-1426063360,%d0	continuação da instrução em $03A8D4. Sequência contextual idêntica no G3 em $03CD16.
+0x03B028	0x03B02E	m68k_toolbox	d0 bc ab 00 00 00	m68k_toolbox.s:75446 addl #-1426063360,%d0	continuação da instrução em $03B024. Sequência contextual idêntica no G3 em $03D540.
+0x03B0D0	0x03B0D6	m68k_toolbox	d0 bc 6b 00 00 00	m68k_toolbox.s:75504 addl #1795162112,%d0	continuação da instrução em $03B0CC. Sequência contextual idêntica no G3 em $03D5FE.
+0x03D7AA	0x03D7B0	m68k_toolbox	d0 bc 6b 00 00 00	m68k_toolbox.s:78759 addl #1795162112,%d0	continuação da instrução em $03D7A8. Sequência contextual idêntica no G3 em $03FFFA.
+0x03E74E	0x03E754	m68k_toolbox	d0 bc 00 00 00 87	m68k_toolbox.s:80033 addl #135,%d0	continuação da instrução em $03E74C. Sequência contextual idêntica no G3 em $040FFE.
+0x040592	0x040598	m68k_toolbox	d0 bc 00 00 00 b4	m68k_toolbox.s:82638 addl #180,%d0	continuação da instrução em $040590. Sequência contextual idêntica no G3 em $045D32.
+0x041114	0x04111A	m68k_toolbox	80 bc 00 00 05 00	m68k_toolbox.s:83569 orl #1280,%d0	continuação da instrução em $041112. Sequência contextual idêntica no G3 em $046894.
+0x041154	0x04115A	m68k_toolbox	80 bc 00 00 01 00	m68k_toolbox.s:83592 orl #256,%d0	continuação da instrução em $041152. Sequência contextual idêntica no G3 em $0468D4.
+0x04A8D8	0x04A8DE	m68k_toolbox	d0 bc 00 00 00 80	m68k_toolbox.s:96396 addl #128,%d0	continuação da instrução em $04A8D6. Sequência contextual idêntica no G3 em $051A0A.
+0x04CC08	0x04CC0C	m68k_toolbox	80 3c 00 10	m68k_toolbox.s:99317 orb #16,%d0	continuação da instrução em $04CC06. Sequência contextual idêntica no G3 em $053E6E.
+0x04CCD0	0x04CCD6	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:99386 addl #1024,%d1	continuação da instrução em $04CCCE. Sequência contextual idêntica no G3 em $053F40.
+0x04CD1E	0x04CD24	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:99419 addl #1024,%d1	continuação da instrução em $04CD1C. Sequência contextual idêntica no G3 em $053F8E.
+0x04CD76	0x04CD7C	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:99446 addl #1024,%d1	continuação da instrução em $04CD74. Sequência contextual idêntica no G3 em $053FE6.
+0x04CD88	0x04CD8E	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:99453 addl #1024,%d1	continuação da instrução em $04CD86. Sequência contextual idêntica no G3 em $053FF8.
+0x04CDA4	0x04CDAA	m68k_toolbox	d4 bc 00 00 04 00	m68k_toolbox.s:99463 addl #1024,%d2	continuação da instrução em $04CDA2. Sequência contextual idêntica no G3 em $054014.
+0x04DC5C	0x04DC62	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:100764 addl #1024,%d1	continuação da instrução em $04DC5A. Sequência contextual idêntica no G3 em $05431C.
+0x04DCC0	0x04DCC6	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:100806 addl #1024,%d1	continuação da instrução em $04DCBE. Sequência contextual idêntica no G3 em $054380.
+0x04DD1C	0x04DD22	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:100832 addl #1024,%d1	continuação da instrução em $04DD1A. Sequência contextual idêntica no G3 em $0543DC.
+0x04DD84	0x04DD8A	m68k_toolbox	d2 bc 00 00 04 00	m68k_toolbox.s:100871 addl #1024,%d1	continuação da instrução em $04DD82. Sequência contextual idêntica no G3 em $054444.
+0x050270	0x050276	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:104001 orl #-2147483648,%d1	continuação da instrução em $05026E. Sequência contextual idêntica no G3 em $054DD0.
+0x0502B8	0x0502BE	m68k_toolbox	80 bc fe e0 00 00	m68k_toolbox.s:104027 orl #-18874368,%d0	continuação da instrução em $0502B6. Sequência contextual idêntica no G3 em $054E18.
+0x0511D8	0x0511DE	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:105225 orl #-2147483648,%d1	continuação da instrução em $0511D6. Sequência contextual idêntica no G3 em $055DAA.
+0x05144E	0x051454	m68k_toolbox	82 bc 80 00 00 00	m68k_toolbox.s:105426 orl #-2147483648,%d1	continuação da instrução em $05144C. Sequência contextual idêntica no G3 em $056020.
+0x0527D2	0x0527D6	m68k_toolbox	c2 7c 00 01	m68k_toolbox.s:107012 andw #1,%d1	continuação da instrução em $0527CE. Sequência contextual idêntica no G3 em $057556.
+0x052C7E	0x052C82	m68k_toolbox	c0 7c 00 80	m68k_toolbox.s:107415 andw #128,%d0	continuação da instrução em $052C7A. Sequência contextual idêntica no G3 em $0579FE.
+0x052C8E	0x052C92	m68k_toolbox	c0 7c 00 10	m68k_toolbox.s:107419 andw #16,%d0	continuação da instrução em $052C8A. Sequência contextual idêntica no G3 em $057A0E.
+0x053472	0x053478	m68k_toolbox	c0 bc 00 00 08 00	m68k_toolbox.s:108056 andl #2048,%d0	continuação da instrução em $053470. Sequência contextual idêntica no G3 em $0581F2.
+0x053486	0x05348C	m68k_toolbox	c0 bc 00 02 00 00	m68k_toolbox.s:108060 andl #131072,%d0	continuação da instrução em $053482. Sequência contextual idêntica no G3 em $058206.
+0x0534C4	0x0534CA	m68k_toolbox	c0 bc 00 01 00 00	m68k_toolbox.s:108077 andl #65536,%d0	continuação da instrução em $0534C0. Sequência contextual idêntica no G3 em $058244.
+0x053574	0x05357A	m68k_toolbox	c0 bc 00 04 00 00	m68k_toolbox.s:108129 andl #262144,%d0	continuação da instrução em $053570. Sequência contextual idêntica no G3 em $0582F4.
+0x053E62	0x053E66	m68k_toolbox	c0 7c 80 00	m68k_toolbox.s:108873 andw #-32768,%d0	continuação da instrução em $053E5E. Sequência contextual idêntica no G3 em $058BE2.
+0x053F26	0x053F2A	m68k_toolbox	c0 7c 00 3c	m68k_toolbox.s:108939 andw #60,%d0	continuação da instrução em $053F22. Sequência contextual idêntica no G3 em $058CA6.
+0x054236	0x05423A	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:109212 andw #64,%d0	continuação da instrução em $054232. Sequência contextual idêntica no G3 em $058FB6.
+0x0542BA	0x0542BE	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:109249 andw #64,%d0	continuação da instrução em $0542B6. Sequência contextual idêntica no G3 em $05903A.
+0x0543E0	0x0543E4	m68k_toolbox	c0 7c 00 40	m68k_toolbox.s:109343 andw #64,%d0	continuação da instrução em $0543DC. Sequência contextual idêntica no G3 em $059160.
+0x055770	0x055774	m68k_toolbox	c0 7c 80 00	m68k_toolbox.s:110879 andw #-32768,%d0	continuação da instrução em $05576E. Sequência contextual idêntica no G3 em $05A510.
+0x055C38	0x055C3E	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:111235 andl #1,%d0	continuação da instrução em $055C34. Sequência contextual idêntica no G3 em $05A9F8.
+0x055C90	0x055C96	m68k_toolbox	c0 bc 00 00 00 04	m68k_toolbox.s:111260 andl #4,%d0	continuação da instrução em $055C8C. Sequência contextual idêntica no G3 em $05AA50.
+0x055CCA	0x055CD0	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:111276 andl #1,%d0	continuação da instrução em $055CC6. Sequência contextual idêntica no G3 em $05AA8A.
+0x055D1E	0x055D24	m68k_toolbox	c0 bc 00 00 00 04	m68k_toolbox.s:111301 andl #4,%d0	continuação da instrução em $055D1A. Sequência contextual idêntica no G3 em $05AADE.
+0x05AE74	0x05AE7A	m68k_toolbox	c0 bc 88 88 88 88	m68k_toolbox.s:116952 andl #-2004318072,%d0	continuação da instrução em $05AE72. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $05FAA4.
+0x05AE80	0x05AE86	m68k_toolbox	c0 bc 22 22 22 22	m68k_toolbox.s:116956 andl #572662306,%d0	continuação da instrução em $05AE7E. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $05FAB0.
+0x05AECA	0x05AED0	m68k_toolbox	d0 bc 00 00 00 80	m68k_toolbox.s:116976 addl #128,%d0	continuação da instrução em $05AEC8. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $05FAFA.
+0x05C384	0x05C38A	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:118789 addl #65535,%d0	continuação da instrução em $05C380. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $060FB4.
+0x05C396	0x05C39C	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:118794 addl #65535,%d0	continuação da instrução em $05C392. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $060FC6.
+0x05C3A8	0x05C3AE	m68k_toolbox	d0 bc 00 00 ff ff	m68k_toolbox.s:118799 addl #65535,%d0	continuação da instrução em $05C3A4. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $060FD8.
+0x05C704	0x05C708	m68k_toolbox	d0 7c bf f8	m68k_toolbox.s:119093 addw #-16392,%d0	continuação da instrução em $05C702. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $061334.
+0x05EBC8	0x05EBCE	m68k_toolbox	d2 bc 00 00 00 8a	m68k_toolbox.s:122356 addl #138,%d1	continuação da instrução em $05EBC0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0637F8.
+0x05FF30	0x05FF36	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:124030 andl #1,%d0	continuação da instrução em $05FF2C. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $064B60.
+0x060058	0x06005E	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:124127 andl #1,%d0	continuação da instrução em $060054. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $064C88.
+0x06074A	0x060750	m68k_toolbox	c0 bc 00 00 00 01	m68k_toolbox.s:124743 andl #1,%d0	continuação da instrução em $060746. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $06537A.
+0x0609D2	0x0609D6	m68k_toolbox	c0 7c 00 08	m68k_toolbox.s:124961 andw #8,%d0	continuação da instrução em $0609D0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico.
+0x060A3E	0x060A42	m68k_toolbox	d0 7c 00 15	m68k_toolbox.s:125000 addw #21,%d0	continuação da instrução em $060A3A. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $06566E.
+0x0647A4	0x0647AA	m68k_toolbox	d0 bc ff ff ff 36	m68k_toolbox.s:130224 addl #-202,%d0	continuação da instrução em $0647A2. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico.
+0x06BE90	0x06BE94	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:140507 addw #20,%d0	continuação da instrução em $06BE8E. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $070A30.
+0x06C4F8	0x06C4FC	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:141065 addw #20,%d0	continuação da instrução em $06C4F4. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $071098.
+0x06C5FC	0x06C600	m68k_toolbox	d0 7c 00 14	m68k_toolbox.s:141158 addw #20,%d0	continuação da instrução em $06C5F8. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $07119C.
+0x073160	0x073166	m68k_toolbox	dc bc 00 00 01 00	m68k_toolbox.s:150080 addl #256,%d6	continuação da instrução em $07315E. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $079312.
+0x0736B0	0x0736B6	m68k_toolbox	dc bc 00 00 00 80	m68k_toolbox.s:150493 addl #128,%d6	continuação da instrução em $0736AE. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $079870.
+0x07450E	0x074512	m68k_toolbox	d0 7c 00 4b	m68k_toolbox.s:151618 addw #75,%d0	continuação da instrução em $07450C. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $07A6DA.
+0x0763B8	0x0763BC	m68k_toolbox	d0 7c 00 4b	m68k_toolbox.s:153985 addw #75,%d0	continuação da instrução em $0763B6. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $07C4C8.
+0x077DAC	0x077DB0	m68k_toolbox	9a 7c 00 30	m68k_toolbox.s:156273 subw #48,%d5	continuação da instrução em $077DAA. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $07DE1C.
+0x088822	0x088826	m68k_toolbox	4c 06 58 05	m68k_toolbox.s:177956 muls.l d6, d5	desmontagem anotada; codificação preservada por diretiva
+0x088884	0x088888	m68k_toolbox	4c 00 58 05	m68k_toolbox.s:177988 muls.l d0, d5	desmontagem anotada; codificação preservada por diretiva
+0x0AA194	0x0AA19A	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:223397 addl #32768,%d0	continuação da instrução em $0AA192. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B0374.
+0x0AA1AA	0x0AA1B0	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:223406 addl #32768,%d0	continuação da instrução em $0AA1A8. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B038A.
+0x0ACA74	0x0ACA78	m68k_toolbox	92 7c 00 af	m68k_toolbox.s:226598 subw #175,%d1	continuação da instrução em $0ACA70. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B2C54.
+0x0ACAD4	0x0ACAD8	m68k_toolbox	92 7c 00 b7	m68k_toolbox.s:226630 subw #183,%d1	continuação da instrução em $0ACAD0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B2CB4.
+0x0ACD9E	0x0ACDA2	m68k_toolbox	90 7c 00 49	m68k_toolbox.s:226843 subw #73,%d0	continuação da instrução em $0ACD9A. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B2F7E.
+0x0AD228	0x0AD22C	m68k_toolbox	90 7c 00 af	m68k_toolbox.s:227263 subw #175,%d0	continuação da instrução em $0AD226. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B3408.
+0x0AD24C	0x0AD250	m68k_toolbox	90 7c 00 b7	m68k_toolbox.s:227278 subw #183,%d0	continuação da instrução em $0AD24A. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B342C.
+0x0AD416	0x0AD41A	m68k_toolbox	90 7c 00 68	m68k_toolbox.s:227427 subw #104,%d0	continuação da instrução em $0AD412. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B35F6.
+0x0AD470	0x0AD474	m68k_toolbox	92 7c 00 6c	m68k_toolbox.s:227452 subw #108,%d1	continuação da instrução em $0AD46C. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B3650.
+0x0AED42	0x0AED48	m68k_toolbox	d2 bc 00 00 20 00	m68k_toolbox.s:229525 addl #8192,%d1	continuação da instrução em $0AED40. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B4F22.
+0x0AF0C4	0x0AF0CA	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:229843 addl #32768,%d0	continuação da instrução em $0AF0C0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B52A4.
+0x0AFC80	0x0AFC86	m68k_toolbox	d2 bc 00 00 80 00	m68k_toolbox.s:230846 addl #32768,%d1	continuação da instrução em $0AFC7C. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B5E60.
+0x0AFC92	0x0AFC98	m68k_toolbox	d2 bc 00 00 80 00	m68k_toolbox.s:230851 addl #32768,%d1	continuação da instrução em $0AFC8E. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B5E72.
+0x0B0174	0x0B017A	m68k_toolbox	d0 bc 00 00 02 00	m68k_toolbox.s:231237 addl #512,%d0	continuação da instrução em $0B0170. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B6354.
+0x0B01B6	0x0B01BC	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:231260 addl #32768,%d0	continuação da instrução em $0B01B2. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B6396.
+0x0B01CC	0x0B01D2	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:231266 addl #32768,%d0	continuação da instrução em $0B01C8. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B63AC.
+0x0B1D54	0x0B1D5A	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233542 addl #32768,%d0	continuação da instrução em $0B1D52. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B7F34.
+0x0B1FEE	0x0B1FF4	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233750 addl #32768,%d0	continuação da instrução em $0B1FEA. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B81CE.
+0x0B2018	0x0B201E	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233763 addl #32768,%d0	continuação da instrução em $0B2014. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B81F8.
+0x0B2050	0x0B2056	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233781 addl #32768,%d0	continuação da instrução em $0B204C. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B8230.
+0x0B2076	0x0B207C	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233793 addl #32768,%d0	continuação da instrução em $0B2072. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B8256.
+0x0B209E	0x0B20A4	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233805 addl #32768,%d0	continuação da instrução em $0B209A. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B827E.
+0x0B20C6	0x0B20CC	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233817 addl #32768,%d0	continuação da instrução em $0B20C2. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B82A6.
+0x0B20D4	0x0B20DA	m68k_toolbox	d2 bc 00 03 00 00	m68k_toolbox.s:233820 addl #196608,%d1	continuação da instrução em $0B20D2. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B82B4.
+0x0B20F4	0x0B20FA	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:233830 addl #32768,%d0	continuação da instrução em $0B20F0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B82D4.
+0x0B2102	0x0B2108	m68k_toolbox	92 bc 00 03 00 00	m68k_toolbox.s:233833 subl #196608,%d1	continuação da instrução em $0B2100. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B82E2.
+0x0B2292	0x0B2298	m68k_toolbox	d2 bc 00 00 02 00	m68k_toolbox.s:233957 addl #512,%d1	continuação da instrução em $0B2290. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B8472.
+0x0B282C	0x0B2832	m68k_toolbox	d0 bc 00 00 20 00	m68k_toolbox.s:234513 addl #8192,%d0	continuação da instrução em $0B2828. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B8A0C.
+0x0B2FE4	0x0B2FEA	m68k_toolbox	d0 bc 00 00 80 00	m68k_toolbox.s:235132 addl #32768,%d0	continuação da instrução em $0B2FE0. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0B91C4.
+0x0B5778	0x0B577E	m68k_toolbox	d2 bc 00 00 04 4a	m68k_toolbox.s:238324 addl #1098,%d1	continuação da instrução em $0B5776. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0BB958.
+0x0B6188	0x0B618E	m68k_toolbox	d4 bc 00 00 01 1c	m68k_toolbox.s:239129 addl #284,%d2	continuação da instrução em $0B6186. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0BC368.
+0x0BD072	0x0BD078	m68k_toolbox	da bc 00 00 14 00	m68k_toolbox.s:247863 addl #5120,%d5	continuação da instrução em $0BD070. Variante imediata no modo fonte EA preservada; GNU GAS gera opcode imediato distinto para o mesmo mnemônico. Sequência contextual idêntica no G3 em $0C3252.
+0x0C49F0	0x0C49F4	m68k_toolbox	4c 01 20 02	m68k_toolbox.s:257747 mulul %d1,%d2	continuação de 0x0C49EE
+0x313858	0x31385C	ppc_nanokernel	7e a1 02 a7	ppc_nanokernel.s:3330 mfspr, GPR 21, SPR 1, bit 31 = 1	Formato MFSPR com GPR 21, SPR 1 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3138EC	0x3138F0	ppc_nanokernel	7e a8 02 a7	ppc_nanokernel.s:3367 mfspr, GPR 21, SPR 8, bit 31 = 1	Formato MFSPR com GPR 21, SPR 8 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3138FC	0x313900	ppc_nanokernel	7e a9 02 a7	ppc_nanokernel.s:3371 mfspr, GPR 21, SPR 9, bit 31 = 1	Formato MFSPR com GPR 21, SPR 9 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313968	0x31396C	ppc_nanokernel	7e bf 42 a7	ppc_nanokernel.s:3398 mfspr, GPR 21, SPR 287, bit 31 = 1	Formato MFSPR com GPR 21, SPR 287 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313970	0x313974	ppc_nanokernel	7e b8 ea a7	ppc_nanokernel.s:3400 mfspr, GPR 21, SPR 952, bit 31 = 1	Formato MFSPR com GPR 21, SPR 952 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313978	0x31397C	ppc_nanokernel	7e b9 ea a7	ppc_nanokernel.s:3402 mfspr, GPR 21, SPR 953, bit 31 = 1	Formato MFSPR com GPR 21, SPR 953 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313980	0x313984	ppc_nanokernel	7e ba ea a7	ppc_nanokernel.s:3404 mfspr, GPR 21, SPR 954, bit 31 = 1	Formato MFSPR com GPR 21, SPR 954 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313988	0x31398C	ppc_nanokernel	7e bb ea a7	ppc_nanokernel.s:3406 mfspr, GPR 21, SPR 955, bit 31 = 1	Formato MFSPR com GPR 21, SPR 955 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313990	0x313994	ppc_nanokernel	7e bc ea a7	ppc_nanokernel.s:3408 mfspr, GPR 21, SPR 956, bit 31 = 1	Formato MFSPR com GPR 21, SPR 956 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313998	0x31399C	ppc_nanokernel	7e bd ea a7	ppc_nanokernel.s:3410 mfspr, GPR 21, SPR 957, bit 31 = 1	Formato MFSPR com GPR 21, SPR 957 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3139A0	0x3139A4	ppc_nanokernel	7e be ea a7	ppc_nanokernel.s:3412 mfspr, GPR 21, SPR 958, bit 31 = 1	Formato MFSPR com GPR 21, SPR 958 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3139A8	0x3139AC	ppc_nanokernel	7e bf ea a7	ppc_nanokernel.s:3414 mfspr, GPR 21, SPR 959, bit 31 = 1	Formato MFSPR com GPR 21, SPR 959 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A48	0x313A4C	ppc_nanokernel	7e 21 03 a7	ppc_nanokernel.s:3454 mtspr, GPR 17, SPR 1, bit 31 = 1	Formato MTSPR com GPR 17, SPR 1 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A58	0x313A5C	ppc_nanokernel	7e 28 03 a7	ppc_nanokernel.s:3458 mtspr, GPR 17, SPR 8, bit 31 = 1	Formato MTSPR com GPR 17, SPR 8 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A64	0x313A68	ppc_nanokernel	7e 29 03 a7	ppc_nanokernel.s:3461 mtspr, GPR 17, SPR 9, bit 31 = 1	Formato MTSPR com GPR 17, SPR 9 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AC4	0x313AC8	ppc_nanokernel	7e 38 eb a7	ppc_nanokernel.s:3485 mtspr, GPR 17, SPR 952, bit 31 = 1	Formato MTSPR com GPR 17, SPR 952 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313ACC	0x313AD0	ppc_nanokernel	7e 39 eb a7	ppc_nanokernel.s:3487 mtspr, GPR 17, SPR 953, bit 31 = 1	Formato MTSPR com GPR 17, SPR 953 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AD4	0x313AD8	ppc_nanokernel	7e 3a eb a7	ppc_nanokernel.s:3489 mtspr, GPR 17, SPR 954, bit 31 = 1	Formato MTSPR com GPR 17, SPR 954 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313ADC	0x313AE0	ppc_nanokernel	7e 3b eb a7	ppc_nanokernel.s:3491 mtspr, GPR 17, SPR 955, bit 31 = 1	Formato MTSPR com GPR 17, SPR 955 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AE4	0x313AE8	ppc_nanokernel	7e 3c eb a7	ppc_nanokernel.s:3493 mtspr, GPR 17, SPR 956, bit 31 = 1	Formato MTSPR com GPR 17, SPR 956 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AEC	0x313AF0	ppc_nanokernel	7e 3d eb a7	ppc_nanokernel.s:3495 mtspr, GPR 17, SPR 957, bit 31 = 1	Formato MTSPR com GPR 17, SPR 957 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AF4	0x313AF8	ppc_nanokernel	7e 3e eb a7	ppc_nanokernel.s:3497 mtspr, GPR 17, SPR 958, bit 31 = 1	Formato MTSPR com GPR 17, SPR 958 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AFC	0x313B00	ppc_nanokernel	7e 3f eb a7	ppc_nanokernel.s:3499 mtspr, GPR 17, SPR 959, bit 31 = 1	Formato MTSPR com GPR 17, SPR 959 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.

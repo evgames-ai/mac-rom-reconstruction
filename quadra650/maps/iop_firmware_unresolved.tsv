@@ -1,0 +1,21 @@
+resource_id	iop_address	evidence	reason
+0	0x04BC	continuação de $04BB	salto indireto (0x0afe, x): condicoes restantes em aberto
+0	0x0BC1	JSR em $0476	salto indireto (0x0018): condicoes restantes em aberto
+0	0x0BA3	JSR em $0480	salto indireto (0x0004): condicoes restantes em aberto
+0	0x0B9D	JSR em $049E	salto indireto (0x0000): condicoes restantes em aberto
+0	0x0BAF	JSR em $057F	salto indireto (0x000c): condicoes restantes em aberto
+0	0x0584	continuação de $0583	salto indireto (0x0585, x)
+0	0x7FFA	byte inferior do vetor NMI não está no recurso	valor inicial do vetor depende do estado da RAM do IOP
+1	0x505B	continuação de $5058	salto indireto (0x7d00, x): condicoes restantes em aberto
+1	0x50B4	JSR em $508A	salto indireto (0x7d3e, x): condicoes restantes em aberto
+1	0x504A	BNE em $502D	destino fora dos blocos carregados
+1	0x5798	continuação de $5795	salto indireto (0x7d5c, x): condicoes restantes em aberto
+1	0x504A	BNE em $5031	destino fora dos blocos carregados
+1	0x504A	BNE em $5035	destino fora dos blocos carregados
+1	0x50B7	JSR em $50A3	salto indireto (0x7d4c, x): condicoes restantes em aberto
+1	0x504C	BNE em $503A	destino fora dos blocos carregados
+1	0x6ABA	continuação de $6AB8	salto indireto (0x7da4, x)
+1	0x6FFF	continuação de $6FFD	salto indireto (0x7dd0, x)
+1	0x6823	BCC em $680E	salto indireto (0x7d8e, x)
+1	0x6E09	continuação de $6E07	salto indireto (0x7dba, x)
+1	0x7023	continuação de $7022	salto indireto (0x7de6, x)

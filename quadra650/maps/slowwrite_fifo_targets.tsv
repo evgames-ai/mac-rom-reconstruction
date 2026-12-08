@@ -1,0 +1,6 @@
+jump	d5_word	target	proof
+0x0D20C4	-3	0x0D20CC	Máscara $F, duas rotações à direita e NEG.W; base $0D20D2 e escala 2
+0x0D20C4	-2	0x0D20CE	Máscara $F, duas rotações à direita e NEG.W; base $0D20D2 e escala 2
+0x0D20C4	-1	0x0D20D0	Máscara $F, duas rotações à direita e NEG.W; base $0D20D2 e escala 2
+0x0D20C4	0	0x0D20D2	Máscara $F, duas rotações à direita e NEG.W; base $0D20D2 e escala 2
+0x0D20EC		0x0D20C8	DBRA após teste de prontidão retorna ao início do bloco de quatro longwords

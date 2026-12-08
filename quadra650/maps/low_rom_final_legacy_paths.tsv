@@ -1,0 +1,16 @@
+start	end_exclusive	classification	evidence
+0x005F8E	0x005FA4	instrucao_sem_entrada_confirmada	BRA.L VERIFYSLOTPATCH em $005F88 contorna o bloco e o patch retorna direto a $005FA4
+0x007CA8	0x007CB6	instrucao_sem_entrada_confirmada	desvios em $007CA2/$007CA4 contornam a rotina que chama A0 e restaura A5
+0x009DFA	0x009E00	instrucao_sem_entrada_confirmada	JMP (A0) anterior em $009DF8 e nenhum destino confirmado na entrada que lê vetor $019A
+0x00B520	0x00B526	tabela	rótulo FSIODNETBL e três offsets coerentes que apontam a FETCH, STASH e IODONE
+0x00D63A	0x00D63C	preenchimento	NOP após BRA.L patch de memória
+0x00D63C	0x00D640	instrucao_sem_entrada_confirmada	salto legado ao epílogo $00D6AA
+0x00D646	0x00D64A	preenchimento	zeros após BRA.L patch de memória
+0x00D64A	0x00D64E	instrucao_sem_entrada_confirmada	salto legado ao epílogo $00D6AA
+0x00F31C	0x00F334	instrucao_sem_entrada_confirmada	BRA.L DSHOOKPATCH em $00F316 contorna o corpo com saltos a $0B00; sequência análoga no patch
+0x010BE4	0x010BE8	instrucao_sem_entrada_confirmada	BRA.W anterior em $010BE0 contorna CLR.W do parâmetro
+0x014906	0x014912	instrucao_sem_entrada_confirmada	BRA.L DELAY100PATCH em $014900 contorna o laço legado
+0x017D5C	0x017D6C	instrucao_sem_entrada_confirmada	RTS anterior em $017D5A contorna a rotina que lê flags do menu
+0x01A5BC	0x01A5C2	instrucao_sem_entrada_confirmada	BRA em $01A5BA contorna a chamada a CLIPRECT
+0x01AA10	0x01AA32	estrutura	NULLRF fornece cabeçalho a $01AF84 e imagem inicial ao BLOCKMOVE em $01AB38; $01B896 também carrega o endereço
+0x01C4D0	0x01C4E2	instrucao_sem_entrada_confirmada	RTD anterior em $01C4CC contorna saídas que reusam o epílogo $01C3BA

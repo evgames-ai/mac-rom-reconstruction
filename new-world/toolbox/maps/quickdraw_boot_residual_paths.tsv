@@ -1,0 +1,145 @@
+start	end_exclusive	classification	evidence
+0x091B5A	0x091B5E	instrucao_remontada	seletor 3 em $0914CA
+0x091B5E	0x091B62	instrucao_remontada	continuação de 0x091B5A
+0x091B62	0x091B64	instrucao_remontada	continuação de 0x091B5E
+0x091B64	0x091B66	instrucao_remontada	continuação de 0x091B62
+0x091B66	0x091B6A	instrucao_remontada	continuação de 0x091B64
+0x091B6A	0x091B6C	instrucao_remontada	fluxo direto de 0x091B5E
+0x091B6C	0x091B70	instrucao_remontada	continuação de 0x091B6A
+0x091B70	0x091B74	instrucao_remontada	continuação de 0x091B6C
+0x091B74	0x091B78	instrucao_remontada	continuação de 0x091B70
+0x091B78	0x091B7A	instrucao_remontada	continuação de 0x091B74
+0x091B7A	0x091B7C	instrucao_remontada	continuação de 0x091B78
+0x091B7C	0x091B80	instrucao_remontada	continuação de 0x091B7A
+0x091B80	0x091B84	instrucao_remontada	continuação de 0x091B7C
+0x091B84	0x091B88	instrucao_remontada	seletor 4 em $0914CC
+0x091B88	0x091B8C	instrucao_remontada	continuação de 0x091B84
+0x091B8C	0x091B8E	instrucao_remontada	continuação de 0x091B88
+0x091B8E	0x091B90	instrucao_remontada	continuação de 0x091B8C
+0x091B90	0x091B94	instrucao_remontada	continuação de 0x091B8E
+0x091B94	0x091B96	instrucao_remontada	fluxo direto de 0x091B88
+0x091B96	0x091B9A	instrucao_remontada	continuação de 0x091B94
+0x09814A	0x09814E	instrucao_remontada	LEA em $09811E; JMP (A0) em $09813C
+0x09814E	0x098152	instrucao_remontada	continuação de 0x09814A
+0x098152	0x098154	instrucao_remontada	continuação de 0x09814E
+0x098154	0x098156	instrucao_remontada	continuação de 0x098152
+0x098156	0x098158	instrucao_remontada	continuação de 0x098154
+0x098158	0x09815A	instrucao_remontada	continuação de 0x098156
+0x09815A	0x09815C	instrucao_remontada	continuação de 0x098158
+0x09815C	0x09815E	instrucao_remontada	continuação de 0x09815A
+0x09815E	0x098160	instrucao_remontada	continuação de 0x09815C
+0x098160	0x098162	instrucao_remontada	continuação de 0x09815E
+0x098162	0x098166	instrucao_remontada	continuação de 0x098160
+0x098166	0x098168	instrucao_remontada	continuação de 0x098162
+0x098168	0x09816C	instrucao_remontada	continuação de 0x098166
+0x09816C	0x09816E	instrucao_remontada	LEA em $098124; JMP (A0) em $09813C
+0x09816E	0x098170	instrucao_remontada	continuação de 0x09816C
+0x098170	0x098172	instrucao_remontada	continuação de 0x09816E
+0x098172	0x098174	instrucao_remontada	continuação de 0x098170
+0x098174	0x098176	instrucao_remontada	continuação de 0x098172
+0x098176	0x098178	instrucao_remontada	continuação de 0x098174
+0x098178	0x09817A	instrucao_remontada	continuação de 0x098176
+0x09817A	0x09817E	instrucao_remontada	continuação de 0x098178
+0x09817E	0x098182	instrucao_remontada	continuação de 0x09817A
+0x098182	0x098186	instrucao_remontada	LEA em $098144; JMP (A0) em $09813C
+0x098186	0x098188	instrucao_remontada	continuação de 0x098182
+0x098188	0x09818A	instrucao_remontada	continuação de 0x098186
+0x09818A	0x09818C	instrucao_remontada	continuação de 0x098188
+0x09818C	0x09818E	instrucao_remontada	continuação de 0x09818A
+0x09818E	0x098190	instrucao_remontada	continuação de 0x09818C
+0x098190	0x098192	instrucao_remontada	continuação de 0x09818E
+0x098192	0x098194	instrucao_remontada	continuação de 0x098190
+0x098194	0x098196	instrucao_remontada	continuação de 0x098192
+0x098196	0x09819A	instrucao_remontada	continuação de 0x098194
+0x09819A	0x09819E	instrucao_remontada	continuação de 0x098196
+0x09819E	0x0981A2	instrucao_remontada	LEA em $09813E; JMP (A0) em $09813C
+0x0986C0	0x0986C4	instrucao_remontada	longword em $098B30 aponta para o kernel QuickDraw
+0x0986C4	0x0986C8	instrucao_remontada	continuação de 0x0986C0
+0x0986C8	0x0986CC	instrucao_remontada	continuação de 0x0986C4
+0x0986CC	0x0986CE	instrucao_remontada	continuação de 0x0986C8
+0x0986CE	0x0986D0	instrucao_remontada	continuação de 0x0986CC
+0x0986D0	0x0986D2	instrucao_remontada	continuação de 0x0986CE
+0x0986D2	0x0986D4	instrucao_remontada	continuação de 0x0986D0
+0x0986D4	0x0986D6	instrucao_remontada	continuação de 0x0986D2
+0x0986D6	0x0986D8	instrucao_remontada	continuação de 0x0986D4
+0x0986D8	0x0986DC	instrucao_remontada	continuação de 0x0986D6
+0x0986DC	0x0986E0	instrucao_remontada	continuação de 0x0986D8
+0x0986E0	0x0986E2	instrucao_remontada	continuação de 0x0986DC
+0x0986E2	0x0986E6	instrucao_remontada	continuação de 0x0986E0
+0x0986E6	0x0986EA	instrucao_remontada	continuação de 0x0986E2
+0x0986EA	0x0986EE	instrucao_remontada	continuação de 0x0986E6
+0x0986EE	0x0986F2	instrucao_remontada	fluxo direto de 0x0986D0
+0x0986F2	0x0986F6	instrucao_remontada	continuação de 0x0986EE
+0x0986F6	0x0986F8	instrucao_remontada	continuação de 0x0986F2
+0x0986F8	0x0986FA	instrucao_remontada	continuação de 0x0986F6
+0x0986FA	0x0986FC	instrucao_remontada	continuação de 0x0986F8
+0x0986FC	0x0986FE	instrucao_remontada	continuação de 0x0986FA
+0x0986FE	0x098700	instrucao_remontada	continuação de 0x0986FC
+0x0989D8	0x0989DC	instrucao_remontada	longword em $098B0C aponta para o kernel QuickDraw
+0x0989DC	0x0989E0	instrucao_remontada	continuação de 0x0989D8
+0x0989E0	0x0989E4	instrucao_remontada	continuação de 0x0989DC
+0x0989E4	0x0989E6	instrucao_remontada	continuação de 0x0989E0
+0x0989E6	0x0989E8	instrucao_remontada	continuação de 0x0989E4
+0x0989E8	0x0989EA	instrucao_remontada	continuação de 0x0989E6
+0x0989EA	0x0989EC	instrucao_remontada	continuação de 0x0989E8
+0x0989EC	0x0989EE	instrucao_remontada	continuação de 0x0989EA
+0x0989EE	0x0989F0	instrucao_remontada	continuação de 0x0989EC
+0x0989F0	0x0989F4	instrucao_remontada	continuação de 0x0989EE
+0x0989F4	0x0989F8	instrucao_remontada	continuação de 0x0989F0
+0x0989F8	0x0989FA	instrucao_remontada	continuação de 0x0989F4
+0x0989FA	0x0989FE	instrucao_remontada	continuação de 0x0989F8
+0x0989FE	0x098A02	instrucao_remontada	continuação de 0x0989FA
+0x098A02	0x098A06	instrucao_remontada	continuação de 0x0989FE
+0x098A06	0x098A0A	instrucao_remontada	fluxo direto de 0x0989E8
+0x098A0A	0x098A0E	instrucao_remontada	continuação de 0x098A06
+0x098A0E	0x098A10	instrucao_remontada	continuação de 0x098A0A
+0x098A10	0x098A12	instrucao_remontada	continuação de 0x098A0E
+0x098A12	0x098A14	instrucao_remontada	continuação de 0x098A10
+0x098A14	0x098A16	instrucao_remontada	continuação de 0x098A12
+0x098A16	0x098A18	instrucao_remontada	continuação de 0x098A14
+0x09C17C	0x09C17E	instrucao_remontada	continuação de AND.L em $09C17A
+0x09C17E	0x09C182	instrucao_remontada	LEA em $09C166 instala continuação da iteração
+0x09C182	0x09C186	instrucao_remontada	continuação de 0x09C17E
+0x09C186	0x09C188	instrucao_remontada	continuação de 0x09C182
+0x09C188	0x09C18A	instrucao_remontada	continuação de 0x09C186
+0x0C0C78	0x0C0C7C	instrucao_remontada	LEA em $0C0C6E instala continuação de BRA.L em $0C0C72
+0x0C0C7C	0x0C0C82	instrucao_remontada	continuação de 0x0C0C78
+0x0C0C82	0x0C0C86	instrucao_remontada	LEA em $0C0C78 carrega a continuação em A6 antes de BRA.L
+0x0C0C86	0x0C0C8C	instrucao_remontada	continuação de 0x0C0C82
+0x0C0C8C	0x0C0C90	instrucao_remontada	LEA em $0C0C82 carrega a continuação em A6 antes de BRA.L
+0x0C0C90	0x0C0C92	instrucao_remontada	continuação de 0x0C0C8C
+0x0C0C92	0x0C0C96	instrucao_remontada	continuação de 0x0C0C90
+0x0C0C96	0x0C0C9C	instrucao_remontada	continuação de 0x0C0C92
+0x0C0C9C	0x0C0CA0	instrucao_remontada	fluxo direto de 0x0C0C90
+0x0C0CA0	0x0C0CA6	instrucao_remontada	continuação de 0x0C0C9C
+0x0C0CA6	0x0C0CA8	instrucao_remontada	LEA em $0C0C9C carrega a continuação em A6 antes de BRA.L
+0x0C0CA8	0x0C0CAC	instrucao_remontada	continuação de 0x0C0CA6
+0x0C0CAC	0x0C0CB2	instrucao_remontada	continuação de 0x0C0CA8
+0x0C0CB2	0x0C0CB6	instrucao_remontada	LEA em $0C0CA8 carrega a continuação em A6 antes de BRA.L
+0x0C0CB6	0x0C0CBA	instrucao_remontada	continuação de 0x0C0CB2
+0x0C0CBA	0x0C0CC0	instrucao_remontada	continuação de 0x0C0CB6
+0x0C0CC0	0x0C0CC4	instrucao_remontada	LEA em $0C0CB6 carrega a continuação em A6 antes de BRA.L
+0x0C0CC4	0x0C0CC6	instrucao_remontada	continuação de 0x0C0CC0
+0x0C0CC6	0x0C0CCA	instrucao_remontada	continuação de 0x0C0CC4
+0x0C0CCA	0x0C0CD0	instrucao_remontada	continuação de 0x0C0CC6
+0x0C0CD0	0x0C0CD2	instrucao_remontada	LEA em $0C0CC6 carrega a continuação em A6 antes de BRA.L
+0x0C0CD2	0x0C0CD8	instrucao_remontada	continuação de 0x0C0CD0
+0x0C0CD8	0x0C0CE0	instrucao_remontada	continuação de 0x0C0CD2
+0x0C0CE0	0x0C0CE2	instrucao_remontada	continuação de 0x0C0CD8
+0x0C0CE2	0x0C0CEA	instrucao_remontada	continuação de 0x0C0CE0
+0x0C0CEA	0x0C0CEC	instrucao_remontada	continuação de 0x0C0CE2
+0x0C0CEC	0x0C0CEE	instrucao_remontada	continuação de 0x0C0CEA
+0x0C0CEE	0x0C0CF2	instrucao_remontada	continuação de 0x0C0CEC
+0x0C0CF2	0x0C0CF8	instrucao_remontada	continuação de 0x0C0CEE
+0x0C0CF8	0x0C0CFC	instrucao_remontada	LEA em $0C0CEE carrega a continuação em A6 antes de BRA.L
+0x0C0CFC	0x0C0D00	instrucao_remontada	continuação de 0x0C0CF8
+0x0C0D00	0x0C0D06	instrucao_remontada	continuação de 0x0C0CFC
+0x0C0D06	0x0C0D08	instrucao_remontada	LEA em $0C0CFC carrega a continuação em A6 antes de BRA.L
+0x0C0D08	0x0C0D0C	instrucao_remontada	continuação de 0x0C0D06
+0x0C0D0C	0x0C0D10	instrucao_remontada	fluxo direto de 0x0C0CE0
+0x0C0D10	0x0C0D14	instrucao_remontada	continuação de 0x0C0D0C
+0x0C0D14	0x0C0D16	instrucao_remontada	continuação de 0x0C0D10
+0x0C0D16	0x0C0D18	trap_line_f	Opcode $FE0A de serviço do emulador 68k.
+0x0C0D18	0x0C0D1A	instrucao_remontada	continuação de 0x0C0D16
+0x096A06	0x096A46	tabela	D0 recebe modo baixo de 3 bits e dois indicadores de profundidade em $0969D4–$0969F8. $0969FC carrega a base e $096A00 lê a word indexada. O consumidor em $096A5E usa os bits como indicadores.
+0x096A46	0x096A5E	tabela	Seis máscaras longword, lidas com índice D4.w vezes quatro em $096B90, $096BD0 e $096CAA.

@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x006A80	0x006AC0	tabela	CALCSTEP lê long por máscara escalada em $006A4E e rotaciona por múltiplos de oito em $006A56
+0x006AC0	0x006B00	tabela	CALCSTEP lê long por máscara escalada em $006A60; $FFFFFFFF leva à tabela por entrada
+0x006B00	0x006B50	tabela	CALCSTEP lê long em $006A74, selecionando linha de 16 bytes por ((máscara & 7) - 3) e deslocamento de 0 a 3 bytes

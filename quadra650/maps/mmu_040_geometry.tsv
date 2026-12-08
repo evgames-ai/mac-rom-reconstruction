@@ -1,0 +1,4 @@
+level	geometry_entry	span_shift	index_bits	span_bytes	entry_count	alternate_span_bytes	alternate_entry_count	alignment_mask
+1	0x082052	25	7	33554432	128	16777216	256	0xFE00
+2	0x082054	18	7	262144	128	131072	256	0xFE00
+3	0x082056	13	5	8192	32	4096	64	0xFF00

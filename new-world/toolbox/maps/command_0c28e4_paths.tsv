@@ -1,0 +1,166 @@
+start	end_exclusive	classification	evidence
+0x0C28E4	0x0C28E6	instrucao_remontada	LEA em $0C28DA carrega A6 como continuação
+0x0C28E6	0x0C28E8	instrucao_remontada	continuação de 0x0C28E4
+0x0C28E8	0x0C28EA	instrucao_remontada	continuação de 0x0C28E6
+0x0C28EA	0x0C28EE	instrucao_remontada	continuação de 0x0C28E8
+0x0C28EE	0x0C28F4	instrucao_remontada	continuação de 0x0C28EA
+0x0C28F4	0x0C28F8	instrucao_remontada	LEA em $0C28EA carrega A6 como continuação
+0x0C28F8	0x0C28FC	instrucao_remontada	continuação de 0x0C28F4
+0x0C28FC	0x0C28FE	instrucao_remontada	continuação de 0x0C28F8
+0x0C28FE	0x0C2900	instrucao_remontada	continuação de 0x0C28FC
+0x0C2900	0x0C2904	instrucao_remontada	continuação de 0x0C28FE
+0x0C2904	0x0C290A	instrucao_remontada	continuação de 0x0C2900
+0x0C290A	0x0C290C	instrucao_remontada	LEA em $0C2900 carrega a continuação em A6 antes de BRA.L
+0x0C290C	0x0C2910	instrucao_remontada	fluxo direto de 0x0C28FC
+0x0C2910	0x0C2912	instrucao_remontada	continuação de 0x0C290C
+0x0C2912	0x0C2914	instrucao_remontada	continuação de 0x0C2910
+0x0C2914	0x0C2918	instrucao_remontada	continuação de 0x0C2912
+0x0C2918	0x0C291E	instrucao_remontada	continuação de 0x0C2914
+0x0C291E	0x0C2920	instrucao_remontada	fluxo direto de 0x0C2910
+0x0C2920	0x0C2924	instrucao_remontada	continuação de 0x0C291E
+0x0C2924	0x0C292A	instrucao_remontada	continuação de 0x0C2920
+0x0C292A	0x0C292E	instrucao_remontada	LEA em $0C2920 carrega a continuação em A6 antes de BRA.L
+0x0C292E	0x0C2934	instrucao_remontada	continuação de 0x0C292A
+0x0C2934	0x0C2938	instrucao_remontada	LEA em $0C292A carrega a continuação em A6 antes de BRA.L
+0x0C2938	0x0C293E	instrucao_remontada	continuação de 0x0C2934
+0x0C293E	0x0C2940	instrucao_remontada	LEA em $0C2934 carrega a continuação em A6 antes de BRA.L
+0x0C2940	0x0C2944	instrucao_remontada	continuação de 0x0C293E
+0x0C2944	0x0C2948	instrucao_remontada	continuação de 0x0C2940
+0x0C2948	0x0C294C	instrucao_remontada	continuação de 0x0C2944
+0x0C294C	0x0C294E	instrucao_remontada	continuação de 0x0C2948
+0x0C294E	0x0C2952	instrucao_remontada	continuação de 0x0C294C
+0x0C2952	0x0C2956	instrucao_remontada	continuação de 0x0C294E
+0x0C2956	0x0C295A	instrucao_remontada	fluxo direto de 0x0C294C
+0x0C295A	0x0C295C	instrucao_remontada	continuação de 0x0C2956
+0x0C295C	0x0C2960	instrucao_remontada	continuação de 0x0C295A
+0x0C2960	0x0C2964	instrucao_remontada	continuação de 0x0C295C
+0x0C2964	0x0C2968	instrucao_remontada	continuação de 0x0C2960
+0x0C2968	0x0C296A	instrucao_remontada	continuação de 0x0C2964
+0x0C296A	0x0C296E	instrucao_remontada	continuação de 0x0C2968
+0x0C296E	0x0C2974	instrucao_remontada	continuação de 0x0C296A
+0x0C2974	0x0C2978	instrucao_remontada	LEA em $0C296A carrega a continuação em A6 antes de BRA.L
+0x0C2978	0x0C297E	instrucao_remontada	continuação de 0x0C2974
+0x0C297E	0x0C2980	instrucao_remontada	LEA em $0C2974 carrega a continuação em A6 antes de BRA.L
+0x0C2980	0x0C2982	instrucao_remontada	continuação de 0x0C297E
+0x0C2982	0x0C2986	instrucao_remontada	continuação de 0x0C2980
+0x0C2986	0x0C298A	instrucao_remontada	continuação de 0x0C2982
+0x0C298A	0x0C298E	instrucao_remontada	continuação de 0x0C2986
+0x0C298E	0x0C2992	instrucao_remontada	fluxo direto de 0x0C295A
+0x0C2992	0x0C2994	instrucao_remontada	continuação de 0x0C298E
+0x0C2994	0x0C2996	instrucao_remontada	continuação de 0x0C2992
+0x0C2996	0x0C299A	instrucao_remontada	continuação de 0x0C2994
+0x0C299A	0x0C299C	instrucao_remontada	continuação de 0x0C2996
+0x0C299C	0x0C29A0	instrucao_remontada	continuação de 0x0C299A
+0x0C29A0	0x0C29A2	instrucao_remontada	continuação de 0x0C299C
+0x0C29A2	0x0C29A4	instrucao_remontada	continuação de 0x0C29A0
+0x0C29A4	0x0C29A6	instrucao_remontada	continuação de 0x0C29A2
+0x0C29A6	0x0C29A8	instrucao_remontada	continuação de 0x0C29A4
+0x0C29A8	0x0C29AA	instrucao_remontada	fluxo direto de 0x0C29A2
+0x0C29AA	0x0C29AC	instrucao_remontada	continuação de 0x0C29A8
+0x0C29AC	0x0C29B0	instrucao_remontada	continuação de 0x0C29AA
+0x0C29B0	0x0C29B6	instrucao_remontada	continuação de 0x0C29AC
+0x0C29B6	0x0C29B8	instrucao_remontada	LEA em $0C29AC carrega a continuação em A6 antes de BRA.L
+0x0C29B8	0x0C29BC	instrucao_remontada	continuação de 0x0C29B6
+0x0C29BC	0x0C29BE	instrucao_remontada	continuação de 0x0C29B8
+0x0C29BE	0x0C29C0	instrucao_remontada	continuação de 0x0C29BC
+0x0C29C0	0x0C29C4	instrucao_remontada	continuação de 0x0C29BE
+0x0C29C4	0x0C2A2C	tabela	LEA em $0C2996. MOVE.W em $0C299A lê o seletor, $0C299C termina na word zero; $0C29AA isola o parâmetro alto, $0C29BE lê offset da word seguinte e $0C29C0 usa essa word como base do JMP.
+0x0C2A2C	0x0C2A30	instrucao_remontada	fluxo direto de 0x0C2B3A
+0x0C2A30	0x0C2A34	instrucao_remontada	continuação de 0x0C2A2C
+0x0C2A34	0x0C2A3A	instrucao_remontada	continuação de 0x0C2A30
+0x0C2A3A	0x0C2A3C	instrucao_remontada	LEA em $0C2A30 carrega a continuação em A6 antes de BRA.L
+0x0C2A3C	0x0C2A3E	instrucao_remontada	continuação de 0x0C2A3A
+0x0C2A3E	0x0C2A40	instrucao_remontada	continuação de 0x0C2A3C
+0x0C2A40	0x0C2A44	instrucao_remontada	continuação de 0x0C2A3E
+0x0C2A44	0x0C2A4A	instrucao_remontada	continuação de 0x0C2A40
+0x0C2A4A	0x0C2A4E	instrucao_remontada	LEA em $0C2A40 carrega a continuação em A6 antes de BRA.L
+0x0C2A4E	0x0C2A50	instrucao_remontada	continuação de 0x0C2A4A
+0x0C2A50	0x0C2A54	instrucao_remontada	continuação de 0x0C2A4E
+0x0C2A54	0x0C2A5A	instrucao_remontada	continuação de 0x0C2A50
+0x0C2A5A	0x0C2A5E	instrucao_remontada	LEA em $0C2A50 carrega a continuação em A6 antes de BRA.L
+0x0C2A5E	0x0C2A60	instrucao_remontada	continuação de 0x0C2A5A
+0x0C2A60	0x0C2A64	instrucao_remontada	fluxo direto de 0x0C2960
+0x0C2A64	0x0C2A6A	instrucao_remontada	continuação de 0x0C2A60
+0x0C2A6A	0x0C2A6E	instrucao_remontada	fluxo direto de 0x0C2A5E
+0x0C2A6E	0x0C2A72	instrucao_remontada	continuação de 0x0C2A6A
+0x0C2A72	0x0C2A76	instrucao_remontada	continuação de 0x0C2A6E
+0x0C2A76	0x0C2A78	instrucao_remontada	continuação de 0x0C2A72
+0x0C2A78	0x0C2A7E	instrucao_remontada	continuação de 0x0C2A76
+0x0C2A7E	0x0C2A82	instrucao_remontada	continuação de 0x0C2A78
+0x0C2A82	0x0C2A88	instrucao_remontada	continuação de 0x0C2A7E
+0x0C2A88	0x0C2A8E	instrucao_remontada	continuação de 0x0C2A82
+0x0C2A8E	0x0C2A94	instrucao_remontada	continuação de 0x0C2A88
+0x0C2A94	0x0C2A96	instrucao_remontada	continuação de 0x0C2A8E
+0x0C2A96	0x0C2A9A	instrucao_remontada	continuação de 0x0C2A94
+0x0C2A9A	0x0C2A9E	instrucao_remontada	continuação de 0x0C2A96
+0x0C2A9E	0x0C2AA2	instrucao_remontada	continuação de 0x0C2A9A
+0x0C2AA2	0x0C2AA6	instrucao_remontada	continuação de 0x0C2A9E
+0x0C2AA6	0x0C2AAC	instrucao_remontada	continuação de 0x0C2AA2
+0x0C2AAC	0x0C2AB0	instrucao_remontada	LEA em $0C2AA2 carrega a continuação em A6 antes de BRA.L
+0x0C2AB0	0x0C2AB4	instrucao_remontada	continuação de 0x0C2AAC
+0x0C2AB4	0x0C2AB6	instrucao_remontada	continuação de 0x0C2AB0
+0x0C2AB6	0x0C2AB8	instrucao_remontada	continuação de 0x0C2AB4
+0x0C2AB8	0x0C2ABC	instrucao_remontada	continuação de 0x0C2AB6
+0x0C2ABC	0x0C2AC2	instrucao_remontada	continuação de 0x0C2AB8
+0x0C2AC2	0x0C2AC4	instrucao_remontada	LEA em $0C2AB8 carrega a continuação em A6 antes de BRA.L
+0x0C2AC4	0x0C2AC6	instrucao_remontada	continuação de 0x0C2AC2
+0x0C2AC6	0x0C2ACA	instrucao_remontada	continuação de 0x0C2AC4
+0x0C2ACA	0x0C2AD0	instrucao_remontada	continuação de 0x0C2AC6
+0x0C2AD0	0x0C2AD4	instrucao_remontada	LEA em $0C2AC6 carrega a continuação em A6 antes de BRA.L
+0x0C2AD4	0x0C2AD8	instrucao_remontada	continuação de 0x0C2AD0
+0x0C2AD8	0x0C2ADC	instrucao_remontada	continuação de 0x0C2AD4
+0x0C2ADC	0x0C2AE2	instrucao_remontada	continuação de 0x0C2AD8
+0x0C2AE2	0x0C2AE6	instrucao_remontada	LEA em $0C2AD8 carrega a continuação em A6 antes de BRA.L
+0x0C2AE6	0x0C2AEC	instrucao_remontada	continuação de 0x0C2AE2
+0x0C2AEC	0x0C2AF0	instrucao_remontada	LEA em $0C2AE2 carrega a continuação em A6 antes de BRA.L
+0x0C2AF0	0x0C2AF2	instrucao_remontada	continuação de 0x0C2AEC
+0x0C2AF2	0x0C2AF4	instrucao_remontada	continuação de 0x0C2AF0
+0x0C2AF4	0x0C2AF8	instrucao_remontada	continuação de 0x0C2AF2
+0x0C2AF8	0x0C2AFC	instrucao_remontada	continuação de 0x0C2AF4
+0x0C2AFC	0x0C2B02	instrucao_remontada	continuação de 0x0C2AF8
+0x0C2B02	0x0C2B06	instrucao_remontada	LEA em $0C2AF8 carrega a continuação em A6 antes de BRA.L
+0x0C2B06	0x0C2B0A	instrucao_remontada	continuação de 0x0C2B02
+0x0C2B0A	0x0C2B10	instrucao_remontada	continuação de 0x0C2B06
+0x0C2B10	0x0C2B14	instrucao_remontada	LEA em $0C2B06 carrega a continuação em A6 antes de BRA.L
+0x0C2B14	0x0C2B16	instrucao_remontada	continuação de 0x0C2B10
+0x0C2B16	0x0C2B1A	instrucao_remontada	continuação de 0x0C2B14
+0x0C2B1A	0x0C2B1E	instrucao_remontada	fluxo direto de 0x0C2A6E
+0x0C2B1E	0x0C2B22	instrucao_remontada	tabela $0C29C4 usa offset relativo ao word de destino
+0x0C2B22	0x0C2B26	instrucao_remontada	continuação de 0x0C2B1E
+0x0C2B26	0x0C2B2A	instrucao_remontada	continuação de 0x0C2B22
+0x0C2B2A	0x0C2B2E	instrucao_remontada	continuação de 0x0C2B26
+0x0C2B2E	0x0C2B30	instrucao_remontada	tabela $0C29C8 usa offset relativo ao word de destino
+0x0C2B30	0x0C2B32	instrucao_remontada	continuação de 0x0C2B2E
+0x0C2B32	0x0C2B34	instrucao_remontada	continuação de 0x0C2B30
+0x0C2B34	0x0C2B36	instrucao_remontada	continuação de 0x0C2B32
+0x0C2B36	0x0C2B3A	instrucao_remontada	continuação de 0x0C2B34
+0x0C2B3A	0x0C2B3E	instrucao_remontada	continuação de 0x0C2B36
+0x0C2B3E	0x0C2B42	instrucao_remontada	continuação de 0x0C2B3A
+0x0C2B42	0x0C2B44	instrucao_remontada	continuação de 0x0C2B3E
+0x0C2B44	0x0C2B46	instrucao_remontada	continuação de 0x0C2B42
+0x0C2B46	0x0C2B4A	instrucao_remontada	continuação de 0x0C2B44
+0x0C2B4A	0x0C2B4E	instrucao_remontada	continuação de 0x0C2B46
+0x0C2B4E	0x0C2B50	instrucao_remontada	tabela $0C29CC usa offset relativo ao word de destino
+0x0C2B50	0x0C2B52	instrucao_remontada	continuação de 0x0C2B4E
+0x0C2B52	0x0C2B54	instrucao_remontada	continuação de 0x0C2B50
+0x0C2B54	0x0C2B58	instrucao_remontada	continuação de 0x0C2B52
+0x0C2B58	0x0C2B5C	instrucao_remontada	continuação de 0x0C2B54
+0x0C2B5C	0x0C2B60	instrucao_remontada	continuação de 0x0C2B58
+0x0C2B60	0x0C2B62	instrucao_remontada	continuação de 0x0C2B5C
+0x0C2B62	0x0C2B64	instrucao_remontada	continuação de 0x0C2B60
+0x0C2B64	0x0C2B68	instrucao_remontada	continuação de 0x0C2B62
+0x0C2B68	0x0C2B6C	instrucao_remontada	continuação de 0x0C2B64
+0x0C2B6C	0x0C2B6E	instrucao_remontada	tabela $0C29D0 usa offset relativo ao word de destino
+0x0C2B6E	0x0C2B70	instrucao_remontada	continuação de 0x0C2B6C
+0x0C2B70	0x0C2B72	instrucao_remontada	continuação de 0x0C2B6E
+0x0C2B72	0x0C2B74	instrucao_remontada	continuação de 0x0C2B70
+0x0C2B74	0x0C2B76	instrucao_remontada	continuação de 0x0C2B72
+0x0C2B76	0x0C2B7A	instrucao_remontada	continuação de 0x0C2B74
+0x0C2B7A	0x0C2B80	instrucao_remontada	continuação de 0x0C2B76
+0x0C2B80	0x0C2B82	instrucao_remontada	LEA em $0C2B76 carrega a continuação em A6 antes de BRA.L
+0x0C2B82	0x0C2B84	instrucao_remontada	continuação de 0x0C2B80
+0x0C2B84	0x0C2B86	instrucao_remontada	continuação de 0x0C2B82
+0x0C2B86	0x0C2B88	instrucao_remontada	continuação de 0x0C2B84
+0x0C2B88	0x0C2B8C	instrucao_remontada	continuação de 0x0C2B86
+0x0C2B8C	0x0C2B8E	instrucao_remontada	fluxo direto de 0x0C2B72
+0x0C2B8E	0x0C2B92	instrucao_remontada	continuação de 0x0C2B8C

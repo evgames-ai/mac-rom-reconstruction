@@ -1,0 +1,5 @@
+instruction	ram_slot	symbol	rom_target	evidence
+0x014C18	0x0028	LM_ATrapVector	0x014A90	Dispatcher A-line
+0x02B9EE	0x03EA	LM_DskSwtchHook	0x02B116	Switch hook de disco, thunk pelo bloco apontado por $2030
+0x014C10	0x06F4	LM_CacheFlushVector	0x014BB6	Cache flush por vetor; instalação condicional a bit 2 de $240A; padrão dessa instalação retorna imediatamente
+0x0326CC	0x0A4C	LM_FPHaltVector	0x0326D2	InitAllPacks; destino executa SysError com D0=16

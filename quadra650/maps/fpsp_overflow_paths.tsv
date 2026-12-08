@@ -1,0 +1,92 @@
+start	end_exclusive	classification	evidence
+0x090430	0x090432	tabela	índice (Extended, Nearest) carregado em $0904F0, destino 0x0904F6
+0x090432	0x090434	tabela	índice (Extended, Zero) carregado em $0904F0, destino 0x090504
+0x090434	0x090436	tabela	índice (Extended, MinusInfinity) carregado em $0904F0, destino 0x09050C
+0x090436	0x090438	tabela	índice (Extended, PlusInfinity) carregado em $0904F0, destino 0x09052A
+0x090438	0x09043A	tabela	índice (Single, Nearest) carregado em $0904F0, destino 0x09059A
+0x09043A	0x09043C	tabela	índice (Single, Zero) carregado em $0904F0, destino 0x0905A6
+0x09043C	0x09043E	tabela	índice (Single, MinusInfinity) carregado em $0904F0, destino 0x0905AC
+0x09043E	0x090440	tabela	índice (Single, PlusInfinity) carregado em $0904F0, destino 0x0905C6
+0x090440	0x090442	tabela	índice (Double, Nearest) carregado em $0904F0, destino 0x09054C
+0x090442	0x090444	tabela	índice (Double, Zero) carregado em $0904F0, destino 0x09055A
+0x090444	0x090446	tabela	índice (Double, MinusInfinity) carregado em $0904F0, destino 0x090562
+0x090446	0x090448	tabela	índice (Double, PlusInfinity) carregado em $0904F0, destino 0x09057C
+0x090448	0x09044A	tabela	índice (Reserved, Nearest) carregado em $0904F0, destino 0x090600
+0x09044A	0x09044C	tabela	índice (Reserved, Zero) carregado em $0904F0, destino 0x090600
+0x09044C	0x09044E	tabela	índice (Reserved, MinusInfinity) carregado em $0904F0, destino 0x090600
+0x09044E	0x090450	tabela	índice (Reserved, PlusInfinity) carregado em $0904F0, destino 0x090600
+0x090482	0x090488	instrucao_remontada	módulo FPSP040 util, seleção de precisão
+0x090492	0x090496	instrucao_remontada	fallthrough from 0x09048e
+0x090498	0x09049C	instrucao_remontada	fallthrough from 0x090496
+0x0904C0	0x0904C4	instrucao_remontada	fallthrough from 0x0904ba
+0x0904C8	0x0904CC	instrucao_remontada	fallthrough from 0x0904c6
+0x0904D6	0x0904DC	instrucao_remontada	direct edge from 0x0904c4
+0x0904F6	0x0904FA	instrucao_remontada	entrada 0 da tabela de overflow $090430, despacho $0904F4
+0x0904FA	0x090500	instrucao_remontada	fallthrough from 0x0904f6
+0x090500	0x090504	instrucao_remontada	fallthrough from 0x0904fa
+0x090504	0x090508	instrucao_remontada	entrada 1 da tabela de overflow $090430, despacho $0904F4
+0x090508	0x09050C	instrucao_remontada	fallthrough from 0x090504
+0x09050C	0x090510	instrucao_remontada	entrada 2 da tabela de overflow $090430, despacho $0904F4
+0x090510	0x090512	instrucao_remontada	fallthrough from 0x09050c
+0x090512	0x090516	instrucao_remontada	fallthrough from 0x090510
+0x090516	0x09051E	instrucao_remontada	fallthrough from 0x090512
+0x09051E	0x090522	instrucao_remontada	fallthrough from 0x090516
+0x090522	0x090526	instrucao_remontada	direct edge from 0x090510
+0x090526	0x09052A	instrucao_remontada	fallthrough from 0x090522
+0x09052A	0x09052E	instrucao_remontada	entrada 3 da tabela de overflow $090430, despacho $0904F4
+0x09052E	0x090530	instrucao_remontada	fallthrough from 0x09052a
+0x090530	0x090534	instrucao_remontada	fallthrough from 0x09052e
+0x090534	0x09053A	instrucao_remontada	fallthrough from 0x090530
+0x09053A	0x09053E	instrucao_remontada	fallthrough from 0x090534
+0x09053E	0x090542	instrucao_remontada	direct edge from 0x09052e
+0x090542	0x090548	instrucao_remontada	fallthrough from 0x09053e
+0x090548	0x09054C	instrucao_remontada	fallthrough from 0x090542
+0x09054C	0x090550	instrucao_remontada	entrada 8 da tabela de overflow $090430, despacho $0904F4
+0x090550	0x090556	instrucao_remontada	fallthrough from 0x09054c
+0x090556	0x09055A	instrucao_remontada	fallthrough from 0x090550
+0x09055A	0x09055E	instrucao_remontada	entrada 9 da tabela de overflow $090430, despacho $0904F4
+0x09055E	0x090562	instrucao_remontada	fallthrough from 0x09055a
+0x090562	0x090566	instrucao_remontada	entrada 10 da tabela de overflow $090430, despacho $0904F4
+0x090566	0x090568	instrucao_remontada	fallthrough from 0x090562
+0x090568	0x09056C	instrucao_remontada	fallthrough from 0x090566
+0x09056C	0x090574	instrucao_remontada	fallthrough from 0x090568
+0x090574	0x090576	instrucao_remontada	fallthrough from 0x09056c
+0x090576	0x09057A	instrucao_remontada	direct edge from 0x090566
+0x09057A	0x09057C	instrucao_remontada	fallthrough from 0x090576
+0x09057C	0x090580	instrucao_remontada	entrada 11 da tabela de overflow $090430, despacho $0904F4
+0x090580	0x090582	instrucao_remontada	fallthrough from 0x09057c
+0x090582	0x090586	instrucao_remontada	fallthrough from 0x090580
+0x090586	0x09058C	instrucao_remontada	fallthrough from 0x090582
+0x09058C	0x09058E	instrucao_remontada	fallthrough from 0x090586
+0x09058E	0x090592	instrucao_remontada	direct edge from 0x090580
+0x090592	0x090598	instrucao_remontada	fallthrough from 0x09058e
+0x090598	0x09059A	instrucao_remontada	fallthrough from 0x090592
+0x09059A	0x09059E	instrucao_remontada	entrada 4 da tabela de overflow $090430, despacho $0904F4
+0x09059E	0x0905A4	instrucao_remontada	fallthrough from 0x09059a
+0x0905A4	0x0905A6	instrucao_remontada	fallthrough from 0x09059e
+0x0905A6	0x0905AA	instrucao_remontada	entrada 5 da tabela de overflow $090430, despacho $0904F4
+0x0905AA	0x0905AC	instrucao_remontada	fallthrough from 0x0905a6
+0x0905AC	0x0905B0	instrucao_remontada	entrada 6 da tabela de overflow $090430, despacho $0904F4
+0x0905B0	0x0905B2	instrucao_remontada	fallthrough from 0x0905ac
+0x0905B2	0x0905B6	instrucao_remontada	fallthrough from 0x0905b0
+0x0905B6	0x0905BE	instrucao_remontada	fallthrough from 0x0905b2
+0x0905BE	0x0905C0	instrucao_remontada	fallthrough from 0x0905b6
+0x0905C0	0x0905C4	instrucao_remontada	direct edge from 0x0905b0
+0x0905C4	0x0905C6	instrucao_remontada	fallthrough from 0x0905c0
+0x0905C6	0x0905CA	instrucao_remontada	entrada 7 da tabela de overflow $090430, despacho $0904F4
+0x0905CA	0x0905CC	instrucao_remontada	fallthrough from 0x0905c6
+0x0905CC	0x0905D0	instrucao_remontada	fallthrough from 0x0905ca
+0x0905D0	0x0905D6	instrucao_remontada	fallthrough from 0x0905cc
+0x0905D6	0x0905D8	instrucao_remontada	fallthrough from 0x0905d0
+0x0905D8	0x0905DC	instrucao_remontada	direct edge from 0x0905ca
+0x090604	0x090608	instrucao_remontada	fallthrough from 0x090602
+0x09060E	0x090614	instrucao_remontada	direct edge from 0x090608
+0x09061A	0x09061E	instrucao_remontada	fallthrough from 0x090616
+0x09061E	0x090622	instrucao_remontada	fallthrough from 0x09061a
+0x090634	0x090638	instrucao_remontada	direct edge from 0x090614
+0x09063E	0x090642	instrucao_remontada	fallthrough from 0x090638
+0x090646	0x09064A	instrucao_remontada	fallthrough from 0x090644
+0x090658	0x09065C	instrucao_remontada	fallthrough from 0x090654
+0x09065E	0x090664	instrucao_remontada	direct edge from 0x090602
+0x09066E	0x090672	instrucao_remontada	fallthrough from 0x09066a
+0x090674	0x09067A	instrucao_remontada	direct edge from 0x09060a

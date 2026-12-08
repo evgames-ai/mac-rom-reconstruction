@@ -1,0 +1,82 @@
+start	end_exclusive	classification	evidence
+0x090A82	0x090A84	instrucao_remontada	fallthrough from 0x090a7e
+0x090A84	0x090A88	instrucao_remontada	fallthrough from 0x090a82
+0x090A88	0x090A8A	instrucao_remontada	fallthrough from 0x090a84
+0x090A8A	0x090A8E	instrucao_remontada	fallthrough from 0x090a88
+0x090A8E	0x090A90	instrucao_remontada	fallthrough from 0x090a8a
+0x090A90	0x090A94	instrucao_remontada	fallthrough from 0x090a8e
+0x090A94	0x090A9A	instrucao_remontada	fallthrough from 0x090a90
+0x090A9A	0x090A9C	instrucao_remontada	fallthrough from 0x090a94
+0x090A9C	0x090A9E	instrucao_remontada	fallthrough from 0x090a9a
+0x090A9E	0x090AA2	instrucao_remontada	direct edge from 0x090a88
+0x090AA2	0x090AA8	instrucao_remontada	fallthrough from 0x090a9e
+0x090AA8	0x090AAA	instrucao_remontada	fallthrough from 0x090aa2
+0x090C9C	0x090CA0	instrucao_remontada	direct edge from 0x091962
+0x090CA0	0x090CA2	instrucao_remontada	fallthrough from 0x090c9c
+0x090CA2	0x090CA6	instrucao_remontada	fallthrough from 0x090ca0
+0x090CA6	0x090CA8	instrucao_remontada	fallthrough from 0x090ca2
+0x090CA8	0x090CAE	instrucao_remontada	fallthrough from 0x090ca6
+0x090CAE	0x090CB0	instrucao_remontada	fallthrough from 0x090ca8
+0x090CCA	0x090CCE	instrucao_remontada	fallthrough from 0x090cc4
+0x090CF8	0x090CFC	instrucao_remontada	fallthrough from 0x090cf2
+0x0912AE	0x0912B2	instrucao_remontada	FPSP dyadic dispatch: smod_snan
+0x0912B2	0x0912B6	instrucao_remontada	FPSP dyadic dispatch: smod_dnan
+0x0912B6	0x0912BA	instrucao_remontada	FPSP dyadic dispatch: smod_oper
+0x0912BA	0x0912BE	instrucao_remontada	FPSP dyadic dispatch: smod_zro
+0x0912BE	0x0912C2	instrucao_remontada	fallthrough from 0x0912ba
+0x0912C2	0x0912C4	instrucao_remontada	fallthrough from 0x0912be
+0x0912C4	0x0912C8	instrucao_remontada	fallthrough from 0x0912c2
+0x0912C8	0x0912CA	instrucao_remontada	fallthrough from 0x0912c4
+0x0912CA	0x0912D0	instrucao_remontada	fallthrough from 0x0912c8
+0x0912D0	0x0912D4	instrucao_remontada	fallthrough from 0x0912ca
+0x0912D4	0x0912D8	instrucao_remontada	fallthrough from 0x0912d0
+0x0912D8	0x0912DC	instrucao_remontada	fallthrough from 0x0912d4
+0x0912DC	0x0912E0	instrucao_remontada	FPSP dyadic dispatch: smod_fpn
+0x0912E0	0x0912E4	instrucao_remontada	fallthrough from 0x0912dc
+0x0912E4	0x0912E6	instrucao_remontada	fallthrough from 0x0912e0
+0x0912E6	0x0912EA	instrucao_remontada	fallthrough from 0x0912e4
+0x0912EA	0x0912EC	instrucao_remontada	fallthrough from 0x0912e6
+0x0912EC	0x0912F2	instrucao_remontada	fallthrough from 0x0912ea
+0x0912F2	0x0912F6	instrucao_remontada	fallthrough from 0x0912ec
+0x0912F6	0x0912F8	instrucao_remontada	fallthrough from 0x0912f2
+0x0912F8	0x0912FC	instrucao_remontada	fallthrough from 0x0912f6
+0x0912FC	0x091300	instrucao_remontada	fallthrough from 0x0912f8
+0x091300	0x091306	instrucao_remontada	direct edge from 0x0912f6
+0x091306	0x09130C	instrucao_remontada	fallthrough from 0x091300
+0x09130C	0x09130E	instrucao_remontada	fallthrough from 0x091306
+0x091354	0x091358	instrucao_remontada	FPSP dyadic dispatch: srem_snan
+0x091358	0x09135C	instrucao_remontada	FPSP dyadic dispatch: srem_dnan
+0x09135C	0x091360	instrucao_remontada	FPSP dyadic dispatch: srem_oper
+0x091360	0x091364	instrucao_remontada	FPSP dyadic dispatch: srem_zro
+0x091364	0x091368	instrucao_remontada	fallthrough from 0x091360
+0x091368	0x09136A	instrucao_remontada	fallthrough from 0x091364
+0x09136A	0x09136E	instrucao_remontada	fallthrough from 0x091368
+0x09136E	0x091370	instrucao_remontada	fallthrough from 0x09136a
+0x091370	0x091376	instrucao_remontada	fallthrough from 0x09136e
+0x091376	0x09137A	instrucao_remontada	fallthrough from 0x091370
+0x09137A	0x09137E	instrucao_remontada	fallthrough from 0x091376
+0x09137E	0x091382	instrucao_remontada	fallthrough from 0x09137a
+0x091382	0x091386	instrucao_remontada	FPSP dyadic dispatch: srem_fpn
+0x091386	0x09138A	instrucao_remontada	fallthrough from 0x091382
+0x09138A	0x09138C	instrucao_remontada	fallthrough from 0x091386
+0x09138C	0x091390	instrucao_remontada	fallthrough from 0x09138a
+0x091390	0x091392	instrucao_remontada	fallthrough from 0x09138c
+0x091392	0x091398	instrucao_remontada	fallthrough from 0x091390
+0x091398	0x09139C	instrucao_remontada	fallthrough from 0x091392
+0x09139C	0x09139E	instrucao_remontada	fallthrough from 0x091398
+0x09139E	0x0913A2	instrucao_remontada	fallthrough from 0x09139c
+0x0913A2	0x0913A6	instrucao_remontada	fallthrough from 0x09139e
+0x0913A6	0x0913AC	instrucao_remontada	direct edge from 0x09139c
+0x0913AC	0x0913B2	instrucao_remontada	fallthrough from 0x0913a6
+0x0913B2	0x0913B4	instrucao_remontada	fallthrough from 0x0913ac
+0x0913F6	0x0913FA	instrucao_remontada	FPSP dyadic dispatch: scl_opr
+0x0913FA	0x0913FE	instrucao_remontada	FPSP dyadic dispatch: scl_dnan
+0x0913FE	0x091404	instrucao_remontada	FPSP dyadic dispatch: scl_zro
+0x091404	0x091408	instrucao_remontada	fallthrough from 0x0913fe
+0x091408	0x09140C	instrucao_remontada	fallthrough from 0x091404
+0x09140C	0x091412	instrucao_remontada	FPSP dyadic dispatch: scl_inf
+0x091412	0x091414	instrucao_remontada	fallthrough from 0x09140c
+0x091414	0x091418	instrucao_remontada	fallthrough from 0x091412
+0x091418	0x09141C	instrucao_remontada	FPSP dyadic dispatch: scl_snan
+0x0919B2	0x0919BA	instrucao_remontada	FPSP dyadic dispatch: sscale
+0x0919BA	0x0919BC	instrucao_remontada	fallthrough from 0x0919b2

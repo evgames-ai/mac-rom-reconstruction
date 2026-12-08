@@ -1,0 +1,81 @@
+start	end_exclusive	classification	evidence
+0x02E6FE	0x02E704	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E766	0x02E76C	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E790	0x02E796	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E7AC	0x02E7B2	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E7B2	0x02E7B8	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E7BA	0x02E7C0	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E7C0	0x02E7C6	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E896	0x02E89C	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E89C	0x02E8A2	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E8AE	0x02E8B4	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E9CA	0x02E9D0	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E9EA	0x02E9F0	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02E9F6	0x02E9FC	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02EA0C	0x02EA12	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x02EA26	0x02EA2C	instrucao_remontada	mnemônico 68040 no caminho ativo de desenho ou restauração do cursor
+0x0B6C28	0x0B6C2C	instrucao_remontada	callback carregado em $0B6FAE e salvo em +12 do estado em $0B6FB2, consumido por JSR (A0) em $0B6C20
+0x0B6C2C	0x0B6C30	instrucao_remontada	fallthrough from 0x0b6c28
+0x0B6C30	0x0B6C34	instrucao_remontada	fallthrough from 0x0b6c2c
+0x0B6C34	0x0B6C36	instrucao_remontada	fallthrough from 0x0b6c30
+0x0B6C36	0x0B6C3A	instrucao_remontada	fallthrough from 0x0b6c34
+0x0B6C3A	0x0B6C3C	instrucao_remontada	fallthrough from 0x0b6c36
+0x0B6C3C	0x0B6C40	instrucao_remontada	fallthrough from 0x0b6c3a
+0x0B6C40	0x0B6C42	instrucao_remontada	fallthrough from 0x0b6c3c
+0x0B6C42	0x0B6C46	instrucao_remontada	fallthrough from 0x0b6c40
+0x0B6C46	0x0B6C4C	instrucao_remontada	fallthrough from 0x0b6c42
+0x0B6C4C	0x0B6C50	instrucao_remontada	fallthrough from 0x0b6c46
+0x0B6C50	0x0B6C54	instrucao_remontada	fallthrough from 0x0b6c4c
+0x0B6C54	0x0B6C56	instrucao_remontada	fallthrough from 0x0b6c50
+0x0B6C56	0x0B6C5A	instrucao_remontada	fallthrough from 0x0b6c54
+0x0B6C5A	0x0B6C5E	instrucao_remontada	fallthrough from 0x0b6c56
+0x0B6C5E	0x0B6C60	instrucao_remontada	fallthrough from 0x0b6c5a
+0x0B6C60	0x0B6C62	instrucao_remontada	fallthrough from 0x0b6c5e
+0x0B6C62	0x0B6C64	instrucao_remontada	fallthrough from 0x0b6c60
+0x0B6C64	0x0B6C68	instrucao_remontada	fallthrough from 0x0b6c62
+0x0B6C68	0x0B6C6C	instrucao_remontada	fallthrough from 0x0b6c64
+0x0B6C6C	0x0B6C6E	instrucao_remontada	fallthrough from 0x0b6c68
+0x0B6C6E	0x0B6C70	instrucao_remontada	fallthrough from 0x0b6c6c
+0x0B6C70	0x0B6C72	instrucao_remontada	fallthrough from 0x0b6c6e
+0x0B6C72	0x0B6C74	instrucao_remontada	fallthrough from 0x0b6c70
+0x0B6C74	0x0B6C7A	instrucao_remontada	fallthrough from 0x0b6c72
+0x0B6C7A	0x0B6C7E	instrucao_remontada	fallthrough from 0x0b6c74
+0x0B6C7E	0x0B6C80	instrucao_remontada	fallthrough from 0x0b6c7a
+0x0B6C80	0x0B6C82	instrucao_remontada	fallthrough from 0x0b6c7e
+0x0B6C82	0x0B6C84	instrucao_remontada	fallthrough from 0x0b6c80
+0x0B6C84	0x0B6C88	instrucao_remontada	fallthrough from 0x0b6c82
+0x0B6C88	0x0B6C8C	instrucao_remontada	fallthrough from 0x0b6c84
+0x0B6C8C	0x0B6C8E	instrucao_remontada	fallthrough from 0x0b6c88
+0x0B6C8E	0x0B6C90	instrucao_remontada	fallthrough from 0x0b6c8c
+0x0B6C90	0x0B6C92	instrucao_remontada	fallthrough from 0x0b6c8e
+0x0B6C92	0x0B6C94	instrucao_remontada	fallthrough from 0x0b6c90
+0x0B6C94	0x0B6C9A	instrucao_remontada	fallthrough from 0x0b6c92
+0x0B6C9A	0x0B6C9E	instrucao_remontada	fallthrough from 0x0b6c94
+0x0B6C9E	0x0B6CA0	instrucao_remontada	fallthrough from 0x0b6c9a
+0x0B6D26	0x0B6D2A	tabela	valor longo selecionado pelo índice 0 de PRAM em $0B6CF2
+0x0B6D2A	0x0B6D2E	tabela	valor longo selecionado pelo índice 1 de PRAM em $0B6CF2
+0x0B6D2E	0x0B6D32	tabela	valor longo selecionado pelo índice 2 de PRAM em $0B6CF2
+0x0B6D32	0x0B6D36	tabela	valor longo selecionado pelo índice 3 de PRAM em $0B6CF2
+0x0B6D36	0x0B6D3A	tabela	valor longo selecionado pelo índice 4 de PRAM em $0B6CF2
+0x0B6D3A	0x0B6D3E	tabela	valor longo selecionado pelo índice 5 de PRAM em $0B6CF2
+0x0B6D3E	0x0B6D42	tabela	valor longo selecionado pelo índice 6 de PRAM em $0B6CF2
+0x0B6D42	0x0B6D46	tabela	valor longo selecionado pelo índice 7 de PRAM em $0B6CF2
+0x0B6D46	0x0B6D47	tabela	valor de byte selecionado pelo índice 0 de PRAM em $0B6D06
+0x0B6D47	0x0B6D48	tabela	valor de byte selecionado pelo índice 1 de PRAM em $0B6D06
+0x0B6D48	0x0B6D49	tabela	valor de byte selecionado pelo índice 2 de PRAM em $0B6D06
+0x0B6D49	0x0B6D4A	tabela	valor de byte selecionado pelo índice 3 de PRAM em $0B6D06
+0x0B6D4A	0x0B6D4B	tabela	valor de byte selecionado pelo índice 4 de PRAM em $0B6D06
+0x0B6D4B	0x0B6D4C	tabela	valor de byte selecionado pelo índice 5 de PRAM em $0B6D06
+0x0B6D4C	0x0B6D4D	tabela	valor de byte selecionado pelo índice 6 de PRAM em $0B6D06
+0x0B6D4D	0x0B6D4E	tabela	valor de byte selecionado pelo índice 7 de PRAM em $0B6D06
+0x0B6D4E	0x0B6D4F	tabela	valor de byte selecionado pelo índice 8 de PRAM em $0B6D06
+0x0B6D4F	0x0B6D50	tabela	valor de byte selecionado pelo índice 9 de PRAM em $0B6D06
+0x0B6D50	0x0B6D51	tabela	valor de byte selecionado pelo índice 10 de PRAM em $0B6D06
+0x0B6D51	0x0B6D52	tabela	valor de byte selecionado pelo índice 11 de PRAM em $0B6D06
+0x0B6D52	0x0B6D53	tabela	valor de byte selecionado pelo índice 12 de PRAM em $0B6D06
+0x0B6D53	0x0B6D54	tabela	valor de byte selecionado pelo índice 13 de PRAM em $0B6D06
+0x0B6D54	0x0B6D55	tabela	valor de byte selecionado pelo índice 14 de PRAM em $0B6D06
+0x0B6D55	0x0B6D56	tabela	valor de byte selecionado pelo índice 15 de PRAM em $0B6D06
+0x0B6F94	0x0B6F96	instrucao_remontada	endereço do callback empilhado pelo PEA $0B6F80 antes de _ADBOp
+0x0B6F96	0x0B6F98	instrucao_remontada	fallthrough from 0x0b6f94
+0x0B700C	0x0B700E	instrucao_remontada	LEA $0B6FA6 salva callback em $0B6FAA, chamado por $0B7002

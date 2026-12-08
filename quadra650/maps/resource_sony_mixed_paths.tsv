@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x06D3D0	0x06D3D8	tabela	MOVE.W indexado em $06D3F2 usa base $06D3CE; D1 é limitado a 4 e dobrado em $06D400–$06D408
+0x06D3D8	0x06D3E8	instrucao_sem_entrada_confirmada	mesma estrutura da leitura em $06D3E8, com chamada comum a $06D3F8 e leitura da mesma tabela; sem entrada demonstrada
+0x070662	0x070664	instrucao_sem_entrada_confirmada	BPL.B aponta a $0706D4, mas o BRA anterior desvia para $0707E8; sem entrada demonstrada
+0x07088E	0x0708F0	instrucao_sem_entrada_confirmada	rotinas de fila e temporizador com traps conhecidos e callback $070BC6 também usado em $070AFE; sem entradas demonstradas
+0x071BDC	0x071BEA	instrucao_sem_entrada_confirmada	BTST/BEQ/TST/RTS, sequência análoga ao teste em $071C00; o BRA anterior desvia a $06EEFE

@@ -1,0 +1,36 @@
+start	end_exclusive	classification	evidence
+0x0896CC	0x0896D0	instrucao_remontada	instruções completas idênticas ao G3 em $08F73C; entrada externa ainda não identificada
+0x0896D0	0x0896D2	instrucao_remontada	continuação de 0x0896CC
+0x0896D2	0x0896D6	instrucao_remontada	continuação de 0x0896D0
+0x0896D6	0x0896DA	instrucao_remontada	continuação de 0x0896D2
+0x0896DA	0x0896DC	instrucao_remontada	continuação de 0x0896D6
+0x0896DC	0x0896DE	instrucao_remontada	segunda entrada estruturada idêntica ao G3 em $08F74C; entrada externa ainda não identificada
+0x0896DE	0x0896E2	instrucao_remontada	continuação de 0x0896DC
+0x0896E2	0x0896E8	instrucao_remontada	continuação de 0x0896DE
+0x08A0F8	0x08A0FC	instrucao_remontada	seletor 1 na tabela RARITH32TAB ($089808) e sequência exata G3 em $090168
+0x08A0FC	0x08A100	instrucao_remontada	continuação de 0x08A0F8
+0x08A100	0x08A102	instrucao_remontada	continuação de 0x08A0FC
+0x08A102	0x08A106	instrucao_remontada	continuação de 0x08A100
+0x08A106	0x08A108	instrucao_remontada	continuação de 0x08A102
+0x08A108	0x08A10C	instrucao_remontada	continuação de 0x08A106
+0x08A10C	0x08A110	instrucao_remontada	continuação de 0x08A108
+0x08A110	0x08A112	instrucao_remontada	continuação de 0x08A10C
+0x08A112	0x08A116	instrucao_remontada	continuação de 0x08A110
+0x08A116	0x08A118	instrucao_remontada	continuação de 0x08A112
+0x08A118	0x08A11C	instrucao_remontada	continuação de 0x08A116
+0x08A3B0	0x08A3B4	instrucao_remontada	seletor 3 na tabela RARITH32TAB ($089810) e sequência exata G3 em $090420
+0x08A3B4	0x08A3B8	instrucao_remontada	continuação de 0x08A3B0
+0x08A3B8	0x08A3BA	instrucao_remontada	continuação de 0x08A3B4
+0x08A3BA	0x08A3BE	instrucao_remontada	continuação de 0x08A3B8
+0x08A3BE	0x08A3C0	instrucao_remontada	continuação de 0x08A3BA
+0x08A3C0	0x08A3C4	instrucao_remontada	continuação de 0x08A3BE
+0x08A3C4	0x08A3C8	instrucao_remontada	continuação de 0x08A3C0
+0x08A3C8	0x08A3CA	instrucao_remontada	continuação de 0x08A3C4
+0x08A3CA	0x08A3CE	instrucao_remontada	continuação de 0x08A3C8
+0x08A3CE	0x08A3D0	instrucao_remontada	continuação de 0x08A3CA
+0x08A3D0	0x08A3D4	instrucao_remontada	continuação de 0x08A3CE
+0x08D480	0x08D484	instrucao_remontada	entrada INITCRTABLE índice 2, word em $08D3E4
+0x08D490	0x08D496	instrucao_remontada	JMP PC-relativo em $08D480
+0x08D540	0x08D546	instrucao_remontada	entrada INITCRTABLE índice 3, word em $08D3E6
+0x08D546	0x08D548	instrucao_remontada	continuação de 0x08D540
+0x08D3E0	0x08D3F4	tabela	INITCRTABLE identificada nos mapas históricos CHRP. Dez offsets relativos aos inícios das funções equivalentes na Quadra, mesma sequência de bytes no G3 $093450. Endereços RAM no mapa são os destinos corroborados pelo instalador Quadra; não foi localizado o leitor New World.

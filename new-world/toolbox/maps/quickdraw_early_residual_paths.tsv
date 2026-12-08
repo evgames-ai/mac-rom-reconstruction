@@ -1,0 +1,56 @@
+start	end_exclusive	classification	evidence
+0x088E70	0x088E72	instrucao_remontada	QDWriteOffsets_088C40 slot 6
+0x088E72	0x088E74	instrucao_remontada	continuação de 0x088E70
+0x088E74	0x088E78	instrucao_remontada	continuação de 0x088E72
+0x089050	0x089052	instrucao_remontada	QDWriteOffsets_088C70 slot 0
+0x089052	0x089054	instrucao_remontada	continuação de 0x089050
+0x089054	0x089058	instrucao_remontada	continuação de 0x089052
+0x0890E8	0x0890EA	instrucao_remontada	QDWriteOffsets_088C70 slot 2
+0x0890EA	0x0890EC	instrucao_remontada	continuação de 0x0890E8
+0x0890EC	0x0890F0	instrucao_remontada	continuação de 0x0890EA
+0x089138	0x08913A	instrucao_remontada	QDWriteOffsets_088C70 slot 6
+0x08913A	0x08913C	instrucao_remontada	continuação de 0x089138
+0x08913C	0x089140	instrucao_remontada	continuação de 0x08913A
+0x0891D0	0x0891D2	instrucao_remontada	QDWriteOffsets_088C70 slot 8
+0x0891D2	0x0891D4	instrucao_remontada	continuação de 0x0891D0
+0x0891D4	0x0891D8	instrucao_remontada	continuação de 0x0891D2
+0x08E11C	0x08E120	instrucao_remontada	LEA em $08F026 seleciona rotina por A4
+0x08E120	0x08E122	instrucao_remontada	continuação de 0x08E11C
+0x08E122	0x08E124	instrucao_remontada	continuação de 0x08E120
+0x08E124	0x08E126	instrucao_remontada	continuação de 0x08E122
+0x08E126	0x08E128	instrucao_remontada	continuação de 0x08E124
+0x08E128	0x08E12A	instrucao_remontada	continuação de 0x08E126
+0x08E148	0x08E14A	instrucao_remontada	LEA em $08F032 seleciona rotina por A4
+0x08E14A	0x08E14E	instrucao_remontada	continuação de 0x08E148
+0x08E14E	0x08E150	instrucao_remontada	continuação de 0x08E14A
+0x08E150	0x08E154	instrucao_remontada	continuação de 0x08E14E
+0x08E154	0x08E156	instrucao_remontada	continuação de 0x08E150
+0x08E156	0x08E15A	instrucao_remontada	continuação de 0x08E154
+0x08E15A	0x08E15E	instrucao_remontada	continuação de 0x08E156
+0x08E15E	0x08E162	instrucao_remontada	continuação de 0x08E15A
+0x08E162	0x08E164	instrucao_remontada	continuação de 0x08E15E
+0x08E164	0x08E166	instrucao_remontada	continuação de 0x08E162
+0x08E166	0x08E168	instrucao_remontada	continuação de 0x08E164
+0x08EBC0	0x08EBC4	instrucao_remontada	LEA em $08EB26 seleciona rotina por A4
+0x08EBC4	0x08EBCA	instrucao_remontada	continuação de 0x08EBC0
+0x08EBCA	0x08EBD0	instrucao_remontada	continuação de 0x08EBC4
+0x08F348	0x08F34E	instrucao_remontada	fluxo de código imediatamente anterior
+0x08F34E	0x08F354	instrucao_remontada	continuação de 0x08F348
+0x08F602	0x08F606	instrucao_remontada	PEA em $08F5DC empilha continuação
+0x08F606	0x08F60A	instrucao_remontada	continuação de 0x08F602
+0x08F60A	0x08F60C	instrucao_remontada	continuação de 0x08F606
+0x08F60C	0x08F60E	instrucao_remontada	continuação de 0x08F60A
+0x08F60E	0x08F612	instrucao_remontada	continuação de 0x08F60C
+0x093B8E	0x093B94	instrucao_remontada	continuação de BEQ em $093B8C
+0x093B94	0x093B9A	instrucao_remontada	continuação de 0x093B8E
+0x098AB0	0x098AB4	instrucao_remontada	LEA em $0989FA seguido de MOVE.L que instala continuação
+0x098AB4	0x098AB8	instrucao_remontada	continuação de 0x098AB0
+0x098AB8	0x098ABC	instrucao_remontada	continuação de 0x098AB4
+0x099BB0	0x099BB4	instrucao_remontada	LEA em $098C0E devolve destino do kernel
+0x099BB4	0x099BB8	instrucao_remontada	continuação de 0x099BB0
+0x08D8C0	0x08D8C8	tabela	$08D90C restringe D3 a 0–7. $08D910 lê byte indexado e $08D914 combina o valor com os indicadores em D1.
+0x08DC32	0x08DC38	dados_estruturados	Endereço selecionado por LEA em $08DB44.
+0x08DC38	0x08DC3E	dados_estruturados	Endereço selecionado por LEA em $08DB4A.
+0x08DC3E	0x08DC44	dados_estruturados	Endereço selecionado por LEA em $08DB50.
+0x08F1AE	0x08F1BA	tabela	$08F1A2 pode adicionar 3 a D2; $08F1A4 carrega base e $08F1A8 subtrai word indexada. Seis destinos observados antes da base.
+0x094A14	0x094A24	dados_estruturados	$094A24 passa endereço via PEA e $094A28 passa tamanho 16 para a rotina $092276, também chamada para os outros blocos desse fluxo.

@@ -1,0 +1,31 @@
+container	entry	descriptor_section	descriptor_offset	code_fixup_instruction	code_target_section	code_target_offset	code_target_file_offset	toc_fixup_instruction	toc_target_section	toc_target_offset	status
+0x109F50	main	1	0x000078								palavra de código sem realocação local única
+0x10B760	main	1	0x000078								palavra de código sem realocação local única
+0x10CF80	main	1	0x000078								palavra de código sem realocação local única
+0x10E550	main	1	0x000090								palavra de código sem realocação local única
+0x112960	main	1	0x000078								palavra de código sem realocação local única
+0x113D00	main	1	0x000078								palavra de código sem realocação local única
+0x115730	main	1	0x000078								palavra de código sem realocação local única
+0x117080	main	1	0x000078								palavra de código sem realocação local única
+0x118AF0	main	1	0x000080								palavra de código sem realocação local única
+0x11A1C0	main	1	0x000078								palavra de código sem realocação local única
+0x11BBD0	main	1	0x000070								palavra de código sem realocação local única
+0x126670	main	1	0x000010								palavra de código sem realocação local única
+0x129010	main	1	0x000894								vetor sem oito bytes inicializados
+0x19F770	init	1	0x00139C	0x19F9D4	0	0x00FC2C	0x1B100C	0x19F9D4	1	0x0014C0	palavra de código realocada para seção executável
+0x19F770	term	1	0x0013A8	0x19F9D4	0	0x00FD14	0x1B10F4	0x19F9D4	1	0x0014C0	palavra de código realocada para seção executável
+0x1B2550	init	1	0x000CFC	0x1B294E	0	0x000000	0x1B4C20	0x1B294E	1	0x00225C	palavra de código realocada para seção executável
+0x1F0160	init	1	0x000004	0x1F0396	0	0x000000	0x1F0780	0x1F0396	1	0x000034	palavra de código realocada para seção executável
+0x1FA480	main	1	0x000090								palavra de código sem realocação local única
+0x1FB050	init	1	0x000168	0x1FD63A	0	0x002044	0x1FD114	0x1FD63A	1	0x00006C	palavra de código realocada para seção executável
+0x1FE2F0	init	1	0x000010	0x1FE678	0	0x0001B8	0x1FE528	0x1FE678	1	0x00000C	palavra de código realocada para seção executável
+0x1FE730	init	1	0x000068	0x1FF71C	0	0x000118	0x1FE8C8	0x1FF71C	1	0x000060	palavra de código realocada para seção executável
+0x1FE730	term	1	0x000070	0x1FF71C	0	0x000288	0x1FEA38	0x1FF71C	1	0x000060	palavra de código realocada para seção executável
+0x240060	init	1	0x0000E4	0x24030C	0	0x000000	0x241040	0x24030C	1	0x0003F0	palavra de código realocada para seção executável
+0x273E00	init	1	0x0001A8	0x27AB1E	0	0x000000	0x273E80	0x27AB1E	1	0x0001A4	palavra de código realocada para seção executável
+0x27BD00	init	1	0x000100	0x27F6A4	0	0x0004B0	0x27C230	0x27F6A4	1	0x000078	palavra de código realocada para seção executável
+0x27FD90	init	1	0x000410	0x285658	0	0x003904	0x283714	0x285658	1	0x0001C8	palavra de código realocada para seção executável
+0x2AB5B0	main	0	0x01A01C		0	0x01A01C	0x2C5D0C				entrada direta declarada na seção de código
+0x2C6E40	main	1	0x0009B4								palavra de código sem realocação local única
+0x2DB9F0	init	1	0x000120	0x2E1080	0	0x002F18	0x2DE988	0x2E1080	1	0x0000F0	palavra de código realocada para seção executável
+0x2DB9F0	term	1	0x000128	0x2E1080	0	0x002FB8	0x2DEA28	0x2E1080	1	0x0000F0	palavra de código realocada para seção executável

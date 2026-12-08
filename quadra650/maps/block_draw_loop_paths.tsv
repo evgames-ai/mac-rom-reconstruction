@@ -1,0 +1,95 @@
+start	end_exclusive	classification	evidence
+0x02CC78	0x02CC7C	instrucao_remontada	BRA.W em $02D3FE e outros retornos de BARITH16TAB/BARITH32TAB
+0x02CC7C	0x02CC7E	instrucao_remontada	fallthrough from 0x02cc78
+0x02CC7E	0x02CC80	instrucao_remontada	fallthrough from 0x02cc7c
+0x02CC80	0x02CC84	instrucao_remontada	fallthrough from 0x02cc7e
+0x02CC84	0x02CC88	instrucao_remontada	fallthrough from 0x02cc80
+0x02CC88	0x02CC8A	instrucao_remontada	fallthrough from 0x02cc84
+0x02CDBA	0x02CDBE	instrucao_remontada	LEA de início do desenrolamento com D0.W escalado por 2
+0x02CDD2	0x02CDD4	instrucao_remontada	direct edge from 0x02cdf2
+0x02CDD4	0x02CDD6	instrucao_remontada	LEA com deslocamento -4-2*15, JMP (A0) em $02CDD0
+0x02CDD6	0x02CDD8	instrucao_remontada	LEA com deslocamento -4-2*14, JMP (A0) em $02CDD0
+0x02CDD8	0x02CDDA	instrucao_remontada	LEA com deslocamento -4-2*13, JMP (A0) em $02CDD0
+0x02CDDA	0x02CDDC	instrucao_remontada	LEA com deslocamento -4-2*12, JMP (A0) em $02CDD0
+0x02CDDC	0x02CDDE	instrucao_remontada	LEA com deslocamento -4-2*11, JMP (A0) em $02CDD0
+0x02CDDE	0x02CDE0	instrucao_remontada	LEA com deslocamento -4-2*10, JMP (A0) em $02CDD0
+0x02CDE0	0x02CDE2	instrucao_remontada	LEA com deslocamento -4-2*9, JMP (A0) em $02CDD0
+0x02CDE2	0x02CDE4	instrucao_remontada	LEA com deslocamento -4-2*8, JMP (A0) em $02CDD0
+0x02CDE4	0x02CDE6	instrucao_remontada	LEA com deslocamento -4-2*7, JMP (A0) em $02CDD0
+0x02CDE6	0x02CDE8	instrucao_remontada	LEA com deslocamento -4-2*6, JMP (A0) em $02CDD0
+0x02CDE8	0x02CDEA	instrucao_remontada	LEA com deslocamento -4-2*5, JMP (A0) em $02CDD0
+0x02CDEA	0x02CDEC	instrucao_remontada	LEA com deslocamento -4-2*4, JMP (A0) em $02CDD0
+0x02CDEC	0x02CDEE	instrucao_remontada	LEA com deslocamento -4-2*3, JMP (A0) em $02CDD0
+0x02CDEE	0x02CDF0	instrucao_remontada	LEA com deslocamento -4-2*2, JMP (A0) em $02CDD0
+0x02CDF0	0x02CDF2	instrucao_remontada	LEA com deslocamento -4-2*1, JMP (A0) em $02CDD0
+0x02CDF2	0x02CDF6	instrucao_remontada	LEA com deslocamento -4-2*0, JMP (A0) em $02CDD0
+0x02CDF6	0x02CDF8	instrucao_remontada	LEA $02CDAC selecionada quando contador decrementado é zero, JMP (A0) em $02CDD0
+0x02CDF8	0x02CDFA	instrucao_remontada	fallthrough from 0x02cdf6
+0x02CDFA	0x02CDFC	instrucao_remontada	fallthrough from 0x02cdf8
+0x02CDFC	0x02CDFE	instrucao_remontada	fallthrough from 0x02cdfa
+0x02CDFE	0x02CE00	instrucao_remontada	fallthrough from 0x02cdfc
+0x02CE00	0x02CE02	instrucao_remontada	fallthrough from 0x02cdfe
+0x02CE02	0x02CE04	instrucao_remontada	fallthrough from 0x02ce00
+0x02CE04	0x02CE06	instrucao_remontada	fallthrough from 0x02ce02
+0x02CE06	0x02CE08	instrucao_remontada	fallthrough from 0x02ce04
+0x02CE08	0x02CE0C	instrucao_remontada	fallthrough from 0x02ce06
+0x02CE0C	0x02CE10	instrucao_remontada	fallthrough from 0x02ce08
+0x02CFF8	0x02CFFC	instrucao_remontada	LEA de início do desenrolamento com D0.W escalado por 2
+0x02D01A	0x02D01C	instrucao_remontada	direct edge from 0x02d03a
+0x02D01C	0x02D01E	instrucao_remontada	LEA com deslocamento -4-2*15, JMP (A0) em $02D018
+0x02D01E	0x02D020	instrucao_remontada	LEA com deslocamento -4-2*14, JMP (A0) em $02D018
+0x02D020	0x02D022	instrucao_remontada	LEA com deslocamento -4-2*13, JMP (A0) em $02D018
+0x02D022	0x02D024	instrucao_remontada	LEA com deslocamento -4-2*12, JMP (A0) em $02D018
+0x02D024	0x02D026	instrucao_remontada	LEA com deslocamento -4-2*11, JMP (A0) em $02D018
+0x02D026	0x02D028	instrucao_remontada	LEA com deslocamento -4-2*10, JMP (A0) em $02D018
+0x02D028	0x02D02A	instrucao_remontada	LEA com deslocamento -4-2*9, JMP (A0) em $02D018
+0x02D02A	0x02D02C	instrucao_remontada	LEA com deslocamento -4-2*8, JMP (A0) em $02D018
+0x02D02C	0x02D02E	instrucao_remontada	LEA com deslocamento -4-2*7, JMP (A0) em $02D018
+0x02D02E	0x02D030	instrucao_remontada	LEA com deslocamento -4-2*6, JMP (A0) em $02D018
+0x02D030	0x02D032	instrucao_remontada	LEA com deslocamento -4-2*5, JMP (A0) em $02D018
+0x02D032	0x02D034	instrucao_remontada	LEA com deslocamento -4-2*4, JMP (A0) em $02D018
+0x02D034	0x02D036	instrucao_remontada	LEA com deslocamento -4-2*3, JMP (A0) em $02D018
+0x02D036	0x02D038	instrucao_remontada	LEA com deslocamento -4-2*2, JMP (A0) em $02D018
+0x02D038	0x02D03A	instrucao_remontada	LEA com deslocamento -4-2*1, JMP (A0) em $02D018
+0x02D03A	0x02D03E	instrucao_remontada	LEA com deslocamento -4-2*0, JMP (A0) em $02D018
+0x02D03E	0x02D040	instrucao_remontada	LEA $02CFEA selecionada quando contador decrementado é zero, JMP (A0) em $02D018
+0x02D040	0x02D042	instrucao_remontada	fallthrough from 0x02d03e
+0x02D042	0x02D044	instrucao_remontada	fallthrough from 0x02d040
+0x02D044	0x02D046	instrucao_remontada	fallthrough from 0x02d042
+0x02D046	0x02D048	instrucao_remontada	fallthrough from 0x02d044
+0x02D048	0x02D04A	instrucao_remontada	fallthrough from 0x02d046
+0x02D04A	0x02D04C	instrucao_remontada	fallthrough from 0x02d048
+0x02D04C	0x02D04E	instrucao_remontada	fallthrough from 0x02d04a
+0x02D04E	0x02D052	instrucao_remontada	fallthrough from 0x02d04c
+0x02D052	0x02D056	instrucao_remontada	fallthrough from 0x02d04e
+0x02D056	0x02D05A	instrucao_remontada	fallthrough from 0x02d052
+0x02D05A	0x02D060	zeros	zeros entre rotinas de desenho por blocos
+0x02D0D6	0x02D0DA	instrucao_remontada	LEA de início do desenrolamento com D0.W escalado por 2
+0x02D0EE	0x02D0F0	instrucao_remontada	direct edge from 0x02d10e
+0x02D0F0	0x02D0F2	instrucao_remontada	LEA com deslocamento -4-2*15, JMP (A0) em $02D0EC
+0x02D0F2	0x02D0F4	instrucao_remontada	LEA com deslocamento -4-2*14, JMP (A0) em $02D0EC
+0x02D0F4	0x02D0F6	instrucao_remontada	LEA com deslocamento -4-2*13, JMP (A0) em $02D0EC
+0x02D0F6	0x02D0F8	instrucao_remontada	LEA com deslocamento -4-2*12, JMP (A0) em $02D0EC
+0x02D0F8	0x02D0FA	instrucao_remontada	LEA com deslocamento -4-2*11, JMP (A0) em $02D0EC
+0x02D0FA	0x02D0FC	instrucao_remontada	LEA com deslocamento -4-2*10, JMP (A0) em $02D0EC
+0x02D0FC	0x02D0FE	instrucao_remontada	LEA com deslocamento -4-2*9, JMP (A0) em $02D0EC
+0x02D0FE	0x02D100	instrucao_remontada	LEA com deslocamento -4-2*8, JMP (A0) em $02D0EC
+0x02D100	0x02D102	instrucao_remontada	LEA com deslocamento -4-2*7, JMP (A0) em $02D0EC
+0x02D102	0x02D104	instrucao_remontada	LEA com deslocamento -4-2*6, JMP (A0) em $02D0EC
+0x02D104	0x02D106	instrucao_remontada	LEA com deslocamento -4-2*5, JMP (A0) em $02D0EC
+0x02D106	0x02D108	instrucao_remontada	LEA com deslocamento -4-2*4, JMP (A0) em $02D0EC
+0x02D108	0x02D10A	instrucao_remontada	LEA com deslocamento -4-2*3, JMP (A0) em $02D0EC
+0x02D10A	0x02D10C	instrucao_remontada	LEA com deslocamento -4-2*2, JMP (A0) em $02D0EC
+0x02D10C	0x02D10E	instrucao_remontada	LEA com deslocamento -4-2*1, JMP (A0) em $02D0EC
+0x02D10E	0x02D112	instrucao_remontada	LEA com deslocamento -4-2*0, JMP (A0) em $02D0EC
+0x02D112	0x02D114	instrucao_remontada	LEA $02D0C8 selecionada quando contador decrementado é zero, JMP (A0) em $02D0EC
+0x02D114	0x02D116	instrucao_remontada	fallthrough from 0x02d112
+0x02D116	0x02D118	instrucao_remontada	fallthrough from 0x02d114
+0x02D118	0x02D11A	instrucao_remontada	fallthrough from 0x02d116
+0x02D11A	0x02D11E	instrucao_remontada	fallthrough from 0x02d118
+0x02D11E	0x02D122	instrucao_remontada	fallthrough from 0x02d11a
+0x02D122	0x02D126	instrucao_remontada	fallthrough from 0x02d11e
+0x02D126	0x02D130	zeros	zeros entre rotinas de desenho por blocos
+0x02EF5E	0x02EF64	dados_estruturados	três pesos word lidos em $02EE7E pelo laço $02EE8A
+0x02EF64	0x02EF6A	dados_estruturados	três pesos word lidos em $02EE7E pelo laço $02EE8A
+0x02EF6A	0x02EF70	dados_estruturados	três pesos word lidos em $02EE7E pelo laço $02EE8A

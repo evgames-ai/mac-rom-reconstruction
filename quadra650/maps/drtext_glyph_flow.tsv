@@ -1,0 +1,23 @@
+rom_offset	operation	evidence
+0x0281E2	selected_strike	Dereferences font handle from measurement result
+0x028470	bitmap_base	Font record + 26
+0x02847A	row_stride	Reads rowWords at font record + 24 and doubles it
+0x028764	location_table	Bitmap base plus rectangle height times row stride
+0x028788	offset_width_table	Font record + 16 plus two times the stored table displacement for the four extracted strikes
+0x028826	character	Byte from text pointer
+0x028842	glyph_index	Subtracts firstChar and checks the resulting index against lastChar minus firstChar
+0x028850	missing_glyph	Test offset/width entry against 0xFFFF
+0x0287FA	fallback_glyph	Uses lastChar minus firstChar plus one
+0x02886A	glyph_left	Reads location[index]
+0x02886E	glyph_right	Reads location[index+1]
+0x028872	glyph_width	Subtracts left from right and skips an empty span
+0x028886	height_word	Per-glyph height metadata if font flags bit 0 is set
+0x028904	source_row	Multiplies top row by source stride for the bitmap access
+0x028916	destination_word	Arithmetic horizontal bit-coordinate shift by 5 locates the starting destination longword
+0x02895C	copy_start	Extracts source bits with register-selected offset and width
+0x028966	or_multiword	ORs extracted glyph bits into successive destination longwords
+0x028972	edge_mask	Masks the last source word before OR so pixels outside the span are preserved
+0x0289BA	insert_multiword	Compares destination bits with the background pattern before copying
+0x028A18	insert_nonbackground_groups	Falls back to per-group bitfield inserts when the destination differs from the background
+0x028AAC	or_singleword	Extracts and masks a glyph span contained within one destination longword
+0x028AE0	insert_singleword	Checks background, then inserts the span or processes it by pixel group

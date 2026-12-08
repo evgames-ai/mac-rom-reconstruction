@@ -1,0 +1,692 @@
+section	start	end_exclusive	assembly	evidence
+0f8c80-0	0x0FCD98	0x0FCD9C	lwz r3,0(r4)	case 0 do BCTR 0x0FCD94, deslocamento em 0x0FD4E8 somado à base 0x0FCD64
+0f8c80-0	0x0FCD9C	0x0FCDA0	b .+112	continuação de 0x0FCD98
+0f8c80-0	0x0FCDA0	0x0FCDA4	lwz r3,8(r4)	case 2 do BCTR 0x0FCD94, deslocamento em 0x0FD4F0 somado à base 0x0FCD64
+0f8c80-0	0x0FCDA4	0x0FCDA8	b .+104	continuação de 0x0FCDA0
+0f8c80-0	0x0FCDA8	0x0FCDAC	lwz r3,12(r4)	case 3 do BCTR 0x0FCD94, deslocamento em 0x0FD4F4 somado à base 0x0FCD64
+0f8c80-0	0x0FCDAC	0x0FCDB0	b .+96	continuação de 0x0FCDA8
+0f8c80-0	0x0FCDB0	0x0FCDB4	lwz r3,16(r4)	case 8 do BCTR 0x0FCD94, deslocamento em 0x0FD508 somado à base 0x0FCD64
+0f8c80-0	0x0FCDB4	0x0FCDB8	b .+88	continuação de 0x0FCDB0
+0f8c80-0	0x0FCDB8	0x0FCDBC	lwz r3,20(r4)	case 9 do BCTR 0x0FCD94, deslocamento em 0x0FD50C somado à base 0x0FCD64
+0f8c80-0	0x0FCDBC	0x0FCDC0	b .+80	continuação de 0x0FCDB8
+0f8c80-0	0x0FCDC0	0x0FCDC4	lwz r3,24(r4)	case 10 do BCTR 0x0FCD94, deslocamento em 0x0FD510 somado à base 0x0FCD64
+0f8c80-0	0x0FCDC4	0x0FCDC8	b .+72	continuação de 0x0FCDC0
+0f8c80-0	0x0FCDC8	0x0FCDCC	lwz r3,28(r4)	case 11 do BCTR 0x0FCD94, deslocamento em 0x0FD514 somado à base 0x0FCD64
+0f8c80-0	0x0FCDCC	0x0FCDD0	b .+64	continuação de 0x0FCDC8
+0f8c80-0	0x0FCDD0	0x0FCDD4	lwz r3,32(r4)	case 4 do BCTR 0x0FCD94, deslocamento em 0x0FD4F8 somado à base 0x0FCD64
+0f8c80-0	0x0FCDD4	0x0FCDD8	b .+56	continuação de 0x0FCDD0
+0f8c80-0	0x0FCDD8	0x0FCDDC	lwz r3,36(r4)	case 5 do BCTR 0x0FCD94, deslocamento em 0x0FD4FC somado à base 0x0FCD64
+0f8c80-0	0x0FCDDC	0x0FCDE0	b .+48	continuação de 0x0FCDD8
+0f8c80-0	0x0FCDE0	0x0FCDE4	lwz r3,40(r4)	case 6 do BCTR 0x0FCD94, deslocamento em 0x0FD500 somado à base 0x0FCD64
+0f8c80-0	0x0FCDE4	0x0FCDE8	b .+40	continuação de 0x0FCDE0
+0f8c80-0	0x0FCDE8	0x0FCDEC	lwz r3,44(r4)	case 7 do BCTR 0x0FCD94, deslocamento em 0x0FD504 somado à base 0x0FCD64
+0f8c80-0	0x0FCDEC	0x0FCDF0	b .+32	continuação de 0x0FCDE8
+0f8c80-0	0x0FCDF0	0x0FCDF4	lwz r3,48(r4)	case 12 do BCTR 0x0FCD94, deslocamento em 0x0FD518 somado à base 0x0FCD64
+0f8c80-0	0x0FCDF4	0x0FCDF8	b .+24	continuação de 0x0FCDF0
+0f8c80-0	0x0FCDF8	0x0FCDFC	lwz r3,52(r4)	case 13 do BCTR 0x0FCD94, deslocamento em 0x0FD51C somado à base 0x0FCD64
+0f8c80-0	0x0FCDFC	0x0FCE00	b .+16	continuação de 0x0FCDF8
+0f8c80-0	0x0FCE00	0x0FCE04	lwz r3,56(r4)	case 14 do BCTR 0x0FCD94, deslocamento em 0x0FD520 somado à base 0x0FCD64
+0f8c80-0	0x0FCE04	0x0FCE08	b .+8	continuação de 0x0FCE00
+0f8c80-0	0x0FCE08	0x0FCE0C	lwz r3,4(r4)	case 1 do BCTR 0x0FCD94, deslocamento em 0x0FD4EC somado à base 0x0FCD64
+0f8c80-0	0x0FCE0C	0x0FCE10	bclr 20,0,0	continuação de 0x0FCE08
+0f8c80-0	0x0FCE10	0x0FCE14	lwz r4,84(r2)	alvo direto de 0x0FCE98
+0f8c80-0	0x0FCE14	0x0FCE18	cntlzw r0,r3	continuação de 0x0FCE10
+0f8c80-0	0x0FCE18	0x0FCE1C	lwz r4,0(r4)	continuação de 0x0FCE14
+0f8c80-0	0x0FCE1C	0x0FCE20	rlwinm r0,r0,29,3,29	continuação de 0x0FCE18
+0f8c80-0	0x0FCE20	0x0FCE24	lwz r5,64(r4)	continuação de 0x0FCE1C
+0f8c80-0	0x0FCE24	0x0FCE28	clrrwi r5,r5,4	continuação de 0x0FCE20
+0f8c80-0	0x0FCE28	0x0FCE2C	or r0,r5,r0	continuação de 0x0FCE24
+0f8c80-0	0x0FCE2C	0x0FCE30	rlwimi r0,r3,4,28,28	continuação de 0x0FCE28
+0f8c80-0	0x0FCE30	0x0FCE34	stw r0,64(r4)	continuação de 0x0FCE2C
+0f8c80-0	0x0FCE34	0x0FCE38	bclr 20,0,0	continuação de 0x0FCE30
+0f8c80-0	0x0FCE84	0x0FCE88	lwz r5,84(r2)	case 0 do BCTR 0x0FCE80, deslocamento em 0x0FD524 somado à base 0x0FCD64
+0f8c80-0	0x0FCE88	0x0FCE8C	addi r3,r4,0	continuação de 0x0FCE84
+0f8c80-0	0x0FCE8C	0x0FCE90	lwz r5,0(r5)	continuação de 0x0FCE88
+0f8c80-0	0x0FCE90	0x0FCE94	lwz r6,0(r5)	continuação de 0x0FCE8C
+0f8c80-0	0x0FCE94	0x0FCE98	stw r4,0(r5)	continuação de 0x0FCE90
+0f8c80-0	0x0FCE98	0x0FCE9C	bl .-136	continuação de 0x0FCE94
+0f8c80-0	0x0FCE9C	0x0FCEA0	b .+568	continuação de 0x0FCE98
+0f8c80-0	0x0FCEA0	0x0FCEA4	lwz r5,84(r2)	case 2 do BCTR 0x0FCE80, deslocamento em 0x0FD52C somado à base 0x0FCD64
+0f8c80-0	0x0FCEA4	0x0FCEA8	addi r3,r4,0	continuação de 0x0FCEA0
+0f8c80-0	0x0FCEA8	0x0FCEAC	lwz r5,0(r5)	continuação de 0x0FCEA4
+0f8c80-0	0x0FCEAC	0x0FCEB0	lwz r6,8(r5)	continuação de 0x0FCEA8
+0f8c80-0	0x0FCEB0	0x0FCEB4	stw r4,8(r5)	continuação de 0x0FCEAC
+0f8c80-0	0x0FCEB4	0x0FCEB8	bl .-164	continuação de 0x0FCEB0
+0f8c80-0	0x0FCEB8	0x0FCEBC	b .+540	continuação de 0x0FCEB4
+0f8c80-0	0x0FCEBC	0x0FCEC0	lwz r5,84(r2)	case 3 do BCTR 0x0FCE80, deslocamento em 0x0FD530 somado à base 0x0FCD64
+0f8c80-0	0x0FCEC0	0x0FCEC4	addi r3,r4,0	continuação de 0x0FCEBC
+0f8c80-0	0x0FCEC4	0x0FCEC8	lwz r5,0(r5)	continuação de 0x0FCEC0
+0f8c80-0	0x0FCEC8	0x0FCECC	lwz r6,12(r5)	continuação de 0x0FCEC4
+0f8c80-0	0x0FCECC	0x0FCED0	stw r4,12(r5)	continuação de 0x0FCEC8
+0f8c80-0	0x0FCED0	0x0FCED4	bl .-192	continuação de 0x0FCECC
+0f8c80-0	0x0FCED4	0x0FCED8	b .+512	continuação de 0x0FCED0
+0f8c80-0	0x0FCED8	0x0FCEDC	lwz r5,84(r2)	case 8 do BCTR 0x0FCE80, deslocamento em 0x0FD544 somado à base 0x0FCD64
+0f8c80-0	0x0FCEDC	0x0FCEE0	addi r3,r4,0	continuação de 0x0FCED8
+0f8c80-0	0x0FCEE0	0x0FCEE4	lwz r5,0(r5)	continuação de 0x0FCEDC
+0f8c80-0	0x0FCEE4	0x0FCEE8	lwz r6,16(r5)	continuação de 0x0FCEE0
+0f8c80-0	0x0FCEE8	0x0FCEEC	stw r4,16(r5)	continuação de 0x0FCEE4
+0f8c80-0	0x0FCEEC	0x0FCEF0	bl .-220	continuação de 0x0FCEE8
+0f8c80-0	0x0FCEF0	0x0FCEF4	b .+484	continuação de 0x0FCEEC
+0f8c80-0	0x0FCEF4	0x0FCEF8	lwz r5,84(r2)	case 9 do BCTR 0x0FCE80, deslocamento em 0x0FD548 somado à base 0x0FCD64
+0f8c80-0	0x0FCEF8	0x0FCEFC	addi r3,r4,0	continuação de 0x0FCEF4
+0f8c80-0	0x0FCEFC	0x0FCF00	lwz r5,0(r5)	continuação de 0x0FCEF8
+0f8c80-0	0x0FCF00	0x0FCF04	lwz r6,20(r5)	continuação de 0x0FCEFC
+0f8c80-0	0x0FCF04	0x0FCF08	stw r4,20(r5)	continuação de 0x0FCF00
+0f8c80-0	0x0FCF08	0x0FCF0C	bl .-248	continuação de 0x0FCF04
+0f8c80-0	0x0FCF0C	0x0FCF10	b .+456	continuação de 0x0FCF08
+0f8c80-0	0x0FCF10	0x0FCF14	lwz r5,84(r2)	case 10 do BCTR 0x0FCE80, deslocamento em 0x0FD54C somado à base 0x0FCD64
+0f8c80-0	0x0FCF14	0x0FCF18	addi r3,r4,0	continuação de 0x0FCF10
+0f8c80-0	0x0FCF18	0x0FCF1C	lwz r5,0(r5)	continuação de 0x0FCF14
+0f8c80-0	0x0FCF1C	0x0FCF20	lwz r6,24(r5)	continuação de 0x0FCF18
+0f8c80-0	0x0FCF20	0x0FCF24	stw r4,24(r5)	continuação de 0x0FCF1C
+0f8c80-0	0x0FCF24	0x0FCF28	bl .-276	continuação de 0x0FCF20
+0f8c80-0	0x0FCF28	0x0FCF2C	b .+428	continuação de 0x0FCF24
+0f8c80-0	0x0FCF2C	0x0FCF30	lwz r5,84(r2)	case 11 do BCTR 0x0FCE80, deslocamento em 0x0FD550 somado à base 0x0FCD64
+0f8c80-0	0x0FCF30	0x0FCF34	addi r3,r4,0	continuação de 0x0FCF2C
+0f8c80-0	0x0FCF34	0x0FCF38	lwz r5,0(r5)	continuação de 0x0FCF30
+0f8c80-0	0x0FCF38	0x0FCF3C	lwz r6,28(r5)	continuação de 0x0FCF34
+0f8c80-0	0x0FCF3C	0x0FCF40	stw r4,28(r5)	continuação de 0x0FCF38
+0f8c80-0	0x0FCF40	0x0FCF44	bl .-304	continuação de 0x0FCF3C
+0f8c80-0	0x0FCF44	0x0FCF48	b .+400	continuação de 0x0FCF40
+0f8c80-0	0x0FCF48	0x0FCF4C	lwz r5,84(r2)	case 4 do BCTR 0x0FCE80, deslocamento em 0x0FD534 somado à base 0x0FCD64
+0f8c80-0	0x0FCF4C	0x0FCF50	addi r3,r4,0	continuação de 0x0FCF48
+0f8c80-0	0x0FCF50	0x0FCF54	lwz r5,0(r5)	continuação de 0x0FCF4C
+0f8c80-0	0x0FCF54	0x0FCF58	lwz r6,32(r5)	continuação de 0x0FCF50
+0f8c80-0	0x0FCF58	0x0FCF5C	stw r4,32(r5)	continuação de 0x0FCF54
+0f8c80-0	0x0FCF5C	0x0FCF60	bl .-332	continuação de 0x0FCF58
+0f8c80-0	0x0FCF60	0x0FCF64	b .+372	continuação de 0x0FCF5C
+0f8c80-0	0x0FCF64	0x0FCF68	lwz r5,84(r2)	case 5 do BCTR 0x0FCE80, deslocamento em 0x0FD538 somado à base 0x0FCD64
+0f8c80-0	0x0FCF68	0x0FCF6C	addi r3,r4,0	continuação de 0x0FCF64
+0f8c80-0	0x0FCF6C	0x0FCF70	lwz r5,0(r5)	continuação de 0x0FCF68
+0f8c80-0	0x0FCF70	0x0FCF74	lwz r6,36(r5)	continuação de 0x0FCF6C
+0f8c80-0	0x0FCF74	0x0FCF78	stw r4,36(r5)	continuação de 0x0FCF70
+0f8c80-0	0x0FCF78	0x0FCF7C	bl .-360	continuação de 0x0FCF74
+0f8c80-0	0x0FCF7C	0x0FCF80	b .+344	continuação de 0x0FCF78
+0f8c80-0	0x0FCF80	0x0FCF84	lwz r5,84(r2)	case 6 do BCTR 0x0FCE80, deslocamento em 0x0FD53C somado à base 0x0FCD64
+0f8c80-0	0x0FCF84	0x0FCF88	addi r3,r4,0	continuação de 0x0FCF80
+0f8c80-0	0x0FCF88	0x0FCF8C	lwz r5,0(r5)	continuação de 0x0FCF84
+0f8c80-0	0x0FCF8C	0x0FCF90	lwz r6,40(r5)	continuação de 0x0FCF88
+0f8c80-0	0x0FCF90	0x0FCF94	stw r4,40(r5)	continuação de 0x0FCF8C
+0f8c80-0	0x0FCF94	0x0FCF98	bl .-388	continuação de 0x0FCF90
+0f8c80-0	0x0FCF98	0x0FCF9C	b .+316	continuação de 0x0FCF94
+0f8c80-0	0x0FCF9C	0x0FCFA0	lwz r5,84(r2)	case 7 do BCTR 0x0FCE80, deslocamento em 0x0FD540 somado à base 0x0FCD64
+0f8c80-0	0x0FCFA0	0x0FCFA4	addi r3,r4,0	continuação de 0x0FCF9C
+0f8c80-0	0x0FCFA4	0x0FCFA8	lwz r5,0(r5)	continuação de 0x0FCFA0
+0f8c80-0	0x0FCFA8	0x0FCFAC	lwz r6,44(r5)	continuação de 0x0FCFA4
+0f8c80-0	0x0FCFAC	0x0FCFB0	stw r4,44(r5)	continuação de 0x0FCFA8
+0f8c80-0	0x0FCFB0	0x0FCFB4	bl .-416	continuação de 0x0FCFAC
+0f8c80-0	0x0FCFB4	0x0FCFB8	b .+288	continuação de 0x0FCFB0
+0f8c80-0	0x0FCFB8	0x0FCFBC	lwz r5,84(r2)	case 12 do BCTR 0x0FCE80, deslocamento em 0x0FD554 somado à base 0x0FCD64
+0f8c80-0	0x0FCFBC	0x0FCFC0	addi r3,r4,0	continuação de 0x0FCFB8
+0f8c80-0	0x0FCFC0	0x0FCFC4	lwz r5,0(r5)	continuação de 0x0FCFBC
+0f8c80-0	0x0FCFC4	0x0FCFC8	lwz r6,48(r5)	continuação de 0x0FCFC0
+0f8c80-0	0x0FCFC8	0x0FCFCC	stw r4,48(r5)	continuação de 0x0FCFC4
+0f8c80-0	0x0FCFCC	0x0FCFD0	bl .-444	continuação de 0x0FCFC8
+0f8c80-0	0x0FCFD0	0x0FCFD4	b .+260	continuação de 0x0FCFCC
+0f8c80-0	0x0FCFD4	0x0FCFD8	lwz r5,84(r2)	case 13 do BCTR 0x0FCE80, deslocamento em 0x0FD558 somado à base 0x0FCD64
+0f8c80-0	0x0FCFD8	0x0FCFDC	addi r3,r4,0	continuação de 0x0FCFD4
+0f8c80-0	0x0FCFDC	0x0FCFE0	lwz r5,0(r5)	continuação de 0x0FCFD8
+0f8c80-0	0x0FCFE0	0x0FCFE4	lwz r6,52(r5)	continuação de 0x0FCFDC
+0f8c80-0	0x0FCFE4	0x0FCFE8	stw r4,52(r5)	continuação de 0x0FCFE0
+0f8c80-0	0x0FCFE8	0x0FCFEC	bl .-472	continuação de 0x0FCFE4
+0f8c80-0	0x0FCFEC	0x0FCFF0	b .+232	continuação de 0x0FCFE8
+0f8c80-0	0x0FCFF0	0x0FCFF4	lwz r5,84(r2)	case 14 do BCTR 0x0FCE80, deslocamento em 0x0FD55C somado à base 0x0FCD64
+0f8c80-0	0x0FCFF4	0x0FCFF8	addi r3,r4,0	continuação de 0x0FCFF0
+0f8c80-0	0x0FCFF8	0x0FCFFC	lwz r5,0(r5)	continuação de 0x0FCFF4
+0f8c80-0	0x0FCFFC	0x0FD000	lwz r6,56(r5)	continuação de 0x0FCFF8
+0f8c80-0	0x0FD000	0x0FD004	stw r4,56(r5)	continuação de 0x0FCFFC
+0f8c80-0	0x0FD004	0x0FD008	bl .-500	continuação de 0x0FD000
+0f8c80-0	0x0FD008	0x0FD00C	b .+204	continuação de 0x0FD004
+0f8c80-0	0x0FD00C	0x0FD010	lwz r3,84(r2)	case 16 do BCTR 0x0FCE80, deslocamento em 0x0FD564 somado à base 0x0FCD64
+0f8c80-0	0x0FD010	0x0FD014	lwz r3,0(r3)	continuação de 0x0FD00C
+0f8c80-0	0x0FD014	0x0FD018	lwz r6,64(r3)	continuação de 0x0FD010
+0f8c80-0	0x0FD018	0x0FD01C	clrrwi r5,r6,1	continuação de 0x0FD014
+0f8c80-0	0x0FD01C	0x0FD020	or r5,r5,r4	continuação de 0x0FD018
+0f8c80-0	0x0FD020	0x0FD024	stw r5,64(r3)	continuação de 0x0FD01C
+0f8c80-0	0x0FD024	0x0FD028	clrlwi r6,r6,31	continuação de 0x0FD020
+0f8c80-0	0x0FD028	0x0FD02C	b .+172	continuação de 0x0FD024
+0f8c80-0	0x0FD02C	0x0FD030	lwz r3,84(r2)	case 17 do BCTR 0x0FCE80, deslocamento em 0x0FD568 somado à base 0x0FCD64
+0f8c80-0	0x0FD030	0x0FD034	slwi r5,r4,1	continuação de 0x0FD02C
+0f8c80-0	0x0FD034	0x0FD038	lwz r3,0(r3)	continuação de 0x0FD030
+0f8c80-0	0x0FD038	0x0FD03C	lwz r6,64(r3)	continuação de 0x0FD034
+0f8c80-0	0x0FD03C	0x0FD040	rlwinm r4,r6,0,31,29	continuação de 0x0FD038
+0f8c80-0	0x0FD040	0x0FD044	or r5,r4,r5	continuação de 0x0FD03C
+0f8c80-0	0x0FD044	0x0FD048	stw r5,64(r3)	continuação de 0x0FD040
+0f8c80-0	0x0FD048	0x0FD04C	rlwinm r6,r6,31,31,31	continuação de 0x0FD044
+0f8c80-0	0x0FD04C	0x0FD050	b .+136	continuação de 0x0FD048
+0f8c80-0	0x0FD050	0x0FD054	lwz r3,84(r2)	case 18 do BCTR 0x0FCE80, deslocamento em 0x0FD56C somado à base 0x0FCD64
+0f8c80-0	0x0FD054	0x0FD058	slwi r5,r4,2	continuação de 0x0FD050
+0f8c80-0	0x0FD058	0x0FD05C	lwz r3,0(r3)	continuação de 0x0FD054
+0f8c80-0	0x0FD05C	0x0FD060	lwz r6,64(r3)	continuação de 0x0FD058
+0f8c80-0	0x0FD060	0x0FD064	rlwinm r4,r6,0,30,28	continuação de 0x0FD05C
+0f8c80-0	0x0FD064	0x0FD068	or r5,r4,r5	continuação de 0x0FD060
+0f8c80-0	0x0FD068	0x0FD06C	stw r5,64(r3)	continuação de 0x0FD064
+0f8c80-0	0x0FD06C	0x0FD070	rlwinm r6,r6,30,31,31	continuação de 0x0FD068
+0f8c80-0	0x0FD070	0x0FD074	b .+100	continuação de 0x0FD06C
+0f8c80-0	0x0FD074	0x0FD078	lwz r3,84(r2)	case 19 do BCTR 0x0FCE80, deslocamento em 0x0FD570 somado à base 0x0FCD64
+0f8c80-0	0x0FD078	0x0FD07C	slwi r5,r4,3	continuação de 0x0FD074
+0f8c80-0	0x0FD07C	0x0FD080	lwz r3,0(r3)	continuação de 0x0FD078
+0f8c80-0	0x0FD080	0x0FD084	lwz r6,64(r3)	continuação de 0x0FD07C
+0f8c80-0	0x0FD084	0x0FD088	rlwinm r4,r6,0,29,27	continuação de 0x0FD080
+0f8c80-0	0x0FD088	0x0FD08C	or r5,r4,r5	continuação de 0x0FD084
+0f8c80-0	0x0FD08C	0x0FD090	stw r5,64(r3)	continuação de 0x0FD088
+0f8c80-0	0x0FD090	0x0FD094	rlwinm r6,r6,29,31,31	continuação de 0x0FD08C
+0f8c80-0	0x0FD094	0x0FD098	b .+64	continuação de 0x0FD090
+0f8c80-0	0x0FD098	0x0FD09C	lwz r3,84(r2)	case 20 do BCTR 0x0FCE80, deslocamento em 0x0FD574 somado à base 0x0FCD64
+0f8c80-0	0x0FD09C	0x0FD0A0	slwi r5,r4,4	continuação de 0x0FD098
+0f8c80-0	0x0FD0A0	0x0FD0A4	lwz r3,0(r3)	continuação de 0x0FD09C
+0f8c80-0	0x0FD0A4	0x0FD0A8	lwz r6,64(r3)	continuação de 0x0FD0A0
+0f8c80-0	0x0FD0A8	0x0FD0AC	rlwinm r4,r6,0,28,26	continuação de 0x0FD0A4
+0f8c80-0	0x0FD0AC	0x0FD0B0	or r5,r4,r5	continuação de 0x0FD0A8
+0f8c80-0	0x0FD0B0	0x0FD0B4	stw r5,64(r3)	continuação de 0x0FD0AC
+0f8c80-0	0x0FD0B4	0x0FD0B8	rlwinm r6,r6,28,31,31	continuação de 0x0FD0B0
+0f8c80-0	0x0FD0B8	0x0FD0BC	b .+28	continuação de 0x0FD0B4
+0f8c80-0	0x0FD0BC	0x0FD0C0	lwz r5,84(r2)	case 1 do BCTR 0x0FCE80, deslocamento em 0x0FD528 somado à base 0x0FCD64
+0f8c80-0	0x0FD0C0	0x0FD0C4	addi r3,r4,0	continuação de 0x0FD0BC
+0f8c80-0	0x0FD0C4	0x0FD0C8	lwz r5,0(r5)	continuação de 0x0FD0C0
+0f8c80-0	0x0FD0C8	0x0FD0CC	lwz r6,4(r5)	continuação de 0x0FD0C4
+0f8c80-0	0x0FD0CC	0x0FD0D0	stw r4,4(r5)	continuação de 0x0FD0C8
+0f8c80-0	0x0FD0D0	0x0FD0D4	bl .-704	continuação de 0x0FD0CC
+0f8c80-0	0x0FD0D4	0x0FD0D8	lwz r12,72(r1)	case 15 do BCTR 0x0FCE80, deslocamento em 0x0FD560 somado à base 0x0FCD64
+0f8c80-0	0x0FD0D8	0x0FD0DC	addic r1,r1,64	continuação de 0x0FD0D4
+0f8c80-0	0x0FD0DC	0x0FD0E0	mtlr r12	continuação de 0x0FD0D8
+0f8c80-0	0x0FD0E0	0x0FD0E4	addi r3,r6,0	continuação de 0x0FD0DC
+0f8c80-0	0x0FD0E4	0x0FD0E8	bclr 20,0,0	continuação de 0x0FD0E0
+1f6970-0	0x1F82AC	0x1F82B0	cmpwi r4,0	case 0 do BCTR 0x1F82A8, slot relocado da seção 1 + 0x0288
+1f6970-0	0x1F82B0	0x1F82B4	bc 4,2,.+64	continuação de 0x1F82AC
+1f6970-0	0x1F82B4	0x1F82B8	mr r3,r31	continuação de 0x1F82B0
+1f6970-0	0x1F82B8	0x1F82BC	bl .+11620	continuação de 0x1F82B4
+1f6970-0	0x1F82BC	0x1F82C0	nop	continuação de 0x1F82B8
+1f6970-0	0x1F82C0	0x1F82C4	cmpwi r3,0	continuação de 0x1F82BC
+1f6970-0	0x1F82C4	0x1F82C8	bc 12,2,.+72	continuação de 0x1F82C0
+1f6970-0	0x1F82C8	0x1F82CC	mr r3,r31	continuação de 0x1F82C4
+1f6970-0	0x1F82CC	0x1F82D0	bl .+10236	continuação de 0x1F82C8
+1f6970-0	0x1F82D0	0x1F82D4	nop	continuação de 0x1F82CC
+1f6970-0	0x1F82D4	0x1F82D8	lbz r0,106(r31)	continuação de 0x1F82D0
+1f6970-0	0x1F82D8	0x1F82DC	cmpwi r0,4	continuação de 0x1F82D4
+1f6970-0	0x1F82DC	0x1F82E0	bc 4,2,.+48	continuação de 0x1F82D8
+1f6970-0	0x1F82E0	0x1F82E4	li r3,0	continuação de 0x1F82DC
+1f6970-0	0x1F82E4	0x1F82E8	stb r3,106(r31)	continuação de 0x1F82E0
+1f6970-0	0x1F82E8	0x1F82EC	li r9,0	continuação de 0x1F82E4
+1f6970-0	0x1F82EC	0x1F82F0	b .+68	continuação de 0x1F82E8
+1f6970-0	0x1F82F0	0x1F82F4	mr r3,r31	alvo direto de 0x1F82B0
+1f6970-0	0x1F82F4	0x1F82F8	li r29,0	continuação de 0x1F82F0
+1f6970-0	0x1F82F8	0x1F82FC	bl .+9348	continuação de 0x1F82F4
+1f6970-0	0x1F82FC	0x1F8300	nop	continuação de 0x1F82F8
+1f6970-0	0x1F8300	0x1F8304	stb r29,106(r31)	continuação de 0x1F82FC
+1f6970-0	0x1F8304	0x1F8308	li r9,0	continuação de 0x1F8300
+1f6970-0	0x1F8308	0x1F830C	b .+40	continuação de 0x1F8304
+1f6970-0	0x1F830C	0x1F8310	li r3,5	alvo direto de 0x1F82C4
+1f6970-0	0x1F8310	0x1F8314	stb r3,106(r31)	continuação de 0x1F830C
+1f6970-0	0x1F8314	0x1F8318	mr r3,r31	case 4 do BCTR 0x1F82A8, slot relocado da seção 1 + 0x0298
+1f6970-0	0x1F8318	0x1F831C	li r30,-9336	continuação de 0x1F8314
+1f6970-0	0x1F831C	0x1F8320	bl .+9072	continuação de 0x1F8318
+1f6970-0	0x1F8320	0x1F8324	nop	continuação de 0x1F831C
+1f6970-0	0x1F85F8	0x1F85FC	lwz r5,16(r4)	alvo direto de 0x1F8CBC
+1f6970-0	0x1F85FC	0x1F8600	li r6,31	continuação de 0x1F85F8
+1f6970-0	0x1F8600	0x1F8604	stb r6,0(r5)	continuação de 0x1F85FC
+1f6970-0	0x1F8604	0x1F8608	li r8,1	continuação de 0x1F8600
+1f6970-0	0x1F8608	0x1F860C	lwz r7,16(r4)	continuação de 0x1F8604
+1f6970-0	0x1F860C	0x1F8610	li r10,7	continuação de 0x1F8608
+1f6970-0	0x1F8610	0x1F8614	stb r8,1(r7)	continuação de 0x1F860C
+1f6970-0	0x1F8614	0x1F8618	li r12,512	continuação de 0x1F8610
+1f6970-0	0x1F8618	0x1F861C	lwz r9,16(r4)	continuação de 0x1F8614
+1f6970-0	0x1F861C	0x1F8620	li r11,8224	continuação de 0x1F8618
+1f6970-0	0x1F8620	0x1F8624	stb r10,2(r9)	continuação de 0x1F861C
+1f6970-0	0x1F8624	0x1F8628	addis r0,r11,8224	continuação de 0x1F8620
+1f6970-0	0x1F8628	0x1F862C	lwz r11,16(r4)	continuação de 0x1F8624
+1f6970-0	0x1F862C	0x1F8630	li r5,2	continuação de 0x1F8628
+1f6970-0	0x1F8630	0x1F8634	stw r12,4(r11)	continuação de 0x1F862C
+1f6970-0	0x1F8634	0x1F8638	li r7,16	continuação de 0x1F8630
+1f6970-0	0x1F8638	0x1F863C	lwz r11,16(r4)	continuação de 0x1F8634
+1f6970-0	0x1F863C	0x1F8640	li r9,128	continuação de 0x1F8638
+1f6970-0	0x1F8640	0x1F8644	stw r12,8(r11)	continuação de 0x1F863C
+1f6970-0	0x1F8644	0x1F8648	li r12,0	continuação de 0x1F8640
+1f6970-0	0x1F8648	0x1F864C	lwz r11,12(r3)	continuação de 0x1F8644
+1f6970-0	0x1F864C	0x1F8650	lwz r10,12(r3)	continuação de 0x1F8648
+1f6970-0	0x1F8650	0x1F8654	lwz r8,12(r3)	continuação de 0x1F864C
+1f6970-0	0x1F8654	0x1F8658	lwz r11,512(r11)	continuação de 0x1F8650
+1f6970-0	0x1F8658	0x1F865C	lwz r10,512(r10)	continuação de 0x1F8654
+1f6970-0	0x1F865C	0x1F8660	srwi r11,r11,24	continuação de 0x1F8658
+1f6970-0	0x1F8660	0x1F8664	lwz r6,12(r3)	continuação de 0x1F865C
+1f6970-0	0x1F8664	0x1F8668	slwi r10,r10,24	continuação de 0x1F8660
+1f6970-0	0x1F8668	0x1F866C	lwz r8,512(r8)	continuação de 0x1F8664
+1f6970-0	0x1F866C	0x1F8670	lwz r6,512(r6)	continuação de 0x1F8668
+1f6970-0	0x1F8670	0x1F8674	or r11,r11,r10	continuação de 0x1F866C
+1f6970-0	0x1F8674	0x1F8678	lwz r10,16(r4)	continuação de 0x1F8670
+1f6970-0	0x1F8678	0x1F867C	rlwinm r8,r8,8,8,15	continuação de 0x1F8674
+1f6970-0	0x1F867C	0x1F8680	rlwinm r6,r6,24,16,23	continuação de 0x1F8678
+1f6970-0	0x1F8680	0x1F8684	or r11,r11,r8	continuação de 0x1F867C
+1f6970-0	0x1F8684	0x1F8688	or r11,r11,r6	continuação de 0x1F8680
+1f6970-0	0x1F8688	0x1F868C	srwi r11,r11,28	continuação de 0x1F8684
+1f6970-0	0x1F868C	0x1F8690	stw r11,12(r10)	continuação de 0x1F8688
+1f6970-0	0x1F8690	0x1F8694	lwz r11,16(r4)	continuação de 0x1F868C
+1f6970-0	0x1F8694	0x1F8698	stw r0,16(r11)	continuação de 0x1F8690
+1f6970-0	0x1F8698	0x1F869C	lwz r11,16(r4)	continuação de 0x1F8694
+1f6970-0	0x1F869C	0x1F86A0	stw r0,20(r11)	continuação de 0x1F8698
+1f6970-0	0x1F86A0	0x1F86A4	lwz r11,16(r4)	continuação de 0x1F869C
+1f6970-0	0x1F86A4	0x1F86A8	stw r0,24(r11)	continuação de 0x1F86A0
+1f6970-0	0x1F86A8	0x1F86AC	lwz r6,16(r4)	continuação de 0x1F86A4
+1f6970-0	0x1F86AC	0x1F86B0	stb r5,28(r6)	continuação de 0x1F86A8
+1f6970-0	0x1F86B0	0x1F86B4	lwz r8,16(r4)	continuação de 0x1F86AC
+1f6970-0	0x1F86B4	0x1F86B8	stb r7,29(r8)	continuação de 0x1F86B0
+1f6970-0	0x1F86B8	0x1F86BC	lwz r10,16(r4)	continuação de 0x1F86B4
+1f6970-0	0x1F86BC	0x1F86C0	stb r9,30(r10)	continuação de 0x1F86B8
+1f6970-0	0x1F86C0	0x1F86C4	lwz r11,16(r4)	continuação de 0x1F86BC
+1f6970-0	0x1F86C4	0x1F86C8	stb r12,31(r11)	continuação de 0x1F86C0
+1f6970-0	0x1F86C8	0x1F86CC	lwz r11,16(r4)	continuação de 0x1F86C4
+1f6970-0	0x1F86CC	0x1F86D0	stb r12,3(r11)	continuação de 0x1F86C8
+1f6970-0	0x1F86D0	0x1F86D4	bclr 20,0,0	continuação de 0x1F86CC
+1f6970-0	0x1F8C10	0x1F8C14	lbz r7,66(r31)	case 7 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02BC
+1f6970-0	0x1F8C14	0x1F8C18	li r6,512	continuação de 0x1F8C10
+1f6970-0	0x1F8C18	0x1F8C1C	lwz r5,76(r31)	continuação de 0x1F8C14
+1f6970-0	0x1F8C1C	0x1F8C20	extsb r7,r7	continuação de 0x1F8C18
+1f6970-0	0x1F8C20	0x1F8C24	stw r6,28(r31)	continuação de 0x1F8C1C
+1f6970-0	0x1F8C24	0x1F8C28	cmpwi r7,1	continuação de 0x1F8C20
+1f6970-0	0x1F8C28	0x1F8C2C	stw r6,72(r31)	continuação de 0x1F8C24
+1f6970-0	0x1F8C2C	0x1F8C30	ori r5,r5,16384	continuação de 0x1F8C28
+1f6970-0	0x1F8C30	0x1F8C34	stw r5,76(r31)	continuação de 0x1F8C2C
+1f6970-0	0x1F8C34	0x1F8C38	bc 4,2,.+16	continuação de 0x1F8C30
+1f6970-0	0x1F8C38	0x1F8C3C	li r5,176	continuação de 0x1F8C34
+1f6970-0	0x1F8C3C	0x1F8C40	stb r5,38(r31)	continuação de 0x1F8C38
+1f6970-0	0x1F8C40	0x1F8C44	b .+12	continuação de 0x1F8C3C
+1f6970-0	0x1F8C44	0x1F8C48	li r5,160	alvo direto de 0x1F8C34
+1f6970-0	0x1F8C48	0x1F8C4C	stb r5,38(r31)	continuação de 0x1F8C44
+1f6970-0	0x1F8C4C	0x1F8C50	lwz r5,76(r31)	continuação de 0x1F8C48
+1f6970-0	0x1F8C50	0x1F8C54	rlwinm. r5,r5,0,26,26	continuação de 0x1F8C4C
+1f6970-0	0x1F8C54	0x1F8C58	bc 12,2,.+32	continuação de 0x1F8C50
+1f6970-0	0x1F8C58	0x1F8C5C	li r5,161	continuação de 0x1F8C54
+1f6970-0	0x1F8C5C	0x1F8C60	stb r5,39(r31)	continuação de 0x1F8C58
+1f6970-0	0x1F8C60	0x1F8C64	li r6,512	continuação de 0x1F8C5C
+1f6970-0	0x1F8C64	0x1F8C68	sth r6,36(r31)	continuação de 0x1F8C60
+1f6970-0	0x1F8C68	0x1F8C6C	li r7,0	continuação de 0x1F8C64
+1f6970-0	0x1F8C6C	0x1F8C70	sth r7,40(r31)	continuação de 0x1F8C68
+1f6970-0	0x1F8C70	0x1F8C74	b .+12	continuação de 0x1F8C6C
+1f6970-0	0x1F8C74	0x1F8C78	li r5,236	alvo direto de 0x1F8C54
+1f6970-0	0x1F8C78	0x1F8C7C	stb r5,39(r31)	continuação de 0x1F8C74
+1f6970-0	0x1F8C7C	0x1F8C80	lbz r5,39(r31)	case 0 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02A0
+1f6970-0	0x1F8C80	0x1F8C84	cmpwi r5,8	continuação de 0x1F8C7C
+1f6970-0	0x1F8C84	0x1F8C88	bc 12,2,.+128	continuação de 0x1F8C80
+1f6970-0	0x1F8C88	0x1F8C8C	stw r29,94(r31)	continuação de 0x1F8C84
+1f6970-0	0x1F8C8C	0x1F8C90	mr r3,r30	continuação de 0x1F8C88
+1f6970-0	0x1F8C90	0x1F8C94	mr r4,r31	continuação de 0x1F8C8C
+1f6970-0	0x1F8C94	0x1F8C98	bl .-2376	continuação de 0x1F8C90
+1f6970-0	0x1F8C98	0x1F8C9C	nop	continuação de 0x1F8C94
+1f6970-0	0x1F8C9C	0x1F8CA0	cmpwi r3,0	continuação de 0x1F8C98
+1f6970-0	0x1F8CA0	0x1F8CA4	bc 4,0,.+232	continuação de 0x1F8C9C
+1f6970-0	0x1F8CA4	0x1F8CA8	li r5,6	continuação de 0x1F8CA0
+1f6970-0	0x1F8CA8	0x1F8CAC	stw r5,98(r31)	continuação de 0x1F8CA4
+1f6970-0	0x1F8CAC	0x1F8CB0	b .+220	continuação de 0x1F8CA8
+1f6970-0	0x1F8CB0	0x1F8CB4	mr r3,r30	case 1 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02A4
+1f6970-0	0x1F8CB4	0x1F8CB8	mr r4,r31	continuação de 0x1F8CB0
+1f6970-0	0x1F8CB8	0x1F8CBC	li r28,6	continuação de 0x1F8CB4
+1f6970-0	0x1F8CBC	0x1F8CC0	bl .-1732	continuação de 0x1F8CB8
+1f6970-0	0x1F8CC0	0x1F8CC4	nop	continuação de 0x1F8CBC
+1f6970-0	0x1F8CC4	0x1F8CC8	stw r28,98(r31)	continuação de 0x1F8CC0
+1f6970-0	0x1F8CC8	0x1F8CCC	b .+192	continuação de 0x1F8CC4
+1f6970-0	0x1F8CCC	0x1F8CD0	mr r3,r30	case 10 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02C8
+1f6970-0	0x1F8CD0	0x1F8CD4	mr r4,r31	continuação de 0x1F8CCC
+1f6970-0	0x1F8CD4	0x1F8CD8	li r28,6	continuação de 0x1F8CD0
+1f6970-0	0x1F8CD8	0x1F8CDC	bl .-1192	continuação de 0x1F8CD4
+1f6970-0	0x1F8CDC	0x1F8CE0	nop	continuação de 0x1F8CD8
+1f6970-0	0x1F8CE0	0x1F8CE4	stw r28,98(r31)	continuação de 0x1F8CDC
+1f6970-0	0x1F8CE4	0x1F8CE8	b .+164	continuação de 0x1F8CE0
+1f6970-0	0x1F8CE8	0x1F8CEC	mr r3,r30	case 11 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02CC
+1f6970-0	0x1F8CEC	0x1F8CF0	mr r4,r31	continuação de 0x1F8CE8
+1f6970-0	0x1F8CF0	0x1F8CF4	li r28,6	continuação de 0x1F8CEC
+1f6970-0	0x1F8CF4	0x1F8CF8	bl .-816	continuação de 0x1F8CF0
+1f6970-0	0x1F8CF8	0x1F8CFC	nop	continuação de 0x1F8CF4
+1f6970-0	0x1F8CFC	0x1F8D00	stw r28,98(r31)	continuação de 0x1F8CF8
+1f6970-0	0x1F8D00	0x1F8D04	b .+136	continuação de 0x1F8CFC
+1f6970-0	0x1F8D04	0x1F8D08	lwz r5,109(r30)	case 5 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02B4
+1f6970-0	0x1F8D08	0x1F8D0C	mr r3,r30	continuação de 0x1F8D04
+1f6970-0	0x1F8D0C	0x1F8D10	oris r5,r5,32768	continuação de 0x1F8D08
+1f6970-0	0x1F8D10	0x1F8D14	stw r5,109(r30)	continuação de 0x1F8D0C
+1f6970-0	0x1F8D14	0x1F8D18	lis r28,-32768	continuação de 0x1F8D10
+1f6970-0	0x1F8D18	0x1F8D1C	li r27,6	continuação de 0x1F8D14
+1f6970-0	0x1F8D1C	0x1F8D20	bl .-1608	continuação de 0x1F8D18
+1f6970-0	0x1F8D20	0x1F8D24	nop	continuação de 0x1F8D1C
+1f6970-0	0x1F8D24	0x1F8D28	stw r3,88(r31)	continuação de 0x1F8D20
+1f6970-0	0x1F8D28	0x1F8D2C	lwz r0,109(r30)	continuação de 0x1F8D24
+1f6970-0	0x1F8D2C	0x1F8D30	andc r0,r0,r28	continuação de 0x1F8D28
+1f6970-0	0x1F8D30	0x1F8D34	stw r0,109(r30)	continuação de 0x1F8D2C
+1f6970-0	0x1F8D34	0x1F8D38	stw r27,98(r31)	continuação de 0x1F8D30
+1f6970-0	0x1F8D38	0x1F8D3C	b .+80	continuação de 0x1F8D34
+1f6970-0	0x1F8D3C	0x1F8D40	lwz r5,109(r30)	case 6 do BCTR 0x1F8C0C, slot relocado da seção 1 + 0x02B8
+1f6970-0	0x1F8D40	0x1F8D44	mr r3,r30	continuação de 0x1F8D3C
+1f6970-0	0x1F8D44	0x1F8D48	oris r5,r5,32768	continuação de 0x1F8D40
+1f6970-0	0x1F8D48	0x1F8D4C	stw r5,109(r30)	continuação de 0x1F8D44
+1f6970-0	0x1F8D4C	0x1F8D50	mr r4,r31	continuação de 0x1F8D48
+1f6970-0	0x1F8D50	0x1F8D54	lis r28,-32768	continuação de 0x1F8D4C
+1f6970-0	0x1F8D54	0x1F8D58	li r27,6	continuação de 0x1F8D50
+1f6970-0	0x1F8D58	0x1F8D5C	bl .+3332	continuação de 0x1F8D54
+1f6970-0	0x1F8D5C	0x1F8D60	nop	continuação de 0x1F8D58
+1f6970-0	0x1F8D60	0x1F8D64	stw r3,88(r31)	continuação de 0x1F8D5C
+1f6970-0	0x1F8D64	0x1F8D68	lwz r0,109(r30)	continuação de 0x1F8D60
+1f6970-0	0x1F8D68	0x1F8D6C	andc r0,r0,r28	continuação de 0x1F8D64
+1f6970-0	0x1F8D6C	0x1F8D70	stw r0,109(r30)	continuação de 0x1F8D68
+1f6970-0	0x1F8D70	0x1F8D74	stw r27,98(r31)	continuação de 0x1F8D6C
+1f6970-0	0x1F8D74	0x1F8D78	b .+20	continuação de 0x1F8D70
+1f6970-0	0x1F9A5C	0x1F9A60	lwz r5,76(r4)	alvo direto de 0x1F8D58
+1f6970-0	0x1F9A60	0x1F9A64	rlwinm. r5,r5,0,19,19	continuação de 0x1F9A5C
+1f6970-0	0x1F9A64	0x1F9A68	bc 12,2,.+12	continuação de 0x1F9A60
+1f6970-0	0x1F9A68	0x1F9A6C	li r10,1	continuação de 0x1F9A64
+1f6970-0	0x1F9A6C	0x1F9A70	b .+8	continuação de 0x1F9A68
+1f6970-0	0x1F9A70	0x1F9A74	li r10,0	alvo direto de 0x1F9A64
+1f6970-0	0x1F9A74	0x1F9A78	lwz r12,12(r4)	continuação de 0x1F9A70
+1f6970-0	0x1F9A78	0x1F9A7C	lwz r11,12(r3)	continuação de 0x1F9A74
+1f6970-0	0x1F9A7C	0x1F9A80	lhz r9,0(r12)	continuação de 0x1F9A78
+1f6970-0	0x1F9A80	0x1F9A84	rlwinm. r6,r9,0,30,30	continuação de 0x1F9A7C
+1f6970-0	0x1F9A84	0x1F9A88	bc 12,2,.+32	continuação de 0x1F9A80
+1f6970-0	0x1F9A88	0x1F9A8C	clrlwi. r3,r10,24	continuação de 0x1F9A84
+1f6970-0	0x1F9A8C	0x1F9A90	bc 12,2,.+16	continuação de 0x1F9A88
+1f6970-0	0x1F9A90	0x1F9A94	lbz r3,8(r12)	continuação de 0x1F9A8C
+1f6970-0	0x1F9A94	0x1F9A98	stb r3,16(r11)	continuação de 0x1F9A90
+1f6970-0	0x1F9A98	0x1F9A9C	b .+12	continuação de 0x1F9A94
+1f6970-0	0x1F9A9C	0x1F9AA0	lbz r3,16(r11)	alvo direto de 0x1F9A8C
+1f6970-0	0x1F9AA0	0x1F9AA4	stb r3,8(r12)	continuação de 0x1F9A9C
+1f6970-0	0x1F9AA4	0x1F9AA8	rlwinm. r3,r9,0,29,29	alvo direto de 0x1F9A84
+1f6970-0	0x1F9AA8	0x1F9AAC	bc 12,2,.+36	continuação de 0x1F9AA4
+1f6970-0	0x1F9AAC	0x1F9AB0	lwz r12,12(r4)	continuação de 0x1F9AA8
+1f6970-0	0x1F9AB0	0x1F9AB4	clrlwi. r3,r10,24	continuação de 0x1F9AAC
+1f6970-0	0x1F9AB4	0x1F9AB8	bc 12,2,.+16	continuação de 0x1F9AB0
+1f6970-0	0x1F9AB8	0x1F9ABC	lbz r3,9(r12)	continuação de 0x1F9AB4
+1f6970-0	0x1F9ABC	0x1F9AC0	stb r3,32(r11)	continuação de 0x1F9AB8
+1f6970-0	0x1F9AC0	0x1F9AC4	b .+12	continuação de 0x1F9ABC
+1f6970-0	0x1F9AC4	0x1F9AC8	lbz r3,32(r11)	alvo direto de 0x1F9AB4
+1f6970-0	0x1F9AC8	0x1F9ACC	stb r3,9(r12)	continuação de 0x1F9AC4
+1f6970-0	0x1F9ACC	0x1F9AD0	rlwinm. r3,r9,0,28,28	alvo direto de 0x1F9AA8
+1f6970-0	0x1F9AD0	0x1F9AD4	bc 12,2,.+36	continuação de 0x1F9ACC
+1f6970-0	0x1F9AD4	0x1F9AD8	lwz r12,12(r4)	continuação de 0x1F9AD0
+1f6970-0	0x1F9AD8	0x1F9ADC	clrlwi. r3,r10,24	continuação de 0x1F9AD4
+1f6970-0	0x1F9ADC	0x1F9AE0	bc 12,2,.+16	continuação de 0x1F9AD8
+1f6970-0	0x1F9AE0	0x1F9AE4	lbz r3,10(r12)	continuação de 0x1F9ADC
+1f6970-0	0x1F9AE4	0x1F9AE8	stb r3,48(r11)	continuação de 0x1F9AE0
+1f6970-0	0x1F9AE8	0x1F9AEC	b .+12	continuação de 0x1F9AE4
+1f6970-0	0x1F9AEC	0x1F9AF0	lbz r3,48(r11)	alvo direto de 0x1F9ADC
+1f6970-0	0x1F9AF0	0x1F9AF4	stb r3,10(r12)	continuação de 0x1F9AEC
+1f6970-0	0x1F9AF4	0x1F9AF8	rlwinm. r3,r9,0,27,27	alvo direto de 0x1F9AD0
+1f6970-0	0x1F9AF8	0x1F9AFC	bc 12,2,.+36	continuação de 0x1F9AF4
+1f6970-0	0x1F9AFC	0x1F9B00	lwz r12,12(r4)	continuação de 0x1F9AF8
+1f6970-0	0x1F9B00	0x1F9B04	clrlwi. r3,r10,24	continuação de 0x1F9AFC
+1f6970-0	0x1F9B04	0x1F9B08	bc 12,2,.+16	continuação de 0x1F9B00
+1f6970-0	0x1F9B08	0x1F9B0C	lbz r3,11(r12)	continuação de 0x1F9B04
+1f6970-0	0x1F9B0C	0x1F9B10	stb r3,64(r11)	continuação de 0x1F9B08
+1f6970-0	0x1F9B10	0x1F9B14	b .+12	continuação de 0x1F9B0C
+1f6970-0	0x1F9B14	0x1F9B18	lbz r3,64(r11)	alvo direto de 0x1F9B04
+1f6970-0	0x1F9B18	0x1F9B1C	stb r3,11(r12)	continuação de 0x1F9B14
+1f6970-0	0x1F9B1C	0x1F9B20	rlwinm. r3,r9,0,26,26	alvo direto de 0x1F9AF8
+1f6970-0	0x1F9B20	0x1F9B24	bc 12,2,.+36	continuação de 0x1F9B1C
+1f6970-0	0x1F9B24	0x1F9B28	lwz r12,12(r4)	continuação de 0x1F9B20
+1f6970-0	0x1F9B28	0x1F9B2C	clrlwi. r3,r10,24	continuação de 0x1F9B24
+1f6970-0	0x1F9B2C	0x1F9B30	bc 12,2,.+16	continuação de 0x1F9B28
+1f6970-0	0x1F9B30	0x1F9B34	lbz r3,12(r12)	continuação de 0x1F9B2C
+1f6970-0	0x1F9B34	0x1F9B38	stb r3,80(r11)	continuação de 0x1F9B30
+1f6970-0	0x1F9B38	0x1F9B3C	b .+12	continuação de 0x1F9B34
+1f6970-0	0x1F9B3C	0x1F9B40	lbz r3,80(r11)	alvo direto de 0x1F9B2C
+1f6970-0	0x1F9B40	0x1F9B44	stb r3,12(r12)	continuação de 0x1F9B3C
+1f6970-0	0x1F9B44	0x1F9B48	rlwinm. r3,r9,0,25,25	alvo direto de 0x1F9B20
+1f6970-0	0x1F9B48	0x1F9B4C	bc 12,2,.+36	continuação de 0x1F9B44
+1f6970-0	0x1F9B4C	0x1F9B50	lwz r12,12(r4)	continuação de 0x1F9B48
+1f6970-0	0x1F9B50	0x1F9B54	clrlwi. r3,r10,24	continuação de 0x1F9B4C
+1f6970-0	0x1F9B54	0x1F9B58	bc 12,2,.+16	continuação de 0x1F9B50
+1f6970-0	0x1F9B58	0x1F9B5C	lbz r3,13(r12)	continuação de 0x1F9B54
+1f6970-0	0x1F9B5C	0x1F9B60	stb r3,96(r11)	continuação de 0x1F9B58
+1f6970-0	0x1F9B60	0x1F9B64	b .+12	continuação de 0x1F9B5C
+1f6970-0	0x1F9B64	0x1F9B68	lbz r3,96(r11)	alvo direto de 0x1F9B54
+1f6970-0	0x1F9B68	0x1F9B6C	stb r3,13(r12)	continuação de 0x1F9B64
+1f6970-0	0x1F9B6C	0x1F9B70	rlwinm. r3,r9,0,24,24	alvo direto de 0x1F9B48
+1f6970-0	0x1F9B70	0x1F9B74	bc 12,2,.+36	continuação de 0x1F9B6C
+1f6970-0	0x1F9B74	0x1F9B78	lwz r12,12(r4)	continuação de 0x1F9B70
+1f6970-0	0x1F9B78	0x1F9B7C	clrlwi. r3,r10,24	continuação de 0x1F9B74
+1f6970-0	0x1F9B7C	0x1F9B80	bc 12,2,.+16	continuação de 0x1F9B78
+1f6970-0	0x1F9B80	0x1F9B84	lbz r3,14(r12)	continuação de 0x1F9B7C
+1f6970-0	0x1F9B84	0x1F9B88	stb r3,112(r11)	continuação de 0x1F9B80
+1f6970-0	0x1F9B88	0x1F9B8C	b .+12	continuação de 0x1F9B84
+1f6970-0	0x1F9B8C	0x1F9B90	lbz r3,112(r11)	alvo direto de 0x1F9B7C
+1f6970-0	0x1F9B90	0x1F9B94	stb r3,14(r12)	continuação de 0x1F9B8C
+1f6970-0	0x1F9B94	0x1F9B98	rlwinm. r3,r9,0,17,17	alvo direto de 0x1F9B70
+1f6970-0	0x1F9B98	0x1F9B9C	bc 12,2,.+36	continuação de 0x1F9B94
+1f6970-0	0x1F9B9C	0x1F9BA0	lwz r12,12(r4)	continuação de 0x1F9B98
+1f6970-0	0x1F9BA0	0x1F9BA4	clrlwi. r3,r10,24	continuação de 0x1F9B9C
+1f6970-0	0x1F9BA4	0x1F9BA8	bc 12,2,.+16	continuação de 0x1F9BA0
+1f6970-0	0x1F9BA8	0x1F9BAC	lbz r3,15(r12)	continuação de 0x1F9BA4
+1f6970-0	0x1F9BAC	0x1F9BB0	stb r3,352(r11)	continuação de 0x1F9BA8
+1f6970-0	0x1F9BB0	0x1F9BB4	b .+12	continuação de 0x1F9BAC
+1f6970-0	0x1F9BB4	0x1F9BB8	lbz r3,352(r11)	alvo direto de 0x1F9BA4
+1f6970-0	0x1F9BB8	0x1F9BBC	stb r3,15(r12)	continuação de 0x1F9BB4
+1f6970-0	0x1F9BBC	0x1F9BC0	clrlwi. r3,r9,31	alvo direto de 0x1F9B98
+1f6970-0	0x1F9BC0	0x1F9BC4	bc 12,2,.+36	continuação de 0x1F9BBC
+1f6970-0	0x1F9BC4	0x1F9BC8	lwz r12,12(r4)	continuação de 0x1F9BC0
+1f6970-0	0x1F9BC8	0x1F9BCC	clrlwi. r3,r10,24	continuação de 0x1F9BC4
+1f6970-0	0x1F9BCC	0x1F9BD0	bc 12,2,.+16	continuação de 0x1F9BC8
+1f6970-0	0x1F9BD0	0x1F9BD4	lhz r3,6(r12)	continuação de 0x1F9BCC
+1f6970-0	0x1F9BD4	0x1F9BD8	sth r3,0(r11)	continuação de 0x1F9BD0
+1f6970-0	0x1F9BD8	0x1F9BDC	b .+12	continuação de 0x1F9BD4
+1f6970-0	0x1F9BDC	0x1F9BE0	lhz r3,0(r11)	alvo direto de 0x1F9BCC
+1f6970-0	0x1F9BE0	0x1F9BE4	sth r3,6(r12)	continuação de 0x1F9BDC
+1f6970-0	0x1F9BE4	0x1F9BE8	li r3,0	alvo direto de 0x1F9BC0
+1f6970-0	0x1F9BE8	0x1F9BEC	bclr 20,0,0	continuação de 0x1F9BE4
+1fbe00-0	0x1FDD24	0x1FDD28	lwz r3,16(r4)	alvo direto de 0x1FE0D8
+1fbe00-0	0x1FDD28	0x1FDD2C	li r5,31	continuação de 0x1FDD24
+1fbe00-0	0x1FDD2C	0x1FDD30	stb r5,0(r3)	continuação de 0x1FDD28
+1fbe00-0	0x1FDD30	0x1FDD34	li r7,1	continuação de 0x1FDD2C
+1fbe00-0	0x1FDD34	0x1FDD38	lwz r6,16(r4)	continuação de 0x1FDD30
+1fbe00-0	0x1FDD38	0x1FDD3C	li r9,7	continuação de 0x1FDD34
+1fbe00-0	0x1FDD3C	0x1FDD40	stb r7,1(r6)	continuação de 0x1FDD38
+1fbe00-0	0x1FDD40	0x1FDD44	li r11,512	continuação de 0x1FDD3C
+1fbe00-0	0x1FDD44	0x1FDD48	lwz r8,16(r4)	continuação de 0x1FDD40
+1fbe00-0	0x1FDD48	0x1FDD4C	li r12,8224	continuação de 0x1FDD44
+1fbe00-0	0x1FDD4C	0x1FDD50	stb r9,2(r8)	continuação de 0x1FDD48
+1fbe00-0	0x1FDD50	0x1FDD54	addis r0,r12,8224	continuação de 0x1FDD4C
+1fbe00-0	0x1FDD54	0x1FDD58	lwz r10,16(r4)	continuação de 0x1FDD50
+1fbe00-0	0x1FDD58	0x1FDD5C	li r12,32	continuação de 0x1FDD54
+1fbe00-0	0x1FDD5C	0x1FDD60	stw r11,4(r10)	continuação de 0x1FDD58
+1fbe00-0	0x1FDD60	0x1FDD64	li r10,2	continuação de 0x1FDD5C
+1fbe00-0	0x1FDD64	0x1FDD68	lwz r9,16(r4)	continuação de 0x1FDD60
+1fbe00-0	0x1FDD68	0x1FDD6C	li r8,0	continuação de 0x1FDD64
+1fbe00-0	0x1FDD6C	0x1FDD70	stw r11,8(r9)	continuação de 0x1FDD68
+1fbe00-0	0x1FDD70	0x1FDD74	lwz r11,16(r4)	continuação de 0x1FDD6C
+1fbe00-0	0x1FDD74	0x1FDD78	stw r0,12(r11)	continuação de 0x1FDD70
+1fbe00-0	0x1FDD78	0x1FDD7C	lwz r11,16(r4)	continuação de 0x1FDD74
+1fbe00-0	0x1FDD7C	0x1FDD80	stw r0,16(r11)	continuação de 0x1FDD78
+1fbe00-0	0x1FDD80	0x1FDD84	lwz r11,16(r4)	continuação de 0x1FDD7C
+1fbe00-0	0x1FDD84	0x1FDD88	stw r0,20(r11)	continuação de 0x1FDD80
+1fbe00-0	0x1FDD88	0x1FDD8C	lwz r11,16(r4)	continuação de 0x1FDD84
+1fbe00-0	0x1FDD8C	0x1FDD90	stw r0,24(r11)	continuação de 0x1FDD88
+1fbe00-0	0x1FDD90	0x1FDD94	lwz r11,16(r4)	continuação de 0x1FDD8C
+1fbe00-0	0x1FDD94	0x1FDD98	stb r7,28(r11)	continuação de 0x1FDD90
+1fbe00-0	0x1FDD98	0x1FDD9C	lwz r11,16(r4)	continuação de 0x1FDD94
+1fbe00-0	0x1FDD9C	0x1FDDA0	stb r7,29(r11)	continuação de 0x1FDD98
+1fbe00-0	0x1FDDA0	0x1FDDA4	lwz r11,16(r4)	continuação de 0x1FDD9C
+1fbe00-0	0x1FDDA4	0x1FDDA8	stb r12,30(r11)	continuação de 0x1FDDA0
+1fbe00-0	0x1FDDA8	0x1FDDAC	lwz r12,16(r4)	continuação de 0x1FDDA4
+1fbe00-0	0x1FDDAC	0x1FDDB0	stb r10,31(r12)	continuação de 0x1FDDA8
+1fbe00-0	0x1FDDB0	0x1FDDB4	lwz r12,16(r4)	continuação de 0x1FDDAC
+1fbe00-0	0x1FDDB4	0x1FDDB8	stb r8,3(r12)	continuação de 0x1FDDB0
+1fbe00-0	0x1FDDB8	0x1FDDBC	bclr 20,0,0	continuação de 0x1FDDB4
+1fbe00-0	0x1FE04C	0x1FE050	lwz r3,76(r31)	case 7 do BCTR 0x1FE048, slot relocado da seção 1 + 0x0264
+1fbe00-0	0x1FE050	0x1FE054	li r4,512	continuação de 0x1FE04C
+1fbe00-0	0x1FE054	0x1FE058	stw r4,28(r31)	continuação de 0x1FE050
+1fbe00-0	0x1FE058	0x1FE05C	ori r3,r3,16384	continuação de 0x1FE054
+1fbe00-0	0x1FE05C	0x1FE060	stw r3,76(r31)	continuação de 0x1FE058
+1fbe00-0	0x1FE060	0x1FE064	rlwinm. r3,r3,0,26,26	continuação de 0x1FE05C
+1fbe00-0	0x1FE064	0x1FE068	stw r4,72(r31)	continuação de 0x1FE060
+1fbe00-0	0x1FE068	0x1FE06C	li r5,160	continuação de 0x1FE064
+1fbe00-0	0x1FE06C	0x1FE070	stb r5,38(r31)	continuação de 0x1FE068
+1fbe00-0	0x1FE070	0x1FE074	bc 12,2,.+32	continuação de 0x1FE06C
+1fbe00-0	0x1FE074	0x1FE078	li r3,161	continuação de 0x1FE070
+1fbe00-0	0x1FE078	0x1FE07C	stb r3,39(r31)	continuação de 0x1FE074
+1fbe00-0	0x1FE07C	0x1FE080	li r4,512	continuação de 0x1FE078
+1fbe00-0	0x1FE080	0x1FE084	sth r4,36(r31)	continuação de 0x1FE07C
+1fbe00-0	0x1FE084	0x1FE088	li r5,0	continuação de 0x1FE080
+1fbe00-0	0x1FE088	0x1FE08C	sth r5,40(r31)	continuação de 0x1FE084
+1fbe00-0	0x1FE08C	0x1FE090	b .+12	continuação de 0x1FE088
+1fbe00-0	0x1FE090	0x1FE094	li r3,236	alvo direto de 0x1FE070
+1fbe00-0	0x1FE094	0x1FE098	stb r3,39(r31)	continuação de 0x1FE090
+1fbe00-0	0x1FE098	0x1FE09C	lbz r3,39(r31)	case 0 do BCTR 0x1FE048, slot relocado da seção 1 + 0x0248
+1fbe00-0	0x1FE09C	0x1FE0A0	cmpwi r3,8	continuação de 0x1FE098
+1fbe00-0	0x1FE0A0	0x1FE0A4	bc 12,2,.+132	continuação de 0x1FE09C
+1fbe00-0	0x1FE0A4	0x1FE0A8	stw r29,94(r31)	continuação de 0x1FE0A0
+1fbe00-0	0x1FE0A8	0x1FE0AC	mr r3,r30	continuação de 0x1FE0A4
+1fbe00-0	0x1FE0AC	0x1FE0B0	mr r4,r31	continuação de 0x1FE0A8
+1fbe00-0	0x1FE0B0	0x1FE0B4	bl .-1792	continuação de 0x1FE0AC
+1fbe00-0	0x1FE0B4	0x1FE0B8	nop	continuação de 0x1FE0B0
+1fbe00-0	0x1FE0B8	0x1FE0BC	cmpwi r3,0	continuação de 0x1FE0B4
+1fbe00-0	0x1FE0BC	0x1FE0C0	bc 4,0,.+240	continuação de 0x1FE0B8
+1fbe00-0	0x1FE0C0	0x1FE0C4	li r3,6	continuação de 0x1FE0BC
+1fbe00-0	0x1FE0C4	0x1FE0C8	stw r3,98(r31)	continuação de 0x1FE0C0
+1fbe00-0	0x1FE0C8	0x1FE0CC	b .+228	continuação de 0x1FE0C4
+1fbe00-0	0x1FE0CC	0x1FE0D0	mr r3,r30	case 1 do BCTR 0x1FE048, slot relocado da seção 1 + 0x024C
+1fbe00-0	0x1FE0D0	0x1FE0D4	mr r4,r31	continuação de 0x1FE0CC
+1fbe00-0	0x1FE0D4	0x1FE0D8	li r28,6	continuação de 0x1FE0D0
+1fbe00-0	0x1FE0D8	0x1FE0DC	bl .-948	continuação de 0x1FE0D4
+1fbe00-0	0x1FE0DC	0x1FE0E0	nop	continuação de 0x1FE0D8
+1fbe00-0	0x1FE0E0	0x1FE0E4	stw r29,88(r31)	continuação de 0x1FE0DC
+1fbe00-0	0x1FE0E4	0x1FE0E8	stw r28,98(r31)	continuação de 0x1FE0E0
+1fbe00-0	0x1FE0E8	0x1FE0EC	b .+196	continuação de 0x1FE0E4
+1fbe00-0	0x1FE0EC	0x1FE0F0	mr r3,r30	case 10 do BCTR 0x1FE048, slot relocado da seção 1 + 0x0270
+1fbe00-0	0x1FE0F0	0x1FE0F4	mr r4,r31	continuação de 0x1FE0EC
+1fbe00-0	0x1FE0F4	0x1FE0F8	li r28,6	continuação de 0x1FE0F0
+1fbe00-0	0x1FE0F8	0x1FE0FC	bl .-828	continuação de 0x1FE0F4
+1fbe00-0	0x1FE0FC	0x1FE100	nop	continuação de 0x1FE0F8
+1fbe00-0	0x1FE100	0x1FE104	stw r28,98(r31)	continuação de 0x1FE0FC
+1fbe00-0	0x1FE104	0x1FE108	b .+168	continuação de 0x1FE100
+1fbe00-0	0x1FE108	0x1FE10C	mr r3,r30	case 11 do BCTR 0x1FE048, slot relocado da seção 1 + 0x0274
+1fbe00-0	0x1FE10C	0x1FE110	mr r4,r31	continuação de 0x1FE108
+1fbe00-0	0x1FE110	0x1FE114	li r28,6	continuação de 0x1FE10C
+1fbe00-0	0x1FE114	0x1FE118	bl .-584	continuação de 0x1FE110
+1fbe00-0	0x1FE118	0x1FE11C	nop	continuação de 0x1FE114
+1fbe00-0	0x1FE11C	0x1FE120	stw r28,98(r31)	continuação de 0x1FE118
+1fbe00-0	0x1FE120	0x1FE124	b .+140	continuação de 0x1FE11C
+1fbe00-0	0x1FE124	0x1FE128	lwz r4,76(r31)	case 5 do BCTR 0x1FE048, slot relocado da seção 1 + 0x025C
+1fbe00-0	0x1FE128	0x1FE12C	mr r3,r30	continuação de 0x1FE124
+1fbe00-0	0x1FE12C	0x1FE130	rlwinm r4,r4,0,26,26	continuação de 0x1FE128
+1fbe00-0	0x1FE130	0x1FE134	bl .+3936	continuação de 0x1FE12C
+1fbe00-0	0x1FE134	0x1FE138	nop	continuação de 0x1FE130
+1fbe00-0	0x1FE138	0x1FE13C	mr r3,r30	continuação de 0x1FE134
+1fbe00-0	0x1FE13C	0x1FE140	mr r4,r31	continuação de 0x1FE138
+1fbe00-0	0x1FE140	0x1FE144	li r5,0	continuação de 0x1FE13C
+1fbe00-0	0x1FE144	0x1FE148	bl .-3104	continuação de 0x1FE140
+1fbe00-0	0x1FE148	0x1FE14C	nop	continuação de 0x1FE144
+1fbe00-0	0x1FE14C	0x1FE150	cmpwi r3,-9357	continuação de 0x1FE148
+1fbe00-0	0x1FE150	0x1FE154	bc 12,2,.-24	continuação de 0x1FE14C
+1fbe00-0	0x1FE154	0x1FE158	li r3,6	continuação de 0x1FE150
+1fbe00-0	0x1FE158	0x1FE15C	stw r3,98(r31)	continuação de 0x1FE154
+1fbe00-0	0x1FE15C	0x1FE160	b .+80	continuação de 0x1FE158
+1fbe00-0	0x1FE160	0x1FE164	lwz r5,124(r30)	case 6 do BCTR 0x1FE048, slot relocado da seção 1 + 0x0260
+1fbe00-0	0x1FE164	0x1FE168	mr r3,r30	continuação de 0x1FE160
+1fbe00-0	0x1FE168	0x1FE16C	oris r5,r5,32768	continuação de 0x1FE164
+1fbe00-0	0x1FE16C	0x1FE170	stw r5,124(r30)	continuação de 0x1FE168
+1fbe00-0	0x1FE170	0x1FE174	mr r4,r31	continuação de 0x1FE16C
+1fbe00-0	0x1FE174	0x1FE178	lis r28,-32768	continuação de 0x1FE170
+1fbe00-0	0x1FE178	0x1FE17C	li r27,6	continuação de 0x1FE174
+1fbe00-0	0x1FE17C	0x1FE180	bl .+3936	continuação de 0x1FE178
+1fbe00-0	0x1FE180	0x1FE184	nop	continuação de 0x1FE17C
+1fbe00-0	0x1FE184	0x1FE188	stw r3,88(r31)	continuação de 0x1FE180
+1fbe00-0	0x1FE188	0x1FE18C	lwz r0,124(r30)	continuação de 0x1FE184
+1fbe00-0	0x1FE18C	0x1FE190	andc r0,r0,r28	continuação de 0x1FE188
+1fbe00-0	0x1FE190	0x1FE194	stw r0,124(r30)	continuação de 0x1FE18C
+1fbe00-0	0x1FE194	0x1FE198	stw r27,98(r31)	continuação de 0x1FE190
+1fbe00-0	0x1FE198	0x1FE19C	b .+20	continuação de 0x1FE194
+1fbe00-0	0x1FF0DC	0x1FF0E0	lwz r5,76(r4)	alvo direto de 0x1FE17C
+1fbe00-0	0x1FF0E0	0x1FF0E4	rlwinm. r5,r5,0,19,19	continuação de 0x1FF0DC
+1fbe00-0	0x1FF0E4	0x1FF0E8	bc 12,2,.+12	continuação de 0x1FF0E0
+1fbe00-0	0x1FF0E8	0x1FF0EC	li r10,1	continuação de 0x1FF0E4
+1fbe00-0	0x1FF0EC	0x1FF0F0	b .+8	continuação de 0x1FF0E8
+1fbe00-0	0x1FF0F0	0x1FF0F4	li r10,0	alvo direto de 0x1FF0E4
+1fbe00-0	0x1FF0F4	0x1FF0F8	lwz r12,12(r4)	continuação de 0x1FF0F0
+1fbe00-0	0x1FF0F8	0x1FF0FC	lwz r11,12(r3)	continuação de 0x1FF0F4
+1fbe00-0	0x1FF0FC	0x1FF100	lhz r9,0(r12)	continuação de 0x1FF0F8
+1fbe00-0	0x1FF100	0x1FF104	lwz r8,16(r3)	continuação de 0x1FF0FC
+1fbe00-0	0x1FF104	0x1FF108	rlwinm. r6,r9,0,30,30	continuação de 0x1FF100
+1fbe00-0	0x1FF108	0x1FF10C	bc 12,2,.+32	continuação de 0x1FF104
+1fbe00-0	0x1FF10C	0x1FF110	clrlwi. r3,r10,24	continuação de 0x1FF108
+1fbe00-0	0x1FF110	0x1FF114	bc 12,2,.+16	continuação de 0x1FF10C
+1fbe00-0	0x1FF114	0x1FF118	lbz r3,8(r12)	continuação de 0x1FF110
+1fbe00-0	0x1FF118	0x1FF11C	stb r3,1(r11)	continuação de 0x1FF114
+1fbe00-0	0x1FF11C	0x1FF120	b .+12	continuação de 0x1FF118
+1fbe00-0	0x1FF120	0x1FF124	lbz r3,1(r11)	alvo direto de 0x1FF110
+1fbe00-0	0x1FF124	0x1FF128	stb r3,8(r12)	continuação de 0x1FF120
+1fbe00-0	0x1FF128	0x1FF12C	rlwinm. r3,r9,0,29,29	alvo direto de 0x1FF108
+1fbe00-0	0x1FF12C	0x1FF130	bc 12,2,.+36	continuação de 0x1FF128
+1fbe00-0	0x1FF130	0x1FF134	lwz r12,12(r4)	continuação de 0x1FF12C
+1fbe00-0	0x1FF134	0x1FF138	clrlwi. r3,r10,24	continuação de 0x1FF130
+1fbe00-0	0x1FF138	0x1FF13C	bc 12,2,.+16	continuação de 0x1FF134
+1fbe00-0	0x1FF13C	0x1FF140	lbz r3,9(r12)	continuação de 0x1FF138
+1fbe00-0	0x1FF140	0x1FF144	stb r3,2(r11)	continuação de 0x1FF13C
+1fbe00-0	0x1FF144	0x1FF148	b .+12	continuação de 0x1FF140
+1fbe00-0	0x1FF148	0x1FF14C	lbz r3,2(r11)	alvo direto de 0x1FF138
+1fbe00-0	0x1FF14C	0x1FF150	stb r3,9(r12)	continuação de 0x1FF148
+1fbe00-0	0x1FF150	0x1FF154	rlwinm. r3,r9,0,28,28	alvo direto de 0x1FF12C
+1fbe00-0	0x1FF154	0x1FF158	bc 12,2,.+36	continuação de 0x1FF150
+1fbe00-0	0x1FF158	0x1FF15C	lwz r12,12(r4)	continuação de 0x1FF154
+1fbe00-0	0x1FF15C	0x1FF160	clrlwi. r3,r10,24	continuação de 0x1FF158
+1fbe00-0	0x1FF160	0x1FF164	bc 12,2,.+16	continuação de 0x1FF15C
+1fbe00-0	0x1FF164	0x1FF168	lbz r3,10(r12)	continuação de 0x1FF160
+1fbe00-0	0x1FF168	0x1FF16C	stb r3,3(r11)	continuação de 0x1FF164
+1fbe00-0	0x1FF16C	0x1FF170	b .+12	continuação de 0x1FF168
+1fbe00-0	0x1FF170	0x1FF174	lbz r3,3(r11)	alvo direto de 0x1FF160
+1fbe00-0	0x1FF174	0x1FF178	stb r3,10(r12)	continuação de 0x1FF170
+1fbe00-0	0x1FF178	0x1FF17C	rlwinm. r3,r9,0,27,27	alvo direto de 0x1FF154
+1fbe00-0	0x1FF17C	0x1FF180	bc 12,2,.+36	continuação de 0x1FF178
+1fbe00-0	0x1FF180	0x1FF184	lwz r12,12(r4)	continuação de 0x1FF17C
+1fbe00-0	0x1FF184	0x1FF188	clrlwi. r3,r10,24	continuação de 0x1FF180
+1fbe00-0	0x1FF188	0x1FF18C	bc 12,2,.+16	continuação de 0x1FF184
+1fbe00-0	0x1FF18C	0x1FF190	lbz r3,11(r12)	continuação de 0x1FF188
+1fbe00-0	0x1FF190	0x1FF194	stb r3,4(r11)	continuação de 0x1FF18C
+1fbe00-0	0x1FF194	0x1FF198	b .+12	continuação de 0x1FF190
+1fbe00-0	0x1FF198	0x1FF19C	lbz r3,4(r11)	alvo direto de 0x1FF188
+1fbe00-0	0x1FF19C	0x1FF1A0	stb r3,11(r12)	continuação de 0x1FF198
+1fbe00-0	0x1FF1A0	0x1FF1A4	rlwinm. r3,r9,0,26,26	alvo direto de 0x1FF17C
+1fbe00-0	0x1FF1A4	0x1FF1A8	bc 12,2,.+36	continuação de 0x1FF1A0
+1fbe00-0	0x1FF1A8	0x1FF1AC	lwz r12,12(r4)	continuação de 0x1FF1A4
+1fbe00-0	0x1FF1AC	0x1FF1B0	clrlwi. r3,r10,24	continuação de 0x1FF1A8
+1fbe00-0	0x1FF1B0	0x1FF1B4	bc 12,2,.+16	continuação de 0x1FF1AC
+1fbe00-0	0x1FF1B4	0x1FF1B8	lbz r3,12(r12)	continuação de 0x1FF1B0
+1fbe00-0	0x1FF1B8	0x1FF1BC	stb r3,5(r11)	continuação de 0x1FF1B4
+1fbe00-0	0x1FF1BC	0x1FF1C0	b .+12	continuação de 0x1FF1B8
+1fbe00-0	0x1FF1C0	0x1FF1C4	lbz r3,5(r11)	alvo direto de 0x1FF1B0
+1fbe00-0	0x1FF1C4	0x1FF1C8	stb r3,12(r12)	continuação de 0x1FF1C0
+1fbe00-0	0x1FF1C8	0x1FF1CC	rlwinm. r3,r9,0,25,25	alvo direto de 0x1FF1A4
+1fbe00-0	0x1FF1CC	0x1FF1D0	bc 12,2,.+36	continuação de 0x1FF1C8
+1fbe00-0	0x1FF1D0	0x1FF1D4	lwz r12,12(r4)	continuação de 0x1FF1CC
+1fbe00-0	0x1FF1D4	0x1FF1D8	clrlwi. r3,r10,24	continuação de 0x1FF1D0
+1fbe00-0	0x1FF1D8	0x1FF1DC	bc 12,2,.+16	continuação de 0x1FF1D4
+1fbe00-0	0x1FF1DC	0x1FF1E0	lbz r3,13(r12)	continuação de 0x1FF1D8
+1fbe00-0	0x1FF1E0	0x1FF1E4	stb r3,6(r11)	continuação de 0x1FF1DC
+1fbe00-0	0x1FF1E4	0x1FF1E8	b .+12	continuação de 0x1FF1E0
+1fbe00-0	0x1FF1E8	0x1FF1EC	lbz r3,6(r11)	alvo direto de 0x1FF1D8
+1fbe00-0	0x1FF1EC	0x1FF1F0	stb r3,13(r12)	continuação de 0x1FF1E8
+1fbe00-0	0x1FF1F0	0x1FF1F4	rlwinm. r3,r9,0,24,24	alvo direto de 0x1FF1CC
+1fbe00-0	0x1FF1F4	0x1FF1F8	bc 12,2,.+36	continuação de 0x1FF1F0
+1fbe00-0	0x1FF1F8	0x1FF1FC	lwz r12,12(r4)	continuação de 0x1FF1F4
+1fbe00-0	0x1FF1FC	0x1FF200	clrlwi. r3,r10,24	continuação de 0x1FF1F8
+1fbe00-0	0x1FF200	0x1FF204	bc 12,2,.+16	continuação de 0x1FF1FC
+1fbe00-0	0x1FF204	0x1FF208	lbz r3,14(r12)	continuação de 0x1FF200
+1fbe00-0	0x1FF208	0x1FF20C	stb r3,7(r11)	continuação de 0x1FF204
+1fbe00-0	0x1FF20C	0x1FF210	b .+12	continuação de 0x1FF208
+1fbe00-0	0x1FF210	0x1FF214	lbz r3,7(r11)	alvo direto de 0x1FF200
+1fbe00-0	0x1FF214	0x1FF218	stb r3,14(r12)	continuação de 0x1FF210
+1fbe00-0	0x1FF218	0x1FF21C	rlwinm. r3,r9,0,17,17	alvo direto de 0x1FF1F4
+1fbe00-0	0x1FF21C	0x1FF220	bc 12,2,.+36	continuação de 0x1FF218
+1fbe00-0	0x1FF220	0x1FF224	lwz r12,12(r4)	continuação de 0x1FF21C
+1fbe00-0	0x1FF224	0x1FF228	clrlwi. r3,r10,24	continuação de 0x1FF220
+1fbe00-0	0x1FF228	0x1FF22C	bc 12,2,.+16	continuação de 0x1FF224
+1fbe00-0	0x1FF22C	0x1FF230	lbz r3,15(r12)	continuação de 0x1FF228
+1fbe00-0	0x1FF230	0x1FF234	stb r3,2(r8)	continuação de 0x1FF22C
+1fbe00-0	0x1FF234	0x1FF238	b .+12	continuação de 0x1FF230
+1fbe00-0	0x1FF238	0x1FF23C	lbz r3,2(r8)	alvo direto de 0x1FF228
+1fbe00-0	0x1FF23C	0x1FF240	stb r3,15(r12)	continuação de 0x1FF238
+1fbe00-0	0x1FF240	0x1FF244	clrlwi. r3,r9,31	alvo direto de 0x1FF21C
+1fbe00-0	0x1FF244	0x1FF248	bc 12,2,.+36	continuação de 0x1FF240
+1fbe00-0	0x1FF248	0x1FF24C	lwz r12,12(r4)	continuação de 0x1FF244
+1fbe00-0	0x1FF24C	0x1FF250	clrlwi. r3,r10,24	continuação de 0x1FF248
+1fbe00-0	0x1FF250	0x1FF254	bc 12,2,.+16	continuação de 0x1FF24C
+1fbe00-0	0x1FF254	0x1FF258	lhz r3,6(r12)	continuação de 0x1FF250
+1fbe00-0	0x1FF258	0x1FF25C	sth r3,0(r11)	continuação de 0x1FF254
+1fbe00-0	0x1FF25C	0x1FF260	b .+12	continuação de 0x1FF258
+1fbe00-0	0x1FF260	0x1FF264	lhz r3,0(r11)	alvo direto de 0x1FF250
+1fbe00-0	0x1FF264	0x1FF268	sth r3,6(r12)	continuação de 0x1FF260
+1fbe00-0	0x1FF268	0x1FF26C	li r3,0	alvo direto de 0x1FF244
+1fbe00-0	0x1FF26C	0x1FF270	bclr 20,0,0	continuação de 0x1FF268

@@ -1,0 +1,3 @@
+start	end_exclusive	instructions_including_traps	command_evidence	indirect_transfer
+0x0B45C8	0x0B4614	22	PMgrOp 0xDC at 0x0B45F8; tests bit 0 of reply at 0x0B45FE	
+0x0B464C	0x0B4694	22	A285 trap at 0x0B4690; command is not explicit in this routine	0x0B467E loads target from +28 of the object selected through RAM at 0x02B6

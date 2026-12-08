@@ -1,0 +1,46 @@
+start	end_exclusive	classification	evidence
+0x03D396	0x03D398	instrucao_remontada	PEA $03D38C empilha retorno do callback invocado via RTS em $03D394
+0x03D398	0x03D39A	instrucao_remontada	fallthrough from 0x03d396
+0x03D39A	0x03D39E	instrucao_remontada	fallthrough from 0x03d398
+0x03D39E	0x03D3A2	instrucao_remontada	fallthrough from 0x03d39a
+0x03D3A2	0x03D3A4	instrucao_remontada	fallthrough from 0x03d39e
+0x03D3A4	0x03D3A8	instrucao_remontada	fallthrough from 0x03d3a2
+0x03D3A8	0x03D3AC	instrucao_remontada	fallthrough from 0x03d3a4
+0x03D3AC	0x03D3B0	instrucao_remontada	fallthrough from 0x03d3a8
+0x03D3B0	0x03D3B4	instrucao_remontada	fallthrough from 0x03d3ac
+0x03D3B4	0x03D3B6	instrucao_remontada	fallthrough from 0x03d3b0
+0x03D3B6	0x03D3B8	instrucao_remontada	direct edge from 0x03d414
+0x03D3B8	0x03D3BA	instrucao_remontada	fallthrough from 0x03d3b6
+0x03D3BA	0x03D3BC	instrucao_remontada	fallthrough from 0x03d3b8
+0x03D3BC	0x03D3BE	instrucao_remontada	fallthrough from 0x03d3ba
+0x03D3BE	0x03D3C0	instrucao_remontada	direct edge from 0x03d3b4
+0x03D3C0	0x03D3C2	instrucao_remontada	fallthrough from 0x03d3be
+0x03D3C2	0x03D3C6	instrucao_remontada	fallthrough from 0x03d3c0
+0x03D3C6	0x03D3CA	instrucao_remontada	fallthrough from 0x03d3c2
+0x03D3CA	0x03D3CC	instrucao_remontada	fallthrough from 0x03d3c6
+0x03D3CC	0x03D3D0	instrucao_remontada	fallthrough from 0x03d3ca
+0x03D3D0	0x03D3D2	instrucao_remontada	fallthrough from 0x03d3cc
+0x03D3D2	0x03D3D6	instrucao_remontada	fallthrough from 0x03d3d0
+0x03D3D6	0x03D3D8	instrucao_remontada	fallthrough from 0x03d3d2
+0x03D3D8	0x03D3DC	instrucao_remontada	fallthrough from 0x03d3d6
+0x03D3DC	0x03D3DE	instrucao_remontada	fallthrough from 0x03d3d8
+0x03D3DE	0x03D3E0	instrucao_remontada	fallthrough from 0x03d3dc
+0x03D3E0	0x03D3E4	instrucao_remontada	fallthrough from 0x03d3de
+0x03D3E4	0x03D3E8	instrucao_remontada	fallthrough from 0x03d3e0
+0x03D3E8	0x03D3EA	instrucao_remontada	fallthrough from 0x03d3e4
+0x03D3EA	0x03D3EC	instrucao_remontada	fallthrough from 0x03d3e8
+0x03D3EC	0x03D3F2	instrucao_remontada	fallthrough from 0x03d3ea
+0x03D3F2	0x03D3F6	instrucao_remontada	fallthrough from 0x03d3ec
+0x03D3F6	0x03D3FA	instrucao_remontada	fallthrough from 0x03d3f2
+0x03D3FA	0x03D3FC	instrucao_remontada	fallthrough from 0x03d3f6
+0x03D3FC	0x03D400	instrucao_remontada	fallthrough from 0x03d3fa
+0x03D400	0x03D402	instrucao_remontada	fallthrough from 0x03d3fc
+0x03D402	0x03D406	instrucao_remontada	fallthrough from 0x03d400
+0x03D406	0x03D408	instrucao_remontada	fallthrough from 0x03d402
+0x03D408	0x03D40A	instrucao_remontada	fallthrough from 0x03d406
+0x03D40A	0x03D40E	instrucao_remontada	fallthrough from 0x03d408
+0x03D40E	0x03D410	instrucao_remontada	fallthrough from 0x03d40a
+0x03D410	0x03D414	instrucao_remontada	fallthrough from 0x03d40e
+0x03D414	0x03D416	instrucao_remontada	fallthrough from 0x03d410
+0x03D416	0x03D41A	instrucao_remontada	fallthrough from 0x03d414
+0x03D41A	0x03D41E	instrucao_remontada	fallthrough from 0x03d416

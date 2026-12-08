@@ -1,0 +1,24 @@
+start	end_exclusive	classification	evidence
+0x050000	0x050004	instrucao_remontada	Continuidade após instrução estabelecida 0x04FFFE (moveq).
+0x050004	0x050006	instrucao_remontada	Queda do fluxo de 0x050000 (and).
+0x050006	0x050008	instrucao_remontada	Queda do fluxo de 0x050004 (beq).
+0x050008	0x05000C	instrucao_remontada	Queda do fluxo de 0x050006 (move).
+0x05000C	0x05000E	instrucao_remontada	Queda do fluxo de 0x050008 (jsr).
+0x05000E	0x050010	instrucao_remontada	Queda do fluxo de 0x05000C (move).
+0x050010	0x050012	instrucao_remontada	Queda do fluxo de 0x05000E (addq).
+0x050012	0x050016	instrucao_remontada	Queda do fluxo de 0x050010 (beq).
+0x050016	0x050018	instrucao_remontada	Queda do fluxo de 0x050012 (move).
+0x050018	0x05001C	instrucao_remontada	Destino direto de 0x04FFFC (bne).
+0x05001C	0x050022	instrucao_remontada	Destino direto de 0x04FF42 (bra).
+0x050022	0x050024	instrucao_remontada	Queda do fluxo de 0x05001C (movem).
+0x050024	0x050028	instrucao_remontada	Queda do fluxo de 0x050022 (unlk).
+0x0C66E0	0x0C66E2	instrucao_remontada	Destino direto de 0x049DF0 (bra).
+0x0C66E2	0x0C66E6	instrucao_remontada	Queda do fluxo de 0x0C66E0 (move).
+0x0C66E6	0x0C66E8	instrucao_remontada	Queda do fluxo de 0x0C66E2 (move).
+0x0C66E8	0x0C66EA	instrucao_remontada	Queda do fluxo de 0x0C66E6 (movea).
+0x0C66EA	0x0C66EC	trap_line_a	Queda do fluxo de 0x0C66E8 (move).
+0x0C66EC	0x0C66EE	instrucao_remontada	Queda do fluxo de 0x0C66EA (trap).
+0x0C66EE	0x0C66F0	instrucao_remontada	Queda do fluxo de 0x0C66EC (movea).
+0x0C66F0	0x0C66F2	instrucao_remontada	Queda do fluxo de 0x0C66EE (addq).
+0x0C66F2	0x0C66F4	instrucao_remontada	Queda do fluxo de 0x0C66F0 (move).
+0x050028	0x05002E	dados_textuais	Quatro caracteres ASCII name seguidos por dois zeros, entre retorno RTD e o trampolim seguinte. Consumidor em aberto.

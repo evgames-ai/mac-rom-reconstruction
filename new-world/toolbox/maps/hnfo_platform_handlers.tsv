@@ -1,0 +1,14 @@
+target	symbol	source_table	evidence
+0x015922	Hnfo_InterruptHandler_000008	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x015970	Hnfo_InterruptHandler_000010	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x01598C	Hnfo_InterruptHandler_000014	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x0159A8	Hnfo_InterruptHandler_00001C	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x015A7A	Hnfo_InterruptHandler_000020	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x015B32	Hnfo_InterruptHandler_000028	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x015BE8	Hnfo_InterruptHandler_000050	$015FC2	Campo relativo consultado pelo thunk Hnfo.
+0x015BF0	Hnfo_ExceptionVector_0064	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.
+0x015BF8	Hnfo_ExceptionVector_0068	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.
+0x015C00	Hnfo_ExceptionVector_006C	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.
+0x015C08	Hnfo_ExceptionVector_0070	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.
+0x015C10	Hnfo_ExceptionVector_0074	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.
+0x015C18	Hnfo_ExceptionVector_0078	$01606E	Vetor instalado em memória baixa pelo instalador $015F20.

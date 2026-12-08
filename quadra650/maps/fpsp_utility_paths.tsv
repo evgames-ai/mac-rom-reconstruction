@@ -1,0 +1,71 @@
+start	end_exclusive	classification	evidence
+0x090734	0x090738	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090738	0x09073E	instrucao_remontada	fallthrough from 0x090734
+0x09073E	0x090742	instrucao_remontada	fallthrough from 0x090738
+0x090742	0x090746	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090746	0x09074C	instrucao_remontada	fallthrough from 0x090742
+0x09074C	0x090750	instrucao_remontada	fallthrough from 0x090746
+0x090750	0x090754	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090754	0x090756	instrucao_remontada	fallthrough from 0x090750
+0x090756	0x09075A	instrucao_remontada	fallthrough from 0x090754
+0x09075A	0x090760	instrucao_remontada	fallthrough from 0x090756
+0x090760	0x090764	instrucao_remontada	fallthrough from 0x09075a
+0x090764	0x090768	instrucao_remontada	direct edge from 0x090754
+0x090768	0x09076E	instrucao_remontada	fallthrough from 0x090764
+0x09076E	0x090772	instrucao_remontada	fallthrough from 0x090768
+0x090772	0x090776	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090776	0x090778	instrucao_remontada	fallthrough from 0x090772
+0x090778	0x09077C	instrucao_remontada	fallthrough from 0x090776
+0x09077C	0x090784	instrucao_remontada	fallthrough from 0x090778
+0x090784	0x090788	instrucao_remontada	fallthrough from 0x09077c
+0x090788	0x09078C	instrucao_remontada	direct edge from 0x090776
+0x09078C	0x090790	instrucao_remontada	fallthrough from 0x090788
+0x090790	0x090794	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090794	0x09079A	instrucao_remontada	fallthrough from 0x090790
+0x09079A	0x09079E	instrucao_remontada	fallthrough from 0x090794
+0x09079E	0x0907A2	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x0907A2	0x0907A8	instrucao_remontada	fallthrough from 0x09079e
+0x0907A8	0x0907AC	instrucao_remontada	fallthrough from 0x0907a2
+0x0907AC	0x0907B0	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x0907B0	0x0907B2	instrucao_remontada	fallthrough from 0x0907ac
+0x0907B2	0x0907B6	instrucao_remontada	fallthrough from 0x0907b0
+0x0907B6	0x0907BC	instrucao_remontada	fallthrough from 0x0907b2
+0x0907BC	0x0907C0	instrucao_remontada	fallthrough from 0x0907b6
+0x0907C0	0x0907C4	instrucao_remontada	direct edge from 0x0907b0
+0x0907C4	0x0907CA	instrucao_remontada	fallthrough from 0x0907c0
+0x0907CA	0x0907CC	instrucao_remontada	fallthrough from 0x0907c4
+0x0907CC	0x0907D0	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x0907D0	0x0907D2	instrucao_remontada	fallthrough from 0x0907cc
+0x0907D2	0x0907D6	instrucao_remontada	fallthrough from 0x0907d0
+0x0907D6	0x0907DE	instrucao_remontada	fallthrough from 0x0907d2
+0x0907DE	0x0907E0	instrucao_remontada	fallthrough from 0x0907d6
+0x0907E0	0x0907E4	instrucao_remontada	direct edge from 0x0907d0
+0x0907E4	0x0907E6	instrucao_remontada	fallthrough from 0x0907e0
+0x0907E6	0x0907EA	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x0907EA	0x0907F0	instrucao_remontada	fallthrough from 0x0907e6
+0x0907F0	0x0907F2	instrucao_remontada	fallthrough from 0x0907ea
+0x0907F2	0x0907F6	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x0907F6	0x0907FC	instrucao_remontada	fallthrough from 0x0907f2
+0x0907FC	0x0907FE	instrucao_remontada	fallthrough from 0x0907f6
+0x0907FE	0x090802	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090802	0x090804	instrucao_remontada	fallthrough from 0x0907fe
+0x090804	0x090808	instrucao_remontada	fallthrough from 0x090802
+0x090808	0x09080E	instrucao_remontada	fallthrough from 0x090804
+0x09080E	0x090810	instrucao_remontada	fallthrough from 0x090808
+0x090810	0x090814	instrucao_remontada	direct edge from 0x090802
+0x090814	0x09081A	instrucao_remontada	fallthrough from 0x090810
+0x09081A	0x09081C	instrucao_remontada	fallthrough from 0x090814
+0x09081C	0x090820	instrucao_remontada	FPSP utility dispatch: FPSPResultDispatch
+0x090820	0x090822	instrucao_remontada	fallthrough from 0x09081c
+0x090822	0x090826	instrucao_remontada	fallthrough from 0x090820
+0x090826	0x09082E	instrucao_remontada	fallthrough from 0x090822
+0x09082E	0x090830	instrucao_remontada	fallthrough from 0x090826
+0x090830	0x090834	instrucao_remontada	direct edge from 0x090820
+0x090834	0x090836	instrucao_remontada	fallthrough from 0x090830
+0x090836	0x09083A	instrucao_remontada	direct edge from 0x09073e
+0x09083A	0x09083C	instrucao_remontada	fallthrough from 0x090836
+0x09083C	0x090842	instrucao_remontada	fallthrough from 0x09083a
+0x090842	0x090844	instrucao_remontada	fallthrough from 0x09083c
+0x090844	0x09084A	instrucao_remontada	fallthrough from 0x090842
+0x09084A	0x090850	instrucao_remontada	fallthrough from 0x090844
+0x090850	0x090852	instrucao_remontada	fallthrough from 0x09084a

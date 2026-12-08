@@ -1,0 +1,74 @@
+start	end_exclusive	classification	evidence
+0x0214F8	0x021512	tabela	MOVE.W indexado em $0214F0 usa 13 entradas; JMP em $0214F4 soma o deslocamento a $0214F6
+0x021512	0x021516	instrucao_remontada	índice 11 em $02150E, salto indexado em $0214F4
+0x021516	0x021518	instrucao_remontada	continuação de $021512
+0x021518	0x02151C	instrucao_remontada	continuação de $021516
+0x02151C	0x021520	instrucao_remontada	continuação de $021518
+0x021520	0x021522	instrucao_remontada	continuação de $02151C
+0x021522	0x021526	instrucao_remontada	continuação de $021520
+0x021526	0x02152A	instrucao_remontada	índice 12 em $021510, salto indexado em $0214F4
+0x02152A	0x02152C	instrucao_remontada	continuação de $021526
+0x02152C	0x021530	instrucao_remontada	continuação de $02152A
+0x021530	0x021534	instrucao_remontada	continuação de $02152C
+0x021534	0x021536	instrucao_remontada	continuação de $021530
+0x021536	0x02153A	instrucao_remontada	continuação de $021534
+0x02153A	0x02153C	instrucao_remontada	índice 0 em $0214F8, salto indexado em $0214F4
+0x02153C	0x02153E	instrucao_remontada	continuação de $02153A
+0x02153E	0x021540	instrucao_remontada	continuação de $02153C
+0x021540	0x021544	instrucao_remontada	continuação de $02153E
+0x021544	0x021546	instrucao_remontada	continuação de $021540
+0x021546	0x02154A	instrucao_remontada	continuação de $021544
+0x02154A	0x02154E	instrucao_remontada	continuação de $021546
+0x02154E	0x021550	instrucao_remontada	continuação de $02154A
+0x021550	0x021552	instrucao_remontada	continuação de $02154E
+0x021552	0x021556	instrucao_remontada	continuação de $021550
+0x021556	0x021558	instrucao_remontada	continuação de $021552
+0x021558	0x02155C	instrucao_remontada	continuação de $021556
+0x02155C	0x021560	instrucao_remontada	continuação de $021558
+0x021560	0x021562	instrucao_remontada	continuação de $02155C
+0x021562	0x021566	instrucao_remontada	continuação de $021560
+0x021566	0x02156A	instrucao_remontada	continuação de $021562
+0x02156A	0x02156E	instrucao_remontada	continuação de $021566
+0x02156E	0x021572	instrucao_remontada	continuação de $02156A
+0x021572	0x021576	instrucao_remontada	continuação de $02156E
+0x021576	0x021578	instrucao_remontada	continuação de $021572
+0x021578	0x02157A	instrucao_remontada	continuação de $021576
+0x02157A	0x02157C	instrucao_remontada	continuação de $021578
+0x02157C	0x02157E	instrucao_remontada	destino direto de $021578
+0x02157E	0x021580	instrucao_remontada	continuação de $02157C
+0x021580	0x021582	instrucao_remontada	continuação de $02157E
+0x021582	0x021584	instrucao_remontada	continuação de $021580
+0x021584	0x021588	instrucao_remontada	destino direto de $02154E
+0x021588	0x02158C	instrucao_remontada	continuação de $021584
+0x02158C	0x02158E	instrucao_remontada	continuação de $021588
+0x02158E	0x021592	instrucao_remontada	continuação de $02158C
+0x021592	0x021598	instrucao_remontada	continuação de $02158E
+0x021598	0x02159C	instrucao_remontada	continuação de $021592
+0x02159C	0x0215A0	instrucao_remontada	continuação de $021598
+0x0215A0	0x0215A6	instrucao_remontada	continuação de $02159C
+0x0215A6	0x0215A8	instrucao_remontada	continuação de $0215A0
+0x0215A8	0x0215AC	instrucao_remontada	destino direto de $021544
+0x0215AC	0x0215AE	instrucao_remontada	continuação de $0215A8
+0x0215AE	0x0215B4	instrucao_remontada	continuação de $0215AC
+0x0215B4	0x0215B6	instrucao_remontada	continuação de $0215AE
+0x0215B6	0x0215B8	instrucao_remontada	JSR relativo ao PC em $0215EA
+0x0215B8	0x0215BA	instrucao_remontada	continuação de $0215B6
+0x0215BA	0x0215BC	instrucao_remontada	continuação de $0215B8
+0x0215BC	0x0215C0	instrucao_remontada	continuação de $0215BA
+0x0215C0	0x0215C4	instrucao_remontada	continuação de $0215BC
+0x0215C4	0x0215C8	instrucao_remontada	continuação de $0215C0
+0x0215C8	0x0215CC	instrucao_remontada	continuação de $0215C4
+0x0215CC	0x0215CE	instrucao_remontada	continuação de $0215C8
+0x0215CE	0x0215D0	instrucao_remontada	continuação de $0215CC
+0x0215D0	0x0215D2	instrucao_remontada	continuação de $0215CE
+0x0215D2	0x0215D4	instrucao_remontada	destino direto de $0215CE
+0x0215D4	0x0215D6	instrucao_remontada	continuação de $0215D2
+0x0215D6	0x0215D8	instrucao_remontada	continuação de $0215D4
+0x0215D8	0x0215DA	instrucao_remontada	continuação de $0215D6
+0x0215DA	0x0215DE	instrucao_remontada	destino direto de $0215AC
+0x0215DE	0x0215E4	instrucao_remontada	continuação de $0215DA
+0x0215E4	0x0215E8	instrucao_remontada	continuação de $0215DE
+0x0215E8	0x0215EA	instrucao_remontada	continuação de $0215E4
+0x0215EA	0x0215EE	instrucao_remontada	índice 4 em $021500, salto indexado em $0214F4
+0x021BB0	0x021BF4	tabela	INSTALACAO em $021A60–$021A76: deslocamento do campo e offset relativo a PATCHSTART
+0x021BF4	0x021C00	zeros	palavra longa terminadora de SMGRTABLE seguida de oito bytes nulos

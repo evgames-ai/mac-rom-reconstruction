@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x006D96	0x006D98	zeros	Palavra zero antes da base referenciada pelo LEA
+0x006D98	0x006E12	tabela_de_despacho	$006D80 carrega 60 para DBRA, $006D82–$006D8C resolve 61 offsets relativos ao endereço de cada palavra em uma tabela RAM via $0DB8
+0x006E12	0x006E16	string	ASCII 2.10 adjacente ao fim do intervalo lido; consumidor não identificado

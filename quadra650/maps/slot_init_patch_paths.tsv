@@ -1,0 +1,99 @@
+start	end_exclusive	classification	evidence
+0x08C034	0x08C03A	instrucao_remontada	substituição temporária do ponteiro de slot indexado por D1
+0x08C04A	0x08C052	instrucao_remontada	empilha destino indireto para RTS $08C052
+0x08C054	0x08C056	instrucao_remontada	PEA em $08C046, seguido por endereço do vetor e RTS em $08C052
+0x08C056	0x08C05A	instrucao_remontada	fallthrough from 0x08c054
+0x08C05A	0x08C062	instrucao_remontada	fallthrough from 0x08c056
+0x08C062	0x08C064	instrucao_remontada	fallthrough from 0x08c05a
+0x08C064	0x08C068	instrucao_remontada	PEA $08C056 empilha continuação antes de RTS em $08C062
+0x08C068	0x08C06A	instrucao_remontada	fallthrough from 0x08c064
+0x08C06A	0x08C06E	instrucao_remontada	LEA $08C042 carrega A2 como destino alternativo antes da chamada via RTS
+0x08C06E	0x08C076	instrucao_remontada	fallthrough from 0x08c06a
+0x08C076	0x08C078	instrucao_remontada	fallthrough from 0x08c06e
+0x08C078	0x08C07E	instrucao_remontada	PEA $08C06A empilha continuação antes de RTS em $08C076
+0x08C07E	0x08C080	instrucao_remontada	fallthrough from 0x08c078
+0x08C080	0x08C086	instrucao_remontada	direct edge from 0x08c068
+0x08C086	0x08C08A	instrucao_remontada	fallthrough from 0x08c080
+0x08C08A	0x08C08C	instrucao_remontada	fallthrough from 0x08c086
+0x08C08C	0x08C090	instrucao_remontada	fallthrough from 0x08c08a
+0x08C090	0x08C092	instrucao_remontada	fallthrough from 0x08c08c
+0x08C092	0x08C094	instrucao_remontada	fallthrough from 0x08c090
+0x08C094	0x08C098	instrucao_remontada	fallthrough from 0x08c092
+0x08C098	0x08C09A	instrucao_remontada	fallthrough from 0x08c094
+0x08C09A	0x08C09E	instrucao_remontada	fallthrough from 0x08c098
+0x08C09E	0x08C0A6	instrucao_remontada	fallthrough from 0x08c09a
+0x08C0A6	0x08C0A8	instrucao_remontada	fallthrough from 0x08c09e
+0x08C0A8	0x08C0AA	instrucao_remontada	PEA $08C09A empilha continuação antes de RTS em $08C0A6
+0x08C0AA	0x08C0AC	instrucao_remontada	fallthrough from 0x08c0a8
+0x08C0AC	0x08C0B0	instrucao_remontada	fallthrough from 0x08c0aa
+0x08C0B0	0x08C0B2	instrucao_remontada	fallthrough from 0x08c0ac
+0x08C0B2	0x08C0B4	instrucao_remontada	fallthrough from 0x08c0b0
+0x08C0B4	0x08C0B8	instrucao_remontada	direct edge from 0x08c07e
+0x08C0B8	0x08C0BC	instrucao_remontada	fallthrough from 0x08c0b4
+0x08C0BC	0x08C0BE	instrucao_remontada	fallthrough from 0x08c0b8
+0x08C0BE	0x08C0C0	instrucao_remontada	fallthrough from 0x08c0bc
+0x08C0C0	0x08C0C4	instrucao_remontada	fallthrough from 0x08c0be
+0x08C0C4	0x08C0CA	instrucao_remontada	fallthrough from 0x08c0c0
+0x08C0D2	0x08C0D6	instrucao_remontada	direct edge from 0x08c08c
+0x08C0D6	0x08C0D8	instrucao_remontada	fallthrough from 0x08c0d2
+0x08C0D8	0x08C0DC	instrucao_remontada	fallthrough from 0x08c0d6
+0x08C0DC	0x08C0E2	instrucao_remontada	fallthrough from 0x08c0d8
+0x08C0E2	0x08C0E8	instrucao_remontada	fallthrough from 0x08c0dc
+0x08C0E8	0x08C0EA	instrucao_remontada	fallthrough from 0x08c0e2
+0x08C0EA	0x08C0EC	trap_line_a	fallthrough from 0x08c0e8
+0x08C0EC	0x08C0F0	instrucao_remontada	fallthrough from 0x08c0ea
+0x08C0F0	0x08C0F4	instrucao_remontada	fallthrough from 0x08c0ec
+0x08C0F4	0x08C0F6	instrucao_remontada	fallthrough from 0x08c0f0
+0x08C0F6	0x08C0F8	instrucao_remontada	fallthrough from 0x08c0f4
+0x08C0F8	0x08C0FC	instrucao_remontada	direct edge from 0x08c15a
+0x08C0FC	0x08C100	instrucao_remontada	fallthrough from 0x08c0f8
+0x08C100	0x08C108	instrucao_remontada	fallthrough from 0x08c0fc
+0x08C108	0x08C10A	instrucao_remontada	fallthrough from 0x08c100
+0x08C10A	0x08C10C	instrucao_remontada	PEA $08C0FC empilha continuação antes de RTS em $08C108
+0x08C10C	0x08C110	instrucao_remontada	fallthrough from 0x08c10a
+0x08C110	0x08C112	instrucao_remontada	fallthrough from 0x08c10c
+0x08C112	0x08C116	instrucao_remontada	fallthrough from 0x08c110
+0x08C116	0x08C118	instrucao_remontada	fallthrough from 0x08c112
+0x08C118	0x08C11A	instrucao_remontada	fallthrough from 0x08c116
+0x08C11A	0x08C11C	instrucao_remontada	fallthrough from 0x08c118
+0x08C11C	0x08C11E	instrucao_remontada	fallthrough from 0x08c11a
+0x08C11E	0x08C122	instrucao_remontada	fallthrough from 0x08c11c
+0x08C122	0x08C126	instrucao_remontada	fallthrough from 0x08c11e
+0x08C126	0x08C128	instrucao_remontada	fallthrough from 0x08c122
+0x08C128	0x08C12A	trap_line_a	fallthrough from 0x08c126
+0x08C12A	0x08C12C	instrucao_remontada	fallthrough from 0x08c128
+0x08C12C	0x08C130	instrucao_remontada	fallthrough from 0x08c12a
+0x08C130	0x08C136	instrucao_remontada	fallthrough from 0x08c12c
+0x08C136	0x08C138	instrucao_remontada	fallthrough from 0x08c130
+0x08C138	0x08C13A	trap_line_a	fallthrough from 0x08c136
+0x08C13A	0x08C13C	instrucao_remontada	fallthrough from 0x08c138
+0x08C13C	0x08C140	instrucao_remontada	fallthrough from 0x08c13a
+0x08C140	0x08C142	instrucao_remontada	fallthrough from 0x08c13c
+0x08C142	0x08C14A	instrucao_remontada	fallthrough from 0x08c140
+0x08C14A	0x08C14C	instrucao_remontada	fallthrough from 0x08c142
+0x08C14C	0x08C14E	trap_line_a	fallthrough from 0x08c14a
+0x08C14E	0x08C150	instrucao_remontada	fallthrough from 0x08c14c
+0x08C150	0x08C152	instrucao_remontada	fallthrough from 0x08c14e
+0x08C152	0x08C154	instrucao_remontada	fallthrough from 0x08c150
+0x08C154	0x08C15A	instrucao_remontada	fallthrough from 0x08c152
+0x08C15A	0x08C15C	instrucao_remontada	fallthrough from 0x08c154
+0x08C15C	0x08C15E	instrucao_remontada	fallthrough from 0x08c15a
+0x08C15E	0x08C160	instrucao_remontada	fallthrough from 0x08c15c
+0x08C160	0x08C164	instrucao_remontada	fallthrough from 0x08c15e
+0x08C164	0x08C16A	instrucao_remontada	fallthrough from 0x08c160
+0x08C16A	0x08C16C	instrucao_remontada	fallthrough from 0x08c164
+0x08C16C	0x08C16E	trap_line_a	fallthrough from 0x08c16a
+0x08C16E	0x08C170	instrucao_remontada	fallthrough from 0x08c16c
+0x08C170	0x08C174	instrucao_remontada	fallthrough from 0x08c16e
+0x08C174	0x08C176	instrucao_remontada	fallthrough from 0x08c170
+0x08C176	0x08C17A	instrucao_remontada	fallthrough from 0x08c174
+0x08C17A	0x08C17C	instrucao_remontada	fallthrough from 0x08c176
+0x08C3BC	0x08C3C6	tabela	registro de correspondência do Slot Manager, lido como cinco words e stride 10 em $08BDAC
+0x08C3C6	0x08C3D0	tabela	registro de correspondência do Slot Manager, lido como cinco words e stride 10 em $08BDAC
+0x08C3D0	0x08C3D2	tabela	sentinela de busca em $08BDB2
+0x08C3D2	0x08C3D4	zeros	zeros após sentinela
+0x08C3D4	0x08C3E0	tabela	descritor do driver, stride 12 em $08BE38, offsets para bytes e tamanho, e seletor/ID de recurso
+0x08C3E0	0x08C3EC	tabela	descritor do driver, stride 12 em $08BE38, offsets para bytes e tamanho, e seletor/ID de recurso
+0x08C3EC	0x08C3F0	tabela	ponteiro relativo à base da tabela para inicialização primária, chamado por $08BDE8
+0x08C3F0	0x08C3F4	tabela	ponteiro relativo à base da tabela para inicialização primária, chamado por $08BDE8
+0x08C3F4	0x08C400	zeros	zeros após tabela de destinos

@@ -1,0 +1,2 @@
+start	end_exclusive	classification	evidence
+0x089A84	0x089AAC	instrucao_remontada	JMP indexado em $089A7E usa $089A82 como base. $089B66 seleciona D1=2, copiado para D6.W em $089886. O bloco manipula os registradores de E/S e converge no epílogo $089AC8.

@@ -1,0 +1,23 @@
+table	slot	record	target	symbol	evidence
+0x00B4E8	0x00	0x00B4E8	0x00B85C	Boot_ADB_Vector_00B85C	$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B4E8	0x04	0x00B4EC			$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B4E8	0x08	0x00B4F0	0x00BC22	Boot_ADB_Vector_00BC22	$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B4E8	0x0C	0x00B4F4	0x00BC40	Boot_ADB_Vector_00BC40	$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B4E8	0x10	0x00B4F8	0x00BC0A	Boot_ADB_Vector_00BC0A	$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B4E8	0x14	0x00B4FC			$031AD8 reduz seletor a $0E; para valor 8, $031B08–$031B18 aponta o campo +$48 do descritor para esta tabela.
+0x00B504	0x00	0x00B504	0x00BC5E	Boot_ADB_Vector_00BC5E	Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B504	0x04	0x00B508			Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B504	0x08	0x00B50C			Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B504	0x0C	0x00B510			Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B504	0x10	0x00B514			Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B504	0x14	0x00B518			Tabela Hnfo inicial pelo campo +$48 em $014CBC; $031B20–$031B2A consome slot zero.
+0x00B520	0x00	0x00B520	0x00BC7C	Boot_ADB_Vector_00BC7C	Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+0x00B520	0x04	0x00B524			Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+0x00B520	0x08	0x00B528	0x00BD56	Boot_ADB_Vector_00BD56	Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+0x00B520	0x0C	0x00B52C	0x00BD8E	Boot_ADB_Vector_00BD8E	Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+0x00B520	0x10	0x00B530	0x00BD18	Boot_ADB_Vector_00BD18	Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+0x00B520	0x14	0x00B534			Substituição pelo instalador $00BC7C: $00BC88 calcula a base, $00BC92 atualiza o campo +$48.
+			0x00B9AC	Boot_ADB_CallbackB9AC	$00B85C carrega o endereço e $00B860 grava +$130(A3)
+			0x00BC6C	Boot_ADB_CallbackBC6C	$00BC62 carrega o endereço e $00BC66 grava +$130(A3)
+			0x00BDBC	Boot_ADB_CallbackBDBC	$00BC7C carrega o endereço e $00BC80 grava +$298 dos globais por processo
+			0x00BCAA	Boot_ADB_CallbackBCAA	$00BCA0 carrega o endereço e $00BCA4 grava +$130(A3)

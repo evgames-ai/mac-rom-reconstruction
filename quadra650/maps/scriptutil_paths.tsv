@@ -1,0 +1,237 @@
+start	end_exclusive	classification	evidence
+0x01E350	0x01E37C	tabela	22 palavras relativas a UTILTABLE, instaladas em $021A48–$021A5C e consumidas em $01E334–$01E34E
+0x01E400	0x01E404	instrucao_remontada	vetor de Script Manager no campo $01E36E, instalado em $021A48–$021A5C
+0x01E404	0x01E406	instrucao_remontada	continuação de $01E400
+0x01E406	0x01E408	instrucao_remontada	continuação de $01E404
+0x01E408	0x01E40A	instrucao_remontada	continuação de $01E406
+0x01E40A	0x01E40C	instrucao_remontada	destino direto de $01E404
+0x01E40C	0x01E40E	instrucao_remontada	continuação de $01E40A
+0x01E40E	0x01E410	instrucao_remontada	continuação de $01E40C
+0x01E410	0x01E412	instrucao_remontada	continuação de $01E40E
+0x01E412	0x01E416	instrucao_remontada	continuação de $01E410
+0x01E416	0x01E41A	instrucao_remontada	destino direto de $01E408
+0x01E41A	0x01E41E	instrucao_remontada	continuação de $01E416
+0x01E41E	0x01E420	instrucao_remontada	continuação de $01E41A
+0x01E420	0x01E422	instrucao_remontada	continuação de $01E41E
+0x01E422	0x01E426	instrucao_remontada	continuação de $01E420
+0x01E426	0x01E428	instrucao_remontada	continuação de $01E422
+0x01E428	0x01E42A	instrucao_remontada	continuação de $01E426
+0x01E42A	0x01E42C	instrucao_remontada	continuação de $01E428
+0x01E42C	0x01E42E	instrucao_remontada	vetor de Script Manager no campo $01E372, instalado em $021A48–$021A5C
+0x01E42E	0x01E430	instrucao_remontada	continuação de $01E42C
+0x01E430	0x01E434	instrucao_remontada	continuação de $01E42E
+0x01E434	0x01E436	instrucao_remontada	continuação de $01E430
+0x01E436	0x01E43A	instrucao_remontada	continuação de $01E434
+0x01E43A	0x01E43C	instrucao_remontada	continuação de $01E436
+0x01E49E	0x01E4A2	instrucao_remontada	vetor de Script Manager no campo $01E370, instalado em $021A48–$021A5C
+0x01E4A2	0x01E4A4	instrucao_remontada	continuação de $01E49E
+0x01E4A4	0x01E4A8	instrucao_remontada	continuação de $01E4A2
+0x01E4A8	0x01E4AC	instrucao_remontada	continuação de $01E4A4
+0x01E4AC	0x01E4B0	instrucao_remontada	continuação de $01E4A8
+0x01E4B0	0x01E4B4	instrucao_remontada	continuação de $01E4AC
+0x01E4B4	0x01E4B6	instrucao_remontada	continuação de $01E4B0
+0x01E4B6	0x01E4B8	instrucao_remontada	continuação de $01E4B4
+0x01E4B8	0x01E4BA	trap_line_a	continuação de $01E4B6
+0x01E4BA	0x01E4BE	instrucao_remontada	continuação de $01E4B8
+0x01E4BE	0x01E4C0	instrucao_remontada	continuação de $01E4BA
+0x01E4C0	0x01E4C2	instrucao_remontada	destino direto de $01E4B4
+0x01E4C2	0x01E4C6	instrucao_remontada	continuação de $01E4C0
+0x01E4C6	0x01E4CA	instrucao_remontada	continuação de $01E4C2
+0x01E4CA	0x01E4D0	instrucao_remontada	continuação de $01E4C6
+0x01E4D0	0x01E4D2	trap_line_a	continuação de $01E4CA
+0x01E4D2	0x01E4D4	instrucao_remontada	continuação de $01E4D0
+0x01E4D4	0x01E4D6	instrucao_remontada	continuação de $01E4D2
+0x01E4D6	0x01E4D8	instrucao_remontada	continuação de $01E4D4
+0x01E4D8	0x01E4DE	instrucao_remontada	continuação de $01E4D6
+0x01E4DE	0x01E4E0	instrucao_remontada	continuação de $01E4D8
+0x01E4E0	0x01E4E2	trap_line_a	continuação de $01E4DE
+0x01E4E2	0x01E4E4	instrucao_remontada	continuação de $01E4E0
+0x01E4E4	0x01E4E6	instrucao_remontada	continuação de $01E4E2
+0x01E4E6	0x01E4EA	instrucao_remontada	continuação de $01E4E4
+0x01E4EA	0x01E4EC	instrucao_remontada	continuação de $01E4E6
+0x01E4EC	0x01E4EE	instrucao_remontada	continuação de $01E4EA
+0x01E4EE	0x01E4F0	trap_line_a	continuação de $01E4EC
+0x01E4F0	0x01E4F4	instrucao_remontada	destino direto de $01E4D4
+0x01E4F4	0x01E4F8	instrucao_remontada	continuação de $01E4F0
+0x01E4F8	0x01E4FA	instrucao_remontada	continuação de $01E4F4
+0x01E4FA	0x01E4FC	instrucao_remontada	continuação de $01E4F8
+0x01E4FC	0x01E4FE	instrucao_remontada	continuação de $01E4FA
+0x01E4FE	0x01E502	instrucao_remontada	continuação de $01E4FC
+0x01E502	0x01E504	instrucao_remontada	continuação de $01E4FE
+0x01E504	0x01E506	instrucao_remontada	continuação de $01E502
+0x01E506	0x01E50A	instrucao_remontada	continuação de $01E504
+0x01E50A	0x01E50C	instrucao_remontada	continuação de $01E506
+0x01E50C	0x01E50E	instrucao_remontada	continuação de $01E50A
+0x01E50E	0x01E510	instrucao_remontada	continuação de $01E50C
+0x01E510	0x01E514	instrucao_remontada	continuação de $01E50E
+0x01E514	0x01E516	instrucao_remontada	continuação de $01E510
+0x01E516	0x01E518	instrucao_remontada	continuação de $01E514
+0x01E518	0x01E51C	instrucao_remontada	destino direto de $01E50E
+0x01E51C	0x01E51E	instrucao_remontada	destino direto de $01E504
+0x01E51E	0x01E520	instrucao_remontada	continuação de $01E51C
+0x01E520	0x01E524	instrucao_remontada	continuação de $01E51E
+0x01E524	0x01E526	instrucao_remontada	continuação de $01E520
+0x01E526	0x01E528	instrucao_remontada	continuação de $01E524
+0x01E528	0x01E52C	instrucao_remontada	continuação de $01E526
+0x01E52C	0x01E52E	instrucao_remontada	continuação de $01E528
+0x01E52E	0x01E530	instrucao_remontada	continuação de $01E52C
+0x01E530	0x01E534	instrucao_remontada	destino direto de $01E4FC
+0x01E534	0x01E536	instrucao_remontada	continuação de $01E530
+0x01E536	0x01E53A	instrucao_remontada	continuação de $01E534
+0x01E53A	0x01E53C	instrucao_remontada	continuação de $01E536
+0x01E53C	0x01E53E	instrucao_remontada	continuação de $01E53A
+0x01E53E	0x01E540	instrucao_remontada	destino direto de $01E53A
+0x01E540	0x01E542	instrucao_remontada	continuação de $01E53E
+0x01E542	0x01E546	instrucao_remontada	continuação de $01E540
+0x01E546	0x01E548	instrucao_remontada	continuação de $01E542
+0x01E548	0x01E54A	instrucao_remontada	continuação de $01E546
+0x01E54A	0x01E54E	instrucao_remontada	continuação de $01E548
+0x01E54E	0x01E550	instrucao_remontada	continuação de $01E54A
+0x01E550	0x01E554	instrucao_remontada	continuação de $01E54E
+0x01E554	0x01E558	instrucao_remontada	continuação de $01E550
+0x01E558	0x01E55C	instrucao_remontada	continuação de $01E554
+0x01E55C	0x01E560	instrucao_remontada	continuação de $01E558
+0x01E560	0x01E564	instrucao_remontada	continuação de $01E55C
+0x01E564	0x01E568	instrucao_remontada	continuação de $01E560
+0x01E568	0x01E56A	instrucao_remontada	destino direto de $01E4AC
+0x01E56A	0x01E56E	instrucao_remontada	continuação de $01E568
+0x01E56E	0x01E572	instrucao_remontada	continuação de $01E56A
+0x01E572	0x01E576	instrucao_remontada	vetor de Script Manager no campo $01E374, instalado em $021A48–$021A5C
+0x01E576	0x01E578	instrucao_remontada	continuação de $01E572
+0x01E578	0x01E57C	instrucao_remontada	continuação de $01E576
+0x01E57C	0x01E580	instrucao_remontada	continuação de $01E578
+0x01E580	0x01E584	instrucao_remontada	continuação de $01E57C
+0x01E584	0x01E586	instrucao_remontada	continuação de $01E580
+0x01E586	0x01E58A	instrucao_remontada	continuação de $01E584
+0x01E58A	0x01E58C	instrucao_remontada	continuação de $01E586
+0x01E58C	0x01E58E	instrucao_remontada	continuação de $01E58A
+0x01E58E	0x01E590	instrucao_remontada	continuação de $01E58C
+0x01E590	0x01E594	instrucao_remontada	continuação de $01E58E
+0x01E594	0x01E596	instrucao_remontada	continuação de $01E590
+0x01E596	0x01E598	instrucao_remontada	continuação de $01E594
+0x01E598	0x01E59A	instrucao_remontada	continuação de $01E596
+0x01E59A	0x01E59C	instrucao_remontada	continuação de $01E598
+0x01E59C	0x01E59E	instrucao_remontada	continuação de $01E59A
+0x01E59E	0x01E5A0	instrucao_remontada	continuação de $01E59C
+0x01E5A0	0x01E5A2	instrucao_remontada	destino direto de $01E598
+0x01E5A2	0x01E5A4	instrucao_remontada	continuação de $01E5A0
+0x01E5A4	0x01E5A6	instrucao_remontada	destino direto de $01E59A
+0x01E5A6	0x01E5AA	instrucao_remontada	destino direto de $01E584
+0x01E5AA	0x01E5AE	instrucao_remontada	continuação de $01E5A6
+0x01E5AE	0x01E5B2	instrucao_remontada	continuação de $01E5AA
+0x01E5B2	0x01E5B6	instrucao_remontada	vetor de Script Manager no campo $01E376, instalado em $021A48–$021A5C
+0x01E5B6	0x01E5BC	instrucao_remontada	continuação de $01E5B2
+0x01E5BC	0x01E5C0	instrucao_remontada	continuação de $01E5B6
+0x01E5C0	0x01E5C4	instrucao_remontada	continuação de $01E5BC
+0x01E5C4	0x01E5C8	instrucao_remontada	continuação de $01E5C0
+0x01E5C8	0x01E5CA	instrucao_remontada	continuação de $01E5C4
+0x01E5CA	0x01E5CE	instrucao_remontada	continuação de $01E5C8
+0x01E5CE	0x01E5D2	instrucao_remontada	continuação de $01E5CA
+0x01E5D2	0x01E5D4	instrucao_remontada	continuação de $01E5CE
+0x01E5D4	0x01E5D6	instrucao_remontada	continuação de $01E5D2
+0x01E5D6	0x01E5D8	instrucao_remontada	continuação de $01E5D4
+0x01E5D8	0x01E5DC	instrucao_remontada	continuação de $01E5D6
+0x01E5DC	0x01E5DE	instrucao_remontada	continuação de $01E5D8
+0x01E5DE	0x01E5E2	instrucao_remontada	continuação de $01E5DC
+0x01E5E2	0x01E5E4	instrucao_remontada	continuação de $01E5DE
+0x01E5E4	0x01E5E6	instrucao_remontada	continuação de $01E5E2
+0x01E5E6	0x01E5E8	instrucao_remontada	continuação de $01E5E4
+0x01E5E8	0x01E5EA	instrucao_remontada	continuação de $01E5E6
+0x01E5EA	0x01E5EC	instrucao_remontada	continuação de $01E5E8
+0x01E5EC	0x01E5EE	instrucao_remontada	destino direto de $01E5E4
+0x01E5EE	0x01E5F0	instrucao_remontada	continuação de $01E5EC
+0x01E5F0	0x01E5F2	instrucao_remontada	destino direto de $01E5E6
+0x01E5F2	0x01E5F6	instrucao_remontada	destino direto de $01E5EE
+0x01E5F6	0x01E5FA	instrucao_remontada	destino direto de $01E5C8
+0x01E5FA	0x01E5FE	instrucao_remontada	continuação de $01E5F6
+0x01E5FE	0x01E622	tabela	pares de deslocamento e largura lidos em $01E58E/$01E594 e $01E5D6/$01E5DC
+0x01E622	0x01E626	instrucao_remontada	vetor de Script Manager no campo $01E378, instalado em $021A48–$021A5C
+0x01E626	0x01E62A	instrucao_remontada	continuação de $01E622
+0x01E62A	0x01E62E	instrucao_remontada	continuação de $01E626
+0x01E62E	0x01E630	instrucao_remontada	continuação de $01E62A
+0x01E630	0x01E634	instrucao_remontada	continuação de $01E62E
+0x01E634	0x01E636	instrucao_remontada	continuação de $01E630
+0x01E636	0x01E63A	instrucao_remontada	continuação de $01E634
+0x01E63A	0x01E63C	instrucao_remontada	continuação de $01E636
+0x01E63C	0x01E63E	instrucao_remontada	continuação de $01E63A
+0x01E63E	0x01E642	instrucao_remontada	continuação de $01E63C
+0x01E642	0x01E644	instrucao_remontada	continuação de $01E63E
+0x01E644	0x01E648	instrucao_remontada	continuação de $01E642
+0x01E648	0x01E64A	instrucao_remontada	continuação de $01E644
+0x01E64A	0x01E64E	instrucao_remontada	continuação de $01E648
+0x01E64E	0x01E650	instrucao_remontada	continuação de $01E64A
+0x01E650	0x01E652	instrucao_remontada	continuação de $01E64E
+0x01E652	0x01E654	instrucao_remontada	destino direto de $01E62E
+0x01E654	0x01E656	instrucao_remontada	continuação de $01E652
+0x01E656	0x01E65A	instrucao_remontada	destino direto de $01E648
+0x01E65A	0x01E65C	instrucao_remontada	continuação de $01E656
+0x01E65C	0x01E660	instrucao_remontada	continuação de $01E65A
+0x01E660	0x01E662	instrucao_remontada	continuação de $01E65C
+0x01E662	0x01E666	instrucao_remontada	destino direto de $01E65A
+0x01E666	0x01E668	instrucao_remontada	continuação de $01E662
+0x01E668	0x01E66C	instrucao_remontada	continuação de $01E666
+0x01E66C	0x01E66E	instrucao_remontada	continuação de $01E668
+0x01E66E	0x01E670	instrucao_remontada	continuação de $01E66C
+0x01E670	0x01E672	instrucao_remontada	continuação de $01E66E
+0x01E672	0x01E676	instrucao_remontada	continuação de $01E670
+0x01E676	0x01E678	instrucao_remontada	continuação de $01E672
+0x01E678	0x01E67A	instrucao_remontada	continuação de $01E676
+0x01E67A	0x01E67C	instrucao_remontada	continuação de $01E678
+0x01E67C	0x01E67E	instrucao_remontada	continuação de $01E67A
+0x01E67E	0x01E680	instrucao_remontada	continuação de $01E67C
+0x01E680	0x01E682	instrucao_remontada	continuação de $01E67E
+0x01E682	0x01E684	instrucao_remontada	continuação de $01E680
+0x01E684	0x01E686	instrucao_remontada	destino direto de $01E67C
+0x01E686	0x01E688	instrucao_remontada	continuação de $01E684
+0x01E688	0x01E68A	instrucao_remontada	destino direto de $01E67E
+0x01E68A	0x01E68E	instrucao_remontada	destino direto de $01E654
+0x01E68E	0x01E692	instrucao_remontada	continuação de $01E68A
+0x01E692	0x01E696	instrucao_remontada	continuação de $01E68E
+0x01E696	0x01E69A	instrucao_remontada	vetor de Script Manager no campo $01E37A, instalado em $021A48–$021A5C
+0x01E69A	0x01E69E	instrucao_remontada	continuação de $01E696
+0x01E69E	0x01E6A2	instrucao_remontada	continuação de $01E69A
+0x01E6A2	0x01E6A4	instrucao_remontada	continuação de $01E69E
+0x01E6A4	0x01E6A8	instrucao_remontada	continuação de $01E6A2
+0x01E6A8	0x01E6AA	instrucao_remontada	continuação de $01E6A4
+0x01E6AA	0x01E6AE	instrucao_remontada	continuação de $01E6A8
+0x01E6AE	0x01E6B0	instrucao_remontada	continuação de $01E6AA
+0x01E6B0	0x01E6B2	instrucao_remontada	continuação de $01E6AE
+0x01E6B2	0x01E6B6	instrucao_remontada	continuação de $01E6B0
+0x01E6B6	0x01E6B8	instrucao_remontada	continuação de $01E6B2
+0x01E6B8	0x01E6BC	instrucao_remontada	continuação de $01E6B6
+0x01E6BC	0x01E6BE	instrucao_remontada	continuação de $01E6B8
+0x01E6BE	0x01E6C2	instrucao_remontada	continuação de $01E6BC
+0x01E6C2	0x01E6C4	instrucao_remontada	continuação de $01E6BE
+0x01E6C4	0x01E6C6	instrucao_remontada	continuação de $01E6C2
+0x01E6C6	0x01E6CA	instrucao_remontada	destino direto de $01E6BC
+0x01E6CA	0x01E6CC	instrucao_remontada	continuação de $01E6C6
+0x01E6CC	0x01E6D0	instrucao_remontada	continuação de $01E6CA
+0x01E6D0	0x01E6D2	instrucao_remontada	continuação de $01E6CC
+0x01E6D2	0x01E6D6	instrucao_remontada	destino direto de $01E6CA
+0x01E6D6	0x01E6D8	instrucao_remontada	continuação de $01E6D2
+0x01E6D8	0x01E6DC	instrucao_remontada	continuação de $01E6D6
+0x01E6DC	0x01E6E0	instrucao_remontada	continuação de $01E6D8
+0x01E6E0	0x01E6E2	instrucao_remontada	continuação de $01E6DC
+0x01E6E2	0x01E6E4	instrucao_remontada	continuação de $01E6E0
+0x01E6E4	0x01E6E6	instrucao_remontada	continuação de $01E6E2
+0x01E6E6	0x01E6EA	instrucao_remontada	continuação de $01E6E4
+0x01E6EA	0x01E6EC	instrucao_remontada	continuação de $01E6E6
+0x01E6EC	0x01E6F0	instrucao_remontada	continuação de $01E6EA
+0x01E6F0	0x01E6F2	instrucao_remontada	continuação de $01E6EC
+0x01E6F2	0x01E6F4	instrucao_remontada	continuação de $01E6F0
+0x01E6F4	0x01E6F6	instrucao_remontada	continuação de $01E6F2
+0x01E6F6	0x01E6F8	instrucao_remontada	continuação de $01E6F4
+0x01E6F8	0x01E6FA	instrucao_remontada	continuação de $01E6F6
+0x01E6FA	0x01E6FC	instrucao_remontada	destino direto de $01E6F2
+0x01E6FC	0x01E6FE	instrucao_remontada	continuação de $01E6FA
+0x01E6FE	0x01E700	instrucao_remontada	destino direto de $01E6F4
+0x01E700	0x01E702	instrucao_remontada	destino direto de $01E6FC
+0x01E702	0x01E706	instrucao_remontada	destino direto de $01E712
+0x01E706	0x01E70A	instrucao_remontada	continuação de $01E702
+0x01E70A	0x01E70E	instrucao_remontada	continuação de $01E706
+0x01E70E	0x01E712	instrucao_remontada	destino direto de $01E6A2
+0x01E712	0x01E714	instrucao_remontada	continuação de $01E70E
+0x01E714	0x01E716	instrucao_remontada	destino direto de $01E6D6
+0x01E716	0x01E718	instrucao_remontada	continuação de $01E714
+0x01E718	0x01E746	tabela	pares de deslocamento e largura lidos em $01E670/$01E676 e $01E6E4/$01E6EA
+0x01E746	0x01E750	zeros	dez bytes nulos antes de MONTHSTARTS

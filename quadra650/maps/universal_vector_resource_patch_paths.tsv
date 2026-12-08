@@ -1,0 +1,21 @@
+start	end_exclusive	classification	evidence
+0x0049FA	0x0049FC	instrucao_remontada	BRA.W em $002E42 entra em UNIVERSAL_PATCH_VECTOR
+0x0049FC	0x004A00	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A00	0x004A02	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A02	0x004A04	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A04	0x004A06	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A06	0x004A08	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A08	0x004A0A	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A0A	0x004A0E	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A0E	0x004A10	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A10	0x004A12	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A12	0x004A16	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A16	0x004A18	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A18	0x004A1C	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A1C	0x004A20	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A20	0x004A24	instrucao_remontada	LEA em $004A18 instala continuação em A6, consumida por GETHARDWAREINFO
+0x004A24	0x004A26	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A26	0x004A2A	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A2A	0x004A2E	instrucao_remontada	continuação ou desvio local a partir de UNIVERSAL_PATCH_VECTOR
+0x004A2E	0x004A32	instrucao_remontada	LEA em $004A26 instala continuação em A6, consumida por INITVIAS
+0x0A09E4	0x0A0A1C	instrucao_sem_entrada_confirmada	prólogo/epílogo coerentes com chamada a RESIZEMAP em $0A0A00 e _BLOCKMOVE em $0A0A14; RTS em $0A09E2 precede o bloco, sem destino de entrada demonstrado

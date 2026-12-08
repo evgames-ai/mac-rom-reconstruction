@@ -1,0 +1,9 @@
+start	end_exclusive	classification	evidence
+0x051E04	0x051E0E	estrutura	Argumento de GetNamedResource preparado em $051DBE–$051DC8; nome Pascal precedido por um byte $07
+0x051E9A	0x051EAE	tabela	Cinco pares incremento/seletor lidos por $051EB8–$051EC8 e $051ED8–$051EE8
+0x05229A	0x0522A4	string	Nome Pascal .ATBOOT referido em $0521BE e armazenado no bloco passado em $0521CA
+0x051D8B	0x051D8E	estrutura	Três bytes contíguos entre nome Pascal e vetor Open; semântica desconhecida
+0x05247E	0x052482	instrucao_remontada	Prólogo de convenção de pilha igual aos wrappers vizinhos em $052496 e $0524A2; chamador não localizado
+0x052482	0x052484	trap_line_a	Trap Line A no corpo do wrapper
+0x052484	0x05248A	instrucao_remontada	Escreve resultado e cai no epílogo comum $05248A
+0x052492	0x052496	instrucao_remontada	Inicializa D0 e salta para a escrita em MemErr no epílogo; chamador não localizado

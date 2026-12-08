@@ -1,0 +1,161 @@
+dispatch	kind	bound_or_definition	selector	pc_base	entry	first_target	target_after_stub	symbol	evidence
+0x0001BC	constante no caminho local	0x0001B6		0x0001B6		0x009F4C	0x009F4C	DISABLEINTSOURCES	LEA/MOVEA absoluto imediatamente anterior
+0x0001C6	constante no caminho local	0x0001C0		0x0001C0		0x009E56	0x009E56	INITINTHANDLER	LEA/MOVEA absoluto imediatamente anterior
+0x0001D0	constante no caminho local	0x0001CA		0x0001CA		0x009A96	0x009A96	INITDISPATCHER	LEA/MOVEA absoluto imediatamente anterior
+0x000206	constante no caminho local	0x000200		0x000200		0x01CC60	0x01CC60	NMINIT	LEA/MOVEA absoluto imediatamente anterior
+0x000210	constante no caminho local	0x00020A		0x00020A		0x00B0C6	0x00B0C6	INITTIMEMGR	LEA/MOVEA absoluto imediatamente anterior
+0x00021E	constante no caminho local	0x000218		0x000218		0x001210	0x001210	INITSLOTS	LEA/MOVEA absoluto imediatamente anterior
+0x00022C	constante no caminho local	0x000226		0x000226		0x0154C4	0x0154C4	ENABLEONESECINTS	LEA/MOVEA absoluto imediatamente anterior
+0x000236	constante no caminho local	0x000230		0x000230		0x04BF70	0x04BF70	ENABLEPARITYPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x000276	constante no caminho local	0x000270		0x000270		0x00999E	0x00999E	INITQUEUE	LEA/MOVEA absoluto imediatamente anterior
+0x000280	constante no caminho local	0x00027A		0x00027A		0x009490	0x009490	INITSCSIMGR,SCSIINIT	LEA/MOVEA absoluto imediatamente anterior
+0x0002A4	constante no caminho local	0x00029E		0x00029E		0x0B6F98	0x0B6F98	INITCRSRDEV	LEA/MOVEA absoluto imediatamente anterior
+0x0002B2	constante no caminho local	0x0002AC		0x0002AC		0x01693C	0x01693C	INITGESTALT	LEA/MOVEA absoluto imediatamente anterior
+0x0002BC	constante no caminho local	0x0002B6		0x0002B6		0x0854AC	0x0854AC	ECLIPSEEGRETPATCHES	LEA/MOVEA absoluto imediatamente anterior
+0x0002C6	constante no caminho local	0x0002C0		0x0002C0		0x021F6E	0x021F6E	TEGLOBALINIT	LEA/MOVEA absoluto imediatamente anterior
+0x0002F4	constante no caminho local	0x0002EE		0x0002EE		0x009FC6	0x009FC6	ENABLESLOTINTS	LEA/MOVEA absoluto imediatamente anterior
+0x00031E	constante no caminho local	0x000318		0x000318		0x04C008	0x04C008	SOUNDINITPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x000672	constante no caminho local	0x00066C		0x00066C		0x00999E	0x00999E	INITQUEUE	LEA/MOVEA absoluto imediatamente anterior
+0x0008E6	constante no caminho local	0x0008E0		0x0008E0		0x047082	0x047082	STARTTEST1	LEA/MOVEA absoluto imediatamente anterior
+0x001102	constante no caminho local	0x0010FC		0x0010FC		0x009FEE	0x009FEE	ENABLESWIMIOPINTS	LEA/MOVEA absoluto imediatamente anterior
+0x0011C2	constante no caminho local	0x0011BC		0x0011BC		0x00CC60	0x00CC60	INITMEMVECT	LEA/MOVEA absoluto imediatamente anterior
+0x0011FA	constante no caminho local	0x0011F4		0x0011F4		0x00999E	0x00999E	INITQUEUE	LEA/MOVEA absoluto imediatamente anterior
+0x001216	constante no caminho local	0x001210		0x001210		0x006F94	0x006F94	INITSDTBL	LEA/MOVEA absoluto imediatamente anterior
+0x001220	constante no caminho local	0x00121A		0x00121A		0x00A350	0x00A350	INITVBLQS	LEA/MOVEA absoluto imediatamente anterior
+0x001246	constante no caminho local	0x001240		0x001240		0x00F334	0x00F334	DOEJECT,VDOEJECT	LEA/MOVEA absoluto imediatamente anterior
+0x0012BA	constante no caminho local	0x0012B4		0x0012B4		0x0147C4	0x0147C4	INITEGRETALT	LEA/MOVEA absoluto imediatamente anterior
+0x001306	constante no caminho local	0x001300		0x001300		0x0814F2	0x0814F2	INITMMU	LEA/MOVEA absoluto imediatamente anterior
+0x0014A0	constante no caminho local	0x00149A		0x00149A		0x0071F0	0x0071F0	SCSIBOOTS,SCSILOAD	LEA/MOVEA absoluto imediatamente anterior
+0x00157A	constante no caminho local	0x001574		0x001574		0x0071F0	0x0071F0	SCSIBOOTS,SCSILOAD	LEA/MOVEA absoluto imediatamente anterior
+0x001EBA	constante no caminho local	0x001EB4		0x001EB4		0x00A7B0	0x00A7B0	INITADBDRVR	LEA/MOVEA absoluto imediatamente anterior
+0x002474	constante no caminho local	0x00246E		0x00246E		0x0B9874	0x0B9874	TMRESTART	LEA/MOVEA absoluto imediatamente anterior
+0x002826	constante no caminho local	0x002820		0x002820		0x002310	0x002310	CRITERR	LEA/MOVEA absoluto imediatamente anterior
+0x004274	constante no caminho local	0x00426E		0x00426E		0x002F34	0x002F34	GETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x00441A	constante no caminho local	0x004414		0x004414		0x009F4C	0x009F4C	DISABLEINTSOURCES	LEA/MOVEA absoluto imediatamente anterior
+0x005452	tabela relativa	0x005448	0	0x005430	0x005430	0x00545E	0x00545E		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	1	0x005430	0x005432	0x00547C	0x00547C		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	2	0x005430	0x005434	0x00548C	0x00548C		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	3	0x005430	0x005436	0x0054AA	0x0054AA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	4	0x005430	0x005438	0x0054BA	0x0054BA	ENABLEEXTCACHE	comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	5	0x005430	0x00543A	0x0054F4	0x0054F4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	6	0x005430	0x00543C	0x00550E	0x00550E		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	7	0x005430	0x00543E	0x005430	0x005430	HWPRIVPROC	comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	8	0x005430	0x005440	0x005464	0x005464		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	9	0x005430	0x005442	0x005486	0x005486		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005452	tabela relativa	0x005448	10	0x005430	0x005444	0x0056F4	0x0056F4	WAITFORSCSIDEVSNUB	comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	0	0x005520	0x005520	0x00554E	0x00554E		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	1	0x005520	0x005522	0x005552	0x005552		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	2	0x005520	0x005524	0x005556	0x005556		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	3	0x005520	0x005526	0x00555C	0x00555C		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	4	0x005520	0x005528	0x005562	0x005562		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	5	0x005520	0x00552A	0x005568	0x005568		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	6	0x005520	0x00552C	0x0056E8	0x0056E8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x005542	tabela relativa	0x005538	7	0x005520	0x00552E	0x0056EE	0x0056EE		comparação sem sinal e desvio de rejeição pulam o despacho
+0x00624E	constante no caminho local	0x006248		0x006248		0x08BDF2	0x08BDF2	SLOTPRIMARYINITPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x006CEA	constante no caminho local	0x006CE4		0x006CE4		0x04C1D6	0x04C1D6	SLOTBUSEXCPTNPTCH	LEA/MOVEA absoluto imediatamente anterior
+0x0075D0	entrada de código indexada	0x0075CA	0	0x0075D4	0x0075D4	0x0075D4	0x0075D4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	1	0x0075D4	0x0075D6	0x0075D6	0x0075D6		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	2	0x0075D4	0x0075D8	0x0075D8	0x0075D8		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	3	0x0075D4	0x0075DA	0x0075DA	0x0075DA		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	4	0x0075D4	0x0075DC	0x0075DC	0x0075DC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	5	0x0075D4	0x0075DE	0x0075DE	0x0075DE		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	6	0x0075D4	0x0075E0	0x0075E0	0x0075E0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	7	0x0075D4	0x0075E2	0x0075E2	0x0075E2		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0075D0	entrada de código indexada	0x0075CA	8	0x0075D4	0x0075E4	0x0075E4	0x0075E4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x009E26	constante no caminho local	0x009E20		0x009E20		0x015454	0x015454	POWEROFFPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x00B4BC	constante no caminho local	0x00B4B6		0x00B4B6		0x01E298	0x01E298	SMGRPOSTMUNGING	LEA/MOVEA absoluto imediatamente anterior
+0x00B756	constante no caminho local	0x00B750		0x00B750		0x04BFE2	0x04BFE2	OPENPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x00CE58	constante no caminho local	0x00CE52		0x00CE52		0x01CDA0	0x01CDA0	FLUSHAPPLNM	LEA/MOVEA absoluto imediatamente anterior
+0x00EE0E	constante no caminho local	0x00EE08		0x00EE08		0x04C148	0x04C148	SHUTRESTARTANNEX	LEA/MOVEA absoluto imediatamente anterior
+0x00F21E	constante no caminho local	0x00F218		0x00F218		0x0027C0	0x0027C0	ALLOCFAKERGNS	LEA/MOVEA absoluto imediatamente anterior
+0x0154AC	constante no caminho local	0x0154A6		0x0154A6		0x009E2A	0x009E2A	POWEROFFCONT	LEA/MOVEA absoluto imediatamente anterior
+0x02645C	constante no caminho local	0x026456		0x026456		0x01E21C	0x01E21C	SMGRINITFONTS	LEA/MOVEA absoluto imediatamente anterior
+0x03FA66	entrada de código indexada	0x03FA60	0	0x03FA6A	0x03FA6A	0x03FA6A	0x03FAE0	NEWGWORLD	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	1	0x03FA6A	0x03FA6E	0x03FA6E	0x040AF0	LOCKPIXELS	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	2	0x03FA6A	0x03FA72	0x03FA72	0x040B30	UNLOCKPIXELS	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	3	0x03FA6A	0x03FA76	0x03FA76	0x040090	UPDATEGWORLD	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	4	0x03FA6A	0x03FA7A	0x03FA7A	0x03FFF0	DISPOSEGWORLD	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	5	0x03FA6A	0x03FA7E	0x03FA7E	0x03FF90	GETGWORLD	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	6	0x03FA6A	0x03FA82	0x03FA82	0x03FFB0	SETGWORLD	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	7	0x03FA6A	0x03FA86	0x03FA86	0x040B80	CTABCHANGED	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	8	0x03FA6A	0x03FA8A	0x03FA8A	0x040B70	PIXPATCHANGED	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	9	0x03FA6A	0x03FA8E	0x03FA8E	0x040B60	PORTCHANGED	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	10	0x03FA6A	0x03FA92	0x03FA92	0x040BA0	GDEVICECHANGED	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	11	0x03FA6A	0x03FA96	0x03FA96	0x040BB0	ALLOWPURGEPIXELS	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	12	0x03FA6A	0x03FA9A	0x03FA9A	0x040BD0	NOPURGEPIXELS	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	13	0x03FA6A	0x03FA9E	0x03FA9E	0x040BF0	GETPIXELSSTATE	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	14	0x03FA6A	0x03FAA2	0x03FAA2	0x040C20	SETPIXELSSTATE	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	15	0x03FA6A	0x03FAA6	0x03FAA6	0x040C80	GETPIXBASEADDR	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	16	0x03FA6A	0x03FAAA	0x03FAAA	0x040CD0	NEWSCREENBUFFER	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	17	0x03FA6A	0x03FAAE	0x03FAAE	0x040EB0	DISPOSESCREENBUFFER	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	18	0x03FA6A	0x03FAB2	0x03FAB2	0x040060	GETGWORLDDEVICE	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	19	0x03FA6A	0x03FAB6	0x03FAB6	0x040AE0	QDDONE	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	20	0x03FA6A	0x03FABA	0x03FABA	0x040EE0	OFFSCREENVERSION	comparação sem sinal e desvio de rejeição pulam o despacho
+0x03FA66	entrada de código indexada	0x03FA60	21	0x03FA6A	0x03FABE	0x03FABE	0x040CD4	NEWTEMPSCREENBUFFER	comparação sem sinal e desvio de rejeição pulam o despacho
+0x045C2A	constante no caminho local	0x045C24		0x045C24		0x007058	0x007058	ORIGERRORBEEP1	LEA/MOVEA absoluto imediatamente anterior
+0x045C3C	constante no caminho local	0x045C36		0x045C36		0x00705E	0x00705E	ORIGERRORBEEP2	LEA/MOVEA absoluto imediatamente anterior
+0x045C4E	constante no caminho local	0x045C48		0x045C48		0x007064	0x007064	ORIGERRORBEEP3	LEA/MOVEA absoluto imediatamente anterior
+0x045C60	constante no caminho local	0x045C5A		0x045C5A		0x00706A	0x00706A	ORIGERRORBEEP4	LEA/MOVEA absoluto imediatamente anterior
+0x047572	constante no caminho local	0x04756C		0x04756C		0x002F34	0x002F34	GETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x04997E	constante no caminho local	0x049978		0x049978		0x0BA1EC	0x0BA1EC	TM_WAIT	LEA/MOVEA absoluto imediatamente anterior
+0x049A6A	constante no caminho local	0x049A64		0x049A64		0x0BA1EC	0x0BA1EC	TM_WAIT	LEA/MOVEA absoluto imediatamente anterior
+0x049E98	constante no caminho local	0x049E92		0x049E92		0x014CC8	0x014CC8	SENDEGRETCMD	LEA/MOVEA absoluto imediatamente anterior
+0x049F6C	constante no caminho local	0x049F66		0x049F66		0x014CC8	0x014CC8	SENDEGRETCMD	LEA/MOVEA absoluto imediatamente anterior
+0x04BF76	constante no caminho local	0x04BF70		0x04BF70		0x009F9A	0x009F9A	ENABLE60HZINTS	LEA/MOVEA absoluto imediatamente anterior
+0x04BF80	constante no caminho local	0x04BF7A		0x04BF7A		0x00A182	0x00A182	ENABLEPARITYINTS	LEA/MOVEA absoluto imediatamente anterior
+0x04BFFA	constante no caminho local	0x04BFF4		0x04BFF4		0x00B75C	0x00B75C	OPENPATCHRTN	LEA/MOVEA absoluto imediatamente anterior
+0x04C004	constante no caminho local	0x04BFFE		0x04BFFE		0x00B760	0x00B760	OPENPATCHRTN1	LEA/MOVEA absoluto imediatamente anterior
+0x04C012	constante no caminho local	0x04C00C		0x04C00C		0x0421E0	0x0421E0	INITGLOBALS	LEA/MOVEA absoluto imediatamente anterior
+0x04C01C	constante no caminho local	0x04C016		0x04C016		0x043B40	0x043B40	INSTALLSOUNDINTHANDLER,SOUNDINTERRUPTS,SOUNDINTHANDLER	LEA/MOVEA absoluto imediatamente anterior
+0x04C026	constante no caminho local	0x04C020		0x04C020		0x043E50	0x043E50	INITSNDDISPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x04C030	constante no caminho local	0x04C02A		0x04C02A		0x043FD0	0x043FD0	INITMACEDISPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x04C076	constante no caminho local	0x04C070		0x04C070		0x000322	0x000322	SOUNDINITPATCHRTN	LEA/MOVEA absoluto imediatamente anterior
+0x04C1A4	constante no caminho local	0x04C19E		0x04C19E		0x00EE70	0x00EE70	CALLROUTINES	LEA/MOVEA absoluto imediatamente anterior
+0x0814EE	constante no caminho local	0x0814E8		0x0814E8		0x000026	0x000026	CRITICAL	LEA/MOVEA absoluto imediatamente anterior
+0x0888E2	tabela relativa	0x0888D8	0	0x0888B4	0x0888B4	0x088EE2	0x088EE2	L_088EE2	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	1	0x0888B4	0x0888B6	0x088902	0x088902	L_088902	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	2	0x0888B4	0x0888B8	0x088924	0x088924		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	3	0x0888B4	0x0888BA	0x088946	0x088946	IDLEMIND	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	4	0x0888B4	0x0888BC	0x088C1A	0x088C1A	L_088C1A	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	5	0x0888B4	0x0888BE	0x088C2E	0x088C2E	L_088C2E	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	6	0x0888B4	0x0888C0	0x088C4C	0x088C4C	L_088C4C	comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	7	0x0888B4	0x0888C2	0x088C64	0x088C64		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	8	0x0888B4	0x0888C4	0x088C7A	0x088C7A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	9	0x0888B4	0x0888C6	0x088C86	0x088C86		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	10	0x0888B4	0x0888C8	0x08A17A	0x08A17A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0888E2	tabela relativa	0x0888D8	11	0x0888B4	0x0888CA	0x089850	0x089850		comparação sem sinal e desvio de rejeição pulam o despacho
+0x08973C	constante no caminho local	0x089736		0x089736		0x00AA84	0x00AA84	RSETKMAP	LEA/MOVEA absoluto imediatamente anterior
+0x08AC36	constante no caminho local	0x08AC30		0x08AC30		0x0B29C4	0x0B29C4	INITWALLYWORLD	LEA/MOVEA absoluto imediatamente anterior
+0x08AFB6	constante no caminho local	0x08AFB0		0x08AFB0		0x00008C	0x00008C	STARTBOOT	LEA/MOVEA absoluto imediatamente anterior
+0x08C41E	constante no caminho local	0x08C418		0x08C418		0x014CC8	0x014CC8	SENDEGRETCMD	LEA/MOVEA absoluto imediatamente anterior
+0x0965A8	tabela relativa	0x09659C	0	0x0965AC	0x0965AC	0x0965DC	0x0965DC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	1	0x0965AC	0x0965AE	0x0965D4	0x0965D4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	2	0x0965AC	0x0965B0	0x0965C4	0x0965C4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	3	0x0965AC	0x0965B2	0x0965CC	0x0965CC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	4	0x0965AC	0x0965B4	0x0965E4	0x0965E4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	5	0x0965AC	0x0965B6	0x0965D4	0x0965D4		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	6	0x0965AC	0x0965B8	0x0965BC	0x0965BC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0965A8	tabela relativa	0x09659C	7	0x0965AC	0x0965BA	0x0965CC	0x0965CC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	0	0x09676C	0x09676C	0x09678C	0x09678C		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	1	0x09676C	0x09676E	0x096784	0x096784		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	2	0x09676C	0x096770	0x0967B2	0x0967B2		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	3	0x09676C	0x096772	0x096836	0x096836		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	4	0x09676C	0x096774	0x0969BC	0x0969BC		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	5	0x09676C	0x096776	0x096B1A	0x096B1A		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	6	0x09676C	0x096778	0x096BC0	0x096BC0		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	7	0x09676C	0x09677A	0x096BDE	0x096BDE		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	8	0x09676C	0x09677C	0x096C78	0x096C78		comparação sem sinal e desvio de rejeição pulam o despacho
+0x096768	tabela relativa	0x09675E	9	0x09676C	0x09677E	0x096C8C	0x096C8C		comparação sem sinal e desvio de rejeição pulam o despacho
+0x0A000E	constante no caminho local	0x0A0008		0x0A0008		0x002F34	0x002F34	GETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0A06E2	constante no caminho local	0x0A06DC		0x0A06DC		0x04BF86	0x04BF86	RSRCMGRPATCH	LEA/MOVEA absoluto imediatamente anterior
+0x0A074E	constante no caminho local	0x0A0748		0x0A0748		0x01AC14	0x01AC14	ADDROMRSRC	LEA/MOVEA absoluto imediatamente anterior
+0x0B29D2	constante no caminho local	0x0B29CC		0x0B29CC		0x002F34	0x002F34	GETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0B345A	constante no caminho local	0x0B3454		0x0B3454		0x04B0D0	0x04B0D0	CLKWPOFF	LEA/MOVEA absoluto imediatamente anterior
+0x0B34A4	constante no caminho local	0x0B349E		0x0B349E		0x04B0BE	0x04B0BE	RDXBYTE	LEA/MOVEA absoluto imediatamente anterior
+0x0B6FE8	constante no caminho local	0x0B6FE2		0x0B6FE2		0x00A802	0x00A802	INITADB	LEA/MOVEA absoluto imediatamente anterior
+0x0B9892	constante no caminho local	0x0B988C		0x0B988C		0x047568	0x047568	JGETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0B9F12	constante no caminho local	0x0B9F0C		0x0B9F0C		0x047568	0x047568	JGETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0BA05C	constante no caminho local	0x0BA056		0x0BA056		0x047568	0x047568	JGETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0BAA1E	constante no caminho local	0x0BAA18		0x0BAA18		0x047568	0x047568	JGETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0BD27A	constante no caminho local	0x0BD274		0x0BD274		0x002F34	0x002F34	GETHARDWAREINFO	LEA/MOVEA absoluto imediatamente anterior
+0x0BD2CA	constante no caminho local	0x0BD2C4		0x0BD2C4		0x004266	0x004266	INITSNDNORAM	LEA/MOVEA absoluto imediatamente anterior

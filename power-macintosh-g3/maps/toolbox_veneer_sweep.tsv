@@ -1,0 +1,43 @@
+start	end_exclusive	classification	evidence
+0x0594EC	0x0594F5	string_pascal	PEA $0594A0 passa a cadeia Pascal à trap $AA5A em $0594AC.
+0x0594F5	0x059500	zeros_sem_funcao_confirmada	Zeros entre o nome da biblioteca e o ramo seguinte. Uso em aberto.
+0x0C6D9A	0x0C6D9E	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6DA4 em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6D9E	0x0C6DA4	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6DA4 em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6EB8	0x0C6EBC	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6EC2 em A6 e transfere para $0C6FC4. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6EBC	0x0C6EC2	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6EC2 em A6 e transfere para $0C6FC4. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6EC2	0x0C6EC6	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6ECC em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6EC6	0x0C6ECC	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6ECC em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6ECC	0x0C6ED0	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6ED6 em A6 e transfere para $0CDF0C. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C6ED0	0x0C6ED6	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C6ED6 em A6 e transfere para $0CDF0C. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C72A6	0x0C72BE	dados_estruturados	Oito repetições do mesmo padrão de três bytes, após JMP terminal. Leitor e semântica em aberto.
+0x0C7B00	0x0C7B04	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B0A em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B04	0x0C7B0A	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B0A em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B44	0x0C7B48	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B4E em A6 e transfere para $0CDF12. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B48	0x0C7B4E	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B4E em A6 e transfere para $0CDF12. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B56	0x0C7B5A	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B60 em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B5A	0x0C7B60	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B60 em A6 e transfere para $0C6FBA. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B68	0x0C7B6C	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B72 em A6 e transfere para $0CDF16. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C7B6C	0x0C7B72	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C7B72 em A6 e transfere para $0CDF16. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C85AA	0x0C85AC	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85AC	0x0C85AE	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85AE	0x0C85B0	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85B0	0x0C85B2	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85B2	0x0C85B4	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85B4	0x0C85B6	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85B6	0x0C85B8	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85B8	0x0C85BA	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85BA	0x0C85BC	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85BC	0x0C85BE	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85BE	0x0C85C0	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85C0	0x0C85C2	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C85C2	0x0C85C4	tabela	LEA em $0C8588 carrega a tabela, CMP em $0C858C limita D0 e ADDA em $0C8592 soma o deslocamento a $0C85AC.
+0x0C88A2	0x0C88A6	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C88AC em A6 e transfere para $0C92BC. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C88A6	0x0C88AC	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C88AC em A6 e transfere para $0C92BC. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C88AC	0x0C88B0	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C88B6 em A6 e transfere para $0C8508. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C88B0	0x0C88B6	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C88B6 em A6 e transfere para $0C8508. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C9A5E	0x0C9A62	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C9A68 em A6 e transfere para $0C9076. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0C9A62	0x0C9A68	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0C9A68 em A6 e transfere para $0C9076. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0CAA02	0x0CAA06	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0CAA0C em A6 e transfere para $0C851A. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0CAA06	0x0CAA0C	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0CAA0C em A6 e transfere para $0C851A. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0CAAFE	0x0CAB02	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0CAB08 em A6 e transfere para $0C851A. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.
+0x0CAB02	0x0CAB08	instrucao_sem_entrada_confirmada	Invólucro LEA/BRA.L fixa continuação $0CAB08 em A6 e transfere para $0C851A. As rotinas vizinhas exibem o mesmo padrão. Entrada externa em aberto.

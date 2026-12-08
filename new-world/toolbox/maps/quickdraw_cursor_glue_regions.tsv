@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x08D3E0	0x08D3F4	tabela	dez offsets publicados em RAM por $0009E8 e $0009F2
+0x08D44E	0x08D450	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D456	0x08D460	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D46E	0x08D470	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D476	0x08D480	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D484	0x08D490	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D496	0x08D4A0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4A4	0x08D4B0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4B6	0x08D4C0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4C4	0x08D4D0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4D6	0x08D4E0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4E4	0x08D4F0	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D4F6	0x08D500	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D504	0x08D510	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D516	0x08D520	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D524	0x08D530	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D536	0x08D540	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes
+0x08D548	0x08D550	padding	zeros entre trechos executáveis terminados por RTS, BRA ou JMP; próximo alvo alinhado em 16 bytes

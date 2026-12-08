@@ -1,0 +1,7 @@
+address	stage	evidence
+0x009B72	Chamador 68k	Lê [$0D18]+$02CA e, se preenchido, chama por A2 com D0=6.
+0x009E0E	Chamador 68k	Lê o mesmo campo, chama por A2 com D0=3 e termina com JMP (A1).
+0x1D1510	Publicação	O inicializador do módulo PEF PC Card grava o endereço do trampolim 68k alocado de 16 bytes em [$0D18]+$02CA.
+0x1E7E40	Relocação	O JSR do trampolim aponta para o RoutineDescriptor em TOC+$474. A relocação do campo de destino do descritor seleciona o vetor em data+$3A0.
+0x1D2180	Destino PowerPC	A relocação do vetor em data+$3A0 aponta para o código em $1D2180 e a palavra seguinte contém a TOC.
+0x1D168C	Finalização	O finalizador zera [$0D18]+$02CA.

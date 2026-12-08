@@ -1,0 +1,6 @@
+new_world_entry	table_entry	evidence
+0x072D96	0x072D8C	selector 0 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88
+0x072DB6	0x072D8E	selector 1 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88
+0x072DDA	0x072D90	selector 2 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88
+0x072E62	0x072D94	selector 4 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88
+0x072ECA	0x072D92	selector 3 via limit at 0x072D76, signed table at 0x072D8C, JMP at 0x072D88

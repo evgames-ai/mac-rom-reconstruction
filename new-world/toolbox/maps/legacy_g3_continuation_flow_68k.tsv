@@ -1,0 +1,27 @@
+instruction	destination	decoded_operand	status
+0x00C16A	0x00C174	selector 0 via PC-relative LEA loads continuation register; 116 exact bytes at G3 0x007C7C	novo destino
+0x00C17C	0x00C22A	bra.l $c22a	novo destino
+0x00C23E	0x00C244	selector 1 via PC-relative LEA loads continuation register; 96 exact bytes at G3 0x007D4C	novo destino
+0x00D218	0x00D21A	selector 3 via instruction sequence after previous terminal transfer; external entry unproved; 350 exact bytes at G3 0x008D2A	novo destino
+0x00D21A	0x00D36A	bsr.w $d36a	novo destino
+0x00D23E	0x00D24C	bne.b $d24c	novo destino
+0x00D246	0x00D23C	blt.b $d23c	novo destino
+0x00D248	0x00D378	bra.w $d378	destino já mapeado
+0x00D3E6	0x00D3E8	selector 4 via instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x008EF8	novo destino
+0x00D3E8	0x00D578	bsr.w $d578	novo destino
+0x00D3EC	0x00D42A	bmi.b $d42a	novo destino
+0x00D3EE	0x00D3CC	bsr.b $d3cc	destino já mapeado
+0x00D3F4	0x00D410	beq.b $d410	novo destino
+0x00D3FA	0x00D410	bge.b $d410	novo destino
+0x00D400	0x00D42A	bls.b $d42a	novo destino
+0x00D408	0x00D422	bgt.b $d422	novo destino
+0x00D40E	0x00D422	bra.b $d422	novo destino
+0x00D414	0x00D42A	bls.b $d42a	novo destino
+0x00D41C	0x00D422	bgt.b $d422	novo destino
+0x00D422	0x00D5AA	bsr.w $d5aa	destino já mapeado
+0x00D426	0x00D5B6	bsr.w $d5b6	destino já mapeado
+0x00F610	0x00F61A	selector 2 via PC-relative LEA loads continuation register; 104 exact bytes at G3 0x00B1FA	novo destino
+0x00F61E	0x00F81A	bra.l $f81a	destino já mapeado
+0x00FBA8	0x00FBAE	selector 5 via instruction sequence after previous terminal transfer; external entry unproved; 160 exact bytes at G3 0x00B78E	novo destino
+0x00FBBE	0x00FBF4	bne.b $fbf4	novo destino
+0x00FBD0	0x00FBCE	dbra d0, $fbce	novo destino

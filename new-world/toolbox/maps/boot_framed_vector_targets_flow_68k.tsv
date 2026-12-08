@@ -1,0 +1,48 @@
+instruction	destination	decoded_operand	status
+0x005FD0	0x03F9B0	selector 0x0060 via boot installs table at 0x2018 via 0x005F64; target starts with LINK A6	novo destino
+0x006078	0x0434C0	selector 0x0108 via boot installs table at 0x2018 via 0x005F64; target starts with LINK A6	novo destino
+0x006090	0x043780	selector 0x0120 via boot installs table at 0x2018 via 0x005F64; target starts with LINK A6	novo destino
+0x006188	0x046930	selector 0x0068 via boot installs table at 0x2020 via 0x006114; target starts with LINK A6	novo destino
+0x0061B0	0x046FE0	selector 0x0090 via boot installs table at 0x2020 via 0x006114; target starts with LINK A6	novo destino
+0x0061BC	0x047520	selector 0x009C via boot installs table at 0x2020 via 0x006114; target starts with LINK A6	novo destino
+0x0061DC	0x047BE0	selector 0x00BC via boot installs table at 0x2020 via 0x006114; target starts with LINK A6	novo destino
+0x006358	0x0B4040	selector 0x0018 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x0063EC	0x0BC920	selector 0x00AC via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006420	0x0BD440	selector 0x00E0 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006434	0x0BD760	selector 0x00F4 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006478	0x0AE6A0	selector 0x0138 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006500	0x0B3370	selector 0x01C0 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006528	0x0BC610	selector 0x01E8 via boot installs table at 0x202C via 0x006334; target starts with LINK A6	novo destino
+0x006A08	0x052050	selector 0x0018 via boot installs table at 0x2034 via 0x0069E4; target starts with LINK A6	novo destino
+0x006A0C	0x052070	selector 0x001C via boot installs table at 0x2034 via 0x0069E4; target starts with LINK A6	novo destino
+0x006AA0	0x05A510	selector 0x0070 via boot installs table at 0x2038 via 0x006A24; target starts with LINK A6	novo destino
+0x006AB4	0x05A930	selector 0x0084 via boot installs table at 0x2038 via 0x006A24; target starts with LINK A6	novo destino
+0x006C64	0x05CE40	selector 0x0014 via boot installs table at 0x204C via 0x006C44; target starts with LINK A6	novo destino
+0x006C98	0x05D370	selector 0x0048 via boot installs table at 0x204C via 0x006C44; target starts with LINK A6	novo destino
+0x006CA0	0x05D460	selector 0x0050 via boot installs table at 0x204C via 0x006C44; target starts with LINK A6	novo destino
+0x006CA4	0x05D4B0	selector 0x0054 via boot installs table at 0x204C via 0x006C44; target starts with LINK A6	novo destino
+0x0071EC	0x07C228	selector 0x007C via boot installs table at 0x2060 via 0x007164; target starts with LINK A6	preservado
+0x007764	0x0A7540	selector 0x0064 via boot installs table at 0x2078 via 0x0076F4; target starts with LINK A6	novo destino
+0x0077C0	0x0A92D0	selector 0x00C0 via boot installs table at 0x2078 via 0x0076F4; target starts with LINK A6	novo destino
+0x0077D0	0x0A9740	selector 0x00D0 via boot installs table at 0x2078 via 0x0076F4; target starts with LINK A6	novo destino
+0x0077D8	0x0A9790	selector 0x00D8 via boot installs table at 0x2078 via 0x0076F4; target starts with LINK A6	novo destino
+0x00798C	0x06C6A0	selector 0x004C via boot installs table at 0x2084 via 0x007934; target starts with LINK A6	novo destino
+0x0079A4	0x06CAB0	selector 0x0064 via boot installs table at 0x2084 via 0x007934; target starts with LINK A6	novo destino
+0x0079B0	0x06CC10	selector 0x0070 via boot installs table at 0x2084 via 0x007934; target starts with LINK A6	novo destino
+0x007C80	0x074D50	selector 0x0150 via boot installs table at 0x208C via 0x007B24; target starts with LINK A6	preservado
+0x0437AC	0x0437F4	bne.b $437f4	destino já mapeado
+0x0437B2	0x0437F4	ble.b $437f4	destino já mapeado
+0x052056	0x051FFC	jsr $51ffc(pc)	destino já mapeado
+0x05D388	0x05D3E6	beq.b $5d3e6	destino já mapeado
+0x05D38A	0x05DD10	jsr $5dd10(pc)	destino já mapeado
+0x05D4BE	0x05D4CC	beq.b $5d4cc	novo destino
+0x05D4C4	0x05D4CC	beq.b $5d4cc	novo destino
+0x05D4CA	0x05D4D0	bra.b $5d4d0	novo destino
+0x05D4CE	0x05D522	bra.b $5d522	destino já mapeado
+0x06CC1C	0x06CC26	bne.b $6cc26	novo destino
+0x06CC24	0x06CC84	bra.b $6cc84	destino já mapeado
+0x06CC2C	0x06CC36	bne.b $6cc36	novo destino
+0x06CC34	0x06CC84	bra.b $6cc84	destino já mapeado
+0x06CC54	0x06CC7E	bne.b $6cc7e	destino já mapeado
+0x06CC62	0x06CCCC	jsr $6cccc(pc)	destino já mapeado
+0x06CC74	0x06CC7E	bne.b $6cc7e	destino já mapeado

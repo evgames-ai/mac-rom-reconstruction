@@ -1,0 +1,12 @@
+start	end_exclusive	classification	evidence
+0x080000	0x0801D4	estrutura	26 descritores de 18 bytes; oito pares de endereços carregados no despacho de INITMMU; palavra +16 lida em $081B20
+0x0808E4	0x080AA6	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x080AA6	0x080C14	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x080C14	0x080D82	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x080D82	0x080DD8	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x080DD8	0x080F9A	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x080F9A	0x08107C	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x08107C	0x081222	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x081222	0x0813E4	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x0813E4	0x0814E2	estrutura	offset relativo no descritor; INITMMU lê tipo, avança 28 bytes e para em $FFFF
+0x0801D4	0x0808E4	estrutura	26 tabelas delimitadas por endereços consecutivos dos descritores; pares de 32 bits lidos com passo de 8 bytes em $081D88–$081DA6

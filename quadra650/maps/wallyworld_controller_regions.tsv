@@ -1,0 +1,581 @@
+start	end_exclusive	classification	evidence
+0x0AA9C0	0x0AA9C4	estrutura	assinatura BORG antes da imagem do controlador
+0x0AA9C9	0x0AA9DB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AA9DB	0x0AAADB	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AAADB	0x0AAC3F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC3F	0x0AAC40	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC40	0x0AAC43	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC43	0x0AAC44	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC44	0x0AAC47	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC47	0x0AAC48	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC48	0x0AAC4B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC4B	0x0AAC4C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC4C	0x0AAC4F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC4F	0x0AAC50	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC50	0x0AAC53	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC53	0x0AAC54	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC54	0x0AAC57	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC57	0x0AAC58	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC58	0x0AAC5B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC5B	0x0AAC5C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC5C	0x0AAC5F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC5F	0x0AAC60	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC60	0x0AAC63	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC63	0x0AAC64	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC64	0x0AAC67	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC67	0x0AAC68	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC68	0x0AAC6B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC6B	0x0AAC6C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC6C	0x0AAC6F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC6F	0x0AAC70	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC70	0x0AAC73	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC73	0x0AAC74	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC74	0x0AAC77	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC77	0x0AAC78	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC78	0x0AAC7B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC7B	0x0AAC7C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC7C	0x0AAC7F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC7F	0x0AAC80	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC80	0x0AAC83	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC83	0x0AAC84	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC84	0x0AAC87	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC87	0x0AAC88	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC88	0x0AAC8B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC8B	0x0AAC8C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC8C	0x0AAC8F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC8F	0x0AAC90	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC90	0x0AAC93	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC93	0x0AAC94	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC94	0x0AAC97	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC97	0x0AAC98	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC98	0x0AAC9B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC9B	0x0AAC9C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAC9C	0x0AAC9F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAC9F	0x0AACA0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACA0	0x0AACA3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACA3	0x0AACA4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACA4	0x0AACA7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACA7	0x0AACA8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACA8	0x0AACAB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACAB	0x0AACAC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACAC	0x0AACAF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACAF	0x0AACB0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACB0	0x0AACB3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACB3	0x0AACB4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACB4	0x0AACB7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACB7	0x0AACB8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACB8	0x0AACBB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACBB	0x0AACBC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACBC	0x0AACBF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACBF	0x0AACC0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACC0	0x0AACC3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACC3	0x0AACC4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACC4	0x0AACC7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACC7	0x0AACC8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACC8	0x0AACCB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACCB	0x0AACCC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACCC	0x0AACCF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACCF	0x0AACD0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACD0	0x0AACD3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACD3	0x0AACD4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACD4	0x0AACD7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACD7	0x0AACD8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACD8	0x0AACDB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACDB	0x0AACDC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACDC	0x0AACDF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACDF	0x0AACE0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACE0	0x0AACE3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACE3	0x0AACE4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACE4	0x0AACE7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACE7	0x0AACE8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACE8	0x0AACEB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACEB	0x0AACEC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACEC	0x0AACEF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACEF	0x0AACF0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACF0	0x0AACF3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACF3	0x0AACF4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACF4	0x0AACF7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACF7	0x0AACF8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACF8	0x0AACFB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACFB	0x0AACFC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AACFC	0x0AACFF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AACFF	0x0AAD00	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD00	0x0AAD03	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD03	0x0AAD04	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD04	0x0AAD07	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD07	0x0AAD08	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD08	0x0AAD0B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD0B	0x0AAD0C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD0C	0x0AAD0F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD0F	0x0AAD10	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD10	0x0AAD13	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD13	0x0AAD14	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD14	0x0AAD17	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD17	0x0AAD18	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD18	0x0AAD1B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD1B	0x0AAD1C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD1C	0x0AAD1F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD1F	0x0AAD20	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD20	0x0AAD23	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD23	0x0AAD24	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD24	0x0AAD27	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD27	0x0AAD28	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD28	0x0AAD2B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD2B	0x0AAD2C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD2C	0x0AAD2F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD2F	0x0AAD30	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD30	0x0AAD33	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD33	0x0AAD34	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD34	0x0AAD37	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD37	0x0AAD38	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD38	0x0AAD3B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD3B	0x0AAD3C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD3C	0x0AAD3F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD3F	0x0AAD40	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD40	0x0AAD43	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD43	0x0AAD44	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD44	0x0AAD47	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD47	0x0AAD48	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD48	0x0AAD4B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD4B	0x0AAD4C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD4C	0x0AAD4F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD4F	0x0AAD50	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD50	0x0AAD53	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD53	0x0AAD54	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD54	0x0AAD57	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD57	0x0AAD58	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD58	0x0AAD5B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD5B	0x0AAD5C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD5C	0x0AAD5F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD5F	0x0AAD60	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD60	0x0AAD63	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD63	0x0AAD64	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD64	0x0AAD67	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD67	0x0AAD68	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD68	0x0AAD6B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD6B	0x0AAD6C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD6C	0x0AAD6F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD6F	0x0AAD70	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD70	0x0AAD73	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD73	0x0AAD74	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD74	0x0AAD77	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD77	0x0AAD78	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD78	0x0AAD7B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD7B	0x0AAD7C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD7C	0x0AAD7F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD7F	0x0AAD80	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD80	0x0AAD83	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD83	0x0AAD84	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD84	0x0AAD87	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD87	0x0AAD88	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD88	0x0AAD8B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD8B	0x0AAD8C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD8C	0x0AAD8F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD8F	0x0AAD90	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD90	0x0AAD93	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD93	0x0AAD94	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD94	0x0AAD97	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD97	0x0AAD98	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD98	0x0AAD9B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD9B	0x0AAD9C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAD9C	0x0AAD9F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAD9F	0x0AADA0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADA0	0x0AADA3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADA3	0x0AADA4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADA4	0x0AADA7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADA7	0x0AADA8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADA8	0x0AADAB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADAB	0x0AADAC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADAC	0x0AADAF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADAF	0x0AADB0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADB0	0x0AADB3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADB3	0x0AADB4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADB4	0x0AADB7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADB7	0x0AADB8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADB8	0x0AADBB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADBB	0x0AADBC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADBC	0x0AADBF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADBF	0x0AADC0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADC0	0x0AADC3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADC3	0x0AADC4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADC4	0x0AADC7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADC7	0x0AADC8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADC8	0x0AADCB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADCB	0x0AADCC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADCC	0x0AADCF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADCF	0x0AADD0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADD0	0x0AADD3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADD3	0x0AADD4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADD4	0x0AADD7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADD7	0x0AADD8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADD8	0x0AADDB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADDB	0x0AADDC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADDC	0x0AADDF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADDF	0x0AADE0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADE0	0x0AADE3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADE3	0x0AADE4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADE4	0x0AADE7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADE7	0x0AADE8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADE8	0x0AADEB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADEB	0x0AADEC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADEC	0x0AADEF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADEF	0x0AADF0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADF0	0x0AADF3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADF3	0x0AADF4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADF4	0x0AADF7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADF7	0x0AADF8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADF8	0x0AADFB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADFB	0x0AADFC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AADFC	0x0AADFF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AADFF	0x0AAE00	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE00	0x0AAE03	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE03	0x0AAE04	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE04	0x0AAE07	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE07	0x0AAE08	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE08	0x0AAE0B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE0B	0x0AAE0C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE0C	0x0AAE0F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE0F	0x0AAE10	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE10	0x0AAE13	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE13	0x0AAE14	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE14	0x0AAE17	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE17	0x0AAE18	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE18	0x0AAE1B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE1B	0x0AAE1C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE1C	0x0AAE1F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE1F	0x0AAE20	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE20	0x0AAE23	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE23	0x0AAE24	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE24	0x0AAE27	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE27	0x0AAE28	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE28	0x0AAE2B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE2B	0x0AAE2C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE2C	0x0AAE2F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE2F	0x0AAE30	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE30	0x0AAE33	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE33	0x0AAE34	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE34	0x0AAE37	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE37	0x0AAE38	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE38	0x0AAE3B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE3B	0x0AAE3C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE3C	0x0AAE3F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE3F	0x0AAE40	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE40	0x0AAE43	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE43	0x0AAE44	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE44	0x0AAE47	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE47	0x0AAE48	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE48	0x0AAE4B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE4B	0x0AAE4C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE4C	0x0AAE4F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE4F	0x0AAE50	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE50	0x0AAE53	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE53	0x0AAE54	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE54	0x0AAE57	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE57	0x0AAE58	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE58	0x0AAE5B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE5B	0x0AAE5C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE5C	0x0AAE5F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE5F	0x0AAE60	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE60	0x0AAE63	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE63	0x0AAE64	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE64	0x0AAE67	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE67	0x0AAE68	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE68	0x0AAE6B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE6B	0x0AAE6C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE6C	0x0AAE6F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE6F	0x0AAE70	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE70	0x0AAE73	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE73	0x0AAE74	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE74	0x0AAE77	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE77	0x0AAE78	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE78	0x0AAE7B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE7B	0x0AAE7C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE7C	0x0AAE7F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE7F	0x0AAE80	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE80	0x0AAE83	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE83	0x0AAE84	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE84	0x0AAE87	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE87	0x0AAE88	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE88	0x0AAE8B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE8B	0x0AAE8C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE8C	0x0AAE8F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE8F	0x0AAE90	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE90	0x0AAE93	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE93	0x0AAE94	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE94	0x0AAE97	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE97	0x0AAE98	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE98	0x0AAE9B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE9B	0x0AAE9C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAE9C	0x0AAE9F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAE9F	0x0AAEA0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEA0	0x0AAEA3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEA3	0x0AAEA4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEA4	0x0AAEA7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEA7	0x0AAEA8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEA8	0x0AAEAB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEAB	0x0AAEAC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEAC	0x0AAEAF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEAF	0x0AAEB0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEB0	0x0AAEB3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEB3	0x0AAEB4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEB4	0x0AAEB7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEB7	0x0AAEB8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEB8	0x0AAEBB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEBB	0x0AAEBC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEBC	0x0AAEBF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEBF	0x0AAEC0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEC0	0x0AAEC3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEC3	0x0AAEC4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEC4	0x0AAEC7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEC7	0x0AAEC8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEC8	0x0AAECB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAECB	0x0AAECC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAECC	0x0AAECF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAECF	0x0AAED0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAED0	0x0AAED3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAED3	0x0AAED4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAED4	0x0AAED7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAED7	0x0AAED8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAED8	0x0AAEDB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEDB	0x0AAEDC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEDC	0x0AAEDF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEDF	0x0AAEE0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEE0	0x0AAEE3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEE3	0x0AAEE4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEE4	0x0AAEE7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEE7	0x0AAEE8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEE8	0x0AAEEB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEEB	0x0AAEEC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEEC	0x0AAEEF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEEF	0x0AAEF0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEF0	0x0AAEF3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEF3	0x0AAEF4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEF4	0x0AAEF7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEF7	0x0AAEF8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEF8	0x0AAEFB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEFB	0x0AAEFC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAEFC	0x0AAEFF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAEFF	0x0AAF00	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF00	0x0AAF03	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF03	0x0AAF04	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF04	0x0AAF07	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF07	0x0AAF08	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF08	0x0AAF0B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF0B	0x0AAF0C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF0C	0x0AAF0F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF0F	0x0AAF10	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF10	0x0AAF13	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF13	0x0AAF14	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF14	0x0AAF17	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF17	0x0AAF18	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF18	0x0AAF1B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF1B	0x0AAF1C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF1C	0x0AAF1F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF1F	0x0AAF20	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF20	0x0AAF23	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF23	0x0AAF24	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF24	0x0AAF27	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF27	0x0AAF28	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF28	0x0AAF2B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF2B	0x0AAF2C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF2C	0x0AAF2F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF2F	0x0AAF30	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF30	0x0AAF33	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF33	0x0AAF34	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF34	0x0AAF37	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF37	0x0AAF38	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF38	0x0AAF3B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF3B	0x0AAF3C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF3C	0x0AAF3F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF3F	0x0AAF40	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF40	0x0AAF43	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF43	0x0AAF44	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF44	0x0AAF47	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF47	0x0AAF48	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF48	0x0AAF4B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF4B	0x0AAF4C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF4C	0x0AAF4F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF4F	0x0AAF50	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF50	0x0AAF53	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF53	0x0AAF54	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF54	0x0AAF57	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF57	0x0AAF58	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF58	0x0AAF5B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF5B	0x0AAF5C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF5C	0x0AAF5F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF5F	0x0AAF60	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF60	0x0AAF63	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF63	0x0AAF64	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF64	0x0AAF67	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF67	0x0AAF68	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF68	0x0AAF6B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF6B	0x0AAF6C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF6C	0x0AAF6F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF6F	0x0AAF70	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF70	0x0AAF73	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF73	0x0AAF74	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF74	0x0AAF77	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF77	0x0AAF78	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF78	0x0AAF7B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF7B	0x0AAF7C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF7C	0x0AAF7F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF7F	0x0AAF80	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF80	0x0AAF83	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF83	0x0AAF84	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF84	0x0AAF87	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF87	0x0AAF88	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF88	0x0AAF8B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF8B	0x0AAF8C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF8C	0x0AAF8F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF8F	0x0AAF90	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF90	0x0AAF93	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF93	0x0AAF94	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF94	0x0AAF97	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF97	0x0AAF98	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF98	0x0AAF9B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF9B	0x0AAF9C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAF9C	0x0AAF9F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAF9F	0x0AAFA0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFA0	0x0AAFA3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFA3	0x0AAFA4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFA4	0x0AAFA7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFA7	0x0AAFA8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFA8	0x0AAFAB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFAB	0x0AAFAC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFAC	0x0AAFAF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFAF	0x0AAFB0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFB0	0x0AAFB3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFB3	0x0AAFB4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFB4	0x0AAFB7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFB7	0x0AAFB8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFB8	0x0AAFBB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFBB	0x0AAFBC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFBC	0x0AAFBF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFBF	0x0AAFC0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFC0	0x0AAFC3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFC3	0x0AAFC4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFC4	0x0AAFC7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFC7	0x0AAFC8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFC8	0x0AAFCB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFCB	0x0AAFCC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFCC	0x0AAFCF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFCF	0x0AAFD0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFD0	0x0AAFD3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFD3	0x0AAFD4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFD4	0x0AAFD7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFD7	0x0AAFD8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFD8	0x0AAFDB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFDB	0x0AAFDC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFDC	0x0AAFDF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFDF	0x0AAFE0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFE0	0x0AAFE3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFE3	0x0AAFE4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFE4	0x0AAFE7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFE7	0x0AAFE8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFE8	0x0AAFEB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFEB	0x0AAFEC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFEC	0x0AAFEF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFEF	0x0AAFF0	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFF0	0x0AAFF3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFF3	0x0AAFF4	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFF4	0x0AAFF7	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFF7	0x0AAFF8	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFF8	0x0AAFFB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFFB	0x0AAFFC	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AAFFC	0x0AAFFF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AAFFF	0x0AB000	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB000	0x0AB003	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB003	0x0AB004	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB004	0x0AB007	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB007	0x0AB008	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB008	0x0AB00B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB00B	0x0AB00C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB00C	0x0AB00F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB00F	0x0AB010	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB010	0x0AB013	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB013	0x0AB014	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB014	0x0AB017	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB017	0x0AB018	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB018	0x0AB01B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB01B	0x0AB01C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB01C	0x0AB01F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB01F	0x0AB020	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB020	0x0AB023	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB023	0x0AB024	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB024	0x0AB027	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB027	0x0AB028	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB028	0x0AB02B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB02B	0x0AB02C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB02C	0x0AB02F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB02F	0x0AB030	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB030	0x0AB033	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB033	0x0AB034	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB034	0x0AB037	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB037	0x0AB038	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB038	0x0AB03B	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB03B	0x0AB03C	preenchimento_despacho	byte zero apos JMP de tres bytes em entrada com passo quatro
+0x0AB03C	0x0AB109	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB109	0x0AB209	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AB209	0x0AB550	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB550	0x0AB650	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AB650	0x0AB6BA	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB6BA	0x0AB6C2	tabela	$8CE7–$8CF2: X de 8 a 1, copia para $019E–$01A5
+0x0AB6C2	0x0AB837	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AB837	0x0AB937	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AB937	0x0ABA24	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA25	0x0ABA28	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA29	0x0ABA2C	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA2D	0x0ABA30	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA31	0x0ABA34	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA35	0x0ABA38	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA39	0x0ABA3C	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABA3D	0x0ABB94	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABB94	0x0ABB98	tabela	$917A–$91A5: X de 6 a 3, leitura em $91CD+X e testes com $C1/$C2
+0x0ABB98	0x0ABB9C	tabela	$918A/$9196: $91D1+X fornece o byte enviado a $9012
+0x0ABB9C	0x0ABCB6	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABD05	0x0ABD0E	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0ABD0E	0x0ABD1E	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABD1E	0x0ABE1E	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0ABE1E	0x0ABEAF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ABEB8	0x0ABFB8	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0ABFB8	0x0AC0A4	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC0B0	0x0AC129	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC12D	0x0AC39C	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC39D	0x0AC4AB	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC581	0x0AC623	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC623	0x0AC723	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AC723	0x0AC991	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AC991	0x0ACA91	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0ACA91	0x0ACFED	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0ACFFF	0x0AD228	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AD22A	0x0AD2E3	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AD2E7	0x0AD672	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AD672	0x0AD6B2	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AD825	0x0AD882	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AD882	0x0AD982	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AD982	0x0AE1E9	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AE259	0x0AE387	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AE390	0x0AE49D	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AE49D	0x0AE4BD	tabela	$BB12–$BB23: busca 16 pares, compara primeiro byte e retorna segundo
+0x0AE4BF	0x0AE4E9	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AE4E9	0x0AE5E9	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AE5E9	0x0AE702	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AE714	0x0AEA10	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AEA10	0x0AEB10	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AEC10	0x0AEC6F	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AEC7D	0x0AEE29	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AEE29	0x0AEF29	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AEF29	0x0AF029	tabela	$98FA: índice de 8 bits; $A317/$A340 calculam a média de oito amostras
+0x0AF029	0x0AF129	tabela	$98FE: índice de 8 bits; $A317 calcula a média de oito amostras
+0x0AF129	0x0AF229	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AF231	0x0AF4DF	instrucao_6805_remontada	fluxo estatico e macros remontadas byte a byte
+0x0AF4DF	0x0AF5DF	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AF5F2	0x0AF612	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AF61E	0x0AF760	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AF874	0x0AF8D0	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AF9E4	0x0AFA40	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0AFB54	0x0B19C4	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0B1AF8	0x0B1D44	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0B1D44	0x0B1D64	tabela	$B906–$B919: nibble de $410E seleciona dois bytes, copiados em $B7–$BA
+0x0B1D64	0x0B29B4	zeros_sem_funcao_confirmada	sequencia de bytes zero fora do fluxo estatico; funcao pendente
+0x0B29B4	0x0B29C4	estrutura	oito palavras finais, cinco enderecos mapeados; papel exato dos vetores pendente

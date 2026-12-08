@@ -1,0 +1,10 @@
+instruction	destination	decoded_operand	status
+0x00D264	0x00D264	selector timer-1 via entrada de rotina idêntica à G3 $008D74; chamador em aberto	novo destino
+0x00D28E	0x00D2EA	beq.b $d2ea	novo destino
+0x00D298	0x00D2EA	beq.b $d2ea	novo destino
+0x00D2EE	0x00D378	bra.w $d378	destino já mapeado
+0x00D2F2	0x00D2F2	selector timer-2 via entrada de rotina idêntica à G3 $008E02; chamador em aberto	novo destino
+0x00D31C	0x00D326	beq.b $d326	novo destino
+0x00D338	0x00D378	bra.b $d378	destino já mapeado
+0x00D33A	0x00D33A	selector timer-3 via entrada de rotina idêntica à G3 $008E4A; chamador em aberto	novo destino
+0x00D352	0x00D364	beq.b $d364	novo destino

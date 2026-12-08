@@ -1,0 +1,747 @@
+start	end_exclusive	classification	evidence
+0x000A36	0x000A38	instrucao_remontada	Continuação de 0x000A34.
+0x000A4C	0x000A4E	instrucao_remontada	Continuação de 0x000A4A.
+0x000A5E	0x000A60	instrucao_remontada	Continuação de 0x000A5A.
+0x000AA2	0x000AA6	instrucao_remontada	Desvio direto de 0x000A2A.
+0x000AAE	0x000AB2	instrucao_remontada	Desvio direto de 0x000AA6.
+0x000ABC	0x000AC2	instrucao_remontada	Desvio direto de 0x000AB2.
+0x000AC4	0x000AC8	instrucao_remontada	Continuação de 0x000AC2.
+0x000AD0	0x000AD4	instrucao_remontada	Desvio direto de 0x000AC8.
+0x000B1C	0x000B22	instrucao_remontada	Continuação de 0x000B1A.
+0x000BA6	0x000BAC	instrucao_remontada	Continuação de 0x000BA2.
+0x000BAE	0x000BB4	instrucao_remontada	Continuação de 0x000BAC.
+0x000BD8	0x000BDE	instrucao_remontada	Continuação de 0x000BD4.
+0x000BE6	0x000BEC	instrucao_remontada	Desvio direto de 0x000BDE.
+0x000BF8	0x000BFE	instrucao_remontada	Continuação de 0x000BF6.
+0x000C00	0x000C06	instrucao_remontada	Continuação de 0x000BFE.
+0x000C4C	0x000C4E	instrucao_remontada	Desvio direto de 0x000C2C.
+0x000CD2	0x000CD8	instrucao_remontada	Continuação de 0x000CD0.
+0x000CDA	0x000CDE	instrucao_remontada	Continuação de 0x000CD8.
+0x000D0C	0x000D12	instrucao_remontada	Continuação de 0x000D0A.
+0x00114A	0x00114C	instrucao_remontada	Continuação de 0x001148.
+0x0011BE	0x0011C0	instrucao_remontada	Continuação de 0x0011BC.
+0x001216	0x00121C	instrucao_remontada	Desvio direto de 0x0001E4.
+0x001264	0x00126A	instrucao_remontada	Continuação de 0x00125E.
+0x00141C	0x00141E	instrucao_remontada	Continuação de 0x001418.
+0x001658	0x00165C	instrucao_remontada	Desvio direto de 0x001718.
+0x0017A4	0x0017A6	instrucao_remontada	Continuação de 0x0017A2.
+0x0018E2	0x0018E6	instrucao_remontada	Continuação de 0x0018E0.
+0x0018F6	0x0018FA	instrucao_remontada	Desvio direto de 0x0018E8.
+0x0018FC	0x001900	instrucao_remontada	Continuação de 0x0018FA.
+0x00191C	0x001920	instrucao_remontada	Continuação de 0x00191A.
+0x001920	0x001924	instrucao_remontada	Continuação de 0x00191C.
+0x001924	0x001928	instrucao_remontada	Continuação de 0x001920.
+0x001956	0x001958	instrucao_remontada	Continuação de 0x001954.
+0x0019A4	0x0019A6	instrucao_remontada	Continuação de 0x0019A2.
+0x001A20	0x001A24	instrucao_remontada	Continuação de 0x001A1C.
+0x001B4C	0x001B52	instrucao_codificada	Continuação de 0x001B48. A forma andl #1073741824,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x001B6E	0x001B70	instrucao_remontada	Continuação de 0x001B6C.
+0x001CB0	0x001CB2	instrucao_remontada	Continuação de 0x001CAC.
+0x001CF0	0x001CF2	instrucao_remontada	Continuação de 0x001CEE.
+0x001CF6	0x001CF8	instrucao_remontada	Continuação de 0x001CF4.
+0x001D26	0x001D28	instrucao_remontada	Continuação de 0x001D24.
+0x001F4C	0x001F4E	instrucao_remontada	Continuação de 0x001F48.
+0x0021BA	0x0021BC	instrucao_remontada	Continuação de 0x0021B8.
+0x0023EA	0x0023EE	instrucao_remontada	Desvio direto de 0x0023DE.
+0x0023EE	0x0023F2	instrucao_remontada	Continuação de 0x0023EA.
+0x002404	0x002408	instrucao_remontada	Continuação de 0x002402.
+0x00240A	0x00240E	instrucao_remontada	Continuação de 0x002408.
+0x002484	0x002488	instrucao_remontada	Continuação de 0x002482.
+0x002524	0x002528	instrucao_remontada	Continuação de 0x002520.
+0x00252A	0x00252E	instrucao_remontada	Continuação de 0x002528.
+0x002904	0x002908	instrucao_remontada	Continuação de 0x002900.
+0x00290C	0x002910	instrucao_remontada	Continuação de 0x00290A.
+0x002918	0x00291C	instrucao_remontada	Continuação de 0x002914.
+0x002922	0x002926	instrucao_remontada	Continuação de 0x00291E.
+0x002926	0x00292A	instrucao_remontada	Continuação de 0x002922.
+0x002930	0x002934	instrucao_remontada	Continuação de 0x00292C.
+0x002934	0x002936	instrucao_remontada	Continuação de 0x002930.
+0x002936	0x00293A	instrucao_remontada	Continuação de 0x002934.
+0x00299A	0x0029A0	instrucao_remontada	Desvio direto de 0x002A1C.
+0x0029EA	0x0029EE	instrucao_remontada	Desvio direto de 0x0029E0.
+0x002AB8	0x002ABE	instrucao_remontada	Continuação de 0x002AB4.
+0x002B72	0x002B78	instrucao_remontada	Desvio direto de 0x002990.
+0x002BEC	0x002BF4	instrucao_remontada	Continuação de 0x002BE8.
+0x002C28	0x002C2C	instrucao_remontada	Desvio direto de 0x002994.
+0x002CEA	0x002CEC	instrucao_remontada	Continuação de 0x002CE6.
+0x002D7E	0x002D80	instrucao_remontada	Continuação de 0x002D7A.
+0x002D8A	0x002D8E	instrucao_remontada	Continuação de 0x002D88.
+0x002DAE	0x002DB2	instrucao_remontada	Continuação de 0x002DAA.
+0x002E5E	0x002E62	instrucao_remontada	Desvio direto de 0x002A0A.
+0x002E7C	0x002E80	instrucao_remontada	Continuação de 0x002E74.
+0x002E86	0x002E8A	instrucao_remontada	Desvio direto de 0x002E80.
+0x003456	0x00345A	instrucao_remontada	Continuação de 0x003454.
+0x003468	0x00346C	instrucao_remontada	Continuação de 0x003466.
+0x00347A	0x00347E	instrucao_remontada	Continuação de 0x003478.
+0x00348C	0x003490	instrucao_remontada	Continuação de 0x00348A.
+0x0035C4	0x0035CA	instrucao_codificada	Continuação de 0x0035C2. A forma orl #-65536,%d6 reconstruída pelo assembler canônico difere da palavra original.
+0x0036F2	0x0036F6	instrucao_remontada	Continuação de 0x0036F0.
+0x0036FC	0x003700	instrucao_remontada	Continuação de 0x0036F6.
+0x003782	0x003784	instrucao_remontada	Desvio direto de 0x00377C.
+0x003800	0x003802	instrucao_remontada	Continuação de 0x0037FE.
+0x00381C	0x00381E	instrucao_remontada	Continuação de 0x003818.
+0x003822	0x003824	instrucao_remontada	Continuação de 0x00381E.
+0x003864	0x003866	instrucao_remontada	Continuação de 0x003862.
+0x0038EC	0x0038EE	instrucao_remontada	Desvio direto de 0x003982.
+0x00399A	0x00399C	instrucao_remontada	Continuação de 0x003998.
+0x003A60	0x003A64	instrucao_codificada	Continuação de 0x003A5E. A forma subw #32,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x003C30	0x003C32	instrucao_remontada	Continuação de 0x003C2C.
+0x003C50	0x003C54	instrucao_remontada	Continuação de 0x003C4C.
+0x003CA8	0x003CAC	instrucao_remontada	Continuação de 0x003CA4.
+0x003CC8	0x003CCC	instrucao_remontada	Continuação de 0x003CC6.
+0x003CDA	0x003CDE	instrucao_remontada	Continuação de 0x003CD8.
+0x003D20	0x003D24	instrucao_remontada	Continuação de 0x003D1C.
+0x003D90	0x003D92	instrucao_remontada	Desvio direto de 0x003E94.
+0x003DBE	0x003DC2	instrucao_remontada	Continuação de 0x003DBA.
+0x003DE4	0x003DE8	instrucao_remontada	Continuação de 0x003DE2.
+0x003E1A	0x003E1E	instrucao_remontada	Continuação de 0x003E16.
+0x003E40	0x003E44	instrucao_remontada	Continuação de 0x003E3E.
+0x003FDE	0x003FE2	instrucao_remontada	Continuação de 0x003FDC.
+0x003FE2	0x003FE6	instrucao_remontada	Continuação de 0x003FDE.
+0x004088	0x00408A	instrucao_remontada	Continuação de 0x004084.
+0x004114	0x004118	instrucao_codificada	Continuação de 0x004112. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00412E	0x004132	instrucao_codificada	Continuação de 0x00412C. A forma subw #55,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x004148	0x00414C	instrucao_codificada	Continuação de 0x004146. A forma subw #87,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00422A	0x00422C	instrucao_remontada	Continuação de 0x004226.
+0x00429C	0x00429E	instrucao_remontada	Continuação de 0x00429A.
+0x0042C4	0x0042C8	instrucao_remontada	Continuação de 0x0042C0.
+0x0042DC	0x0042E0	instrucao_remontada	Continuação de 0x0042DA.
+0x00434C	0x004350	instrucao_remontada	Continuação de 0x004348.
+0x004420	0x004422	instrucao_remontada	Desvio direto de 0x0043F8.
+0x004446	0x00444A	instrucao_remontada	Continuação de 0x004442.
+0x00446C	0x004470	instrucao_remontada	Continuação de 0x00446A.
+0x004512	0x004516	instrucao_remontada	Continuação de 0x004510.
+0x0045A2	0x0045A4	instrucao_remontada	Continuação de 0x00459E.
+0x0045E2	0x0045E4	instrucao_remontada	Desvio direto de 0x0045DA.
+0x00463E	0x004642	instrucao_codificada	Continuação de 0x00463C. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00465A	0x00465C	instrucao_remontada	Desvio direto de 0x00461A.
+0x00468C	0x004690	instrucao_codificada	Continuação de 0x00468A. A forma subw #48,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00469C	0x00469E	instrucao_remontada	Continuação de 0x00469A.
+0x0047B2	0x0047B4	instrucao_remontada	Desvio direto de 0x00476C.
+0x004804	0x004806	instrucao_remontada	Continuação de 0x004800.
+0x004920	0x004922	instrucao_remontada	Continuação de 0x00491E.
+0x004928	0x00492A	instrucao_remontada	Continuação de 0x004926.
+0x004A12	0x004A18	instrucao_remontada	Continuação de 0x004A0E.
+0x004A18	0x004A1E	instrucao_remontada	Continuação de 0x004A12.
+0x004A2E	0x004A32	instrucao_remontada	Continuação de 0x004A2C.
+0x004BC2	0x004BC6	instrucao_remontada	Continuação de 0x004BC0.
+0x004BD4	0x004BD8	instrucao_remontada	Continuação de 0x004BD2.
+0x004C38	0x004C3E	instrucao_remontada	Continuação de 0x004C32.
+0x004C48	0x004C4C	instrucao_remontada	Continuação de 0x004C46.
+0x004DC6	0x004DCA	instrucao_remontada	Continuação de 0x004DC4.
+0x004E20	0x004E26	instrucao_codificada	Continuação de 0x004E1E. A forma addl #512,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x004E3E	0x004E44	instrucao_codificada	Continuação de 0x004E3C. A forma addl #512,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x004E46	0x004E4E	instrucao_remontada	Continuação de 0x004E44.
+0x004FB2	0x004FB6	instrucao_remontada	Continuação de 0x004FB0.
+0x004FFC	0x004FFE	instrucao_remontada	Continuação de 0x004FF8.
+0x005006	0x00500A	instrucao_remontada	Desvio direto de 0x004F94.
+0x0053A8	0x0053AC	instrucao_remontada	Continuação de 0x0053A4.
+0x0053CC	0x0053CE	instrucao_remontada	Continuação de 0x0053CA.
+0x0053FA	0x0053FE	instrucao_remontada	Continuação de 0x0053F8.
+0x00542E	0x005432	instrucao_remontada	Continuação de 0x00542A.
+0x005432	0x005434	instrucao_remontada	Continuação de 0x00542E.
+0x00545A	0x00545C	instrucao_remontada	Continuação de 0x005456.
+0x0055C2	0x0055C4	instrucao_remontada	Continuação de 0x0055BE.
+0x00561A	0x005620	instrucao_remontada	Continuação de 0x005618.
+0x0056DE	0x0056E2	instrucao_remontada	Continuação de 0x0056DC.
+0x0057F0	0x0057F2	instrucao_remontada	Continuação de 0x0057EE.
+0x005834	0x00583A	instrucao_remontada	Continuação de 0x005832.
+0x005880	0x005882	instrucao_remontada	Continuação de 0x00587E.
+0x00589C	0x00589E	instrucao_remontada	Continuação de 0x005898.
+0x0058AE	0x0058B4	instrucao_remontada	Continuação de 0x0058AC.
+0x005A62	0x005A68	instrucao_remontada	Continuação de 0x005A60.
+0x005A74	0x005A78	instrucao_remontada	Continuação de 0x005A72.
+0x005AF4	0x005AF8	instrucao_remontada	Continuação de 0x005AF2.
+0x005AF8	0x005AFC	instrucao_remontada	Continuação de 0x005AF4.
+0x005B54	0x005B58	instrucao_remontada	Continuação de 0x005B50.
+0x005C24	0x005C26	instrucao_remontada	Desvio direto de 0x005C10.
+0x005CC8	0x005CCC	instrucao_remontada	Continuação de 0x005CC6.
+0x00848E	0x008490	instrucao_codificada	Continuação de 0x00848C.
+0x008490	0x008496	instrucao_remontada	Continuação de 0x00848E.
+0x0084A0	0x0084A2	instrucao_codificada	Continuação de 0x00849A.
+0x008554	0x008556	instrucao_codificada	Continuação de 0x008552.
+0x008556	0x00855A	instrucao_remontada	Continuação de 0x008554.
+0x00855A	0x00855C	instrucao_remontada	Continuação de 0x008556.
+0x008564	0x008566	instrucao_codificada	Continuação de 0x008562.
+0x008566	0x00856A	instrucao_remontada	Continuação de 0x008564.
+0x00856A	0x00856C	instrucao_remontada	Continuação de 0x008566.
+0x0087EE	0x0087F0	instrucao_codificada	Continuação de 0x0087EC.
+0x0087F0	0x0087F2	instrucao_remontada	Continuação de 0x0087EE.
+0x0087F6	0x0087F8	instrucao_codificada	Continuação de 0x0087F4.
+0x0087F8	0x0087FA	instrucao_remontada	Continuação de 0x0087F6.
+0x008872	0x00887C	instrucao_remontada	Continuação de 0x00886E.
+0x008890	0x008894	instrucao_remontada	Continuação de 0x00888E.
+0x008898	0x0088A2	instrucao_remontada	Continuação de 0x008894.
+0x0088A2	0x0088A6	instrucao_remontada	Continuação de 0x008898.
+0x0088A6	0x0088AA	instrucao_remontada	Continuação de 0x0088A2.
+0x0088AA	0x0088AE	instrucao_remontada	Continuação de 0x0088A6.
+0x0088DC	0x0088E0	instrucao_remontada	Continuação de 0x0088DA.
+0x0088E4	0x0088EE	instrucao_remontada	Continuação de 0x0088E0.
+0x0088EE	0x0088F2	instrucao_remontada	Continuação de 0x0088E4.
+0x0088F2	0x0088F6	instrucao_remontada	Continuação de 0x0088EE.
+0x00891A	0x00891E	instrucao_remontada	Continuação de 0x008916.
+0x0089EC	0x0089F6	instrucao_remontada	Continuação de 0x0089E8.
+0x008A12	0x008A1C	instrucao_remontada	Continuação de 0x008A0E.
+0x008A1C	0x008A20	instrucao_remontada	Continuação de 0x008A12.
+0x008A20	0x008A24	instrucao_remontada	Continuação de 0x008A1C.
+0x008A24	0x008A28	instrucao_remontada	Continuação de 0x008A20.
+0x008A60	0x008A6A	instrucao_remontada	Continuação de 0x008A5C.
+0x008A6A	0x008A6E	instrucao_remontada	Continuação de 0x008A60.
+0x008A6E	0x008A72	instrucao_remontada	Continuação de 0x008A6A.
+0x008A96	0x008A9A	instrucao_remontada	Continuação de 0x008A92.
+0x008B66	0x008B6A	instrucao_remontada	Continuação de 0x008B62.
+0x008B6C	0x008B70	instrucao_remontada	Continuação de 0x008B6A.
+0x008B72	0x008B76	instrucao_remontada	Continuação de 0x008B70.
+0x008B78	0x008B7C	instrucao_remontada	Desvio direto de 0x008B6A.
+0x008B7E	0x008B82	instrucao_remontada	Continuação de 0x008B7C.
+0x008BC0	0x008BC4	instrucao_remontada	Continuação de 0x008BBC.
+0x008BC6	0x008BCA	instrucao_remontada	Continuação de 0x008BC4.
+0x008BCA	0x008BCE	instrucao_remontada	Continuação de 0x008BC6.
+0x008BD0	0x008BD4	instrucao_remontada	Continuação de 0x008BCE.
+0x008BD6	0x008BDA	instrucao_remontada	Desvio direto de 0x008BC4.
+0x008BDC	0x008BE0	instrucao_remontada	Continuação de 0x008BDA.
+0x008C22	0x008C26	instrucao_remontada	Continuação de 0x008C1E.
+0x008C28	0x008C2C	instrucao_remontada	Continuação de 0x008C26.
+0x008C2C	0x008C30	instrucao_remontada	Desvio direto de 0x008C26.
+0x008C32	0x008C36	instrucao_remontada	Continuação de 0x008C30.
+0x008C3E	0x008C42	instrucao_remontada	Continuação de 0x008C3C.
+0x008EF0	0x008EF4	instrucao_remontada	Continuação de 0x008EEC.
+0x008EF6	0x008EFC	instrucao_remontada	Continuação de 0x008EF4.
+0x008EFE	0x008F04	instrucao_remontada	Desvio direto de 0x008EF4.
+0x008FC8	0x008FCE	instrucao_remontada	Continuação de 0x008FC4.
+0x008FF4	0x008FF6	instrucao_remontada	Continuação de 0x008FF0.
+0x009192	0x009198	instrucao_remontada	Continuação de 0x009190.
+0x0091A2	0x0091A4	instrucao_remontada	Continuação de 0x00919E.
+0x0091EC	0x0091F2	instrucao_remontada	Continuação de 0x0091EA.
+0x0091F4	0x0091FA	instrucao_remontada	Continuação de 0x0091F2.
+0x009204	0x009206	instrucao_remontada	Continuação de 0x009200.
+0x009214	0x00921A	instrucao_remontada	Continuação de 0x009212.
+0x009242	0x009248	instrucao_remontada	Continuação de 0x009240.
+0x00924C	0x009252	instrucao_remontada	Continuação de 0x00924A.
+0x009254	0x00925A	instrucao_remontada	Desvio direto de 0x009248.
+0x009264	0x009266	instrucao_remontada	Continuação de 0x009260.
+0x009282	0x009288	instrucao_remontada	Continuação de 0x009280.
+0x0092A4	0x0092A6	instrucao_remontada	Continuação de 0x0092A2.
+0x0092CA	0x0092D0	instrucao_remontada	Continuação de 0x0092C8.
+0x0092EC	0x0092EE	instrucao_remontada	Continuação de 0x0092EA.
+0x0092FC	0x009302	instrucao_remontada	Continuação de 0x0092FA.
+0x00930A	0x00930C	instrucao_codificada	Continuação de 0x009304.
+0x009360	0x009366	instrucao_remontada	Continuação de 0x00935C.
+0x009368	0x00936C	instrucao_remontada	Continuação de 0x009366.
+0x00936C	0x009370	instrucao_remontada	Continuação de 0x009368.
+0x009370	0x009376	instrucao_remontada	Desvio direto de 0x009366.
+0x00937E	0x009380	instrucao_codificada	Continuação de 0x009378.
+0x009394	0x00939A	instrucao_remontada	Continuação de 0x009390.
+0x00939C	0x0093A0	instrucao_remontada	Continuação de 0x00939A.
+0x0093A0	0x0093A4	instrucao_remontada	Continuação de 0x00939C.
+0x00950A	0x00950E	instrucao_remontada	Continuação de 0x009506.
+0x009510	0x009516	instrucao_remontada	Continuação de 0x00950E.
+0x00951A	0x009520	instrucao_remontada	Desvio direto de 0x00950E.
+0x009522	0x009528	instrucao_remontada	Continuação de 0x009520.
+0x00952A	0x009530	instrucao_remontada	Continuação de 0x009528.
+0x009532	0x009538	instrucao_remontada	Desvio direto de 0x009520.
+0x00953C	0x009542	instrucao_remontada	Continuação de 0x009538.
+0x009546	0x00954A	instrucao_remontada	Continuação de 0x009544.
+0x00954C	0x009552	instrucao_remontada	Continuação de 0x00954A.
+0x009644	0x00964A	instrucao_remontada	Continuação de 0x009642.
+0x00964C	0x009652	instrucao_remontada	Continuação de 0x00964A.
+0x009654	0x00965A	instrucao_remontada	Continuação de 0x009652.
+0x009682	0x00968A	instrucao_remontada	Continuação de 0x00967E.
+0x0096D6	0x0096D8	instrucao_remontada	Continuação de 0x0096D2.
+0x009752	0x009754	instrucao_remontada	Continuação de 0x00974E.
+0x009790	0x009798	instrucao_remontada	Continuação de 0x00978E.
+0x00980C	0x009812	instrucao_remontada	Continuação de 0x009808.
+0x009820	0x009822	instrucao_remontada	Continuation restores A0, transfer through A1
+0x009848	0x00984A	instrucao_remontada	Continuação de 0x009844.
+0x009870	0x009874	instrucao_remontada	Continuação de 0x00986C.
+0x009874	0x009876	instrucao_remontada	Continuação de 0x009870.
+0x0098BC	0x0098BE	instrucao_remontada	Desvio direto de 0x00988C.
+0x0098CE	0x0098D2	instrucao_remontada	Continuação de 0x0098C8.
+0x0098D2	0x0098D6	instrucao_remontada	Continuação de 0x0098CE.
+0x0098D6	0x0098DA	instrucao_remontada	Continuação de 0x0098D2.
+0x0098DA	0x0098DC	instrucao_remontada	Continuação de 0x0098D6.
+0x0098EC	0x0098F0	instrucao_remontada	Fallthrough of BEQ after test of bit 12 at 0x0098E4
+0x0098F0	0x0098F4	instrucao_remontada	Continuação de 0x0098EC.
+0x0098F4	0x0098F6	instrucao_remontada	Desvio direto de 0x0098EA.
+0x009904	0x009906	instrucao_remontada	Continuação de 0x009900.
+0x009938	0x00993A	instrucao_remontada	Continuação de 0x009932.
+0x009998	0x00999E	instrucao_remontada	Continuação de 0x009990.
+0x0099A0	0x0099A6	instrucao_remontada	Continuação de 0x00999E.
+0x0099A6	0x0099AC	instrucao_remontada	Continuação de 0x0099A0.
+0x0099E6	0x0099E8	instrucao_remontada	fallthrough do MOVEM seguido de JMP por A1
+0x009A26	0x009A2A	instrucao_remontada	Continuação de 0x009A24.
+0x009A5A	0x009A5E	instrucao_remontada	Continuação de 0x009A58.
+0x009B5A	0x009B5C	instrucao_remontada	A0 vem de [$0D18]+$12 e o JMP continua o caminho de $009B4A
+0x009B80	0x009B82	instrucao_remontada	Continuação de 0x009B7E.
+0x009B82	0x009B84	instrucao_remontada	Desvio direto de 0x009B7A.
+0x009B86	0x009B8C	instrucao_remontada	Continuação de 0x009B84.
+0x009BB4	0x009BBA	instrucao_remontada	Continuação de 0x009BB0.
+0x009BBA	0x009BC0	instrucao_remontada	Continuação de 0x009BB4.
+0x009CD8	0x009CDC	instrucao_remontada	Continuação de 0x009CD6.
+0x009CDC	0x009CE0	instrucao_remontada	Continuação de 0x009CD8.
+0x009CE0	0x009CE2	instrucao_remontada	Desvio direto de 0x009CD6.
+0x009EB2	0x009EB8	instrucao_remontada	Desvio direto de 0x009E36.
+0x00A094	0x00A09A	instrucao_remontada	Continuação de 0x00A090.
+0x00A0B0	0x00A0B6	instrucao_remontada	Continuação de 0x00A0AC.
+0x00A0BE	0x00A0C6	instrucao_codificada	Continuação de 0x00A0BA. A forma mulul #100,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A100	0x00A106	instrucao_remontada	Desvio direto de 0x00A0F4.
+0x00A108	0x00A10E	instrucao_remontada	Continuação de 0x00A106.
+0x00A112	0x00A118	instrucao_remontada	Continuação de 0x00A110.
+0x00A120	0x00A128	instrucao_codificada	Continuação de 0x00A11C. A forma mulul #100,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A162	0x00A168	instrucao_remontada	Desvio direto de 0x00A156.
+0x00A16A	0x00A170	instrucao_remontada	Continuação de 0x00A168.
+0x00A1B4	0x00A1BA	instrucao_remontada	Desvio direto de 0x00A034.
+0x00A1BA	0x00A1BC	instrucao_remontada	Desvio direto de 0x00A00A.
+0x00A1C2	0x00A1C6	instrucao_codificada	Continuação de 0x00A1C0. A forma mulul %d3,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A202	0x00A206	instrucao_codificada	Continuação de 0x00A1FE. A forma mulul %d2,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A222	0x00A22A	instrucao_codificada	Continuação de 0x00A21E. A forma mulul #3600,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A270	0x00A278	instrucao_codificada	Continuação de 0x00A26E. A forma mulul #3600,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A404	0x00A408	instrucao_remontada	Continuação de 0x00A402.
+0x00A500	0x00A504	instrucao_remontada	Continuação de 0x00A4FE.
+0x00A51C	0x00A522	instrucao_remontada	Continuação de 0x00A51A.
+0x00A532	0x00A538	instrucao_remontada	Desvio direto de 0x00A52A.
+0x00A53A	0x00A540	instrucao_remontada	Continuação de 0x00A538.
+0x00A540	0x00A546	instrucao_remontada	Continuação de 0x00A53A.
+0x00A548	0x00A54E	instrucao_remontada	Continuação de 0x00A546.
+0x00A5A2	0x00A5A4	instrucao_remontada	Desvio direto de 0x00A4C4.
+0x00A5DA	0x00A5E2	instrucao_codificada	Continuação de 0x00A5D6. A forma mulul #900000,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00A634	0x00A638	instrucao_remontada	Continuação de 0x00A632.
+0x00A63A	0x00A63E	instrucao_remontada	Continuação de 0x00A638.
+0x00A670	0x00A672	instrucao_remontada	Desvio direto de 0x00A638.
+0x00A866	0x00A868	instrucao_remontada	Continuação de 0x00A864.
+0x00A892	0x00A898	instrucao_remontada	Continuação de 0x00A890.
+0x00A89C	0x00A8A2	instrucao_remontada	Continuação de 0x00A898.
+0x00A8A6	0x00A8AC	instrucao_remontada	Continuação de 0x00A8A2.
+0x00A8BC	0x00A8C0	instrucao_remontada	Continuação de 0x00A8B8.
+0x00A8CA	0x00A8D0	instrucao_remontada	Desvio direto de 0x00A8C0.
+0x00AA32	0x00AA36	instrucao_remontada	Continuação de 0x00AA30.
+0x00AA3C	0x00AA40	instrucao_remontada	Continuação de 0x00AA3A.
+0x00AA9A	0x00AA9E	instrucao_remontada	Continuação de 0x00AA98.
+0x00AAAC	0x00AAAE	instrucao_remontada	Continuação de 0x00AAA6.
+0x00AD52	0x00AD54	instrucao_codificada	Continuação de 0x00AD50.
+0x00AD54	0x00AD56	instrucao_remontada	Continuação de 0x00AD52.
+0x00AD56	0x00AD58	instrucao_codificada	Continuação de 0x00AD54.
+0x00AD58	0x00AD60	instrucao_remontada	Continuação de 0x00AD56.
+0x00AD60	0x00AD62	instrucao_remontada	Continuação de 0x00AD58.
+0x00AD62	0x00AD66	instrucao_remontada	Continuação de 0x00AD60.
+0x00AD66	0x00AD68	instrucao_remontada	Continuação de 0x00AD62.
+0x00AE90	0x00AE96	instrucao_codificada	Continuação de 0x00AE8E. A forma orl #520093696,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00AF54	0x00AF5A	instrucao_codificada	Continuação de 0x00AF52. A forma orl #520093696,%d0 reconstruída pelo assembler canônico difere da palavra original.
+0x00B1F2	0x00B1F8	instrucao_codificada	Continuação de 0x00B1EE. A forma addl #69632,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x00B21C	0x00B21E	instrucao_remontada	Continuação de 0x00B21A.
+0x00B3BE	0x00B3C0	instrucao_remontada	Continuação de 0x00B3BC.
+0x00B542	0x00B548	instrucao_remontada	Continuação de 0x00B53E.
+0x00B5AC	0x00B5B2	instrucao_remontada	Continuação de 0x00B5AA.
+0x00B5BC	0x00B5C2	instrucao_remontada	Continuação de 0x00B5BA.
+0x00B61A	0x00B61E	instrucao_remontada	Continuação de 0x00B618.
+0x00B61E	0x00B624	instrucao_remontada	Continuação de 0x00B61A.
+0x00B626	0x00B62A	instrucao_remontada	Continuação de 0x00B624.
+0x00B62C	0x00B630	instrucao_remontada	Continuação de 0x00B62A.
+0x00B63A	0x00B63C	instrucao_remontada	Continuação de 0x00B636.
+0x00B642	0x00B644	instrucao_remontada	Continuação de 0x00B63E.
+0x00B650	0x00B654	instrucao_remontada	Continuação de 0x00B64E.
+0x00B656	0x00B65C	instrucao_remontada	Continuação de 0x00B654.
+0x00B65E	0x00B664	instrucao_remontada	Continuação de 0x00B65C.
+0x00B664	0x00B66A	instrucao_remontada	Desvio direto de 0x00B65C.
+0x00B67A	0x00B680	instrucao_remontada	Continuação de 0x00B676.
+0x00B69E	0x00B6A4	instrucao_remontada	Continuação de 0x00B69C.
+0x00B6A6	0x00B6AC	instrucao_remontada	Continuação de 0x00B6A4.
+0x00B6FC	0x00B702	instrucao_remontada	Desvio direto de 0x00B69C.
+0x00B710	0x00B716	instrucao_remontada	Continuação de 0x00B70C.
+0x00B756	0x00B75C	instrucao_remontada	Continuação de 0x00B754.
+0x00B772	0x00B774	instrucao_remontada	Continuação de 0x00B76E.
+0x00B9E8	0x00B9EE	instrucao_remontada	Continuação de 0x00B9E6.
+0x00B9F0	0x00B9F2	instrucao_remontada	Desvio direto de 0x00B9DA.
+0x00B9F2	0x00B9F6	instrucao_remontada	Continuação de 0x00B9F0.
+0x00B9F6	0x00B9FA	instrucao_remontada	Continuação de 0x00B9F2.
+0x00B9FA	0x00B9FC	instrucao_remontada	Continuação de 0x00B9F6.
+0x00B9FC	0x00B9FE	instrucao_remontada	Continuação de 0x00B9FA.
+0x00B9FE	0x00BA02	instrucao_remontada	Continuação de 0x00B9FC.
+0x00BA02	0x00BA04	instrucao_remontada	Continuação de 0x00B9FE.
+0x00BA04	0x00BA0A	instrucao_remontada	Continuação de 0x00BA02.
+0x00BA0A	0x00BA10	instrucao_remontada	Continuação de 0x00BA04.
+0x00BA10	0x00BA12	instrucao_remontada	Continuação de 0x00BA0A.
+0x00BA12	0x00BA14	instrucao_remontada	Desvio direto de 0x00B9C0.
+0x00BA14	0x00BA1A	instrucao_remontada	Desvio direto de 0x00B9CA.
+0x00BA34	0x00BA3A	instrucao_remontada	Desvio direto de 0x00BA2C.
+0x00BA3C	0x00BA42	instrucao_remontada	Continuação de 0x00BA3A.
+0x00BA44	0x00BA4A	instrucao_remontada	Continuação de 0x00BA42.
+0x00BA4A	0x00BA4E	instrucao_remontada	Desvio direto de 0x00BA54.
+0x00BA50	0x00BA54	instrucao_remontada	Continuação de 0x00BA4E.
+0x00BA58	0x00BA5E	instrucao_remontada	Desvio direto de 0x00BA4E.
+0x00BA66	0x00BA6A	instrucao_remontada	Continuação de 0x00BA62.
+0x00BA7E	0x00BA84	instrucao_remontada	Continuação de 0x00BA7C.
+0x00BA84	0x00BA8A	instrucao_remontada	Continuação de 0x00BA7E.
+0x00BA90	0x00BA96	instrucao_remontada	Continuação de 0x00BA8A.
+0x00BAAC	0x00BAB2	instrucao_remontada	Continuação de 0x00BAAA.
+0x00BAB4	0x00BAB8	instrucao_remontada	Continuação de 0x00BAB2.
+0x00BABA	0x00BAC0	instrucao_remontada	Continuação de 0x00BAB8.
+0x00BAC2	0x00BAC8	instrucao_remontada	Continuação de 0x00BAC0.
+0x00BAD2	0x00BAD8	instrucao_remontada	Continuação de 0x00BAD0.
+0x00BB14	0x00BB18	instrucao_remontada	Desvio direto de 0x00BB0A.
+0x00BB1A	0x00BB1E	instrucao_remontada	Continuação de 0x00BB18.
+0x00BB2E	0x00BB32	instrucao_remontada	Continuação de 0x00BB2C.
+0x00BB4E	0x00BB52	instrucao_remontada	Continuação de 0x00BB4C.
+0x00BB54	0x00BB58	instrucao_remontada	Continuação de 0x00BB52.
+0x00BB8E	0x00BB94	instrucao_remontada	Continuação de 0x00BB88.
+0x00BB96	0x00BB9A	instrucao_remontada	Continuação de 0x00BB94.
+0x00BB9C	0x00BBA2	instrucao_remontada	Continuação de 0x00BB9A.
+0x00BBAC	0x00BBAE	instrucao_remontada	Continuação de 0x00BBA8.
+0x00BBB8	0x00BBBC	instrucao_remontada	Continuação de 0x00BBB6.
+0x00BBE2	0x00BBE6	instrucao_remontada	Desvio direto de 0x00BB76.
+0x00BBE8	0x00BBEC	instrucao_remontada	Continuação de 0x00BBE6.
+0x00BBF2	0x00BBF8	instrucao_remontada	Continuação de 0x00BBEC.
+0x00BBF8	0x00BBFE	instrucao_remontada	Continuação de 0x00BBF2.
+0x00BE68	0x00BE6C	instrucao_remontada	Continuação de 0x00BE64.
+0x00BE80	0x00BE84	instrucao_remontada	Continuação de 0x00BE7C.
+0x00BEEC	0x00BEF0	instrucao_remontada	Continuação de 0x00BEEA.
+0x00BEF2	0x00BEF6	instrucao_remontada	Continuação de 0x00BEF0.
+0x00BF34	0x00BF38	instrucao_remontada	Continuação de 0x00BF32.
+0x00BF4A	0x00BF4E	instrucao_remontada	Continuação de 0x00BF48.
+0x00BF6A	0x00BF6C	instrucao_remontada	Continuação de 0x00BF68.
+0x00BF6E	0x00BF70	instrucao_remontada	Continuação de 0x00BF6C.
+0x00BF8C	0x00BF90	instrucao_remontada	Continuação de 0x00BF88.
+0x00BFCC	0x00BFCE	instrucao_remontada	Continuação de 0x00BFCA.
+0x00BFF0	0x00BFF4	instrucao_remontada	Continuação de 0x00BFEE.
+0x00C01C	0x00C01E	instrucao_remontada	Desvio direto de 0x00C018.
+0x00C024	0x00C026	instrucao_remontada	Continuação de 0x00C022.
+0x00C05C	0x00C060	instrucao_remontada	Continuação de 0x00C058.
+0x00C076	0x00C07A	instrucao_remontada	Continuação de 0x00C074.
+0x00C07A	0x00C07E	instrucao_remontada	Continuação de 0x00C076.
+0x00C08A	0x00C08E	instrucao_remontada	LEA 0x00C080 carrega A5; BRA 0x00C084 entra em 0x00C21E, JMP (A5) em 0x00C228 retorna ao endereço publicado.
+0x00C08E	0x00C092	instrucao_remontada	Continuação de 0x00C08A.
+0x00C0F4	0x00C0F8	instrucao_remontada	Continuação de 0x00C0EE.
+0x00C0FA	0x00C0FE	instrucao_remontada	Continuação de 0x00C0F8.
+0x00C10C	0x00C110	instrucao_remontada	Continuação de 0x00C10A.
+0x00C160	0x00C164	instrucao_remontada	Continuação de 0x00C15E.
+0x00C174	0x00C178	instrucao_remontada	LEA 0x00C16A carrega A5; BRA 0x00C16E entra em 0x00C21E, JMP (A5) em 0x00C228 retorna ao endereço publicado.
+0x00C178	0x00C17C	instrucao_remontada	Continuação de 0x00C174.
+0x00C1EA	0x00C1EE	instrucao_remontada	Continuação de 0x00C1E8.
+0x00C1EE	0x00C1F2	instrucao_remontada	Continuação de 0x00C1EA.
+0x00C202	0x00C206	instrucao_remontada	Continuação de 0x00C1FE.
+0x00C20A	0x00C210	instrucao_remontada	Continuação de 0x00C206.
+0x00C21A	0x00C21E	instrucao_remontada	Continuação de 0x00C216.
+0x00C236	0x00C23A	instrucao_remontada	Continuação de 0x00C234.
+0x00C2AA	0x00C2B0	instrucao_remontada	Continuação de 0x00C2A4.
+0x00C2B6	0x00C2BA	instrucao_remontada	Continuação de 0x00C2B0.
+0x00C2BA	0x00C2C0	instrucao_remontada	Desvio direto de 0x00C2C0.
+0x00C312	0x00C316	instrucao_remontada	Continuação de 0x00C30E.
+0x00C316	0x00C31A	instrucao_remontada	Continuação de 0x00C312.
+0x00C3BA	0x00C3C0	instrucao_remontada	Continuação de 0x00C3B4.
+0x00C3C6	0x00C3CA	instrucao_remontada	Continuação de 0x00C3C0.
+0x00C3CA	0x00C3D0	instrucao_remontada	Desvio direto de 0x00C3D0.
+0x00C424	0x00C428	instrucao_remontada	Continuação de 0x00C422.
+0x00C42E	0x00C432	instrucao_remontada	Continuação de 0x00C42A.
+0x00C432	0x00C438	instrucao_remontada	Desvio direto de 0x00C438.
+0x00C442	0x00C448	instrucao_remontada	Continuação de 0x00C43E.
+0x00C458	0x00C45E	instrucao_remontada	Continuação de 0x00C454.
+0x00C46E	0x00C470	instrucao_remontada	Continuação de 0x00C46A.
+0x00C470	0x00C476	instrucao_remontada	Desvio direto de 0x00C31A.
+0x00C484	0x00C488	instrucao_remontada	Continuação de 0x00C480.
+0x00C488	0x00C48A	instrucao_remontada	Continuação de 0x00C484.
+0x00C4A6	0x00C4AA	instrucao_remontada	Continuação de 0x00C4A4.
+0x00C910	0x00C912	instrucao_codificada	Continuação de 0x00C90E.
+0x00C912	0x00C914	instrucao_remontada	Continuação de 0x00C910.
+0x00C914	0x00C916	instrucao_remontada	Continuação de 0x00C912.
+0x00C916	0x00C918	instrucao_codificada	Continuação de 0x00C914.
+0x00C918	0x00C91A	instrucao_remontada	Continuação de 0x00C916.
+0x00C91A	0x00C91C	instrucao_remontada	Continuação de 0x00C918.
+0x00C91C	0x00C91E	instrucao_remontada	Continuação de 0x00C91A.
+0x00C91E	0x00C922	instrucao_remontada	Continuação de 0x00C91C.
+0x00C922	0x00C924	instrucao_remontada	Continuação de 0x00C91E.
+0x00C924	0x00C928	instrucao_remontada	Continuação de 0x00C922.
+0x00C99E	0x00C9A6	instrucao_remontada	Continuação de 0x00C99A.
+0x00C9D2	0x00C9DA	instrucao_remontada	Continuação de 0x00C9CE.
+0x00C9FA	0x00CA02	instrucao_remontada	Continuação de 0x00C9F6.
+0x00CAA0	0x00CAA4	instrucao_remontada	Continuação de 0x00CA9C.
+0x00CAC8	0x00CACE	instrucao_remontada	Continuação de 0x00CAC6.
+0x00CAE6	0x00CAEA	instrucao_remontada	Continuação de 0x00CAE4.
+0x00CB5E	0x00CB66	instrucao_remontada	Continuação de 0x00CB5A.
+0x00CB92	0x00CB9A	instrucao_remontada	Continuação de 0x00CB8E.
+0x00CBC0	0x00CBC8	instrucao_remontada	Continuação de 0x00CBBE.
+0x00CBD6	0x00CBDE	instrucao_remontada	Continuação de 0x00CBD2.
+0x00CBEC	0x00CBEE	instrucao_remontada	Continuação de 0x00CBE8.
+0x00CBF8	0x00CC00	instrucao_remontada	Continuação de 0x00CBF4.
+0x00CC26	0x00CC2E	instrucao_remontada	Continuação de 0x00CC22.
+0x00CC3A	0x00CC3C	instrucao_remontada	Continuação de 0x00CC36.
+0x00CC4E	0x00CC56	instrucao_remontada	Continuação de 0x00CC4A.
+0x00CC7C	0x00CC84	instrucao_remontada	Continuação de 0x00CC78.
+0x00CC96	0x00CC98	instrucao_remontada	Continuação de 0x00CC92.
+0x00CC9E	0x00CCA0	instrucao_remontada	Continuação de 0x00CC9C.
+0x00CCAA	0x00CCB2	instrucao_remontada	Continuação de 0x00CCA6.
+0x00CCEA	0x00CCEC	instrucao_remontada	Continuação de 0x00CCE8.
+0x00CD30	0x00CD38	instrucao_remontada	Continuação de 0x00CD2E.
+0x00CD4A	0x00CD52	instrucao_remontada	Continuação de 0x00CD46.
+0x00CD8C	0x00CD90	instrucao_remontada	Desvio direto de 0x0001FA.
+0x00CDB4	0x00CDBA	instrucao_remontada	Continuação de 0x00CDB0.
+0x00CE70	0x00CE74	instrucao_remontada	Desvio direto de 0x00016E.
+0x00CE74	0x00CE78	instrucao_remontada	Continuação de 0x00CE70.
+0x00CE78	0x00CE7C	instrucao_remontada	Continuação de 0x00CE74.
+0x00CE88	0x00CE8E	instrucao_remontada	Desvio direto de 0x00CE74.
+0x00CEB2	0x00CEB6	instrucao_remontada	Continuação de 0x00CEAE.
+0x00CF12	0x00CF16	instrucao_remontada	Continuação de 0x00CF0E.
+0x00CF1E	0x00CF22	instrucao_remontada	Continuação de 0x00CF1C.
+0x00CF22	0x00CF26	instrucao_remontada	Continuação de 0x00CF1E.
+0x00CF26	0x00CF2A	instrucao_remontada	Continuação de 0x00CF22.
+0x00CF2A	0x00CF2E	instrucao_remontada	Continuação de 0x00CF26.
+0x00CF2E	0x00CF32	instrucao_remontada	Continuação de 0x00CF2A.
+0x00CFCA	0x00CFCE	instrucao_remontada	Continuação de 0x00CFC4.
+0x00CFE6	0x00CFE8	instrucao_remontada	Continuação de 0x00CFE4.
+0x00D020	0x00D022	instrucao_remontada	Continuação de 0x00D01E.
+0x00D022	0x00D024	instrucao_remontada	Continuação de 0x00D020.
+0x00D0C6	0x00D0C8	instrucao_codificada	Continuação de 0x00D0C4.
+0x00D0C8	0x00D0CA	instrucao_remontada	Continuação de 0x00D0C6.
+0x00D110	0x00D112	instrucao_codificada	Continuação de 0x00D10E.
+0x00D112	0x00D116	instrucao_remontada	Continuação de 0x00D110.
+0x00D116	0x00D118	instrucao_remontada	Continuação de 0x00D112.
+0x00D11E	0x00D120	instrucao_codificada	Continuação de 0x00D11C.
+0x00D120	0x00D122	instrucao_remontada	Continuação de 0x00D11E.
+0x00D224	0x00D22C	instrucao_remontada	Continuação de 0x00D222.
+0x00D232	0x00D234	instrucao_remontada	Continuação de 0x00D22E.
+0x00D23C	0x00D23E	instrucao_remontada	Continuação de 0x00D23A.
+0x00D242	0x00D246	instrucao_remontada	Continuação de 0x00D240.
+0x00D37C	0x00D382	instrucao_remontada	Continuação de 0x00D378.
+0x00D65C	0x00D660	instrucao_remontada	Desvio direto de 0x00015A.
+0x00D67C	0x00D680	instrucao_remontada	Continuação de 0x00D676.
+0x00D68E	0x00D692	instrucao_remontada	Continuação de 0x00D688.
+0x00D6C6	0x00D6CA	instrucao_remontada	Continuação de 0x00D6C0.
+0x00D6D0	0x00D6D4	instrucao_remontada	Continuação de 0x00D6CA.
+0x00D8DE	0x00D8E2	instrucao_remontada	Continuação de 0x00D8DC.
+0x00D8E8	0x00D8EC	instrucao_remontada	Desvio direto de 0x00D8E2.
+0x00D910	0x00D914	instrucao_remontada	Continuação de 0x00D90E.
+0x00D91A	0x00D91E	instrucao_remontada	Desvio direto de 0x00D914.
+0x00D942	0x00D946	instrucao_remontada	Continuação de 0x00D940.
+0x00D94C	0x00D950	instrucao_remontada	Desvio direto de 0x00D946.
+0x00D97A	0x00D97E	instrucao_remontada	Continuação de 0x00D978.
+0x00D980	0x00D982	instrucao_remontada	Continuação de 0x00D97E.
+0x00D984	0x00D988	instrucao_remontada	Continuação de 0x00D982.
+0x00D98A	0x00D98C	instrucao_remontada	Continuação de 0x00D988.
+0x00D994	0x00D998	instrucao_remontada	Continuação de 0x00D992.
+0x00D99A	0x00D99C	instrucao_remontada	Continuação de 0x00D998.
+0x00D99E	0x00D9A2	instrucao_remontada	Continuação de 0x00D99C.
+0x00D9A4	0x00D9A6	instrucao_remontada	Continuação de 0x00D9A2.
+0x00DA52	0x00DA54	instrucao_remontada	Continuação de 0x00DA50.
+0x00DA56	0x00DA5A	instrucao_remontada	Continuação de 0x00DA54.
+0x00DA70	0x00DA74	instrucao_remontada	Continuação de 0x00DA6E.
+0x00DA76	0x00DA7A	instrucao_remontada	Desvio direto de 0x00DA54.
+0x00DA86	0x00DA8A	instrucao_remontada	Continuação de 0x00DA80.
+0x00DADC	0x00DAE0	instrucao_remontada	Continuação de 0x00DADA.
+0x00DAEC	0x00DAF0	instrucao_remontada	Desvio direto de 0x00DADA.
+0x00DB6E	0x00DB74	instrucao_remontada	Continuação de 0x00DB6C.
+0x00DC3A	0x00DC3E	instrucao_remontada	Desvio direto de 0x00DC36.
+0x00DDA8	0x00DDAC	instrucao_remontada	Continuação de 0x00DDA6.
+0x00DDAE	0x00DDB2	instrucao_remontada	Continuação de 0x00DDAC.
+0x00E070	0x00E072	instrucao_remontada	Desvio direto de 0x00DFF6.
+0x00E12C	0x00E132	instrucao_remontada	Desvio direto de 0x00E0EE.
+0x00E28C	0x00E290	instrucao_remontada	Continuação de 0x00E288.
+0x00E314	0x00E316	instrucao_remontada	Continuação de 0x00E310.
+0x00EA04	0x00EA08	instrucao_remontada	Continuação de 0x00EA02.
+0x00EA1A	0x00EA20	instrucao_remontada	Continuação de 0x00EA14.
+0x00EA2C	0x00EA30	instrucao_remontada	Continuação de 0x00EA26.
+0x00EA32	0x00EA36	instrucao_remontada	Continuação de 0x00EA30.
+0x00EA4E	0x00EA54	instrucao_remontada	Continuação de 0x00EA48.
+0x00EA7A	0x00EA7E	instrucao_remontada	Continuação de 0x00EA74.
+0x00EA8C	0x00EA92	instrucao_remontada	Continuação de 0x00EA86.
+0x00EA9C	0x00EAA0	instrucao_remontada	Continuação de 0x00EA9A.
+0x00EB1A	0x00EB1C	instrucao_remontada	Continuação de 0x00EB18.
+0x00EB1C	0x00EB20	instrucao_remontada	Continuação de 0x00EB1A.
+0x00EB4C	0x00EB4E	instrucao_remontada	Desvio direto de 0x00EB48.
+0x00EB4E	0x00EB54	instrucao_remontada	Desvio direto de 0x00EAAA.
+0x00EB56	0x00EB5A	instrucao_remontada	Continuação de 0x00EB54.
+0x00EB64	0x00EB68	instrucao_remontada	Continuação de 0x00EB62.
+0x00EB70	0x00EB76	instrucao_remontada	Continuação de 0x00EB6A.
+0x00EBB0	0x00EBB4	instrucao_remontada	Continuação de 0x00EBAE.
+0x00EBB6	0x00EBB8	instrucao_remontada	Desvio direto de 0x00EB5A.
+0x00EBB8	0x00EBBE	instrucao_remontada	Ponteiro inicial em 0x005E28, instalado por 0x005DF4 e lido pelo thunk 0x00ECC8.
+0x00EBCC	0x00EBD2	instrucao_remontada	Continuação de 0x00EBC6.
+0x00EBDC	0x00EBE0	instrucao_remontada	Ponteiro inicial em 0x005E2C, instalado por 0x005DF4 e lido pelo thunk 0x00ECBE.
+0x00EBF4	0x00EBF8	instrucao_remontada	Continuação de 0x00EBF2.
+0x00EC00	0x00EC06	instrucao_remontada	Continuação de 0x00EBFA.
+0x00EC24	0x00EC2A	instrucao_remontada	Continuação de 0x00EC1E.
+0x00EC36	0x00EC3C	instrucao_remontada	Desvio direto de 0x00EABC.
+0x00EC3C	0x00EC3E	instrucao_remontada	Continuação de 0x00EC36.
+0x00EC50	0x00EC56	instrucao_remontada	Continuação de 0x00EC4A.
+0x00EC6E	0x00EC70	instrucao_remontada	Continuação de 0x00EC6C.
+0x00EC76	0x00EC7C	instrucao_remontada	Continuação de 0x00EC70.
+0x00EC8A	0x00EC8C	instrucao_remontada	Continuação de 0x00EC88.
+0x00EC8C	0x00EC92	instrucao_remontada	Desvio direto de 0x00EAEE.
+0x00EC92	0x00EC98	instrucao_remontada	Continuação de 0x00EC8C.
+0x00EC98	0x00EC9A	instrucao_remontada	Continuação de 0x00EC92.
+0x00EC9A	0x00EC9E	instrucao_remontada	Continuação de 0x00EC98.
+0x00EC9E	0x00ECA0	instrucao_remontada	Continuação de 0x00EC9A.
+0x00ECA0	0x00ECA2	instrucao_remontada	Continuação de 0x00EC9E.
+0x00F5BA	0x00F5BE	instrucao_remontada	Continuação de 0x00F5B8.
+0x00F5FE	0x00F602	instrucao_remontada	LEA 0x00F5F4 carrega A5; BRA 0x00F5F8 entra em 0x00F81A, JMP (A5) em 0x00F826 retorna ao endereço publicado.
+0x00F604	0x00F608	instrucao_remontada	Continuação de 0x00F602.
+0x00F60A	0x00F60E	instrucao_remontada	Continuação de 0x00F608.
+0x00F61A	0x00F61E	instrucao_remontada	LEA 0x00F610 carrega A5; BRA 0x00F614 entra em 0x00F81A, JMP (A5) em 0x00F826 retorna ao endereço publicado.
+0x00F684	0x00F688	instrucao_remontada	Continuação de 0x00F682.
+0x00F68A	0x00F68E	instrucao_remontada	Continuação de 0x00F688.
+0x00F6CE	0x00F6D0	instrucao_remontada	Continuação de 0x00F6CC.
+0x00F6D0	0x00F6D4	instrucao_remontada	Continuação de 0x00F6CE.
+0x00F6F4	0x00F6F6	instrucao_remontada	Desvio direto de 0x00F6F0.
+0x00F73A	0x00F73E	instrucao_remontada	Continuação de 0x00F738.
+0x00F74A	0x00F74E	instrucao_remontada	Continuação de 0x00F746.
+0x00F77C	0x00F782	instrucao_remontada	Continuação de 0x00F77A.
+0x00F784	0x00F788	instrucao_remontada	Continuação de 0x00F782.
+0x00F79A	0x00F79E	instrucao_remontada	Continuação de 0x00F796.
+0x00F7A0	0x00F7A4	instrucao_remontada	Continuação de 0x00F79E.
+0x00F7A6	0x00F7AA	instrucao_remontada	Continuação de 0x00F7A4.
+0x00F7EC	0x00F7F0	instrucao_remontada	Continuação de 0x00F7EA.
+0x00F802	0x00F806	instrucao_remontada	Continuação de 0x00F7FE.
+0x00F808	0x00F80A	instrucao_remontada	Continuação de 0x00F806.
+0x00F80A	0x00F810	instrucao_remontada	Desvio direto de 0x00F698.
+0x00F898	0x00F89E	instrucao_remontada	Continuação de 0x00F894.
+0x00F90C	0x00F912	instrucao_remontada	Ponteiro inicial em 0x005E58, instalado por 0x005DF4 e lido pelo thunk 0x00FC58.
+0x00F91A	0x00F91E	instrucao_remontada	Continuação de 0x00F916.
+0x00F92A	0x00F930	instrucao_remontada	Desvio direto de 0x00F924.
+0x00F9EE	0x00F9F4	instrucao_remontada	Continuação de 0x00F9EA.
+0x00FA16	0x00FA1C	instrucao_remontada	Continuação de 0x00FA10.
+0x00FABA	0x00FAC0	instrucao_remontada	Continuação de 0x00FAB6.
+0x00FB46	0x00FB4C	instrucao_remontada	Continuação de 0x00FB44.
+0x00FB50	0x00FB52	instrucao_remontada	Continuação de 0x00FB4C.
+0x00FD38	0x00FD3E	instrucao_remontada	Continuação de 0x00FD36.
+0x00FDCE	0x00FDD4	instrucao_remontada	Continuação de 0x00FDCA.
+0x00FDE0	0x00FDE6	instrucao_remontada	Continuação de 0x00FDDE.
+0x00FDEC	0x00FDF2	instrucao_remontada	Continuação de 0x00FDEA.
+0x00FE30	0x00FE32	instrucao_remontada	Ponteiro inicial em 0x005E0C, instalado por 0x005DF4 e lido pelo thunk 0x00FE34.
+0x00FE40	0x00FE48	instrucao_remontada	Ponteiro inicial em 0x005E9C, instalado por 0x005DF4 e lido pelo thunk 0x00FE68.
+0x00FE58	0x00FE5A	instrucao_codificada	Continuação de 0x00FE56.
+0x00FE5A	0x00FE5C	instrucao_remontada	Continuação de 0x00FE58.
+0x00FEDE	0x00FEE2	instrucao_remontada	Continuação de 0x00FEDC.
+0x00FF0E	0x00FF12	instrucao_remontada	Continuação de 0x00FF0C.
+0x00FF20	0x00FF24	instrucao_remontada	Continuação de 0x00FF1E.
+0x00FF6C	0x00FF6E	instrucao_remontada	Continuação de 0x00FF68.
+0x00FF86	0x00FF8A	instrucao_remontada	Continuação de 0x00FF84.
+0x0100C2	0x0100C8	instrucao_remontada	Continuação de 0x0100BC.
+0x01010E	0x010114	instrucao_remontada	Continuação de 0x010108.
+0x010148	0x01014A	instrucao_remontada	Continuação de 0x010144.
+0x010162	0x010166	instrucao_remontada	Continuação de 0x010160.
+0x010188	0x01018A	instrucao_remontada	Continuação de 0x010184.
+0x0101A2	0x0101A6	instrucao_remontada	Continuação de 0x0101A0.
+0x0101F2	0x0101F6	instrucao_remontada	Continuação de 0x0101EE.
+0x010210	0x01021A	instrucao_remontada	Continuação de 0x01020E.
+0x010226	0x010228	instrucao_remontada	Desvio direto de 0x0101F6.
+0x0102A0	0x0102A2	instrucao_remontada	Desvio direto de 0x01027C.
+0x0102BA	0x0102BC	instrucao_codificada	Continuação de 0x0102B8.
+0x0102BC	0x0102C0	instrucao_remontada	Continuação de 0x0102BA.
+0x0102C0	0x0102C2	instrucao_remontada	Continuação de 0x0102BC.
+0x0102C8	0x0102CA	instrucao_codificada	Continuação de 0x0102C6.
+0x0102CA	0x0102CE	instrucao_remontada	Continuação de 0x0102C8.
+0x0102D4	0x0102DA	instrucao_remontada	Continuação de 0x0102D0.
+0x0102E2	0x0102E4	instrucao_codificada	Continuação de 0x0102DE.
+0x010338	0x01033C	instrucao_remontada	Continuação de 0x010332.
+0x010346	0x01034A	instrucao_remontada	Continuação de 0x010344.
+0x01034C	0x010350	instrucao_remontada	Desvio direto de 0x010330.
+0x010408	0x01040C	instrucao_remontada	Desvio direto de 0x000154.
+0x01040C	0x010410	instrucao_remontada	Continuação de 0x010408.
+0x010410	0x010414	instrucao_remontada	Continuação de 0x01040C.
+0x010414	0x010416	instrucao_remontada	Continuação de 0x010410.
+0x010416	0x01041A	instrucao_remontada	Continuação de 0x010414.
+0x01041A	0x01041E	instrucao_remontada	Continuação de 0x010416.
+0x01043A	0x01043E	instrucao_remontada	Continuação de 0x010434.
+0x01047C	0x01047E	instrucao_remontada	Desvio direto de 0x01043E.
+0x01047E	0x010482	instrucao_remontada	Desvio direto de 0x00012E.
+0x010516	0x010518	instrucao_remontada	Desvio direto de 0x0104C4.
+0x010518	0x01051A	instrucao_remontada	Desvio direto de 0x010494.
+0x01051A	0x01051E	instrucao_remontada	Continuação de 0x010518.
+0x01051E	0x010524	instrucao_remontada	Continuação de 0x01051A.
+0x010524	0x010528	instrucao_remontada	Continuação de 0x01051E.
+0x010528	0x01052A	instrucao_remontada	Continuação de 0x010524.
+0x01052A	0x01052C	instrucao_remontada	Continuação de 0x010528.
+0x01052C	0x010530	instrucao_remontada	Continuação de 0x01052A.
+0x010530	0x010534	instrucao_remontada	Continuação de 0x01052C.
+0x010534	0x010538	instrucao_remontada	Continuação de 0x010530.
+0x010538	0x01053A	instrucao_remontada	Continuação de 0x010534.
+0x01053E	0x010542	instrucao_remontada	Continuação de 0x01053A.
+0x010546	0x010550	instrucao_remontada	Continuação de 0x010542.
+0x01066A	0x010674	instrucao_remontada	Continuação de 0x010668.
+0x01067E	0x010682	instrucao_remontada	Continuação de 0x010678.
+0x0106B4	0x0106B8	instrucao_remontada	Continuação de 0x0106AE.
+0x0106C0	0x0106C4	instrucao_remontada	Continuação de 0x0106BC.
+0x010708	0x01070C	instrucao_remontada	Continuação de 0x010706.
+0x010724	0x010728	instrucao_remontada	Continuação de 0x010722.
+0x010728	0x01072C	instrucao_remontada	Desvio direto de 0x01070C.
+0x010788	0x01078C	instrucao_remontada	Continuação de 0x010784.
+0x0107A2	0x0107A6	instrucao_remontada	Continuação de 0x01079E.
+0x0107B2	0x0107B6	instrucao_remontada	Continuação de 0x0107B0.
+0x0107B6	0x0107BA	instrucao_remontada	Desvio direto de 0x0107A6.
+0x0107BC	0x0107C0	instrucao_remontada	Continuação de 0x0107BA.
+0x0107DA	0x0107DE	instrucao_remontada	Continuação de 0x0107D8.
+0x0107DE	0x0107E2	instrucao_remontada	Desvio direto de 0x0107C0.
+0x0107FC	0x010800	instrucao_remontada	Continuação de 0x0107FA.
+0x01080A	0x01080E	instrucao_remontada	Desvio direto de 0x010804.
+0x01080E	0x010810	instrucao_remontada	Continuação de 0x01080A.
+0x010810	0x010814	instrucao_remontada	Desvio direto de 0x00013C.
+0x01084E	0x010852	instrucao_remontada	Desvio direto de 0x010848.
+0x010852	0x010854	instrucao_remontada	Continuação de 0x01084E.
+0x0108B0	0x0108B4	instrucao_remontada	Continuação de 0x0108AE.
+0x0108B4	0x0108B8	instrucao_remontada	Continuação de 0x0108B0.
+0x0108D2	0x0108D4	instrucao_remontada	Desvio direto de 0x0104E8.
+0x0108D4	0x0108D8	instrucao_remontada	Continuação de 0x0108D2.
+0x0108D8	0x0108DA	instrucao_remontada	Continuação de 0x0108D4.
+0x010924	0x010928	instrucao_remontada	Continuação de 0x010922.
+0x010976	0x01097A	instrucao_remontada	Continuação de 0x010974.
+0x010984	0x010986	instrucao_remontada	Continuação de 0x010980.
+0x01098C	0x01098E	instrucao_remontada	Continuação de 0x010986.
+0x01098E	0x010990	instrucao_remontada	Continuação de 0x01098C.
+0x010990	0x01099A	instrucao_remontada	Desvio direto de 0x01048A.
+0x0109A2	0x0109AC	instrucao_remontada	Continuação de 0x0109A0.
+0x010A7C	0x010A84	instrucao_remontada	Continuação de 0x010A7A.
+0x010BA6	0x010BAA	instrucao_remontada	Continuação de 0x010BA4.
+0x010BAC	0x010BB0	instrucao_remontada	Continuação de 0x010BAA.
+0x010BB0	0x010BB4	instrucao_remontada	Desvio direto de 0x010BAA.
+0x010BB6	0x010BBA	instrucao_remontada	Continuação de 0x010BB4.
+0x010C80	0x010C84	instrucao_remontada	Continuação de 0x010C7C.
+0x010C90	0x010C94	instrucao_remontada	Continuação de 0x010C8E.
+0x010C96	0x010C9A	instrucao_remontada	Continuação de 0x010C94.
+0x010CA6	0x010CAA	instrucao_remontada	Continuação de 0x010CA2.
+0x010CB6	0x010CBA	instrucao_remontada	Continuação de 0x010CB2.
+0x010CC6	0x010CC8	instrucao_remontada	Desvio direto de 0x010CC2.
+0x0118EE	0x0118F2	instrucao_remontada	Desvio direto de 0x000AE8.
+0x01194C	0x01194E	instrucao_remontada	Continuação de 0x01194A.
+0x011B7E	0x011B82	instrucao_remontada	Continuação de 0x011B7C.
+0x011D9C	0x011DA2	instrucao_remontada	Continuação de 0x011D98.
+0x011E54	0x011E56	instrucao_remontada	Continuação de 0x011E4E.
+0x011EA2	0x011EA6	instrucao_remontada	Desvio direto de 0x011E8C.
+0x011EB2	0x011EB8	instrucao_remontada	Continuação de 0x011EAE.
+0x011F42	0x011F44	instrucao_remontada	Continuação de 0x011F40.
+0x011F78	0x011F7A	instrucao_remontada	Continuação de 0x011F76.
+0x012022	0x012028	instrucao_codificada	Continuação de 0x01201E. A forma addl #524288,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x012058	0x01205E	instrucao_codificada	Continuação de 0x012054. A forma addl #524288,%d1 reconstruída pelo assembler canônico difere da palavra original.
+0x0121CA	0x0121CE	instrucao_remontada	Continuação de 0x0121C6.
+0x0121E0	0x0121E4	instrucao_remontada	Continuação de 0x0121DC.
+0x012286	0x01228A	instrucao_remontada	Continuação de 0x012282.
+0x01229C	0x01229E	instrucao_remontada	Continuação de 0x012296.
+0x012340	0x012346	instrucao_remontada	Desvio direto de 0x0002BC.
+0x012356	0x01235C	instrucao_remontada	Continuação de 0x012354.
+0x01237A	0x012380	instrucao_remontada	Continuação de 0x012376.
+0x01238C	0x012390	instrucao_remontada	Continuação de 0x012386.
+0x0123A0	0x0123A6	instrucao_remontada	Continuação de 0x01239C.
+0x0123B2	0x0123B8	instrucao_remontada	Desvio direto de 0x0123A6.
+0x012500	0x012506	instrucao_remontada	Continuação de 0x0124FC.
+0x012510	0x012514	instrucao_remontada	Continuação de 0x01250C.
+0x012518	0x01251C	instrucao_remontada	Continuação de 0x012514.
+0x012530	0x012536	instrucao_remontada	Continuação de 0x01252E.
+0x01259A	0x0125A0	instrucao_remontada	Continuação de 0x012598.
+0x0125D8	0x0125DE	instrucao_remontada	Continuação de 0x0125D6.
+0x0125EA	0x0125F0	instrucao_remontada	Continuação de 0x0125E6.
+0x0125FA	0x0125FE	instrucao_remontada	Continuação de 0x0125F6.
+0x012602	0x012606	instrucao_remontada	Continuação de 0x0125FE.
+0x01261A	0x012620	instrucao_remontada	Continuação de 0x012618.
+0x01265C	0x012662	instrucao_remontada	Continuação de 0x01265A.
+0x01273C	0x012742	instrucao_remontada	Continuação de 0x01273A.
+0x012828	0x01282E	instrucao_remontada	Desvio direto de 0x01276C.
+0x012846	0x01284C	instrucao_remontada	Desvio direto de 0x0127AA.
+0x012B0A	0x012B10	instrucao_remontada	Continuação de 0x012B08.
+0x012BCC	0x012BD0	instrucao_remontada	Continuação de 0x012BCA.
+0x012BD8	0x012BDE	instrucao_remontada	Continuação de 0x012BD6.
+0x012BE6	0x012BEC	instrucao_remontada	Continuação de 0x012BE4.
+0x012BF4	0x012BFA	instrucao_remontada	Continuação de 0x012BF2.
+0x012C00	0x012C06	instrucao_remontada	Continuação de 0x012BFE.
+0x012C76	0x012C7C	instrucao_remontada	Continuação de 0x012C74.
+0x012D22	0x012D26	instrucao_remontada	Continuação de 0x012D1C.
+0x012D2C	0x012D2E	instrucao_remontada	Continuação de 0x012D28.
+0x012D40	0x012D46	instrucao_remontada	Continuação de 0x012D3E.
+0x012D8A	0x012D90	instrucao_remontada	Continuação de 0x012D88.
+0x012F72	0x012F76	instrucao_remontada	Continuação de 0x012F6E.

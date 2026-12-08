@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x000040	0x000044	estrutura	Long $00100000 coincide com tamanho da imagem; leitor não identificado
+0x000044	0x00005C	tabela	Seis longs coincidem com destinos do dispatcher, slots, memória e prólogo MMU; leitura externa não demonstrada
+0x00005C	0x00008A	instrucao_remontada	Offset no cabeçalho em $000058 aponta ao prólogo 68030; rotina altera CACR, TC e CRP e retorna por A1
+0x00008A	0x00008C	constante	LEA em $00006A aponta à palavra zero lida na carga inicial de TC

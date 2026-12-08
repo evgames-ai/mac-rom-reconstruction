@@ -1,0 +1,11 @@
+rom_offset	instruction	effect	target_rom_offset
+0x31020C	bl LookupInterruptHandler	consulta tratador configurado em R7	0x316088
+0x310214	stw r7,0x5b0(r1)	guarda PA_InterruptHandler no bloco do kernel	
+0x313E14	addi r9,r1,0x360	forma base da área de exceções	
+0x313E18	mtsprg 3,r9	instala a base em SPRG3	
+0x313E50	lwz r23,0x5b0(r1)	lê PA_InterruptHandler	
+0x313E54	stw r23,0x14(r9)	instala o tratador na área de exceções	
+0x300514	mfsprg r1,3	carrega a área de exceções	
+0x300518	lwz r1,0x14(r1)	obtém o tratador instalado	
+0x30051C	mtlr r1	carrega LR com o tratador	
+0x300520	blrl	chama o tratador com a configuração da imagem	0x316880

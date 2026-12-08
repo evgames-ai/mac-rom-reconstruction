@@ -1,0 +1,256 @@
+start	end_exclusive	classification	evidence
+0x0000D4	0x0000DA	instrucao_remontada	Continuação carregada em A6 em $0000CA, preservada em A4 por $00E924 e alcançada no JMP (A4) em $00EA18; alvo sujeito à relocação comum de A4.
+0x002A20	0x002A22	trap_line_a	Offset no campo 0x48 do cabeçalho ROM. A rotina começa com InitAllPacks e doze BSR, até continuação montada 0x002A6A; leitor externo do campo em aberto.
+0x002A22	0x002A28	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A20 (trap).
+0x002A28	0x002A2E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A22 (bsr).
+0x002A2E	0x002A34	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A28 (bsr).
+0x002A34	0x002A3A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A2E (bsr).
+0x002A3A	0x002A40	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A34 (bsr).
+0x002A40	0x002A46	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A3A (bsr).
+0x002A46	0x002A4C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A40 (bsr).
+0x002A4C	0x002A52	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A46 (bsr).
+0x002A52	0x002A58	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A4C (bsr).
+0x002A58	0x002A5E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A52 (bsr).
+0x002A5E	0x002A64	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A58 (bsr).
+0x002A64	0x002A6A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x002A5E (bsr).
+0x007D52	0x007D58	instrucao_sem_entrada_confirmada	Sequência de contexto equivalente à New World 0x00C24A. Testes de faixa, MOVEC e fluxo local; entrada externa em aberto.
+0x007D58	0x007D5A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D52 (cmpa).
+0x007D5A	0x007D60	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D58 (ble).
+0x007D60	0x007D62	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D5A (cmpi).
+0x007D62	0x007D66	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D60 (bne).
+0x007D66	0x007D68	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D62 (movec).
+0x007D68	0x007D6A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D66 (tst).
+0x007D6A	0x007D6E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D68 (bne).
+0x007D6E	0x007D72	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D6A (movem).
+0x007D72	0x007D76	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D6E (suba).
+0x007D76	0x007D7C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D72 (move).
+0x007D7C	0x007D80	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D76 (move).
+0x007D80	0x007D86	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D7C (move).
+0x007D86	0x007D8A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D80 (move).
+0x007D8A	0x007D8E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D86 (move).
+0x007D8E	0x007D92	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D8A (addq).
+0x007D92	0x007D96	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D8E (clr).
+0x007D96	0x007D9A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D92 (clr).
+0x007D9A	0x007D9C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D96 (clr).
+0x007D9C	0x007D9E	trap_line_a	Queda do fluxo de 0x007D9A (movea).
+0x007D9E	0x007DA2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D9C (trap).
+0x007DA2	0x007DA6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007D9E (move).
+0x007DA6	0x007DAA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007DA2 (adda).
+0x007DAA	0x007DAC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007DA6 (movem).
+0x007DAC	0x007DB2	instrucao_sem_entrada_confirmada	Destino direto de 0x007D58 (ble).
+0x007DB2	0x007DB8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007DAC (ori).
+0x007DB8	0x007DBE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007DB2 (bset).
+0x007E60	0x007E66	instrucao_sem_entrada_confirmada	Sequência de contexto equivalente à New World 0x00C358. Testes de faixa, MOVEC e fluxo local; entrada externa em aberto.
+0x007E66	0x007E68	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E60 (cmpa).
+0x007E68	0x007E6E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E66 (ble).
+0x007E6E	0x007E70	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E68 (cmpi).
+0x007E70	0x007E74	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E6E (bne).
+0x007E74	0x007E76	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E70 (movec).
+0x007E76	0x007E78	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E74 (tst).
+0x007E78	0x007E7C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E76 (bne).
+0x007E7C	0x007E80	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E78 (movem).
+0x007E80	0x007E84	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E7C (suba).
+0x007E84	0x007E8A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E80 (move).
+0x007E8A	0x007E8E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E84 (move).
+0x007E8E	0x007E92	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E8A (move).
+0x007E92	0x007E98	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E8E (move).
+0x007E98	0x007E9C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E92 (move).
+0x007E9C	0x007EA0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E98 (move).
+0x007EA0	0x007EA4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007E9C (addq).
+0x007EA4	0x007EA8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EA0 (clr).
+0x007EA8	0x007EAC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EA4 (clr).
+0x007EAC	0x007EAE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EA8 (clr).
+0x007EAE	0x007EB0	trap_line_a	Queda do fluxo de 0x007EAC (movea).
+0x007EB0	0x007EB4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EAE (trap).
+0x007EB4	0x007EB8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EB0 (adda).
+0x007EB8	0x007EBA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EB4 (movem).
+0x007EBA	0x007EBC	instrucao_sem_entrada_confirmada	Destino direto de 0x007E66 (ble).
+0x007EBC	0x007EC2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EBA (move).
+0x007EC2	0x007EC8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EBC (ori).
+0x007EC8	0x007ECE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x007EC2 (bset).
+0x008A3E	0x008A42	instrucao_sem_entrada_confirmada	CLR.L de variável local A6 e RTS, termina antes da rotina seguinte igual à Quadra 0x086D32. Chamador G3 em aberto.
+0x008A42	0x008A44	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A3E (clr).
+0x008A44	0x008A4A	instrucao_sem_entrada_confirmada	Rotina de registradores de tradução transparente igual à Quadra 0x086D32, com caminhos 68030/68040. Chamador G3 em aberto.
+0x008A4A	0x008A4C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A44 (cmpi).
+0x008A4C	0x008A4E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A4A (beq).
+0x008A5E	0x008A62	instrucao_sem_entrada_confirmada	BEQ em 0x008A4A seleciona MOVEC DTT0/DTT1. Mesmo ramo da Quadra 0x086D4C.
+0x008A62	0x008A66	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A5E (movec).
+0x008A66	0x008A6A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A62 (movec).
+0x008A6A	0x008A6C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A66 (btst).
+0x008A6C	0x008A6E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A6A (beq).
+0x008A6E	0x008A70	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A6C (move).
+0x008A70	0x008A72	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A6E (eor).
+0x008A72	0x008A74	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A70 (rol).
+0x008A74	0x008A76	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A72 (swap).
+0x008A76	0x008A78	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A74 (not).
+0x008A78	0x008A7A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A76 (and).
+0x008A7A	0x008A7E	instrucao_sem_entrada_confirmada	Destino direto de 0x008A6A (beq).
+0x008A7E	0x008A80	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A7A (btst).
+0x008A80	0x008A82	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A7E (beq).
+0x008A82	0x008A84	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A80 (move).
+0x008A84	0x008A86	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A82 (eor).
+0x008A86	0x008A88	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A84 (rol).
+0x008A88	0x008A8A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A86 (swap).
+0x008A8A	0x008A8C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A88 (not).
+0x008A8C	0x008A8E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A8A (and).
+0x008A8E	0x008A92	instrucao_sem_entrada_confirmada	Destino direto de 0x008A7E (beq).
+0x008A92	0x008A94	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A8E (andi).
+0x008A94	0x008A98	instrucao_sem_entrada_confirmada	Prólogo e fluxo local da caminhada 68030. Contraparte Quadra 0x086D82, com diferenças nos deslocamentos. Chamador G3 em aberto.
+0x008A98	0x008A9C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A94 (movem).
+0x008A9C	0x008AA0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A98 (move).
+0x008AA0	0x008AA2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008A9C (move).
+0x008AA2	0x008AA6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AA0 (move).
+0x008AA6	0x008AAA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AA2 (andi).
+0x008AAA	0x008AAE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AA6 (move).
+0x008AAE	0x008AB2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AAA (btst).
+0x008AB2	0x008AB6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AAE (bne).
+0x008AB6	0x008ABA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AB2 (btst).
+0x008ABA	0x008ABE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AB6 (bne).
+0x008ABE	0x008AC0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ABA (btst).
+0x008AC0	0x008AC2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ABE (bne).
+0x008AC2	0x008AC4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AC0 (movea).
+0x008AC4	0x008AC6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AC2 (moveq).
+0x008AC6	0x008AC8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AC4 (moveq).
+0x008AC8	0x008ACA	instrucao_sem_entrada_confirmada	Destino direto de 0x008ABE (bne).
+0x008ACA	0x008ACE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AC8 (moveq).
+0x008ACE	0x008AD2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ACA (move).
+0x008AD2	0x008AD4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ACE (lea).
+0x008AD4	0x008AD6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AD2 (moveq).
+0x008AD6	0x008ADA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AD4 (move).
+0x008ADA	0x008ADC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AD6 (cmpi).
+0x008ADC	0x008AE0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ADA (beq).
+0x008AE0	0x008AE2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008ADC (bfextu).
+0x008AE2	0x008AE4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AE0 (tst).
+0x008AE4	0x008AE8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AE2 (beq).
+0x008AE8	0x008AEA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AE4 (jsr).
+0x008AEA	0x008AF0	instrucao_sem_entrada_confirmada	Destino direto de 0x008AE2 (beq).
+0x008AF0	0x008AF4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AEA (andi).
+0x008AF4	0x008AF6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AF0 (cmpi).
+0x008AF6	0x008AFA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AF4 (bne).
+0x008AFA	0x008AFC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AF6 (add).
+0x008AFC	0x008AFE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AFA (movea).
+0x008AFE	0x008B00	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AFC (lsl).
+0x008B00	0x008B02	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008AFE (adda).
+0x008B02	0x008B04	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B00 (move).
+0x008B04	0x008B06	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B02 (moveq).
+0x008B06	0x008B08	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B04 (move).
+0x008B08	0x008B0C	instrucao_sem_entrada_confirmada	Destino direto de 0x008AF4 (bne).
+0x008B0C	0x008B0E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B08 (cmpi).
+0x008B0E	0x008B12	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B0C (bne).
+0x008B12	0x008B14	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B0E (add).
+0x008B14	0x008B16	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B12 (movea).
+0x008B16	0x008B18	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B14 (lsl).
+0x008B18	0x008B1C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B16 (adda).
+0x008B1C	0x008B1E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B18 (move).
+0x008B1E	0x008B20	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B1C (move).
+0x008B20	0x008B22	instrucao_sem_entrada_confirmada	Destino direto de 0x008B06 (bra).
+0x008B22	0x008B24	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B20 (add).
+0x008B24	0x008B28	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B22 (move).
+0x008B28	0x008B2A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B24 (andi).
+0x008B2A	0x008B2C	instrucao_sem_entrada_confirmada	Destino direto de 0x008ADA (beq).
+0x008B2C	0x008B2E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B2A (moveq).
+0x008B2E	0x008B32	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B2C (sub).
+0x008B32	0x008B36	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B2E (bfextu).
+0x008B36	0x008B38	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B32 (bfextu).
+0x008B38	0x008B3A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B36 (lsl).
+0x008B3A	0x008B3C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B38 (add).
+0x008B3C	0x008B3E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B3A (movea).
+0x008B3E	0x008B42	instrucao_sem_entrada_confirmada	Destino direto de 0x008B48 (bra).
+0x008B42	0x008B44	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B3E (movem).
+0x008B44	0x008B48	instrucao_sem_entrada_confirmada	Destino direto de 0x008AAE (bne).
+0x008B48	0x008B4A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B44 (move).
+0x008B4A	0x008B4E	instrucao_sem_entrada_confirmada	Prólogo e fluxo local da caminhada 68040. Contraparte Quadra 0x086E3C. Chamador G3 em aberto.
+0x008B4E	0x008B52	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B4A (movem).
+0x008B52	0x008B56	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B4E (move).
+0x008B56	0x008B5A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B52 (move).
+0x008B5A	0x008B5C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B56 (btst).
+0x008B5C	0x008B5E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B5A (bne).
+0x008B5E	0x008B60	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B5C (movea).
+0x008B60	0x008B62	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B5E (moveq).
+0x008B62	0x008B64	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B60 (moveq).
+0x008B64	0x008B66	instrucao_sem_entrada_confirmada	Destino direto de 0x008B5A (bne).
+0x008B66	0x008B68	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B64 (moveq).
+0x008B68	0x008B6A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B66 (clr).
+0x008B6A	0x008B6E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B68 (moveq).
+0x008B6E	0x008B70	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B6A (lea).
+0x008B70	0x008B72	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B6E (move).
+0x008B72	0x008B74	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B70 (moveq).
+0x008B74	0x008B78	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B72 (sub).
+0x008B78	0x008B7A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B74 (bfextu).
+0x008B7A	0x008B7C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B78 (lsl).
+0x008B7C	0x008B80	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B7A (lsl).
+0x008B80	0x008B82	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B7C (bfextu).
+0x008B82	0x008B84	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B80 (lsl).
+0x008B84	0x008B88	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B82 (add).
+0x008B88	0x008B8A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B84 (add).
+0x008B8A	0x008B8C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B88 (movea).
+0x008B8C	0x008B90	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B8A (move).
+0x008B90	0x008B92	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B8C (cmpi).
+0x008B92	0x008B96	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B90 (beq).
+0x008B96	0x008B98	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B92 (btst).
+0x008B98	0x008B9A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B96 (beq).
+0x008B9A	0x008B9C	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B98 (add).
+0x008B9C	0x008B9E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B9A (addq).
+0x008B9E	0x008BA0	instrucao_sem_entrada_confirmada	Destino direto de 0x008B90 (beq).
+0x008BA0	0x008BA4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008B9E (move).
+0x008BA4	0x008BA8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BA0 (andi).
+0x008BA8	0x008BAA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BA4 (cmpi).
+0x008BAA	0x008BAE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BA8 (beq).
+0x008BAE	0x008BB0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BAA (cmpi).
+0x008BB0	0x008BB6	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BAE (bne).
+0x008BB6	0x008BBA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BB0 (andi).
+0x008BBA	0x008BBC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BB6 (add).
+0x008BBC	0x008BBE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BBA (movea).
+0x008BBE	0x008BC0	instrucao_sem_entrada_confirmada	Destino direto de 0x008BA8 (beq).
+0x008BC0	0x008BC2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BBE (add).
+0x008BC2	0x008BC4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BC0 (moveq).
+0x008BC4	0x008BC8	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BC2 (sub).
+0x008BC8	0x008BCC	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BC4 (bfextu).
+0x008BCC	0x008BCE	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BC8 (bfextu).
+0x008BCE	0x008BD0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BCC (lsl).
+0x008BD0	0x008BD2	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BCE (add).
+0x008BD2	0x008BD4	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BD0 (movea).
+0x008BD4	0x008BD8	instrucao_sem_entrada_confirmada	Destino direto de 0x008B62 (bra).
+0x008BD8	0x008BDA	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BD4 (movem).
+0x008BDA	0x008BDE	instrucao_sem_entrada_confirmada	Destino direto de 0x008B96 (beq).
+0x008BDE	0x008BE0	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x008BDA (move).
+0x008BE0	0x008BE2	instrucao_remontada	JSR local em 0x008AE4 alcança a rotina de validação, correspondente à Quadra 0x086ED2.
+0x008BE2	0x008BE6	instrucao_remontada	Queda do fluxo de 0x008BE0 (swap).
+0x008BE6	0x008BE8	instrucao_remontada	Queda do fluxo de 0x008BE2 (btst).
+0x008BE8	0x008BEA	instrucao_remontada	Queda do fluxo de 0x008BE6 (bne).
+0x008BEA	0x008BEC	instrucao_remontada	Queda do fluxo de 0x008BE8 (cmp).
+0x008BEC	0x008BF0	instrucao_remontada	Destino direto de 0x008BE6 (bne).
+0x008BF0	0x008BF2	instrucao_remontada	Queda do fluxo de 0x008BEC (andi).
+0x008BF2	0x008BF4	instrucao_remontada	Queda do fluxo de 0x008BF0 (cmp).
+0x00B602	0x00B604	instrucao_sem_entrada_confirmada	Prólogo equivalente à New World 0x00FA22. Prepara A6 em $00B606 antes de BRA a $00EABE. Entrada externa G3 em aberto.
+0x00B604	0x00B606	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B602 (movea).
+0x00B606	0x00B60A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B604 (movea).
+0x00B60A	0x00B610	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B606 (lea).
+0x00B610	0x00B612	instrucao_sem_entrada_confirmada	Retorno por A6 decidido pelo LEA em $00B606, equivalente à New World 0x00FA30.
+0x00B612	0x00B614	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B610 (movea).
+0x00B614	0x00B616	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B612 (movea).
+0x00B616	0x00B618	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B614 (moveq).
+0x00B618	0x00B61A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B616 (and).
+0x00B61A	0x00B620	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B618 (subq).
+0x00B620	0x00B626	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B61A (andi).
+0x00B626	0x00B628	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B620 (subi).
+0x00B628	0x00B62E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B626 (beq).
+0x00B62E	0x00B630	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B628 (subi).
+0x00B630	0x00B636	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B62E (beq).
+0x00B636	0x00B63A	instrucao_sem_entrada_confirmada	Destino direto de 0x00B626 (beq).
+0x00B63A	0x00B640	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B636 (movea).
+0x00B640	0x00B642	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B63A (move).
+0x00B650	0x00B652	instrucao_sem_entrada_confirmada	Retorno por A6 decidido pelo LEA em $00B646, equivalente à New World 0x00FA70; entrada externa do trecho de preparação em aberto.
+0x00B652	0x00B654	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B650 (movea).
+0x00B654	0x00B65A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B652 (movea).
+0x00B65A	0x00B660	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B654 (andi).
+0x00B660	0x00B662	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B65A (subi).
+0x00B662	0x00B668	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B660 (beq).
+0x00B668	0x00B66A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B662 (subi).
+0x00B66A	0x00B670	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B668 (beq).
+0x00B670	0x00B674	instrucao_sem_entrada_confirmada	Destino direto de 0x00B660 (beq).
+0x00B674	0x00B678	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B670 (movea).
+0x00B678	0x00B67A	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B674 (bclr).
+0x00B67A	0x00B67E	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B678 (nop).
+0x00B67E	0x00B680	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B67A (bclr).
+0x00B680	0x00B682	instrucao_sem_entrada_confirmada	Queda do fluxo de 0x00B67E (nop).

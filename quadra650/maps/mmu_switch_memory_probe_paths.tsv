@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x0040C8	0x0040D8	instrucao_remontada	Continuidade de MOVEC em $0040C4 quando o teste CACR obteve bit 31. Limpa traduções, instala TC, descarrega caches e restaura CACR no epílogo $004100.
+0x00D566	0x00D574	instrucao_remontada	LEA $00D53E e MOVE.L $00D542 instalam esta rotina no vetor $8 antes da sondagem de memória em $00D546. Ajusta o quadro de exceção e retorna por RTE.

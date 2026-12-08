@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x01AB28	0x01ABCE	instrucao_sem_entrada_confirmada	Corpo REDOMAP anterior, contornado pelo BRA.L em $01AB22; mnemônicos verificados em resource_legacy_map_paths.tsv
+0x01ABD4	0x01AC14	instrucao_sem_entrada_confirmada	Corpo COUNTCOMBOS anterior, contornado pelo BRA.L em $01ABCE; mnemônicos verificados em resource_legacy_map_paths.tsv

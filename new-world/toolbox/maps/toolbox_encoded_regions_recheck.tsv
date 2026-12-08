@@ -1,0 +1,27 @@
+start	end_exclusive	classification	evidence
+0x000784	0x00078C	instrucao_codificada	MULU.L de 32 bits para D7. Extensão de instrução 0x7007 repete D7 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x00B4E4	0x00B500	tabela	Cabeçalho com seis slots. Campo +$48 do descritor recebe $00B4E8 em $031B08–$031B18 conforme seletor.
+0x00B500	0x00B51C	tabela	Cabeçalho com seis slots. Campo +$48 do Hnfo $014CBC aponta para $00B504. $031B20–$031B2A consome o slot zero. Cinco slots nulos fazem parte da tabela.
+0x00B51C	0x00B538	tabela	Cabeçalho com seis slots. $00BC88 calcula a base $00B520 e $00BC92 publica no campo +$48.
+0x01D2A0	0x01D2A8	instrucao_remontada	LEA pós-indexado. Base indireta em $0D04, índice escalado após leitura da base e deslocamento externo $40.
+0x02C5EA	0x02C5EE	instrucao_codificada	MULU.L de 32 bits para D4. Extensão de instrução 0x4004 repete D4 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C702	0x02C708	instrucao_codificada	MULU.L de 32 bits para D3. Extensão de instrução 0x3003 repete D3 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7A2	0x02C7A8	instrucao_codificada	MULU.L de 32 bits para D2. Extensão de instrução 0x2002 repete D2 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7DC	0x02C7E0	instrucao_codificada	MULU.L de 32 bits para D3. Extensão de instrução 0x3003 repete D3 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C7E8	0x02C7EE	instrucao_codificada	MULU.L de 32 bits para D6. Extensão de instrução 0x6006 repete D6 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x02C82A	0x02C82E	instrucao_codificada	MULU.L de 32 bits para D5. Extensão de instrução 0x5005 repete D5 no campo baixo. GNU as normaliza este campo; a diretiva preserva os bytes do original.
+0x0322DA	0x0322E2	dados_estruturados	BSR em $0322D8 chama $032312, que desempilha A2, lê dois longwords e continua via JMP (A2) após os oito bytes. Multiplicador 0xA36610BC, máscara 0xF8000000.
+0x0322E2	0x0322E4	instrucao_remontada	O helper retoma em $0322E2, onde ROL.L #5 executa antes de NEG.L. O opcode $EB98 havia sido consumido indevidamente como palavra estendida do falso ORI.B.
+0x0322EC	0x0322F4	dados_estruturados	BSR em $0322EA chama $032312, que desempilha A2, lê dois longwords e continua via JMP (A2) após os oito bytes. Multiplicador 0x053A8FE6, máscara 0x00000000.
+0x032358	0x032360	dados_estruturados	BSR em $032356 chama $032312, que desempilha A2, lê dois longwords e continua via JMP (A2) após os oito bytes. Multiplicador 0x0C88A47F, máscara 0x00000000.
+0x032360	0x032362	instrucao_remontada	Retorno após dados inline de $032358. BRA.B salta para JSR em $03236E.
+0x032364	0x03236C	dados_estruturados	BSR em $032362 chama $032312, que desempilha A2, lê dois longwords e continua via JMP (A2) após os oito bytes. Multiplicador 0xC3D70A3E, máscara 0xFC000000.
+0x03236C	0x032378	instrucao_remontada	Retorno após dados inline de $032364. ROL.L, JSR $032602 e BSET bit 7 do estado do temporizador.
+0x039EE6	0x039EE8	trap_line_f	BlockMove seleciona palavra 0xFC12 pelo bit 9 de D1. Tabela do emulador em $3FE090 despacha ao manipulador PowerPC $36A9B4 com cópia de memória em $36A9BC/$36A9C0.
+0x039EE8	0x039EEA	instrucao_remontada	RTS após a operação de cópia do emulador.
+0x039EEA	0x039EEC	trap_line_f	BlockMove seleciona palavra 0xFC14 pelo bit 9 de D1. Tabela do emulador em $3FE0A0 despacha ao manipulador PowerPC $36A9AC com cópia de memória em $36A9BC/$36A9C0.
+0x039EEC	0x039EEE	instrucao_remontada	RTS após a operação de cópia do emulador.
+0x039EEE	0x039EF0	zeros	Palavra nula após RTS e antes da marca ASCII.
+0x039EF0	0x039EF4	dados_estruturados	Quatro letras ASCII jeff entre retorno de BlockMove e tabela de offsets $039EF4. Uso da marca em aberto.
+0x051F7E	0x051F80	zeros	Palavra zero entre SystemError em $051F7C e nova entrada em $051F80, referenciada de $0069F8.
+0x051F80	0x051F82	instrucao_remontada	Vetor de boot em $0069F8 contém $FFC51F80, materializado com símbolo. A entrada salva D7 na pilha.

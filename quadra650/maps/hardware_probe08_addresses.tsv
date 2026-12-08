@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x003534	0x0035C4	estrutura	Base de hardware para descritores com byte de sondagem $08 em hardware_models.tsv; GETVIAINPUTS e SETUPHWBASES leem endereços long a offsets fixos, incluindo leitura escalada em $00092A. Campos sem consumidor mapeado permanecem em ordem original.
+0x0032A4	0x003334	estrutura	Registro da sondagem $04 com base confirmada em hardware_models.tsv; campos long lidos por GETVIAINPUTS e por SETUPHWBASES. Células sem leitor conhecido seguem com posição e valor originais.
+0x003348	0x0033D8	estrutura	Registro da sondagem $05 com base confirmada em hardware_models.tsv; campos long lidos por GETVIAINPUTS e por SETUPHWBASES. Células sem leitor conhecido seguem com posição e valor originais.
+0x0033EC	0x00347C	estrutura	Registro da sondagem $06 com base confirmada em hardware_models.tsv; campos long lidos por GETVIAINPUTS e por SETUPHWBASES. Células sem leitor conhecido seguem com posição e valor originais.
+0x003490	0x003520	estrutura	Registro da sondagem $07 com base confirmada em hardware_models.tsv; campos long lidos por GETVIAINPUTS e por SETUPHWBASES. Células sem leitor conhecido seguem com posição e valor originais.
+0x0035D8	0x003658	estrutura	Registro da sondagem $09 com base confirmada em hardware_models.tsv; campos long lidos por GETVIAINPUTS e por SETUPHWBASES. Células sem leitor conhecido seguem com posição e valor originais.

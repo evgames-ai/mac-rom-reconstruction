@@ -1,0 +1,17 @@
+instruction	destination	decoded_operand	status
+0x06A854	0x06A10A	bsr.w $6a10a	destino já mapeado
+0x06A85C	0x06AB4C	bsr.w $6ab4c	destino já mapeado
+0x06A860	0x069F8C	bsr.w $69f8c	destino já mapeado
+0x06ABE4	0x06A10A	bsr.w $6a10a	destino já mapeado
+0x06ABEC	0x06AAF6	bsr.w $6aaf6	destino já mapeado
+0x06AE38	0x06A10A	bsr.w $6a10a	destino já mapeado
+0x06AE3E	0x06D668	jsr $6d668(pc)	destino já mapeado
+0x06B8F0	0x06ACE0	$06B92E → RAM $2084+$1C0 → $06B924 → $06B890 → JSR (A0) $06B8BE	novo destino
+0x06B900	0x06ADF8	$06B92E → RAM $2084+$1C0 → $06B924 → $06B890 → JSR (A0) $06B8BE	destino já mapeado
+0x06B910	0x06AE30	$06B978 → RAM $2084+$1C4 → $06B964 → $06B890 → JSR (A0) $06B8BE	novo destino
+0x06B920	0x06A660	$06B890 → JSR (A0) $06B8BE	destino já mapeado
+0x06B940	0x06AF70	$06B890 → JSR (A0) $06B8BE	destino já mapeado
+0x06B950	0x06A850	$06B890 → JSR (A0) $06B8BE	novo destino
+0x06B960	0x06ABE0	$06B890 → JSR (A0) $06B8BE	novo destino
+0x06B990	0x06B7B0	$06B96E → RAM $2084+$1C8 → $06B966 → $06B890 → JSR (A0) $06B8BE	destino já mapeado
+0x06B9A0	0x06B794	$06B978 → RAM $2084+$1C4 → $06B964 → $06B890 → JSR (A0) $06B8BE	destino já mapeado

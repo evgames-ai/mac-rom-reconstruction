@@ -1,0 +1,2661 @@
+instruction	destination	decoded_operand	status
+0x0002A4	0x0396E0	bsr.l $396e0	novo destino
+0x000324	0x015200	bsr.l $15200	novo destino
+0x015402	0x015404	fallthrough: movea.l a0, a1	novo destino
+0x015430	0x015434	fallthrough: bne.w $15892	novo destino
+0x015448	0x01544A	fallthrough: bge.b $15440	novo destino
+0x01545C	0x015460	fallthrough: bne.w $15892	novo destino
+0x015474	0x015476	fallthrough: bge.b $1546c	novo destino
+0x015482	0x015486	fallthrough: lea.l $15d90(pc), a0	novo destino
+0x015494	0x01559C	beq.w $1559c	novo destino
+0x01549A	0x01549E	fallthrough: movem.l d0-d1/a2-a3, -(a7)	novo destino
+0x0154A8	0x0154B2	bpl.b $154b2	novo destino
+0x0154E0	0x0154E4	fallthrough: movem.l d0-d2/a0, -(a7)	novo destino
+0x0154F0	0x0154F2	fallthrough: bne.b $15528	novo destino
+0x015530	0x015544	bmi.b $15544	novo destino
+0x015534	0x015538	fallthrough: move.l (a0, d0.w), d1	novo destino
+0x015550	0x015554	fallthrough: move.l (a0, d2.w), d1	novo destino
+0x015558	0x01555A	fallthrough: beq.b $15564	novo destino
+0x01556C	0x01556E	fallthrough: rol.b d0, d1	novo destino
+0x015586	0x015588	fallthrough: ror.b d0, d1	novo destino
+0x015598	0x01559C	fallthrough: movem.l (a7)+, d0-d2/a0	novo destino
+0x0155AE	0x0156B6	beq.w $156b6	novo destino
+0x0155B4	0x0155B8	fallthrough: movem.l d0-d1/a2-a3, -(a7)	novo destino
+0x0155C2	0x0155CC	bpl.b $155cc	novo destino
+0x0155FA	0x0155FE	fallthrough: movem.l d0-d2/a0, -(a7)	novo destino
+0x01560A	0x01560C	fallthrough: bne.b $15642	novo destino
+0x01564A	0x01565E	bmi.b $1565e	novo destino
+0x01564E	0x015652	fallthrough: move.l (a0, d0.w), d1	novo destino
+0x01566A	0x01566E	fallthrough: move.l (a0, d2.w), d1	novo destino
+0x015672	0x015674	fallthrough: beq.b $1567e	novo destino
+0x015686	0x015688	fallthrough: rol.b d0, d1	novo destino
+0x0156A0	0x0156A2	fallthrough: ror.b d0, d1	novo destino
+0x0156B2	0x0156B6	fallthrough: movem.l (a7)+, d0-d2/a0	novo destino
+0x0156C4	0x0156B6	beq.b $156b6	novo destino
+0x0156C8	0x0156CC	fallthrough: movem.l d0-d1/a2-a3, -(a7)	novo destino
+0x0156D6	0x0156E0	bpl.b $156e0	novo destino
+0x01570E	0x015712	fallthrough: movem.l d0-d2/a0, -(a7)	novo destino
+0x01571E	0x015720	fallthrough: bne.b $15756	novo destino
+0x01575E	0x015772	bmi.b $15772	novo destino
+0x015762	0x015766	fallthrough: move.l (a0, d0.w), d1	novo destino
+0x01577E	0x015782	fallthrough: move.l (a0, d2.w), d1	novo destino
+0x015786	0x015788	fallthrough: beq.b $15792	novo destino
+0x01579A	0x01579C	fallthrough: rol.b d0, d1	novo destino
+0x0157B4	0x0157B6	fallthrough: ror.b d0, d1	novo destino
+0x0157C6	0x0157CA	fallthrough: movem.l (a7)+, d0-d2/a0	novo destino
+0x0157D6	0x0157DA	fallthrough: movem.l d0-d2/a0, -(a7)	novo destino
+0x0157E6	0x0157E8	fallthrough: bne.b $1581e	novo destino
+0x015826	0x01583A	bmi.b $1583a	novo destino
+0x01582A	0x01582E	fallthrough: move.l (a0, d0.w), d1	novo destino
+0x015846	0x01584A	fallthrough: move.l (a0, d2.w), d1	novo destino
+0x01584E	0x015850	fallthrough: beq.b $1585a	novo destino
+0x015862	0x015864	fallthrough: rol.b d0, d1	novo destino
+0x01587C	0x01587E	fallthrough: ror.b d0, d1	novo destino
+0x015894	0x015898	fallthrough: movem.l d0-d2/a0-a1, -(a7)	novo destino
+0x0158A4	0x0158A6	fallthrough: bne.b $158c2	novo destino
+0x0158C8	0x0158CA	fallthrough: moveq #$3f, d0	novo destino
+0x0158E2	0x0158E6	fallthrough: move.l (a0, d1.w), d2	novo destino
+0x0158F0	0x0158F4	fallthrough: dbra d0, $158d4	novo destino
+0x015908	0x01590A	fallthrough: nop	novo destino
+0x015932	0x015396	beq.w $15396	novo destino
+0x015C3E	0x015D18	beq.w $15d18	novo destino
+0x015C54	0x015D18	beq.w $15d18	novo destino
+0x015CDE	0x015D18	bne.w $15d18	novo destino
+0x015CE6	0x015D18	beq.w $15d18	novo destino
+0x015D04	0x015D18	bra.w $15d18	novo destino
+0x015D24	0x015D78	bne.b $15d78	novo destino
+0x015D2C	0x015D78	bne.b $15d78	novo destino
+0x015D38	0x015D50	beq.b $15d50	novo destino
+0x015D40	0x015D50	bne.b $15d50	novo destino
+0x015D54	0x015D5C	beq.b $15d5c	novo destino
+0x015D6A	0x015D74	beq.b $15d74	novo destino
+0x015D72	0x015D42	beq.b $15d42	novo destino
+0x015ECE	0x015ED2	fallthrough: movea.l (a2, d0.w * 2), a2	novo destino
+0x0160BA	0x0160BC	fallthrough: beq.b $160c8	novo destino
+0x01621C	0x01621E	fallthrough: beq.b $1622c	novo destino
+0x016248	0x01624A	fallthrough: beq.b $16258	novo destino
+0x016272	0x016274	fallthrough: beq.b $16282	novo destino
+0x01628E	0x016290	fallthrough: beq.b $16304	novo destino
+0x0162D4	0x0162D6	fallthrough: beq.b $162e2	novo destino
+0x0162F6	0x0162F8	fallthrough: beq.b $16304	novo destino
+0x01635C	0x0163AA	bne.b $163aa	novo destino
+0x0164BC	0x0164CE	beq.b $164ce	novo destino
+0x0164C4	0x0164CE	beq.b $164ce	novo destino
+0x0164CC	0x0164CE	fallthrough: bne.b $164da	novo destino
+0x0164CC	0x0164DA	bne.b $164da	novo destino
+0x01654A	0x01654C	fallthrough: bne.b $16558	novo destino
+0x016582	0x016584	fallthrough: beq.b $16590	novo destino
+0x0165EA	0x0165EC	fallthrough: beq.b $165fa	novo destino
+0x016618	0x01661A	fallthrough: beq.b $16628	novo destino
+0x016646	0x016648	fallthrough: beq.b $16656	novo destino
+0x016674	0x016676	fallthrough: beq.b $16684	novo destino
+0x0166A2	0x0166A4	fallthrough: beq.b $166b2	novo destino
+0x0166DC	0x0166DE	fallthrough: movea.l (a1), a0	novo destino
+0x0167EC	0x0167F0	fallthrough: move.l $8(a6), d6	novo destino
+0x0167FC	0x0167FE	fallthrough: bne.b $16804	novo destino
+0x016A14	0x016A18	fallthrough: move.l -$54(a6), -(a7)	novo destino
+0x016AB4	0x016AB6	fallthrough: move.w d0, -(a7)	novo destino
+0x016C22	0x016C24	fallthrough: bne.b $16c28	novo destino
+0x016DA8	0x016DAC	fallthrough: move.l $8(a6), d6	novo destino
+0x016DF6	0x016DF8	fallthrough: beq.b $16e04	novo destino
+0x016F26	0x016F28	fallthrough: bne.b $16f36	novo destino
+0x016F80	0x016F82	fallthrough: bne.b $16f8e	novo destino
+0x016FD6	0x016FD8	fallthrough: beq.b $16fe4	novo destino
+0x017118	0x01711A	fallthrough: move.l d0, -(a7)	novo destino
+0x017142	0x017146	fallthrough: move.w -$11e(a6), -(a7)	novo destino
+0x01716A	0x01716E	fallthrough: move.w -$11e(a6), -(a7)	novo destino
+0x0171C8	0x0171B8	bne.b $171b8	novo destino
+0x017230	0x017234	fallthrough: pea.l -$8(a6)	novo destino
+0x017280	0x017282	fallthrough: addq.w #$6, a7	novo destino
+0x01737E	0x017382	fallthrough: lea.l $c(a7), a7	novo destino
+0x017574	0x017576	fallthrough: bne.b $17584	novo destino
+0x0176C0	0x0176C4	fallthrough: lea.l $12(a7), a7	novo destino
+0x0176DC	0x0176E0	fallthrough: movea.l $24(a6), a4	novo destino
+0x0179B4	0x0179B8	fallthrough: lea.l $24(a7), a7	novo destino
+0x017BC6	0x017BCA	fallthrough: lea.l $18(a7), a7	novo destino
+0x017D70	0x017D74	fallthrough: lea.l $e(a7), a7	novo destino
+0x017F0E	0x017F10	fallthrough: moveq #$0, d5	novo destino
+0x018608	0x01860A	fallthrough: bne.b $18612	novo destino
+0x018690	0x0186B0	beq.b $186b0	novo destino
+0x018694	0x0186B0	beq.b $186b0	novo destino
+0x018698	0x0186B0	beq.b $186b0	novo destino
+0x01869C	0x0186B0	beq.b $186b0	novo destino
+0x0186A4	0x0186A6	fallthrough: bne.b $186b0	novo destino
+0x0186A4	0x0186B0	bne.b $186b0	novo destino
+0x0186AA	0x0186B0	fallthrough: move.b #$1, -$1(a6)	novo destino
+0x018EAC	0x018EB0	fallthrough: movea.l -$4(a6), a0	novo destino
+0x018F0A	0x018F0E	fallthrough: movea.l $48(a0, d0.l), a4	novo destino
+0x018F2C	0x018F46	beq.b $18f46	novo destino
+0x018F42	0x018F46	fallthrough: lea.l $10(a7), a7	novo destino
+0x0196B6	0x0196BA	fallthrough: muls.w #$16, d0	novo destino
+0x019822	0x019824	fallthrough: beq.b $1982a	novo destino
+0x019ADE	0x019AE0	fallthrough: addq.l #$3, d0	novo destino
+0x019B24	0x019B26	fallthrough: add.l d1, d0	novo destino
+0x019C2E	0x019C32	fallthrough: move.l $14(a6), d0	novo destino
+0x01A1D4	0x01A1D6	fallthrough: addq.w #$8, a7	novo destino
+0x01A1FA	0x01A1FC	fallthrough: beq.b $1a208	novo destino
+0x01A200	0x01A202	fallthrough: beq.b $1a208	novo destino
+0x01A212	0x01A214	fallthrough: bcc.b $1a21a	novo destino
+0x01A226	0x01A228	fallthrough: bcc.b $1a22e	novo destino
+0x01A25A	0x01A25E	fallthrough: move.l d0, -$4(a6)	novo destino
+0x01A2FC	0x01A300	fallthrough: lea.l $18(a7), a7	novo destino
+0x01A364	0x01A366	fallthrough: moveq #$0, d0	novo destino
+0x01A394	0x01A398	fallthrough: pea.l -$1a(a6)	novo destino
+0x01A44A	0x01A44C	fallthrough: beq.b $1a49a	novo destino
+0x01A452	0x01A454	fallthrough: beq.b $1a466	novo destino
+0x01A452	0x01A466	beq.b $1a466	novo destino
+0x01A45A	0x01A466	beq.b $1a466	novo destino
+0x01A464	0x01A466	fallthrough: bne.b $1a480	novo destino
+0x01A46C	0x01A46E	fallthrough: beq.b $1a49a	novo destino
+0x01A62C	0x01A834	bra.w $1a834	novo destino
+0x01A672	0x01A834	bra.w $1a834	novo destino
+0x01A714	0x01A834	bra.w $1a834	novo destino
+0x01A82C	0x01A834	bra.b $1a834	novo destino
+0x01AC78	0x01AC7C	fallthrough: move.l (a3), -$d8(a6)	novo destino
+0x01AD8E	0x01AD90	fallthrough: asl.l #$5, d0	novo destino
+0x01B1AE	0x01B1B0	fallthrough: bne.b $1b1b4	novo destino
+0x01B218	0x01B21C	fallthrough: lea.l $c(a7), a7	novo destino
+0x01B3A8	0x01B3AA	fallthrough: bge.b $1b3ae	novo destino
+0x01B3B2	0x01B3B4	fallthrough: add.l d1, d0	novo destino
+0x01B3C2	0x01B3C4	fallthrough: sub.l d4, d0	novo destino
+0x01B43A	0x01B43C	fallthrough: bne.b $1b440	novo destino
+0x01B5E4	0x01B5E6	fallthrough: add.l d1, d0	novo destino
+0x01B678	0x01B67A	fallthrough: add.l d1, d0	novo destino
+0x01B76A	0x01B76C	fallthrough: beq.b $1b770	novo destino
+0x01B810	0x01B814	fallthrough: move.l d0, -$22(a6)	novo destino
+0x01B8F0	0x01B8F2	fallthrough: addq.l #$3, d0	novo destino
+0x01BA1E	0x01BA20	fallthrough: add.l d1, d0	novo destino
+0x01BADC	0x01BB36	bhi.b $1bb36	novo destino
+0x01BB8C	0x01BB8E	fallthrough: bne.b $1bb94	novo destino
+0x01BBBC	0x01BBC2	fallthrough: move.b $13(a6), $4c(a4)	novo destino
+0x01BC02	0x01BC04	fallthrough: bgt.b $1bbce	novo destino
+0x01BC4C	0x01BC4E	fallthrough: bne.b $1bc66	novo destino
+0x01BCEE	0x01BCF0	fallthrough: bne.b $1bd06	novo destino
+0x01BE5C	0x01BE5E	fallthrough: bne.b $1be62	novo destino
+0x01BFA2	0x01BFA4	fallthrough: bne.b $1bfa8	novo destino
+0x01BFAA	0x01BFB2	blt.b $1bfb2	novo destino
+0x01BFB0	0x01BFB2	fallthrough: blt.b $1bfb6	novo destino
+0x01BFE0	0x01BFE2	fallthrough: bne.b $1bfe6	novo destino
+0x01BFF4	0x01BFFC	bra.b $1bffc	novo destino
+0x01BFFA	0x01BFFC	fallthrough: moveq #$8, d6	novo destino
+0x01C066	0x01C068	fallthrough: bne.b $1c06c	novo destino
+0x01C06E	0x01C076	blt.b $1c076	novo destino
+0x01C074	0x01C076	fallthrough: blt.b $1c07a	novo destino
+0x01C0CC	0x01C0CE	fallthrough: bne.b $1c0d2	novo destino
+0x01C1C2	0x01C1C4	fallthrough: bge.b $1c16a	novo destino
+0x01C212	0x01C216	fallthrough: movea.l $14(a6), a0	novo destino
+0x01C226	0x01C22A	fallthrough: movea.l $14(a6), a0	novo destino
+0x01C286	0x01C288	fallthrough: bne.b $1c28e	novo destino
+0x01C290	0x01C29C	blt.b $1c29c	novo destino
+0x01C29A	0x01C29C	fallthrough: blt.b $1c2a2	novo destino
+0x01C2EE	0x01C2F0	fallthrough: move.l d0, (a4)	novo destino
+0x01C2FA	0x01C2FC	fallthrough: beq.b $1c316	novo destino
+0x01C342	0x01C344	fallthrough: bne.b $1c348	novo destino
+0x01C3BC	0x01C3BE	fallthrough: bne.b $1c3c2	novo destino
+0x01C434	0x01C436	fallthrough: bne.b $1c43a	novo destino
+0x01C43C	0x01C44C	blt.b $1c44c	novo destino
+0x01C44A	0x01C44C	fallthrough: blt.b $1c450	novo destino
+0x01C4C4	0x01C4C6	fallthrough: bne.b $1c4cc	novo destino
+0x01C4D8	0x01C4E4	blt.b $1c4e4	novo destino
+0x01C4E2	0x01C4E4	fallthrough: blt.b $1c4e8	novo destino
+0x01C572	0x01C574	fallthrough: bne.b $1c578	novo destino
+0x01C57A	0x01C586	blt.b $1c586	novo destino
+0x01C584	0x01C586	fallthrough: blt.b $1c58a	novo destino
+0x01C842	0x01C844	fallthrough: bne.b $1c84a	novo destino
+0x01C84E	0x01C85E	blt.b $1c85e	novo destino
+0x01C85C	0x01C85E	fallthrough: blt.b $1c864	novo destino
+0x01C892	0x01C894	fallthrough: bne.b $1c89a	novo destino
+0x01C994	0x01C996	fallthrough: moveq #$0, d0	novo destino
+0x01C9AA	0x01C9AC	fallthrough: movea.l d0, a3	novo destino
+0x01C9BC	0x01CA28	beq.b $1ca28	novo destino
+0x01C9C2	0x01CA50	beq.w $1ca50	novo destino
+0x01C9C8	0x01CA6A	beq.w $1ca6a	novo destino
+0x01C9CE	0x01CA84	beq.w $1ca84	novo destino
+0x01C9D4	0x01CAA2	beq.w $1caa2	novo destino
+0x01C9DA	0x01CABE	beq.w $1cabe	novo destino
+0x01C9E0	0x01CADA	beq.w $1cada	novo destino
+0x01C9E8	0x01CB02	beq.w $1cb02	novo destino
+0x01C9EE	0x01CB20	beq.w $1cb20	novo destino
+0x01C9F4	0x01CB38	beq.w $1cb38	novo destino
+0x01C9FA	0x01CB50	beq.w $1cb50	novo destino
+0x01CA02	0x01CB6A	beq.w $1cb6a	novo destino
+0x01CA08	0x01CB7E	beq.w $1cb7e	novo destino
+0x01CA0E	0x01CBB8	beq.w $1cbb8	novo destino
+0x01CA14	0x01CBDC	beq.w $1cbdc	novo destino
+0x01CA1A	0x01CC0C	beq.w $1cc0c	novo destino
+0x01CA20	0x01CC5A	beq.w $1cc5a	novo destino
+0x01CA24	0x01CCC2	bra.w $1ccc2	novo destino
+0x01CA38	0x01CA3A	fallthrough: movea.l d0, a4	novo destino
+0x01CB86	0x01CB8A	fallthrough: beq.w $1ccc8	novo destino
+0x01CB8E	0x01CB9C	bge.b $1cb9c	novo destino
+0x01CB90	0x01CB92	fallthrough: moveq #$0, d0	novo destino
+0x01CB96	0x01CB98	fallthrough: addq.l #$1, d0	novo destino
+0x01CC14	0x01CC20	bne.b $1cc20	novo destino
+0x01CC24	0x01CC26	fallthrough: bge.b $1cc3e	novo destino
+0x01CC24	0x01CC3E	bge.b $1cc3e	novo destino
+0x01CC38	0x01CC3A	fallthrough: add.l d0, d1	novo destino
+0x01CC6C	0x01CC6E	fallthrough: add.l d0, d1	novo destino
+0x01CC8A	0x01CC8E	fallthrough: movea.l -$98(a6), a0	novo destino
+0x01CC9C	0x01CCA0	fallthrough: movea.l -$98(a6), a0	novo destino
+0x01CCAC	0x01CCB0	fallthrough: movea.l -$98(a6), a0	novo destino
+0x01CCCC	0x01C9A2	bcs.w $1c9a2	novo destino
+0x01CDF4	0x01CDF6	fallthrough: bne.b $1cdfa	novo destino
+0x01CF52	0x01CF54	fallthrough: bls.b $1cf5a	novo destino
+0x01CF70	0x01CF72	fallthrough: bls.b $1cf78	novo destino
+0x01CF9A	0x01D11E	bhi.w $1d11e	novo destino
+0x01CFC2	0x01D11E	bhi.w $1d11e	novo destino
+0x01CFDA	0x01D11E	bhi.w $1d11e	novo destino
+0x01D010	0x01D11E	bhi.w $1d11e	novo destino
+0x01D030	0x01D11E	bhi.w $1d11e	novo destino
+0x01D07C	0x01D11E	bhi.w $1d11e	novo destino
+0x01D09A	0x01D11E	bhi.w $1d11e	novo destino
+0x01D0E6	0x01D11E	bhi.b $1d11e	novo destino
+0x01D102	0x01D11E	bhi.b $1d11e	novo destino
+0x01D176	0x01D17A	fallthrough: pea.l -$4(a6)	novo destino
+0x01D1B6	0x01D1BA	fallthrough: pea.l -$4(a6)	novo destino
+0x01D2FA	0x01D2FC	fallthrough: move.b d0, (a7)	novo destino
+0x01D304	0x01D31A	bsr.b $1d31a	novo destino
+0x01D30A	0x01D2FC	bne.b $1d2fc	novo destino
+0x01D312	0x01D316	fallthrough: movea.l $d74.w, a0	novo destino
+0x01D416	0x01D418	fallthrough: bne.b $1d424	novo destino
+0x01D5BE	0x01D5C2	fallthrough: move.l a1, $d24.w	novo destino
+0x01D640	0x01D642	fallthrough: move.b (a3), d0	novo destino
+0x01D7D4	0x01D7D6	fallthrough: bne.b $1d7da	novo destino
+0x01D7E4	0x01D7F6	bra.b $1d7f6	novo destino
+0x01D7F4	0x01D7F6	fallthrough: moveq #$0, d0	novo destino
+0x01D8A4	0x01D8A8	bne.b $1d8a8	novo destino
+0x01D8A6	0x01D8A8	fallthrough: moveq #$0, d0	novo destino
+0x01D9E8	0x01D9EA	fallthrough: bne.b $1d9f0	novo destino
+0x01DB24	0x01DB28	fallthrough: clr.b $32(a0)	novo destino
+0x01DB5A	0x01DB5E	fallthrough: clr.w $4(a1)	novo destino
+0x01DB72	0x01DB76	fallthrough: move.w d2, $4(a1)	novo destino
+0x01DC64	0x01DC66	fallthrough: clr.l (a0)	novo destino
+0x01DCA4	0x01DCA8	fallthrough: movea.l $4(a0), a3	novo destino
+0x01DCBA	0x01DCBC	fallthrough: movea.l a3, a1	novo destino
+0x01DCE2	0x01DCE6	fallthrough: move.l d0, $8(a0)	novo destino
+0x01DD30	0x01DD34	fallthrough: move.l $4(a0), -(a7)	novo destino
+0x01DDC2	0x01DDC8	fallthrough: move.b $9(a2), $35(a0)	novo destino
+0x01DDD4	0x01DDD6	fallthrough: move.l (a0), d1	novo destino
+0x01DE04	0x01DE06	fallthrough: moveq #$0, d0	novo destino
+0x01DEB4	0x01DEDA	bhi.b $1deda	novo destino
+0x01DECE	0x01DED0	fallthrough: bne.b $1deda	novo destino
+0x01DECE	0x01DEDA	bne.b $1deda	novo destino
+0x01DF0A	0x01DF0E	fallthrough: clr.l $18(a0)	novo destino
+0x01DF6E	0x01DF70	fallthrough: or.l d1, d0	novo destino
+0x01DF9C	0x01DFA0	fallthrough: move.w $2(a0), d0	novo destino
+0x01DFDA	0x01DFDC	fallthrough: movea.l (a0), a1	novo destino
+0x01E042	0x01E05A	bne.b $1e05a	novo destino
+0x01E044	0x01E048	fallthrough: movem.l d0-d7/a0-a6, -(a7)	novo destino
+0x01E058	0x01E05A	fallthrough: moveq #$0, d0	novo destino
+0x01E060	0x01E062	fallthrough: movea.l a3, a0	novo destino
+0x01E0CC	0x01E0D0	fallthrough: andi.b #$3, d1	novo destino
+0x01E0E0	0x01E0E2	fallthrough: moveq #$3, d3	novo destino
+0x01E0EA	0x01E0E2	dbra d3, $1e0e2	novo destino
+0x01E0FA	0x01E0FE	fallthrough: move.l $c(a0), d4	novo destino
+0x01E10A	0x01E10C	fallthrough: move.l d4, d5	novo destino
+0x01E122	0x01E124	fallthrough: subq.l #$1, d5	novo destino
+0x01E138	0x01E13A	fallthrough: addq.l #$1, d5	novo destino
+0x01E1AE	0x01E1B4	fallthrough: move.b #$2, $32(a0)	novo destino
+0x01E1C0	0x01E1C6	fallthrough: move.b #$1, $32(a0)	novo destino
+0x01E1F4	0x01E1F6	fallthrough: move.l a3, (a0)	novo destino
+0x01E286	0x01E288	fallthrough: bge.b $1e294	novo destino
+0x01E2FA	0x01E2FC	fallthrough: bhi.b $1e306	novo destino
+0x01E460	0x01E464	fallthrough: clr.l $18(a0)	novo destino
+0x01E472	0x01E476	fallthrough: movea.l $4(a0), a1	novo destino
+0x01E4BE	0x01E4C0	fallthrough: and.l d2, d4	novo destino
+0x01E4DC	0x01E4C0	bne.b $1e4c0	novo destino
+0x01E4E6	0x01E4C0	bne.b $1e4c0	novo destino
+0x01E4E6	0x01E4E8	fallthrough: bne.b $1e4c0	novo destino
+0x01E52A	0x01E52E	fallthrough: clr.l $18(a0)	novo destino
+0x01E53E	0x01E542	fallthrough: move.l d2, $18(a0)	novo destino
+0x01E55A	0x01E55E	fallthrough: move.w #$fea8, d0	novo destino
+0x01E57E	0x01E582	fallthrough: move.l d2, $18(a0)	novo destino
+0x01E596	0x01E59A	fallthrough: clr.l $18(a0)	novo destino
+0x01E5A0	0x01E5A2	fallthrough: beq.b $1e5a8	novo destino
+0x01E5CE	0x01E5D0	fallthrough: movea.l a1, a2	novo destino
+0x01E5EE	0x01E5F0	fallthrough: movea.l a3, a2	novo destino
+0x01E5F6	0x01E5F8	fallthrough: beq.b $1e608	novo destino
+0x01E61C	0x01E620	fallthrough: clr.l $18(a0)	novo destino
+0x01E632	0x01E636	fallthrough: move.w #$ff01, (a1)	novo destino
+0x01E644	0x01E648	fallthrough: dbra d0, $1e642	novo destino
+0x01E650	0x01E654	fallthrough: move.w #$ff01, (a2)	novo destino
+0x01E68E	0x01E692	fallthrough: suba.w #$18, a2	novo destino
+0x01E6B4	0x01E6B8	fallthrough: movea.l $4(a0), a1	novo destino
+0x01E6D8	0x01E6DC	fallthrough: clr.l $18(a0)	novo destino
+0x01E6E8	0x01E6EC	fallthrough: movea.l $4(a0), a1	novo destino
+0x01E6F4	0x01E6F6	fallthrough: beq.b $1e6fe	novo destino
+0x01E712	0x01E72E	bne.b $1e72e	novo destino
+0x01E72A	0x01E72E	fallthrough: move.l d1, $18(a0)	novo destino
+0x01E73A	0x01E75E	beq.b $1e75e	novo destino
+0x01E748	0x01E74A	fallthrough: movea.l a1, a2	novo destino
+0x01E75A	0x01E75E	fallthrough: move.l a1, $2(a2)	novo destino
+0x01E7BA	0x01E7BC	fallthrough: beq.b $1e7c2	novo destino
+0x01E892	0x01E894	fallthrough: bmi.b $1e8a6	novo destino
+0x01E89A	0x01E89C	fallthrough: bne.b $1e8c4	novo destino
+0x01E90C	0x01E910	fallthrough: clr.l $18(a0)	novo destino
+0x01E9E6	0x01E9EA	fallthrough: move.b $35(a0), d2	novo destino
+0x01E9F0	0x01E9F2	fallthrough: asl.w #$2, d3	novo destino
+0x01E9F8	0x01EA0C	beq.b $1ea0c	novo destino
+0x01EB3A	0x01EB40	fallthrough: move.b $9(a1), $35(a0)	novo destino
+0x01EB54	0x01EB58	fallthrough: movea.l $4(a0), a1	novo destino
+0x01EBD0	0x01EBD6	fallthrough: move.b $9(a1), $35(a0)	novo destino
+0x01EBE2	0x01EBE6	fallthrough: move.l (a0), $18(a0)	novo destino
+0x01EC3E	0x01EC40	fallthrough: moveq #$0, d4	novo destino
+0x01EC6E	0x01EC70	fallthrough: moveq #$0, d0	novo destino
+0x01ED02	0x01ED04	fallthrough: move.l (a7)+, d0	novo destino
+0x01ED0E	0x01ED12	fallthrough: ori.w #$700, sr	novo destino
+0x01ED2E	0x01ED32	fallthrough: ori.w #$700, sr	novo destino
+0x01EDA0	0x01EDA2	fallthrough: bne.b $1ee18	novo destino
+0x01EDD8	0x01EDDA	fallthrough: bne.b $1ede0	novo destino
+0x01EDE2	0x01EDE6	fallthrough: ori.w #$700, sr	novo destino
+0x01EE00	0x01EE06	fallthrough: move.b #$20, $1(a2)	novo destino
+0x01EE3E	0x01EE42	fallthrough: clr.l $18(a0)	novo destino
+0x01EE56	0x01EE58	fallthrough: bne.b $1ee90	novo destino
+0x01EE56	0x01EE90	bne.b $1ee90	novo destino
+0x01EE70	0x01EE80	bpl.b $1ee80	novo destino
+0x01EE7E	0x01EE80	fallthrough: movea.l (a7)+, a0	novo destino
+0x01EEDE	0x01EEE0	fallthrough: bne.b $1eee2	novo destino
+0x01EF02	0x01EF04	fallthrough: movea.l a7, a1	novo destino
+0x01EF10	0x01EF12	fallthrough: movea.l d0, a3	novo destino
+0x01EF24	0x01EF26	fallthrough: move.b (a3), d0	novo destino
+0x01EF5C	0x01EF90	bne.b $1ef90	novo destino
+0x01EF62	0x01EF90	beq.b $1ef90	novo destino
+0x01EF6A	0x01EF6C	fallthrough: move.l a7, (a0)	novo destino
+0x01EF7A	0x01EF90	bne.b $1ef90	novo destino
+0x01EF84	0x01EF90	bra.b $1ef90	novo destino
+0x01EF8E	0x01EF90	fallthrough: beq.b $1ef92	novo destino
+0x01EF92	0x01EF96	fallthrough: lea.l $18(a7), a7	novo destino
+0x01EFAE	0x01EFB4	fallthrough: move.b $9(a1), $35(a0)	novo destino
+0x01EFCA	0x01EFCE	fallthrough: move.l d2, $4(a0)	novo destino
+0x01F062	0x01F066	fallthrough: move.w $2(a0), d0	novo destino
+0x01F0CE	0x01F0D4	beq.b $1f0d4	novo destino
+0x01F0FE	0x01F100	fallthrough: bne.b $1f106	novo destino
+0x01F150	0x01F152	fallthrough: beq.b $1f156	novo destino
+0x01F170	0x01F172	fallthrough: beq.b $1f176	novo destino
+0x01F5D2	0x01F5D6	fallthrough: muls.w #$e4, d1	novo destino
+0x01F63C	0x01F642	fallthrough: move.w #$28, -$ac(a6)	novo destino
+0x01F664	0x01F666	fallthrough: moveq #$0, d0	novo destino
+0x01F68C	0x01F68E	fallthrough: moveq #$0, d0	novo destino
+0x01F7DA	0x01F7DC	fallthrough: add.w d0, d0	novo destino
+0x01FA1C	0x01FA1E	fallthrough: extb.l d6	novo destino
+0x01FFE0	0x01FFE2	fallthrough: moveq #$0, d1	novo destino
+0x01FFFC	0x01FFFE	fallthrough: move.w d7, d0	novo destino
+0x020348	0x02034C	fallthrough: move.b $2(a4), d0	novo destino
+0x020454	0x020458	fallthrough: move.b $2(a4), d0	novo destino
+0x020724	0x02072A	fallthrough: move.b #$12, $34(a0)	novo destino
+0x02082E	0x020834	fallthrough: move.b #$12, $34(a0)	novo destino
+0x020A0E	0x020A14	fallthrough: move.b #$12, $34(a0)	novo destino
+0x020E40	0x020E42	fallthrough: moveq #$0, d0	novo destino
+0x020E50	0x020E52	fallthrough: moveq #$0, d0	novo destino
+0x020E6C	0x020E6E	fallthrough: beq.b $20e76	novo destino
+0x020E8C	0x020E8E	fallthrough: beq.b $20e96	novo destino
+0x020EC0	0x020EC2	fallthrough: moveq #$0, d0	novo destino
+0x020ED6	0x020EFE	beq.b $20efe	novo destino
+0x020EEA	0x020EEC	fallthrough: beq.b $20ef2	novo destino
+0x020EEA	0x020EF2	beq.b $20ef2	novo destino
+0x020EFC	0x020EFE	fallthrough: beq.b $20f00	novo destino
+0x020F16	0x020FF0	bsr.w $20ff0	novo destino
+0x020F5A	0x020F5E	fallthrough: move.l $38(a0), d1	novo destino
+0x020F8A	0x020F8E	fallthrough: movea.l $1d4.w, a0	novo destino
+0x0211E2	0x021262	bcs.b $21262	novo destino
+0x021322	0x0213A2	bcs.b $213a2	novo destino
+0x021C1A	0x021C1E	fallthrough: move.l $2400.w, d0	novo destino
+0x021C26	0x021C2A	fallthrough: move.l $2400.w, d0	novo destino
+0x021C30	0x021C32	fallthrough: bne.b $21c38	novo destino
+0x021C48	0x021C4A	fallthrough: move.l (a0), d0	novo destino
+0x021CC8	0x021CCC	fallthrough: movea.l -$c(a6), a0	novo destino
+0x021D96	0x021D9A	fallthrough: movea.l $4c(a4), a0	novo destino
+0x021DD6	0x021DDA	fallthrough: movea.l $64(a4), a0	novo destino
+0x021DE4	0x021DE8	fallthrough: movea.l $68(a4), a0	novo destino
+0x021E04	0x021E08	fallthrough: movea.l $50(a4), a0	novo destino
+0x021E34	0x021E38	fallthrough: movea.l -$4(a6), a0	novo destino
+0x021EC2	0x021EC4	fallthrough: nop	novo destino
+0x021EF8	0x021EFC	fallthrough: movea.l -$6(a6), a0	novo destino
+0x021F08	0x021F0C	fallthrough: movea.l -$6(a6), a0	novo destino
+0x021F32	0x021F36	fallthrough: movea.l -$6(a6), a0	novo destino
+0x021F44	0x021F48	fallthrough: move.b $7e(a4), d0	novo destino
+0x021FB6	0x021FB8	fallthrough: beq.b $21fbe	novo destino
+0x02201E	0x022020	fallthrough: bne.b $22026	novo destino
+0x022042	0x022044	fallthrough: beq.b $2204a	novo destino
+0x0220C6	0x0220C8	fallthrough: bne.b $220ce	novo destino
+0x0220EA	0x0220EC	fallthrough: beq.b $220f2	novo destino
+0x022140	0x022142	fallthrough: beq.b $22148	novo destino
+0x02217E	0x022180	fallthrough: beq.b $22186	novo destino
+0x022216	0x022218	fallthrough: beq.b $2221e	novo destino
+0x0222D2	0x0222D4	fallthrough: beq.b $222f2	novo destino
+0x02234E	0x022352	fallthrough: movea.l -$4(a6), a0	novo destino
+0x022356	0x022358	fallthrough: beq.b $2234e	novo destino
+0x022360	0x022364	fallthrough: move.b $7e(a4), d0	novo destino
+0x0223DC	0x0223E0	fallthrough: move.l a0, -$4(a6)	novo destino
+0x0223E4	0x0223E6	fallthrough: beq.b $2244c	novo destino
+0x0223EE	0x0223F2	fallthrough: move.b $7e(a4), d0	novo destino
+0x0224BC	0x0224BE	fallthrough: beq.b $224c4	novo destino
+0x022524	0x022526	fallthrough: beq.b $2252c	novo destino
+0x0225A2	0x0225A4	fallthrough: beq.b $225aa	novo destino
+0x02260E	0x022610	fallthrough: move.l d7, d6	novo destino
+0x022682	0x022686	fallthrough: movea.l $5c(a3), a0	novo destino
+0x02270C	0x022710	fallthrough: movea.l $5c(a3), a0	novo destino
+0x022888	0x022890	fallthrough: muls.l #$296, d0	novo destino
+0x022A92	0x0230AA	beq.w $230aa	novo destino
+0x022AE0	0x0230AA	bra.w $230aa	novo destino
+0x022B10	0x0230AA	bra.w $230aa	novo destino
+0x022B2A	0x0230AA	bra.w $230aa	novo destino
+0x022B36	0x0230AA	beq.w $230aa	novo destino
+0x022B80	0x0230AA	bra.w $230aa	novo destino
+0x022BC4	0x0230AA	bra.w $230aa	novo destino
+0x022C14	0x0230AA	bra.w $230aa	novo destino
+0x022C5C	0x0230AA	bra.w $230aa	novo destino
+0x022CEE	0x0230AA	bra.w $230aa	novo destino
+0x022D52	0x0230AA	beq.w $230aa	novo destino
+0x022D58	0x0230AA	bra.w $230aa	novo destino
+0x022DC4	0x0230AA	bra.w $230aa	novo destino
+0x022E36	0x0230AA	bra.w $230aa	novo destino
+0x022EA8	0x0230AA	bra.w $230aa	novo destino
+0x022F16	0x0230AA	bra.w $230aa	novo destino
+0x022F88	0x0230AA	bra.w $230aa	novo destino
+0x022FFA	0x0230AA	bra.w $230aa	novo destino
+0x023072	0x0230AA	bra.b $230aa	novo destino
+0x023094	0x0230AA	bra.b $230aa	novo destino
+0x0230A4	0x0230AA	fallthrough: move.b #$19, $234(a2)	novo destino
+0x023242	0x023244	fallthrough: movea.l (a0), a1	novo destino
+0x023252	0x023256	fallthrough: movea.l $10(a3), a0	novo destino
+0x023354	0x023356	fallthrough: bgt.b $23336	novo destino
+0x02335C	0x023364	bne.b $23364	novo destino
+0x0234E0	0x0234E2	fallthrough: bgt.b $234c2	novo destino
+0x0236D4	0x0236D6	fallthrough: beq.b $236da	novo destino
+0x02379A	0x02379C	fallthrough: move.b d7, d0	novo destino
+0x0237DC	0x0237DE	fallthrough: move.b d7, d0	novo destino
+0x023832	0x023834	fallthrough: asr.l #$1, d0	novo destino
+0x02383E	0x023840	fallthrough: asr.l #$1, d0	novo destino
+0x023848	0x02384C	fallthrough: move.w $a7e(a4), d0	novo destino
+0x023854	0x023858	fallthrough: move.w $a7e(a4), d0	novo destino
+0x02386C	0x023870	fallthrough: move.w $a7e(a4), d0	novo destino
+0x023878	0x02387C	fallthrough: move.w $a7e(a4), d0	novo destino
+0x023890	0x023894	fallthrough: move.w $a7e(a4), d0	novo destino
+0x02389C	0x0238A0	fallthrough: move.w $a7e(a4), d0	novo destino
+0x02396A	0x02396C	fallthrough: ext.l d1	novo destino
+0x023976	0x023978	fallthrough: bge.b $23980	novo destino
+0x023CF2	0x020ED0	jsr $20ed0(pc)	novo destino
+0x023E14	0x023E1A	fallthrough: move.w #$2b, -$d8(a6)	novo destino
+0x023E2C	0x023E2E	fallthrough: bne.b $23e76	novo destino
+0x023EE8	0x023EEC	fallthrough: move.w #$1f, d2	novo destino
+0x023EEE	0x023EF4	beq.b $23ef4	novo destino
+0x023EF0	0x023EEC	dbra d2, $23eec	novo destino
+0x023EF0	0x023EF4	fallthrough: dbra d2, $23eec	novo destino
+0x023F22	0x024150	jsr $24150(pc)	novo destino
+0x023F26	0x023F2A	fallthrough: subq.l #$1, $32(a4)	novo destino
+0x023FEE	0x023FF0	fallthrough: sub.l d3, d1	novo destino
+0x023FF6	0x024150	jsr $24150(pc)	novo destino
+0x024016	0x02401A	fallthrough: move.w $2a(a4), d1	novo destino
+0x024034	0x024150	jsr $24150(pc)	novo destino
+0x02403A	0x02403E	fallthrough: add.l d6, $32(a4)	novo destino
+0x02408A	0x02408C	fallthrough: sub.l d3, d1	novo destino
+0x024090	0x024150	jsr $24150(pc)	novo destino
+0x024094	0x024098	fallthrough: addq.l #$1, $32(a4)	novo destino
+0x0240FA	0x0240FE	fallthrough: movem.l d1/a0-a1, -(a6)	novo destino
+0x024110	0x024150	jsr $24150(pc)	novo destino
+0x024C3E	0x024C46	dbra d6, $24c46	novo destino
+0x024C4C	0x024C50	fallthrough: move.l $4(a4), d0	novo destino
+0x024D02	0x024D04	fallthrough: ext.l d2	novo destino
+0x024D0C	0x024D0E	fallthrough: addq.l #$1, d2	novo destino
+0x024D56	0x024D5A	fallthrough: lea.l -$a(a0), a1	novo destino
+0x024DA0	0x024DA4	fallthrough: move.l d3, $8(a1, d1.w)	novo destino
+0x024E1A	0x024E1E	fallthrough: move.w $18(a0), d1	novo destino
+0x024E30	0x024E32	fallthrough: bcc.b $24e40	novo destino
+0x024E5A	0x024E5C	fallthrough: bne.b $24e6a	novo destino
+0x024E66	0x024E6C	bsr.b $24e6c	novo destino
+0x024E72	0x024E74	fallthrough: bmi.b $24e7e	novo destino
+0x024F84	0x024F88	fallthrough: lea.l -$a(a0), a0	novo destino
+0x024FA2	0x024FA4	fallthrough: bls.b $24fe0	novo destino
+0x024FDC	0x024150	jsr $24150(pc)	novo destino
+0x0250C6	0x0250C8	fallthrough: add.w d3, d4	novo destino
+0x0250F6	0x0250F8	fallthrough: bge.b $25134	novo destino
+0x02512E	0x025130	fallthrough: ble.b $250ca	novo destino
+0x0252BC	0x0252BE	fallthrough: beq.b $252c2	novo destino
+0x02534C	0x025350	fallthrough: move.w $2a(a4), d1	novo destino
+0x02536E	0x025370	fallthrough: move.w (a0)+, d0	novo destino
+0x025528	0x02552A	fallthrough: bge.b $2552e	novo destino
+0x0257E2	0x0257E8	fallthrough: move.w #$15, $4(a0)	novo destino
+0x025866	0x0258EA	beq.w $258ea	novo destino
+0x025892	0x025894	fallthrough: beq.b $258a4	novo destino
+0x0258D0	0x0258D4	fallthrough: movea.l $16(a1), a6	novo destino
+0x0258DE	0x0258E0	fallthrough: beq.b $258e4	novo destino
+0x0258E4	0x0258E8	fallthrough: movea.l $8(a0), a1	novo destino
+0x0258F0	0x0258F2	fallthrough: beq.b $258fa	novo destino
+0x025938	0x02593C	fallthrough: ori.w #$700, sr	novo destino
+0x02596C	0x025970	fallthrough: beq.w $25980	novo destino
+0x0259C0	0x0259C2	fallthrough: lsl.w #$2, d1	novo destino
+0x0259C6	0x0259C8	fallthrough: bne.b $259ec	novo destino
+0x0259F2	0x0259F6	fallthrough: move.l a6, $12(a1)	novo destino
+0x0259FE	0x025A02	fallthrough: move.l a1, $c(a0)	novo destino
+0x025A4A	0x025A4E	fallthrough: movem.l d4-d7/a4-a6, -(a7)	novo destino
+0x025A8C	0x025B4C	blt.w $25b4c	novo destino
+0x025AA2	0x025AA8	bne.b $25aa8	novo destino
+0x025AA4	0x025AA8	fallthrough: move.w #$200, d6	novo destino
+0x025AD6	0x025ADA	fallthrough: dbra d0, $25ad0	novo destino
+0x025AEC	0x025AEE	fallthrough: lsl.l d0, d2	novo destino
+0x025AFE	0x025B02	fallthrough: lea.l $a(a3), a3	novo destino
+0x025B32	0x025B36	fallthrough: lea.l -$a(a3), a1	novo destino
+0x025B6C	0x025B6E	fallthrough: beq.b $25b88	novo destino
+0x025BA6	0x025BAA	fallthrough: lea.l -$a(a0), a4	novo destino
+0x025BB4	0x025BB6	fallthrough: clr.b (a4)	novo destino
+0x025BBA	0x025BBC	fallthrough: bne.b $25bc2	novo destino
+0x025CBC	0x025CBE	fallthrough: bne.b $25cc2	novo destino
+0x025D40	0x025D44	fallthrough: jsr $24162(pc)	novo destino
+0x025D50	0x025D52	fallthrough: beq.b $25dc4	novo destino
+0x025D56	0x025D58	fallthrough: bne.b $25d60	novo destino
+0x025D5C	0x025E1A	beq.w $25e1a	novo destino
+0x025D78	0x025D7A	fallthrough: movea.l a0, a2	novo destino
+0x025DA0	0x025DA2	fallthrough: beq.b $25da6	novo destino
+0x025DB0	0x025DB2	fallthrough: move.l d2, d3	novo destino
+0x025DB6	0x025DBC	beq.b $25dbc	novo destino
+0x025DC2	0x025E1A	bra.b $25e1a	novo destino
+0x025DD0	0x025E1A	bra.b $25e1a	novo destino
+0x025DD8	0x025E1A	bgt.b $25e1a	novo destino
+0x025DDE	0x025E1A	bne.b $25e1a	novo destino
+0x025E46	0x025E4A	fallthrough: movea.l $14(a1, d3.w), a2	novo destino
+0x025E72	0x025E74	fallthrough: bne.b $25e80	novo destino
+0x02605A	0x02605C	fallthrough: bne.b $260b8	novo destino
+0x026080	0x026098	bra.b $26098	novo destino
+0x02608C	0x026094	beq.b $26094	novo destino
+0x0260C6	0x0260EA	bra.b $260ea	novo destino
+0x0260E6	0x0260EA	fallthrough: move.l d0, $12(a4)	novo destino
+0x0260EE	0x0260F0	fallthrough: bne.b $260f8	novo destino
+0x0260F4	0x026222	beq.w $26222	novo destino
+0x0260FC	0x026192	beq.w $26192	novo destino
+0x02611E	0x026120	fallthrough: move.l (a6)+, d2	novo destino
+0x026146	0x026148	fallthrough: beq.b $2614c	novo destino
+0x026156	0x026158	fallthrough: moveq #$0, d4	novo destino
+0x02616E	0x026170	fallthrough: suba.l a2, a2	novo destino
+0x026174	0x0260EA	beq.w $260ea	novo destino
+0x026188	0x02618A	fallthrough: move.w d0, d6	novo destino
+0x026196	0x026222	beq.w $26222	novo destino
+0x02621E	0x026222	fallthrough: move.l d3, $1a(a4)	novo destino
+0x02631A	0x02631E	fallthrough: move.l a6, $c(a4)	novo destino
+0x026736	0x026738	fallthrough: add.w d3, d4	novo destino
+0x026766	0x026768	fallthrough: bge.b $267a4	novo destino
+0x02679E	0x0267A0	fallthrough: ble.b $2673a	novo destino
+0x026932	0x026934	fallthrough: beq.b $26938	novo destino
+0x026B9E	0x026BA0	fallthrough: bge.b $26ba4	novo destino
+0x027602	0x027604	fallthrough: bne.b $2760a	novo destino
+0x02765C	0x027660	fallthrough: move.l (a7)+, $8(a0)	novo destino
+0x027686	0x0276B0	jsr $276b0(pc)	novo destino
+0x0276CE	0x0276D0	fallthrough: move.l (a7)+, -(a6)	novo destino
+0x027708	0x02770A	fallthrough: movea.l d2, a1	novo destino
+0x02770C	0x027710	fallthrough: move.w $4(a0), d2	novo destino
+0x027710	0x027624	bsr.w $27624	destino já mapeado
+0x027728	0x02772E	bne.b $2772e	destino já mapeado
+0x02774C	0x02774E	fallthrough: beq.b $27760	novo destino
+0x0279C4	0x0279A0	bne.b $279a0	novo destino
+0x0279C6	0x0279A8	bra.b $279a8	novo destino
+0x0279EC	0x0279A0	bne.b $279a0	novo destino
+0x0279EE	0x0279A8	bra.b $279a8	novo destino
+0x027A04	0x0279A8	beq.b $279a8	novo destino
+0x027A18	0x027A1A	fallthrough: bcs.b $27a0e	novo destino
+0x027A26	0x0279A0	bra.w $279a0	novo destino
+0x027A36	0x0279A0	bra.w $279a0	novo destino
+0x027A52	0x027A6A	bmi.b $27a6a	novo destino
+0x027A5C	0x027A6A	bne.b $27a6a	novo destino
+0x027A64	0x027A6A	bgt.b $27a6a	novo destino
+0x027E7E	0x027E82	fallthrough: bsr.w $27a78	novo destino
+0x027ED0	0x027ED8	beq.b $27ed8	novo destino
+0x027FCA	0x027FCE	fallthrough: jsr $27a78(pc)	novo destino
+0x027FD6	0x028028	bne.b $28028	novo destino
+0x027FDC	0x027FDE	fallthrough: beq.b $27fe2	novo destino
+0x027FE0	0x028028	bra.b $28028	novo destino
+0x027FE2	0x027FE4	fallthrough: movea.l a0, a4	novo destino
+0x027FF4	0x027FF6	fallthrough: bne.b $27ffa	novo destino
+0x028002	0x028006	fallthrough: move.l $2(a6), d0	novo destino
+0x02800E	0x028012	fallthrough: move.l $24(a4), d0	novo destino
+0x028016	0x028018	fallthrough: bls.b $2801c	novo destino
+0x02805C	0x02805E	fallthrough: move.l d2, -(a7)	novo destino
+0x028CB4	0x028CB8	fallthrough: move.w $1a(a0), d0	novo destino
+0x028CC2	0x028CC4	fallthrough: bne.b $28cca	novo destino
+0x028F00	0x028F02	fallthrough: bpl.b $28ef8	novo destino
+0x028F16	0x028F30	bne.b $28f30	novo destino
+0x028F22	0x028F30	bcc.b $28f30	novo destino
+0x028F28	0x028F2A	fallthrough: bcs.b $28f0c	novo destino
+0x028F3A	0x028F3C	fallthrough: bne.b $28f42	novo destino
+0x028FBA	0x028FBC	fallthrough: bne.b $28fcc	novo destino
+0x028FC0	0x028FC4	fallthrough: sub.w d0, $2e(a0)	novo destino
+0x02908A	0x02909A	bgt.b $2909a	novo destino
+0x029094	0x02909A	bne.b $2909a	novo destino
+0x029098	0x02909A	fallthrough: bne.b $290a0	novo destino
+0x02924C	0x02925A	beq.b $2925a	novo destino
+0x029332	0x02935A	beq.b $2935a	novo destino
+0x029388	0x02938A	fallthrough: add.l a1, d1	novo destino
+0x0293B8	0x0293F4	bgt.b $293f4	novo destino
+0x0293C4	0x0293E6	beq.b $293e6	novo destino
+0x02940A	0x02940E	fallthrough: move.l $1c(a0), d3	novo destino
+0x0299F0	0x0299F4	fallthrough: bsr.w $27a78	novo destino
+0x029EB8	0x029EBA	fallthrough: beq.b $29ec0	novo destino
+0x029ECA	0x029ECC	fallthrough: bne.b $29ebc	novo destino
+0x029F24	0x029EBA	bne.b $29eba	novo destino
+0x029F2C	0x029EBA	bne.b $29eba	novo destino
+0x029F66	0x029F68	fallthrough: bne.b $29f6a	novo destino
+0x02A186	0x02A1B4	bne.b $2a1b4	novo destino
+0x02A33C	0x02A340	fallthrough: bsr.w $27a78	novo destino
+0x02AD90	0x02AD92	fallthrough: bcs.b $2ad66	novo destino
+0x02B340	0x02B346	fallthrough: move.w #$5, $4(a0)	novo destino
+0x02B39A	0x02B760	bsr.w $2b760	novo destino
+0x02B3DA	0x02B3DE	fallthrough: movea.l $bb8.w, a1	novo destino
+0x02B3FA	0x02B760	bsr.w $2b760	novo destino
+0x02B416	0x02B41A	fallthrough: movem.l (a7)+, d0/a0-a1	novo destino
+0x02B456	0x02B45A	fallthrough: movea.l $362.w, a0	novo destino
+0x02B470	0x02B474	fallthrough: movea.l $bb8.w, a1	novo destino
+0x02B4B8	0x02B4BC	fallthrough: clr.w -$2(a6)	novo destino
+0x02B4C6	0x02B4CA	fallthrough: movea.l $36a.w, a6	novo destino
+0x02B4F4	0x02B4F8	fallthrough: movea.l $bb8.w, a1	novo destino
+0x02B4FE	0x02B500	fallthrough: bne.b $2b53a	novo destino
+0x02B52A	0x02B52C	fallthrough: blt.b $2b532	novo destino
+0x02B566	0x02B5E8	bmi.w $2b5e8	novo destino
+0x02B56E	0x02B5E8	bne.w $2b5e8	novo destino
+0x02B600	0x02B678	bmi.w $2b678	novo destino
+0x02B608	0x02B678	bne.w $2b678	novo destino
+0x02B6AA	0x02B6AC	fallthrough: beq.b $2b6ba	novo destino
+0x02B718	0x02B73C	bcs.b $2b73c	novo destino
+0x02B71E	0x02B738	bls.b $2b738	novo destino
+0x02B724	0x02B738	beq.b $2b738	novo destino
+0x02B72A	0x02B73C	bcs.b $2b73c	novo destino
+0x02B730	0x02B738	bls.b $2b738	novo destino
+0x02B736	0x02B738	fallthrough: bcs.b $2b73c	novo destino
+0x02B736	0x02B73C	bcs.b $2b73c	novo destino
+0x02B7AC	0x02B760	bsr.w $2b760	novo destino
+0x02B7FC	0x02B760	bsr.w $2b760	novo destino
+0x02B80A	0x02B760	bsr.w $2b760	novo destino
+0x02B8C8	0x02B8CC	fallthrough: move.b $4(a1, d1.w), d3	novo destino
+0x02B924	0x02B926	fallthrough: beq.b $2b938	novo destino
+0x02BA1A	0x02BAA6	jsr $2baa6(pc)	novo destino
+0x02BD90	0x02BD94	fallthrough: movem.l d1/a1, -(a6)	novo destino
+0x02BDA0	0x02BDA4	fallthrough: movea.l $34e.w, a1	novo destino
+0x02BDD4	0x02BDEC	bcs.b $2bdec	novo destino
+0x02BDEA	0x02BDEC	fallthrough: bgt.b $2bdf4	novo destino
+0x02BEEC	0x02BF0A	bra.b $2bf0a	novo destino
+0x02BF08	0x02BF0A	fallthrough: moveq #$66, d1	novo destino
+0x02BF56	0x02BF5A	fallthrough: jsr $2be66(pc)	novo destino
+0x02BF7A	0x02BF7C	fallthrough: movea.l a1, a0	novo destino
+0x02BFA0	0x02BFA6	fallthrough: move.l $20c.w, $e(a1)	novo destino
+0x02BFF2	0x02BFF4	fallthrough: move.b (a1), d4	novo destino
+0x02C01E	0x02C022	fallthrough: move.l $14(a1), d5	novo destino
+0x02C028	0x02C02A	fallthrough: beq.b $2c02e	novo destino
+0x02C02E	0x02C030	fallthrough: lea.l (a4), a0	novo destino
+0x02C03E	0x02C040	fallthrough: beq.b $2c046	novo destino
+0x02C050	0x02C052	fallthrough: lea.l (a4), a0	novo destino
+0x02C05A	0x02C05C	fallthrough: beq.b $2c062	novo destino
+0x02C072	0x02C078	fallthrough: move.l $20c.w, $e(a1)	novo destino
+0x02C084	0x02C086	fallthrough: move.l d6, d1	novo destino
+0x02C0DA	0x02C0F2	beq.b $2c0f2	novo destino
+0x02C0EE	0x02C0F2	fallthrough: clr.w $b0(a2)	novo destino
+0x02C1EE	0x02C1F8	beq.b $2c1f8	novo destino
+0x02C1F2	0x02C1F8	fallthrough: move.l $20c.w, $e(a1)	novo destino
+0x02C212	0x02C216	fallthrough: move.l $2(a0), d0	novo destino
+0x02C228	0x02C22E	fallthrough: move.l $20c.w, $e(a1)	novo destino
+0x02C254	0x02C256	fallthrough: lea.l (a4), a0	novo destino
+0x02C268	0x02C26A	fallthrough: beq.b $2c278	novo destino
+0x02C286	0x02C28A	fallthrough: move.l d5, $a(a1)	novo destino
+0x02C2A4	0x02C2AA	fallthrough: move.l $20c.w, $e(a1)	novo destino
+0x02C2BA	0x02C2BC	fallthrough: move.l d4, d1	novo destino
+0x02C31A	0x02C31C	fallthrough: move.w d6, d1	novo destino
+0x02C376	0x02C37A	fallthrough: jsr $2be66(pc)	novo destino
+0x02C392	0x02C394	fallthrough: lea.l (a4), a0	novo destino
+0x02C3A8	0x02C3AA	fallthrough: beq.b $2c3b8	novo destino
+0x02C3CC	0x02C3D0	fallthrough: jsr $2be66(pc)	novo destino
+0x02C3F8	0x02C3FA	fallthrough: bsr.b $2c424	novo destino
+0x02CAE4	0x02CAE6	fallthrough: subq.w #$2, a6	novo destino
+0x02CAFA	0x02CAFE	fallthrough: move.l a6, $1a(a1)	novo destino
+0x02CC10	0x02CC32	bcc.b $2cc32	novo destino
+0x02CC14	0x02CC18	fallthrough: dbra d1, $2cc02	novo destino
+0x02CC7E	0x02CCD8	bcc.b $2ccd8	novo destino
+0x02CDB4	0x02CDB6	fallthrough: bne.b $2cdc6	novo destino
+0x02CDC0	0x02CDC2	fallthrough: bmi.b $2cdc6	novo destino
+0x02CDDA	0x02CE32	beq.b $2ce32	novo destino
+0x02CE20	0x02CE22	fallthrough: bne.b $2ce2c	novo destino
+0x02CE30	0x02CE32	fallthrough: bne.b $2ce34	novo destino
+0x02CECE	0x02CEDA	beq.b $2ceda	novo destino
+0x02CFBE	0x02CFC0	fallthrough: bcs.b $2cfc6	novo destino
+0x02CFD6	0x02CFDA	fallthrough: move.l $24(a4), d0	novo destino
+0x02CFE0	0x02CFE2	fallthrough: bne.b $2cffc	novo destino
+0x02CFE8	0x02D086	bne.w $2d086	novo destino
+0x02D006	0x02D00C	bhi.b $2d00c	novo destino
+0x02D008	0x02D086	bra.w $2d086	novo destino
+0x02D0D0	0x02D0D2	fallthrough: move.l (a7)+, -(a6)	novo destino
+0x02D1C8	0x02D1CA	fallthrough: beq.b $2d1d4	novo destino
+0x02D1E6	0x02D1E8	fallthrough: beq.b $2d1f0	novo destino
+0x02D1E6	0x02D1F0	beq.b $2d1f0	novo destino
+0x02D220	0x02D222	fallthrough: movea.l a6, a1	novo destino
+0x02D248	0x02D24A	fallthrough: move.l d0, d1	novo destino
+0x02D396	0x02D3B2	beq.b $2d3b2	novo destino
+0x02D39C	0x02D3A0	fallthrough: bne.w $2d5b8	novo destino
+0x02D3B0	0x02D3C2	bra.b $2d3c2	novo destino
+0x02D3BE	0x02D3C2	fallthrough: beq.w $2d5a6	novo destino
+0x02D3C6	0x02D416	beq.b $2d416	novo destino
+0x02D412	0x02D416	fallthrough: beq.w $2d5aa	novo destino
+0x02D44E	0x02D452	fallthrough: movea.l $2c(a5), a2	novo destino
+0x02D456	0x02D462	beq.b $2d462	novo destino
+0x02D45E	0x02D462	fallthrough: bne.w $2d5a6	novo destino
+0x02D466	0x02D47A	beq.b $2d47a	novo destino
+0x02D476	0x02D47A	fallthrough: bne.w $2d5a6	novo destino
+0x02D47E	0x02D496	beq.b $2d496	novo destino
+0x02D490	0x02D496	bls.b $2d496	novo destino
+0x02D49A	0x02D4C8	beq.b $2d4c8	novo destino
+0x02D4A6	0x02D4AA	fallthrough: lea.l $20(a2), a5	novo destino
+0x02D4C4	0x02D4C8	fallthrough: bne.w $2d5a6	novo destino
+0x02D4CC	0x02D4FA	beq.b $2d4fa	novo destino
+0x02D4D8	0x02D4DC	fallthrough: lea.l $54(a2), a5	novo destino
+0x02D4F6	0x02D4FA	fallthrough: bne.w $2d5a6	novo destino
+0x02D4FE	0x02D50E	beq.b $2d50e	novo destino
+0x02D50A	0x02D50E	fallthrough: bne.w $2d5a6	novo destino
+0x02D512	0x02D522	beq.b $2d522	novo destino
+0x02D51E	0x02D522	fallthrough: bne.w $2d5a6	novo destino
+0x02D526	0x02D534	beq.b $2d534	novo destino
+0x02D532	0x02D534	fallthrough: bne.b $2d5a6	novo destino
+0x02D538	0x02D546	beq.b $2d546	novo destino
+0x02D544	0x02D546	fallthrough: bne.b $2d5a6	novo destino
+0x02D54A	0x02D54C	fallthrough: beq.b $2d566	novo destino
+0x02D54A	0x02D566	beq.b $2d566	novo destino
+0x02D564	0x02D566	fallthrough: bne.b $2d5a6	novo destino
+0x02D56A	0x02D56C	fallthrough: beq.b $2d586	novo destino
+0x02D56A	0x02D586	beq.b $2d586	novo destino
+0x02D584	0x02D586	fallthrough: bne.b $2d5a6	novo destino
+0x02D58A	0x02D58C	fallthrough: beq.b $2d5aa	novo destino
+0x02D5A8	0x02D5AC	bra.b $2d5ac	novo destino
+0x02D5AA	0x02D5AC	fallthrough: moveq #$0, d0	novo destino
+0x02D5EC	0x02D5EE	fallthrough: clr.b d3	novo destino
+0x02D5F2	0x02D5F4	fallthrough: bne.b $2d5fa	novo destino
+0x02D60C	0x02D610	fallthrough: beq.w $2d686	novo destino
+0x02D618	0x02D61C	fallthrough: movea.l $2c(a5), a4	novo destino
+0x02D620	0x02D646	beq.b $2d646	novo destino
+0x02D62E	0x02D632	fallthrough: bne.w $2d686	novo destino
+0x02D636	0x02D638	fallthrough: beq.b $2d646	novo destino
+0x02D636	0x02D646	beq.b $2d646	novo destino
+0x02D63E	0x02D640	fallthrough: beq.b $2d64a	novo destino
+0x02D63E	0x02D64A	beq.b $2d64a	novo destino
+0x02D644	0x02D64E	bra.b $2d64e	novo destino
+0x02D656	0x02D658	fallthrough: beq.b $2d666	novo destino
+0x02D656	0x02D666	beq.b $2d666	novo destino
+0x02D65C	0x02D65E	fallthrough: beq.b $2d666	novo destino
+0x02D65C	0x02D666	beq.b $2d666	novo destino
+0x02D664	0x02D666	fallthrough: bne.b $2d686	novo destino
+0x02D66A	0x02D66C	fallthrough: beq.b $2d672	novo destino
+0x02D66A	0x02D672	beq.b $2d672	novo destino
+0x02D670	0x02D672	fallthrough: bne.b $2d686	novo destino
+0x02D722	0x02D726	fallthrough: beq.w $2d7a6	novo destino
+0x02D72A	0x02D75A	beq.b $2d75a	novo destino
+0x02D73C	0x02D750	bhi.b $2d750	novo destino
+0x02D74E	0x02D75A	bra.b $2d75a	novo destino
+0x02D758	0x02D75A	fallthrough: moveq #$0, d5	novo destino
+0x02D76A	0x02D76C	fallthrough: bne.b $2d7b2	novo destino
+0x02D77A	0x02D790	bne.b $2d790	novo destino
+0x02D78E	0x02D790	fallthrough: bcc.b $2d7b0	novo destino
+0x02D796	0x02D798	fallthrough: beq.b $2d79e	novo destino
+0x02D7C2	0x02D270	bsr.w $2d270	novo destino
+0x02D7C2	0x02D7C6	fallthrough: bsr.w $2d270	novo destino
+0x02D804	0x02D86A	bne.b $2d86a	novo destino
+0x02D864	0x02D866	fallthrough: bne.b $2d86c	novo destino
+0x02D88A	0x02D8BA	bne.b $2d8ba	novo destino
+0x02D8D2	0x02D8FC	bne.b $2d8fc	novo destino
+0x02D960	0x02DA86	bne.w $2da86	novo destino
+0x02DA6E	0x02DA70	fallthrough: bne.b $2da74	novo destino
+0x02DB38	0x02DB3C	fallthrough: jsr $2be66(pc)	novo destino
+0x02DB56	0x02DB5A	fallthrough: jsr $2be1e(pc)	novo destino
+0x02DB8C	0x02DB8E	fallthrough: bne.b $2dbd6	novo destino
+0x02DC22	0x02DC28	beq.b $2dc28	novo destino
+0x02DC26	0x02DC28	fallthrough: bne.b $2dc38	novo destino
+0x02DC42	0x02DC44	fallthrough: lea.l (a4), a0	novo destino
+0x02DC92	0x02DC94	fallthrough: bne.b $2dca2	novo destino
+0x02DD60	0x02DD62	fallthrough: beq.b $2dd6a	novo destino
+0x02DD78	0x02DD7A	fallthrough: beq.b $2dd80	novo destino
+0x02DDB2	0x02DDB4	fallthrough: beq.b $2ddbc	novo destino
+0x02DDCA	0x02DDCC	fallthrough: beq.b $2ddd2	novo destino
+0x02DDEA	0x02DDEE	fallthrough: lea.l $14c(a4), a1	novo destino
+0x02DDF4	0x02DDF6	fallthrough: bne.b $2de00	novo destino
+0x02DDF4	0x02DE00	bne.b $2de00	novo destino
+0x02DE6C	0x02DE70	fallthrough: bsr.w $2df6a	novo destino
+0x02DE90	0x02DE94	fallthrough: bsr.w $2df6a	novo destino
+0x02DFDA	0x02DFDC	fallthrough: moveq #$0, d2	novo destino
+0x02DFEA	0x02DFEC	fallthrough: moveq #$0, d1	novo destino
+0x02DFFA	0x02DFFC	fallthrough: bne.b $2e012	novo destino
+0x02E034	0x02E038	fallthrough: clr.w $6(a0)	novo destino
+0x02E056	0x02E05A	fallthrough: lea.l $8c(a4), a3	novo destino
+0x02E078	0x02E05A	dbra d3, $2e05a	novo destino
+0x02E096	0x02E09A	fallthrough: move.l d7, $2(a0)	novo destino
+0x02E0C0	0x02E038	bra.w $2e038	novo destino
+0x02E81A	0x02E81E	fallthrough: move.l d4, -$3c(a6)	novo destino
+0x02E92E	0x02E930	fallthrough: move.l a3, -(a7)	novo destino
+0x02EA88	0x02EA8E	fallthrough: move.l $2(a4), -$10c(a6)	novo destino
+0x02EB78	0x02EB7C	fallthrough: bne.w $2ec2e	novo destino
+0x02EB88	0x02EB8A	fallthrough: move.l d6, d7	novo destino
+0x02EE10	0x02EE12	fallthrough: bne.b $2ee18	novo destino
+0x02EE2C	0x02EE0C	dbra d4, $2ee0c	novo destino
+0x02EF68	0x02EF6A	fallthrough: addq.b #$2, d1	novo destino
+0x02F06A	0x02F06C	fallthrough: bvc.b $2f06e	novo destino
+0x02F0C4	0x02F0C6	fallthrough: subq.w #$2, a6	novo destino
+0x02F0E6	0x02F0EA	fallthrough: move.l a6, $1a(a1)	novo destino
+0x02F14E	0x02F132	bra.b $2f132	novo destino
+0x02F15E	0x02F132	bra.b $2f132	novo destino
+0x02F16E	0x02F132	bra.b $2f132	novo destino
+0x02F17E	0x02F132	bra.b $2f132	novo destino
+0x02F18E	0x02F132	bra.b $2f132	novo destino
+0x02F1A4	0x02F132	bra.b $2f132	novo destino
+0x02F1B6	0x02F132	bra.w $2f132	novo destino
+0x02F1CA	0x02F132	bra.w $2f132	novo destino
+0x02F1DE	0x02F132	bra.w $2f132	novo destino
+0x02F1F2	0x02F132	bra.w $2f132	novo destino
+0x02F206	0x02F132	bra.w $2f132	novo destino
+0x02F21A	0x02F132	bra.w $2f132	novo destino
+0x02F22E	0x02F132	bra.w $2f132	novo destino
+0x02F246	0x02F132	bra.w $2f132	novo destino
+0x02F25A	0x02F132	bra.w $2f132	novo destino
+0x02F272	0x02F132	bra.w $2f132	novo destino
+0x02F28A	0x02F132	bra.w $2f132	novo destino
+0x02F2A2	0x02F132	bra.w $2f132	novo destino
+0x02F2BA	0x02F132	bra.w $2f132	novo destino
+0x02F2D2	0x02F132	bra.w $2f132	novo destino
+0x02F2EA	0x02F132	bra.w $2f132	novo destino
+0x02F302	0x02F132	bra.w $2f132	novo destino
+0x02F31A	0x02F132	bra.w $2f132	novo destino
+0x02F376	0x02B760	jsr $2b760(pc)	novo destino
+0x02F38C	0x02F3A4	bra.b $2f3a4	novo destino
+0x02F398	0x02F3A4	bra.b $2f3a4	novo destino
+0x02F39E	0x02F3A4	bne.b $2f3a4	novo destino
+0x02F3A0	0x02F3A4	fallthrough: move.w #$ec6c, d0	novo destino
+0x02F3CE	0x02F3EA	bne.b $2f3ea	novo destino
+0x02F3DE	0x02F3E0	fallthrough: bcs.b $2f3d4	novo destino
+0x02F3E8	0x02F3EA	fallthrough: add.l a1, d1	novo destino
+0x02F42A	0x02F42E	fallthrough: move.l a2, $3ee.w	novo destino
+0x02F5C0	0x02F5C2	fallthrough: bne.b $2f5c4	novo destino
+0x02F658	0x02F65C	fallthrough: move.w $26(a6), d0	novo destino
+0x02F660	0x02F662	fallthrough: bne.b $2f670	novo destino
+0x02F774	0x02F778	fallthrough: jsr $2f9d0(pc)	novo destino
+0x02F7D8	0x02F7DC	fallthrough: move.l $2(a1), d0	novo destino
+0x02F924	0x02F928	fallthrough: movea.l $e(a1), a1	novo destino
+0x02FB1C	0x02FB1E	fallthrough: ble.b $2fb24	novo destino
+0x02FD3C	0x02FD42	fallthrough: move.w $f6(a6), $2a(a4)	novo destino
+0x02FD86	0x02FD88	fallthrough: bne.b $2fd8a	novo destino
+0x02FD8A	0x02FD8E	fallthrough: move.w d0, $10(a0)	novo destino
+0x02FDCA	0x02FDD0	fallthrough: move.w $8(a3), $18(a0)	novo destino
+0x02FF58	0x02FF5C	fallthrough: move.w $13e(a2), d1	novo destino
+0x02FF62	0x02FF64	fallthrough: beq.b $2ffaa	novo destino
+0x02FFBA	0x02FFBC	fallthrough: move.w d1, (a1)+	novo destino
+0x0300B6	0x0300BA	fallthrough: bsr.w $2fe20	novo destino
+0x0300CE	0x0300D0	fallthrough: bls.b $300f6	novo destino
+0x0304D8	0x030508	beq.b $30508	novo destino
+0x0305F6	0x03060C	bcs.b $3060c	novo destino
+0x030606	0x03060C	bne.b $3060c	novo destino
+0x030942	0x030944	fallthrough: bsr.b $30920	novo destino
+0x0313C8	0x0313CA	fallthrough: beq.b $31406	novo destino
+0x03148E	0x031496	bne.b $31496	novo destino
+0x031506	0x03150E	beq.b $3150e	novo destino
+0x03150C	0x03150E	fallthrough: bne.b $31514	novo destino
+0x0315C6	0x0315C8	fallthrough: adda.w d0, a7	novo destino
+0x031716	0x03171A	fallthrough: move.l a3, $30(a4)	novo destino
+0x0318A2	0x0318A4	fallthrough: bne.b $318aa	novo destino
+0x0318E6	0x0318EA	fallthrough: bsr.w $3184c	novo destino
+0x0318FE	0x031900	fallthrough: beq.b $31908	novo destino
+0x031920	0x031922	fallthrough: bne.b $3192a	novo destino
+0x031950	0x031952	fallthrough: beq.b $319a6	novo destino
+0x031974	0x031984	beq.b $31984	novo destino
+0x031982	0x031984	fallthrough: beq.b $319a6	novo destino
+0x031998	0x03199A	fallthrough: beq.b $319a6	novo destino
+0x031ABC	0x031AC0	fallthrough: move.l a0, $21a.w	novo destino
+0x031AC6	0x031AC8	fallthrough: beq.b $31ad4	novo destino
+0x031AF0	0x031AF6	fallthrough: lea.l $fffd99a4.l, a0	novo destino
+0x031AFC	0x031B02	fallthrough: lea.l $fffd99d0.l, a0	novo destino
+0x031B08	0x031B0E	fallthrough: lea.l $fffd99e0.l, a0	novo destino
+0x031E9A	0x031E9C	fallthrough: bpl.b $31ebc	novo destino
+0x031EC4	0x031EC6	fallthrough: bmi.b $31ecc	novo destino
+0x031EC4	0x031ECC	bmi.b $31ecc	novo destino
+0x031F3A	0x031F3E	fallthrough: movea.w #$4, a0	novo destino
+0x031F4E	0x031F50	fallthrough: lsr.w #$3, d2	novo destino
+0x031F6E	0x031F76	bge.b $31f76	novo destino
+0x031F92	0x031F96	fallthrough: move.b d0, -$1(a1)	novo destino
+0x032002	0x032004	fallthrough: movea.l a7, a0	novo destino
+0x032356	0x032358	fallthrough: bsr.b $32312	preservado
+0x032364	0x032366	fallthrough: muls.w (a7), d1	preservado
+0x032378	0x03237A	fallthrough: bne.b $323e8	novo destino
+0x0323AA	0x0323AC	fallthrough: beq.b $323e0	novo destino
+0x0323AE	0x0323B2	fallthrough: sub.l d1, $a(a1)	novo destino
+0x0323CA	0x0323CC	fallthrough: beq.b $323e0	novo destino
+0x0323DA	0x0323DE	fallthrough: move.l d1, $a(a1)	novo destino
+0x032400	0x032402	fallthrough: move.l (a0), (a2)	novo destino
+0x03263E	0x032642	fallthrough: lea.l $1600(a4), a4	novo destino
+0x032648	0x03264A	fallthrough: nop	novo destino
+0x032B34	0x032B38	fallthrough: jsr $32b74(pc)	novo destino
+0x032BA2	0x032BB2	beq.b $32bb2	novo destino
+0x032BB0	0x032BB2	fallthrough: bne.b $32ba4	novo destino
+0x032C16	0x032C1C	blt.b $32c1c	novo destino
+0x032C22	0x032C24	fallthrough: beq.b $32c44	novo destino
+0x032C22	0x032C44	beq.b $32c44	novo destino
+0x032C2A	0x032C44	bne.b $32c44	novo destino
+0x032C34	0x032C36	fallthrough: clr.w -(a7)	novo destino
+0x032C4C	0x032C7C	bra.b $32c7c	novo destino
+0x032C5E	0x032C7C	bne.b $32c7c	novo destino
+0x032CAE	0x032CB0	fallthrough: movea.l d0, a0	novo destino
+0x032CC8	0x032CCA	fallthrough: moveq #$10, d0	novo destino
+0x032CE0	0x032CE2	fallthrough: bne.b $32cfc	novo destino
+0x032CF2	0x032CF4	fallthrough: nop	novo destino
+0x032D1E	0x032D24	beq.b $32d24	novo destino
+0x032D20	0x032D24	fallthrough: bsr.w $3311e	novo destino
+0x032D3A	0x032D3C	fallthrough: beq.b $32d40	novo destino
+0x032DC2	0x032DC6	fallthrough: move.w $4(a2), d0	novo destino
+0x032E00	0x032E02	fallthrough: movea.l (a0), a0	novo destino
+0x032EA4	0x032EA6	fallthrough: bne.b $32eba	novo destino
+0x032EB8	0x032EA6	bne.b $32ea6	novo destino
+0x032F2E	0x032F30	fallthrough: moveq #$13, d0	novo destino
+0x032F46	0x032F48	fallthrough: moveq #$13, d0	novo destino
+0x032F54	0x032F56	fallthrough: moveq #$8, d0	novo destino
+0x032F62	0x032F64	fallthrough: moveq #$7, d0	novo destino
+0x032F7C	0x032F7E	fallthrough: moveq #$8, d0	novo destino
+0x032F8A	0x032F8C	fallthrough: moveq #$7, d0	novo destino
+0x03303E	0x033040	fallthrough: move.l a0, d0	novo destino
+0x033078	0x03307A	fallthrough: movea.l (a1), a1	novo destino
+0x0330B0	0x0330B4	fallthrough: movem.l d0-d2/a0-a1, -(a7)	novo destino
+0x0330EC	0x0330EE	fallthrough: movea.l (a1), a1	novo destino
+0x033156	0x033158	fallthrough: move.l a2, -(a7)	novo destino
+0x0331B2	0x0331B4	fallthrough: beq.b $33216	novo destino
+0x0331BA	0x0331D0	beq.b $331d0	novo destino
+0x033B18	0x033B1C	fallthrough: move.w $24(a1), d1	novo destino
+0x034E80	0x034E82	fallthrough: beq.b $34ed0	novo destino
+0x03511C	0x03511E	fallthrough: bcc.b $35120	novo destino
+0x03512A	0x03512E	fallthrough: lea.l $60(a3), a2	novo destino
+0x035132	0x035134	fallthrough: move.w d4, d5	novo destino
+0x035812	0x035816	fallthrough: movem.l (a7)+, d0/d2/a0-a1	novo destino
+0x03581C	0x03581E	fallthrough: beq.b $35822	novo destino
+0x035910	0x035914	fallthrough: move.b $bac.w, -(a7)	novo destino
+0x0359D2	0x0359D4	fallthrough: addq.l #$6, a7	novo destino
+0x035A16	0x035A18	fallthrough: bhi.b $35a26	novo destino
+0x035A24	0x035A32	bra.b $35a32	novo destino
+0x035A2A	0x035A32	beq.b $35a32	novo destino
+0x035A2E	0x035A32	fallthrough: bsr.w $35140	novo destino
+0x035A82	0x035A86	fallthrough: move.l $10(a0), d0	novo destino
+0x035B16	0x035B18	fallthrough: move.w d0, -(a7)	novo destino
+0x035F2A	0x035F2E	fallthrough: movea.l $2b6.w, a4	novo destino
+0x035F60	0x035F62	fallthrough: add.w (a7), d6	novo destino
+0x035F90	0x035F92	fallthrough: bcc.b $35f94	novo destino
+0x035F9E	0x035FA2	fallthrough: move.l $10(a0), d2	novo destino
+0x035FB4	0x035FB8	fallthrough: movea.l $2b6.w, a1	novo destino
+0x0365D8	0x0365DC	fallthrough: lea.l $938.w, a0	novo destino
+0x0365E2	0x0365E4	fallthrough: movea.l d0, a0	novo destino
+0x037C14	0x037C18	fallthrough: move.l $10(a0), -(a7)	novo destino
+0x037D7A	0x037D7C	fallthrough: move.w (a7)+, d1	novo destino
+0x037DAE	0x037DB2	fallthrough: movem.l (a7)+, d0-d3/a0	novo destino
+0x038034	0x038038	fallthrough: move.l $10(a0), d0	novo destino
+0x038372	0x038374	fallthrough: clr.w (a2)	novo destino
+0x03837C	0x03837E	fallthrough: beq.b $38382	novo destino
+0x03837C	0x038382	beq.b $38382	novo destino
+0x0383A0	0x0383A4	fallthrough: move.l $10(a0), d0	novo destino
+0x0383E4	0x038400	blt.b $38400	novo destino
+0x0383FE	0x038400	fallthrough: neg.w d1	novo destino
+0x0385E8	0x0385EC	fallthrough: move.w $6(a2), d0	novo destino
+0x03870E	0x038712	fallthrough: bsr.w $36910	novo destino
+0x038716	0x03872A	beq.b $3872a	novo destino
+0x038728	0x03872A	fallthrough: movea.l (a7)+, a0	novo destino
+0x03872E	0x038760	beq.b $38760	novo destino
+0x038740	0x038760	bra.b $38760	novo destino
+0x038752	0x038760	bra.b $38760	novo destino
+0x03875C	0x038760	fallthrough: or.b d0, $8(a4)	novo destino
+0x038764	0x038766	fallthrough: beq.b $38770	novo destino
+0x038764	0x038770	beq.b $38770	novo destino
+0x03876A	0x038770	bne.b $38770	novo destino
+0x03876C	0x038770	fallthrough: move.w d5, $a(a4)	novo destino
+0x038774	0x038782	beq.b $38782	novo destino
+0x038780	0x038782	fallthrough: swap d7	novo destino
+0x0387E0	0x0387E6	fallthrough: move.w $8(a0), $46(a1)	novo destino
+0x0389A2	0x0389A4	fallthrough: beq.b $389ee	novo destino
+0x0389A8	0x0389B2	beq.b $389b2	novo destino
+0x0389B0	0x0389B2	fallthrough: bne.b $389ec	novo destino
+0x0389B6	0x0389C2	beq.b $389c2	novo destino
+0x0389C0	0x0389C2	fallthrough: bne.b $389ec	novo destino
+0x0389C6	0x0389D2	beq.b $389d2	novo destino
+0x0389D0	0x0389D2	fallthrough: bne.b $389ec	novo destino
+0x038B7A	0x038B7C	fallthrough: bcc.b $38b7e	novo destino
+0x038BCA	0x038BCC	fallthrough: bcc.b $38bce	novo destino
+0x038CE0	0x038CE2	fallthrough: bcc.b $38ce4	novo destino
+0x038D36	0x038D38	fallthrough: beq.b $38d40	novo destino
+0x038DE0	0x038E4E	beq.b $38e4e	novo destino
+0x038DE4	0x038E4E	bmi.b $38e4e	novo destino
+0x038DEA	0x038E4E	bcc.b $38e4e	novo destino
+0x038DF0	0x038DF4	fallthrough: bsr.w $384ae	novo destino
+0x038DF8	0x038E06	beq.b $38e06	novo destino
+0x038E00	0x038E02	fallthrough: beq.b $38e06	novo destino
+0x038E00	0x038E06	beq.b $38e06	novo destino
+0x038E0A	0x038E1A	beq.b $38e1a	novo destino
+0x038E14	0x038E16	fallthrough: beq.b $38e1a	novo destino
+0x038E14	0x038E1A	beq.b $38e1a	novo destino
+0x038E1E	0x038E38	beq.b $38e38	novo destino
+0x038E28	0x038E34	bne.b $38e34	novo destino
+0x038E32	0x038E34	fallthrough: beq.b $38e38	novo destino
+0x038E32	0x038E38	beq.b $38e38	novo destino
+0x038E5A	0x038E5C	fallthrough: beq.b $38e66	novo destino
+0x038E64	0x038E5C	beq.b $38e5c	novo destino
+0x039498	0x03949A	fallthrough: movea.l (a0), a0	novo destino
+0x0394AA	0x0394AC	fallthrough: movea.l (a0), a0	novo destino
+0x0396E6	0x0396E8	fallthrough: beq.b $396fe	novo destino
+0x039704	0x03971A	beq.b $3971a	novo destino
+0x03971E	0x039720	fallthrough: move.l a0, d1	novo destino
+0x03972A	0x03972C	fallthrough: or.w d1, d0	novo destino
+0x03973C	0x03973E	fallthrough: beq.b $39752	novo destino
+0x03973C	0x039752	beq.b $39752	novo destino
+0x039748	0x03974C	fallthrough: move.b $1(a7), d0	novo destino
+0x039784	0x0397D6	beq.b $397d6	novo destino
+0x0397DA	0x0397DC	fallthrough: move.l a0, d1	novo destino
+0x0397E4	0x0397E6	fallthrough: or.w d1, d0	novo destino
+0x0397F6	0x0397FA	bne.b $397fa	novo destino
+0x0397FE	0x039800	fallthrough: beq.b $39812	novo destino
+0x0397FE	0x039812	beq.b $39812	novo destino
+0x039808	0x039848	fbf.w $39848	preservado
+0x039816	0x039818	fallthrough: beq.b $39822	novo destino
+0x039816	0x039822	beq.b $39822	novo destino
+0x039820	0x039848	bra.b $39848	preservado
+0x039826	0x039828	fallthrough: beq.b $39836	novo destino
+0x039826	0x039836	beq.b $39836	novo destino
+0x039834	0x039848	bra.b $39848	preservado
+0x03983A	0x03983C	fallthrough: beq.b $3984e	novo destino
+0x03983A	0x03984E	beq.b $3984e	novo destino
+0x039852	0x039854	fallthrough: beq.b $39862	novo destino
+0x039852	0x039862	beq.b $39862	novo destino
+0x039860	0x039848	bra.b $39848	preservado
+0x039866	0x039868	fallthrough: beq.b $39876	novo destino
+0x039866	0x039876	beq.b $39876	novo destino
+0x039874	0x039848	bra.b $39848	preservado
+0x039884	0x039848	bra.b $39848	preservado
+0x039B5C	0x039B5E	fallthrough: moveq #$0, d7	novo destino
+0x039BE0	0x039BE4	fallthrough: movea.l $38(a1), a1	novo destino
+0x039C3E	0x039C42	fallthrough: movea.l $3c(a1), a1	novo destino
+0x039C8C	0x039C90	fallthrough: movea.l $40(a1), a1	novo destino
+0x039D04	0x039D08	fallthrough: movea.l $44(a1), a1	novo destino
+0x039D3C	0x039D40	fallthrough: movea.l $4(a1), a1	novo destino
+0x039D9C	0x039D9E	fallthrough: move.w d0, d7	novo destino
+0x039EC2	0x039EC6	fallthrough: movea.l $8(a1), a1	novo destino
+0x039F22	0x039F28	fallthrough: andi.l #$2ae02ba, -(a4)	preservado
+0x03A2DE	0x03A2E0	fallthrough: bne.b $3a2e4	novo destino
+0x03A312	0x03A318	bhi.b $3a318	novo destino
+0x03A316	0x03A318	fallthrough: bcc.b $3a31c	novo destino
+0x03A33C	0x03A33E	fallthrough: bls.b $3a342	novo destino
+0x03A34C	0x03A34E	fallthrough: beq.b $3a352	novo destino
+0x03A380	0x03A382	fallthrough: bne.b $3a386	novo destino
+0x03A38A	0x03A38C	fallthrough: beq.b $3a390	novo destino
+0x03A3BA	0x03A3BC	fallthrough: bne.b $3a3c0	novo destino
+0x03A3EA	0x03A3EC	fallthrough: bne.b $3a3f0	novo destino
+0x03A580	0x03A584	bra.b $3a584	novo destino
+0x03A582	0x03A584	fallthrough: move.l a3, d0	novo destino
+0x03A594	0x03A59A	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03A5B2	0x03A5BE	beq.b $3a5be	novo destino
+0x03A5B4	0x03A5BA	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A5F4	0x03A600	beq.b $3a600	novo destino
+0x03A5F6	0x03A5FC	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A616	0x03A61A	fallthrough: jsr $3cbe0(pc)	novo destino
+0x03A648	0x03A64E	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A6D4	0x03A6DA	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A708	0x03A70A	fallthrough: add.l d1, d0	novo destino
+0x03A72E	0x03A734	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03A74E	0x03A752	fallthrough: move.l $8(a3), d0	novo destino
+0x03A7D2	0x03A7D8	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A854	0x03A85A	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A87A	0x03A880	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03A88A	0x03A88C	fallthrough: add.l d1, d0	novo destino
+0x03A8B4	0x03A8BA	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03A8D4	0x03A8D8	fallthrough: move.l $8(a4), d0	novo destino
+0x03A946	0x03A94C	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03A96C	0x03A97A	beq.b $3a97a	novo destino
+0x03A96E	0x03A974	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03A982	0x03A988	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03A9EC	0x03A9F2	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03AA02	0x03AA0E	beq.b $3aa0e	novo destino
+0x03AA16	0x03AA1C	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03AA4A	0x03AA5C	bcc.b $3aa5c	novo destino
+0x03AA50	0x03AA5C	bge.b $3aa5c	novo destino
+0x03AA56	0x03AA5C	bls.b $3aa5c	novo destino
+0x03AA58	0x03AA5C	fallthrough: move.l a3, $2c(a4)	novo destino
+0x03AA62	0x03AA78	beq.b $3aa78	novo destino
+0x03AA68	0x03AA78	bge.b $3aa78	novo destino
+0x03AA6E	0x03AA78	blt.b $3aa78	novo destino
+0x03AA74	0x03AA78	fallthrough: sub.l d0, $4c(a4)	novo destino
+0x03AAC0	0x03AAC6	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03AAD8	0x03AADE	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03AAE8	0x03AAEE	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03AB22	0x03AB28	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03AB84	0x03AB8A	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03AB96	0x03AB9C	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03ABD8	0x03ABDE	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03AC00	0x03AC02	fallthrough: add.l d1, d0	novo destino
+0x03AC1C	0x03AC1E	fallthrough: sub.l d1, d0	novo destino
+0x03AC2E	0x03AC32	fallthrough: movea.l -$4(a6), a0	novo destino
+0x03AC40	0x03AC46	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03AC4C	0x03AC4E	fallthrough: moveq #$0, d3	novo destino
+0x03AC60	0x03AC62	fallthrough: beq.b $3ac82	novo destino
+0x03AC68	0x03AC7C	beq.b $3ac7c	novo destino
+0x03AC6E	0x03AC7C	blt.b $3ac7c	novo destino
+0x03AC78	0x03AC7C	fallthrough: sub.l d0, $4c(a0)	novo destino
+0x03ACB2	0x03ACB4	fallthrough: sub.l d1, d0	novo destino
+0x03ACBC	0x03ACBE	fallthrough: beq.b $3acde	novo destino
+0x03ACC4	0x03ACD8	bne.b $3acd8	novo destino
+0x03ACCA	0x03ACD8	blt.b $3acd8	novo destino
+0x03ACD4	0x03ACD8	fallthrough: add.l d0, $4c(a0)	novo destino
+0x03ACEC	0x03ACF0	fallthrough: lea.l -$10(a4), a4	novo destino
+0x03ACF6	0x03AD0A	bne.b $3ad0a	novo destino
+0x03ACFC	0x03AD0A	blt.b $3ad0a	novo destino
+0x03AD06	0x03AD0A	fallthrough: add.l d0, $4c(a0)	novo destino
+0x03AD10	0x03AD16	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03AD86	0x03AD8C	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03ADCE	0x03ADD4	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03AE00	0x03AE02	fallthrough: bne.b $3ae06	novo destino
+0x03AE26	0x03AE28	fallthrough: bne.b $3ae2c	novo destino
+0x03AE4A	0x03AE4C	fallthrough: bne.b $3ae50	novo destino
+0x03AF22	0x03AF24	fallthrough: add.l d1, d0	novo destino
+0x03AF6A	0x03AF70	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03AF84	0x03AF90	beq.b $3af90	novo destino
+0x03AF98	0x03AF9E	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03AFAA	0x03AFB0	fallthrough: move.w #$ff90, $220.w	novo destino
+0x03AFE4	0x03AFEA	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B00C	0x03B012	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03B024	0x03B028	fallthrough: move.l $8(a4), d0	novo destino
+0x03B068	0x03B06A	fallthrough: add.l d1, d0	novo destino
+0x03B09A	0x03B0A0	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B0BE	0x03B0C4	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03B0CC	0x03B0D0	fallthrough: move.l $8(a4), d0	novo destino
+0x03B16C	0x03B172	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B17E	0x03B18A	bne.b $3b18a	novo destino
+0x03B180	0x03B186	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B190	0x03B19C	beq.b $3b19c	novo destino
+0x03B192	0x03B198	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03B214	0x03B21A	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B27A	0x03B280	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B290	0x03B296	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B2A0	0x03B2A2	fallthrough: add.l d1, d0	novo destino
+0x03B2B2	0x03B2CC	bne.b $3b2cc	novo destino
+0x03B2BC	0x03B2BE	fallthrough: sub.l d1, d0	novo destino
+0x03B2DA	0x03B2E0	fallthrough: move.w #$ff9d, $220.w	novo destino
+0x03B312	0x03B33A	beq.b $3b33a	novo destino
+0x03B31C	0x03B31E	fallthrough: sub.l d1, d0	novo destino
+0x03B384	0x03B38A	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B398	0x03B39E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B4BE	0x03B4C0	fallthrough: add.l d1, d0	novo destino
+0x03B53E	0x03B540	fallthrough: add.l d1, d0	novo destino
+0x03B572	0x03B578	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B5AC	0x03B5B2	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03B602	0x03B608	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B610	0x03B612	fallthrough: add.l d1, d0	novo destino
+0x03B64A	0x03B650	fallthrough: move.w #$ff94, $220.w	novo destino
+0x03B6C0	0x03B6C6	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B6E2	0x03B6EE	bge.b $3b6ee	novo destino
+0x03B6E4	0x03B6EA	fallthrough: move.w #$ff90, $220.w	novo destino
+0x03B740	0x03B746	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B758	0x03B75E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B79C	0x03B7A2	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B7B0	0x03B7BA	beq.b $3b7ba	novo destino
+0x03B7C0	0x03B7D0	beq.b $3b7d0	novo destino
+0x03B7C6	0x03B7D0	bls.b $3b7d0	novo destino
+0x03B7D6	0x03B7E6	beq.b $3b7e6	novo destino
+0x03B7DC	0x03B7E6	blt.b $3b7e6	novo destino
+0x03B7E2	0x03B7E6	fallthrough: sub.l d0, $4c(a3)	novo destino
+0x03B808	0x03B80E	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B830	0x03B836	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B848	0x03B84E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B88A	0x03B890	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B89E	0x03B8A8	beq.b $3b8a8	novo destino
+0x03B8AE	0x03B8B8	beq.b $3b8b8	novo destino
+0x03B8BE	0x03B8CE	beq.b $3b8ce	novo destino
+0x03B8C4	0x03B8CE	bge.b $3b8ce	novo destino
+0x03B8CA	0x03B8CE	fallthrough: add.l d0, $4c(a3)	novo destino
+0x03B8EC	0x03B8F2	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B910	0x03B916	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B928	0x03B92E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03B96A	0x03B970	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03B97E	0x03B988	beq.b $3b988	novo destino
+0x03B98E	0x03B998	beq.b $3b998	novo destino
+0x03B99E	0x03B9AE	bne.b $3b9ae	novo destino
+0x03B9A4	0x03B9AE	blt.b $3b9ae	novo destino
+0x03B9AA	0x03B9AE	fallthrough: add.l d0, $4c(a2)	novo destino
+0x03B9BC	0x03B9C2	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B9E0	0x03B9E6	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03B9F8	0x03B9FE	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03BA3A	0x03BA40	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BA4E	0x03BA58	beq.b $3ba58	novo destino
+0x03BA5E	0x03BA68	beq.b $3ba68	novo destino
+0x03BA6E	0x03BA7E	beq.b $3ba7e	novo destino
+0x03BA74	0x03BA7E	blt.b $3ba7e	novo destino
+0x03BA7A	0x03BA7E	fallthrough: sub.l d0, $4c(a2)	novo destino
+0x03BA8C	0x03BA92	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BAD0	0x03BAD6	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BAE8	0x03BAEE	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03BAFA	0x03BB00	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BB3C	0x03BB42	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BB66	0x03BB6C	fallthrough: move.w #$ff8b, $220.w	novo destino
+0x03BB72	0x03BB74	fallthrough: moveq #$0, d3	novo destino
+0x03BB86	0x03BB88	fallthrough: beq.b $3bba8	novo destino
+0x03BB8E	0x03BBA2	beq.b $3bba2	novo destino
+0x03BB94	0x03BBA2	blt.b $3bba2	novo destino
+0x03BB9E	0x03BBA2	fallthrough: sub.l d0, $4c(a0)	novo destino
+0x03BBE4	0x03BBE8	fallthrough: lea.l -$10(a4), a4	novo destino
+0x03BBEE	0x03BC02	bne.b $3bc02	novo destino
+0x03BBF4	0x03BC02	blt.b $3bc02	novo destino
+0x03BBFE	0x03BC02	fallthrough: add.l d0, $4c(a0)	novo destino
+0x03BC30	0x03BC36	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BC48	0x03BC4E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03BC92	0x03BC98	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BCBC	0x03BCC2	fallthrough: move.w #$ff8b, $220.w	novo destino
+0x03BCC8	0x03BCCA	fallthrough: moveq #$0, d3	novo destino
+0x03BCDC	0x03BCDE	fallthrough: beq.b $3bcfe	novo destino
+0x03BCE4	0x03BCF8	beq.b $3bcf8	novo destino
+0x03BCEA	0x03BCF8	blt.b $3bcf8	novo destino
+0x03BCF4	0x03BCF8	fallthrough: sub.l d0, $4c(a0)	novo destino
+0x03BD20	0x03BD24	fallthrough: lea.l -$10(a4), a4	novo destino
+0x03BD2A	0x03BD3E	bne.b $3bd3e	novo destino
+0x03BD30	0x03BD3E	blt.b $3bd3e	novo destino
+0x03BD3A	0x03BD3E	fallthrough: add.l d0, $4c(a0)	novo destino
+0x03BD4C	0x03BD52	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BD88	0x03BD8E	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BD9C	0x03BDA2	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BDAC	0x03BDB2	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BE12	0x03BE18	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BE60	0x03BE66	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BE76	0x03BE7C	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03BEB4	0x03BEBA	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BEC8	0x03BED2	beq.b $3bed2	novo destino
+0x03BEE0	0x03BEE6	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BF10	0x03BF16	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03BF28	0x03BF2E	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03BF66	0x03BF6C	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03BF7A	0x03BF84	beq.b $3bf84	novo destino
+0x03BF8A	0x03BF94	beq.b $3bf94	novo destino
+0x03BFA2	0x03BFA8	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03C094	0x03C09A	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03C0AC	0x03C0B2	fallthrough: move.w #$ff91, $220.w	novo destino
+0x03C0F0	0x03C0F6	fallthrough: move.w #$ff8f, $220.w	novo destino
+0x03C106	0x03C112	beq.b $3c112	novo destino
+0x03C1E0	0x03C1E6	fallthrough: move.w #$ff93, $220.w	novo destino
+0x03C22C	0x03C232	bne.b $3c232	novo destino
+0x03C238	0x03C23A	fallthrough: beq.b $3c242	novo destino
+0x03C28C	0x03C28E	fallthrough: beq.b $3c294	novo destino
+0x03C3E2	0x03C3EE	bge.b $3c3ee	novo destino
+0x03C4B6	0x03C4BA	fallthrough: movea.l $c(a6), a0	novo destino
+0x03C740	0x03C742	fallthrough: movea.l (a0), a4	novo destino
+0x03C758	0x03C742	bhi.b $3c742	novo destino
+0x03C7FA	0x03C7FC	fallthrough: add.l d0, d1	novo destino
+0x03C80C	0x03C812	fallthrough: move.l $c(a4), $c(a3)	novo destino
+0x03C87C	0x03C882	bne.b $3c882	novo destino
+0x03C984	0x03C986	fallthrough: movea.l d0, a0	novo destino
+0x03C9DE	0x03C9E0	fallthrough: movea.l (a4), a4	novo destino
+0x03CADA	0x03CADC	fallthrough: moveq #$1, d7	novo destino
+0x03CB26	0x03CB28	fallthrough: beq.b $3cb38	novo destino
+0x03CBA6	0x03CBA8	fallthrough: beq.b $3cbc4	novo destino
+0x03CC1C	0x03CC1E	fallthrough: move.l d0, d0	novo destino
+0x03CC28	0x03CC2A	fallthrough: bhi.b $3cc34	novo destino
+0x03CC6C	0x03CC70	fallthrough: move.l $8(a6), d0	novo destino
+0x03CD3C	0x03CD3E	fallthrough: bne.b $3cd82	novo destino
+0x03CD8A	0x03CD8C	fallthrough: bne.b $3cdbc	novo destino
+0x03CDEC	0x03CDEE	fallthrough: bne.b $3cdfc	novo destino
+0x03CE80	0x03CE82	fallthrough: move.l a4, (a1)	novo destino
+0x03CF24	0x03CE82	bra.w $3ce82	novo destino
+0x03CF9C	0x03CF9E	fallthrough: bge.b $3cfc0	novo destino
+0x03D006	0x03D008	fallthrough: moveq #$0, d3	novo destino
+0x03D060	0x03D062	fallthrough: bge.b $3d082	novo destino
+0x03D092	0x03D094	fallthrough: bcs.b $3d09c	novo destino
+0x03D0EA	0x03D0EC	fallthrough: add.l d0, d1	novo destino
+0x03D116	0x03D11A	fallthrough: movea.l -$4(a6), a0	novo destino
+0x03D2A2	0x03D2A4	fallthrough: movea.l d0, a4	novo destino
+0x03D2DA	0x03D2DE	fallthrough: movea.l $10(a3), a0	novo destino
+0x03D334	0x03D336	fallthrough: move.l a4, (a2)	novo destino
+0x03D3D6	0x03D336	bra.w $3d336	novo destino
+0x03D4C2	0x03D4C4	fallthrough: movea.l (a4), a4	novo destino
+0x03D7A8	0x03D7AA	fallthrough: lsl.l d1, d0	novo destino
+0x03D7E4	0x03D7E6	fallthrough: add.l d1, d0	novo destino
+0x03D7F6	0x03D7F8	fallthrough: move.l a0, -(a7)	novo destino
+0x03D816	0x03D818	fallthrough: bne.b $3d81c	novo destino
+0x03D832	0x03D834	fallthrough: sub.l d1, d0	novo destino
+0x03DA44	0x03DA46	fallthrough: sub.l d4, d6	novo destino
+0x03DBF6	0x03DBFC	fallthrough: move.b $4(a4), -$19(a6)	novo destino
+0x03DD5C	0x03DD62	fallthrough: move.b $4(a4), -$1d(a6)	novo destino
+0x03DEB8	0x03DEC2	bge.b $3dec2	novo destino
+0x03DF1A	0x03DF1C	fallthrough: movea.l d0, a0	novo destino
+0x03E04C	0x03E04E	fallthrough: movea.l (a3), a4	novo destino
+0x03E066	0x03E068	fallthrough: movea.l (a4), a0	novo destino
+0x03E0D0	0x03E0E6	bge.b $3e0e6	novo destino
+0x03E0D6	0x03E0D8	fallthrough: blt.b $3e0ee	novo destino
+0x03E15C	0x03E160	fallthrough: movea.l $8(a6), a4	novo destino
+0x03E1A4	0x03E1A6	fallthrough: bge.b $3e1de	novo destino
+0x03E228	0x03E27C	bra.b $3e27c	novo destino
+0x03E264	0x03E27C	bne.b $3e27c	novo destino
+0x03E276	0x03E27C	fallthrough: move.l $c(a0), -$8(a6)	novo destino
+0x03E2F0	0x03E27C	bls.b $3e27c	novo destino
+0x03E400	0x03E402	fallthrough: moveq #$0, d7	novo destino
+0x03E41E	0x03E42A	bge.b $3e42a	novo destino
+0x03E496	0x03E402	bcs.w $3e402	novo destino
+0x03E4AC	0x03E4B6	bra.b $3e4b6	novo destino
+0x03E4B4	0x03E4B6	fallthrough: movea.l d0, a4	novo destino
+0x03E4FC	0x03E4FE	fallthrough: bge.b $3e510	novo destino
+0x03E518	0x03E51A	fallthrough: bge.b $3e544	novo destino
+0x03E5A8	0x03E5AA	fallthrough: bge.b $3e5cc	novo destino
+0x03E74C	0x03E74E	fallthrough: move.l a4, d0	novo destino
+0x03E760	0x03E762	fallthrough: sub.l d1, d0	novo destino
+0x03E7E6	0x03E7E8	fallthrough: move.l d1, (a3)	novo destino
+0x03E7F2	0x03E7F4	fallthrough: bne.b $3e7fc	novo destino
+0x03E836	0x03E838	fallthrough: beq.b $3e840	novo destino
+0x03E868	0x03E86A	fallthrough: beq.b $3e870	novo destino
+0x03E8EA	0x03E8EC	fallthrough: sub.l d1, d0	novo destino
+0x03E8F8	0x03E8FA	fallthrough: add.l d2, d0	novo destino
+0x03EB5C	0x03EB60	fallthrough: move.b $1f(a4), d0	novo destino
+0x03EB68	0x03EB6C	fallthrough: move.b $1e(a4), d0	novo destino
+0x03EBFE	0x03EC02	fallthrough: movea.l $2a6.w, a0	novo destino
+0x03EC1E	0x03EC24	bne.b $3ec24	novo destino
+0x03EC20	0x03EC24	fallthrough: move.l a4, $2aa.w	novo destino
+0x03EC42	0x03EC4A	ble.b $3ec4a	novo destino
+0x03EC44	0x03EC4A	fallthrough: move.l #$7d00, d7	novo destino
+0x03EC54	0x03EC56	fallthrough: move.l d7, d0	novo destino
+0x03EC8E	0x03EC90	fallthrough: add.l d1, d0	novo destino
+0x03ECAC	0x03ECAE	fallthrough: add.l d1, d0	novo destino
+0x03ECB2	0x03ECB4	fallthrough: move.l d2, d6	novo destino
+0x03ECBC	0x03ECBE	fallthrough: neg.b d5	novo destino
+0x03ECEA	0x03ECEC	fallthrough: move.b d5, d0	novo destino
+0x03ED14	0x03ED16	fallthrough: add.l d1, d0	novo destino
+0x03EDE8	0x03EDEA	fallthrough: add.l d1, d0	novo destino
+0x03EE9E	0x03EEA0	fallthrough: add.l d1, d0	novo destino
+0x03F000	0x03F004	fallthrough: move.l $8(a4), d4	novo destino
+0x03F014	0x03F016	fallthrough: bne.b $3f04e	novo destino
+0x03F014	0x03F04E	bne.b $3f04e	novo destino
+0x03F026	0x03F038	bne.b $3f038	novo destino
+0x03F15C	0x03F15E	fallthrough: blt.b $3f170	novo destino
+0x03F190	0x03F192	fallthrough: movea.l (a4), a4	novo destino
+0x03F1A2	0x03F1A4	fallthrough: bne.b $3f1d2	novo destino
+0x03F1A2	0x03F1D2	bne.b $3f1d2	novo destino
+0x03F1B4	0x03F1BA	bne.b $3f1ba	novo destino
+0x03F210	0x03F212	fallthrough: movea.l (a4), a4	novo destino
+0x03F222	0x03F224	fallthrough: bne.b $3f252	novo destino
+0x03F222	0x03F252	bne.b $3f252	novo destino
+0x03F234	0x03F23A	bne.b $3f23a	novo destino
+0x03F61E	0x03F620	fallthrough: move.l d1, -(a7)	novo destino
+0x03F63E	0x03F640	fallthrough: bne.b $3f5f8	novo destino
+0x03F9DC	0x03F9E0	fallthrough: movea.l $60(a1), a1	novo destino
+0x03FA7C	0x03FA80	fallthrough: clr.w -$154(a6)	novo destino
+0x03FB26	0x03FB2A	fallthrough: movea.l $68(a1), a1	novo destino
+0x03FBA4	0x03FBA8	fallthrough: movea.l $6c(a1), a1	novo destino
+0x03FDFC	0x03FE02	bne.b $3fe02	novo destino
+0x03FFAE	0x040176	bmi.w $40176	novo destino
+0x03FFB6	0x040176	bgt.w $40176	novo destino
+0x040006	0x04000A	fallthrough: clr.w -$50(a6)	novo destino
+0x040014	0x040030	beq.b $40030	novo destino
+0x0400C8	0x0400CA	fallthrough: beq.b $40108	novo destino
+0x04012E	0x040130	fallthrough: beq.b $40138	novo destino
+0x04012E	0x040138	beq.b $40138	novo destino
+0x040136	0x040138	fallthrough: bne.b $4013e	novo destino
+0x0401D8	0x0401DC	fallthrough: movea.l $8(a6), a4	novo destino
+0x0401EA	0x0401F4	beq.b $401f4	novo destino
+0x0401F0	0x0401F4	fallthrough: move.l $6c(a4), d7	novo destino
+0x0401F8	0x04020E	bne.b $4020e	novo destino
+0x040204	0x04020E	beq.b $4020e	novo destino
+0x04020A	0x04020E	fallthrough: move.l $68(a4), d7	novo destino
+0x040216	0x040218	fallthrough: bne.b $4021c	novo destino
+0x0402E8	0x0402EA	fallthrough: blt.b $402ee	novo destino
+0x0403B2	0x0403B6	fallthrough: move.l d0, -$10c(a6)	novo destino
+0x0403F6	0x0403FA	fallthrough: move.l d0, -$6a(a6)	novo destino
+0x040410	0x040416	fallthrough: move.l $7e(a3), -$fa(a6)	novo destino
+0x0404A8	0x0404AC	fallthrough: movea.l $18(a4), a0	novo destino
+0x040540	0x040582	bne.b $40582	novo destino
+0x04056A	0x040582	bne.b $40582	novo destino
+0x04057C	0x040582	fallthrough: move.b #$1, -$1(a6)	novo destino
+0x040590	0x040592	fallthrough: move.l d6, d0	novo destino
+0x0406B8	0x0406BA	fallthrough: move.b d3, d6	novo destino
+0x040714	0x040716	fallthrough: move.l d3, -(a7)	novo destino
+0x040744	0x040748	fallthrough: movea.l $70(a1), a1	novo destino
+0x0407BE	0x0407C0	fallthrough: move.w d7, d0	novo destino
+0x04099C	0x0409A0	fallthrough: jsr $40840(pc)	novo destino
+0x040A0C	0x040A0E	fallthrough: beq.b $40a46	novo destino
+0x040A46	0x040A48	fallthrough: move.w d5, d0	novo destino
+0x040A84	0x040A88	fallthrough: movea.l $18(a4), a0	novo destino
+0x040AC0	0x040AC4	fallthrough: movea.l $18(a4), a0	novo destino
+0x040B8A	0x040B90	fallthrough: move.l $2e(a4), -$60(a6)	novo destino
+0x040CDE	0x040CE0	fallthrough: beq.b $40d42	novo destino
+0x040DB6	0x040DB8	fallthrough: beq.b $40e36	novo destino
+0x040E6C	0x040E6E	fallthrough: bne.b $40e74	novo destino
+0x040EC8	0x040ECC	fallthrough: movea.l $74(a1), a1	novo destino
+0x040F0C	0x040F10	fallthrough: movea.l $78(a1), a1	novo destino
+0x040F54	0x040F58	fallthrough: movea.l $7c(a1), a1	novo destino
+0x0410BC	0x0410C0	fallthrough: movea.l $80(a1), a1	novo destino
+0x041112	0x041114	fallthrough: move.l d6, d0	novo destino
+0x041152	0x041154	fallthrough: move.l d6, d0	novo destino
+0x041196	0x041198	fallthrough: beq.b $4119a	novo destino
+0x0411C8	0x0411CC	fallthrough: movea.l $84(a1), a1	novo destino
+0x0411D8	0x0411DC	fallthrough: movea.l $8(a6), a4	novo destino
+0x04128A	0x041294	beq.b $41294	novo destino
+0x04128E	0x041294	beq.b $41294	novo destino
+0x041292	0x041294	fallthrough: bne.b $4129a	novo destino
+0x0412BC	0x0412BE	fallthrough: addq.l #$6, a0	novo destino
+0x041332	0x041334	fallthrough: beq.b $41338	novo destino
+0x04137E	0x041382	fallthrough: move.w d7, $16(a6)	novo destino
+0x041392	0x041396	fallthrough: movea.l $88(a1), a1	novo destino
+0x041402	0x041406	fallthrough: movea.l $8c(a1), a1	novo destino
+0x04151C	0x041520	fallthrough: jsr $42d2c(pc)	novo destino
+0x041762	0x041766	fallthrough: clr.w $8(a4)	novo destino
+0x04176C	0x04176E	fallthrough: bne.b $41778	novo destino
+0x041940	0x041944	fallthrough: movea.l $14(a6), a0	novo destino
+0x041A56	0x041A5A	fallthrough: movea.l $14(a6), a0	novo destino
+0x041E2E	0x041E30	fallthrough: move.l (a3), -(a7)	novo destino
+0x041F18	0x041F1A	fallthrough: addq.l #$1, d0	novo destino
+0x041F2E	0x041F30	fallthrough: addq.l #$1, d0	novo destino
+0x041F4A	0x041F4E	fallthrough: move.l $86(a4), d0	novo destino
+0x041F66	0x041F68	fallthrough: addq.l #$1, d0	novo destino
+0x041F7E	0x041F80	fallthrough: addq.w #$1, d0	novo destino
+0x042012	0x042018	fallthrough: move.w #$35, -$da(a6)	novo destino
+0x04201E	0x042020	fallthrough: moveq #$1, d1	novo destino
+0x042052	0x042054	fallthrough: addq.l #$1, d0	novo destino
+0x042060	0x042062	fallthrough: addq.l #$1, d0	novo destino
+0x04206C	0x04206E	fallthrough: addq.l #$1, d0	novo destino
+0x0420E2	0x0420E4	fallthrough: move.l a4, -(a7)	novo destino
+0x042144	0x042148	fallthrough: move.l $86(a4), d0	novo destino
+0x042248	0x04224A	fallthrough: addq.l #$1, d0	novo destino
+0x042276	0x042278	fallthrough: addq.l #$1, d0	novo destino
+0x0422A6	0x0422A8	fallthrough: addq.l #$1, d0	novo destino
+0x0422F4	0x0422F6	fallthrough: moveq #$2, d1	novo destino
+0x0423D4	0x0423D8	fallthrough: movea.l $90(a1), a1	novo destino
+0x042462	0x042466	fallthrough: movea.l $94(a1), a1	novo destino
+0x0424A0	0x0424A4	fallthrough: movea.l $98(a1), a1	novo destino
+0x0424E0	0x0424E2	fallthrough: beq.b $4250e	novo destino
+0x04251E	0x042522	fallthrough: movea.l $9c(a1), a1	novo destino
+0x04256C	0x042570	fallthrough: movea.l $2018.w, a1	novo destino
+0x0425D8	0x0425DC	fallthrough: movea.l $2018.w, a1	novo destino
+0x0425F6	0x0425FA	fallthrough: move.l $10(a6), d7	novo destino
+0x042640	0x042644	fallthrough: movea.l $a8(a1), a1	novo destino
+0x0426AA	0x0426AE	fallthrough: movea.l $ac(a1), a1	novo destino
+0x0426C8	0x0426CC	fallthrough: lea.l -$40(a6), a4	novo destino
+0x042726	0x04272A	fallthrough: movea.l $b0(a1), a1	novo destino
+0x042834	0x042836	fallthrough: beq.b $4283a	novo destino
+0x042834	0x04283A	beq.b $4283a	novo destino
+0x042872	0x042874	fallthrough: bne.b $42878	novo destino
+0x0428CC	0x0428D0	fallthrough: movea.l $b4(a1), a1	novo destino
+0x0428F0	0x0428F4	fallthrough: lea.l -$5c(a6), a4	novo destino
+0x04296E	0x042972	fallthrough: movea.l $b8(a1), a1	novo destino
+0x042988	0x04298C	fallthrough: move.w $a(a6), d4	novo destino
+0x0429AA	0x0429AC	fallthrough: bne.b $429b2	novo destino
+0x042A40	0x042A44	fallthrough: movea.l $bc(a1), a1	novo destino
+0x042A5C	0x042A5E	fallthrough: clr.w d7	novo destino
+0x042A64	0x042A66	fallthrough: bne.b $42a6c	novo destino
+0x042B86	0x042B8A	fallthrough: movea.l $c0(a1), a1	novo destino
+0x042CD4	0x042CD8	fallthrough: movea.l $c4(a1), a1	novo destino
+0x042D30	0x042D34	fallthrough: movea.l $c8(a1), a1	novo destino
+0x042D9C	0x042DA0	fallthrough: movea.l $cc(a1), a1	novo destino
+0x042DFA	0x042DFE	fallthrough: movea.l $2018.w, a1	novo destino
+0x042E36	0x042E3A	fallthrough: movea.l $2018.w, a1	novo destino
+0x042E7E	0x042E82	fallthrough: movea.l $d8(a1), a1	novo destino
+0x042EB8	0x042EBC	fallthrough: movea.l $dc(a1), a1	novo destino
+0x042F3E	0x042F42	fallthrough: movea.l $e0(a1), a1	novo destino
+0x042F76	0x042F7A	fallthrough: movea.l $e4(a1), a1	novo destino
+0x0430B2	0x0430B6	fallthrough: movea.l $f0(a1), a1	novo destino
+0x0430CC	0x0430CE	fallthrough: bne.b $430d2	novo destino
+0x0430DE	0x043128	bcs.b $43128	novo destino
+0x0430E6	0x043128	bgt.b $43128	novo destino
+0x0430EC	0x043128	blt.b $43128	novo destino
+0x0430F4	0x0430F6	fallthrough: blt.b $43128	novo destino
+0x0430F4	0x043128	blt.b $43128	novo destino
+0x0430FC	0x043128	bgt.b $43128	novo destino
+0x043104	0x043128	blt.b $43128	novo destino
+0x04310E	0x043128	beq.b $43128	novo destino
+0x04311A	0x043128	bhi.b $43128	novo destino
+0x043126	0x043128	fallthrough: bls.b $4312c	novo destino
+0x043158	0x04315A	fallthrough: beq.b $43176	novo destino
+0x043166	0x043168	fallthrough: addq.l #$1, d0	novo destino
+0x043196	0x04319A	fallthrough: movea.l $f8(a1), a1	novo destino
+0x0431C2	0x0431D6	bra.b $431d6	novo destino
+0x0431CA	0x0431CC	fallthrough: addq.l #$1, d0	novo destino
+0x0431D4	0x0431D6	fallthrough: movea.l d1, a4	novo destino
+0x043202	0x043204	fallthrough: addq.l #$1, d0	novo destino
+0x043292	0x0432B6	beq.b $432b6	novo destino
+0x043318	0x04331C	fallthrough: movea.l $100(a1), a1	novo destino
+0x04337E	0x043382	fallthrough: movea.l $104(a1), a1	novo destino
+0x0434DE	0x0434E2	fallthrough: movea.l $108(a1), a1	novo destino
+0x043538	0x04353C	fallthrough: jsr $43314(pc)	novo destino
+0x0435B6	0x0435BA	fallthrough: movea.l $10c(a1), a1	novo destino
+0x0436AC	0x0436B0	fallthrough: movea.l $114(a1), a1	novo destino
+0x04370C	0x043710	fallthrough: movea.l $118(a1), a1	novo destino
+0x043770	0x043774	fallthrough: movea.l $11c(a1), a1	novo destino
+0x043808	0x04380C	fallthrough: movea.l $120(a1), a1	novo destino
+0x043824	0x043828	fallthrough: move.l $86(a4), d1	novo destino
+0x04385A	0x04385C	fallthrough: move.l d3, -(a7)	novo destino
+0x04386C	0x04386E	fallthrough: move.l d3, -(a7)	novo destino
+0x043892	0x043894	fallthrough: move.l d3, -(a7)	novo destino
+0x0438A4	0x0438A6	fallthrough: move.l d3, -(a7)	novo destino
+0x043A0C	0x043A10	fallthrough: movea.l $124(a1), a1	novo destino
+0x043AE8	0x043AEA	fallthrough: movea.l (a7)+, a3	novo destino
+0x043C72	0x043C7C	beq.b $43c7c	novo destino
+0x043C78	0x043C7C	fallthrough: bne.w $43d40	novo destino
+0x043D5C	0x043D60	fallthrough: movea.l $128(a1), a1	novo destino
+0x043D8E	0x043D92	fallthrough: pea.l -$e6(a6)	novo destino
+0x043DA0	0x043DA2	fallthrough: move.l a4, -(a7)	novo destino
+0x04406E	0x044072	fallthrough: pea.l -$e6(a6)	novo destino
+0x044080	0x044082	fallthrough: move.l a4, -(a7)	novo destino
+0x0441CC	0x0441CE	fallthrough: addq.l #$1, d0	novo destino
+0x0441D6	0x0441DA	fallthrough: move.l d2, $14(a4)	novo destino
+0x04420A	0x04420C	fallthrough: bne.b $44210	novo destino
+0x044216	0x044218	fallthrough: beq.b $4421a	novo destino
+0x044294	0x04429A	fallthrough: move.w #$2a, -$d8(a6)	novo destino
+0x04429E	0x0442A2	fallthrough: move.l d0, -$ce(a6)	novo destino
+0x04430E	0x044320	bne.b $44320	novo destino
+0x04431E	0x044320	fallthrough: beq.b $44324	novo destino
+0x04432C	0x044330	fallthrough: move.l a4, -$32(a6)	novo destino
+0x04435E	0x044360	fallthrough: bne.b $44364	novo destino
+0x0443EE	0x0443F2	fallthrough: move.l a0, -$d8(a6)	novo destino
+0x0444DC	0x0444DE	fallthrough: beq.b $444e4	novo destino
+0x0444EE	0x0444F2	fallthrough: move.l (a0), -$6(a6)	novo destino
+0x0445A6	0x0445A8	fallthrough: bne.b $445c4	novo destino
+0x04467A	0x04467C	fallthrough: beq.b $44680	novo destino
+0x0446A0	0x0446A4	fallthrough: movea.l $8(a6), a4	novo destino
+0x0446A6	0x0446AA	fallthrough: move.l $86(a4), d0	novo destino
+0x044718	0x04471C	fallthrough: movea.l $8(a6), a3	novo destino
+0x044984	0x0448D2	bne.w $448d2	novo destino
+0x044B10	0x044B14	fallthrough: movea.l $c(a6), a4	novo destino
+0x044B70	0x044B72	fallthrough: beq.b $44b78	novo destino
+0x044B86	0x044B88	fallthrough: move.l d0, -(a7)	novo destino
+0x044BCA	0x044BD8	beq.b $44bd8	novo destino
+0x044BF2	0x044BB8	beq.b $44bb8	novo destino
+0x044C34	0x044C38	fallthrough: movea.l $8(a6), a4	novo destino
+0x044CAA	0x044CAE	fallthrough: movea.l $134(a1), a1	novo destino
+0x044DAE	0x044DCC	beq.b $44dcc	novo destino
+0x044DB6	0x044DD2	beq.b $44dd2	novo destino
+0x044DBE	0x044DD8	beq.b $44dd8	novo destino
+0x044DC6	0x044DC8	fallthrough: beq.b $44dde	novo destino
+0x044DC6	0x044DDE	beq.b $44dde	novo destino
+0x044E14	0x044E18	fallthrough: movem.l d2-d7/a2, -(a7)	novo destino
+0x044E80	0x044E96	beq.b $44e96	novo destino
+0x044E8E	0x044E96	bne.b $44e96	novo destino
+0x044ECC	0x045088	beq.w $45088	novo destino
+0x044ED6	0x044FCA	beq.w $44fca	novo destino
+0x044EE0	0x044FCA	beq.w $44fca	novo destino
+0x044EEA	0x044EEE	fallthrough: beq.w $45096	novo destino
+0x044EEA	0x045096	beq.w $45096	novo destino
+0x044EF2	0x044EFA	bne.b $44efa	novo destino
+0x044EF8	0x044EFA	fallthrough: bne.b $44f00	novo destino
+0x044EFC	0x0450DA	bra.w $450da	novo destino
+0x044F6C	0x0450DA	bne.w $450da	novo destino
+0x044F8E	0x044EFA	bhi.w $44efa	novo destino
+0x044F9C	0x044F9E	fallthrough: addq.l #$1, d1	novo destino
+0x044FAC	0x044EFA	bhi.w $44efa	novo destino
+0x044FB6	0x044EFA	bne.w $44efa	novo destino
+0x044FBE	0x044EFA	bhi.w $44efa	novo destino
+0x044FD2	0x044FD6	fallthrough: beq.w $4509a	novo destino
+0x044FF8	0x0450DA	bne.w $450da	novo destino
+0x045020	0x0450DA	beq.w $450da	novo destino
+0x04502A	0x0450DA	bne.w $450da	novo destino
+0x04504C	0x0450DA	bne.w $450da	novo destino
+0x045086	0x0450DA	bra.b $450da	novo destino
+0x04508C	0x044EFA	bne.w $44efa	novo destino
+0x0450BC	0x0450DA	bne.b $450da	novo destino
+0x0450BE	0x0450C2	fallthrough: move.l $30(a0), d5	novo destino
+0x0450C8	0x0450CA	fallthrough: bne.b $4511a	novo destino
+0x0450CC	0x0450DA	bra.b $450da	novo destino
+0x0450D4	0x0450DA	bne.b $450da	novo destino
+0x0450D6	0x0450DA	fallthrough: move.w #$ff40, d0	novo destino
+0x0450E4	0x0450DA	beq.b $450da	novo destino
+0x0450EE	0x0450DA	bne.b $450da	novo destino
+0x045102	0x0450DA	bne.b $450da	novo destino
+0x045116	0x0450DA	bne.b $450da	novo destino
+0x045120	0x045132	beq.b $45132	novo destino
+0x045128	0x045132	beq.b $45132	novo destino
+0x045130	0x045132	fallthrough: bne.b $4514a	novo destino
+0x045136	0x045138	fallthrough: beq.b $4514a	novo destino
+0x0454E4	0x0454E6	fallthrough: bne.b $45518	novo destino
+0x045570	0x045572	fallthrough: bne.b $45580	novo destino
+0x0455A6	0x0455AC	fallthrough: ori.w #$1000, $28(a0)	novo destino
+0x04563E	0x045644	fallthrough: ori.w #$1000, $28(a0)	novo destino
+0x0456B8	0x0456BC	fallthrough: bne.w $45776	novo destino
+0x0456C4	0x0456CA	fallthrough: move.l $30(a0), -$4(a6)	novo destino
+0x04577E	0x04579A	beq.b $4579a	novo destino
+0x04582C	0x045832	fallthrough: ori.w #$1000, $28(a0)	novo destino
+0x045BCE	0x045BD2	fallthrough: movea.l $38(a1), a1	novo destino
+0x045C16	0x045C1A	fallthrough: movea.l $80(a1), a1	novo destino
+0x045C82	0x045C86	fallthrough: movea.l $28(a1), a1	novo destino
+0x045EE8	0x045EEC	fallthrough: movea.l $30(a1), a1	novo destino
+0x045F06	0x045F0A	fallthrough: movea.l $34(a1), a1	novo destino
+0x045F96	0x045F9A	fallthrough: movea.l $40(a1), a1	novo destino
+0x045FE4	0x045FE8	fallthrough: movea.l $44(a1), a1	novo destino
+0x04606E	0x046072	fallthrough: movea.l $48(a1), a1	novo destino
+0x0460DE	0x0460E2	fallthrough: movea.l $4c(a1), a1	novo destino
+0x046298	0x04629A	fallthrough: movea.l a0, a3	novo destino
+0x04638E	0x046392	fallthrough: movea.l $50(a1), a1	novo destino
+0x0463BE	0x0463C0	fallthrough: move.b d0, -(a7)	novo destino
+0x0464B0	0x0464B4	fallthrough: move.l $4(a3), d0	novo destino
+0x0465E2	0x0465E6	fallthrough: movea.l $54(a1), a1	novo destino
+0x0467A6	0x0467AA	fallthrough: movea.l $58(a1), a1	novo destino
+0x046818	0x04681C	fallthrough: movea.l $5c(a1), a1	novo destino
+0x0468B0	0x0468B4	fallthrough: movea.l $60(a1), a1	novo destino
+0x04691C	0x046920	fallthrough: movea.l $64(a1), a1	novo destino
+0x046946	0x046948	fallthrough: move.l a4, d0	novo destino
+0x046948	0x046954	bne.b $46954	novo destino
+0x046950	0x046A4C	bra.w $46a4c	destino já mapeado
+0x046958	0x046964	beq.b $46964	novo destino
+0x046960	0x046A4C	bra.w $46a4c	destino já mapeado
+0x04696E	0x04698C	beq.b $4698c	destino já mapeado
+0x04697A	0x04698C	beq.b $4698c	destino já mapeado
+0x046A5C	0x046A60	fallthrough: movea.l $68(a1), a1	novo destino
+0x046ABE	0x046AC6	beq.b $46ac6	novo destino
+0x046AC2	0x046AC6	fallthrough: move.l d0, -$c(a6)	novo destino
+0x046B3E	0x046B42	fallthrough: movea.l $6c(a1), a1	novo destino
+0x046B94	0x046B96	fallthrough: tst.l d0	novo destino
+0x046BC6	0x046BCA	fallthrough: movea.l $70(a1), a1	novo destino
+0x046C22	0x046C26	fallthrough: movea.l $74(a1), a1	novo destino
+0x046C4E	0x046D54	bra.w $46d54	novo destino
+0x046C68	0x046D54	bra.w $46d54	novo destino
+0x046CC2	0x046D54	bra.w $46d54	novo destino
+0x046CF2	0x046CF4	fallthrough: bne.b $46d4c	novo destino
+0x046D50	0x046D54	fallthrough: move.w d7, $c(a6)	novo destino
+0x046D64	0x046D68	fallthrough: movea.l $78(a1), a1	novo destino
+0x046DC2	0x046DC6	fallthrough: movea.l $7c(a1), a1	novo destino
+0x046E66	0x046E6A	fallthrough: movea.l $88(a1), a1	novo destino
+0x046FCC	0x046FD0	fallthrough: movea.l $8c(a1), a1	novo destino
+0x047010	0x04703E	beq.b $4703e	novo destino
+0x047032	0x04703E	bra.b $4703e	novo destino
+0x04703A	0x04703E	beq.b $4703e	novo destino
+0x04703C	0x04703E	fallthrough: movea.l a3, a4	novo destino
+0x047064	0x047066	fallthrough: move.w (a7)+, d5	novo destino
+0x047076	0x047078	fallthrough: move.b d0, -(a7)	novo destino
+0x0470BE	0x0471E0	beq.w $471e0	novo destino
+0x0470CE	0x0471E0	beq.w $471e0	novo destino
+0x0470FE	0x047110	bne.b $47110	novo destino
+0x047120	0x047122	fallthrough: move.b d0, -(a7)	novo destino
+0x04713C	0x04713E	fallthrough: beq.b $47170	novo destino
+0x047182	0x0471E0	bne.b $471e0	novo destino
+0x047188	0x04718A	fallthrough: bne.b $471e0	novo destino
+0x047188	0x0471E0	bne.b $471e0	novo destino
+0x047190	0x0471E0	beq.b $471e0	novo destino
+0x0471AE	0x0471E0	beq.b $471e0	novo destino
+0x0471B6	0x0471E0	beq.b $471e0	novo destino
+0x0471D2	0x0471E0	bne.b $471e0	novo destino
+0x0471DC	0x0471E0	fallthrough: move.l d0, -$8(a6)	novo destino
+0x047286	0x04728A	fallthrough: movea.l $90(a1), a1	novo destino
+0x0472B2	0x0472B6	fallthrough: subq.w #$1, $2a(a4)	novo destino
+0x04731C	0x047320	fallthrough: movea.l $94(a1), a1	novo destino
+0x04739E	0x0473A2	fallthrough: movea.l $98(a1), a1	novo destino
+0x04757C	0x047580	fallthrough: movea.l $9c(a1), a1	novo destino
+0x0475F8	0x0475FC	fallthrough: movea.l $2020.w, a1	novo destino
+0x047648	0x04764C	fallthrough: movea.l $2020.w, a1	novo destino
+0x0476B2	0x0476B6	fallthrough: movea.l $a8(a1), a1	novo destino
+0x0476F8	0x0476FC	fallthrough: move.w $220.w, (a7)	novo destino
+0x04772E	0x047732	fallthrough: movea.l $ac(a1), a1	novo destino
+0x047854	0x047858	fallthrough: bne.w $47a20	novo destino
+0x047868	0x04786A	fallthrough: move.b d0, -(a7)	novo destino
+0x047892	0x047896	fallthrough: dbra d0, $47890	novo destino
+0x047B68	0x047B6C	fallthrough: movea.l $b0(a1), a1	novo destino
+0x047BA2	0x047BA6	fallthrough: movea.l $b4(a1), a1	novo destino
+0x047BDA	0x047BDE	fallthrough: movea.l $b8(a1), a1	novo destino
+0x047C1C	0x047C20	fallthrough: movea.l $bc(a1), a1	novo destino
+0x047C92	0x047C96	fallthrough: movea.l $c4(a1), a1	novo destino
+0x047D02	0x047D06	fallthrough: movea.l $cc(a1), a1	novo destino
+0x047D36	0x047D3A	fallthrough: movea.l $2020.w, a1	novo destino
+0x047E28	0x047E2C	fallthrough: movea.l $2020.w, a1	novo destino
+0x047EC2	0x047EC6	fallthrough: movea.l $d8(a1), a1	novo destino
+0x047F32	0x047F36	fallthrough: movea.l $dc(a1), a1	novo destino
+0x048022	0x048026	fallthrough: movea.l $e0(a1), a1	novo destino
+0x04806A	0x04806C	fallthrough: move.b d0, -(a7)	novo destino
+0x0480A4	0x0480A6	fallthrough: move.b d0, -(a7)	novo destino
+0x0480C4	0x0480C6	fallthrough: move.b d0, -(a7)	novo destino
+0x048338	0x04833C	fallthrough: movea.l $c(a1), a1	novo destino
+0x048394	0x048398	fallthrough: movea.l $10(a1), a1	novo destino
+0x0483C0	0x0483C4	fallthrough: movea.l $24(a0), a4	novo destino
+0x0483CA	0x0483CE	fallthrough: move.w $12(a0), d5	novo destino
+0x04847A	0x048496	beq.b $48496	novo destino
+0x04848E	0x048496	bne.b $48496	novo destino
+0x0484C0	0x0484C4	fallthrough: movea.l $14(a1), a1	novo destino
+0x048554	0x048556	fallthrough: beq.b $4855a	novo destino
+0x04856C	0x048570	fallthrough: movea.l $1c(a1), a1	novo destino
+0x04858C	0x048598	blt.b $48598	novo destino
+0x048596	0x048598	fallthrough: blt.b $4859c	novo destino
+0x0485D4	0x0485D8	fallthrough: movea.l $20(a1), a1	novo destino
+0x0486B8	0x0486BC	fallthrough: movea.l $8(a6), a3	novo destino
+0x048766	0x048768	fallthrough: move.l (a3), -(a7)	novo destino
+0x0489D8	0x0489DA	fallthrough: beq.b $489e6	novo destino
+0x048B84	0x048B86	fallthrough: beq.b $48b94	novo destino
+0x049C2C	0x049C2E	fallthrough: and.l d6, d7	novo destino
+0x049C44	0x049C46	fallthrough: and.l d6, d7	novo destino
+0x049D50	0x049D52	fallthrough: move.w (a7)+, (a3)	novo destino
+0x049DFE	0x049E04	fallthrough: move.l #$70726566, -(a7)	novo destino
+0x049F4E	0x049F54	beq.b $49f54	novo destino
+0x049F9A	0x049ED4	bne.w $49ed4	novo destino
+0x04A148	0x04A14A	fallthrough: bne.b $4a14e	novo destino
+0x04A1B8	0x04A1BA	fallthrough: bne.b $4a1be	novo destino
+0x04A570	0x04A580	beq.b $4a580	novo destino
+0x04A576	0x04A580	beq.b $4a580	novo destino
+0x04A8D6	0x04A8D8	fallthrough: asl.l #$2, d0	novo destino
+0x04ADFE	0x04AE0C	bne.b $4ae0c	novo destino
+0x04AE30	0x04AE34	fallthrough: move.l $14(a6), d6	novo destino
+0x04AE36	0x04AE38	fallthrough: move.l d0, (a3)	novo destino
+0x04AEAC	0x04AEB0	fallthrough: movea.l $10(a6), a3	novo destino
+0x04AEB2	0x04AEB4	fallthrough: move.l d0, (a3)	novo destino
+0x04AF14	0x04AF16	fallthrough: clr.b (a2)	novo destino
+0x04AF98	0x04AFB0	beq.b $4afb0	novo destino
+0x04AF9E	0x04AFB0	beq.b $4afb0	novo destino
+0x04AFC8	0x04AFE4	beq.b $4afe4	novo destino
+0x04AFD0	0x04AFE4	beq.b $4afe4	novo destino
+0x04B11A	0x04B11E	fallthrough: pea.l -$88(a6)	novo destino
+0x04B12C	0x04B12E	fallthrough: subq.l #$2, a7	novo destino
+0x04B1D8	0x04B1DA	fallthrough: subq.l #$2, a7	novo destino
+0x04B28C	0x04B28E	fallthrough: bne.b $4b29c	novo destino
+0x04B6A0	0x04B6A4	fallthrough: sub.l (a0, d2.l * 4), d1	novo destino
+0x04B6CC	0x04B6D0	fallthrough: add.l -$24(a6), d1	novo destino
+0x04B758	0x04B75C	fallthrough: move.w -$22(a6), d0	novo destino
+0x04BC4A	0x04BC4C	fallthrough: moveq #$1, d3	novo destino
+0x04BC88	0x04BC4C	bra.b $4bc4c	novo destino
+0x04C000	0x04C004	fallthrough: pea.l -$20(a6)	novo destino
+0x04C024	0x04C028	fallthrough: pea.l -$20(a6)	novo destino
+0x04C1AA	0x04C1AE	fallthrough: pea.l -$14(a6)	novo destino
+0x04C37C	0x04C37E	fallthrough: lsr.l d7, d0	novo destino
+0x04C47E	0x04C482	fallthrough: pea.l -$98(a6)	novo destino
+0x04C65A	0x04C65C	fallthrough: move.l a3, -(a7)	novo destino
+0x04C692	0x04C65C	bne.b $4c65c	novo destino
+0x04C692	0x04C694	fallthrough: bne.b $4c65c	novo destino
+0x04C6A2	0x04C65C	bra.b $4c65c	novo destino
+0x04CC06	0x04CC08	fallthrough: move.b d7, d0	novo destino
+0x04CCCE	0x04CCD0	fallthrough: move.l d4, d1	novo destino
+0x04CD1C	0x04CD1E	fallthrough: move.l d4, d1	novo destino
+0x04CD74	0x04CD76	fallthrough: move.l d7, d1	novo destino
+0x04CD86	0x04CD88	fallthrough: move.l d7, d1	novo destino
+0x04CDA2	0x04CDA4	fallthrough: move.l d7, d2	novo destino
+0x04CEB2	0x04CEB4	fallthrough: move.b d7, d0	novo destino
+0x04D00A	0x04D012	ble.b $4d012	novo destino
+0x04D150	0x04D06E	bne.w $4d06e	novo destino
+0x04DC5A	0x04DC5C	fallthrough: move.l d4, d1	novo destino
+0x04DCBE	0x04DCC0	fallthrough: move.l d4, d1	novo destino
+0x04DD1A	0x04DD1C	fallthrough: move.l d3, d1	novo destino
+0x04DD82	0x04DD84	fallthrough: move.l d3, d1	novo destino
+0x04E1C8	0x04E1D2	bhi.b $4e1d2	novo destino
+0x04E1D0	0x04E1D2	fallthrough: bcc.b $4e1d6	novo destino
+0x04E238	0x04E242	bhi.b $4e242	novo destino
+0x04E240	0x04E242	fallthrough: bcc.b $4e246	novo destino
+0x04E68A	0x04E68C	fallthrough: movea.l a3, a0	preservado
+0x04E6B0	0x04E6B2	fallthrough: move.l d6, d0	novo destino
+0x04E80A	0x04E80C	fallthrough: movea.l a3, a0	preservado
+0x04E83A	0x04E83C	fallthrough: move.l d6, d0	novo destino
+0x04F31E	0x04F320	fallthrough: beq.b $4f326	novo destino
+0x05026E	0x050270	fallthrough: lsl.l d0, d1	novo destino
+0x0502B6	0x0502B8	fallthrough: and.l d6, d0	novo destino
+0x050494	0x050496	fallthrough: movea.l a4, a0	novo destino
+0x0504A4	0x0504A8	fallthrough: movea.l $10(a6), a0	novo destino
+0x050FC4	0x050FC8	fallthrough: movem.l d6-d7, -(a7)	novo destino
+0x051046	0x051048	fallthrough: beq.b $5104e	novo destino
+0x0511D6	0x0511D8	fallthrough: lsl.l d0, d1	novo destino
+0x051348	0x05134A	fallthrough: move.l d0, -(a7)	novo destino
+0x05144C	0x05144E	fallthrough: lsl.l d0, d1	novo destino
+0x051544	0x05133C	beq.w $5133c	novo destino
+0x05167C	0x0516E0	bne.b $516e0	novo destino
+0x051AC6	0x051AEC	beq.b $51aec	novo destino
+0x051AFA	0x051B42	bne.b $51b42	novo destino
+0x051B1E	0x051B42	bne.b $51b42	novo destino
+0x051B60	0x051B82	bne.b $51b82	novo destino
+0x051B72	0x051B82	bne.b $51b82	novo destino
+0x051BB4	0x051C9A	bne.w $51c9a	novo destino
+0x051C98	0x051C9A	fallthrough: addq.w #$4, a7	novo destino
+0x051D3E	0x051D40	fallthrough: move.l d0, -(a7)	novo destino
+0x051DE4	0x051DE6	fallthrough: move.l d0, -(a7)	novo destino
+0x051E58	0x051E5A	fallthrough: beq.b $51e62	novo destino
+0x051E62	0x051E68	fallthrough: move.l #$68656c70, d0	novo destino
+0x051E6E	0x051E70	fallthrough: beq.b $51e76	novo destino
+0x05206A	0x05206E	fallthrough: movea.l $18(a1), a1	novo destino
+0x052164	0x052168	fallthrough: movea.l $24(a1), a1	novo destino
+0x052176	0x05217A	fallthrough: pea.l -$8(a6)	novo destino
+0x0521B6	0x0521BA	fallthrough: movea.l $28(a1), a1	novo destino
+0x0521D6	0x0521D8	fallthrough: move.l d0, -(a7)	novo destino
+0x052234	0x052238	fallthrough: movea.l $2c(a1), a1	novo destino
+0x0524F8	0x0524FA	fallthrough: bgt.b $52500	novo destino
+0x0526DA	0x05271A	bra.b $5271a	novo destino
+0x052702	0x05271A	bra.b $5271a	novo destino
+0x052718	0x05271A	fallthrough: addq.w #$2, a7	novo destino
+0x052720	0x05271A	bne.b $5271a	novo destino
+0x0527CE	0x0527D2	fallthrough: move.w $9e(a2), d1	novo destino
+0x052822	0x052824	fallthrough: beq.b $52828	novo destino
+0x052904	0x052908	fallthrough: movea.l -$4(a6), a0	novo destino
+0x052A54	0x052ACA	bcs.b $52aca	novo destino
+0x052A5A	0x052ACA	bhi.b $52aca	novo destino
+0x052BDA	0x052BDC	fallthrough: beq.b $52be2	novo destino
+0x052C7A	0x052C7E	fallthrough: move.w $9e(a4), d0	novo destino
+0x052C8A	0x052C8E	fallthrough: move.w $9e(a4), d0	novo destino
+0x052CFA	0x052CFC	fallthrough: beq.b $52d00	novo destino
+0x052E82	0x052EDE	beq.b $52ede	novo destino
+0x052E86	0x052EDE	beq.b $52ede	novo destino
+0x0532AA	0x0532AC	fallthrough: bne.b $532b0	novo destino
+0x053470	0x053472	fallthrough: move.l d6, d0	novo destino
+0x053482	0x053486	fallthrough: move.l $10(a6), d0	novo destino
+0x0534C0	0x0534C4	fallthrough: move.l $10(a6), d0	novo destino
+0x053570	0x053574	fallthrough: move.l $10(a6), d0	novo destino
+0x05386C	0x053870	fallthrough: movea.l $110(a0), a3	novo destino
+0x053880	0x05389C	beq.b $5389c	novo destino
+0x0539D6	0x0539D8	fallthrough: bne.b $539dc	novo destino
+0x0539DE	0x0539E0	fallthrough: bne.b $539e4	novo destino
+0x053A8A	0x053A8C	fallthrough: bne.b $53a92	novo destino
+0x053A94	0x053A96	fallthrough: bne.b $53a9c	novo destino
+0x053D0C	0x053D18	bne.b $53d18	novo destino
+0x053D32	0x053D34	fallthrough: ext.l d0	novo destino
+0x053D7C	0x053D80	fallthrough: movea.l $8(a6), a4	novo destino
+0x053D94	0x053D96	fallthrough: ext.l d0	novo destino
+0x053E5E	0x053E62	fallthrough: move.w -$8(a6), d0	novo destino
+0x053F22	0x053F26	fallthrough: move.w $9e(a0), d0	novo destino
+0x053F2A	0x053F2C	fallthrough: bne.b $53f34	novo destino
+0x053F6E	0x05465C	bhi.w $5465c	novo destino
+0x0541F6	0x0541F8	fallthrough: bne.b $54226	novo destino
+0x054232	0x054236	fallthrough: move.w $9e(a3), d0	novo destino
+0x0542B6	0x0542BA	fallthrough: move.w $9e(a3), d0	novo destino
+0x0543DC	0x0543E0	fallthrough: move.w $9e(a3), d0	novo destino
+0x0544C4	0x0544C8	fallthrough: and.w $2(a0), d0	novo destino
+0x054504	0x054508	fallthrough: movea.l $4(a0), a0	novo destino
+0x05451A	0x05451E	fallthrough: and.l $4(a0), d0	novo destino
+0x05452C	0x05452E	fallthrough: asr.l d0, d1	novo destino
+0x05456E	0x054570	fallthrough: lsl.l d1, d0	novo destino
+0x054752	0x054756	fallthrough: clr.b $27e.w	novo destino
+0x054916	0x05491C	fallthrough: move.w #$1, $18(a4)	novo destino
+0x054924	0x054926	fallthrough: move.b d0, -(a7)	novo destino
+0x054948	0x05494A	fallthrough: move.b d0, -(a7)	novo destino
+0x054A14	0x054A1A	fallthrough: move.l #$70726566, -(a7)	novo destino
+0x054D20	0x054D22	fallthrough: neg.b d3	novo destino
+0x054D2C	0x054D2E	fallthrough: neg.b d3	novo destino
+0x054D5A	0x054D5E	fallthrough: movea.l $4(a0), a4	novo destino
+0x054D62	0x054D6A	beq.b $54d6a	novo destino
+0x054D68	0x054D88	bra.b $54d88	novo destino
+0x054D84	0x054D88	fallthrough: move.w d2, $a8(a4)	novo destino
+0x054D8C	0x054D94	beq.b $54d94	novo destino
+0x054DFA	0x054E02	fallthrough: move.l #$10000, $9a(a4)	novo destino
+0x054E9A	0x054ECC	bra.b $54ecc	novo destino
+0x055054	0x055056	fallthrough: moveq #$1f, d2	novo destino
+0x05505C	0x055056	dbra d2, $55056	novo destino
+0x055384	0x05538A	fallthrough: move.l $2c(a4), $c6(a4)	novo destino
+0x055392	0x055396	fallthrough: move.b $15(a3), d0	novo destino
+0x05547E	0x055480	fallthrough: move.l d1, -(a7)	novo destino
+0x05576E	0x055770	fallthrough: ext.l d0	novo destino
+0x05583A	0x05583C	fallthrough: ext.l d0	novo destino
+0x05586C	0x055876	ble.b $55876	novo destino
+0x055936	0x05593A	fallthrough: move.l d0, $2c(a4)	novo destino
+0x055C34	0x055C38	fallthrough: move.l $4(a4), d0	novo destino
+0x055C82	0x055C86	fallthrough: movea.l $c(a2), a4	novo destino
+0x055C8C	0x055C90	fallthrough: move.l $4(a4), d0	novo destino
+0x055CC6	0x055CCA	fallthrough: move.l $4(a4), d0	novo destino
+0x055D10	0x055D14	fallthrough: movea.l $10(a2), a4	novo destino
+0x055D1A	0x055D1E	fallthrough: move.l $4(a4), d0	novo destino
+0x055D80	0x055D82	fallthrough: bge.b $55d86	novo destino
+0x055F4C	0x055F50	fallthrough: move.l d0, -$8(a6)	novo destino
+0x05639C	0x05639E	fallthrough: beq.b $563a4	novo destino
+0x0563A8	0x0563AA	fallthrough: subq.l #$2, a7	novo destino
+0x0564D8	0x0564DC	fallthrough: move.l -$2c(a6), d0	novo destino
+0x0565F2	0x0565F6	fallthrough: move.l d1, $9c(a4)	novo destino
+0x0580FC	0x058100	fallthrough: subq.l #$1, -$4(a6)	novo destino
+0x058122	0x058124	fallthrough: add.w d0, d7	novo destino
+0x058220	0x058222	fallthrough: move.b d2, (a1)	novo destino
+0x058244	0x058246	fallthrough: add.w d0, d7	novo destino
+0x05831A	0x05831C	fallthrough: add.b d2, (a1)	novo destino
+0x05833E	0x058340	fallthrough: add.w d0, d7	novo destino
+0x058440	0x058100	bgt.w $58100	novo destino
+0x05870A	0x05870C	fallthrough: bhi.b $58772	novo destino
+0x058740	0x058748	beq.b $58748	novo destino
+0x058746	0x058748	fallthrough: move.l a1, d3	novo destino
+0x05874A	0x05874C	fallthrough: move.l d1, (a7)	novo destino
+0x058774	0x05874E	beq.b $5874e	novo destino
+0x0587B6	0x0587C0	bcc.b $587c0	novo destino
+0x0587BE	0x0587C0	fallthrough: swap d2	novo destino
+0x0587CA	0x0587CC	fallthrough: lsl.l #$8, d2	novo destino
+0x058A3C	0x058A40	fallthrough: adda.w #$a, a7	novo destino
+0x058AAA	0x058AAC	fallthrough: addq.l #$6, a7	novo destino
+0x058C68	0x058C6A	fallthrough: beq.b $58c6e	novo destino
+0x058C76	0x058C78	fallthrough: beq.b $58c7c	novo destino
+0x058C84	0x058C86	fallthrough: beq.b $58c8a	novo destino
+0x058C92	0x058C94	fallthrough: beq.b $58c98	novo destino
+0x058CA0	0x058CA2	fallthrough: beq.b $58ca6	novo destino
+0x058CAE	0x058CB0	fallthrough: beq.b $58cb4	novo destino
+0x058CB4	0x058CB6	fallthrough: move.l d1, d2	novo destino
+0x058CBA	0x058CBC	fallthrough: beq.b $58cc0	novo destino
+0x058CDE	0x058CE0	fallthrough: beq.b $58ce4	novo destino
+0x058D1A	0x058D1C	fallthrough: moveq #$0, d2	novo destino
+0x058DCC	0x058DD0	fallthrough: adda.w #$c0, a0	novo destino
+0x058E26	0x058E2C	fallthrough: move.w $6(a0), $26(a1)	novo destino
+0x058FCC	0x058FCE	fallthrough: bgt.b $58fd6	novo destino
+0x05914E	0x059154	fallthrough: andi.l #$3, d0	novo destino
+0x059188	0x05918A	fallthrough: moveq #$0, d0	novo destino
+0x059190	0x059196	beq.w $59196	novo destino
+0x059194	0x059196	fallthrough: addq.l #$5, d0	novo destino
+0x05919C	0x0591A0	fallthrough: beq.w $591a4	novo destino
+0x0591AC	0x0591B0	fallthrough: beq.w $591c8	novo destino
+0x0591DA	0x0591DC	fallthrough: beq.b $5920c	novo destino
+0x0591E2	0x0591E4	fallthrough: beq.b $591fc	novo destino
+0x0591E2	0x0591FC	beq.b $591fc	novo destino
+0x0592A4	0x0592A6	fallthrough: moveq #$f, d1	novo destino
+0x0592AC	0x0592AE	fallthrough: beq.b $592b0	novo destino
+0x0592B0	0x0592A6	dbra d1, $592a6	novo destino
+0x0592D0	0x0592D2	fallthrough: move.b (a0)+, d3	novo destino
+0x0592D4	0x0592D6	fallthrough: beq.b $592ca	novo destino
+0x0592DA	0x0592DE	fallthrough: move.l $dd4.w, d1	novo destino
+0x0592E4	0x0592EA	bne.b $592ea	novo destino
+0x0592E6	0x0592E8	fallthrough: moveq #$13, d1	novo destino
+0x0592F0	0x0592F2	fallthrough: beq.b $592f6	novo destino
+0x0592F0	0x0592F6	beq.b $592f6	novo destino
+0x0592FC	0x0592FE	fallthrough: beq.b $5930c	novo destino
+0x059304	0x059308	bne.b $59308	novo destino
+0x0593AA	0x0593AC	fallthrough: addq.l #$8, a7	novo destino
+0x0593DA	0x0593DC	fallthrough: movea.l a7, a0	novo destino
+0x0594F2	0x0594F4	fallthrough: bne.b $594f6	novo destino
+0x0594F8	0x0594FA	fallthrough: bne.b $594d8	novo destino
+0x059510	0x059512	fallthrough: bne.b $59516	novo destino
+0x059626	0x059706	beq.w $59706	novo destino
+0x05963E	0x059706	beq.w $59706	novo destino
+0x059728	0x05972A	fallthrough: move.l (a3), d3	novo destino
+0x059730	0x059732	fallthrough: bne.b $5973a	novo destino
+0x059754	0x059756	fallthrough: bmi.b $59760	novo destino
+0x059B20	0x059B28	beq.b $59b28	novo destino
+0x059B26	0x059B28	fallthrough: beq.b $59b2e	novo destino
+0x059DC8	0x059DCC	fallthrough: move.w $8(a4), d0	novo destino
+0x05A35A	0x05A35C	fallthrough: adda.l d0, a7	novo destino
+0x05A38C	0x05A38E	fallthrough: bne.b $5a392	novo destino
+0x05A508	0x05A50C	fallthrough: movea.l $6c(a1), a1	novo destino
+0x05A56E	0x05A572	fallthrough: movea.l $70(a1), a1	novo destino
+0x05A588	0x05A58C	fallthrough: movea.l $c(a6), a2	novo destino
+0x05A594	0x05A59A	fallthrough: move.l $32(a0), -$d8(a6)	novo destino
+0x05A5A4	0x05A5A6	fallthrough: moveq #$0, d0	novo destino
+0x05A5B2	0x05A5B4	fallthrough: beq.b $5a5b8	novo destino
+0x05A5EA	0x05A5EC	fallthrough: moveq #$0, d2	novo destino
+0x05A5F4	0x05A5F8	fallthrough: add.l d0, -$d8(a6)	novo destino
+0x05A602	0x05A604	fallthrough: moveq #$0, d0	novo destino
+0x05A644	0x05A6E2	beq.w $5a6e2	novo destino
+0x05A652	0x05A66A	bcc.b $5a66a	novo destino
+0x05A668	0x05A66A	fallthrough: moveq #$64, d6	novo destino
+0x05A6E0	0x05A6E2	fallthrough: subq.w #$1, d6	novo destino
+0x05A6E6	0x05A6E8	fallthrough: moveq #$0, d0	novo destino
+0x05A6F0	0x05A6F2	fallthrough: moveq #$0, d0	novo destino
+0x05A77C	0x05A780	fallthrough: movea.l $74(a1), a1	novo destino
+0x05A816	0x05A81A	fallthrough: movea.l $78(a1), a1	novo destino
+0x05A870	0x05A874	fallthrough: movea.l $7c(a1), a1	novo destino
+0x05A920	0x05A924	fallthrough: movea.l $80(a1), a1	novo destino
+0x05A952	0x05A956	fallthrough: movea.l $84(a1), a1	novo destino
+0x05AA44	0x05AA46	fallthrough: moveq #$3, d6	novo destino
+0x05AA64	0x05AA46	bne.b $5aa46	novo destino
+0x05AA88	0x05AA8C	fallthrough: movea.l $90(a1), a1	novo destino
+0x05AB0E	0x05AB12	fallthrough: movea.l $98(a1), a1	novo destino
+0x05AB54	0x05AB58	fallthrough: movea.l $9c(a1), a1	novo destino
+0x05AB7A	0x05AB7E	fallthrough: movea.l $2038.w, a1	novo destino
+0x05ABE2	0x05ABE4	fallthrough: move.l a4, -(a7)	novo destino
+0x05AC12	0x05AC16	fallthrough: movea.l $a8(a1), a1	novo destino
+0x05AC36	0x05AC38	fallthrough: move.w d7, d0	novo destino
+0x05AC68	0x05AC6A	fallthrough: movea.l (a0), a0	novo destino
+0x05ACEC	0x05AD2A	beq.b $5ad2a	novo destino
+0x05ACF0	0x05AD16	beq.b $5ad16	novo destino
+0x05ACF6	0x05ACF8	fallthrough: move.l a4, -(a7)	novo destino
+0x05AD0A	0x05AD0C	fallthrough: move.l a4, -(a7)	novo destino
+0x05AD62	0x05AD66	fallthrough: movea.l $b0(a1), a1	novo destino
+0x05AD80	0x05AD82	fallthrough: movea.l (a2), a4	novo destino
+0x05AE36	0x05AE3A	fallthrough: movea.l $b4(a1), a1	novo destino
+0x05AE72	0x05AE74	fallthrough: move.l (a4), d0	novo destino
+0x05AE7E	0x05AE80	fallthrough: move.l (a4), d0	novo destino
+0x05AEA0	0x05AEA4	fallthrough: movea.l $b8(a1), a1	novo destino
+0x05AEC8	0x05AECA	fallthrough: move.l a3, d0	novo destino
+0x05B018	0x05B01C	fallthrough: movea.l $bc(a1), a1	novo destino
+0x05B096	0x05B09A	fallthrough: movea.l $c0(a1), a1	novo destino
+0x05B156	0x05B15A	fallthrough: movea.l $c4(a1), a1	novo destino
+0x05B206	0x05B20A	fallthrough: movea.l $c8(a1), a1	novo destino
+0x05B354	0x05B358	fallthrough: movea.l $cc(a1), a1	novo destino
+0x05B39E	0x05B3A2	fallthrough: movea.l $2038.w, a1	novo destino
+0x05B4D6	0x05B4DA	fallthrough: movea.l $2038.w, a1	novo destino
+0x05B504	0x05B50E	beq.b $5b50e	novo destino
+0x05B59C	0x05B5A0	fallthrough: movea.l $d8(a1), a1	novo destino
+0x05B608	0x05B60C	fallthrough: movea.l $dc(a1), a1	novo destino
+0x05B634	0x05B638	fallthrough: movea.l $76(a4), a0	novo destino
+0x05B658	0x05B65C	fallthrough: movea.l $76(a4), a0	novo destino
+0x05B742	0x05B746	fallthrough: movea.l $e0(a1), a1	novo destino
+0x05B792	0x05B816	bra.w $5b816	novo destino
+0x05B7A0	0x05B816	beq.b $5b816	novo destino
+0x05B810	0x05B816	fallthrough: move.w #$4, $36(a4)	novo destino
+0x05B826	0x05B82A	fallthrough: movea.l $e4(a1), a1	novo destino
+0x05B876	0x05B878	fallthrough: and.w d7, d0	novo destino
+0x05B880	0x05B882	fallthrough: and.w d7, d0	novo destino
+0x05B890	0x05B892	fallthrough: moveq #$0, d3	novo destino
+0x05B8DA	0x05B8E6	beq.b $5b8e6	novo destino
+0x05B8E2	0x05B8E6	fallthrough: jsr $5a504(pc)	novo destino
+0x05B8F8	0x05B99A	bge.w $5b99a	novo destino
+0x05B916	0x05B918	fallthrough: lsr.w #$8, d0	novo destino
+0x05B9C6	0x05B9CA	fallthrough: movea.l $e8(a1), a1	novo destino
+0x05BA70	0x05BA74	fallthrough: movea.l $ec(a1), a1	novo destino
+0x05BAFC	0x05BB06	bne.b $5bb06	novo destino
+0x05BB34	0x05BB56	bra.b $5bb56	novo destino
+0x05BB54	0x05BB56	fallthrough: moveq #$1, d4	novo destino
+0x05BB5C	0x05BB60	fallthrough: sub.b -$cd(a6), d0	novo destino
+0x05BBAE	0x05BBB2	fallthrough: movea.l $f0(a1), a1	novo destino
+0x05BCB4	0x05BCB8	fallthrough: movea.l $f4(a1), a1	novo destino
+0x05BDAC	0x05BDAE	fallthrough: move.b d0, -(a7)	novo destino
+0x05BDCA	0x05BDCC	fallthrough: move.b d0, -(a7)	novo destino
+0x05BE9E	0x05BEA2	fallthrough: movea.l $f8(a1), a1	novo destino
+0x05BEE2	0x05BEE6	fallthrough: movea.l $fc(a1), a1	novo destino
+0x05BFE0	0x05BFE4	fallthrough: movea.l $100(a1), a1	novo destino
+0x05C02E	0x05C032	fallthrough: movea.l $104(a1), a1	novo destino
+0x05C074	0x05C076	fallthrough: bne.b $5c082	novo destino
+0x05C0E0	0x05C0E4	fallthrough: movea.l $108(a1), a1	novo destino
+0x05C13C	0x05C140	fallthrough: movea.l $10c(a1), a1	novo destino
+0x05C17C	0x05C17E	fallthrough: ext.l d6	novo destino
+0x05C380	0x05C384	fallthrough: move.w -$c(a6), d0	novo destino
+0x05C392	0x05C396	fallthrough: move.w -$a(a6), d0	novo destino
+0x05C3A4	0x05C3A8	fallthrough: move.w -$8(a6), d0	novo destino
+0x05C3D8	0x05C3DC	fallthrough: movea.l $110(a1), a1	novo destino
+0x05C43E	0x05C442	fallthrough: movea.l $114(a1), a1	novo destino
+0x05C4A4	0x05C4A8	fallthrough: movea.l $118(a1), a1	novo destino
+0x05C5A0	0x05C5A4	fallthrough: movea.l $11c(a1), a1	novo destino
+0x05C6A8	0x05C6AC	fallthrough: movea.l $124(a1), a1	novo destino
+0x05C702	0x05C704	fallthrough: move.w d7, d0	novo destino
+0x05C79C	0x05C7A0	fallthrough: movea.l $128(a1), a1	novo destino
+0x05C84C	0x05C850	fallthrough: movea.l $134(a1), a1	novo destino
+0x05C88C	0x05C890	fallthrough: movea.l $138(a1), a1	novo destino
+0x05C95A	0x05C95C	fallthrough: moveq #$0, d3	novo destino
+0x05C9A4	0x05C9A8	fallthrough: movea.l $13c(a1), a1	novo destino
+0x05CA44	0x05CA46	fallthrough: clr.w d6	novo destino
+0x05CAA4	0x05CAA8	fallthrough: movea.l $140(a1), a1	novo destino
+0x05CB06	0x05CB0A	fallthrough: movea.l $144(a1), a1	novo destino
+0x05CBA2	0x05CBA6	fallthrough: movea.l $148(a1), a1	novo destino
+0x05CC3A	0x05CC3C	fallthrough: and.w d7, d0	novo destino
+0x05CC46	0x05CC48	fallthrough: lsr.w #$8, d0	novo destino
+0x05CC50	0x05CC52	fallthrough: and.w d7, d0	novo destino
+0x05CD4C	0x05CD50	fallthrough: movea.l $4(a1), a1	novo destino
+0x05CD7A	0x05CD88	beq.b $5cd88	novo destino
+0x05CD92	0x05CD96	fallthrough: movea.l $8(a1), a1	novo destino
+0x05CDF6	0x05CDFA	fallthrough: movea.l $c(a1), a1	novo destino
+0x05CE2C	0x05CE30	fallthrough: movea.l $10(a1), a1	novo destino
+0x05CED8	0x05CEDA	fallthrough: move.b d0, -(a7)	novo destino
+0x05CF20	0x05CF24	fallthrough: movea.l $14(a1), a1	novo destino
+0x05CF94	0x05CF98	fallthrough: movea.l $1c(a1), a1	novo destino
+0x05D00E	0x05D012	fallthrough: movea.l $24(a1), a1	novo destino
+0x05D04E	0x05D052	fallthrough: movea.l $28(a1), a1	novo destino
+0x05D0D0	0x05D0D4	fallthrough: movea.l $2c(a1), a1	novo destino
+0x05D196	0x05D19A	fallthrough: movea.l $30(a1), a1	novo destino
+0x05D1FC	0x05D200	fallthrough: movea.l $34(a1), a1	novo destino
+0x05D358	0x05D35A	fallthrough: move.l d1, d0	novo destino
+0x05D36A	0x05D36E	fallthrough: movea.l $44(a1), a1	novo destino
+0x05D530	0x05D534	fallthrough: movea.l $54(a1), a1	novo destino
+0x05D57E	0x05D582	fallthrough: movea.l $58(a1), a1	novo destino
+0x05D5CC	0x05D5D0	fallthrough: movea.l $5c(a1), a1	novo destino
+0x05D62E	0x05D632	fallthrough: movea.l $60(a1), a1	novo destino
+0x05D694	0x05D698	fallthrough: movea.l $64(a1), a1	novo destino
+0x05D6D6	0x05D6DA	fallthrough: movea.l $68(a1), a1	novo destino
+0x05D784	0x05D788	fallthrough: movea.l $6c(a1), a1	novo destino
+0x05D7B4	0x05D7B6	fallthrough: move.w (a0), d0	novo destino
+0x05D80E	0x05D810	fallthrough: move.l d1, -(a7)	novo destino
+0x05D8D2	0x05D8D6	fallthrough: movea.l $70(a1), a1	novo destino
+0x05D926	0x05D92A	fallthrough: movea.l $74(a1), a1	novo destino
+0x05D954	0x05D956	fallthrough: move.b d0, -(a7)	novo destino
+0x05D99E	0x05D9A4	fallthrough: move.w #$8, $4(a4)	novo destino
+0x05D9E2	0x05D9E6	fallthrough: movea.l $78(a1), a1	novo destino
+0x05DCAC	0x05DCB0	fallthrough: movea.l $7c(a1), a1	novo destino
+0x05EBC0	0x05EBC8	fallthrough: muls.l #$88, d1	novo destino
+0x05EC3A	0x05EC40	fallthrough: move.w #$ffff, -$aa(a6)	novo destino
+0x05EE46	0x05EE48	fallthrough: move.w d0, -(a7)	novo destino
+0x05EF8C	0x05EF8E	fallthrough: bge.b $5ef92	novo destino
+0x05F05A	0x05F05E	fallthrough: pea.l $4(a4, d0.l)	novo destino
+0x05F23E	0x05F242	fallthrough: pea.l $4(a0)	novo destino
+0x05FCFA	0x05FCFC	fallthrough: movea.l d0, a4	novo destino
+0x05FF24	0x05FF28	fallthrough: movem.l d3-d7/a3-a4, -(a7)	novo destino
+0x05FF2C	0x05FF30	fallthrough: move.l $14(a6), d0	novo destino
+0x05FF64	0x05FF68	fallthrough: bne.w $60028	novo destino
+0x05FF72	0x05FF74	fallthrough: moveq #$1, d7	novo destino
+0x06004C	0x060050	fallthrough: move.l $1c(a6), d4	novo destino
+0x060054	0x060058	fallthrough: move.l $14(a6), d0	novo destino
+0x060090	0x060092	fallthrough: moveq #$0, d5	novo destino
+0x06009C	0x0600A2	fallthrough: move.b #$1, -$1(a6)	novo destino
+0x06027A	0x06027C	fallthrough: movea.l d0, a3	novo destino
+0x060324	0x060326	fallthrough: bne.b $60328	novo destino
+0x06045A	0x06045C	fallthrough: bne.b $6045e	novo destino
+0x060488	0x06048C	fallthrough: movea.l $1fc(a0), a2	novo destino
+0x060598	0x06059C	fallthrough: movea.l $10(a6), a2	novo destino
+0x0606A8	0x0606AC	fallthrough: movea.l $8(a6), a3	novo destino
+0x0606E8	0x0606EC	fallthrough: movea.l $8(a6), a4	novo destino
+0x06072C	0x06072E	fallthrough: beq.b $60778	novo destino
+0x060732	0x060734	fallthrough: beq.b $60778	novo destino
+0x060738	0x06073A	fallthrough: beq.b $60778	novo destino
+0x060746	0x06074A	fallthrough: move.l $c(a4), d0	novo destino
+0x060754	0x060758	fallthrough: jsr $629b0(pc)	novo destino
+0x0607A4	0x0607A8	fallthrough: movea.l $10(a6), a4	novo destino
+0x0608F4	0x0608F6	fallthrough: move.w (a0), -(a7)	novo destino
+0x060916	0x060918	fallthrough: beq.b $6091e	novo destino
+0x0609D0	0x0609D2	fallthrough: move.w d7, d0	novo destino
+0x060A3A	0x060A3E	fallthrough: move.w -$e(a6), d0	novo destino
+0x060AC8	0x060ACA	fallthrough: subq.l #$2, a7	novo destino
+0x060ADA	0x060ADC	fallthrough: move.l d1, -(a7)	novo destino
+0x06146C	0x061470	fallthrough: movea.l $8(a6), a4	novo destino
+0x061496	0x061498	fallthrough: bne.b $614a0	novo destino
+0x06149C	0x06149E	fallthrough: bne.b $614a0	novo destino
+0x061574	0x061578	fallthrough: move.l $8(a6), d0	novo destino
+0x0617DA	0x0617DC	fallthrough: bne.b $617de	novo destino
+0x06180C	0x061810	fallthrough: movea.l $c(a6), a4	novo destino
+0x061948	0x06194C	fallthrough: movea.l $c(a6), a4	novo destino
+0x0619EC	0x0619F0	fallthrough: movea.l $c(a6), a4	novo destino
+0x061AA4	0x061AA6	fallthrough: bne.b $61aa8	novo destino
+0x061C30	0x061C32	fallthrough: move.w d5, d0	novo destino
+0x061C80	0x061C84	fallthrough: movea.l $c(a6), a4	novo destino
+0x062628	0x06262C	fallthrough: movea.l $1fc(a0), a2	novo destino
+0x062630	0x062632	fallthrough: movea.l (a0), a4	novo destino
+0x062698	0x06269C	fallthrough: move.l a0, -$4(a6)	novo destino
+0x0626A2	0x0626A6	fallthrough: movea.l -$4(a6), a0	novo destino
+0x06273E	0x062740	fallthrough: beq.b $6276e	novo destino
+0x062744	0x062746	fallthrough: beq.b $6276e	novo destino
+0x06274A	0x06274C	fallthrough: beq.b $6276e	novo destino
+0x0627CA	0x0627CC	fallthrough: beq.b $627f8	novo destino
+0x0627D0	0x0627D2	fallthrough: beq.b $627f8	novo destino
+0x0627D6	0x0627D8	fallthrough: beq.b $627f8	novo destino
+0x062858	0x06285C	fallthrough: movea.l -$4(a6), a0	novo destino
+0x062860	0x062862	fallthrough: beq.b $6288e	novo destino
+0x062866	0x062868	fallthrough: beq.b $6288e	novo destino
+0x0628C4	0x0628C8	fallthrough: movem.l d7/a3-a4, -(a7)	novo destino
+0x062948	0x06294A	fallthrough: beq.b $6299e	novo destino
+0x062948	0x06299E	beq.b $6299e	novo destino
+0x06294E	0x062950	fallthrough: beq.b $62968	novo destino
+0x062954	0x062956	fallthrough: moveq #$0, d1	novo destino
+0x06297A	0x06297C	fallthrough: moveq #$0, d0	novo destino
+0x0629D4	0x0629D6	fallthrough: beq.b $62a0a	novo destino
+0x0629DC	0x0629DE	fallthrough: sub.l (a0), d6	novo destino
+0x0629EE	0x0629F0	fallthrough: move.l d1, -(a7)	novo destino
+0x062A04	0x062A06	fallthrough: bne.b $62a0a	novo destino
+0x062A36	0x062A3A	fallthrough: movea.l $1fc(a0), a0	novo destino
+0x062C20	0x062C24	fallthrough: movea.l $14(a6), a4	novo destino
+0x062DFC	0x062E00	fallthrough: movea.l $8(a6), a4	novo destino
+0x062F44	0x062F48	fallthrough: lea.l -$a(a6), a0	novo destino
+0x062FC0	0x062FC2	fallthrough: move.w (a7)+, d6	novo destino
+0x06300C	0x06300E	fallthrough: movea.l d0, a4	novo destino
+0x06303C	0x063040	fallthrough: movea.l $8(a6), a3	novo destino
+0x06313C	0x063140	fallthrough: movea.l $14(a6), a4	novo destino
+0x063248	0x06324C	fallthrough: movea.l $c(a6), a4	novo destino
+0x0636A8	0x0636B6	bne.b $636b6	novo destino
+0x0636E2	0x0636E6	fallthrough: move.l a0, -$4(a6)	novo destino
+0x063794	0x063798	fallthrough: movem.l d5-d7/a2-a4, -(a7)	novo destino
+0x06384C	0x063850	fallthrough: move.l $c(a6), d6	novo destino
+0x063896	0x06389A	fallthrough: movea.l $8(a6), a1	novo destino
+0x0638C4	0x0638C8	fallthrough: movem.l d7/a4, -(a7)	novo destino
+0x06391C	0x06391E	fallthrough: clr.b d7	novo destino
+0x063A68	0x063A6C	fallthrough: move.w #$ffce, (a7)	novo destino
+0x063A7A	0x063A7C	fallthrough: move.l a0, d0	novo destino
+0x063A80	0x063A82	fallthrough: beq.b $63ac2	novo destino
+0x063A9E	0x063AA0	fallthrough: movea.l a1, a0	novo destino
+0x063ADE	0x063B40	beq.w $63b40	novo destino
+0x063BBA	0x063BBC	fallthrough: move.l a0, d0	novo destino
+0x063BC0	0x063BC2	fallthrough: beq.b $63bea	novo destino
+0x063BCE	0x063BD8	beq.b $63bd8	novo destino
+0x063C14	0x063C16	fallthrough: moveq #$5, d0	novo destino
+0x063C58	0x063C5A	fallthrough: move.b d0, (a7)	novo destino
+0x063C72	0x063C76	fallthrough: movem.l (a7)+, a0/a2	novo destino
+0x063CD6	0x063CD8	fallthrough: movea.l d0, a0	novo destino
+0x063CF2	0x063CF4	fallthrough: move.l a0, d0	novo destino
+0x063D00	0x063D04	fallthrough: jsr $63c30(pc)	novo destino
+0x063DA4	0x063DA6	fallthrough: movea.l (a3), a0	novo destino
+0x063DEC	0x063DEE	fallthrough: movea.l d0, a0	novo destino
+0x063FA8	0x063FAA	fallthrough: bne.b $63fb6	novo destino
+0x063FD2	0x063FD4	fallthrough: movea.l a4, a1	novo destino
+0x064040	0x064046	fallthrough: move.b #$1, $9c(a4)	novo destino
+0x064056	0x06405A	fallthrough: clr.b $96(a4)	novo destino
+0x064238	0x06423C	fallthrough: beq.w $64330	novo destino
+0x0643B8	0x0643BA	fallthrough: subq.l #$2, a7	novo destino
+0x0643EE	0x0643F0	fallthrough: beq.b $64418	novo destino
+0x064692	0x064694	fallthrough: beq.b $646ac	novo destino
+0x0647A2	0x0647A4	fallthrough: move.l (a0), d0	novo destino
+0x0647EA	0x0647EC	fallthrough: subq.l #$4, a7	novo destino
+0x064880	0x064884	fallthrough: pea.l -$1c(a6)	novo destino
+0x064BFA	0x064BFE	fallthrough: pea.l -$8(a6)	novo destino
+0x064CA6	0x064CA8	fallthrough: move.w d0, -(a7)	novo destino
+0x064EE4	0x064EE8	fallthrough: move.w d6, $c(a6)	novo destino
+0x064F04	0x064F08	fallthrough: movem.l d6-d7/a4, -(a7)	novo destino
+0x064FBE	0x064FC0	fallthrough: movea.l d0, a3	novo destino
+0x06501A	0x06501C	fallthrough: ext.l d0	novo destino
+0x065072	0x065074	fallthrough: ext.l d7	novo destino
+0x065080	0x065082	fallthrough: ext.l d7	novo destino
+0x065090	0x065092	fallthrough: addq.l #$1, d0	novo destino
+0x065098	0x06509A	fallthrough: ext.l d7	novo destino
+0x0650B2	0x0650B4	fallthrough: moveq #$0, d1	novo destino
+0x065236	0x065238	fallthrough: movea.l (a0), a0	novo destino
+0x0652A4	0x0652A6	fallthrough: ext.l d7	novo destino
+0x0652B8	0x0652BA	fallthrough: ext.l d7	novo destino
+0x0652BE	0x0652C0	fallthrough: ext.l d7	novo destino
+0x065340	0x065342	fallthrough: movea.l (a3), a1	novo destino
+0x06534A	0x06534C	fallthrough: movea.l (a4), a0	novo destino
+0x06536A	0x06536C	fallthrough: movea.l (a3), a0	novo destino
+0x0653F4	0x0653F6	fallthrough: ext.l d6	novo destino
+0x0653FA	0x0653FC	fallthrough: ext.l d5	novo destino
+0x065516	0x06551A	fallthrough: movea.l $8(a6), a0	novo destino
+0x065526	0x065528	fallthrough: movea.l (a3), a0	novo destino
+0x065AEE	0x065AF0	fallthrough: movea.l (a0), a0	novo destino
+0x065EE0	0x065EE2	fallthrough: bne.b $65ee4	novo destino
+0x065F08	0x065F0A	fallthrough: beq.b $65f0c	novo destino
+0x065F38	0x065F3A	fallthrough: bne.b $65f3c	novo destino
+0x066172	0x066174	fallthrough: move.w (a0), -(a7)	novo destino
+0x066180	0x066182	fallthrough: move.w (a0), -(a7)	novo destino
+0x066230	0x066232	fallthrough: bne.b $66234	novo destino
+0x06651A	0x06653E	beq.b $6653e	novo destino
+0x066578	0x06657A	fallthrough: bne.b $6657c	novo destino
+0x0665EA	0x0665F2	beq.b $665f2	novo destino
+0x066668	0x06666C	fallthrough: movea.l $8(a6), a4	novo destino
+0x06668E	0x066690	fallthrough: move.w d0, -(a7)	novo destino
+0x0666D8	0x0666DC	fallthrough: movea.l $c(a6), a4	novo destino
+0x066776	0x066778	fallthrough: bne.b $6677a	novo destino
+0x0667B6	0x0667B8	fallthrough: bne.b $667ba	novo destino
+0x06694E	0x066950	fallthrough: move.w (a0), -(a7)	novo destino
+0x0669A0	0x0669A2	fallthrough: move.w (a0), -(a7)	novo destino
+0x066A68	0x066A6A	fallthrough: move.w (a0), -(a7)	novo destino
+0x066AAC	0x066AAE	fallthrough: bne.b $66ab0	novo destino
+0x066BCA	0x066BCC	fallthrough: bne.b $66bce	novo destino
+0x066CAC	0x066CAE	fallthrough: move.w (a0), -(a7)	novo destino
+0x066E0E	0x066E10	fallthrough: bne.b $66e12	novo destino
+0x067438	0x06743C	fallthrough: movea.l $8(a6), a4	novo destino
+0x067470	0x067472	fallthrough: move.l a4, -(a7)	novo destino
+0x067764	0x067768	fallthrough: movem.l d6-d7/a3-a4, -(a7)	novo destino
+0x067818	0x06781A	fallthrough: move.l d1, -(a7)	novo destino
+0x067872	0x0679C2	beq.w $679c2	novo destino
+0x067878	0x0679C2	beq.w $679c2	novo destino
+0x0678BA	0x0678CE	beq.b $678ce	novo destino
+0x067A5C	0x067BAA	beq.w $67baa	novo destino
+0x067A64	0x067BAA	beq.w $67baa	novo destino
+0x067A6C	0x067BA6	beq.w $67ba6	novo destino
+0x067B62	0x067B64	fallthrough: move.l d1, -(a7)	novo destino
+0x067BA0	0x067BA2	fallthrough: bne.b $67bac	novo destino
+0x067F96	0x067F98	fallthrough: bne.b $67f9c	novo destino
+0x067FEE	0x067FF0	fallthrough: beq.b $67ff6	novo destino
+0x068030	0x068036	beq.b $68036	novo destino
+0x06806E	0x068074	beq.b $68074	novo destino
+0x068146	0x06814A	fallthrough: movea.l $8(a6), a4	novo destino
+0x068162	0x068164	fallthrough: movea.l (a4), a0	novo destino
+0x068190	0x068194	fallthrough: movea.l $c(a6), a4	novo destino
+0x06828C	0x068290	fallthrough: move.l $14(a6), d6	novo destino
+0x0683C4	0x0683C6	fallthrough: move.w (a0), -(a7)	novo destino
+0x0686A4	0x0686B2	beq.b $686b2	novo destino
+0x0686B0	0x0686B2	fallthrough: bne.b $686b4	novo destino
+0x0689F8	0x0689FA	fallthrough: bne.b $689fc	novo destino
+0x068CFA	0x068CFC	fallthrough: bne.b $68d00	novo destino
+0x068F1A	0x068F1C	fallthrough: move.l d0, -(a7)	novo destino
+0x069070	0x069072	fallthrough: movea.l (a4), a0	novo destino
+0x069078	0x06907A	fallthrough: movea.l (a4), a0	novo destino
+0x069422	0x069454	bra.b $69454	novo destino
+0x069450	0x069454	fallthrough: lea.l $c(a4), a4	novo destino
+0x0695BE	0x0695C0	fallthrough: move.l d0, -(a7)	novo destino
+0x0695E2	0x069632	bne.b $69632	novo destino
+0x069638	0x0695B0	beq.w $695b0	novo destino
+0x06968E	0x069692	fallthrough: clr.w -$2(a6)	novo destino
+0x069944	0x069946	fallthrough: move.l d0, -(a7)	novo destino
+0x069A90	0x069A92	fallthrough: move.l d0, -(a7)	novo destino
+0x069B84	0x069B88	fallthrough: movea.l $cc(a4), a0	novo destino
+0x069BD4	0x069BD6	fallthrough: subq.l #$2, a7	novo destino
+0x069EC0	0x069EC2	fallthrough: beq.b $69ef0	novo destino
+0x06A198	0x06A19A	fallthrough: moveq #$7, d0	novo destino
+0x06A1E8	0x06A1EA	fallthrough: bne.b $6a1f0	novo destino
+0x06A20E	0x06A212	fallthrough: move.l $1c(a4), d7	novo destino
+0x06A23A	0x06A23C	fallthrough: subq.l #$2, a7	novo destino
+0x06A26E	0x06A270	fallthrough: bne.b $6a276	novo destino
+0x06A2AC	0x06A2AE	fallthrough: movea.l (a2), a2	novo destino
+0x06A326	0x06A328	fallthrough: movea.l (a2), a2	novo destino
+0x06A3A4	0x06A3A6	fallthrough: movea.l (a2), a2	novo destino
+0x06B8E4	0x06B8E6	fallthrough: movea.l d2, a0	novo destino
+0x06BC02	0x06BC06	fallthrough: movea.l $8(a1), a1	novo destino
+0x06BC94	0x06BC98	fallthrough: movea.l $c(a1), a1	novo destino
+0x06BD50	0x06BD54	fallthrough: movea.l $10(a1), a1	novo destino
+0x06BD74	0x06BD76	fallthrough: move.l a4, -(a7)	novo destino
+0x06BDCA	0x06BDCE	fallthrough: movea.l $18(a1), a1	novo destino
+0x06BE8E	0x06BE90	fallthrough: sub.l d1, d0	novo destino
+0x06BEEE	0x06BEF2	fallthrough: movea.l $20(a1), a1	novo destino
+0x06BF78	0x06BF7A	fallthrough: subq.l #$2, a7	novo destino
+0x06BF88	0x06BF8C	fallthrough: pea.l -$1c(a6)	novo destino
+0x06BFFE	0x06C002	fallthrough: movea.l $24(a1), a1	novo destino
+0x06C14A	0x06C14E	fallthrough: movea.l $28(a1), a1	novo destino
+0x06C186	0x06C18A	fallthrough: movea.l $2c(a1), a1	novo destino
+0x06C24E	0x06C252	fallthrough: movea.l $30(a1), a1	novo destino
+0x06C2B0	0x06C2B4	fallthrough: movea.l $34(a1), a1	novo destino
+0x06C2E2	0x06C2E6	fallthrough: pea.l -$10(a6)	novo destino
+0x06C2EA	0x06C2EE	fallthrough: pea.l -$18(a6)	novo destino
+0x06C35C	0x06C360	fallthrough: movea.l $38(a1), a1	novo destino
+0x06C3C6	0x06C3CA	fallthrough: pea.l $2(a3)	novo destino
+0x06C3F6	0x06C3FA	fallthrough: movea.l $3c(a1), a1	novo destino
+0x06C462	0x06C466	fallthrough: movea.l $40(a1), a1	novo destino
+0x06C4F4	0x06C4F8	fallthrough: move.w -$8(a6), d0	novo destino
+0x06C598	0x06C59C	fallthrough: movea.l $44(a1), a1	novo destino
+0x06C5D4	0x06C5D8	fallthrough: pea.l -$8(a6)	novo destino
+0x06C5F8	0x06C5FC	fallthrough: move.w -$8(a6), d0	novo destino
+0x06C608	0x06C60C	fallthrough: pea.l -$8(a6)	novo destino
+0x06C6DA	0x06C6DE	fallthrough: movea.l $4c(a1), a1	novo destino
+0x06C73A	0x06C73C	fallthrough: subq.l #$4, a7	novo destino
+0x06C740	0x06C744	fallthrough: move.l (a7)+, -$8(a6)	novo destino
+0x06C768	0x06C76A	fallthrough: move.b d0, -(a7)	novo destino
+0x06C788	0x06C78A	fallthrough: move.b d0, -(a7)	novo destino
+0x06C7E8	0x06C7EA	fallthrough: move.l a4, -(a7)	novo destino
+0x06C83A	0x06C83C	fallthrough: subq.l #$4, a7	novo destino
+0x06C900	0x06C904	fallthrough: movea.l -$c(a6), a0	novo destino
+0x06C90A	0x06C90E	fallthrough: movea.l -$c(a6), a0	novo destino
+0x06C916	0x06C918	fallthrough: move.b d0, -(a7)	novo destino
+0x06C96A	0x06C96E	fallthrough: movea.l $50(a1), a1	novo destino
+0x06C9CC	0x06C9D0	fallthrough: movea.l $54(a1), a1	novo destino
+0x06C9F2	0x06C9F6	fallthrough: movea.l $58(a1), a1	novo destino
+0x06CA42	0x06CA44	fallthrough: subq.l #$4, a7	novo destino
+0x06CA72	0x06CA76	fallthrough: movea.l $5c(a1), a1	novo destino
+0x06CAA4	0x06CAA8	fallthrough: movea.l $60(a1), a1	novo destino
+0x06CBD4	0x06CBD8	fallthrough: movea.l $68(a1), a1	novo destino
+0x06CC92	0x06CC96	fallthrough: movea.l $70(a1), a1	novo destino
+0x06CCD0	0x06CCD4	fallthrough: movea.l $74(a1), a1	novo destino
+0x06CD0C	0x06CD10	fallthrough: movea.l $78(a1), a1	novo destino
+0x06CD88	0x06CD8A	fallthrough: move.b d1, -(a7)	novo destino
+0x06CDBC	0x06CDC0	fallthrough: movea.l $7c(a1), a1	novo destino
+0x06CE34	0x06CE38	fallthrough: movea.l $80(a1), a1	novo destino
+0x06CE74	0x06CE78	fallthrough: movea.l $84(a1), a1	novo destino
+0x06CF32	0x06CF34	fallthrough: subq.l #$4, a7	novo destino
+0x06CF3A	0x06CF3C	fallthrough: move.l a4, -(a7)	novo destino
+0x06CF64	0x06CF68	fallthrough: pea.l $2(a3)	novo destino
+0x06CF92	0x06CF96	fallthrough: movea.l $8c(a1), a1	novo destino
+0x06CFEC	0x06CFF0	fallthrough: movea.l $90(a1), a1	novo destino
+0x06D0B0	0x06D0B4	fallthrough: movea.l $94(a1), a1	novo destino
+0x06D132	0x06D136	fallthrough: movea.l $98(a1), a1	novo destino
+0x06D166	0x06D16A	fallthrough: movea.l $8(a6), a0	novo destino
+0x06D204	0x06D208	fallthrough: movea.l $2084.w, a1	novo destino
+0x06D34E	0x06D350	fallthrough: subq.l #$4, a7	novo destino
+0x06D35C	0x06D35E	fallthrough: subq.l #$4, a7	novo destino
+0x06D374	0x06D376	fallthrough: move.l d0, -(a7)	novo destino
+0x06D37A	0x06D37E	fallthrough: pea.l -$8(a6)	novo destino
+0x06D394	0x06D398	fallthrough: movea.l $2084.w, a1	novo destino
+0x06D3D0	0x06D3D4	fallthrough: movea.l $a8(a1), a1	novo destino
+0x06D458	0x06D45A	fallthrough: move.l d0, -(a7)	novo destino
+0x06D656	0x06D658	fallthrough: subq.l #$4, a7	novo destino
+0x06D66C	0x06D670	fallthrough: movea.l $b8(a1), a1	novo destino
+0x06D782	0x06D784	fallthrough: subq.l #$2, a7	novo destino
+0x06D792	0x06D79C	beq.b $6d79c	novo destino
+0x06D7A6	0x06D7A8	fallthrough: move.l d0, -(a7)	novo destino
+0x06D7C2	0x06D7C6	fallthrough: movea.l $c4(a1), a1	novo destino
+0x06D850	0x06D854	fallthrough: movea.l $c8(a1), a1	novo destino
+0x06D890	0x06D894	fallthrough: movea.l $cc(a1), a1	novo destino
+0x06DD70	0x06DD72	fallthrough: moveq #$0, d0	novo destino
+0x06DE00	0x06DE02	fallthrough: bcc.b $6de08	novo destino
+0x06DE14	0x06DE16	fallthrough: addq.l #$4, a7	novo destino
+0x06EE6A	0x06EE6C	fallthrough: movea.l a0, a3	novo destino
+0x06EE76	0x06EE7A	fallthrough: move.l $a(a3), d0	novo destino
+0x06F3C8	0x06F3CA	fallthrough: bne.b $6f3ce	novo destino
+0x06F43A	0x06F43E	fallthrough: jsr $6dafe(pc)	novo destino
+0x06F478	0x06F47A	fallthrough: clr.w (a7)	novo destino
+0x06F506	0x06F518	beq.b $6f518	novo destino
+0x06F530	0x06F532	fallthrough: bne.b $6f54c	novo destino
+0x06F568	0x06F56C	fallthrough: movea.l $30(a1), a1	novo destino
+0x06F594	0x06F598	fallthrough: movea.l $34(a1), a1	novo destino
+0x06F77C	0x06F780	fallthrough: movea.l $38(a1), a1	novo destino
+0x06F7B2	0x06F7B6	fallthrough: movea.l $3c(a1), a1	novo destino
+0x06F84E	0x06F850	fallthrough: moveq #$0, d3	novo destino
+0x06F868	0x06F86A	fallthrough: beq.b $6f870	novo destino
+0x06F896	0x06F898	fallthrough: addq.l #$1, d3	novo destino
+0x06F89E	0x06F850	bne.b $6f850	novo destino
+0x06F908	0x06F90A	fallthrough: beq.b $6f90e	novo destino
+0x06FA20	0x06FA22	fallthrough: moveq #$0, d3	novo destino
+0x06FA3A	0x06FA3C	fallthrough: beq.b $6fa42	novo destino
+0x06FA5E	0x06FA60	fallthrough: addq.l #$1, d3	novo destino
+0x06FA66	0x06FA22	bne.b $6fa22	novo destino
+0x06FB50	0x06FB52	fallthrough: subq.l #$4, a7	novo destino
+0x06FCEA	0x06FCEC	fallthrough: suba.l a3, a3	novo destino
+0x06FEE6	0x06FEE8	fallthrough: bne.b $6ff00	novo destino
+0x06FEEE	0x06FEF0	fallthrough: bne.b $6fef8	novo destino
+0x06FEF6	0x06FEFA	beq.b $6fefa	novo destino
+0x0703C2	0x0703C6	fallthrough: move.l d0, -$4(a6)	novo destino
+0x070456	0x07045A	fallthrough: bne.w $70536	novo destino
+0x070568	0x07056C	fallthrough: movea.l $8(a6), a2	novo destino
+0x0706C8	0x0706CC	fallthrough: move.w $2a(a6), d6	novo destino
+0x070738	0x07073C	fallthrough: move.w $a(a6), d6	novo destino
+0x0707F6	0x0707F8	fallthrough: bgt.b $707ca	novo destino
+0x07099A	0x07099C	fallthrough: move.l d7, d0	novo destino
+0x070C40	0x070C48	bra.b $70c48	novo destino
+0x070C44	0x070C48	fallthrough: move.l d0, $68(a4)	novo destino
+0x071164	0x071166	fallthrough: blt.b $7116a	novo destino
+0x0711A6	0x0711A8	fallthrough: blt.b $711ac	novo destino
+0x0712F2	0x07130C	bmi.b $7130c	novo destino
+0x0712F8	0x07130C	bge.b $7130c	novo destino
+0x0713C4	0x0713C8	fallthrough: movea.l $40(a7), a1	novo destino
+0x0714FE	0x071500	fallthrough: bcs.b $71504	novo destino
+0x07151E	0x071520	fallthrough: bne.b $71524	novo destino
+0x071534	0x071536	fallthrough: bne.b $7153a	novo destino
+0x0715AA	0x0715AC	fallthrough: move.l a4, -(a7)	novo destino
+0x071606	0x07160C	fallthrough: move.w #$ffea, $10(a2)	novo destino
+0x0716A8	0x0716AE	fallthrough: move.w #$ffe4, $10(a4)	novo destino
+0x0717B0	0x0717B6	fallthrough: move.w #$ffe4, $10(a4)	novo destino
+0x071AB4	0x071A10	jsr $71a10(pc)	preservado
+0x071CF4	0x0718F0	jsr $718f0(pc)	preservado
+0x071D4C	0x071A10	jsr $71a10(pc)	preservado
+0x071E1C	0x0718F0	jsr $718f0(pc)	preservado
+0x071EC2	0x071EC6	fallthrough: move.w $20(a1), d0	novo destino
+0x071F16	0x071F1A	fallthrough: move.w $20(a3), d0	novo destino
+0x072074	0x072076	fallthrough: bne.b $7207a	novo destino
+0x07255C	0x07255E	fallthrough: beq.b $72564	novo destino
+0x07264C	0x07264E	fallthrough: beq.b $72652	novo destino
+0x07297A	0x07297C	fallthrough: bne.b $72982	novo destino
+0x072CF6	0x072CF8	fallthrough: beq.b $72cfe	novo destino
+0x072D0C	0x072D0E	fallthrough: bne.b $72d14	novo destino
+0x072FA8	0x072FAA	fallthrough: move.l d0, (a0)	novo destino
+0x072FE6	0x072FE8	fallthrough: bcs.b $72fec	novo destino
+0x073006	0x073008	fallthrough: bne.b $7300c	novo destino
+0x0730A0	0x0730A2	fallthrough: move.l d1, -(a7)	novo destino
+0x07314C	0x073150	bcc.b $73150	novo destino
+0x07315E	0x073160	fallthrough: move.l d0, d6	novo destino
+0x073180	0x073182	fallthrough: bne.b $73186	novo destino
+0x07320A	0x073220	bcs.b $73220	novo destino
+0x073214	0x073220	bcc.b $73220	novo destino
+0x07321E	0x073220	fallthrough: bcs.b $73224	novo destino
+0x073286	0x073288	fallthrough: bcc.b $7328c	novo destino
+0x073292	0x073294	fallthrough: beq.b $73224	novo destino
+0x0732E8	0x0732EC	fallthrough: move.l $c(a6), -(a7)	novo destino
+0x07343E	0x073440	fallthrough: beq.b $73446	novo destino
+0x073456	0x073458	fallthrough: bne.b $7345c	novo destino
+0x073532	0x073534	fallthrough: beq.b $7353a	novo destino
+0x073662	0x073664	fallthrough: bne.b $7366a	novo destino
+0x073676	0x073678	fallthrough: bne.b $7367c	novo destino
+0x0736AE	0x0736B0	fallthrough: move.l d0, d6	novo destino
+0x0736BE	0x0736C0	fallthrough: bne.b $736c4	novo destino
+0x073766	0x073768	fallthrough: bne.b $7376e	novo destino
+0x0737A0	0x0737A2	fallthrough: bne.b $737a8	novo destino
+0x0739F8	0x0739FA	fallthrough: bne.b $739fe	novo destino
+0x073C94	0x073C9A	beq.b $73c9a	novo destino
+0x073C98	0x073C9A	fallthrough: bne.b $73c9e	novo destino
+0x073DAE	0x073DB0	fallthrough: bne.b $73d72	novo destino
+0x074048	0x07404A	fallthrough: move.b d0, -(a7)	novo destino
+0x074094	0x074096	fallthrough: move.b d0, -(a7)	novo destino
+0x07446C	0x07447E	beq.b $7447e	novo destino
+0x07447C	0x07447E	fallthrough: addq.w #$8, a7	novo destino
+0x07450C	0x07450E	fallthrough: move.b d6, d0	novo destino
+0x07451C	0x07451E	fallthrough: bne.b $74524	novo destino
+0x074914	0x074916	fallthrough: beq.b $7491a	novo destino
+0x074932	0x074934	fallthrough: beq.b $74938	novo destino
+0x074984	0x074988	fallthrough: move.l $bb8.w, (a7)	novo destino
+0x07498C	0x0749C6	beq.b $749c6	novo destino
+0x074A04	0x074A06	fallthrough: bne.b $74a0a	novo destino
+0x074AE2	0x074AE4	fallthrough: bne.b $74ae8	novo destino
+0x074C18	0x074C1A	fallthrough: move.b d0, -(a7)	novo destino
+0x074DA8	0x074DAA	fallthrough: bne.b $74dae	novo destino
+0x074F46	0x074F48	fallthrough: bne.b $74f4e	novo destino
+0x074FBE	0x074FC4	bge.b $74fc4	novo destino
+0x07507E	0x075084	bge.b $75084	novo destino
+0x0750B8	0x0750BA	fallthrough: beq.b $750be	novo destino
+0x0753E8	0x0753EA	fallthrough: clr.w (a4)	novo destino
+0x075448	0x07544C	fallthrough: move.l -$46(a6), -(a7)	novo destino
+0x075574	0x075584	beq.b $75584	novo destino
+0x075578	0x075584	beq.b $75584	novo destino
+0x07557C	0x075584	beq.b $75584	novo destino
+0x075582	0x075584	fallthrough: bne.b $7558a	novo destino
+0x0755F2	0x075612	beq.b $75612	novo destino
+0x0755FA	0x075612	beq.b $75612	novo destino
+0x07572C	0x07572E	fallthrough: addq.l #$4, d0	novo destino
+0x0758A4	0x0758A6	fallthrough: bne.b $758ac	novo destino
+0x0759A4	0x0759A6	fallthrough: bne.b $759de	novo destino
+0x075A4A	0x075A4C	fallthrough: bne.b $75a52	novo destino
+0x075A5A	0x075A5C	fallthrough: bne.b $75a62	novo destino
+0x075AD2	0x075AD4	fallthrough: bne.b $75ad8	novo destino
+0x075ADE	0x075AE0	fallthrough: bne.b $75b18	novo destino
+0x075B7C	0x075B7E	fallthrough: bne.b $75b84	novo destino
+0x075BF2	0x075C4C	beq.b $75c4c	novo destino
+0x075BF6	0x075C4C	beq.b $75c4c	novo destino
+0x075BFA	0x075C4C	beq.b $75c4c	novo destino
+0x075C92	0x075CFE	beq.b $75cfe	novo destino
+0x075D6A	0x075D6C	fallthrough: bne.b $75d72	novo destino
+0x075D74	0x075D76	fallthrough: bne.b $75d7c	novo destino
+0x075DB2	0x075E02	beq.b $75e02	novo destino
+0x075E52	0x075E54	fallthrough: bne.b $75e5a	novo destino
+0x075E98	0x075E9A	fallthrough: bne.b $75ea0	novo destino
+0x075FC4	0x075FC6	fallthrough: bne.b $75fcc	novo destino
+0x076008	0x07600A	fallthrough: bne.b $76010	novo destino
+0x07623E	0x076240	fallthrough: bne.b $76248	novo destino
+0x076282	0x076284	fallthrough: bne.b $7628c	novo destino
+0x0763A8	0x0763AA	fallthrough: bne.b $763ae	novo destino
+0x0763B6	0x0763B8	fallthrough: move.b d7, d0	novo destino
+0x0763C6	0x0763C8	fallthrough: bne.b $763cc	novo destino
+0x07668E	0x076694	beq.b $76694	novo destino
+0x076692	0x076694	fallthrough: bne.b $76698	novo destino
+0x0766AA	0x0766AC	fallthrough: move.l d0, (a4)	novo destino
+0x076778	0x07677A	fallthrough: bne.b $76780	novo destino
+0x077BC8	0x077BCA	fallthrough: move.w -(a0), -(a7)	novo destino
+0x077BD0	0x077BD2	fallthrough: bne.b $77bda	novo destino
+0x077BD0	0x077BDA	bne.b $77bda	novo destino
+0x077C14	0x077C16	fallthrough: lsr.l #$8, d0	novo destino
+0x077C32	0x077C34	fallthrough: moveq #$8, d2	novo destino
+0x077C36	0x077C44	bne.b $77c44	novo destino
+0x077C38	0x077C3A	fallthrough: move.w d1, -(a7)	novo destino
+0x077C60	0x077C86	bsr.b $77c86	novo destino
+0x077C66	0x077C86	bsr.b $77c86	novo destino
+0x077C82	0x077C84	fallthrough: addq.l #$6, a7	novo destino
+0x077D38	0x077D3C	fallthrough: movea.l $50(a1), a1	novo destino
+0x077DAA	0x077DAC	fallthrough: move.w d0, d5	novo destino
+0x077E54	0x077E58	fallthrough: movea.l $54(a1), a1	novo destino
+0x077E72	0x077E76	fallthrough: movea.l $8(a6), a4	novo destino
+0x077EE2	0x077EE6	fallthrough: movea.l $58(a1), a1	novo destino
+0x077F18	0x077F1C	fallthrough: movea.l $5c(a1), a1	novo destino
+0x077F40	0x077F42	fallthrough: move.l (a7)+, d7	novo destino
+0x077F6E	0x077F72	fallthrough: movea.l $60(a1), a1	novo destino
+0x077FC8	0x077FCC	fallthrough: movea.l $64(a1), a1	novo destino
+0x078174	0x078178	fallthrough: move.l $a1c.w, d0	novo destino
+0x078188	0x07818C	fallthrough: movea.l $90(a1), a1	novo destino
+0x0781D2	0x0781D6	fallthrough: movea.l $94(a1), a1	novo destino
+0x078206	0x07820A	fallthrough: movea.l $98(a1), a1	novo destino
+0x078284	0x078288	fallthrough: movea.l $9c(a1), a1	novo destino
+0x078310	0x078314	fallthrough: movea.l $2028.w, a1	novo destino
+0x078362	0x078366	fallthrough: movea.l $2028.w, a1	novo destino
+0x078382	0x078384	fallthrough: bne.b $783ca	novo destino
+0x0783A2	0x0783B4	blt.b $783b4	novo destino
+0x0783B2	0x0783B4	fallthrough: bne.b $783ca	novo destino
+0x0783B8	0x0783BA	fallthrough: blt.b $783ca	novo destino
+0x07842C	0x078430	fallthrough: movea.l $ac(a1), a1	novo destino
+0x0784D2	0x0784D6	fallthrough: movea.l $b0(a1), a1	novo destino
+0x07852E	0x078532	fallthrough: movea.l $b4(a1), a1	novo destino
+0x07855E	0x078562	fallthrough: pea.l -$12(a6)	novo destino
+0x078662	0x078666	fallthrough: movea.l $b8(a1), a1	novo destino
+0x0787E4	0x0787E8	fallthrough: movea.l $bc(a1), a1	novo destino
+0x078850	0x078854	fallthrough: movea.l $c0(a1), a1	novo destino
+0x078878	0x07887C	fallthrough: movea.l $c4(a1), a1	novo destino
+0x0788A6	0x0788AA	fallthrough: movea.l $c8(a1), a1	novo destino
+0x0788D8	0x0788DC	fallthrough: movea.l $cc(a1), a1	novo destino
+0x078912	0x078916	fallthrough: movea.l $2028.w, a1	novo destino
+0x0789E2	0x0789E4	fallthrough: beq.b $78a42	novo destino
+0x078A38	0x078A3A	fallthrough: bne.b $78a4c	novo destino
+0x078AA8	0x078AAC	fallthrough: clr.w $e(a6)	novo destino
+0x078AB8	0x078ABA	fallthrough: bne.b $78ac0	novo destino
+0x078AE8	0x078AEC	fallthrough: clr.w $e(a6)	novo destino
+0x078AF8	0x078AFA	fallthrough: bne.b $78b00	novo destino
+0x078B28	0x078B2C	fallthrough: movea.l $a(a6), a0	novo destino
+0x078B36	0x078B38	fallthrough: bne.b $78b3e	novo destino
+0x078B70	0x078C10	beq.w $78c10	novo destino
+0x078B76	0x078B88	beq.b $78b88	novo destino
+0x078B7A	0x078CA4	beq.w $78ca4	novo destino
+0x078B8C	0x078B8E	fallthrough: bne.b $78b94	novo destino
+0x078B92	0x078BCE	beq.b $78bce	novo destino
+0x078B9E	0x078BCE	bne.b $78bce	novo destino
+0x078BDA	0x078BDE	fallthrough: move.w $e(a2), d0	novo destino
+0x078BF8	0x078D8A	bsr.w $78d8a	novo destino
+0x078C14	0x078C50	beq.b $78c50	novo destino
+0x078C1A	0x078C1E	fallthrough: move.w -$e(a6), d2	novo destino
+0x078C30	0x078C32	fallthrough: beq.b $78c50	novo destino
+0x078C30	0x078C50	beq.b $78c50	novo destino
+0x078C4E	0x078CA4	bra.b $78ca4	novo destino
+0x078D32	0x078C50	bra.w $78c50	novo destino
+0x078D36	0x078D38	fallthrough: moveq #$0, d5	novo destino
+0x078D3E	0x078D40	fallthrough: seq.b d5	novo destino
+0x078D44	0x078D50	beq.b $78d50	novo destino
+0x078D46	0x078D8A	bsr.b $78d8a	novo destino
+0x078D60	0x078C10	bra.w $78c10	novo destino
+0x078DDC	0x078DE0	fallthrough: move.w $e(a0), d0	novo destino
+0x07A8B0	0x07A8B6	beq.b $7a8b6	novo destino
+0x07B1D8	0x07B1DA	fallthrough: movea.l d0, a4	novo destino
+0x07B214	0x07B216	fallthrough: movea.l d0, a0	novo destino
+0x07B26C	0x07B26E	fallthrough: movea.l d0, a0	novo destino
+0x07B398	0x07B39A	fallthrough: movea.l d0, a0	novo destino
+0x07B518	0x07B51A	fallthrough: movea.l d0, a0	novo destino
+0x07B61E	0x07B62A	bmi.b $7b62a	novo destino
+0x07B626	0x07B62A	fallthrough: dbra d1, $7b620	novo destino
+0x07B738	0x07B73A	fallthrough: movea.l (a3), a0	novo destino
+0x07B752	0x07B754	fallthrough: bne.b $7b746	novo destino
+0x07B76E	0x07B770	fallthrough: movea.l (a3), a0	novo destino
+0x07B8E8	0x07B8EA	fallthrough: addq.w #$8, a7	novo destino
+0x07B938	0x07B93A	fallthrough: bne.b $7b940	novo destino
+0x07BC52	0x07BC56	fallthrough: move.w #$3, (a0)+	novo destino
+0x07BC6A	0x07BC6C	fallthrough: movea.l (a4), a1	novo destino
+0x07BCBC	0x07BCBE	fallthrough: adda.l (a5), a0	novo destino
+0x07BCC4	0x07BCC8	fallthrough: clr.b $4(a0)	novo destino
+0x07BDB0	0x07BDB2	fallthrough: movea.l (a0), a0	novo destino
+0x07BDF6	0x07BDF8	fallthrough: movea.l (a0), a0	novo destino
+0x07BF2C	0x07BF2E	fallthrough: move.l a0, d0	novo destino
+0x07BFEA	0x07BFEE	fallthrough: movem.l d3/a2-a4, -(a7)	novo destino
+0x07C05E	0x07C060	fallthrough: movea.l (a2), a2	novo destino
+0x07C068	0x07C06A	fallthrough: movea.l (a4), a4	novo destino
+0x07C12E	0x07C130	fallthrough: movea.l (a0), a0	novo destino
+0x07C406	0x07C40A	fallthrough: move.w $b22.w, d0	novo destino
+0x07C614	0x07C618	fallthrough: move.l $10(a6), d0	novo destino
+0x07C620	0x07C622	fallthrough: bne.b $7c66e	novo destino
+0x07C662	0x07C664	fallthrough: beq.b $7c66e	novo destino
+0x07C6B6	0x07C6BA	fallthrough: andi.w #$7f, d0	novo destino
+0x07C6E6	0x07C6EA	fallthrough: move.l -$60(a6), d0	novo destino
+0x07C6F6	0x07C6FA	fallthrough: bne.w $7c984	novo destino
+0x07C7BE	0x07C7C2	fallthrough: move.l -$60(a6), d1	novo destino
+0x07C7C6	0x07C7C8	fallthrough: beq.b $7c7ec	novo destino
+0x07C81C	0x07C820	fallthrough: move.l -$60(a6), d1	novo destino
+0x07C824	0x07C826	fallthrough: beq.b $7c866	novo destino
+0x07C876	0x07C87A	fallthrough: move.l -$60(a6), d0	novo destino
+0x07C87E	0x07C880	fallthrough: beq.b $7c8b2	novo destino
+0x07CC5E	0x07CC60	fallthrough: ble.b $7cc64	novo destino
+0x07CC5E	0x07CC64	ble.b $7cc64	novo destino
+0x07CC74	0x07CC76	fallthrough: bgt.b $7cc7c	novo destino
+0x07CE00	0x07CE02	fallthrough: beq.b $7ce08	novo destino
+0x07D000	0x07D004	fallthrough: bne.w $7d2b0	novo destino
+0x07D31E	0x07D320	fallthrough: moveq #$0, d6	novo destino
+0x07D61A	0x07D61E	fallthrough: sub.w $18(a6), d4	novo destino
+0x07D638	0x07D63A	fallthrough: bsr.b $7d654	novo destino
+0x07D706	0x07D708	fallthrough: asr.w #$3, d6	novo destino
+0x07D714	0x07D716	fallthrough: asr.w #$3, d6	novo destino
+0x07D722	0x07D724	fallthrough: asr.w #$3, d6	novo destino
+0x07D72E	0x07D730	fallthrough: asr.w #$3, d6	novo destino
+0x07D74A	0x07D74C	fallthrough: asr.w #$3, d6	novo destino
+0x07DA56	0x07DA5A	fallthrough: move.l -$4(a4), d6	novo destino
+0x07DA64	0x07DA68	fallthrough: move.l $18(a6), d6	novo destino
+0x07DCE2	0x07DCE4	fallthrough: add.w d0, d0	preservado
+0x07DE20	0x07DE2A	beq.b $7de2a	novo destino
+0x07DE46	0x07DE48	fallthrough: asr.w #$3, d0	novo destino
+0x07DEA2	0x07DEA4	fallthrough: add.w d0, d0	novo destino
+0x07DF50	0x07DF54	fallthrough: move.w d0, -$6(a6)	novo destino
+0x07E074	0x07E078	fallthrough: addq.w #$1, -$6(a6)	novo destino
+0x07E088	0x07E092	beq.b $7e092	novo destino
+0x07E216	0x07E21A	fallthrough: move.w #$d, d6	novo destino
+0x07E368	0x07E36E	fallthrough: move.l #$47f0, d0	novo destino
+0x07E74C	0x07E74E	fallthrough: add.w d0, d0	novo destino
+0x07E8C2	0x07E8C4	fallthrough: clr.w (a2)	novo destino
+0x07EAE0	0x07EAE6	fallthrough: move.l #$1c370, d1	novo destino
+0x07EB44	0x07EB46	fallthrough: add.w d0, d0	novo destino
+0x07EBA4	0x07EBA6	fallthrough: add.w d0, d0	novo destino
+0x07ECF2	0x07ED16	beq.b $7ed16	novo destino
+0x07ECFC	0x07ED16	beq.b $7ed16	novo destino
+0x07EE44	0x07EE48	fallthrough: move.b d6, -$72(a4)	novo destino
+0x07EE74	0x07EE78	fallthrough: move.b #$30, d0	novo destino
+0x07EEB0	0x07EEB2	fallthrough: move.w d0, (a2)	novo destino
+0x07EF30	0x07EF32	fallthrough: adda.w d5, a3	novo destino
+0x07F096	0x07F09A	fallthrough: lea.l -$14c(a4), a1	novo destino
+0x07F0DE	0x07F0E2	fallthrough: move.w -$142(a4), d1	preservado
+0x07F1A4	0x07F1A8	fallthrough: move.b d0, -$108(a6)	novo destino
+0x07F1E2	0x07F1E6	fallthrough: beq.w $7f526	novo destino
+0x07F206	0x07F208	fallthrough: add.w d0, d0	novo destino
+0x07F226	0x07F228	fallthrough: move.w (a0), (a2)	novo destino
+0x07F28A	0x07F292	bra.b $7f292	novo destino
+0x07F28C	0x07F292	fallthrough: move.w $8(a4, d0.w), -$13c(a6)	novo destino
+0x07F2C8	0x07F2CA	fallthrough: move.w d1, -(a7)	novo destino
+0x07F2F0	0x07F2F2	fallthrough: clr.w d0	novo destino
+0x07F322	0x07F326	fallthrough: move.w $2(a4, d0.w), d7	novo destino
+0x07F400	0x07F402	fallthrough: beq.b $7f408	novo destino
+0x07F420	0x07F424	fallthrough: pea.l -$40(a6)	novo destino
+0x07F448	0x07F44A	fallthrough: subq.w #$1, d0	novo destino
+0x07F49E	0x07F4A2	fallthrough: lea.l -$13a(a6), a1	preservado
+0x07F4DA	0x07F4DC	fallthrough: clr.w d0	novo destino
+0x07F4E8	0x07F4EA	fallthrough: move.w (a5), d0	novo destino
+0x07F4FA	0x07F4FC	fallthrough: bgt.b $7f4e4	novo destino
+0x07F58A	0x07F58E	fallthrough: bsr.w $7f7d6	novo destino
+0x07F59C	0x07F5A2	fallthrough: move.w #$e, $58(a4)	novo destino
+0x07F5B6	0x07F5BA	fallthrough: dbra d0, $7f5ae	novo destino
+0x07F6DE	0x07F6F2	beq.b $7f6f2	novo destino
+0x07F6F8	0x07F6FC	fallthrough: bne.w $7f7a0	novo destino
+0x07F73C	0x07F73E	fallthrough: movea.l (a3), a0	novo destino
+0x07FF2A	0x07FF2E	fallthrough: move.w (a0, d0.l), d0	novo destino
+0x07FFE0	0x07FFE4	fallthrough: move.w $c(a6), d0	novo destino
+0x07FFE8	0x07FFF6	bne.b $7fff6	novo destino
+0x07FFEE	0x07FFF6	beq.b $7fff6	novo destino
+0x07FFF2	0x07FFF6	fallthrough: st.b $30(a0)	novo destino

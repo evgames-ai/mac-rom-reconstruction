@@ -1,0 +1,7 @@
+start	end_exclusive	classification	evidence
+0x09B518	0x09BE00	correspondencia_g3	2280 bytes iguais a $0A1588–$0A1E70 no Power Macintosh G3. SHA-256 2ea9e43910123a7c5f84d6f7d3ed67a722dd01e59d6f882188b1ac49fad7fa1d.
+0x09B0D0	0x09B1B8	codigo	SCINDTAB32 (trap $ABB1) carrega o endereço a partir de offset da própria subtabela.
+0x09B518	0x09B5B0	codigo	SCINDTAB2 (trap $ABAD) contém −$88C no índice 0. $09B51E alterna para $09BBC6; $09B53A instala a continuação em −$228(A6) e $09B53E salta a A0.
+0x09BCD4	0x09BD94	tabela	Seis tabelas SCDIRTAB de oito longwords relativas à base de cada tabela. $09ADC0–$09ADD0 seleciona a profundidade, indexa com D5 & 7 e armazena em −$228(A6).
+0x09BD94	0x09BDF4	tabela	Seis tabelas SCINDTAB de quatro longwords relativas à base de cada tabela. $09AE7E–$09AE8E seleciona a profundidade, indexa com D5 & 3 e armazena em −$228(A6).
+0x09BDF4	0x09BE00	preenchimento	12 bytes zero consecutivos após a última subtabela e antes do código seguinte.

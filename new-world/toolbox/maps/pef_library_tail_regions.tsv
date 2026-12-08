@@ -1,0 +1,198 @@
+section	start	end_exclusive	classification	evidence
+136720-0	0x13D434	0x13D438	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x13D5F0	0x13D5F4	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13D5F4	0x13D5F8	instrucao_remontada	Continuação de 0x13D5F0.
+136720-0	0x13D5F8	0x13D5FC	instrucao_remontada	Continuação de 0x13D5F4.
+136720-0	0x13D5FC	0x13D600	instrucao_remontada	Continuação de 0x13D5F8.
+136720-0	0x13D600	0x13D604	instrucao_remontada	Continuação de 0x13D5FC.
+136720-0	0x13D604	0x13D608	instrucao_remontada	Continuação de 0x13D600.
+136720-0	0x13D608	0x13D60C	instrucao_remontada	Continuação de 0x13D604.
+136720-0	0x13D60C	0x13D610	instrucao_remontada	Continuação de 0x13D608.
+136720-0	0x13D610	0x13D614	instrucao_remontada	Continuação de 0x13D60C.
+136720-0	0x13D614	0x13D618	instrucao_remontada	Continuação de 0x13D610.
+136720-0	0x13D618	0x13D61C	instrucao_remontada	Continuação de 0x13D614.
+136720-0	0x13D61C	0x13D620	instrucao_remontada	Continuação de 0x13D618.
+136720-0	0x13D620	0x13D624	instrucao_remontada	Continuação de 0x13D61C.
+136720-0	0x13D624	0x13D628	instrucao_remontada	Continuação de 0x13D620.
+136720-0	0x13D628	0x13D62C	instrucao_remontada	Continuação de 0x13D624.
+136720-0	0x13D62C	0x13D630	instrucao_remontada	Continuação de 0x13D628.
+136720-0	0x13D738	0x13D73C	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13D73C	0x13D740	instrucao_remontada	Continuação de 0x13D738.
+136720-0	0x13D740	0x13D744	instrucao_remontada	Continuação de 0x13D73C.
+136720-0	0x13D744	0x13D748	instrucao_remontada	Continuação de 0x13D740.
+136720-0	0x13D748	0x13D74C	instrucao_remontada	Continuação de 0x13D744.
+136720-0	0x13D74C	0x13D750	instrucao_remontada	Continuação de 0x13D748.
+136720-0	0x13D750	0x13D754	instrucao_remontada	Continuação de 0x13D74C.
+136720-0	0x13D754	0x13D758	instrucao_remontada	Continuação de 0x13D750.
+136720-0	0x13D758	0x13D75C	instrucao_remontada	Continuação de 0x13D754.
+136720-0	0x13D75C	0x13D760	instrucao_remontada	Continuação de 0x13D758.
+136720-0	0x13D760	0x13D764	instrucao_remontada	Continuação de 0x13D75C.
+136720-0	0x13D764	0x13D768	instrucao_remontada	Continuação de 0x13D760.
+136720-0	0x13D768	0x13D76C	instrucao_remontada	Continuação de 0x13D764.
+136720-0	0x13D76C	0x13D770	instrucao_remontada	Continuação de 0x13D768.
+136720-0	0x13D770	0x13D774	instrucao_remontada	Continuação de 0x13D76C.
+136720-0	0x13DAA0	0x13DAA4	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13DAA4	0x13DAA8	instrucao_remontada	Continuação de 0x13DAA0.
+136720-0	0x13DAA8	0x13DAAC	instrucao_remontada	Continuação de 0x13DAA4.
+136720-0	0x13DAAC	0x13DAB0	instrucao_remontada	Continuação de 0x13DAA8.
+136720-0	0x13DAB0	0x13DAB4	instrucao_remontada	Continuação de 0x13DAAC.
+136720-0	0x13DAB4	0x13DAB8	instrucao_remontada	Continuação de 0x13DAB0.
+136720-0	0x13DAB8	0x13DABC	instrucao_remontada	Continuação de 0x13DAB4.
+136720-0	0x13DABC	0x13DAC0	instrucao_remontada	Continuação de 0x13DAB8.
+136720-0	0x13DAC0	0x13DAC4	instrucao_remontada	Continuação de 0x13DABC.
+136720-0	0x13DAC4	0x13DAC8	instrucao_remontada	Continuação de 0x13DAC0.
+136720-0	0x13DAC8	0x13DACC	instrucao_remontada	Continuação de 0x13DAC4.
+136720-0	0x13DACC	0x13DAD0	instrucao_remontada	Continuação de 0x13DAC8.
+136720-0	0x13DAD0	0x13DAD4	instrucao_remontada	Continuação de 0x13DACC.
+136720-0	0x13DAD4	0x13DAD8	instrucao_remontada	Continuação de 0x13DAD0.
+136720-0	0x13DAD8	0x13DADC	instrucao_remontada	Continuação de 0x13DAD4.
+136720-0	0x13DADC	0x13DAE0	instrucao_remontada	Continuação de 0x13DAD8.
+136720-0	0x13DAE0	0x13DAE4	instrucao_remontada	Continuação de 0x13DADC.
+136720-0	0x13DCF0	0x13DCF4	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13DCF4	0x13DCF8	instrucao_remontada	Continuação de 0x13DCF0.
+136720-0	0x13DCF8	0x13DCFC	instrucao_remontada	Continuação de 0x13DCF4.
+136720-0	0x13DCFC	0x13DD00	instrucao_remontada	Continuação de 0x13DCF8.
+136720-0	0x13DD00	0x13DD04	instrucao_remontada	Continuação de 0x13DCFC.
+136720-0	0x13DD04	0x13DD08	instrucao_remontada	Continuação de 0x13DD00.
+136720-0	0x13DD08	0x13DD0C	instrucao_remontada	Continuação de 0x13DD04.
+136720-0	0x13DD0C	0x13DD10	instrucao_remontada	Continuação de 0x13DD08.
+136720-0	0x13DD10	0x13DD14	instrucao_remontada	Continuação de 0x13DD0C.
+136720-0	0x13DD14	0x13DD18	instrucao_remontada	Continuação de 0x13DD10.
+136720-0	0x13DD18	0x13DD1C	instrucao_remontada	Continuação de 0x13DD14.
+136720-0	0x13DD1C	0x13DD20	instrucao_remontada	Continuação de 0x13DD18.
+136720-0	0x13DD20	0x13DD24	instrucao_remontada	Continuação de 0x13DD1C.
+136720-0	0x13DD24	0x13DD28	instrucao_remontada	Continuação de 0x13DD20.
+136720-0	0x13DD28	0x13DD2C	instrucao_remontada	Continuação de 0x13DD24.
+136720-0	0x13DD2C	0x13DD30	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x13E5D4	0x13E5D8	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x13E92C	0x13E930	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallOSTrapUniversalProc por glue 0x13D598 e fixup TOC dados+0x2A04 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13E930	0x13E934	instrucao_remontada	Continuação de 0x13E92C.
+136720-0	0x13E934	0x13E938	instrucao_remontada	Continuação de 0x13E930.
+136720-0	0x13E938	0x13E93C	instrucao_remontada	Continuação de 0x13E934.
+136720-0	0x13E93C	0x13E940	instrucao_remontada	Continuação de 0x13E938.
+136720-0	0x13E940	0x13E944	instrucao_remontada	Continuação de 0x13E93C.
+136720-0	0x13E944	0x13E948	instrucao_remontada	Continuação de 0x13E940.
+136720-0	0x13E948	0x13E94C	instrucao_remontada	Continuação de 0x13E944.
+136720-0	0x13E94C	0x13E950	instrucao_remontada	Continuação de 0x13E948.
+136720-0	0x13E950	0x13E954	instrucao_remontada	Continuação de 0x13E94C.
+136720-0	0x13E954	0x13E958	instrucao_remontada	Continuação de 0x13E950.
+136720-0	0x13E958	0x13E95C	instrucao_remontada	Continuação de 0x13E954.
+136720-0	0x13E95C	0x13E960	instrucao_remontada	Continuação de 0x13E958.
+136720-0	0x13E960	0x13E964	instrucao_remontada	Continuação de 0x13E95C.
+136720-0	0x13E964	0x13E968	instrucao_remontada	Continuação de 0x13E960.
+136720-0	0x13E968	0x13E96C	instrucao_remontada	Continuação de 0x13E964.
+136720-0	0x13E96C	0x13E970	instrucao_remontada	Continuação de 0x13E968.
+136720-0	0x13E970	0x13E974	instrucao_remontada	Continuação de 0x13E96C.
+136720-0	0x13F3A0	0x13F3A4	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13F3A4	0x13F3A8	instrucao_remontada	Continuação de 0x13F3A0.
+136720-0	0x13F3A8	0x13F3AC	instrucao_remontada	Continuação de 0x13F3A4.
+136720-0	0x13F3AC	0x13F3B0	instrucao_remontada	Continuação de 0x13F3A8.
+136720-0	0x13F3B0	0x13F3B4	instrucao_remontada	Continuação de 0x13F3AC.
+136720-0	0x13F3B4	0x13F3B8	instrucao_remontada	Continuação de 0x13F3B0.
+136720-0	0x13F3B8	0x13F3BC	instrucao_remontada	Continuação de 0x13F3B4.
+136720-0	0x13F3BC	0x13F3C0	instrucao_remontada	Continuação de 0x13F3B8.
+136720-0	0x13F3C0	0x13F3C4	instrucao_remontada	Continuação de 0x13F3BC.
+136720-0	0x13F3C4	0x13F3C8	instrucao_remontada	Continuação de 0x13F3C0.
+136720-0	0x13F3C8	0x13F3CC	instrucao_remontada	Continuação de 0x13F3C4.
+136720-0	0x13F3CC	0x13F3D0	instrucao_remontada	Continuação de 0x13F3C8.
+136720-0	0x13F3D0	0x13F3D4	instrucao_remontada	Continuação de 0x13F3CC.
+136720-0	0x13F3D4	0x13F3D8	instrucao_remontada	Continuação de 0x13F3D0.
+136720-0	0x13F3D8	0x13F3DC	instrucao_remontada	Continuação de 0x13F3D4.
+136720-0	0x13F3DC	0x13F3E0	instrucao_remontada	Continuação de 0x13F3D8.
+136720-0	0x13F3E0	0x13F3E4	instrucao_remontada	Continuação de 0x13F3DC.
+136720-0	0x13F3E4	0x13F3E8	instrucao_remontada	Continuação de 0x13F3E0.
+136720-0	0x13F3E8	0x13F3EC	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13F3EC	0x13F3F0	instrucao_remontada	Continuação de 0x13F3E8.
+136720-0	0x13F3F0	0x13F3F4	instrucao_remontada	Continuação de 0x13F3EC.
+136720-0	0x13F3F4	0x13F3F8	instrucao_remontada	Continuação de 0x13F3F0.
+136720-0	0x13F3F8	0x13F3FC	instrucao_remontada	Continuação de 0x13F3F4.
+136720-0	0x13F3FC	0x13F400	instrucao_remontada	Continuação de 0x13F3F8.
+136720-0	0x13F400	0x13F404	instrucao_remontada	Continuação de 0x13F3FC.
+136720-0	0x13F404	0x13F408	instrucao_remontada	Continuação de 0x13F400.
+136720-0	0x13F408	0x13F40C	instrucao_remontada	Continuação de 0x13F404.
+136720-0	0x13F40C	0x13F410	instrucao_remontada	Continuação de 0x13F408.
+136720-0	0x13F410	0x13F414	instrucao_remontada	Continuação de 0x13F40C.
+136720-0	0x13F414	0x13F418	instrucao_remontada	Continuação de 0x13F410.
+136720-0	0x13F418	0x13F41C	instrucao_remontada	Continuação de 0x13F414.
+136720-0	0x13F41C	0x13F420	instrucao_remontada	Continuação de 0x13F418.
+136720-0	0x13F420	0x13F424	instrucao_remontada	Continuação de 0x13F41C.
+136720-0	0x13F424	0x13F428	instrucao_remontada	Continuação de 0x13F420.
+136720-0	0x13F428	0x13F42C	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13F42C	0x13F430	instrucao_remontada	Continuação de 0x13F428.
+136720-0	0x13F430	0x13F434	instrucao_remontada	Continuação de 0x13F42C.
+136720-0	0x13F434	0x13F438	instrucao_remontada	Continuação de 0x13F430.
+136720-0	0x13F438	0x13F43C	instrucao_remontada	Continuação de 0x13F434.
+136720-0	0x13F43C	0x13F440	instrucao_remontada	Continuação de 0x13F438.
+136720-0	0x13F440	0x13F444	instrucao_remontada	Continuação de 0x13F43C.
+136720-0	0x13F444	0x13F448	instrucao_remontada	Continuação de 0x13F440.
+136720-0	0x13F448	0x13F44C	instrucao_remontada	Continuação de 0x13F444.
+136720-0	0x13F44C	0x13F450	instrucao_remontada	Continuação de 0x13F448.
+136720-0	0x13F450	0x13F454	instrucao_remontada	Continuação de 0x13F44C.
+136720-0	0x13F454	0x13F458	instrucao_remontada	Continuação de 0x13F450.
+136720-0	0x13F458	0x13F45C	instrucao_remontada	Continuação de 0x13F454.
+136720-0	0x13F45C	0x13F460	instrucao_remontada	Continuação de 0x13F458.
+136720-0	0x13F460	0x13F464	instrucao_remontada	Continuação de 0x13F45C.
+136720-0	0x13F8F0	0x13F8F4	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13F8F4	0x13F8F8	instrucao_remontada	Continuação de 0x13F8F0.
+136720-0	0x13F8F8	0x13F8FC	instrucao_remontada	Continuação de 0x13F8F4.
+136720-0	0x13F8FC	0x13F900	instrucao_remontada	Continuação de 0x13F8F8.
+136720-0	0x13F900	0x13F904	instrucao_remontada	Continuação de 0x13F8FC.
+136720-0	0x13F904	0x13F908	instrucao_remontada	Continuação de 0x13F900.
+136720-0	0x13F908	0x13F90C	instrucao_remontada	Continuação de 0x13F904.
+136720-0	0x13F90C	0x13F910	instrucao_remontada	Continuação de 0x13F908.
+136720-0	0x13F910	0x13F914	instrucao_remontada	Continuação de 0x13F90C.
+136720-0	0x13F914	0x13F918	instrucao_remontada	Continuação de 0x13F910.
+136720-0	0x13F918	0x13F91C	instrucao_remontada	Continuação de 0x13F914.
+136720-0	0x13F91C	0x13F920	instrucao_remontada	Continuação de 0x13F918.
+136720-0	0x13F920	0x13F924	instrucao_remontada	Continuação de 0x13F91C.
+136720-0	0x13F924	0x13F928	instrucao_remontada	Continuação de 0x13F920.
+136720-0	0x13F928	0x13F92C	instrucao_remontada	Continuação de 0x13F924.
+136720-0	0x13F92C	0x13F930	instrucao_remontada	Continuação de 0x13F928.
+136720-0	0x13F930	0x13F934	instrucao_remontada	Continuação de 0x13F92C.
+136720-0	0x13F934	0x13F938	instrucao_remontada	Continuação de 0x13F930.
+136720-0	0x13F938	0x13F93C	instrucao_remontada	Continuação de 0x13F934.
+136720-0	0x13F93C	0x13F940	instrucao_remontada	Continuação de 0x13F938.
+136720-0	0x13F940	0x13F944	instrucao_remontada	Continuação de 0x13F93C.
+136720-0	0x13F944	0x13F948	instrucao_remontada	Invólucro com prólogo MFLR, quadro de 64 bytes e epílogo BLR. Importação MixedMode:CallUniversalProc por glue 0x13D438 e fixup TOC dados+0x2A00 (mapa pef_import_calls.tsv). Chamador externo em aberto.
+136720-0	0x13F948	0x13F94C	instrucao_remontada	Continuação de 0x13F944.
+136720-0	0x13F94C	0x13F950	instrucao_remontada	Continuação de 0x13F948.
+136720-0	0x13F950	0x13F954	instrucao_remontada	Continuação de 0x13F94C.
+136720-0	0x13F954	0x13F958	instrucao_remontada	Continuação de 0x13F950.
+136720-0	0x13F958	0x13F95C	instrucao_remontada	Continuação de 0x13F954.
+136720-0	0x13F95C	0x13F960	instrucao_remontada	Continuação de 0x13F958.
+136720-0	0x13F960	0x13F964	instrucao_remontada	Continuação de 0x13F95C.
+136720-0	0x13F964	0x13F968	instrucao_remontada	Continuação de 0x13F960.
+136720-0	0x13F968	0x13F96C	instrucao_remontada	Continuação de 0x13F964.
+136720-0	0x13F96C	0x13F970	instrucao_remontada	Continuação de 0x13F968.
+136720-0	0x13F970	0x13F974	instrucao_remontada	Continuação de 0x13F96C.
+136720-0	0x13F974	0x13F978	instrucao_remontada	Continuação de 0x13F970.
+136720-0	0x13F978	0x13F97C	instrucao_remontada	Continuação de 0x13F974.
+136720-0	0x13F97C	0x13F980	instrucao_remontada	Continuação de 0x13F978.
+136720-0	0x13F980	0x13F984	instrucao_remontada	Continuação de 0x13F97C.
+136720-0	0x13F984	0x13F988	instrucao_remontada	Continuação de 0x13F980.
+136720-0	0x13F9C4	0x13F9C8	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x1402DC	0x1402E0	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x140384	0x140388	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x141F94	0x141F98	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+136720-0	0x14211C	0x142120	palavra_zero	Palavra zero após BLR e antes do bloco seguinte, uso e xrefs em aberto.
+18ff10-0	0x190164	0x190168	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x190174	0x190178	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x190184	0x190188	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x190194	0x190198	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x1901A4	0x1901A8	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x1901B4	0x1901B8	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x1901C4	0x1901C8	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+18ff10-0	0x190284	0x190288	instrucao_remontada	Desvio para 0x1902A8 dentro de laço delimitado por CTR; antecessor direto em aberto.
+18ff10-0	0x1903F4	0x1903F8	instrucao_remontada	BLR após desvio de cauda; entrada local em aberto.
+245ba0-0	0x246EB0	0x246EBC	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246EBC	0x246EC8	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246EC8	0x246ED4	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246ED4	0x246EE0	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246EE0	0x246EEC	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246EEC	0x246EF8	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246EF8	0x246F04	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246F04	0x246F10	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246F10	0x246F1C	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246F1C	0x246F28	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246F28	0x246F34	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.
+245ba0-0	0x246F34	0x246F40	faixa_de_funcao	Registro com deslocamento na seção, comprimento em bytes com bit 31 ativo e campo de controle; limites ordenados não sobrepostos.

@@ -1,0 +1,9 @@
+resource	start	width	height	row_bytes	load	consumer	copy_mode	symbol	evidence
+0	0x076C9E	8	8	1	0x076BB4/0x076BD8	0x076BB8/0x076BDC		PC_076C9E	FillRect recebe Pattern de oito bytes, MSB primeiro
+0	0x076DD0	16	16	2	0x076C00	0x07706C	0	PC_076DD0	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0	0x076DF0	16	16	2	0x076CD0	0x07706C	2	WDEF0TitleBitmap_076DF0	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0	0x076E10	16	16	2	0x076BEC	0x07706C	0	WDEF0TitleBitmap_076E10	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0	0x076E30	16	16	2	0x076CE6	0x07706C	2	PC_076E30	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+0	0x07710A	16	16	2	0x0770BA	0x07706C	0	PC_07710A	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+1	0x077616	16	16	2	0x07736C	0x07741A	0 ou 4	PC_077616	CopyBits com rowBytes 2 e bounds (0,0,16,16)
+1	0x077636	16	16	2	0x0773C0/0x0773C4	0x07741A	2	WDEF1TitleBitmap_077636	CopyBits com rowBytes 2 e bounds (0,0,16,16)

@@ -1,0 +1,7 @@
+instruction	destination	decoded_operand	status
+0x009736	0x009736	selector state-save via MOVEC save sequence, SR and MOVEM frame matched by restore; exact G3 at 0x006E42	novo destino
+0x00978E	0x00979A	beq.b $979a	novo destino
+0x009798	0x0097B4	bne.b $97b4	novo destino
+0x0097B2	0x0097B2	bra.b $97b2	novo destino
+0x0097C2	0x0097C2	selector state-restore via MOVEM and MOVEC restore until RTS; exact G3 at 0x006ECE	novo destino
+0x009806	0x009806	selector next-routine via stack save and state use follows prior RTS; exact G3 at 0x006F12	novo destino

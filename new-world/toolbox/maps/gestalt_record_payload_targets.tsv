@@ -1,0 +1,39 @@
+selector	entry	target	dispatcher
+mach	0x05976C	0x0593AE	JSR (A0) em $0596AC
+fpu 	0x059778	0x0593C6	JSR (A0) em $0596AC
+mmu 	0x059784	0x05940E	JSR (A0) em $0596AC
+lram	0x059790	0x05937E	JSR (A0) em $0596AC
+ram 	0x05979C	0x059370	JSR (A0) em $0596AC
+pgsz	0x0597A8	0x059070	Endereço passado ao subprograma em $059E8E
+tabl	0x0597B4	0x0590E2	Endereço passado ao subprograma em $059E8E
+sysv	0x0597CC	0x058F64	Endereço passado ao subprograma em $059E8E
+proc	0x0597D8	0x058F8E	JSR (A0) em $0596AC
+kbd 	0x0597E4	0x05902A	Endereço passado ao subprograma em $059E8E
+atlk	0x0597F0	0x0590C0	Endereço passado ao subprograma em $059E8E
+qd  	0x0597FC	0x0590B0	Endereço passado ao subprograma em $059E8E
+rom 	0x059808	0x0590A6	JSR (A0) em $0596AC
+powr	0x059820	0x059118	Endereço passado ao subprograma em $059E8E
+romv	0x05982C	0x058F6E	JSR (A0) em $0596AC
+hdwr	0x059844	0x0592B8	Endereço passado ao subprograma em $059E8E
+sltc	0x059850	0x05929A	Endereço passado ao subprograma em $059E8E
+tmgr	0x05985C	0x05915A	Endereço passado ao subprograma em $059E8E
+addr	0x059868	0x059146	JSR (A0) em $0596AC
+a/ux	0x059874	0x058F7A	Endereço passado ao subprograma em $059E8E
+lmem	0x059880	0x059080	JSR (A0) em $0596AC
+misc	0x05988C	0x059060	Endereço passado ao subprograma em $059E8E
+shal	0x0598A4	0x059214	Endereço passado ao subprograma em $059E8E
+opfw	0x0598B0	0x059248	Endereço passado ao subprograma em $059E8E
+nreg	0x0598BC	0x05925A	Endereço passado ao subprograma em $059E8E
+ser 	0x0598E0	0x05922C	Endereço passado ao subprograma em $059E8E
+scri	0x05991C	0x081A9E	Endereço passado ao subprograma em $059E8E
+scr#	0x059928	0x081A9E	Endereço passado ao subprograma em $059E8E
+snd 	0x059934	0x058CF8	Endereço passado ao subprograma em $059E8E
+snhw	0x059940	0x0591A6	JSR (A0) em $0596AC
+cput	0x05994C	0x058F98	JSR (A0) em $0596AC
+cpuf	0x059958	0x058FAC	JSR (A0) em $0596EC
+ppcf	0x059964	0x059008	JSR (A0) em $0596AC
+idsp	0x059A0C	0x05932C	Endereço passado ao subprograma em $059E8E
+bclk	0x059A18	0x059354	JSR (A0) em $0596EC
+pclk	0x059A24	0x059362	JSR (A0) em $0596EC
+serh	0x059A30	0x0591D0	JSR (A0) em $0596AC
+flpy	0x059A3C	0x059188	JSR (A0) em $0596AC

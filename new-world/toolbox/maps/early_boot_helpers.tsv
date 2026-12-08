@@ -1,0 +1,16 @@
+start	end_exclusive	classification	evidence
+0x000470	0x000476	instrucao_remontada	BSR em $000166; D7 começa em 2 e JMP indexado usa base $000474 para chegar a $000478
+0x000476	0x000478	instrucao_remontada	destino do mesmo JMP se o índice efetivo for 1; BRA a $0004AA, execução desse caso em aberto
+0x0004AA	0x0004BE	instrucao_remontada	alvo do BRA em $000476; prepara quadro sintético e mede SP após RTE
+0x000740	0x00074A	instrucao_remontada	BSR em $000190; preenche longwords de A0 até A1 com $FFFFFFFF
+0x00074A	0x000774	instrucao_remontada	BSR em $00026A; testa $240B e retorna endereço em A0
+0x000774	0x000784	instrucao_remontada	BSR em $000162; toma o retorno da pilha antiga e calcula deslocamento para SP
+0x000784	0x00078C	instrucao_codificada	MULU.L imediato; GNU as emite extensão $7000 em vez de $7007
+0x00078C	0x00079C	instrucao_remontada	ramos convergem em $000794; instala novo SP e empilha retorno
+0x0007C4	0x0007C8	instrucao_remontada	chamada em $000266; carrega bloco de parâmetros em A0 para InitZone
+0x000810	0x00081E	estrutura	InitZone $A019 em $0007C8; leitor em $039F38 consome longwords nos offsets 0, 4 e 10 e word no offset 8
+0x000872	0x00087C	instrucao_remontada	chamada em $00023E; copia longword de [$0DDC]-24 a $1EF0
+0x00088C	0x000890	instrucao_remontada	chamada em $00024A; endereço base da Toolbox publicado em $02AE
+0x0008A6	0x0008A8	instrucao_remontada	continuação de $00089E; inicializa D0 usado em três escritas em RAM
+0x0008C6	0x0008CA	instrucao_remontada	continuação de $0008C0; soma PC à constante em A0 e entrega a $000730
+0x0009BC	0x0009C4	estrutura	dois longwords copiados em $0009B6–$0009B8 para +20 e +24 da estrutura alocada e publicada em $0D6A por $00099A–$00099C

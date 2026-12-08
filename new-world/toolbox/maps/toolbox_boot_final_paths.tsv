@@ -1,0 +1,233 @@
+start	end_exclusive	classification	evidence
+0x000DA2	0x000DA6	instrucao_sem_entrada_confirmada	BSR para $001102 antes do epílogo em $000DA6. G3 $000D80 tem sequência idêntica, mas o BRA anterior pula esta chamada.
+0x001334	0x00133A	instrucao_sem_entrada_confirmada	BSET #7 em $240A seguido de RTS. Stub funcional delimitado entre RTS e zeros, sem chamador encontrado.
+0x00133A	0x00133C	instrucao_sem_entrada_confirmada	BSET #7 em $240A seguido de RTS. Stub funcional delimitado entre RTS e zeros, sem chamador encontrado.
+0x00133C	0x001340	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x0029F8	0x0029FC	instrucao_sem_entrada_confirmada	BSR para $002BE8 antes de continuar no BSR.L de $0029FC. BRA anterior pula este caminho e não há entrada confirmada.
+0x002D90	0x002D94	instrucao_remontada	BSR.W em $002E26 comprova entrada.
+0x002D94	0x002D98	instrucao_remontada	BSR.W em $002E26 comprova entrada.
+0x002E4A	0x002E4E	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E4E	0x002E50	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E50	0x002E54	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E54	0x002E56	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E56	0x002E58	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E58	0x002E5A	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E5A	0x002E5C	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002E5C	0x002E5E	instrucao_remontada	LEA em $0029EA disponibiliza o endereço desta rotina, com teste de correspondência e dois retornos.
+0x002F18	0x002F1A	instrucao_remontada	Queda do LEA de restauração de pilha em $002F14. Os dois bytes RTS estavam separados em .byte e .fill.
+0x005286	0x005290	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x005290	0x005296	instrucao_remontada	LEA em $005136 materializa o endereço do veneer.
+0x005296	0x0052A0	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x005404	0x005408	instrucao_remontada	LEA em $0053FA aponta à continuação e a rotina auxiliar transfere controle por registrador.
+0x005408	0x00540E	instrucao_remontada	LEA em $0053FA aponta à continuação e a rotina auxiliar transfere controle por registrador.
+0x005414	0x005424	dados_estruturados	LEA em $005368 grava ponteiro no bloco +$1C, seguido por A004 com subcomando 3 em $00537E. Uso do conteúdo interno ainda desconhecido.
+0x0055FE	0x005600	preenchimento	NOP entre BRA incondicional e a próxima rotina.
+0x0056C6	0x0056D0	dados_estruturados	Cinco palavras alinhadas entre RTS e próxima rotina. Mesma sequência e posição relativa na Quadra $0027E6 e G3 $003196. Leitor e semântica em aberto.
+0x0081B4	0x0081BC	dados_estruturados	Par tipo 3 e tamanho 16 idêntico ao formato do relocador PMgr. Segue ao limite exato da tabela tipo 1 anterior. Nenhuma referência ativa a este possível cabeçalho demonstrada.
+0x008496	0x0084A6	instrucao_remontada	Queda do MOVEA em $008490. São duas operações MOVE e NOP entre elas. A falsa Line-F $FEE0 era parte do endereço imediato, e a falsa ORI.L resultava de início deslocado.
+0x00881A	0x00881E	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x00881E	0x008822	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008822	0x008824	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008824	0x008828	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008828	0x00882C	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x00882C	0x008832	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008832	0x008836	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008836	0x008840	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008840	0x008842	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008842	0x008846	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008846	0x00884A	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x00884A	0x00884C	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x00884C	0x008850	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008850	0x008854	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x008854	0x00885A	instrucao_sem_entrada_confirmada	Dois prólogos em $00881A/$008842 preparam estado e parâmetros e seguem para o corpo compartilhado até JMP (A1). Entradas externas não aparecem nas tabelas PMgr reconhecidas.
+0x0088BA	0x0088BE	instrucao_sem_entrada_confirmada	Prólogo MOVEM que prepara parâmetros para o PMGROP já remontado após $0088C2. Entrada externa dessa variante em aberto.
+0x0088BE	0x0088C2	instrucao_sem_entrada_confirmada	Prólogo MOVEM que prepara parâmetros para o PMGROP já remontado após $0088C2. Entrada externa dessa variante em aberto.
+0x008A36	0x008A3A	instrucao_remontada	Registro relativo $0083D6 da tabela tipo 1 $0083C6 sob descritor PMgr $0081D2.
+0x008A3A	0x008A3E	instrucao_remontada	Registro relativo $0083D6 da tabela tipo 1 $0083C6 sob descritor PMgr $0081D2.
+0x008B98	0x008B9C	instrucao_sem_entrada_confirmada	Dois testes de seletor, desvios de caso e retorno -50. Entrada externa em aberto.
+0x008B9C	0x008B9E	instrucao_sem_entrada_confirmada	Dois testes de seletor, desvios de caso e retorno -50. Entrada externa em aberto.
+0x008B9E	0x008BA2	instrucao_sem_entrada_confirmada	Dois testes de seletor, desvios de caso e retorno -50. Entrada externa em aberto.
+0x008BA2	0x008BA6	instrucao_sem_entrada_confirmada	Dois testes de seletor, desvios de caso e retorno -50. Entrada externa em aberto.
+0x008BA6	0x008BA8	instrucao_sem_entrada_confirmada	Dois testes de seletor, desvios de caso e retorno -50. Entrada externa em aberto.
+0x008E78	0x008E82	instrucao_sem_entrada_confirmada	Prólogo de cálculo que lê ponteiro indireto e segue para divisão em $008E82. JMP anterior não dá queda e ingresso em aberto.
+0x008E9C	0x008EA4	instrucao_sem_entrada_confirmada	G3 $0066D2 confirma MOVE.B absoluto antes de JMP (A1). Entrada externa em aberto.
+0x008F0A	0x008F14	instrucao_sem_entrada_confirmada	G3 $00672A confirma o prólogo de leitura e cálculo. Ingresso após JMP anterior não demonstrado.
+0x008FF6	0x008FF8	zeros	Alinhamento entre JMP e cabeçalho do descritor PMgr.
+0x00920C	0x009212	instrucao_remontada	Registro $0082DE da tabela $0082DA sob descritor PMgr $0081D2.
+0x00926C	0x009274	instrucao_remontada	Registro $008148 da tabela $008140 sob descritor PMgr $008038.
+0x0092B6	0x0092BC	instrucao_remontada	Registro $0082E2 da tabela $0082DA sob descritor PMgr $0081D2.
+0x00961A	0x009622	instrucao_remontada	BEQ $009616 e queda do MOVEQ em $009618.
+0x0098BE	0x0098C2	instrucao_sem_entrada_confirmada	G3 $006FCA confirma a leitura de $0DD8 antes de ADDA.L e da continuação conhecida. Entrada externa em aberto.
+0x0098DC	0x0098DE	instrucao_remontada	Registro $00831E da tabela $00830A sob descritor PMgr $0081D2.
+0x0098DE	0x0098E2	instrucao_remontada	Registro $00831E da tabela $00830A sob descritor PMgr $0081D2.
+0x0098E2	0x0098E4	instrucao_remontada	Registro $00831E da tabela $00830A sob descritor PMgr $0081D2.
+0x0098E4	0x0098EA	instrucao_sem_entrada_confirmada	Caminho de teste de flag em $0B22 após JMP terminal de $0098E2. Ingresso externo em aberto.
+0x0099E8	0x0099EE	instrucao_remontada	Registro $00832E da tabela $00830A sob descritor PMgr $0081D2.
+0x0099EE	0x0099F0	trap_line_f	Registro $00832E da tabela $00830A sob descritor PMgr $0081D2.
+0x009B5C	0x009B5E	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B5E	0x009B62	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B62	0x009B64	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B64	0x009B68	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B68	0x009B6C	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B6C	0x009B70	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009B70	0x009B72	instrucao_remontada	Registros $00830E e $00830A da tabela $00830A dão as duas entradas $009B5C/$009B64.
+0x009CE2	0x009CE4	instrucao_remontada	Registro $008356 da tabela $008346 sob descritor PMgr $0081D2.
+0x009CE4	0x009CE8	instrucao_remontada	Registro $008356 da tabela $008346 sob descritor PMgr $0081D2.
+0x009CE8	0x009CEA	instrucao_remontada	Registro $008356 da tabela $008346 sob descritor PMgr $0081D2.
+0x009CEA	0x009CEE	instrucao_sem_entrada_confirmada	O vetor comprovado termina em JMP (A1) em $009CE8. Este prólogo de estado tem entrada externa em aberto.
+0x009CEE	0x009CF4	instrucao_sem_entrada_confirmada	O vetor comprovado termina em JMP (A1) em $009CE8. Este prólogo de estado tem entrada externa em aberto.
+0x009CF4	0x009CF6	instrucao_sem_entrada_confirmada	O vetor comprovado termina em JMP (A1) em $009CE8. Este prólogo de estado tem entrada externa em aberto.
+0x009CF6	0x009CF8	instrucao_sem_entrada_confirmada	O vetor comprovado termina em JMP (A1) em $009CE8. Este prólogo de estado tem entrada externa em aberto.
+0x009CF8	0x009CFA	instrucao_sem_entrada_confirmada	O vetor comprovado termina em JMP (A1) em $009CE8. Este prólogo de estado tem entrada externa em aberto.
+0x00A39C	0x00A3A2	instrucao_remontada	Queda após BEQ em $00A39A quando o callback do campo +$34 está presente.
+0x00A41A	0x00A41E	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A41E	0x00A422	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A422	0x00A426	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A426	0x00A428	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A428	0x00A42C	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A42C	0x00A42E	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A42E	0x00A430	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A430	0x00A434	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A434	0x00A436	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A436	0x00A438	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A438	0x00A43A	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A43A	0x00A43E	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A43E	0x00A440	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A440	0x00A444	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A444	0x00A448	instrucao_sem_entrada_confirmada	Dois blocos coerentes em $00A41A/$00A440. BEQ $00A41E encaminha a $00A6EA e BEQ $00A444 a $00A828. A origem de chamada de ambos segue em aberto.
+0x00A494	0x00A498	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A498	0x00A49C	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A49C	0x00A4A0	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4A0	0x00A4A4	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4A4	0x00A4A6	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4A6	0x00A4A8	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4A8	0x00A4AA	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4AA	0x00A4AC	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4AC	0x00A4AE	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A4AE	0x00A4B0	instrucao_sem_entrada_confirmada	Testa +$21F(A2), desvia à alternativa e, no caminho local, copia três palavras longas e retorna. Entrada externa em aberto.
+0x00A5F2	0x00A5F6	instrucao_sem_entrada_confirmada	BNE $00A5F6 aponta para $00A68A. Ingresso externo do bloco iniciando em $00A5F2 segue em aberto.
+0x00A5F6	0x00A5FA	instrucao_sem_entrada_confirmada	BNE $00A5F6 aponta para $00A68A. Ingresso externo do bloco iniciando em $00A5F2 segue em aberto.
+0x00A5FA	0x00A5FC	instrucao_sem_entrada_confirmada	BNE $00A5F6 aponta para $00A68A. Ingresso externo do bloco iniciando em $00A5F2 segue em aberto.
+0x00A622	0x00A626	instrucao_remontada	BTST imediato usa a palavra 0 em $00A624 e segue a EOR.B de $00A620, fornecendo condição ao BEQ.
+0x00A828	0x00A82A	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A82A	0x00A82C	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A82C	0x00A82E	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A82E	0x00A830	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A830	0x00A832	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A832	0x00A836	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A836	0x00A838	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A838	0x00A83A	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A83A	0x00A83E	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A83E	0x00A840	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A840	0x00A842	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A842	0x00A846	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A846	0x00A848	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A848	0x00A84A	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A84A	0x00A84C	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A84C	0x00A84E	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A84E	0x00A850	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A850	0x00A852	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A852	0x00A858	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A858	0x00A85A	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00A85A	0x00A85C	instrucao_sem_entrada_confirmada	Bloco chamado pela alternativa BEQ $00A444. PMGROP $6B e seleção aritmética confirmados. A origem externa de $00A440 está em aberto.
+0x00AA52	0x00AA56	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA56	0x00AA58	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA58	0x00AA5C	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA5C	0x00AA60	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA60	0x00AA62	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA62	0x00AA66	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA66	0x00AA6A	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA6A	0x00AA6C	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA6C	0x00AA6E	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA6E	0x00AA70	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA70	0x00AA72	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AA72	0x00AA74	instrucao_sem_entrada_confirmada	Prólogo testa bits de estado e continua no bloco PMgr em $00AA74. Não encontrei vetor ou chamador para o início.
+0x00AD68	0x00AD70	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x00AD70	0x00AD76	instrucao_sem_entrada_confirmada	Veneer BRA.L para $071000 antes de zeros. O destino é real, mas a entrada no veneer segue em aberto.
+0x00AD76	0x00AD80	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x00B538	0x00B53E	instrucao_sem_entrada_confirmada	JSR indireto via $06F4 seguido por teste de estado. G3 $007878 confirma a instrução. Entrada externa depois da tabela ADB em aberto.
+0x00B7F8	0x00B800	instrucao_sem_entrada_confirmada	Código de manipulação em campos +$2A0/+$2A1 da estrutura $02B6. Entrada externa deste prólogo continua em aberto.
+0x00B800	0x00B804	instrucao_sem_entrada_confirmada	Código de manipulação em campos +$2A0/+$2A1 da estrutura $02B6. Entrada externa deste prólogo continua em aberto.
+0x00B820	0x00B828	instrucao_remontada	Queda do MOVEQ em $00B81E.
+0x00B82A	0x00B82E	instrucao_remontada	Queda do ROR.W em $00B828.
+0x00B834	0x00B83C	instrucao_remontada	Queda do MOVEQ em $00B832.
+0x00B84C	0x00B856	instrucao_remontada	Queda da restauração de pilha em $00B848.
+0x00C026	0x00C028	instrucao_sem_entrada_confirmada	Sequência MOVEQ/MOVEL/RTS equivalente ao G3 $007B2E. JMP anterior termina outro caminho; entrada externa em aberto.
+0x00C028	0x00C02E	instrucao_sem_entrada_confirmada	Sequência MOVEQ/MOVEL/RTS equivalente ao G3 $007B2E. JMP anterior termina outro caminho; entrada externa em aberto.
+0x00CAAA	0x00CAAE	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAAE	0x00CAB0	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAB0	0x00CAB2	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAB2	0x00CAB4	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAB4	0x00CAB8	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAB8	0x00CABC	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CABC	0x00CAC2	instrucao_remontada	LEA $00CAA0/BRAL $00CAA4 registram retorno a $00CAAA. LEA interno $00CAB8 registra $00CAC2.
+0x00CAF0	0x00CAF2	instrucao_remontada	LEA $00CAE6/BRAL $00CAEA registram esta continuação.
+0x00CAF2	0x00CAF4	instrucao_remontada	LEA $00CAE6/BRAL $00CAEA registram esta continuação.
+0x00CCEC	0x00CCF0	instrucao_sem_entrada_confirmada	Prólogo MOVEM idêntico a G3 $0083FC e Quadra $08C426. Entrada externa em aberto.
+0x00CFE8	0x00CFEC	instrucao_sem_entrada_confirmada	G3 $008944 e Quadra $081790 confirmam a escrita anterior a $00CFEC. JMP anterior termina outro caminho.
+0x00D0DE	0x00D0E2	instrucao_sem_entrada_confirmada	Curto CLR.L seguido de RTS. O RTS anterior delimita outro bloco, entrada deste stub não encontrada.
+0x00D0E2	0x00D0E4	instrucao_sem_entrada_confirmada	Curto CLR.L seguido de RTS. O RTS anterior delimita outro bloco, entrada deste stub não encontrada.
+0x00D0E4	0x00D0EA	zeros	Preenchimento nulo fora do fluxo entre limites de rotinas ou estruturas.
+0x00D482	0x00D484	trap_line_a	Queda do MOVEQ em $00D480. Trap $A038, confirmado no G3.
+0x00D4B8	0x00D4BA	trap_line_a	Queda do LEA em $00D4B6. Trap $A05F, confirmado no G3.
+0x00D4E2	0x00D4E4	trap_line_a	Queda do LEA em $00D4E0. Trap $A05E, confirmado no G3.
+0x00D4E8	0x00D4EA	trap_line_a	Queda do MOVEA em $00D4E6. Trap $A05F, confirmado no G3.
+0x00D708	0x00D70A	trap_line_a	LEA em $00D69C aponta ao trap A800 que cai no RTS de $00D70A. LEAs $00D6AA/$00D6F0 também apontam ao RTS.
+0x00D70A	0x00D70C	instrucao_remontada	LEA em $00D69C aponta ao trap A800 que cai no RTS de $00D70A. LEAs $00D6AA/$00D6F0 também apontam ao RTS.
+0x00D70C	0x00D710	dados_ou_codigo_indeterminado	Bytes 4D63 seguidos de dois zeros. O G3 corresponde, mas os três LEAs próximos atingem o trap e o RTS anteriores, não este fragmento. Bytes: 4d 63 00 00.
+0x00D89C	0x00D8A0	instrucao_sem_entrada_confirmada	G3 $0093AC confirma BSR antes de $00D8A0. O JMP anterior encerra outro caminho.
+0x00DAB4	0x00DAB8	instrucao_sem_entrada_confirmada	G3 $0095C4 e Quadra $0B6774 confirmam BTST e o BEQ seguinte. Entrada externa em aberto.
+0x00DAC4	0x00DAC8	instrucao_sem_entrada_confirmada	G3 $0095D4 e Quadra $0B6784 confirmam BTST e o BEQ seguinte. Entrada externa em aberto.
+0x00E162	0x00E166	instrucao_remontada	ORI.B #$F em D0 após LSL.B de quatro bits, confirmada pelo G3 $009C72. Os dois pares de bytes antes apareciam separados.
+0x00E308	0x00E30A	instrucao_remontada	PEA $00E2BC/$00E2E8 empilham este callback de sinalização e RTS.
+0x00E30A	0x00E30C	instrucao_remontada	PEA $00E2BC/$00E2E8 empilham este callback de sinalização e RTS.
+0x00EB26	0x00EB2A	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB2A	0x00EB2C	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB2C	0x00EB32	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB32	0x00EB38	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB38	0x00EB3A	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB3A	0x00EB3C	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB3C	0x00EB40	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00EB40	0x00EB42	instrucao_remontada	LEA $00EB1C e BRA.L $00EB20 registram continuação $00EB26 via A5. Corpo usa o auxiliar $00ECAE.
+0x00F5C4	0x00F5CA	instrucao_remontada	LEA $00F5BA e BRA $00F5BE registram retorno $00F5C4 via A6.
+0x00FA22	0x00FA24	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA24	0x00FA26	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA26	0x00FA2A	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA2A	0x00FA30	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA30	0x00FA32	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA32	0x00FA34	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA34	0x00FA36	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA36	0x00FA38	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA38	0x00FA3A	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA3A	0x00FA40	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA40	0x00FA46	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA46	0x00FA48	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA48	0x00FA4E	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA4E	0x00FA50	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FA50	0x00FA56	instrucao_sem_entrada_confirmada	Prólogo constrói continuação em A6 por LEA $00FA26, BRA $00FA2A e retorno a $00FA30. Origem de chamada do bloco em aberto.
+0x00FE12	0x00FE14	trap_line_f	Opcode FC16 após passar A1 em D0. O dispatcher do emulador contém entrada FC16. G3 $00B9F2 tem a mesma palavra.
+0x00FE14	0x00FE16	instrucao_remontada	Queda após FC16, retorno zero antes do RTS.
+0x01032C	0x010330	instrucao_remontada	LEA $010322 e BRA $010326 selecionam esta continuação.
+0x01034A	0x01034C	instrucao_remontada	Base de salto PC-indexado em $010346. Com D3=0, salta diretamente ao ADDA.L. O contexto usa D3 como diferença de base no ramo de relocação.
+0x0103F0	0x010400	tabela	Quatro endereços candidatos para o vetor de erro de barramento. LEAs $010306/$01034C dão endereço após a tabela, e CMP.L -(A0) recua comparando espelhos até endereço igual ou zero.
+0x010400	0x010404	instrucao_remontada	LEAs $010306 e $01034C calculam o endereço cujo espelho é publicado no vetor de erro de barramento em $010318/$01035E.
+0x010404	0x010406	instrucao_remontada	LEAs $010306 e $01034C calculam o endereço cujo espelho é publicado no vetor de erro de barramento em $010318/$01035E.
+0x010406	0x010408	instrucao_remontada	LEAs $010306 e $01034C calculam o endereço cujo espelho é publicado no vetor de erro de barramento em $010318/$01035E.
+0x0106C4	0x0106C6	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106C6	0x0106CA	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106CA	0x0106CE	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106CE	0x0106D4	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106D4	0x0106D6	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106D6	0x0106DA	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106DA	0x0106E0	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x0106E0	0x0106E4	instrucao_sem_entrada_confirmada	BRA em $010854 aponta a este prólogo e o LEA local define a continuação $0106D4. A entrada externa de $010854 segue em aberto.
+0x010854	0x010858	instrucao_sem_entrada_confirmada	BRA.W aponta a $0106C4. JMP (A6) anterior termina outro caminho e a entrada externa segue em aberto.
+0x010B2A	0x010B30	instrucao_remontada	BNE.W $010ABA aponta para MOVE.L absoluto longo. Palavra final zero era extensão de endereço e segue em D0.
+0x0115AD	0x0115AE	dados_ou_codigo_indeterminado	Byte $70 isolado em região de zeros. Sem destino de fluxo ou leitor identificado. Bytes: 70.
+0x0115DD	0x0115E0	dados_ou_codigo_indeterminado	Três bytes $01,$00,$0A no fim do espaço anterior ao prólogo $0115E0. Sem leitor identificado. Bytes: 01 00 0a.
+0x012A4C	0x012A4E	dados_estruturados	Palavra nula entre os quatro offsets de estado e o prólogo seguinte. Fora dos seletores 0 a 3 comprovados.
+0x012A4E	0x012A50	instrucao_sem_entrada_confirmada	Inicialização de registradores antes de salvar SR. G3 $01130E confirma o trecho adjacente. Entrada externa em aberto.
+0x012A50	0x012A52	instrucao_sem_entrada_confirmada	Inicialização de registradores antes de salvar SR. G3 $01130E confirma o trecho adjacente. Entrada externa em aberto.
+0x012A52	0x012A54	instrucao_sem_entrada_confirmada	Inicialização de registradores antes de salvar SR. G3 $01130E confirma o trecho adjacente. Entrada externa em aberto.
+0x012A54	0x012A56	instrucao_sem_entrada_confirmada	Inicialização de registradores antes de salvar SR. G3 $01130E confirma o trecho adjacente. Entrada externa em aberto.
+0x012CB0	0x012CB6	instrucao_remontada	Queda após BEQ que testa a função opcional. Salto indireto pelo campo +$10(A0).

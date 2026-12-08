@@ -1,0 +1,339 @@
+start	end_exclusive	classification	evidence
+0x08D2B0	0x08D2B4	instrucao_remontada	fallthrough from 0x08d2ac
+0x08D304	0x08D30C	instrucao_remontada	fallthrough from 0x08d300
+0x08D332	0x08D336	instrucao_remontada	direct edge from 0x08d35e
+0x08D34A	0x08D34E	instrucao_remontada	fallthrough from 0x08d346
+0x08D374	0x08D378	instrucao_remontada	direct edge from 0x08d364
+0x08D37A	0x08D37E	instrucao_remontada	fallthrough from 0x08d378
+0x08D390	0x08D398	instrucao_remontada	fallthrough from 0x08d38c
+0x08D3BE	0x08D3C2	instrucao_remontada	fallthrough from 0x08d3bc
+0x08D3DC	0x08D3E4	instrucao_remontada	fallthrough from 0x08d3da
+0x08D408	0x08D40C	instrucao_remontada	fallthrough from 0x08d406
+0x08D46A	0x08D46E	instrucao_remontada	fallthrough from 0x08d468
+0x08D49A	0x08D49E	instrucao_remontada	direct edge from 0x08d46e
+0x08D534	0x08D53A	instrucao_remontada	fallthrough from 0x08d52e
+0x08D53A	0x08D540	instrucao_remontada	fallthrough from 0x08d534
+0x08D566	0x08D56C	instrucao_remontada	fallthrough from 0x08d562
+0x08D56E	0x08D574	instrucao_remontada	fallthrough from 0x08d56c
+0x08D576	0x08D57C	instrucao_remontada	fallthrough from 0x08d574
+0x08D57C	0x08D580	instrucao_remontada	fallthrough from 0x08d576
+0x08D58A	0x08D592	instrucao_remontada	fallthrough from 0x08d584
+0x08D598	0x08D59E	instrucao_remontada	fallthrough from 0x08d592
+0x08D59E	0x08D5A4	instrucao_remontada	fallthrough from 0x08d598
+0x08D5A4	0x08D5A6	instrucao_remontada	fallthrough from 0x08d59e
+0x08D5AE	0x08D5B4	instrucao_remontada	direct edge from 0x08d56c
+0x08D5B6	0x08D5BC	instrucao_remontada	fallthrough from 0x08d5b4
+0x08D5BE	0x08D5C4	instrucao_remontada	fallthrough from 0x08d5bc
+0x08D5C4	0x08D5C8	instrucao_remontada	fallthrough from 0x08d5be
+0x08D5D2	0x08D5DA	instrucao_remontada	fallthrough from 0x08d5cc
+0x08D5E6	0x08D5EC	instrucao_remontada	fallthrough from 0x08d5e0
+0x08D5EC	0x08D5F2	instrucao_remontada	fallthrough from 0x08d5e6
+0x08D5F2	0x08D5F4	instrucao_remontada	fallthrough from 0x08d5ec
+0x08D5FC	0x08D602	instrucao_remontada	direct edge from 0x08d5b4
+0x08D604	0x08D60A	instrucao_remontada	fallthrough from 0x08d602
+0x08D60A	0x08D60E	instrucao_remontada	fallthrough from 0x08d604
+0x08D618	0x08D620	instrucao_remontada	fallthrough from 0x08d612
+0x08D626	0x08D62C	instrucao_remontada	fallthrough from 0x08d620
+0x08D62C	0x08D632	instrucao_remontada	fallthrough from 0x08d626
+0x08D632	0x08D634	instrucao_remontada	fallthrough from 0x08d62c
+0x08D63E	0x08D644	instrucao_remontada	fallthrough from 0x08d638
+0x08D644	0x08D64A	instrucao_remontada	fallthrough from 0x08d63e
+0x08D6CC	0x08D6D2	instrucao_remontada	fallthrough from 0x08d6c6
+0x08D6D2	0x08D6D8	instrucao_remontada	fallthrough from 0x08d6cc
+0x08D6D8	0x08D6DA	instrucao_remontada	fallthrough from 0x08d6d2
+0x08D6E2	0x08D6E8	instrucao_remontada	direct edge from 0x08d6ac
+0x08D720	0x08D726	instrucao_remontada	fallthrough from 0x08d718
+0x08D726	0x08D72C	instrucao_remontada	fallthrough from 0x08d720
+0x08D72C	0x08D732	instrucao_remontada	fallthrough from 0x08d726
+0x08D732	0x08D734	instrucao_remontada	fallthrough from 0x08d72c
+0x08D7B4	0x08D7B8	instrucao_remontada	fallthrough from 0x08d7b2
+0x08D7C6	0x08D7CA	instrucao_remontada	fallthrough from 0x08d7c4
+0x08D7DC	0x08D7E0	instrucao_remontada	fallthrough from 0x08d7da
+0x08D812	0x08D816	instrucao_remontada	fallthrough from 0x08d80c
+0x08D828	0x08D82C	instrucao_remontada	fallthrough from 0x08d824
+0x08D84C	0x08D852	instrucao_remontada	direct edge from 0x08d840
+0x08D994	0x08D998	instrucao_remontada	fallthrough from 0x08d990
+0x08D9A0	0x08D9A6	instrucao_remontada	fallthrough from 0x08d99c
+0x08DA9A	0x08DA9E	instrucao_remontada	fallthrough from 0x08da94
+0x08DB72	0x08DB74	instrucao_remontada	fallthrough from 0x08db6e
+0x08DB80	0x08DB86	instrucao_remontada	direct edge from 0x08db7a
+0x08DB8C	0x08DB90	instrucao_remontada	fallthrough from 0x08db8a
+0x08DBD0	0x08DBD6	instrucao_remontada	direct edge from 0x08d580
+0x08DBEA	0x08DBEE	instrucao_remontada	fallthrough from 0x08dbe6
+0x08DBF2	0x08DBF8	instrucao_remontada	fallthrough from 0x08dbee
+0x08DBF8	0x08DBFE	instrucao_remontada	fallthrough from 0x08dbf2
+0x08DC02	0x08DC08	instrucao_remontada	fallthrough from 0x08dc00
+0x08DC0C	0x08DC12	instrucao_remontada	fallthrough from 0x08dc0a
+0x08DC16	0x08DC1C	instrucao_remontada	fallthrough from 0x08dc14
+0x08DC24	0x08DC2A	instrucao_remontada	fallthrough from 0x08dc20
+0x08DC30	0x08DC32	instrucao_remontada	fallthrough from 0x08dc2e
+0x08DC32	0x08DC38	instrucao_remontada	fallthrough from 0x08dc30
+0x08DC3C	0x08DC42	instrucao_remontada	fallthrough from 0x08dc38
+0x08DC42	0x08DC48	instrucao_remontada	fallthrough from 0x08dc3c
+0x08DC4A	0x08DC50	instrucao_remontada	fallthrough from 0x08dc48
+0x08DC54	0x08DC5A	instrucao_remontada	direct edge from 0x08dc48
+0x08DC7E	0x08DC80	instrucao_remontada	fallthrough from 0x08dc7c
+0x08DC80	0x08DC82	instrucao_remontada	fallthrough from 0x08dc7e
+0x08DCF8	0x08DCFA	instrucao_remontada	fallthrough from 0x08dcf6
+0x08DCFA	0x08DD00	instrucao_remontada	fallthrough from 0x08dcf8
+0x08DD04	0x08DD0A	instrucao_remontada	fallthrough from 0x08dd00
+0x08DD0A	0x08DD10	instrucao_remontada	fallthrough from 0x08dd04
+0x08DD12	0x08DD18	instrucao_remontada	fallthrough from 0x08dd10
+0x08DD1C	0x08DD22	instrucao_remontada	direct edge from 0x08dd10
+0x08DD22	0x08DD26	instrucao_remontada	fallthrough from 0x08dd1c
+0x08DD3A	0x08DD40	instrucao_remontada	fallthrough from 0x08dd36
+0x08DD40	0x08DD46	instrucao_remontada	fallthrough from 0x08dd3a
+0x08DD4C	0x08DD52	instrucao_remontada	fallthrough from 0x08dd48
+0x08DD6A	0x08DD72	instrucao_remontada	fallthrough from 0x08dd64
+0x08DE0E	0x08DE14	instrucao_remontada	fallthrough from 0x08de0a
+0x08DE72	0x08DE76	instrucao_remontada	fallthrough from 0x08de6c
+0x08DED0	0x08DED6	instrucao_remontada	fallthrough from 0x08decc
+0x08DED6	0x08DEDA	instrucao_remontada	fallthrough from 0x08ded0
+0x08DEDE	0x08DEE2	instrucao_remontada	fallthrough from 0x08dedc
+0x08DEE2	0x08DEE6	instrucao_remontada	fallthrough from 0x08dede
+0x08DEE8	0x08DEEE	instrucao_remontada	direct edge from 0x08de7c
+0x08DF0A	0x08DF0E	instrucao_remontada	fallthrough from 0x08df04
+0x08DF18	0x08DF1C	instrucao_remontada	fallthrough from 0x08df16
+0x08DF2C	0x08DF32	instrucao_remontada	fallthrough from 0x08df28
+0x08DF4A	0x08DF4E	instrucao_remontada	fallthrough from 0x08df46
+0x08DF4E	0x08DF52	instrucao_remontada	fallthrough from 0x08df4a
+0x08DF5A	0x08DF5C	instrucao_remontada	fallthrough from 0x08df56
+0x08DF7C	0x08DF80	instrucao_remontada	direct edge from 0x08dfe2
+0x08DF80	0x08DF82	instrucao_remontada	fallthrough from 0x08df7c
+0x08DF82	0x08DF88	instrucao_remontada	fallthrough from 0x08df80
+0x08DF88	0x08DF8E	instrucao_remontada	fallthrough from 0x08df82
+0x08DF8E	0x08DF92	instrucao_remontada	fallthrough from 0x08df88
+0x08DF92	0x08DF96	instrucao_remontada	fallthrough from 0x08df8e
+0x08DF96	0x08DF9C	instrucao_remontada	fallthrough from 0x08df92
+0x08DF9C	0x08DFA0	instrucao_remontada	fallthrough from 0x08df96
+0x08DFBC	0x08DFC0	instrucao_remontada	fallthrough from 0x08dfb8
+0x08DFC0	0x08DFC6	instrucao_remontada	direct edge from 0x08dfb6
+0x08DFC6	0x08DFCC	instrucao_remontada	fallthrough from 0x08dfc0
+0x08DFCC	0x08DFD2	instrucao_remontada	fallthrough from 0x08dfc6
+0x08DFD2	0x08DFD4	instrucao_remontada	fallthrough from 0x08dfcc
+0x08DFD4	0x08DFD8	instrucao_remontada	fallthrough from 0x08dfd2
+0x08DFD8	0x08DFDC	instrucao_remontada	direct edge from 0x08dfb0
+0x08DFDC	0x08DFDE	instrucao_remontada	fallthrough from 0x08dfd8
+0x08DFDE	0x08DFE2	instrucao_remontada	fallthrough from 0x08dfdc
+0x08DFE2	0x08DFE4	instrucao_remontada	fallthrough from 0x08dfde
+0x08E00C	0x08E00E	instrucao_remontada	fallthrough from 0x08e006
+0x08E00E	0x08E012	instrucao_remontada	direct edge from 0x08dfdc
+0x08E012	0x08E018	instrucao_remontada	fallthrough from 0x08e00e
+0x08E018	0x08E01A	instrucao_remontada	fallthrough from 0x08e012
+0x08E01A	0x08E01E	instrucao_remontada	fallthrough from 0x08e018
+0x08E01E	0x08E020	instrucao_remontada	fallthrough from 0x08e01a
+0x08E020	0x08E022	instrucao_remontada	fallthrough from 0x08e01e
+0x08E022	0x08E024	instrucao_remontada	fallthrough from 0x08e020
+0x08E024	0x08E028	instrucao_remontada	direct edge from 0x08e01e
+0x08E028	0x08E02C	instrucao_remontada	fallthrough from 0x08e024
+0x08E02C	0x08E02E	instrucao_remontada	fallthrough from 0x08e028
+0x08E02E	0x08E032	instrucao_remontada	fallthrough from 0x08e02c
+0x08E076	0x08E07A	instrucao_remontada	fallthrough from 0x08e06e
+0x08E07A	0x08E07E	instrucao_remontada	fallthrough from 0x08e076
+0x08E0C4	0x08E0CA	instrucao_remontada	fallthrough from 0x08e0be
+0x08E150	0x08E156	instrucao_remontada	fallthrough from 0x08e14e
+0x08E15A	0x08E160	instrucao_remontada	fallthrough from 0x08e156
+0x08E162	0x08E168	instrucao_remontada	fallthrough from 0x08e160
+0x08E174	0x08E178	instrucao_remontada	fallthrough from 0x08e170
+0x08E17A	0x08E180	instrucao_remontada	fallthrough from 0x08e178
+0x08E184	0x08E18A	instrucao_remontada	direct edge from 0x08e14e
+0x08E18A	0x08E190	instrucao_remontada	fallthrough from 0x08e184
+0x08E1BC	0x08E1C0	instrucao_remontada	fallthrough from 0x08e1ba
+0x08E1D4	0x08E1DA	instrucao_remontada	direct edge from 0x08e1b0
+0x08E1DE	0x08E1E4	instrucao_remontada	fallthrough from 0x08e1da
+0x08E244	0x08E24A	instrucao_remontada	direct edge from 0x08e19a
+0x08E24C	0x08E250	instrucao_remontada	fallthrough from 0x08e24a
+0x08E256	0x08E25C	instrucao_remontada	fallthrough from 0x08e254
+0x08E262	0x08E264	instrucao_remontada	fallthrough from 0x08e260
+0x08E264	0x08E26A	instrucao_remontada	fallthrough from 0x08e262
+0x08E26A	0x08E270	instrucao_remontada	fallthrough from 0x08e264
+0x08E2DC	0x08E2E0	instrucao_remontada	fallthrough from 0x08e2d8
+0x08E2E0	0x08E2E6	instrucao_remontada	fallthrough from 0x08e2dc
+0x08E30C	0x08E310	instrucao_remontada	fallthrough from 0x08e308
+0x08E33C	0x08E342	instrucao_remontada	direct edge from 0x08e330
+0x08E384	0x08E388	instrucao_remontada	direct edge from 0x08e36e
+0x08E394	0x08E398	instrucao_remontada	direct edge from 0x08e35c
+0x08E39C	0x08E3A2	instrucao_remontada	fallthrough from 0x08e398
+0x08E3A6	0x08E3AE	instrucao_remontada	fallthrough from 0x08e3a2
+0x08E3B6	0x08E3BA	instrucao_remontada	fallthrough from 0x08e3b2
+0x08E3C0	0x08E3C4	instrucao_remontada	fallthrough from 0x08e3be
+0x08E47C	0x08E480	instrucao_remontada	direct edge from 0x08e438
+0x08E484	0x08E48A	instrucao_remontada	fallthrough from 0x08e480
+0x08E4FE	0x08E506	instrucao_remontada	direct edge from 0x08e480
+0x08E55E	0x08E564	instrucao_remontada	fallthrough from 0x08e55c
+0x08E564	0x08E568	instrucao_remontada	fallthrough from 0x08e55e
+0x08E568	0x08E56C	instrucao_remontada	fallthrough from 0x08e564
+0x08E574	0x08E57A	instrucao_remontada	fallthrough from 0x08e572
+0x08E57A	0x08E57E	instrucao_remontada	fallthrough from 0x08e574
+0x08E57E	0x08E582	instrucao_remontada	fallthrough from 0x08e57a
+0x08E592	0x08E596	instrucao_remontada	fallthrough from 0x08e590
+0x08E598	0x08E59C	instrucao_remontada	fallthrough from 0x08e596
+0x08E5AA	0x08E5AE	instrucao_remontada	fallthrough from 0x08e5a6
+0x08E5F8	0x08E5FC	instrucao_remontada	direct edge from 0x08e5e6
+0x08E5FE	0x08E604	instrucao_remontada	fallthrough from 0x08e5fc
+0x08E61A	0x08E61E	instrucao_remontada	fallthrough from 0x08e618
+0x08E65E	0x08E662	instrucao_remontada	direct edge from 0x08e64c
+0x08E664	0x08E66A	instrucao_remontada	fallthrough from 0x08e662
+0x08E696	0x08E69A	instrucao_remontada	fallthrough from 0x08e694
+0x08E6A0	0x08E6A4	instrucao_remontada	fallthrough from 0x08e69e
+0x08E6A4	0x08E6A8	instrucao_remontada	fallthrough from 0x08e6a0
+0x08E6AC	0x08E6B0	instrucao_remontada	fallthrough from 0x08e6aa
+0x08E6B6	0x08E6BA	instrucao_remontada	fallthrough from 0x08e6b4
+0x08E6BC	0x08E6C0	instrucao_remontada	direct edge from 0x08e6b4
+0x08E6CE	0x08E6D4	instrucao_remontada	fallthrough from 0x08e6cc
+0x08E71C	0x08E722	instrucao_remontada	direct edge from 0x08d682
+0x08E72A	0x08E72E	instrucao_remontada	fallthrough from 0x08e726
+0x08E744	0x08E748	instrucao_remontada	fallthrough from 0x08e742
+0x08E756	0x08E75A	instrucao_remontada	direct edge from 0x08e734
+0x08E7B4	0x08E7B8	instrucao_remontada	fallthrough from 0x08e7b0
+0x08E7BC	0x08E7C0	instrucao_remontada	direct edge from 0x08e7ae
+0x08E8E2	0x08E8E8	instrucao_remontada	fallthrough from 0x08e8e0
+0x08E8F0	0x08E8F6	instrucao_remontada	fallthrough from 0x08e8ee
+0x08E8FC	0x08E900	instrucao_remontada	fallthrough from 0x08e8f8
+0x08E938	0x08E93E	instrucao_remontada	fallthrough from 0x08e934
+0x08E948	0x08E94E	instrucao_remontada	fallthrough from 0x08e946
+0x08E960	0x08E964	instrucao_remontada	fallthrough from 0x08e95a
+0x08E96C	0x08E970	instrucao_remontada	fallthrough from 0x08e968
+0x08E988	0x08E98C	instrucao_remontada	fallthrough from 0x08e986
+0x08E9CC	0x08E9D0	instrucao_remontada	fallthrough from 0x08e9ca
+0x08E9E0	0x08E9E4	instrucao_remontada	fallthrough from 0x08e9dc
+0x08E9E4	0x08E9E8	instrucao_remontada	fallthrough from 0x08e9e0
+0x08E9E8	0x08E9EC	instrucao_remontada	fallthrough from 0x08e9e4
+0x08E9F2	0x08E9F6	instrucao_remontada	fallthrough from 0x08e9ee
+0x08E9FA	0x08E9FE	instrucao_remontada	fallthrough from 0x08e9f6
+0x08EA0A	0x08EA10	instrucao_remontada	fallthrough from 0x08ea06
+0x08EA12	0x08EA18	instrucao_remontada	fallthrough from 0x08ea10
+0x08EA1A	0x08EA20	instrucao_remontada	fallthrough from 0x08ea18
+0x08EA2A	0x08EA30	instrucao_remontada	fallthrough from 0x08ea28
+0x08EA38	0x08EA3C	instrucao_remontada	fallthrough from 0x08ea36
+0x08EA44	0x08EA48	instrucao_remontada	fallthrough from 0x08ea42
+0x08EA52	0x08EA58	instrucao_remontada	fallthrough from 0x08ea4e
+0x08EA5A	0x08EA5E	instrucao_remontada	fallthrough from 0x08ea58
+0x08EA6E	0x08EA74	instrucao_remontada	direct edge from 0x08ea18
+0x08EA74	0x08EA7A	instrucao_remontada	fallthrough from 0x08ea6e
+0x08EA7C	0x08EA80	instrucao_remontada	fallthrough from 0x08ea7a
+0x08EA96	0x08EA9C	instrucao_remontada	fallthrough from 0x08ea92
+0x08EA9E	0x08EAA2	instrucao_remontada	fallthrough from 0x08ea9c
+0x08EAA4	0x08EAA8	instrucao_remontada	fallthrough from 0x08eaa2
+0x08EABE	0x08EAC4	instrucao_remontada	fallthrough from 0x08eaba
+0x08EAC6	0x08EACA	instrucao_remontada	fallthrough from 0x08eac4
+0x08EAD2	0x08EAD8	instrucao_remontada	fallthrough from 0x08eaca
+0x08EB1C	0x08EB20	instrucao_remontada	fallthrough from 0x08eb14
+0x08EB30	0x08EB34	instrucao_remontada	fallthrough from 0x08eb2a
+0x08EB3C	0x08EB40	instrucao_remontada	direct edge from 0x08eb24
+0x08EBA6	0x08EBAA	instrucao_remontada	fallthrough from 0x08eba4
+0x08EBC4	0x08EBC8	instrucao_remontada	fallthrough from 0x08ebc2
+0x08EBDC	0x08EBE2	instrucao_remontada	fallthrough from 0x08ebd4
+0x08EC0C	0x08EC12	instrucao_remontada	fallthrough from 0x08ec0a
+0x08EC14	0x08EC1A	instrucao_remontada	fallthrough from 0x08ec12
+0x08EC24	0x08EC2A	instrucao_remontada	fallthrough from 0x08ec22
+0x08EC3C	0x08EC40	instrucao_remontada	fallthrough from 0x08ec3a
+0x08EC40	0x08EC46	instrucao_remontada	direct edge from 0x08ec12
+0x08EC54	0x08EC58	instrucao_remontada	direct edge from 0x08ec48
+0x08EC6C	0x08EC74	instrucao_remontada	fallthrough from 0x08ec68
+0x08EC82	0x08EC8A	instrucao_remontada	fallthrough from 0x08ec7e
+0x08EC9C	0x08ECA0	instrucao_remontada	fallthrough from 0x08ec94
+0x08ECCC	0x08ECD4	instrucao_remontada	fallthrough from 0x08ecc6
+0x08ECE4	0x08ECEA	instrucao_remontada	direct edge from 0x08ec50
+0x08ECFC	0x08ED00	instrucao_remontada	fallthrough from 0x08ecf8
+0x08ED14	0x08ED18	instrucao_remontada	fallthrough from 0x08ed10
+0x08ED36	0x08ED3C	instrucao_remontada	fallthrough from 0x08ed34
+0x08ED3C	0x08ED42	instrucao_remontada	fallthrough from 0x08ed36
+0x08ED44	0x08ED4A	instrucao_remontada	fallthrough from 0x08ed42
+0x08ED4E	0x08ED54	instrucao_remontada	fallthrough from 0x08ed4a
+0x08ED5C	0x08ED62	instrucao_remontada	direct edge from 0x08ed34
+0x08ED62	0x08ED68	instrucao_remontada	fallthrough from 0x08ed5c
+0x08ED74	0x08ED7A	instrucao_remontada	fallthrough from 0x08ed70
+0x08EDCE	0x08EDD4	instrucao_remontada	fallthrough from 0x08edca
+0x08EDD4	0x08EDD8	instrucao_remontada	fallthrough from 0x08edce
+0x08EDD8	0x08EDDE	instrucao_remontada	fallthrough from 0x08edd4
+0x08EDEC	0x08EDF2	instrucao_remontada	fallthrough from 0x08ede8
+0x08EDF4	0x08EDFA	instrucao_remontada	fallthrough from 0x08edf2
+0x08EDFA	0x08EE00	instrucao_remontada	fallthrough from 0x08edf4
+0x08EE02	0x08EE08	instrucao_remontada	fallthrough from 0x08ee00
+0x08EE0C	0x08EE12	instrucao_remontada	fallthrough from 0x08ee08
+0x08EE18	0x08EE1E	instrucao_remontada	direct edge from 0x08edf2
+0x08EE1E	0x08EE24	instrucao_remontada	fallthrough from 0x08ee18
+0x08EE30	0x08EE36	instrucao_remontada	fallthrough from 0x08ee2c
+0x08EE4C	0x08EE52	instrucao_remontada	fallthrough from 0x08ee48
+0x08EEA2	0x08EEA4	instrucao_remontada	fallthrough from 0x08eea0
+0x08EEA4	0x08EEAA	instrucao_remontada	fallthrough from 0x08eea2
+0x08EEAA	0x08EEAE	instrucao_remontada	fallthrough from 0x08eea4
+0x08EEAE	0x08EEB2	instrucao_remontada	fallthrough from 0x08eeaa
+0x08EEB2	0x08EEB8	instrucao_remontada	fallthrough from 0x08eeae
+0x08EEB8	0x08EEBC	instrucao_remontada	fallthrough from 0x08eeb2
+0x08EEBC	0x08EEC2	instrucao_remontada	fallthrough from 0x08eeb8
+0x08EEC2	0x08EEC6	instrucao_remontada	fallthrough from 0x08eebc
+0x08EF14	0x08EF16	instrucao_remontada	fallthrough from 0x08ef12
+0x08EF16	0x08EF1C	instrucao_remontada	fallthrough from 0x08ef14
+0x08EF1C	0x08EF20	instrucao_remontada	fallthrough from 0x08ef16
+0x08EF20	0x08EF24	instrucao_remontada	fallthrough from 0x08ef1c
+0x08EF24	0x08EF2A	instrucao_remontada	fallthrough from 0x08ef20
+0x08EF2A	0x08EF2E	instrucao_remontada	fallthrough from 0x08ef24
+0x08EF2E	0x08EF34	instrucao_remontada	fallthrough from 0x08ef2a
+0x08EF34	0x08EF38	instrucao_remontada	fallthrough from 0x08ef2e
+0x08EF9C	0x08EFA4	instrucao_remontada	fallthrough from 0x08ef9a
+0x08EFCC	0x08EFD2	instrucao_remontada	fallthrough from 0x08efc6
+0x08EFD2	0x08EFD6	instrucao_remontada	fallthrough from 0x08efcc
+0x08EFDA	0x08EFE0	instrucao_remontada	fallthrough from 0x08efd6
+0x08EFE2	0x08EFE8	instrucao_remontada	fallthrough from 0x08efe0
+0x08EFF0	0x08EFF6	instrucao_remontada	fallthrough from 0x08efec
+0x08EFF6	0x08EFFC	instrucao_remontada	fallthrough from 0x08eff0
+0x08EFFC	0x08F000	instrucao_remontada	fallthrough from 0x08eff6
+0x08F03C	0x08F042	instrucao_remontada	fallthrough from 0x08f03a
+0x08F042	0x08F048	instrucao_remontada	fallthrough from 0x08f03c
+0x08F054	0x08F05A	instrucao_remontada	fallthrough from 0x08f050
+0x08F060	0x08F066	instrucao_remontada	direct edge from 0x08f03a
+0x08F066	0x08F06C	instrucao_remontada	fallthrough from 0x08f060
+0x08F074	0x08F078	instrucao_remontada	fallthrough from 0x08f06e
+0x08F078	0x08F07E	instrucao_remontada	fallthrough from 0x08f074
+0x08F08C	0x08F090	instrucao_remontada	fallthrough from 0x08f08a
+0x08F0EA	0x08F0EC	instrucao_remontada	fallthrough from 0x08f0e8
+0x08F0EC	0x08F0F2	instrucao_remontada	fallthrough from 0x08f0ea
+0x08F0F2	0x08F0F6	instrucao_remontada	fallthrough from 0x08f0ec
+0x08F0F6	0x08F0FA	instrucao_remontada	fallthrough from 0x08f0f2
+0x08F0FA	0x08F100	instrucao_remontada	fallthrough from 0x08f0f6
+0x08F100	0x08F104	instrucao_remontada	fallthrough from 0x08f0fa
+0x08F104	0x08F10A	instrucao_remontada	fallthrough from 0x08f100
+0x08F10A	0x08F10E	instrucao_remontada	fallthrough from 0x08f104
+0x08F15C	0x08F15E	instrucao_remontada	fallthrough from 0x08f15a
+0x08F15E	0x08F164	instrucao_remontada	fallthrough from 0x08f15c
+0x08F164	0x08F168	instrucao_remontada	fallthrough from 0x08f15e
+0x08F168	0x08F16C	instrucao_remontada	fallthrough from 0x08f164
+0x08F16C	0x08F172	instrucao_remontada	fallthrough from 0x08f168
+0x08F172	0x08F176	instrucao_remontada	fallthrough from 0x08f16c
+0x08F176	0x08F17C	instrucao_remontada	fallthrough from 0x08f172
+0x08F17C	0x08F180	instrucao_remontada	fallthrough from 0x08f176
+0x08F1D0	0x08F1D6	instrucao_remontada	fallthrough from 0x08f1cc
+0x08F1D8	0x08F1DE	instrucao_remontada	fallthrough from 0x08f1d6
+0x08F1F4	0x08F1F8	instrucao_remontada	direct edge from 0x08f186
+0x08F21A	0x08F220	instrucao_remontada	fallthrough from 0x08f214
+0x08F220	0x08F224	instrucao_remontada	fallthrough from 0x08f21a
+0x08F224	0x08F228	instrucao_remontada	fallthrough from 0x08f220
+0x08F228	0x08F22E	instrucao_remontada	fallthrough from 0x08f224
+0x08F230	0x08F236	instrucao_remontada	fallthrough from 0x08f22e
+0x08F23E	0x08F244	instrucao_remontada	fallthrough from 0x08f23a
+0x08F244	0x08F24A	instrucao_remontada	fallthrough from 0x08f23e
+0x08F250	0x08F258	instrucao_remontada	fallthrough from 0x08f24e
+0x08F268	0x08F270	instrucao_remontada	fallthrough from 0x08f264
+0x08F282	0x08F288	instrucao_remontada	fallthrough from 0x08f27e
+0x08F28A	0x08F290	instrucao_remontada	fallthrough from 0x08f288
+0x08F290	0x08F296	instrucao_remontada	fallthrough from 0x08f28a
+0x08F2A2	0x08F2A8	instrucao_remontada	fallthrough from 0x08f29e
+0x08F2B4	0x08F2BA	instrucao_remontada	direct edge from 0x08f288
+0x08F2BA	0x08F2C0	instrucao_remontada	fallthrough from 0x08f2b4
+0x08F2CC	0x08F2D2	instrucao_remontada	fallthrough from 0x08f2c8
+0x08F2F8	0x08F2FE	instrucao_remontada	fallthrough from 0x08f2f6
+0x08F2FE	0x08F304	instrucao_remontada	fallthrough from 0x08f2f8
+0x08F30A	0x08F310	instrucao_remontada	fallthrough from 0x08f306
+0x08F316	0x08F31C	instrucao_remontada	direct edge from 0x08f2f6
+0x08F31C	0x08F322	instrucao_remontada	fallthrough from 0x08f316
+0x08F328	0x08F32E	instrucao_remontada	fallthrough from 0x08f324
+0x08F38C	0x08F390	instrucao_remontada	fallthrough from 0x08f38a
+0x08F39A	0x08F3A0	instrucao_remontada	direct edge from 0x08f384
+0x08F3A2	0x08F3A8	instrucao_remontada	fallthrough from 0x08f3a0
+0x08F3CC	0x08F3D2	instrucao_remontada	direct edge from 0x08f3bc
+0x08F4C4	0x08F4C8	instrucao_remontada	direct edge from 0x08f4ac
+0x08F4DC	0x08F4E4	instrucao_remontada	fallthrough from 0x08f4da
+0x08FCA4	0x08FCA8	instrucao_remontada	fallthrough from 0x08fca0
+0x08FCA8	0x08FCAC	instrucao_remontada	fallthrough from 0x08fca4

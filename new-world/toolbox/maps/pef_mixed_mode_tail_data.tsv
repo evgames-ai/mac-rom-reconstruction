@@ -1,0 +1,44 @@
+section	start	end_exclusive	classification	evidence
+0f8c80-0	0x0FD388	0x0FD390	zeros	oito bytes nulos entre o stub e o primeiro diagnóstico
+0f8c80-0	0x0FD390	0x0FD3D0	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+0f8c80-0	0x0FD3D0	0x0FD411	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+0f8c80-0	0x0FD411	0x0FD458	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+0f8c80-0	0x0FD458	0x0FD49E	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+0f8c80-0	0x0FD49E	0x0FD4E2	string	mensagem diagnóstica Mixed Mode com comprimento Pascal e terminador NUL
+0f8c80-0	0x0FD4E2	0x0FD4E8	zeros	bytes nulos entre o último diagnóstico e a tabela
+0f8c80-0	0x0FD4E8	0x0FD4EC	tabela	deslocamento de 32 bits para 0x0FCD98, base 0x0FCD64
+0f8c80-0	0x0FD4EC	0x0FD4F0	tabela	deslocamento de 32 bits para 0x0FCE08, base 0x0FCD64
+0f8c80-0	0x0FD4F0	0x0FD4F4	tabela	deslocamento de 32 bits para 0x0FCDA0, base 0x0FCD64
+0f8c80-0	0x0FD4F4	0x0FD4F8	tabela	deslocamento de 32 bits para 0x0FCDA8, base 0x0FCD64
+0f8c80-0	0x0FD4F8	0x0FD4FC	tabela	deslocamento de 32 bits para 0x0FCDD0, base 0x0FCD64
+0f8c80-0	0x0FD4FC	0x0FD500	tabela	deslocamento de 32 bits para 0x0FCDD8, base 0x0FCD64
+0f8c80-0	0x0FD500	0x0FD504	tabela	deslocamento de 32 bits para 0x0FCDE0, base 0x0FCD64
+0f8c80-0	0x0FD504	0x0FD508	tabela	deslocamento de 32 bits para 0x0FCDE8, base 0x0FCD64
+0f8c80-0	0x0FD508	0x0FD50C	tabela	deslocamento de 32 bits para 0x0FCDB0, base 0x0FCD64
+0f8c80-0	0x0FD50C	0x0FD510	tabela	deslocamento de 32 bits para 0x0FCDB8, base 0x0FCD64
+0f8c80-0	0x0FD510	0x0FD514	tabela	deslocamento de 32 bits para 0x0FCDC0, base 0x0FCD64
+0f8c80-0	0x0FD514	0x0FD518	tabela	deslocamento de 32 bits para 0x0FCDC8, base 0x0FCD64
+0f8c80-0	0x0FD518	0x0FD51C	tabela	deslocamento de 32 bits para 0x0FCDF0, base 0x0FCD64
+0f8c80-0	0x0FD51C	0x0FD520	tabela	deslocamento de 32 bits para 0x0FCDF8, base 0x0FCD64
+0f8c80-0	0x0FD520	0x0FD524	tabela	deslocamento de 32 bits para 0x0FCE00, base 0x0FCD64
+0f8c80-0	0x0FD524	0x0FD528	tabela	deslocamento de 32 bits para 0x0FCE84, base 0x0FCD64
+0f8c80-0	0x0FD528	0x0FD52C	tabela	deslocamento de 32 bits para 0x0FD0BC, base 0x0FCD64
+0f8c80-0	0x0FD52C	0x0FD530	tabela	deslocamento de 32 bits para 0x0FCEA0, base 0x0FCD64
+0f8c80-0	0x0FD530	0x0FD534	tabela	deslocamento de 32 bits para 0x0FCEBC, base 0x0FCD64
+0f8c80-0	0x0FD534	0x0FD538	tabela	deslocamento de 32 bits para 0x0FCF48, base 0x0FCD64
+0f8c80-0	0x0FD538	0x0FD53C	tabela	deslocamento de 32 bits para 0x0FCF64, base 0x0FCD64
+0f8c80-0	0x0FD53C	0x0FD540	tabela	deslocamento de 32 bits para 0x0FCF80, base 0x0FCD64
+0f8c80-0	0x0FD540	0x0FD544	tabela	deslocamento de 32 bits para 0x0FCF9C, base 0x0FCD64
+0f8c80-0	0x0FD544	0x0FD548	tabela	deslocamento de 32 bits para 0x0FCED8, base 0x0FCD64
+0f8c80-0	0x0FD548	0x0FD54C	tabela	deslocamento de 32 bits para 0x0FCEF4, base 0x0FCD64
+0f8c80-0	0x0FD54C	0x0FD550	tabela	deslocamento de 32 bits para 0x0FCF10, base 0x0FCD64
+0f8c80-0	0x0FD550	0x0FD554	tabela	deslocamento de 32 bits para 0x0FCF2C, base 0x0FCD64
+0f8c80-0	0x0FD554	0x0FD558	tabela	deslocamento de 32 bits para 0x0FCFB8, base 0x0FCD64
+0f8c80-0	0x0FD558	0x0FD55C	tabela	deslocamento de 32 bits para 0x0FCFD4, base 0x0FCD64
+0f8c80-0	0x0FD55C	0x0FD560	tabela	deslocamento de 32 bits para 0x0FCFF0, base 0x0FCD64
+0f8c80-0	0x0FD560	0x0FD564	tabela	deslocamento de 32 bits para 0x0FD0D4, base 0x0FCD64
+0f8c80-0	0x0FD564	0x0FD568	tabela	deslocamento de 32 bits para 0x0FD00C, base 0x0FCD64
+0f8c80-0	0x0FD568	0x0FD56C	tabela	deslocamento de 32 bits para 0x0FD02C, base 0x0FCD64
+0f8c80-0	0x0FD56C	0x0FD570	tabela	deslocamento de 32 bits para 0x0FD050, base 0x0FCD64
+0f8c80-0	0x0FD570	0x0FD574	tabela	deslocamento de 32 bits para 0x0FD074, base 0x0FCD64
+0f8c80-0	0x0FD574	0x0FD578	tabela	deslocamento de 32 bits para 0x0FD098, base 0x0FCD64

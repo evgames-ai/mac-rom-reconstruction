@@ -1,0 +1,14 @@
+jump	offset_load	target	target_symbol	continuation_load	continuation_register	continuation	evidence
+0x08AC36	0x08AC30	0x0B29C4	INITWALLYWORLD	0x08AC2C	A6	0x08AC3A	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AC46	0x08AC40	0x002F34	GETHARDWAREINFO	0x08AC3C	A6	0x08AC4A	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AC5E	0x08AC58	0x04B0BE	RDXBYTE	0x08AC54	A6	0x08AC62	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AC9A	0x08AC94	0x04B0BE	RDXBYTE	0x08AC90	A6	0x08AC9E	LEA.l relativo à base do JMP indexado pelo registrador
+0x08ACE6	0x08ACE0	0x047658	USTPMGRSENDCOMMAND	0x08ACDC	A6	0x08ACEA	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AD3C	0x08AD36	0x047658	USTPMGRSENDCOMMAND	0x08AD32	A6	0x08AD40	LEA.l relativo à base do JMP indexado pelo registrador
+0x08ADD8	0x08ADD2	0x002F34	GETHARDWAREINFO	0x08ADCE	A6	0x08ADDC	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AE06	0x08AE00	0x047658	USTPMGRSENDCOMMAND	0x08ADFC	A6	0x08AE0A	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AE18	0x08AE12	0x0476DA	USTPMGRSENDBYTE	0x08AE0E	A5	0x08AE1C	LEA.l relativo à base do JMP indexado pelo registrador
+0x08AD4A		0x08AD74		0x08AD46	A6	0x08AD4E	JMP PC relativo, destino retorna via A6
+0x08AE2A		0x08AE52		0x08AE26	A6	0x08AE2E	JMP PC relativo, destino retorna via A6
+0x08ADBC		0x08ADA6		0x08ADA0	A1	0x08ADA6	retorno do laço de escrita via JMP (A1)
+0x08ADBC		0x08ADBE		0x08ADAA	A1	0x08ADBE	retorno do laço de escrita via JMP (A1)

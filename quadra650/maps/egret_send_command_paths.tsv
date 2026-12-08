@@ -1,0 +1,123 @@
+start	end_exclusive	classification	evidence
+0x014CDA	0x014CDE	instrucao_remontada	SENDEGRETCMD carrega A5 em $014CD2 e salta a $014E98 que termina em JMP (A5)
+0x014CDE	0x014CE0	instrucao_remontada	continuação de $014CDA
+0x014CE0	0x014CE4	instrucao_remontada	continuação de $014CDE
+0x014CE4	0x014CE8	instrucao_remontada	continuação de $014CE0
+0x014CE8	0x014CEC	instrucao_remontada	continuação de $014CE4
+0x014CEC	0x014CF0	instrucao_remontada	continuação de $014CE8
+0x014CF0	0x014CF4	instrucao_remontada	LEA em $014CE8 coloca em A5 a continuação para JMP (A5)
+0x014CF4	0x014CF8	instrucao_remontada	continuação de $014CF0
+0x014CF8	0x014CFA	instrucao_remontada	destino direto de $014CDE
+0x014CFA	0x014CFE	instrucao_remontada	continuação de $014CF8
+0x014CFE	0x014D02	instrucao_remontada	continuação de $014CFA
+0x014D02	0x014D06	instrucao_remontada	continuação de $014CFE
+0x014D06	0x014D0A	instrucao_remontada	continuação de $014D02
+0x014D0A	0x014D0E	instrucao_remontada	continuação de $014D06
+0x014D0E	0x014D12	instrucao_remontada	LEA em $014D06 coloca em A5 a continuação para JMP (A5)
+0x014D12	0x014D14	instrucao_remontada	continuação de $014D0E
+0x014D14	0x014D18	instrucao_remontada	continuação de $014D12
+0x014D18	0x014D1C	instrucao_remontada	continuação de $014D14
+0x014D1C	0x014D20	instrucao_remontada	LEA em $014D14 coloca em A5 a continuação para JMP (A5)
+0x014D20	0x014D24	instrucao_remontada	continuação de $014D1C
+0x014D24	0x014D26	instrucao_remontada	LEA em $014D1C coloca em A5 a continuação para JMP (A5)
+0x014D26	0x014D28	instrucao_remontada	continuação de $014D24
+0x014D28	0x014D2C	instrucao_remontada	continuação de $014D26
+0x014D2C	0x014D2E	instrucao_remontada	continuação de $014D28
+0x014D2E	0x014D32	instrucao_remontada	continuação de $014D2C
+0x014D32	0x014D36	instrucao_remontada	continuação de $014D2E
+0x014D36	0x014D3A	instrucao_remontada	LEA em $014D2E coloca em A5 a continuação para JMP (A5)
+0x014D3A	0x014D3E	instrucao_remontada	continuação de $014D36
+0x014D3E	0x014D40	instrucao_remontada	LEA em $014D36 coloca em A5 a continuação para JMP (A5)
+0x014D40	0x014D44	instrucao_remontada	continuação de $014D3E
+0x014D44	0x014D4A	instrucao_remontada	destino direto de $014D2C
+0x014D4A	0x014D4E	instrucao_remontada	continuação de $014D44
+0x014D4E	0x014D52	instrucao_remontada	continuação de $014D4A
+0x014D52	0x014D56	instrucao_remontada	continuação de $014D4E
+0x014D56	0x014D5A	instrucao_remontada	LEA em $014D4E coloca em A5 a continuação para JMP (A5)
+0x014D5A	0x014D5E	instrucao_remontada	continuação de $014D56
+0x014D5E	0x014D62	instrucao_remontada	LEA em $014D56 coloca em A5 a continuação para JMP (A5)
+0x014D62	0x014D66	instrucao_remontada	continuação de $014D5E
+0x014D66	0x014D6A	instrucao_remontada	LEA em $014D5E coloca em A5 a continuação para JMP (A5)
+0x014D6A	0x014D6E	instrucao_remontada	continuação de $014D66
+0x014D6E	0x014D72	instrucao_remontada	continuação de $014D6A
+0x014D72	0x014D76	instrucao_remontada	LEA em $014D6A coloca em A5 a continuação para JMP (A5)
+0x014D76	0x014D78	instrucao_remontada	continuação de $014D72
+0x014D78	0x014D7C	instrucao_remontada	continuação de $014D76
+0x014D7C	0x014D80	instrucao_remontada	continuação de $014D78
+0x014D80	0x014D84	instrucao_remontada	LEA em $014D78 coloca em A5 a continuação para JMP (A5)
+0x014D84	0x014D86	instrucao_remontada	continuação de $014D80
+0x014D86	0x014D88	instrucao_remontada	continuação de $014D84
+0x014D88	0x014D8C	instrucao_remontada	continuação de $014D86
+0x014D8C	0x014D90	instrucao_remontada	continuação de $014D88
+0x014D90	0x014D94	instrucao_remontada	LEA em $014D88 coloca em A5 a continuação para JMP (A5)
+0x014D94	0x014D98	instrucao_remontada	continuação de $014D90
+0x014D98	0x014D9C	instrucao_remontada	continuação de $014D94
+0x014D9C	0x014D9E	instrucao_remontada	LEA em $014D94 coloca em A5 a continuação para JMP (A5)
+0x014D9E	0x014DA2	instrucao_remontada	continuação de $014D9C
+0x014DA2	0x014DA4	instrucao_remontada	continuação de $014D9E
+0x014DA4	0x014DA6	instrucao_remontada	continuação de $014DA2
+0x014DA6	0x014DA8	instrucao_remontada	destino direto de $014DA2
+0x014DA8	0x014DAE	instrucao_remontada	JMP relativo ao PC em $014D0A
+0x014DAE	0x014DB2	instrucao_remontada	continuação de $014DA8
+0x014DB2	0x014DB4	instrucao_remontada	continuação de $014DAE
+0x014DB4	0x014DB8	instrucao_remontada	continuação de $014DB2
+0x014DB8	0x014DBC	instrucao_remontada	continuação de $014DB4
+0x014DBC	0x014DC2	instrucao_remontada	continuação de $014DB8
+0x014DC2	0x014DC4	instrucao_remontada	continuação de $014DBC
+0x014DC4	0x014DC8	instrucao_remontada	continuação de $014DC2
+0x014DC8	0x014DCC	instrucao_remontada	continuação de $014DC4
+0x014DCC	0x014DCE	instrucao_remontada	continuação de $014DC8
+0x014DCE	0x014DD0	instrucao_remontada	continuação de $014DCC
+0x014DD0	0x014DD4	instrucao_remontada	continuação de $014DCE
+0x014DD4	0x014DD8	instrucao_remontada	continuação de $014DD0
+0x014DD8	0x014DDA	instrucao_remontada	continuação de $014DD4
+0x014DDA	0x014DE0	instrucao_remontada	continuação de $014DD8
+0x014DE0	0x014DE4	instrucao_remontada	continuação de $014DDA; destino computado $04A616
+0x014DE4	0x014DE8	instrucao_remontada	destino direto de $014DC2
+0x014DE8	0x014DEC	instrucao_remontada	continuação de $014DE4
+0x014DEC	0x014DF0	instrucao_remontada	continuação de $014DE8
+0x014DF0	0x014DF2	instrucao_remontada	continuação de $014DEC
+0x014DF2	0x014DF6	instrucao_remontada	continuação de $014DF0
+0x014DF6	0x014DFA	instrucao_remontada	continuação de $014DF2
+0x014DFA	0x014DFC	instrucao_remontada	destino direto de $014DB2
+0x014DFC	0x014E00	instrucao_remontada	destino direto de $014D0E
+0x014E00	0x014E04	instrucao_remontada	destino direto de $014CFE
+0x014E04	0x014E08	instrucao_remontada	continuação de $014E00
+0x014E08	0x014E0E	instrucao_remontada	LEA em $014E00 coloca em A5 a continuação para JMP (A5)
+0x014E0E	0x014E12	instrucao_remontada	continuação de $014E08
+0x014E12	0x014E16	instrucao_remontada	continuação de $014E0E
+0x014E16	0x014E1A	instrucao_remontada	continuação de $014E12
+0x014E1A	0x014E20	instrucao_remontada	continuação de $014E16
+0x014E20	0x014E22	instrucao_remontada	continuação de $014E1A
+0x014E22	0x014E26	instrucao_remontada	continuação de $014E20
+0x014E26	0x014E2A	instrucao_remontada	continuação de $014E22
+0x014E2A	0x014E2E	instrucao_remontada	continuação de $014E26
+0x014E2E	0x014E30	instrucao_remontada	continuação de $014E2A
+0x014E30	0x014E34	instrucao_remontada	continuação de $014E2E
+0x014E34	0x014E36	instrucao_remontada	continuação de $014E30
+0x014E36	0x014E3A	instrucao_remontada	continuação de $014E34
+0x014E3A	0x014E3E	instrucao_remontada	continuação de $014E36
+0x014E3E	0x014E42	instrucao_remontada	continuação de $014E3A
+0x014E42	0x014E46	instrucao_remontada	continuação de $014E3E
+0x014E46	0x014E4A	instrucao_remontada	LEA em $014E3E coloca em A5 a continuação para JMP (A5)
+0x014E4A	0x014E50	instrucao_remontada	JMP relativo ao PC em $014D18
+0x014E50	0x014E54	instrucao_remontada	continuação de $014E4A
+0x014E54	0x014E58	instrucao_remontada	continuação de $014E50
+0x014E58	0x014E5E	instrucao_remontada	continuação de $014E54
+0x014E5E	0x014E60	instrucao_remontada	continuação de $014E58
+0x014E60	0x014E64	instrucao_remontada	continuação de $014E5E
+0x014E64	0x014E68	instrucao_remontada	continuação de $014E60
+0x014E68	0x014E6A	instrucao_remontada	continuação de $014E64
+0x014E6A	0x014E70	instrucao_remontada	JMP relativo ao PC em $014D6E
+0x014E70	0x014E72	instrucao_remontada	continuação de $014E6A
+0x014E72	0x014E76	instrucao_remontada	continuação de $014E70
+0x014E76	0x014E7A	instrucao_remontada	continuação de $014E72
+0x014E7A	0x014E7E	instrucao_remontada	continuação de $014E76
+0x014E7E	0x014E80	instrucao_remontada	continuação de $014E7A
+0x014E80	0x014E84	instrucao_remontada	continuação de $014E7E
+0x014E84	0x014E88	instrucao_remontada	continuação de $014E80
+0x014E88	0x014E8A	instrucao_remontada	continuação de $014E84
+0x014E8A	0x014E90	instrucao_remontada	JMP relativo ao PC em $014D5A
+0x014E90	0x014E92	instrucao_remontada	continuação de $014E8A
+0x014E92	0x014E96	instrucao_remontada	continuação de $014E90
+0x014E96	0x014E98	instrucao_remontada	continuação de $014E92

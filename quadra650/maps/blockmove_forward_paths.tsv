@@ -1,0 +1,81 @@
+start	end_exclusive	classification	evidence
+0x00C934	0x00C936	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C936	0x00C938	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C938	0x00C93A	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C93A	0x00C93C	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C93C	0x00C93E	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C93E	0x00C940	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C940	0x00C942	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C942	0x00C944	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C944	0x00C946	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C946	0x00C948	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C948	0x00C94A	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C94A	0x00C94C	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C94C	0x00C94E	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C94E	0x00C950	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C950	0x00C952	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C952	0x00C954	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C954	0x00C956	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C956	0x00C958	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C958	0x00C95A	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C95A	0x00C95C	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C95C	0x00C95E	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C95E	0x00C960	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C960	0x00C962	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C962	0x00C964	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C964	0x00C966	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C966	0x00C968	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C968	0x00C96A	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C96A	0x00C96C	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C96C	0x00C96E	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C96E	0x00C970	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C970	0x00C972	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C972	0x00C974	instrucao_remontada	slot de resto em JMP $00C9D8/$00C9F0
+0x00C974	0x00C976	instrucao_remontada	fallthrough from 0x00c972
+0x00C976	0x00C978	instrucao_remontada	fallthrough from 0x00c974
+0x00C978	0x00C97A	instrucao_remontada	fallthrough from 0x00c976
+0x00C97A	0x00C97C	instrucao_remontada	fallthrough from 0x00c978
+0x00C97C	0x00C97E	instrucao_remontada	fallthrough from 0x00c97a
+0x00C97E	0x00C980	instrucao_remontada	fallthrough from 0x00c97c
+0x00C980	0x00C982	instrucao_remontada	fallthrough from 0x00c97e
+0x00C982	0x00C984	instrucao_remontada	fallthrough from 0x00c980
+0x00C984	0x00C986	instrucao_remontada	fallthrough from 0x00c982
+0x00C986	0x00C988	instrucao_remontada	fallthrough from 0x00c984
+0x00C988	0x00C98A	instrucao_remontada	direct edge from 0x00c96c
+0x00C98A	0x00C98C	instrucao_remontada	direct edge from 0x00c964
+0x00C98C	0x00C98E	instrucao_remontada	direct edge from 0x00c95c
+0x00C98E	0x00C990	instrucao_remontada	direct edge from 0x00c954
+0x00C990	0x00C992	instrucao_remontada	direct edge from 0x00c94c
+0x00C992	0x00C994	instrucao_remontada	direct edge from 0x00c944
+0x00C994	0x00C996	instrucao_remontada	direct edge from 0x00c93c
+0x00C996	0x00C998	instrucao_remontada	direct edge from 0x00c934
+0x00C998	0x00C99A	instrucao_remontada	fallthrough from 0x00c996
+0x00C99A	0x00C99C	instrucao_remontada	direct edge from 0x00c96e
+0x00C99C	0x00C99E	instrucao_remontada	direct edge from 0x00c966
+0x00C99E	0x00C9A0	instrucao_remontada	direct edge from 0x00c95e
+0x00C9A0	0x00C9A2	instrucao_remontada	direct edge from 0x00c956
+0x00C9A2	0x00C9A4	instrucao_remontada	direct edge from 0x00c94e
+0x00C9A4	0x00C9A6	instrucao_remontada	direct edge from 0x00c946
+0x00C9A6	0x00C9A8	instrucao_remontada	direct edge from 0x00c93e
+0x00C9A8	0x00C9AA	instrucao_remontada	fallthrough from 0x00c9a6
+0x00C9AA	0x00C9AC	instrucao_remontada	fallthrough from 0x00c9a8
+0x00C9AC	0x00C9AE	instrucao_remontada	fallthrough from 0x00c9aa
+0x00C9C8	0x00C9CA	instrucao_remontada	alinhamento via JMP $00C9C4
+0x00C9CA	0x00C9CC	instrucao_remontada	alinhamento via JMP $00C9C4
+0x00C9CC	0x00C9CE	instrucao_remontada	fallthrough from 0x00c9ca
+0x00C9CE	0x00C9D0	instrucao_remontada	fallthrough from 0x00c9cc
+0x00C9D0	0x00C9D2	instrucao_remontada	fallthrough from 0x00c9ce
+0x00C9D2	0x00C9D4	instrucao_remontada	fallthrough from 0x00c9d0
+0x00C9D4	0x00C9D6	instrucao_remontada	fallthrough from 0x00c9d2
+0x00C9D6	0x00C9D8	instrucao_remontada	fallthrough from 0x00c9d4
+0x00C9DC	0x00C9DE	instrucao_remontada	BGE em $00C9D6 desvia ao laço de 32 bytes
+0x00C9DE	0x00C9E0	instrucao_remontada	fallthrough from 0x00c9dc
+0x00C9E0	0x00C9E2	instrucao_remontada	fallthrough from 0x00c9de
+0x00C9E2	0x00C9E4	instrucao_remontada	fallthrough from 0x00c9e0
+0x00C9E4	0x00C9E6	instrucao_remontada	fallthrough from 0x00c9e2
+0x00C9E6	0x00C9E8	instrucao_remontada	fallthrough from 0x00c9e4
+0x00C9E8	0x00C9EA	instrucao_remontada	fallthrough from 0x00c9e6
+0x00C9EA	0x00C9EC	instrucao_remontada	fallthrough from 0x00c9e8
+0x00C9EC	0x00C9EE	instrucao_remontada	fallthrough from 0x00c9ea
+0x00C9EE	0x00C9F0	instrucao_remontada	fallthrough from 0x00c9ec
+0x00C9F0	0x00C9F4	instrucao_remontada	fallthrough from 0x00c9ee

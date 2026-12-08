@@ -1,0 +1,62 @@
+start	end_exclusive	classification	evidence
+0x0486F4	0x0486F6	instrucao_remontada	continuação de PRAMTEST após salto para RDXBYTE
+0x0486F6	0x0486F8	instrucao_remontada	fallthrough from 0x0486f4
+0x0486F8	0x0486FC	instrucao_remontada	fallthrough from 0x0486f6
+0x0486FC	0x048700	instrucao_remontada	fallthrough from 0x0486f8
+0x048700	0x048704	instrucao_remontada	fallthrough from 0x0486fc
+0x048704	0x04870A	instrucao_remontada	continuacao carregada em $0486FC antes do salto $048700
+0x04870A	0x04870C	instrucao_remontada	fallthrough from 0x048704
+0x04870C	0x04870E	instrucao_remontada	fallthrough from 0x04870a
+0x04870E	0x048712	instrucao_remontada	fallthrough from 0x04870c
+0x048712	0x048716	instrucao_remontada	fallthrough from 0x04870e
+0x048716	0x048718	instrucao_remontada	continuacao carregada em $04870E antes do salto $048712
+0x048718	0x04871C	instrucao_remontada	fallthrough from 0x048716
+0x04871C	0x048720	instrucao_remontada	fallthrough from 0x048718
+0x048720	0x048724	instrucao_remontada	fallthrough from 0x04871c
+0x048724	0x048726	instrucao_remontada	fallthrough from 0x048720
+0x048726	0x048728	instrucao_remontada	fallthrough from 0x048724
+0x048728	0x04872C	instrucao_remontada	fallthrough from 0x048726
+0x04872C	0x048732	instrucao_remontada	fallthrough from 0x048728
+0x048732	0x048734	instrucao_remontada	fallthrough from 0x04872c
+0x048734	0x048738	instrucao_remontada	fallthrough from 0x048732
+0x048738	0x04873C	instrucao_remontada	fallthrough from 0x048734
+0x04873C	0x048740	instrucao_remontada	continuacao carregada em $048734 antes do salto $048738
+0x048740	0x048744	instrucao_remontada	fallthrough from 0x04873c
+0x048744	0x048748	instrucao_remontada	fallthrough from 0x048740
+0x048748	0x04874C	instrucao_remontada	fallthrough from 0x048744
+0x04874C	0x048750	instrucao_remontada	direct edge from 0x048726
+0x048750	0x048754	instrucao_remontada	fallthrough from 0x04874c
+0x048754	0x048756	instrucao_remontada	fallthrough from 0x048750
+0x048756	0x04875A	instrucao_remontada	direct edge from 0x048728
+0x04875A	0x04875C	instrucao_remontada	fallthrough from 0x048756
+0x04875C	0x04875E	instrucao_remontada	fallthrough from 0x04875a
+0x04875E	0x048760	instrucao_remontada	fallthrough from 0x04875c
+0x048760	0x048762	instrucao_remontada	fallthrough from 0x04875e
+0x048762	0x048766	instrucao_remontada	fallthrough from 0x048760
+0x048766	0x04876A	instrucao_remontada	fallthrough from 0x048762
+0x04876A	0x04876C	instrucao_remontada	continuacao carregada em $048762 antes do salto $048766
+0x04876C	0x04876E	instrucao_remontada	fallthrough from 0x04876a
+0x04876E	0x048772	instrucao_remontada	fallthrough from 0x04876c
+0x048772	0x048774	instrucao_remontada	fallthrough from 0x04876e
+0x048774	0x048776	instrucao_remontada	fallthrough from 0x048772
+0x048776	0x048778	instrucao_remontada	direct edge from 0x04871c
+0x048778	0x04877C	instrucao_remontada	fallthrough from 0x048776
+0x04877C	0x04877E	instrucao_remontada	fallthrough from 0x048778
+0x04877E	0x048782	instrucao_remontada	fallthrough from 0x04877c
+0x048782	0x048786	instrucao_remontada	fallthrough from 0x04877e
+0x048786	0x04878A	instrucao_remontada	fallthrough from 0x048782
+0x04878A	0x04878C	instrucao_remontada	continuacao carregada em $048782 antes do salto $048786
+0x04878C	0x048790	instrucao_remontada	fallthrough from 0x04878a
+0x048790	0x048794	instrucao_remontada	fallthrough from 0x04878c
+0x048798	0x04879A	instrucao_remontada	fallthrough from 0x048794
+0x04879A	0x04879C	instrucao_remontada	fallthrough from 0x048798
+0x04879C	0x04879E	instrucao_remontada	fallthrough from 0x04879a
+0x0487A2	0x0487A4	instrucao_remontada	fallthrough from 0x04879e
+0x0487A4	0x0487A6	instrucao_remontada	fallthrough from 0x0487a2
+0x0487A6	0x0487A8	instrucao_remontada	fallthrough from 0x0487a4
+0x0487A8	0x0487AA	instrucao_remontada	direct edge from 0x048798
+0x0487AA	0x0487AE	instrucao_remontada	fallthrough from 0x0487a8
+0x0487AE	0x0487B0	instrucao_remontada	fallthrough from 0x0487aa
+0x0487B0	0x0487B2	instrucao_remontada	fallthrough from 0x0487ae
+0x048794	0x048798	instrucao_remontada	comparação do valor de teste da PRAM
+0x04879E	0x0487A2	instrucao_remontada	valor de teste da PRAM no resultado de erro

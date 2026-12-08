@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x099420	0x099442	instrucao_remontada	SLOWWRITE_96. JMP indexado em $09941C entra a partir de $099426. DBRA em $099456 entra no início do grupo com oito escritas de palavra no FIFO.
+0x099442	0x09946A	instrucao_remontada	Verifica ocupação do FIFO e status, repete grupos e envia o byte residual quando D2 bit 31 estiver ativo.
+0x099478	0x099496	instrucao_remontada	Desvio de interrupção de $099452. Espera o controlador e converge para retorno ou contabilização de erro.
+0x0F2C94	0x0F2CAC	nubus_diretorio	Diretório auxiliar apontado pela entrada $FE em $0FFFE0. Seu ID $01 aponta à raiz $0F2CA4, que aponta ao descritor $0F2CAC.
+0x0FFFA4	0x0FFFB0	zeros	Doze bytes zero antes do registro executável.
+0x0FFFB0	0x0FFFBC	estrutura	Registro executável NuBus de comprimento $2C e cabeçalho $0202. Entrada $01 em $0FFFDC aponta ao registro e offset $04 em $0FFFB8 aponta à rotina.
+0x0FFFBC	0x0FFFDC	instrucao_remontada	Rotina executável começa no destino do offset $04. Escreve em A0+3 o byte do registro referenciado pela global $0DD8 ou o padrão $7F.
+0x0FFFDC	0x0FFFE8	nubus_diretorio	IDs $01 e $FE com offsets assinados de 24 bits calculados a partir da entrada e terminador $FF.
+0x0FFFE8	0x0FFFEC	estrutura	Padrão NuBus $5A932BC7 imediatamente antes do trailer, que repete o padrão em $0FFFFA.

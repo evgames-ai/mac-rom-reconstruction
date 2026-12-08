@@ -1,0 +1,150 @@
+start	end_exclusive	classification	evidence
+0x051A0A	0x051A10	instrucao_codificada	Continuidade após instrução estabelecida 0x051A08 (asl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x051EB6	0x051EBC	instrucao_codificada	Continuidade após instrução estabelecida 0x051EB4 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x051EBE	0x051EC4	instrucao_codificada	Continuidade após instrução estabelecida 0x051EBC (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053E6E	0x053E72	instrucao_codificada	Continuidade após instrução estabelecida 0x053E6C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053F40	0x053F46	instrucao_codificada	Continuidade após instrução estabelecida 0x053F3E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053F8E	0x053F94	instrucao_codificada	Continuidade após instrução estabelecida 0x053F8C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053FE6	0x053FEC	instrucao_codificada	Continuidade após instrução estabelecida 0x053FE4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x053FF8	0x053FFE	instrucao_codificada	Continuidade após instrução estabelecida 0x053FF6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054014	0x05401A	instrucao_codificada	Continuidade após instrução estabelecida 0x054012 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05431C	0x054322	instrucao_codificada	Continuidade após instrução estabelecida 0x05431A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054380	0x054386	instrucao_codificada	Continuidade após instrução estabelecida 0x05437E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0543DC	0x0543E2	instrucao_codificada	Continuidade após instrução estabelecida 0x0543DA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054444	0x05444A	instrucao_codificada	Continuidade após instrução estabelecida 0x054442 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054DD0	0x054DD6	instrucao_codificada	Continuidade após instrução estabelecida 0x054DCE (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x054E18	0x054E1E	instrucao_codificada	Continuidade após instrução estabelecida 0x054E16 (and). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x055D46	0x055D4A	instrucao_remontada	Continuidade após instrução estabelecida 0x055D42 (move).
+0x055DAA	0x055DB0	instrucao_codificada	Continuidade após instrução estabelecida 0x055DA8 (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056020	0x056026	instrucao_codificada	Continuidade após instrução estabelecida 0x05601E (lsl). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056AEC	0x056AF2	instrucao_codificada	Continuidade após instrução estabelecida 0x056AE6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x056AF2	0x056AF8	instrucao_codificada	Queda do fluxo de 0x056AEC (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x057556	0x05755A	instrucao_codificada	Continuidade após instrução estabelecida 0x057552 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0577E2	0x0577E6	instrucao_remontada	Continuidade após instrução estabelecida 0x0577DE (move).
+0x0579FE	0x057A02	instrucao_codificada	Continuidade após instrução estabelecida 0x0579FA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x057A0E	0x057A12	instrucao_codificada	Continuidade após instrução estabelecida 0x057A0A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0581F2	0x0581F8	instrucao_codificada	Continuidade após instrução estabelecida 0x0581F0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058206	0x05820C	instrucao_codificada	Continuidade após instrução estabelecida 0x058202 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058244	0x05824A	instrucao_codificada	Continuidade após instrução estabelecida 0x058240 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0582F4	0x0582FA	instrucao_codificada	Continuidade após instrução estabelecida 0x0582F0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058BE2	0x058BE6	instrucao_codificada	Continuidade após instrução estabelecida 0x058BDE (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058CA6	0x058CAA	instrucao_codificada	Continuidade após instrução estabelecida 0x058CA2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x058CF8	0x058CFC	instrucao_remontada	Continuidade após instrução estabelecida 0x058CF4 (move).
+0x058FB6	0x058FBA	instrucao_codificada	Continuidade após instrução estabelecida 0x058FB2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05903A	0x05903E	instrucao_codificada	Continuidade após instrução estabelecida 0x059036 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x059160	0x059164	instrucao_codificada	Continuidade após instrução estabelecida 0x05915C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x059F34	0x059F38	instrucao_remontada	Continuidade após instrução estabelecida 0x059F30 (move).
+0x05A510	0x05A514	instrucao_codificada	Continuidade após instrução estabelecida 0x05A50E (ext). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05A65C	0x05A660	instrucao_remontada	Continuidade após instrução estabelecida 0x05A658 (move).
+0x05A950	0x05A954	instrucao_remontada	Continuidade após instrução estabelecida 0x05A94C (move).
+0x05A9F8	0x05A9FE	instrucao_codificada	Continuidade após instrução estabelecida 0x05A9F4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AA50	0x05AA56	instrucao_codificada	Continuidade após instrução estabelecida 0x05AA4C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AA8A	0x05AA90	instrucao_codificada	Continuidade após instrução estabelecida 0x05AA86 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05AADE	0x05AAE4	instrucao_codificada	Continuidade após instrução estabelecida 0x05AADA (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05CAC4	0x05CAC8	instrucao_remontada	Continuidade após instrução estabelecida 0x05CAC2 (adda). GNU as reproduz os bytes com addib #128,%d0
+0x05FAA4	0x05FAAA	instrucao_codificada	Continuidade após instrução estabelecida 0x05FAA2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05FAB0	0x05FAB6	instrucao_codificada	Continuidade após instrução estabelecida 0x05FAAE (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x05FAFA	0x05FB00	instrucao_codificada	Continuidade após instrução estabelecida 0x05FAF8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FB4	0x060FBA	instrucao_codificada	Continuidade após instrução estabelecida 0x060FB0 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FC6	0x060FCC	instrucao_codificada	Continuidade após instrução estabelecida 0x060FC2 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x060FD8	0x060FDE	instrucao_codificada	Continuidade após instrução estabelecida 0x060FD4 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x061334	0x061338	instrucao_codificada	Continuidade após instrução estabelecida 0x061332 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x061478	0x06147C	instrucao_remontada	Trampolim 0x05EC70 carrega base 0x05EC7A em A0 e invoca vetor $07B0. Instalador 0x012CC4 transfere o vetor A0EC do ROM, alvo 0x07CA30. Modo 0, seletor 29, deslocamento em 0x05ECB8.
+0x0614B8	0x0614BC	instrucao_remontada	Trampolim 0x05EC70 carrega base 0x05EC7A em A0 e invoca vetor $07B0. Instalador 0x012CC4 transfere o vetor A0EC do ROM, alvo 0x07CA30. Modo 0, seletor 30, deslocamento em 0x05ECBA.
+0x0637F8	0x0637FE	instrucao_codificada	Continuidade após instrução estabelecida 0x0637F0 (muls). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x064B60	0x064B66	instrucao_codificada	Continuidade após instrução estabelecida 0x064B5C (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x064C88	0x064C8E	instrucao_codificada	Continuidade após instrução estabelecida 0x064C84 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06537A	0x065380	instrucao_codificada	Continuidade após instrução estabelecida 0x065376 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x065602	0x065606	instrucao_codificada	Continuidade após instrução estabelecida 0x065600 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06566E	0x065672	instrucao_codificada	Continuidade após instrução estabelecida 0x06566A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x0686C0	0x0686C2	instrucao_remontada	Trampolim 0x068610 carrega base 0x06861A em A0 e invoca vetor $07B0. Instalador 0x012CC4 transfere o vetor A0EC do ROM, alvo 0x07CA30. Modo 0, seletor -12, deslocamento em 0x068630.
+0x0686C2	0x0686C4	instrucao_remontada	Queda do fluxo de 0x0686C0 (movea).
+0x0686C4	0x0686C6	instrucao_remontada	Queda do fluxo de 0x0686C2 (lsr).
+0x0686C6	0x0686C8	instrucao_remontada	Queda do fluxo de 0x0686C4 (add).
+0x0686C8	0x0686CC	instrucao_remontada	Queda do fluxo de 0x0686C6 (adda).
+0x0686CC	0x0686CE	instrucao_remontada	Queda do fluxo de 0x0686C8 (move).
+0x069408	0x06940E	instrucao_codificada	Continuidade após instrução estabelecida 0x069406 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06CEEA	0x06CEEE	instrucao_remontada	Continuidade após instrução estabelecida 0x06CEE6 (move).
+0x06DBF2	0x06DBF8	instrucao_codificada	Continuidade após instrução estabelecida 0x06DBF0 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x06DBFA	0x06DC00	instrucao_codificada	Continuidade após instrução estabelecida 0x06DBF8 (movea). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x070A30	0x070A34	instrucao_codificada	Continuidade após instrução estabelecida 0x070A2E (sub). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x071098	0x07109C	instrucao_codificada	Continuidade após instrução estabelecida 0x071094 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07119C	0x0711A0	instrucao_codificada	Continuidade após instrução estabelecida 0x071198 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07438C	0x074390	instrucao_remontada	Trampolim 0x073F90 carrega base 0x073F9A em A0 e invoca vetor $07B0. Instalador 0x012CC4 transfere o vetor A0EC do ROM, alvo 0x07CA30. Modo 0, seletor 1, deslocamento em 0x073FAC.
+0x074390	0x074394	instrucao_remontada	Queda do fluxo de 0x07438C (movea).
+0x074394	0x074396	instrucao_remontada	Queda do fluxo de 0x074390 (movea).
+0x076408	0x07640C	instrucao_remontada	Continuidade após instrução estabelecida 0x076404 (move).
+0x07643E	0x076442	instrucao_remontada	Continuidade após instrução estabelecida 0x07643A (move).
+0x07650C	0x076510	instrucao_remontada	Continuidade após instrução estabelecida 0x076508 (move).
+0x07654A	0x07654E	instrucao_remontada	Continuidade após instrução estabelecida 0x076546 (move).
+0x077E22	0x077E26	instrucao_remontada	Continuidade após instrução estabelecida 0x077E1E (move).
+0x077EF8	0x077EFC	instrucao_remontada	Continuidade após instrução estabelecida 0x077EF4 (move).
+0x078F28	0x078F2C	instrucao_remontada	Continuidade após instrução estabelecida 0x078F24 (move).
+0x07921C	0x079220	instrucao_remontada	Continuidade após instrução estabelecida 0x079218 (move).
+0x079312	0x079318	instrucao_codificada	Continuidade após instrução estabelecida 0x079310 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x079870	0x079876	instrucao_codificada	Continuidade após instrução estabelecida 0x07986E (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07A6DA	0x07A6DE	instrucao_codificada	Continuidade após instrução estabelecida 0x07A6D8 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07C4C8	0x07C4CC	instrucao_codificada	Continuidade após instrução estabelecida 0x07C4C6 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x07DE1C	0x07DE20	instrucao_codificada	Continuidade após instrução estabelecida 0x07DE1A (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x082088	0x08208C	instrucao_remontada	Continuidade após instrução estabelecida 0x082084 (bgt). GNU as reproduz os bytes com subib #253,%d1
+0x084034	0x084038	instrucao_remontada	Continuidade após instrução estabelecida 0x084030 (move).
+0x0849B6	0x0849BA	instrucao_remontada	Continuidade após instrução estabelecida 0x0849B2 (move).
+0x0850C4	0x0850C8	instrucao_remontada	Continuidade após instrução estabelecida 0x0850C0 (move).
+0x089DA0	0x089DA6	instrucao_remontada	Continuidade após instrução estabelecida 0x089D9E (beq).
+0x089E82	0x089E88	instrucao_remontada	Continuidade após instrução estabelecida 0x089E80 (move).
+0x08A1C2	0x08A1C8	instrucao_remontada	Continuidade após instrução estabelecida 0x08A1C0 (beq).
+0x08A1C8	0x08A1CE	instrucao_remontada	Queda do fluxo de 0x08A1C2 (jsr).
+0x08A422	0x08A428	instrucao_remontada	Continuidade após instrução estabelecida 0x08A420 (move).
+0x08A434	0x08A43A	instrucao_remontada	Continuidade após instrução estabelecida 0x08A432 (move).
+0x08A43A	0x08A440	instrucao_remontada	Queda do fluxo de 0x08A434 (jsr).
+0x08A474	0x08A47A	instrucao_remontada	Continuidade após instrução estabelecida 0x08A472 (subq).
+0x08A72E	0x08A734	instrucao_remontada	Continuidade após instrução estabelecida 0x08A72A (lea).
+0x08A7CE	0x08A7D4	instrucao_remontada	Continuidade após instrução estabelecida 0x08A7C8 (move).
+0x08AB26	0x08AB2C	instrucao_remontada	Continuidade após instrução estabelecida 0x08AB22 (pea).
+0x08AB4A	0x08AB50	instrucao_remontada	Continuidade após instrução estabelecida 0x08AB46 (move).
+0x08ABE6	0x08ABEC	instrucao_remontada	Continuidade após instrução estabelecida 0x08ABE0 (move).
+0x08AC32	0x08AC38	instrucao_remontada	Continuidade após instrução estabelecida 0x08AC2E (move).
+0x08C56E	0x08C574	instrucao_remontada	Continuidade após instrução estabelecida 0x08C56A (pea).
+0x08C5CA	0x08C5D0	instrucao_remontada	Continuidade após instrução estabelecida 0x08C5C6 (pea).
+0x08C662	0x08C668	instrucao_remontada	Continuidade após instrução estabelecida 0x08C65E (move).
+0x08C6D4	0x08C6DA	instrucao_remontada	Continuidade após instrução estabelecida 0x08C6D0 (move).
+0x08CA0C	0x08CA12	instrucao_remontada	Continuidade após instrução estabelecida 0x08CA0A (move).
+0x08CA18	0x08CA1E	instrucao_remontada	Continuidade após instrução estabelecida 0x08CA14 (pea).
+0x08CC52	0x08CC56	instrucao_codificada	Continuidade após instrução estabelecida 0x08CC50 (move). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08D116	0x08D11C	instrucao_remontada	Continuidade após instrução estabelecida 0x08D114 (beq).
+0x08D2BA	0x08D2C0	instrucao_remontada	Continuidade após instrução estabelecida 0x08D2B6 (lea).
+0x08D364	0x08D36A	instrucao_remontada	Continuidade após instrução estabelecida 0x08D362 (move).
+0x08D486	0x08D48C	instrucao_remontada	Continuidade após instrução estabelecida 0x08D482 (pea).
+0x08D4C8	0x08D4CE	instrucao_remontada	Continuidade após instrução estabelecida 0x08D4C6 (clr).
+0x08D542	0x08D548	instrucao_remontada	Continuidade após instrução estabelecida 0x08D540 (move).
+0x08D626	0x08D62C	instrucao_remontada	Continuidade após instrução estabelecida 0x08D624 (move).
+0x08D636	0x08D63C	instrucao_remontada	Continuidade após instrução estabelecida 0x08D632 (move).
+0x08D646	0x08D64C	instrucao_remontada	Continuidade após instrução estabelecida 0x08D642 (move).
+0x08D64C	0x08D652	instrucao_remontada	Queda do fluxo de 0x08D646 (jsr).
+0x08D652	0x08D658	instrucao_remontada	Queda do fluxo de 0x08D64C (jsr).
+0x08D7CC	0x08D7D2	instrucao_remontada	Continuidade após instrução estabelecida 0x08D7C8 (pea).
+0x08D7EA	0x08D7F0	instrucao_remontada	Continuidade após instrução estabelecida 0x08D7E6 (pea).
+0x08D80E	0x08D814	instrucao_remontada	Continuidade após instrução estabelecida 0x08D80A (pea).
+0x08D818	0x08D81E	instrucao_remontada	Continuidade após instrução estabelecida 0x08D814 (move).
+0x08D822	0x08D828	instrucao_remontada	Continuidade após instrução estabelecida 0x08D81E (pea).
+0x08D8B2	0x08D8B8	instrucao_remontada	Continuidade após instrução estabelecida 0x08D8AE (pea).
+0x08DB32	0x08DB38	instrucao_remontada	Continuidade após instrução estabelecida 0x08DB2E (pea).
+0x08DBA6	0x08DBAC	instrucao_remontada	Continuidade após instrução estabelecida 0x08DBA4 (move).
+0x08E208	0x08E20E	instrucao_remontada	Continuidade após instrução estabelecida 0x08E204 (movem).
+0x08E2DE	0x08E2E4	instrucao_remontada	Continuidade após instrução estabelecida 0x08E2DA (move).
+0x08E492	0x08E498	instrucao_remontada	Continuidade após instrução estabelecida 0x08E490 (move).
+0x08E49C	0x08E4A2	instrucao_remontada	Continuidade após instrução estabelecida 0x08E49A (move).
+0x08E500	0x08E506	instrucao_remontada	Continuidade após instrução estabelecida 0x08E4FC (pea).
+0x08E72C	0x08E732	instrucao_remontada	Continuidade após instrução estabelecida 0x08E728 (pea).
+0x08E76E	0x08E774	instrucao_remontada	Continuidade após instrução estabelecida 0x08E76A (move).
+0x08E7EE	0x08E7F4	instrucao_remontada	Continuidade após instrução estabelecida 0x08E7EC (bne).
+0x08E82C	0x08E832	instrucao_remontada	Continuidade após instrução estabelecida 0x08E82A (clr).
+0x08E91C	0x08E922	instrucao_remontada	Continuidade após instrução estabelecida 0x08E91A (bne).
+0x08EB16	0x08EB1C	instrucao_remontada	Continuidade após instrução estabelecida 0x08EB14 (beq).
+0x08F478	0x08F47E	instrucao_codificada	Continuidade após instrução estabelecida 0x08F474 (and). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F6BA	0x08F6C0	instrucao_remontada	Continuidade após instrução estabelecida 0x08F6B8 (bne). GNU as reproduz os bytes com jsr %fp@(0xffffffffffffffe4:w,%za0:w)@(0)
+0x08F752	0x08F758	instrucao_codificada	Continuidade após instrução estabelecida 0x08F74E (andi). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F7F0	0x08F7F6	instrucao_codificada	Continuidade após instrução estabelecida 0x08F7EC (andi). Decodificação GNU: G3 CFG. A diretiva preserva a codificação original quando as formas mnemônicas testadas diferem.
+0x08F9FA	0x08FA00	instrucao_remontada	Continuidade após instrução estabelecida 0x08F9F8 (lsr). GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)
+0x08FCF2	0x08FCF8	instrucao_remontada	Continuidade após instrução estabelecida 0x08FCF0 (lsr). GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)
+0x08FDCA	0x08FDD0	instrucao_remontada	Continuidade após instrução estabelecida 0x08FDC8 (lsr). GNU as reproduz os bytes com jmp %pc@(34:w,%d4:w:2)

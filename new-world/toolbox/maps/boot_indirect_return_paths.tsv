@@ -1,0 +1,8 @@
+start	end_exclusive	classification	evidence
+0x008800	0x00881A	instrucao_remontada	Entrada no campo $00834E do bloco tipo 1 $008346, referenciado pelo descritor $0081D2. Executa as operações $12 e $13 de A09E e transfere controle via JMP (A1). Destino de A1 não inferido.
+0x00C182	0x00C1E8	instrucao_remontada	LEA em $00C178 determina o retorno $00C182 para BRA.L $00C22A. O caminho retorna via jmp (A6). Repete com $00C190, $00C1A2, $00C1CC e $00C1E0. A variante $00C1BA usa $00C21E com retorno em A5 para $00C1C0.
+0x00EAB0	0x00EB14	instrucao_remontada	LEA em $00EAA6 determina continuação em $00EAB0 para BRA.L $00EB4E. Os bra.l seguintes usam endereços de continuação em A5 e saltos de retorno em $00EC6E, $00EC8A e $00ECA0.
+0x0124BE	0x0124CC	instrucao_remontada	Continuação do PMGROP $68 em $0124BC. Copia o primeiro byte da resposta para +$F(A3) e testa seu bit zero.
+0x0166DE	0x016744	instrucao_remontada	Fluxo cai de $0166DC. Chamadas F-line $FE04/$FE05 usam seletores em D0 carregados com MOVE.L imediato. Seis instruções retêm encoding longo para evitar a otimização MOVEQ do assembler.
+0x02FE7C	0x02FE80	preenchimento	Quatro bytes zero entre o RTS em $02FE7A e o bloco que coincide com a G3.
+0x02FE80	0x02FEE0	instrucao_remontada	96 bytes iguais à G3 $02AF80. Copia campos de A2, testa estado via BSR $02FE60, atualiza bits de A2+$14C e retorna 0 ou 1. Origem da entrada em aberto.

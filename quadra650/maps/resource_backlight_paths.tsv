@@ -1,0 +1,1603 @@
+start	end_exclusive	classification	evidence
+0x0D3CCD	0x0D3CE2	zeros	21 zeros entre o nome Pascal e os vetores executáveis
+0x0D3D3A	0x0D3D3E	instrucao_remontada	transferência em $0D3D82
+0x0D3D3E	0x0D3D40	instrucao_remontada	continuação de $0D3D3A
+0x0D3D40	0x0D3D44	instrucao_remontada	continuação de $0D3D3E
+0x0D3D44	0x0D3D46	instrucao_remontada	continuação de $0D3D40
+0x0D3D46	0x0D3D4A	instrucao_remontada	continuação de $0D3D44
+0x0D3D4A	0x0D3D4C	instrucao_remontada	continuação de $0D3D46
+0x0D3D4C	0x0D3D4E	instrucao_remontada	transferência em $0D3D70
+0x0D3D4E	0x0D3D50	instrucao_remontada	continuação de $0D3D4C
+0x0D3D50	0x0D3D52	instrucao_remontada	continuação de $0D3D4E
+0x0D3D52	0x0D3D54	instrucao_remontada	continuação de $0D3D50
+0x0D3D54	0x0D3D56	instrucao_remontada	continuação de $0D3D52
+0x0D3D56	0x0D3D5A	instrucao_remontada	continuação de $0D3D54
+0x0D3D5A	0x0D3D5E	instrucao_remontada	continuação de $0D3D56
+0x0D3D5E	0x0D3D60	instrucao_remontada	continuação de $0D3D5A
+0x0D3D60	0x0D3D62	instrucao_remontada	continuação de $0D3D5E
+0x0D3D62	0x0D3D64	instrucao_remontada	continuação de $0D3D60
+0x0D3D64	0x0D3D68	instrucao_remontada	transferência em $0D3D54
+0x0D3D68	0x0D3D6A	instrucao_remontada	transferência em $0D3D4A
+0x0D3D6A	0x0D3D6C	instrucao_remontada	continuação de $0D3D68
+0x0D3D6C	0x0D3D6E	instrucao_remontada	continuação de $0D3D6A
+0x0D3D6E	0x0D3D70	instrucao_remontada	continuação de $0D3D6C
+0x0D3D70	0x0D3D72	instrucao_remontada	continuação de $0D3D6E
+0x0D3D72	0x0D3D74	instrucao_remontada	continuação de $0D3D70
+0x0D3D74	0x0D3D78	instrucao_remontada	continuação de $0D3D72
+0x0D3D78	0x0D3D7A	instrucao_remontada	continuação de $0D3D74
+0x0D3D7A	0x0D3D7E	instrucao_remontada	PEA em $0D3CF6; ponteiro lido de 18(SP) e chamado em $0D3D22
+0x0D3D7E	0x0D3D82	instrucao_remontada	continuação de $0D3D7A
+0x0D3D82	0x0D3D86	instrucao_remontada	continuação de $0D3D7E
+0x0D3D86	0x0D3D88	instrucao_remontada	continuação de $0D3D82
+0x0D3D88	0x0D3D8A	instrucao_remontada	continuação de $0D3D86
+0x0D3D8A	0x0D3D8C	instrucao_remontada	continuação de $0D3D88
+0x0D3D8C	0x0D3D92	instrucao_remontada	continuação de $0D3D8A
+0x0D3D92	0x0D3D96	instrucao_remontada	continuação de $0D3D8C
+0x0D3D96	0x0D3D98	instrucao_remontada	transferência em $0D3D8A
+0x0D3D98	0x0D3D9A	instrucao_remontada	continuação de $0D3D96
+0x0D3D9A	0x0D3D9C	instrucao_remontada	continuação de $0D3D98
+0x0D3D9C	0x0D3DA0	instrucao_remontada	continuação de $0D3D9A
+0x0D3DA0	0x0D3DA2	instrucao_remontada	continuação de $0D3D9C
+0x0D3DA2	0x0D3DA4	instrucao_remontada	continuação de $0D3DA0
+0x0D3DA4	0x0D3DA6	instrucao_remontada	continuação de $0D3DA2
+0x0D3DA6	0x0D3DAC	instrucao_remontada	continuação de $0D3DA4
+0x0D3DAC	0x0D3DB0	instrucao_remontada	continuação de $0D3DA6
+0x0D3DB0	0x0D3DB8	instrucao_remontada	transferência em $0D3DA4
+0x0D3DB8	0x0D3DBC	instrucao_remontada	continuação de $0D3DB0
+0x0D3DBC	0x0D3DC0	instrucao_remontada	continuação de $0D3DB8
+0x0D3DC0	0x0D3DC6	instrucao_remontada	continuação de $0D3DBC
+0x0D3DC6	0x0D3DCA	instrucao_remontada	continuação de $0D3DC0
+0x0D3DCA	0x0D3DD0	instrucao_remontada	continuação de $0D3DC6
+0x0D3DD0	0x0D3DD6	instrucao_remontada	continuação de $0D3DCA
+0x0D3DD6	0x0D3DDC	instrucao_remontada	continuação de $0D3DD0
+0x0D3DDC	0x0D3DE0	instrucao_remontada	continuação de $0D3DD6
+0x0D3DE0	0x0D3DE2	instrucao_remontada	continuação de $0D3DDC
+0x0D3DE2	0x0D3DE6	instrucao_remontada	continuação de $0D3DE0
+0x0D3DE6	0x0D3DE8	instrucao_remontada	continuação de $0D3DE2
+0x0D3DE8	0x0D3DEC	instrucao_remontada	continuação de $0D3DE6
+0x0D3DEC	0x0D3DF0	instrucao_remontada	continuação de $0D3DE8
+0x0D3DF0	0x0D3DF2	instrucao_remontada	continuação de $0D3DEC
+0x0D3DF2	0x0D3DF6	instrucao_remontada	continuação de $0D3DF0
+0x0D3DF6	0x0D3DF8	instrucao_remontada	continuação de $0D3DF2
+0x0D3DF8	0x0D3DFA	instrucao_remontada	continuação de $0D3DF6
+0x0D3DFA	0x0D3DFE	instrucao_remontada	transferência em $0D3DF0
+0x0D3DFE	0x0D3E00	instrucao_remontada	continuação de $0D3DFA
+0x0D3E00	0x0D3E04	instrucao_remontada	continuação de $0D3DFE
+0x0D3E04	0x0D3E08	instrucao_remontada	continuação de $0D3E00
+0x0D3E08	0x0D3E0A	instrucao_remontada	continuação de $0D3E04
+0x0D3E0A	0x0D3E0E	instrucao_remontada	continuação de $0D3E08
+0x0D3E0E	0x0D3E12	instrucao_remontada	continuação de $0D3E0A
+0x0D3E12	0x0D3E14	instrucao_remontada	continuação de $0D3E0E
+0x0D3E14	0x0D3E18	instrucao_remontada	continuação de $0D3E12
+0x0D3E18	0x0D3E1C	instrucao_remontada	continuação de $0D3E14
+0x0D3E1C	0x0D3E1E	instrucao_remontada	continuação de $0D3E18
+0x0D3E1E	0x0D3E22	instrucao_remontada	continuação de $0D3E1C
+0x0D3E22	0x0D3E28	instrucao_remontada	continuação de $0D3E1E
+0x0D3E28	0x0D3E2C	instrucao_remontada	continuação de $0D3E22
+0x0D3E2C	0x0D3E2E	instrucao_remontada	continuação de $0D3E28
+0x0D3E2E	0x0D3E32	instrucao_remontada	continuação de $0D3E2C
+0x0D3E32	0x0D3E36	instrucao_remontada	continuação de $0D3E2E
+0x0D3E36	0x0D3E38	instrucao_remontada	continuação de $0D3E32
+0x0D3E38	0x0D3E3C	instrucao_remontada	continuação de $0D3E36
+0x0D3E3C	0x0D3E40	instrucao_remontada	continuação de $0D3E38
+0x0D3E40	0x0D3E42	instrucao_remontada	continuação de $0D3E3C
+0x0D3E42	0x0D3E46	instrucao_remontada	continuação de $0D3E40
+0x0D3E46	0x0D3E4A	instrucao_remontada	continuação de $0D3E42
+0x0D3E4A	0x0D3E4C	instrucao_remontada	continuação de $0D3E46
+0x0D3E4C	0x0D3E50	instrucao_remontada	continuação de $0D3E4A
+0x0D3E50	0x0D3E54	instrucao_remontada	continuação de $0D3E4C
+0x0D3E54	0x0D3E56	instrucao_remontada	continuação de $0D3E50
+0x0D3E56	0x0D3E5A	instrucao_remontada	continuação de $0D3E54
+0x0D3E5A	0x0D3E5E	instrucao_remontada	continuação de $0D3E56
+0x0D3E5E	0x0D3E60	instrucao_remontada	continuação de $0D3E5A
+0x0D3E60	0x0D3E64	instrucao_remontada	continuação de $0D3E5E
+0x0D3E64	0x0D3E68	instrucao_remontada	continuação de $0D3E60
+0x0D3E68	0x0D3E6A	instrucao_remontada	continuação de $0D3E64
+0x0D3E6A	0x0D3E6E	instrucao_remontada	continuação de $0D3E68
+0x0D3E6E	0x0D3E72	instrucao_remontada	continuação de $0D3E6A
+0x0D3E72	0x0D3E74	instrucao_remontada	continuação de $0D3E6E
+0x0D3E74	0x0D3E78	instrucao_remontada	continuação de $0D3E72
+0x0D3E78	0x0D3E7C	instrucao_remontada	continuação de $0D3E74
+0x0D3E7C	0x0D3E7E	instrucao_remontada	continuação de $0D3E78
+0x0D3E7E	0x0D3E80	instrucao_remontada	continuação de $0D3E7C
+0x0D3E80	0x0D3E84	instrucao_remontada	continuação de $0D3E7E
+0x0D3E84	0x0D3E86	instrucao_remontada	continuação de $0D3E80
+0x0D3E86	0x0D3E88	instrucao_remontada	continuação de $0D3E84
+0x0D3E88	0x0D3E8A	instrucao_remontada	continuação de $0D3E86
+0x0D3E8A	0x0D3E8C	instrucao_remontada	continuação de $0D3E88
+0x0D3E8C	0x0D3E8E	instrucao_remontada	continuação de $0D3E8A
+0x0D3E8E	0x0D3E92	instrucao_remontada	continuação de $0D3E8C
+0x0D3E92	0x0D3E96	instrucao_remontada	continuação de $0D3E8E
+0x0D3E96	0x0D3E98	instrucao_remontada	continuação de $0D3E92
+0x0D3E98	0x0D3E9C	instrucao_remontada	continuação de $0D3E96
+0x0D3E9C	0x0D3EA0	instrucao_remontada	continuação de $0D3E98
+0x0D3EA0	0x0D3EA2	instrucao_remontada	continuação de $0D3E9C
+0x0D3EA2	0x0D3EA6	instrucao_remontada	transferência em $0D3E7C
+0x0D3EA6	0x0D3EAC	instrucao_remontada	continuação de $0D3EA2
+0x0D3EAC	0x0D3EB0	instrucao_remontada	continuação de $0D3EA6
+0x0D3EB0	0x0D3EB4	instrucao_remontada	continuação de $0D3EAC
+0x0D3EB4	0x0D3EBA	instrucao_remontada	continuação de $0D3EB0
+0x0D3EBA	0x0D3EBE	instrucao_remontada	continuação de $0D3EB4
+0x0D3EBE	0x0D3EC0	instrucao_remontada	continuação de $0D3EBA
+0x0D3EC0	0x0D3EC4	instrucao_remontada	continuação de $0D3EBE
+0x0D3EC4	0x0D3EC8	instrucao_remontada	continuação de $0D3EC0
+0x0D3EC8	0x0D3ECC	instrucao_remontada	continuação de $0D3EC4
+0x0D3ECC	0x0D3ECE	instrucao_remontada	continuação de $0D3EC8
+0x0D3ECE	0x0D3ED4	instrucao_remontada	transferência em $0D3D92
+0x0D3ED4	0x0D3ED6	instrucao_remontada	continuação de $0D3ECE
+0x0D3ED6	0x0D3ED8	instrucao_remontada	continuação de $0D3ED4
+0x0D3ED8	0x0D3EDA	instrucao_remontada	continuação de $0D3ED6
+0x0D3EDA	0x0D3EDC	instrucao_remontada	continuação de $0D3ED8
+0x0D3EDC	0x0D3EE0	instrucao_remontada	PEA em $0D3D0E; ponteiro lido de 18(SP) e chamado em $0D3D22
+0x0D3EE0	0x0D3EE4	instrucao_remontada	continuação de $0D3EDC
+0x0D3EE4	0x0D3EE8	instrucao_remontada	continuação de $0D3EE0
+0x0D3EE8	0x0D3EEC	instrucao_remontada	continuação de $0D3EE4
+0x0D3EEC	0x0D3EEE	instrucao_remontada	continuação de $0D3EE8
+0x0D3EEE	0x0D3EF2	instrucao_remontada	continuação de $0D3EEC
+0x0D3EF2	0x0D3EF6	instrucao_remontada	continuação de $0D3EEE
+0x0D3EF6	0x0D3EFA	instrucao_remontada	continuação de $0D3EF2
+0x0D3EFA	0x0D3EFC	instrucao_remontada	continuação de $0D3EF6
+0x0D3EFC	0x0D3EFE	instrucao_remontada	continuação de $0D3EFA
+0x0D3EFE	0x0D3F00	instrucao_remontada	continuação de $0D3EFC
+0x0D3F00	0x0D3F04	instrucao_remontada	continuação de $0D3EFE
+0x0D3F04	0x0D3F06	instrucao_remontada	continuação de $0D3F00
+0x0D3F06	0x0D3F08	instrucao_remontada	continuação de $0D3F04
+0x0D3F08	0x0D3F0A	instrucao_remontada	continuação de $0D3F06
+0x0D3F0A	0x0D3F0E	instrucao_remontada	continuação de $0D3F08
+0x0D3F0E	0x0D3F10	instrucao_remontada	continuação de $0D3F0A
+0x0D3F10	0x0D3F14	instrucao_remontada	continuação de $0D3F0E
+0x0D3F14	0x0D3F18	instrucao_remontada	continuação de $0D3F10
+0x0D3F18	0x0D3F1E	instrucao_remontada	continuação de $0D3F14
+0x0D3F1E	0x0D3F20	instrucao_remontada	continuação de $0D3F18
+0x0D3F20	0x0D3F22	instrucao_remontada	continuação de $0D3F1E
+0x0D3F22	0x0D3F24	instrucao_remontada	continuação de $0D3F20
+0x0D3F24	0x0D3F26	instrucao_remontada	continuação de $0D3F22
+0x0D3F26	0x0D3F2C	instrucao_remontada	PEA em $0D3CFC; ponteiro lido de 18(SP) e chamado em $0D3D22
+0x0D3F2C	0x0D3F2E	instrucao_remontada	continuação de $0D3F26
+0x0D3F2E	0x0D3F30	instrucao_remontada	continuação de $0D3F2C
+0x0D3F30	0x0D3F32	instrucao_remontada	continuação de $0D3F2E
+0x0D3F32	0x0D3F36	instrucao_remontada	PEA em $0D3D02; ponteiro lido de 18(SP) e chamado em $0D3D22
+0x0D3F36	0x0D3F3A	instrucao_remontada	continuação de $0D3F32
+0x0D3F3A	0x0D3F3E	instrucao_remontada	continuação de $0D3F36
+0x0D3F3E	0x0D3F42	instrucao_remontada	continuação de $0D3F3A
+0x0D3F42	0x0D3F46	instrucao_remontada	continuação de $0D3F3E
+0x0D3F46	0x0D3F4C	instrucao_remontada	continuação de $0D3F42
+0x0D3F4C	0x0D3F4E	instrucao_remontada	continuação de $0D3F46
+0x0D3F4E	0x0D3F52	instrucao_remontada	continuação de $0D3F4C
+0x0D3F52	0x0D3F56	instrucao_remontada	continuação de $0D3F4E
+0x0D3F56	0x0D3F5A	instrucao_remontada	continuação de $0D3F52
+0x0D3F5A	0x0D3F5E	instrucao_remontada	continuação de $0D3F56
+0x0D3F5E	0x0D3F62	instrucao_remontada	continuação de $0D3F5A
+0x0D3F62	0x0D3F64	instrucao_remontada	continuação de $0D3F5E
+0x0D3F64	0x0D3F68	instrucao_remontada	continuação de $0D3F62
+0x0D3F68	0x0D3F6C	instrucao_remontada	continuação de $0D3F64
+0x0D3F6C	0x0D3F6E	tabela	JSR/JMP em $0D3F68: índice 0 de 5
+0x0D3F6E	0x0D3F70	tabela	JSR/JMP em $0D3F68: índice 1 de 5
+0x0D3F70	0x0D3F72	tabela	JSR/JMP em $0D3F68: índice 2 de 5
+0x0D3F72	0x0D3F74	tabela	JSR/JMP em $0D3F68: índice 3 de 5
+0x0D3F74	0x0D3F76	tabela	JSR/JMP em $0D3F68: índice 4 de 5
+0x0D3F76	0x0D3F7A	instrucao_remontada	seletor 0 da tabela $0D3F6C
+0x0D3F7A	0x0D3F7C	instrucao_remontada	continuação de $0D3F76
+0x0D3F7C	0x0D3F7E	instrucao_remontada	continuação de $0D3F7A
+0x0D3F7E	0x0D3F80	instrucao_remontada	continuação de $0D3F7C
+0x0D3F80	0x0D3F82	instrucao_remontada	transferência em $0D3F7A
+0x0D3F82	0x0D3F88	instrucao_remontada	continuação de $0D3F80
+0x0D3F88	0x0D3F8C	instrucao_remontada	continuação de $0D3F82
+0x0D3F8C	0x0D3F90	instrucao_remontada	continuação de $0D3F88
+0x0D3F90	0x0D3F94	instrucao_remontada	continuação de $0D3F8C
+0x0D3F94	0x0D3F98	instrucao_remontada	seletor 3 da tabela $0D3F6C
+0x0D3F98	0x0D3F9A	instrucao_remontada	continuação de $0D3F94
+0x0D3F9A	0x0D3F9C	instrucao_remontada	continuação de $0D3F98
+0x0D3F9C	0x0D3F9E	instrucao_remontada	continuação de $0D3F9A
+0x0D3F9E	0x0D3FA0	instrucao_remontada	continuação de $0D3F9C
+0x0D3FA0	0x0D3FA2	instrucao_remontada	continuação de $0D3F9E
+0x0D3FA2	0x0D3FA4	instrucao_remontada	continuação de $0D3FA0
+0x0D3FA4	0x0D3FA6	instrucao_remontada	continuação de $0D3FA2
+0x0D3FA6	0x0D3FA8	instrucao_remontada	transferência em $0D3FA0
+0x0D3FA8	0x0D3FAA	instrucao_remontada	continuação de $0D3FA6
+0x0D3FAA	0x0D3FAC	instrucao_remontada	continuação de $0D3FA8
+0x0D3FAC	0x0D3FAE	instrucao_remontada	continuação de $0D3FAA
+0x0D3FAE	0x0D3FB0	instrucao_remontada	transferência em $0D3FA8
+0x0D3FB0	0x0D3FB2	instrucao_remontada	transferência em $0D3FA4
+0x0D3FB2	0x0D3FB6	instrucao_remontada	continuação de $0D3FB0
+0x0D3FB6	0x0D3FBA	instrucao_remontada	continuação de $0D3FB2
+0x0D3FBA	0x0D3FBE	instrucao_remontada	continuação de $0D3FB6
+0x0D3FBE	0x0D3FC0	instrucao_remontada	continuação de $0D3FBA
+0x0D3FC0	0x0D3FC4	instrucao_remontada	continuação de $0D3FBE
+0x0D3FC4	0x0D3FC6	instrucao_remontada	continuação de $0D3FC0
+0x0D3FC6	0x0D3FC8	instrucao_remontada	continuação de $0D3FC4
+0x0D3FC8	0x0D3FCC	instrucao_remontada	transferência em $0D3FBE
+0x0D3FCC	0x0D3FCE	instrucao_remontada	continuação de $0D3FC8
+0x0D3FCE	0x0D3FD2	instrucao_remontada	continuação de $0D3FCC
+0x0D3FD2	0x0D3FD4	instrucao_remontada	continuação de $0D3FCE
+0x0D3FD4	0x0D3FD8	instrucao_remontada	continuação de $0D3FD2
+0x0D3FD8	0x0D3FDA	instrucao_remontada	continuação de $0D3FD4
+0x0D3FDA	0x0D3FDC	instrucao_remontada	continuação de $0D3FD8
+0x0D3FDC	0x0D3FE0	instrucao_remontada	continuação de $0D3FDA
+0x0D3FE0	0x0D3FE2	instrucao_remontada	continuação de $0D3FDC
+0x0D3FE2	0x0D3FE6	instrucao_remontada	continuação de $0D3FE0
+0x0D3FE6	0x0D3FE8	instrucao_remontada	continuação de $0D3FE2
+0x0D3FE8	0x0D3FEA	instrucao_remontada	continuação de $0D3FE6
+0x0D3FEA	0x0D3FF0	instrucao_remontada	seletor 4 da tabela $0D3F6C
+0x0D3FF0	0x0D3FF2	instrucao_remontada	continuação de $0D3FEA
+0x0D3FF2	0x0D3FF4	instrucao_remontada	continuação de $0D3FF0
+0x0D3FF4	0x0D3FF6	instrucao_remontada	continuação de $0D3FF2
+0x0D3FF6	0x0D3FFA	instrucao_remontada	transferência em $0D3FF0
+0x0D3FFA	0x0D3FFC	instrucao_remontada	continuação de $0D3FF6
+0x0D3FFC	0x0D4000	instrucao_remontada	continuação de $0D3FFA
+0x0D4000	0x0D4002	instrucao_remontada	continuação de $0D3FFC
+0x0D4002	0x0D4006	instrucao_remontada	transferência em $0D3FFA
+0x0D4006	0x0D400A	instrucao_remontada	continuação de $0D4002
+0x0D400A	0x0D400C	instrucao_remontada	continuação de $0D4006
+0x0D400C	0x0D4010	instrucao_remontada	continuação de $0D400A
+0x0D4010	0x0D4012	instrucao_remontada	continuação de $0D400C
+0x0D4012	0x0D4014	instrucao_remontada	continuação de $0D4010
+0x0D4014	0x0D4018	instrucao_remontada	continuação de $0D4012
+0x0D4018	0x0D401A	instrucao_remontada	continuação de $0D4014
+0x0D401A	0x0D401E	instrucao_remontada	continuação de $0D4018
+0x0D401E	0x0D4020	instrucao_remontada	continuação de $0D401A
+0x0D4020	0x0D4022	instrucao_remontada	continuação de $0D401E
+0x0D4022	0x0D4024	instrucao_remontada	seletor 1 da tabela $0D3F6C
+0x0D4024	0x0D4026	instrucao_remontada	continuação de $0D4022
+0x0D4026	0x0D402A	instrucao_remontada	continuação de $0D4024
+0x0D402A	0x0D402C	instrucao_remontada	continuação de $0D4026
+0x0D402C	0x0D402E	instrucao_remontada	continuação de $0D402A
+0x0D402E	0x0D4030	instrucao_remontada	continuação de $0D402C
+0x0D4030	0x0D4032	instrucao_remontada	continuação de $0D402E
+0x0D4032	0x0D4038	instrucao_remontada	continuação de $0D4030
+0x0D4038	0x0D403C	instrucao_remontada	continuação de $0D4032
+0x0D403C	0x0D4042	instrucao_remontada	continuação de $0D4038
+0x0D4042	0x0D4044	instrucao_remontada	continuação de $0D403C
+0x0D4044	0x0D4046	instrucao_remontada	continuação de $0D4042
+0x0D4046	0x0D4048	instrucao_remontada	continuação de $0D4044
+0x0D4048	0x0D404A	instrucao_remontada	continuação de $0D4046
+0x0D404A	0x0D404E	instrucao_remontada	PEA em $0D3D08; ponteiro lido de 18(SP) e chamado em $0D3D22
+0x0D404E	0x0D4052	instrucao_remontada	continuação de $0D404A
+0x0D4052	0x0D4056	instrucao_remontada	continuação de $0D404E
+0x0D4056	0x0D4058	instrucao_remontada	continuação de $0D4052
+0x0D4058	0x0D405C	instrucao_remontada	continuação de $0D4056
+0x0D405C	0x0D4060	instrucao_remontada	continuação de $0D4058
+0x0D4060	0x0D4066	instrucao_remontada	continuação de $0D405C
+0x0D4066	0x0D406A	instrucao_remontada	continuação de $0D4060
+0x0D406A	0x0D406E	instrucao_remontada	continuação de $0D4066
+0x0D406E	0x0D4070	instrucao_remontada	continuação de $0D406A
+0x0D4070	0x0D4074	instrucao_remontada	continuação de $0D406E
+0x0D4074	0x0D4076	instrucao_remontada	continuação de $0D4070
+0x0D4076	0x0D4078	instrucao_remontada	continuação de $0D4074
+0x0D4078	0x0D407C	instrucao_remontada	continuação de $0D4076
+0x0D407C	0x0D4080	instrucao_remontada	continuação de $0D4078
+0x0D4080	0x0D4082	tabela	JSR/JMP em $0D407C: índice 0 de 7
+0x0D4082	0x0D4084	tabela	JSR/JMP em $0D407C: índice 1 de 7
+0x0D4084	0x0D4086	tabela	JSR/JMP em $0D407C: índice 2 de 7
+0x0D4086	0x0D4088	tabela	JSR/JMP em $0D407C: índice 3 de 7
+0x0D4088	0x0D408A	tabela	JSR/JMP em $0D407C: índice 4 de 7
+0x0D408A	0x0D408C	tabela	JSR/JMP em $0D407C: índice 5 de 7
+0x0D408C	0x0D408E	tabela	JSR/JMP em $0D407C: índice 6 de 7
+0x0D408E	0x0D4094	instrucao_remontada	seletor 6 da tabela $0D4080
+0x0D4094	0x0D4096	instrucao_remontada	continuação de $0D408E
+0x0D4096	0x0D409C	instrucao_remontada	seletor 0 da tabela $0D4080
+0x0D409C	0x0D409E	instrucao_remontada	continuação de $0D4096
+0x0D409E	0x0D40A2	instrucao_remontada	seletor 2 da tabela $0D4080
+0x0D40A2	0x0D40A8	instrucao_remontada	continuação de $0D409E
+0x0D40A8	0x0D40AC	instrucao_remontada	continuação de $0D40A2
+0x0D40AC	0x0D40B0	instrucao_remontada	continuação de $0D40A8
+0x0D40B0	0x0D40B2	instrucao_remontada	continuação de $0D40AC
+0x0D40B2	0x0D40B6	instrucao_remontada	seletor 5 da tabela $0D4080
+0x0D40B6	0x0D40BA	instrucao_remontada	continuação de $0D40B2
+0x0D40BA	0x0D40BC	instrucao_remontada	continuação de $0D40B6
+0x0D40BC	0x0D40BE	instrucao_remontada	continuação de $0D40BA
+0x0D40BE	0x0D40C4	instrucao_remontada	continuação de $0D40BC
+0x0D40C4	0x0D40C6	instrucao_remontada	continuação de $0D40BE
+0x0D40C6	0x0D40C8	instrucao_remontada	seletor 1 da tabela $0D4080
+0x0D40C8	0x0D40CA	instrucao_remontada	continuação de $0D40C6
+0x0D40CA	0x0D40CE	instrucao_remontada	continuação de $0D40C8
+0x0D40CE	0x0D40D0	instrucao_remontada	continuação de $0D40CA
+0x0D40D0	0x0D40D2	instrucao_remontada	continuação de $0D40CE
+0x0D40D2	0x0D40D4	instrucao_remontada	continuação de $0D40D0
+0x0D40D4	0x0D40DA	instrucao_remontada	continuação de $0D40D2
+0x0D40DA	0x0D40DE	instrucao_remontada	continuação de $0D40D4
+0x0D40DE	0x0D40E4	instrucao_remontada	continuação de $0D40DA
+0x0D40E4	0x0D40E6	instrucao_remontada	continuação de $0D40DE
+0x0D40E6	0x0D40E8	instrucao_remontada	continuação de $0D40E4
+0x0D40E8	0x0D40EA	instrucao_remontada	continuação de $0D40E6
+0x0D40EA	0x0D40EC	instrucao_remontada	continuação de $0D40E8
+0x0D40EC	0x0D40EE	instrucao_remontada	ponteiro relativo +24 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D40EE	0x0D40F0	instrucao_remontada	continuação de $0D40EC
+0x0D40F0	0x0D40F4	instrucao_remontada	transferência em $0D438E
+0x0D40F4	0x0D40F8	instrucao_remontada	continuação de $0D40F0
+0x0D40F8	0x0D40FC	instrucao_remontada	continuação de $0D40F4
+0x0D40FC	0x0D4100	instrucao_remontada	continuação de $0D40F8
+0x0D4100	0x0D4102	instrucao_remontada	continuação de $0D40FC
+0x0D4102	0x0D4104	instrucao_remontada	continuação de $0D4100
+0x0D4104	0x0D4106	instrucao_remontada	continuação de $0D4102
+0x0D4106	0x0D410C	instrucao_remontada	continuação de $0D4104
+0x0D410C	0x0D4112	instrucao_remontada	continuação de $0D4106
+0x0D4112	0x0D4114	instrucao_remontada	continuação de $0D410C
+0x0D4114	0x0D4118	instrucao_remontada	continuação de $0D4112
+0x0D4118	0x0D411A	instrucao_remontada	continuação de $0D4114
+0x0D411A	0x0D411C	instrucao_remontada	continuação de $0D4118
+0x0D411C	0x0D4120	instrucao_remontada	continuação de $0D411A
+0x0D4120	0x0D4122	instrucao_remontada	continuação de $0D411C
+0x0D4122	0x0D4124	instrucao_remontada	ponteiro relativo +24 do perfil $0D4612, copiado no Open em $0D3E28–$0D3E74
+0x0D4124	0x0D4128	instrucao_remontada	continuação de $0D4122
+0x0D4128	0x0D412A	instrucao_remontada	continuação de $0D4124
+0x0D412A	0x0D412C	instrucao_remontada	continuação de $0D4128
+0x0D412C	0x0D4132	instrucao_remontada	continuação de $0D412A
+0x0D4132	0x0D4134	instrucao_remontada	continuação de $0D412C
+0x0D4134	0x0D4136	instrucao_remontada	continuação de $0D4132
+0x0D4136	0x0D413A	instrucao_remontada	continuação de $0D4134
+0x0D413A	0x0D413C	instrucao_remontada	continuação de $0D4136
+0x0D413C	0x0D413E	instrucao_remontada	continuação de $0D413A
+0x0D413E	0x0D4142	instrucao_remontada	continuação de $0D413C
+0x0D4142	0x0D4144	instrucao_remontada	continuação de $0D413E
+0x0D4144	0x0D4146	instrucao_remontada	continuação de $0D4142
+0x0D4146	0x0D4148	instrucao_remontada	continuação de $0D4144
+0x0D4148	0x0D414A	instrucao_remontada	continuação de $0D4146
+0x0D414A	0x0D414C	instrucao_remontada	continuação de $0D4148
+0x0D414C	0x0D414E	instrucao_remontada	continuação de $0D414A
+0x0D414E	0x0D4152	instrucao_remontada	continuação de $0D414C
+0x0D4152	0x0D4154	instrucao_remontada	continuação de $0D414E
+0x0D4154	0x0D4156	instrucao_remontada	continuação de $0D4152
+0x0D4156	0x0D4158	instrucao_remontada	continuação de $0D4154
+0x0D4158	0x0D415A	instrucao_remontada	continuação de $0D4156
+0x0D415A	0x0D415C	instrucao_remontada	continuação de $0D4158
+0x0D415C	0x0D4160	instrucao_remontada	continuação de $0D415A
+0x0D4160	0x0D4162	instrucao_remontada	continuação de $0D415C
+0x0D4162	0x0D4168	instrucao_remontada	continuação de $0D4160
+0x0D4168	0x0D416A	instrucao_remontada	continuação de $0D4162
+0x0D416A	0x0D416C	instrucao_remontada	continuação de $0D4168
+0x0D416C	0x0D4170	instrucao_remontada	transferência em $0D4136
+0x0D4170	0x0D4174	instrucao_remontada	continuação de $0D416C
+0x0D4174	0x0D4178	instrucao_remontada	continuação de $0D4170
+0x0D4178	0x0D417C	instrucao_remontada	continuação de $0D4174
+0x0D417C	0x0D417E	instrucao_remontada	continuação de $0D4178
+0x0D417E	0x0D4180	instrucao_remontada	continuação de $0D417C
+0x0D4180	0x0D4182	instrucao_remontada	continuação de $0D417E
+0x0D4182	0x0D4186	instrucao_remontada	continuação de $0D4180
+0x0D4186	0x0D4188	instrucao_remontada	continuação de $0D4182
+0x0D4188	0x0D418A	instrucao_remontada	continuação de $0D4186
+0x0D418A	0x0D418C	instrucao_remontada	continuação de $0D4188
+0x0D418C	0x0D418E	instrucao_remontada	continuação de $0D418A
+0x0D418E	0x0D4192	instrucao_remontada	continuação de $0D418C
+0x0D4192	0x0D4194	instrucao_remontada	continuação de $0D418E
+0x0D4194	0x0D4198	instrucao_remontada	continuação de $0D4192
+0x0D4198	0x0D419E	instrucao_remontada	continuação de $0D4194
+0x0D419E	0x0D41A2	instrucao_remontada	continuação de $0D4198
+0x0D41A2	0x0D41A4	instrucao_remontada	continuação de $0D419E
+0x0D41A4	0x0D41A8	instrucao_remontada	continuação de $0D41A2
+0x0D41A8	0x0D41AA	instrucao_remontada	continuação de $0D41A4
+0x0D41AA	0x0D41AC	instrucao_remontada	continuação de $0D41A8
+0x0D41AC	0x0D41AE	instrucao_remontada	continuação de $0D41AA
+0x0D41AE	0x0D41B4	instrucao_remontada	continuação de $0D41AC
+0x0D41B4	0x0D41B6	instrucao_remontada	continuação de $0D41AE
+0x0D41B6	0x0D41BA	instrucao_remontada	continuação de $0D41B4
+0x0D41BA	0x0D41BE	instrucao_remontada	continuação de $0D41B6
+0x0D41BE	0x0D41C0	instrucao_remontada	continuação de $0D41BA
+0x0D41C0	0x0D41C2	instrucao_remontada	continuação de $0D41BE
+0x0D41C2	0x0D41C8	instrucao_remontada	continuação de $0D41C0
+0x0D41C8	0x0D41CA	instrucao_remontada	continuação de $0D41C2
+0x0D41CA	0x0D41CC	instrucao_remontada	continuação de $0D41C8
+0x0D41CC	0x0D41D0	instrucao_remontada	transferência em $0D415C
+0x0D41D0	0x0D41D4	instrucao_remontada	continuação de $0D41CC
+0x0D41D4	0x0D41D8	instrucao_remontada	continuação de $0D41D0
+0x0D41D8	0x0D41DC	instrucao_remontada	continuação de $0D41D4
+0x0D41DC	0x0D41DE	instrucao_remontada	continuação de $0D41D8
+0x0D41DE	0x0D41E0	instrucao_remontada	continuação de $0D41DC
+0x0D41E0	0x0D41E2	instrucao_remontada	continuação de $0D41DE
+0x0D41E2	0x0D41E4	instrucao_remontada	continuação de $0D41E0
+0x0D41E4	0x0D41E8	instrucao_remontada	continuação de $0D41E2
+0x0D41E8	0x0D41EC	instrucao_remontada	continuação de $0D41E4
+0x0D41EC	0x0D41F0	instrucao_remontada	continuação de $0D41E8
+0x0D41F0	0x0D41F2	instrucao_remontada	continuação de $0D41EC
+0x0D41F2	0x0D41F6	instrucao_remontada	continuação de $0D41F0
+0x0D41F6	0x0D41F8	instrucao_remontada	continuação de $0D41F2
+0x0D41F8	0x0D41FA	instrucao_remontada	continuação de $0D41F6
+0x0D41FA	0x0D41FE	instrucao_remontada	transferência em $0D41F0
+0x0D41FE	0x0D4200	instrucao_remontada	continuação de $0D41FA
+0x0D4200	0x0D4204	instrucao_remontada	continuação de $0D41FE
+0x0D4204	0x0D4206	instrucao_remontada	continuação de $0D4200
+0x0D4206	0x0D420A	instrucao_remontada	continuação de $0D4204
+0x0D420A	0x0D420C	instrucao_remontada	continuação de $0D4206
+0x0D420C	0x0D420E	instrucao_remontada	continuação de $0D420A
+0x0D420E	0x0D4210	instrucao_remontada	continuação de $0D420C
+0x0D4210	0x0D4212	instrucao_remontada	continuação de $0D420E
+0x0D4212	0x0D4214	instrucao_remontada	continuação de $0D4210
+0x0D4214	0x0D4216	instrucao_remontada	continuação de $0D4212
+0x0D4216	0x0D4218	instrucao_remontada	continuação de $0D4214
+0x0D4218	0x0D421E	instrucao_remontada	continuação de $0D4216
+0x0D421E	0x0D4220	instrucao_remontada	continuação de $0D4218
+0x0D4220	0x0D4222	instrucao_remontada	continuação de $0D421E
+0x0D4222	0x0D4224	instrucao_remontada	continuação de $0D4220
+0x0D4224	0x0D4226	instrucao_remontada	continuação de $0D4222
+0x0D4226	0x0D4228	instrucao_remontada	continuação de $0D4224
+0x0D4228	0x0D422A	instrucao_remontada	continuação de $0D4226
+0x0D422A	0x0D422C	instrucao_remontada	continuação de $0D4228
+0x0D422C	0x0D422E	instrucao_remontada	continuação de $0D422A
+0x0D422E	0x0D4230	instrucao_remontada	continuação de $0D422C
+0x0D4230	0x0D4234	instrucao_remontada	continuação de $0D422E
+0x0D4234	0x0D4236	instrucao_remontada	continuação de $0D4230
+0x0D4236	0x0D423A	instrucao_remontada	continuação de $0D4234
+0x0D423A	0x0D423C	instrucao_remontada	continuação de $0D4236
+0x0D423C	0x0D4240	instrucao_remontada	continuação de $0D423A
+0x0D4240	0x0D4242	instrucao_remontada	continuação de $0D423C
+0x0D4242	0x0D4246	instrucao_remontada	transferência em $0D5030
+0x0D4246	0x0D4248	instrucao_remontada	continuação de $0D4242
+0x0D4248	0x0D424A	instrucao_remontada	continuação de $0D4246
+0x0D424A	0x0D424C	instrucao_remontada	continuação de $0D4248
+0x0D424C	0x0D424E	instrucao_remontada	continuação de $0D424A
+0x0D424E	0x0D4252	instrucao_remontada	continuação de $0D424C
+0x0D4252	0x0D4254	instrucao_remontada	continuação de $0D424E
+0x0D4254	0x0D4256	instrucao_remontada	continuação de $0D4252
+0x0D4256	0x0D4258	trap_line_a	continuação de $0D4254
+0x0D4258	0x0D425A	instrucao_remontada	continuação de $0D4256
+0x0D425A	0x0D425E	instrucao_remontada	continuação de $0D4258
+0x0D425E	0x0D4262	instrucao_remontada	continuação de $0D425A
+0x0D4262	0x0D4264	instrucao_remontada	continuação de $0D425E
+0x0D4264	0x0D4266	instrucao_remontada	continuação de $0D4262
+0x0D4266	0x0D426A	instrucao_remontada	continuação de $0D4264
+0x0D426A	0x0D426C	instrucao_remontada	continuação de $0D4266
+0x0D426C	0x0D426E	instrucao_remontada	continuação de $0D426A
+0x0D426E	0x0D4270	instrucao_remontada	continuação de $0D426C
+0x0D4270	0x0D4272	instrucao_remontada	continuação de $0D426E
+0x0D4272	0x0D4276	instrucao_remontada	transferência em $0D4FA6
+0x0D4276	0x0D427A	instrucao_remontada	continuação de $0D4272
+0x0D427A	0x0D427E	instrucao_remontada	continuação de $0D4276
+0x0D427E	0x0D4280	instrucao_remontada	continuação de $0D427A
+0x0D4280	0x0D4282	instrucao_remontada	continuação de $0D427E
+0x0D4282	0x0D4284	instrucao_remontada	continuação de $0D4280
+0x0D4284	0x0D4286	instrucao_remontada	continuação de $0D4282
+0x0D4286	0x0D4288	instrucao_remontada	continuação de $0D4284
+0x0D4288	0x0D428A	instrucao_remontada	continuação de $0D4286
+0x0D428A	0x0D428E	instrucao_remontada	continuação de $0D4288
+0x0D428E	0x0D4290	instrucao_remontada	continuação de $0D428A
+0x0D4290	0x0D4292	instrucao_remontada	continuação de $0D428E
+0x0D4292	0x0D4294	trap_line_a	continuação de $0D4290
+0x0D4294	0x0D4296	instrucao_remontada	continuação de $0D4292
+0x0D4296	0x0D4298	instrucao_remontada	continuação de $0D4294
+0x0D4298	0x0D429C	instrucao_remontada	continuação de $0D4296
+0x0D429C	0x0D42A0	instrucao_remontada	continuação de $0D4298
+0x0D42A0	0x0D42A4	instrucao_remontada	continuação de $0D429C
+0x0D42A4	0x0D42A6	instrucao_remontada	continuação de $0D42A0
+0x0D42A6	0x0D42A8	instrucao_remontada	continuação de $0D42A4
+0x0D42A8	0x0D42AA	instrucao_remontada	continuação de $0D42A6
+0x0D42AA	0x0D42AE	instrucao_remontada	continuação de $0D42A8
+0x0D42AE	0x0D42B0	instrucao_remontada	continuação de $0D42AA
+0x0D42B0	0x0D42B2	instrucao_remontada	continuação de $0D42AE
+0x0D42B2	0x0D42B4	instrucao_remontada	continuação de $0D42B0
+0x0D42B4	0x0D42B6	instrucao_remontada	continuação de $0D42B2
+0x0D42B6	0x0D42B8	instrucao_remontada	continuação de $0D42B4
+0x0D42B8	0x0D42BC	instrucao_remontada	continuação de $0D42B6
+0x0D42BC	0x0D42BE	instrucao_remontada	continuação de $0D42B8
+0x0D42BE	0x0D42C0	instrucao_remontada	continuação de $0D42BC
+0x0D42C0	0x0D42C2	trap_line_a	continuação de $0D42BE
+0x0D42C2	0x0D42C8	instrucao_remontada	continuação de $0D42C0
+0x0D42C8	0x0D42CA	instrucao_remontada	continuação de $0D42C2
+0x0D42CA	0x0D42CC	instrucao_remontada	continuação de $0D42C8
+0x0D42CC	0x0D42D0	instrucao_remontada	transferência em $0D4342
+0x0D42D0	0x0D42D4	instrucao_remontada	continuação de $0D42CC
+0x0D42D4	0x0D42D8	instrucao_remontada	continuação de $0D42D0
+0x0D42D8	0x0D42DE	instrucao_remontada	continuação de $0D42D4
+0x0D42DE	0x0D42E0	instrucao_remontada	continuação de $0D42D8
+0x0D42E0	0x0D42E2	instrucao_remontada	continuação de $0D42DE
+0x0D42E2	0x0D42E4	instrucao_remontada	continuação de $0D42E0
+0x0D42E4	0x0D42E6	instrucao_remontada	continuação de $0D42E2
+0x0D42E6	0x0D42E8	instrucao_remontada	continuação de $0D42E4
+0x0D42E8	0x0D42EA	instrucao_remontada	continuação de $0D42E6
+0x0D42EA	0x0D42EC	instrucao_remontada	continuação de $0D42E8
+0x0D42EC	0x0D42F0	instrucao_remontada	continuação de $0D42EA
+0x0D42F0	0x0D42F2	instrucao_remontada	continuação de $0D42EC
+0x0D42F2	0x0D42F6	instrucao_remontada	continuação de $0D42F0
+0x0D42F6	0x0D42F8	instrucao_remontada	continuação de $0D42F2
+0x0D42F8	0x0D42FA	instrucao_remontada	continuação de $0D42F6
+0x0D42FA	0x0D42FC	instrucao_remontada	continuação de $0D42F8
+0x0D42FC	0x0D42FE	instrucao_remontada	continuação de $0D42FA
+0x0D42FE	0x0D4300	instrucao_remontada	continuação de $0D42FC
+0x0D4300	0x0D4302	instrucao_remontada	continuação de $0D42FE
+0x0D4302	0x0D4306	instrucao_remontada	continuação de $0D4300
+0x0D4306	0x0D4308	instrucao_remontada	continuação de $0D4302
+0x0D4308	0x0D430C	instrucao_remontada	continuação de $0D4306
+0x0D430C	0x0D430E	instrucao_remontada	continuação de $0D4308
+0x0D430E	0x0D4310	instrucao_remontada	continuação de $0D430C
+0x0D4310	0x0D4312	instrucao_remontada	continuação de $0D430E
+0x0D4312	0x0D4314	instrucao_remontada	continuação de $0D4310
+0x0D4314	0x0D4318	instrucao_remontada	continuação de $0D4312
+0x0D4318	0x0D431A	instrucao_remontada	continuação de $0D4314
+0x0D431A	0x0D431C	instrucao_remontada	continuação de $0D4318
+0x0D431C	0x0D431E	instrucao_remontada	continuação de $0D431A
+0x0D431E	0x0D4320	instrucao_remontada	continuação de $0D431C
+0x0D4320	0x0D4322	instrucao_remontada	transferência em $0D431A
+0x0D4322	0x0D4326	instrucao_remontada	continuação de $0D4320
+0x0D4326	0x0D4328	instrucao_remontada	continuação de $0D4322
+0x0D4328	0x0D432C	instrucao_remontada	ponteiro relativo +28 do perfil $0D45A6, copiado no Open em $0D3E28–$0D3E74
+0x0D432C	0x0D4330	instrucao_remontada	continuação de $0D4328
+0x0D4330	0x0D4336	instrucao_remontada	continuação de $0D432C
+0x0D4336	0x0D4338	instrucao_remontada	continuação de $0D4330
+0x0D4338	0x0D433C	instrucao_remontada	continuação de $0D4336
+0x0D433C	0x0D433E	instrucao_remontada	continuação de $0D4338
+0x0D433E	0x0D4340	instrucao_remontada	continuação de $0D433C
+0x0D4340	0x0D4342	instrucao_remontada	continuação de $0D433E
+0x0D4342	0x0D4346	instrucao_remontada	continuação de $0D4340
+0x0D4346	0x0D434C	instrucao_remontada	continuação de $0D4342
+0x0D434C	0x0D434E	instrucao_remontada	continuação de $0D4346
+0x0D434E	0x0D4352	instrucao_remontada	continuação de $0D434C
+0x0D4352	0x0D4356	instrucao_remontada	continuação de $0D434E
+0x0D4356	0x0D435C	instrucao_remontada	continuação de $0D4352
+0x0D435C	0x0D435E	instrucao_remontada	continuação de $0D4356
+0x0D435E	0x0D4362	instrucao_remontada	continuação de $0D435C
+0x0D4362	0x0D4364	instrucao_remontada	continuação de $0D435E
+0x0D4364	0x0D4366	instrucao_remontada	continuação de $0D4362
+0x0D4366	0x0D4368	instrucao_remontada	continuação de $0D4364
+0x0D4368	0x0D436A	instrucao_remontada	continuação de $0D4366
+0x0D436A	0x0D4370	instrucao_remontada	continuação de $0D4368
+0x0D4370	0x0D4376	instrucao_remontada	continuação de $0D436A
+0x0D4376	0x0D4378	instrucao_remontada	continuação de $0D4370
+0x0D4378	0x0D437C	instrucao_remontada	continuação de $0D4376
+0x0D437C	0x0D437E	instrucao_remontada	continuação de $0D4378
+0x0D437E	0x0D4382	instrucao_remontada	transferência em $0D4376
+0x0D4382	0x0D4386	instrucao_remontada	continuação de $0D437E
+0x0D4386	0x0D438A	instrucao_remontada	transferência em $0D4368
+0x0D438A	0x0D438C	instrucao_remontada	continuação de $0D4386
+0x0D438C	0x0D438E	instrucao_remontada	função de tarefa gravada em +22(A3) em $0D3EB0 e entregue em $0D3EC4
+0x0D438E	0x0D4392	instrucao_remontada	continuação de $0D438C
+0x0D4392	0x0D4394	instrucao_remontada	continuação de $0D438E
+0x0D4394	0x0D4396	instrucao_remontada	continuação de $0D4392
+0x0D4396	0x0D439A	instrucao_remontada	prólogo e epílogo 68k, usa estado em $0D43DA; chamador indeterminado
+0x0D439A	0x0D439E	instrucao_remontada	continuação de $0D4396
+0x0D439E	0x0D43A0	instrucao_remontada	continuação de $0D439A
+0x0D43A0	0x0D43A4	instrucao_remontada	continuação de $0D439E
+0x0D43A4	0x0D43A6	instrucao_remontada	continuação de $0D43A0
+0x0D43A6	0x0D43AA	instrucao_remontada	continuação de $0D43A4
+0x0D43AA	0x0D43AC	instrucao_remontada	continuação de $0D43A6
+0x0D43AC	0x0D43B0	instrucao_remontada	continuação de $0D43AA
+0x0D43B0	0x0D43B2	instrucao_remontada	continuação de $0D43AC
+0x0D43B2	0x0D43B6	instrucao_remontada	continuação de $0D43B0
+0x0D43B6	0x0D43B8	instrucao_remontada	continuação de $0D43B2
+0x0D43B8	0x0D43BA	instrucao_remontada	continuação de $0D43B6
+0x0D43BA	0x0D43BE	instrucao_remontada	transferência em $0D43AA
+0x0D43BE	0x0D43C0	instrucao_remontada	continuação de $0D43BA
+0x0D43C0	0x0D43C4	instrucao_remontada	continuação de $0D43BE
+0x0D43C4	0x0D43C6	instrucao_remontada	continuação de $0D43C0
+0x0D43C6	0x0D43CA	instrucao_remontada	continuação de $0D43C4
+0x0D43CA	0x0D43CC	instrucao_remontada	continuação de $0D43C6
+0x0D43CC	0x0D43D0	instrucao_remontada	transferência em $0D43A4
+0x0D43D0	0x0D43D2	instrucao_remontada	continuação de $0D43CC
+0x0D43D2	0x0D43D4	instrucao_remontada	continuação de $0D43D0
+0x0D43D4	0x0D43D8	instrucao_remontada	continuação de $0D43D2
+0x0D43D8	0x0D43DA	instrucao_remontada	continuação de $0D43D4
+0x0D43DA	0x0D43E2	estrutura	Estado estático: ponteiro/flags usados em $0D439A e $0D4AEC, inicializados a zero
+0x0D43E2	0x0D43E4	instrucao_remontada	LEA em $0D4BA4 antes de _VInstall em $0D4BB0
+0x0D43E4	0x0D43E6	instrucao_remontada	continuação de $0D43E2
+0x0D43E6	0x0D43EA	instrucao_remontada	continuação de $0D43E4
+0x0D43EA	0x0D43EC	instrucao_remontada	continuação de $0D43E6
+0x0D43EC	0x0D43EE	instrucao_remontada	continuação de $0D43EA
+0x0D43EE	0x0D43F0	instrucao_remontada	continuação de $0D43EC
+0x0D43F0	0x0D43F2	instrucao_remontada	continuação de $0D43EE
+0x0D43F2	0x0D43F6	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D43F6	0x0D43FE	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D43FE	0x0D4406	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4406	0x0D440E	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D440E	0x0D4415	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4415	0x0D4416	zeros	alinhamento a par após LUT
+0x0D4416	0x0D441A	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D441A	0x0D4422	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4422	0x0D442A	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D442A	0x0D4432	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4432	0x0D4439	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4439	0x0D443A	zeros	alinhamento a par após LUT
+0x0D443A	0x0D443E	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D443E	0x0D4446	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4446	0x0D444E	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D444E	0x0D4456	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4456	0x0D445E	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D445E	0x0D4462	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D4462	0x0D446A	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D446A	0x0D4472	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4472	0x0D447A	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D447A	0x0D4482	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4482	0x0D4486	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D4486	0x0D448E	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D448E	0x0D4496	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D4496	0x0D449E	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D449E	0x0D44A6	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44A6	0x0D44B0	tabela	Cinco words; base em ponteiro de perfil ou, para $0D44BA, LEA em $0D479A
+0x0D44B0	0x0D44BA	tabela	Cinco words; base em ponteiro de perfil ou, para $0D44BA, LEA em $0D479A
+0x0D44BA	0x0D44C4	tabela	Cinco words; base em ponteiro de perfil ou, para $0D44BA, LEA em $0D479A
+0x0D44C4	0x0D44C8	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D44C8	0x0D44D0	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44D0	0x0D44D8	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44D8	0x0D44E0	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44E0	0x0D44E8	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44E8	0x0D44EC	tabela	LUT de bytes com índice máximo em long big-endian
+0x0D44EC	0x0D44F0	tabela	LUT: valores de calibração selecionados por perfil ou identificados por formato local
+0x0D44F0	0x0D44FA	tabela	Cinco words; base em ponteiro de perfil ou, para $0D44BA, LEA em $0D479A
+0x0D44FA	0x0D44FC	instrucao_remontada	ponteiro relativo +28 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D44FC	0x0D4502	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4502	0x0D4508	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4508	0x0D450E	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D450E	0x0D4514	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4514	0x0D451A	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D451A	0x0D4520	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4520	0x0D4526	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4526	0x0D452C	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D452C	0x0D4532	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4532	0x0D4538	tabela	Identificador de máquina e offset de perfil; scanner em $0D3D3A
+0x0D4538	0x0D453A	tabela	Marcador $FFFF ao fim dos pares; comparação expandida no consumidor merece verificação
+0x0D453A	0x0D453E	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D453E	0x0D4542	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D4542	0x0D4546	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D4546	0x0D454A	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D454A	0x0D454E	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D454E	0x0D4552	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D4552	0x0D4556	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D4556	0x0D455A	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D455A	0x0D455E	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D455E	0x0D4562	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D4562	0x0D4566	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D4566	0x0D456A	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D456A	0x0D4570	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D4570	0x0D4574	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D4574	0x0D4578	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D4578	0x0D457C	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D457C	0x0D4580	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D4580	0x0D4584	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D4584	0x0D4588	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D4588	0x0D458C	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D458C	0x0D4590	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D4590	0x0D4594	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D4594	0x0D4598	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D4598	0x0D459C	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D459C	0x0D45A0	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D45A0	0x0D45A6	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D45A6	0x0D45AA	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D45AA	0x0D45AE	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D45AE	0x0D45B2	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D45B2	0x0D45B6	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D45B6	0x0D45BA	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D45BA	0x0D45BE	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D45BE	0x0D45C2	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D45C2	0x0D45C6	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D45C6	0x0D45CA	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D45CA	0x0D45CE	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D45CE	0x0D45D2	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D45D2	0x0D45D6	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D45D6	0x0D45DC	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D45DC	0x0D45E0	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D45E0	0x0D45E4	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D45E4	0x0D45E8	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D45E8	0x0D45EC	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D45EC	0x0D45F0	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D45F0	0x0D45F4	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D45F4	0x0D45F8	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D45F8	0x0D45FC	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D45FC	0x0D4600	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D4600	0x0D4604	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D4604	0x0D4608	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D4608	0x0D460C	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D460C	0x0D4612	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D4612	0x0D4616	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D4616	0x0D461A	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D461A	0x0D461E	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D461E	0x0D4622	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D4622	0x0D4626	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D4626	0x0D462A	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D462A	0x0D462E	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D462E	0x0D4632	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D4632	0x0D4636	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D4636	0x0D463A	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D463A	0x0D463E	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D463E	0x0D4642	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D4642	0x0D4648	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D4648	0x0D464C	estrutura	flags do perfil, campo +0; carregamento em $0D3DC6–$0D3E74
+0x0D464C	0x0D4650	estrutura	ponteiro relativo ou zero, campo +4; carregamento em $0D3DC6–$0D3E74
+0x0D4650	0x0D4654	estrutura	ponteiro relativo ou zero, campo +8; carregamento em $0D3DC6–$0D3E74
+0x0D4654	0x0D4658	estrutura	ponteiro relativo ou zero, campo +12; carregamento em $0D3DC6–$0D3E74
+0x0D4658	0x0D465C	estrutura	ponteiro relativo ou zero, campo +16; carregamento em $0D3DC6–$0D3E74
+0x0D465C	0x0D4660	estrutura	ponteiro relativo ou zero, campo +20; carregamento em $0D3DC6–$0D3E74
+0x0D4660	0x0D4664	estrutura	ponteiro relativo ou zero, campo +24; carregamento em $0D3DC6–$0D3E74
+0x0D4664	0x0D4668	estrutura	ponteiro relativo ou zero, campo +28; carregamento em $0D3DC6–$0D3E74
+0x0D4668	0x0D466C	estrutura	ponteiro relativo ou zero, campo +32; carregamento em $0D3DC6–$0D3E74
+0x0D466C	0x0D4670	estrutura	ponteiro relativo ou zero, campo +36; carregamento em $0D3DC6–$0D3E74
+0x0D4670	0x0D4674	estrutura	ponteiro relativo ou zero, campo +40; carregamento em $0D3DC6–$0D3E74
+0x0D4674	0x0D4678	estrutura	ponteiro relativo ou zero, campo +44; carregamento em $0D3DC6–$0D3E74
+0x0D4678	0x0D467E	estrutura	Três parâmetros do perfil, carregados em $0D3DCA–$0D3DD6
+0x0D467E	0x0D4682	instrucao_remontada	transferência em $0D47E4
+0x0D4682	0x0D4684	instrucao_remontada	continuação de $0D467E
+0x0D4684	0x0D468A	instrucao_remontada	continuação de $0D4682
+0x0D468A	0x0D4690	instrucao_remontada	continuação de $0D4684
+0x0D4690	0x0D4696	instrucao_remontada	continuação de $0D468A
+0x0D4696	0x0D469A	instrucao_remontada	continuação de $0D4690
+0x0D469A	0x0D469E	instrucao_remontada	continuação de $0D4696
+0x0D469E	0x0D46A2	instrucao_remontada	continuação de $0D469A
+0x0D46A2	0x0D46A6	instrucao_remontada	continuação de $0D469E
+0x0D46A6	0x0D46A8	instrucao_remontada	continuação de $0D46A2
+0x0D46A8	0x0D46AC	instrucao_remontada	continuação de $0D46A6
+0x0D46AC	0x0D46AE	instrucao_remontada	continuação de $0D46A8
+0x0D46AE	0x0D46B0	trap_line_a	continuação de $0D46AC
+0x0D46B0	0x0D46B2	instrucao_remontada	continuação de $0D46AE
+0x0D46B2	0x0D46B4	instrucao_remontada	continuação de $0D46B0
+0x0D46B4	0x0D46B6	instrucao_remontada	continuação de $0D46B2
+0x0D46B6	0x0D46B8	instrucao_remontada	continuação de $0D46B4
+0x0D46B8	0x0D46BA	instrucao_remontada	continuação de $0D46B6
+0x0D46BA	0x0D46BC	instrucao_remontada	transferência em $0D46B4
+0x0D46BC	0x0D46C0	instrucao_remontada	continuação de $0D46BA
+0x0D46C0	0x0D46C4	instrucao_remontada	continuação de $0D46BC
+0x0D46C4	0x0D46C6	instrucao_remontada	continuação de $0D46C0
+0x0D46C6	0x0D46C8	instrucao_remontada	continuação de $0D46C4
+0x0D46C8	0x0D46CC	instrucao_remontada	transferência em $0D47F0
+0x0D46CC	0x0D46CE	instrucao_remontada	continuação de $0D46C8
+0x0D46CE	0x0D46D4	instrucao_remontada	continuação de $0D46CC
+0x0D46D4	0x0D46DA	instrucao_remontada	continuação de $0D46CE
+0x0D46DA	0x0D46E0	instrucao_remontada	continuação de $0D46D4
+0x0D46E0	0x0D46E4	instrucao_remontada	continuação de $0D46DA
+0x0D46E4	0x0D46E8	instrucao_remontada	continuação de $0D46E0
+0x0D46E8	0x0D46EC	instrucao_remontada	continuação de $0D46E4
+0x0D46EC	0x0D46F0	instrucao_remontada	continuação de $0D46E8
+0x0D46F0	0x0D46F2	instrucao_remontada	continuação de $0D46EC
+0x0D46F2	0x0D46F6	instrucao_remontada	continuação de $0D46F0
+0x0D46F6	0x0D46F8	instrucao_remontada	continuação de $0D46F2
+0x0D46F8	0x0D46FA	trap_line_a	continuação de $0D46F6
+0x0D46FA	0x0D46FC	instrucao_remontada	continuação de $0D46F8
+0x0D46FC	0x0D46FE	instrucao_remontada	continuação de $0D46FA
+0x0D46FE	0x0D4700	instrucao_remontada	continuação de $0D46FC
+0x0D4700	0x0D4702	instrucao_remontada	continuação de $0D46FE
+0x0D4702	0x0D4704	instrucao_remontada	continuação de $0D4700
+0x0D4704	0x0D4706	instrucao_remontada	transferência em $0D46FE
+0x0D4706	0x0D470A	instrucao_remontada	continuação de $0D4704
+0x0D470A	0x0D470E	instrucao_remontada	continuação de $0D4706
+0x0D470E	0x0D4710	instrucao_remontada	continuação de $0D470A
+0x0D4710	0x0D4712	instrucao_remontada	continuação de $0D470E
+0x0D4712	0x0D4716	instrucao_remontada	transferência em $0D47B6
+0x0D4716	0x0D471A	instrucao_remontada	continuação de $0D4712
+0x0D471A	0x0D471E	instrucao_remontada	continuação de $0D4716
+0x0D471E	0x0D4724	instrucao_remontada	continuação de $0D471A
+0x0D4724	0x0D4728	instrucao_remontada	continuação de $0D471E
+0x0D4728	0x0D472A	instrucao_remontada	continuação de $0D4724
+0x0D472A	0x0D472E	instrucao_remontada	continuação de $0D4728
+0x0D472E	0x0D4732	instrucao_remontada	continuação de $0D472A
+0x0D4732	0x0D4734	instrucao_remontada	continuação de $0D472E
+0x0D4734	0x0D4738	instrucao_remontada	continuação de $0D4732
+0x0D4738	0x0D473A	instrucao_remontada	continuação de $0D4734
+0x0D473A	0x0D473C	trap_line_a	continuação de $0D4738
+0x0D473C	0x0D473E	instrucao_remontada	continuação de $0D473A
+0x0D473E	0x0D4740	instrucao_remontada	continuação de $0D473C
+0x0D4740	0x0D4742	instrucao_remontada	continuação de $0D473E
+0x0D4742	0x0D4744	instrucao_remontada	continuação de $0D4740
+0x0D4744	0x0D4746	instrucao_remontada	continuação de $0D4742
+0x0D4746	0x0D474A	instrucao_remontada	transferência em $0D4740
+0x0D474A	0x0D474C	instrucao_remontada	continuação de $0D4746
+0x0D474C	0x0D4750	instrucao_remontada	continuação de $0D474A
+0x0D4750	0x0D4752	instrucao_remontada	continuação de $0D474C
+0x0D4752	0x0D4758	instrucao_remontada	continuação de $0D4750
+0x0D4758	0x0D475A	instrucao_remontada	continuação de $0D4752
+0x0D475A	0x0D475C	instrucao_remontada	continuação de $0D4758
+0x0D475C	0x0D4760	instrucao_remontada	ponteiro relativo +8 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D4760	0x0D4764	instrucao_remontada	continuação de $0D475C
+0x0D4764	0x0D4768	instrucao_remontada	continuação de $0D4760
+0x0D4768	0x0D476A	instrucao_remontada	continuação de $0D4764
+0x0D476A	0x0D476C	instrucao_remontada	continuação de $0D4768
+0x0D476C	0x0D4770	instrucao_remontada	continuação de $0D476A
+0x0D47B2	0x0D47B4	instrucao_remontada	ponteiro relativo +44 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D47B4	0x0D47B6	instrucao_remontada	continuação de $0D47B2
+0x0D47B6	0x0D47BA	instrucao_remontada	continuação de $0D47B4
+0x0D47BA	0x0D47BC	instrucao_remontada	continuação de $0D47B6
+0x0D47BC	0x0D47BE	instrucao_remontada	continuação de $0D47BA
+0x0D47BE	0x0D47C0	instrucao_remontada	ponteiro relativo +12 do perfil $0D45A6, copiado no Open em $0D3E28–$0D3E74
+0x0D47C0	0x0D47C4	instrucao_remontada	continuação de $0D47BE
+0x0D47C4	0x0D47C6	instrucao_remontada	continuação de $0D47C0
+0x0D47C6	0x0D47CC	instrucao_remontada	continuação de $0D47C4
+0x0D47CC	0x0D47CE	instrucao_remontada	continuação de $0D47C6
+0x0D47CE	0x0D47D4	instrucao_remontada	continuação de $0D47CC
+0x0D47D4	0x0D47D6	instrucao_remontada	continuação de $0D47CE
+0x0D47D6	0x0D47DA	instrucao_remontada	continuação de $0D47D4
+0x0D47DA	0x0D47DC	instrucao_remontada	continuação de $0D47D6
+0x0D47DC	0x0D47DE	instrucao_remontada	continuação de $0D47DA
+0x0D47DE	0x0D47E0	instrucao_remontada	continuação de $0D47DC
+0x0D47E0	0x0D47E2	instrucao_remontada	ponteiro relativo +44 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D47E2	0x0D47E4	instrucao_remontada	continuação de $0D47E0
+0x0D47E4	0x0D47E8	instrucao_remontada	continuação de $0D47E2
+0x0D47E8	0x0D47EA	instrucao_remontada	continuação de $0D47E4
+0x0D47EA	0x0D47EC	instrucao_remontada	continuação de $0D47E8
+0x0D47EC	0x0D47EE	instrucao_remontada	ponteiro relativo +44 do perfil $0D4648, copiado no Open em $0D3E28–$0D3E74
+0x0D47EE	0x0D47F0	instrucao_remontada	continuação de $0D47EC
+0x0D47F0	0x0D47F4	instrucao_remontada	continuação de $0D47EE
+0x0D47F4	0x0D47F6	instrucao_remontada	continuação de $0D47F0
+0x0D47F6	0x0D47F8	instrucao_remontada	continuação de $0D47F4
+0x0D47F8	0x0D47FC	instrucao_remontada	LEA em $0D48EE seguido por instalação de callback
+0x0D47FC	0x0D4800	instrucao_remontada	continuação de $0D47F8
+0x0D4800	0x0D4804	instrucao_remontada	continuação de $0D47FC
+0x0D4804	0x0D4808	instrucao_remontada	continuação de $0D4800
+0x0D4808	0x0D480C	instrucao_remontada	continuação de $0D4804
+0x0D480C	0x0D480E	instrucao_remontada	continuação de $0D4808
+0x0D480E	0x0D4810	instrucao_remontada	continuação de $0D480C
+0x0D4810	0x0D4814	instrucao_remontada	continuação de $0D480E
+0x0D4814	0x0D4816	instrucao_remontada	continuação de $0D4810
+0x0D4816	0x0D4818	instrucao_remontada	ponteiro relativo +44 do perfil $0D4612, copiado no Open em $0D3E28–$0D3E74
+0x0D4818	0x0D481A	instrucao_remontada	continuação de $0D4816
+0x0D481A	0x0D481E	instrucao_remontada	continuação de $0D4818
+0x0D481E	0x0D4822	instrucao_remontada	continuação de $0D481A
+0x0D4822	0x0D4824	instrucao_remontada	continuação de $0D481E
+0x0D4824	0x0D4826	instrucao_remontada	continuação de $0D4822
+0x0D4826	0x0D482A	instrucao_remontada	continuação de $0D4824
+0x0D482A	0x0D482C	instrucao_remontada	continuação de $0D4826
+0x0D482C	0x0D482E	instrucao_remontada	continuação de $0D482A
+0x0D482E	0x0D4832	instrucao_remontada	transferência em $0D4818
+0x0D4832	0x0D4834	instrucao_remontada	continuação de $0D482E
+0x0D4834	0x0D4836	instrucao_remontada	continuação de $0D4832
+0x0D4836	0x0D4838	instrucao_remontada	continuação de $0D4834
+0x0D4838	0x0D483A	instrucao_remontada	continuação de $0D4836
+0x0D483A	0x0D483E	instrucao_remontada	continuação de $0D4838
+0x0D483E	0x0D4840	instrucao_remontada	continuação de $0D483A
+0x0D4840	0x0D4842	instrucao_remontada	continuação de $0D483E
+0x0D4842	0x0D4844	instrucao_remontada	continuação de $0D4840
+0x0D4844	0x0D4846	instrucao_remontada	transferência em $0D4838
+0x0D4846	0x0D4848	instrucao_remontada	transferência em $0D482C
+0x0D4848	0x0D484C	instrucao_remontada	continuação de $0D4846
+0x0D484C	0x0D4850	instrucao_remontada	continuação de $0D4848
+0x0D4850	0x0D4852	instrucao_remontada	continuação de $0D484C
+0x0D4852	0x0D4854	instrucao_remontada	continuação de $0D4850
+0x0D4854	0x0D4858	instrucao_remontada	continuação de $0D4852
+0x0D4858	0x0D485A	instrucao_remontada	continuação de $0D4854
+0x0D485A	0x0D485C	instrucao_remontada	continuação de $0D4858
+0x0D485C	0x0D485E	instrucao_remontada	continuação de $0D485A
+0x0D485E	0x0D4860	instrucao_remontada	continuação de $0D485C
+0x0D4860	0x0D4862	instrucao_remontada	continuação de $0D485E
+0x0D4862	0x0D4864	instrucao_remontada	transferência em $0D485C
+0x0D4864	0x0D4866	instrucao_remontada	continuação de $0D4862
+0x0D4866	0x0D486A	instrucao_remontada	continuação de $0D4864
+0x0D486A	0x0D486C	instrucao_remontada	continuação de $0D4866
+0x0D486C	0x0D4872	instrucao_remontada	continuação de $0D486A
+0x0D4872	0x0D4876	instrucao_remontada	continuação de $0D486C
+0x0D4876	0x0D4878	instrucao_remontada	continuação de $0D4872
+0x0D4878	0x0D487A	instrucao_remontada	continuação de $0D4876
+0x0D487A	0x0D487C	instrucao_remontada	continuação de $0D4878
+0x0D487C	0x0D4880	instrucao_remontada	continuação de $0D487A
+0x0D4880	0x0D4886	instrucao_remontada	continuação de $0D487C
+0x0D4886	0x0D4888	instrucao_remontada	continuação de $0D4880
+0x0D4888	0x0D488C	instrucao_remontada	continuação de $0D4886
+0x0D488C	0x0D488E	instrucao_remontada	continuação de $0D4888
+0x0D488E	0x0D4892	instrucao_remontada	LEA em $0D48F6 seguido por instalação de callback
+0x0D4892	0x0D4896	instrucao_remontada	continuação de $0D488E
+0x0D4896	0x0D489A	instrucao_remontada	continuação de $0D4892
+0x0D489A	0x0D489C	instrucao_remontada	continuação de $0D4896
+0x0D489C	0x0D489E	instrucao_remontada	continuação de $0D489A
+0x0D489E	0x0D48A2	instrucao_remontada	continuação de $0D489C
+0x0D48A2	0x0D48A4	instrucao_remontada	continuação de $0D489E
+0x0D48A4	0x0D48A6	instrucao_remontada	continuação de $0D48A2
+0x0D48A6	0x0D48AA	instrucao_remontada	continuação de $0D48A4
+0x0D48AA	0x0D48AE	instrucao_remontada	continuação de $0D48A6
+0x0D48AE	0x0D48B0	tabela	JSR/JMP em $0D48AA: índice 0 de 4
+0x0D48B0	0x0D48B2	tabela	JSR/JMP em $0D48AA: índice 1 de 4
+0x0D48B2	0x0D48B4	tabela	JSR/JMP em $0D48AA: índice 2 de 4
+0x0D48B4	0x0D48B6	tabela	JSR/JMP em $0D48AA: índice 3 de 4
+0x0D48B6	0x0D48B8	instrucao_remontada	seletor 0 da tabela $0D48AE
+0x0D48B8	0x0D48BA	instrucao_remontada	continuação de $0D48B6
+0x0D48BA	0x0D48BC	instrucao_remontada	seletor 2 da tabela $0D48AE
+0x0D48BC	0x0D48BE	instrucao_remontada	continuação de $0D48BA
+0x0D48BE	0x0D48C0	instrucao_remontada	seletor 3 da tabela $0D48AE
+0x0D48C0	0x0D48C2	instrucao_remontada	continuação de $0D48BE
+0x0D48C2	0x0D48C4	instrucao_remontada	transferência em $0D489C
+0x0D48C4	0x0D48C6	instrucao_remontada	transferência em $0D48B8
+0x0D48C6	0x0D48CA	instrucao_remontada	continuação de $0D48C4
+0x0D48CA	0x0D48CC	instrucao_remontada	continuação de $0D48C6
+0x0D48CC	0x0D48CE	instrucao_remontada	prólogo e epílogo 68k, instala ponteiros A3+$24/+$28; chamador indeterminado
+0x0D48CE	0x0D48D2	instrucao_remontada	continuação de $0D48CC
+0x0D48D2	0x0D48DA	instrucao_remontada	continuação de $0D48CE
+0x0D48DA	0x0D48DC	instrucao_remontada	continuação de $0D48D2
+0x0D48DC	0x0D48E2	instrucao_remontada	continuação de $0D48DA
+0x0D48E2	0x0D48E4	instrucao_remontada	continuação de $0D48DC
+0x0D48E4	0x0D48E6	instrucao_remontada	continuação de $0D48E2
+0x0D48E6	0x0D48E8	instrucao_remontada	continuação de $0D48E4
+0x0D48E8	0x0D48EA	instrucao_remontada	continuação de $0D48E6
+0x0D48EA	0x0D48EE	instrucao_remontada	continuação de $0D48E8
+0x0D48EE	0x0D48F2	instrucao_remontada	continuação de $0D48EA
+0x0D48F2	0x0D48F6	instrucao_remontada	continuação de $0D48EE
+0x0D48F6	0x0D48FA	instrucao_remontada	continuação de $0D48F2
+0x0D48FA	0x0D48FE	instrucao_remontada	continuação de $0D48F6
+0x0D48FE	0x0D4900	instrucao_remontada	continuação de $0D48FA
+0x0D4900	0x0D4902	instrucao_remontada	continuação de $0D48FE
+0x0D4902	0x0D4906	instrucao_remontada	ponteiro relativo +12 do perfil $0D4612, copiado no Open em $0D3E28–$0D3E74
+0x0D4906	0x0D4908	instrucao_remontada	continuação de $0D4902
+0x0D4908	0x0D490A	instrucao_remontada	continuação de $0D4906
+0x0D490A	0x0D490C	instrucao_remontada	continuação de $0D4908
+0x0D490C	0x0D4910	instrucao_remontada	ponteiro relativo +12 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D4910	0x0D4914	instrucao_remontada	continuação de $0D490C
+0x0D4914	0x0D491A	instrucao_remontada	continuação de $0D4910
+0x0D491A	0x0D491C	instrucao_remontada	continuação de $0D4914
+0x0D491C	0x0D4922	instrucao_remontada	continuação de $0D491A
+0x0D4922	0x0D4924	instrucao_remontada	continuação de $0D491C
+0x0D4924	0x0D4928	instrucao_remontada	continuação de $0D4922
+0x0D4928	0x0D492A	instrucao_remontada	continuação de $0D4924
+0x0D492A	0x0D492C	instrucao_remontada	continuação de $0D4928
+0x0D492C	0x0D492E	instrucao_remontada	continuação de $0D492A
+0x0D492E	0x0D4932	instrucao_remontada	continuação de $0D492C
+0x0D4932	0x0D4934	instrucao_remontada	continuação de $0D492E
+0x0D4934	0x0D4936	instrucao_remontada	continuação de $0D4932
+0x0D4936	0x0D493C	instrucao_remontada	continuação de $0D4934
+0x0D493C	0x0D493E	instrucao_remontada	continuação de $0D4936
+0x0D493E	0x0D4940	instrucao_remontada	continuação de $0D493C
+0x0D4940	0x0D4944	instrucao_remontada	continuação de $0D493E
+0x0D4944	0x0D4946	instrucao_remontada	continuação de $0D4940
+0x0D4946	0x0D494A	instrucao_remontada	continuação de $0D4944
+0x0D494A	0x0D494C	instrucao_remontada	continuação de $0D4946
+0x0D494C	0x0D4950	instrucao_remontada	continuação de $0D494A
+0x0D4950	0x0D4954	instrucao_remontada	continuação de $0D494C
+0x0D4954	0x0D4956	instrucao_remontada	continuação de $0D4950
+0x0D4956	0x0D4958	instrucao_remontada	ponteiro relativo +16 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D4958	0x0D495C	instrucao_remontada	continuação de $0D4956
+0x0D495C	0x0D495E	instrucao_remontada	continuação de $0D4958
+0x0D495E	0x0D4962	instrucao_remontada	continuação de $0D495C
+0x0D4962	0x0D4964	instrucao_remontada	continuação de $0D495E
+0x0D4964	0x0D4966	instrucao_remontada	continuação de $0D4962
+0x0D4966	0x0D4968	instrucao_remontada	continuação de $0D4964
+0x0D4968	0x0D496C	instrucao_remontada	continuação de $0D4966
+0x0D496C	0x0D496E	instrucao_remontada	continuação de $0D4968
+0x0D496E	0x0D4970	instrucao_remontada	continuação de $0D496C
+0x0D4970	0x0D4972	instrucao_remontada	continuação de $0D496E
+0x0D4972	0x0D4974	instrucao_remontada	continuação de $0D4970
+0x0D4974	0x0D4976	instrucao_remontada	continuação de $0D4972
+0x0D4976	0x0D497A	instrucao_remontada	ponteiro relativo +20 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D497A	0x0D497E	instrucao_remontada	continuação de $0D4976
+0x0D497E	0x0D4982	instrucao_remontada	continuação de $0D497A
+0x0D4982	0x0D4984	instrucao_remontada	continuação de $0D497E
+0x0D4984	0x0D498A	instrucao_remontada	continuação de $0D4982
+0x0D498A	0x0D498C	instrucao_remontada	continuação de $0D4984
+0x0D498C	0x0D498E	instrucao_remontada	continuação de $0D498A
+0x0D498E	0x0D4990	instrucao_remontada	continuação de $0D498C
+0x0D4990	0x0D4994	instrucao_remontada	transferência em $0D498A
+0x0D4994	0x0D4998	instrucao_remontada	continuação de $0D4990
+0x0D4998	0x0D499A	instrucao_remontada	continuação de $0D4994
+0x0D499A	0x0D499E	instrucao_remontada	continuação de $0D4998
+0x0D499E	0x0D49A0	instrucao_remontada	continuação de $0D499A
+0x0D49A0	0x0D49A2	instrucao_remontada	continuação de $0D499E
+0x0D49A2	0x0D49A6	instrucao_remontada	continuação de $0D49A0
+0x0D49A6	0x0D49AA	instrucao_remontada	continuação de $0D49A2
+0x0D49AA	0x0D49AC	tabela	JSR/JMP em $0D49A6: índice 0 de 1
+0x0D49AC	0x0D49B0	instrucao_remontada	seletor 0 da tabela $0D49AA
+0x0D49B0	0x0D49B2	instrucao_remontada	continuação de $0D49AC
+0x0D49B2	0x0D49B4	instrucao_remontada	continuação de $0D49B0
+0x0D49B4	0x0D49B6	instrucao_remontada	continuação de $0D49B2
+0x0D49B6	0x0D49B8	instrucao_remontada	continuação de $0D49B4
+0x0D49B8	0x0D49BC	instrucao_remontada	continuação de $0D49B6
+0x0D49BC	0x0D49BE	instrucao_remontada	continuação de $0D49B8
+0x0D49BE	0x0D49C2	instrucao_remontada	continuação de $0D49BC
+0x0D49C2	0x0D49C4	instrucao_remontada	continuação de $0D49BE
+0x0D49C4	0x0D49C6	instrucao_remontada	continuação de $0D49C2
+0x0D49C6	0x0D49C8	instrucao_remontada	transferência em $0D4998
+0x0D49C8	0x0D49CA	instrucao_remontada	transferência em $0D49C4
+0x0D49CA	0x0D49CE	instrucao_remontada	continuação de $0D49C8
+0x0D49CE	0x0D49D0	instrucao_remontada	continuação de $0D49CA
+0x0D49D0	0x0D49D4	instrucao_remontada	ponteiro relativo +4 do perfil $0D4570, copiado no Open em $0D3E28–$0D3E74
+0x0D49D4	0x0D49D8	instrucao_remontada	continuação de $0D49D0
+0x0D49D8	0x0D49DC	instrucao_remontada	continuação de $0D49D4
+0x0D49DC	0x0D49E0	instrucao_remontada	continuação de $0D49D8
+0x0D49E0	0x0D49E4	instrucao_remontada	continuação de $0D49DC
+0x0D49E4	0x0D49E8	instrucao_remontada	continuação de $0D49E0
+0x0D49E8	0x0D49EA	instrucao_remontada	continuação de $0D49E4
+0x0D49EA	0x0D49EC	instrucao_remontada	continuação de $0D49E8
+0x0D49EC	0x0D49F0	instrucao_remontada	continuação de $0D49EA
+0x0D49F0	0x0D49F2	instrucao_remontada	continuação de $0D49EC
+0x0D49F2	0x0D49F4	instrucao_remontada	continuação de $0D49F0
+0x0D49F4	0x0D49F6	instrucao_remontada	continuação de $0D49F2
+0x0D49F6	0x0D49FA	instrucao_remontada	continuação de $0D49F4
+0x0D49FA	0x0D49FE	instrucao_remontada	continuação de $0D49F6
+0x0D49FE	0x0D4A00	instrucao_remontada	continuação de $0D49FA
+0x0D4A00	0x0D4A02	instrucao_remontada	continuação de $0D49FE
+0x0D4A02	0x0D4A06	instrucao_remontada	continuação de $0D4A00
+0x0D4A06	0x0D4A08	instrucao_remontada	continuação de $0D4A02
+0x0D4A08	0x0D4A0A	instrucao_remontada	continuação de $0D4A06
+0x0D4A0A	0x0D4A0E	instrucao_remontada	transferência em $0D49F4
+0x0D4A0E	0x0D4A10	instrucao_remontada	continuação de $0D4A0A
+0x0D4A10	0x0D4A12	instrucao_remontada	continuação de $0D4A0E
+0x0D4A12	0x0D4A14	instrucao_remontada	continuação de $0D4A10
+0x0D4A14	0x0D4A16	instrucao_remontada	continuação de $0D4A12
+0x0D4A16	0x0D4A1A	instrucao_remontada	continuação de $0D4A14
+0x0D4A1A	0x0D4A1C	instrucao_remontada	continuação de $0D4A16
+0x0D4A1C	0x0D4A1E	instrucao_remontada	continuação de $0D4A1A
+0x0D4A1E	0x0D4A20	instrucao_remontada	continuação de $0D4A1C
+0x0D4A20	0x0D4A22	instrucao_remontada	transferência em $0D4A14
+0x0D4A22	0x0D4A24	instrucao_remontada	transferência em $0D4A08
+0x0D4A24	0x0D4A28	instrucao_remontada	continuação de $0D4A22
+0x0D4A28	0x0D4A2E	instrucao_remontada	continuação de $0D4A24
+0x0D4A2E	0x0D4A32	instrucao_remontada	continuação de $0D4A28
+0x0D4A32	0x0D4A34	instrucao_remontada	continuação de $0D4A2E
+0x0D4A34	0x0D4A36	instrucao_remontada	continuação de $0D4A32
+0x0D4A36	0x0D4A3A	instrucao_remontada	continuação de $0D4A34
+0x0D4A3A	0x0D4A3E	instrucao_remontada	continuação de $0D4A36
+0x0D4A3E	0x0D4A40	instrucao_remontada	continuação de $0D4A3A
+0x0D4A40	0x0D4A42	instrucao_remontada	continuação de $0D4A3E
+0x0D4A42	0x0D4A44	instrucao_remontada	continuação de $0D4A40
+0x0D4A44	0x0D4A46	instrucao_remontada	continuação de $0D4A42
+0x0D4A46	0x0D4A4A	instrucao_remontada	continuação de $0D4A44
+0x0D4A4A	0x0D4A50	instrucao_remontada	transferência em $0D4A32
+0x0D4A50	0x0D4A52	instrucao_remontada	continuação de $0D4A4A
+0x0D4A52	0x0D4A56	instrucao_remontada	continuação de $0D4A50
+0x0D4A56	0x0D4A58	instrucao_remontada	continuação de $0D4A52
+0x0D4A58	0x0D4A5A	instrucao_remontada	continuação de $0D4A56
+0x0D4A5A	0x0D4A5E	instrucao_remontada	continuação de $0D4A58
+0x0D4A5E	0x0D4A60	instrucao_remontada	continuação de $0D4A5A
+0x0D4A60	0x0D4A62	instrucao_remontada	continuação de $0D4A5E
+0x0D4A62	0x0D4A66	instrucao_remontada	continuação de $0D4A60
+0x0D4A66	0x0D4A6A	instrucao_remontada	continuação de $0D4A62
+0x0D4A6A	0x0D4A6C	instrucao_remontada	continuação de $0D4A66
+0x0D4A6C	0x0D4A6E	instrucao_remontada	continuação de $0D4A6A
+0x0D4A6E	0x0D4A70	instrucao_remontada	continuação de $0D4A6C
+0x0D4A70	0x0D4A72	instrucao_remontada	continuação de $0D4A6E
+0x0D4A72	0x0D4A76	instrucao_remontada	continuação de $0D4A70
+0x0D4A76	0x0D4A78	instrucao_remontada	continuação de $0D4A72
+0x0D4A78	0x0D4A7A	instrucao_remontada	continuação de $0D4A76
+0x0D4A7A	0x0D4A7E	instrucao_remontada	continuação de $0D4A78
+0x0D4A7E	0x0D4A82	instrucao_remontada	continuação de $0D4A7A
+0x0D4A82	0x0D4A84	instrucao_remontada	continuação de $0D4A7E
+0x0D4A84	0x0D4A86	instrucao_remontada	continuação de $0D4A82
+0x0D4A86	0x0D4A88	instrucao_remontada	continuação de $0D4A84
+0x0D4A88	0x0D4A8C	instrucao_remontada	continuação de $0D4A86
+0x0D4A8C	0x0D4A8E	instrucao_remontada	continuação de $0D4A88
+0x0D4A8E	0x0D4A90	instrucao_remontada	continuação de $0D4A8C
+0x0D4A90	0x0D4A92	instrucao_remontada	continuação de $0D4A8E
+0x0D4A92	0x0D4A96	instrucao_remontada	transferência em $0D4A86
+0x0D4A96	0x0D4A98	instrucao_remontada	continuação de $0D4A92
+0x0D4A98	0x0D4A9A	instrucao_remontada	continuação de $0D4A96
+0x0D4A9A	0x0D4A9E	instrucao_remontada	continuação de $0D4A98
+0x0D4A9E	0x0D4AA0	instrucao_remontada	continuação de $0D4A9A
+0x0D4AA0	0x0D4AA6	instrucao_remontada	transferência em $0D4A70
+0x0D4AA6	0x0D4AA8	instrucao_remontada	transferência em $0D4A50
+0x0D4AA8	0x0D4AAC	instrucao_remontada	continuação de $0D4AA6
+0x0D4AAC	0x0D4AB0	instrucao_remontada	continuação de $0D4AA8
+0x0D4AB0	0x0D4AB6	instrucao_remontada	continuação de $0D4AAC
+0x0D4AB6	0x0D4ABC	instrucao_remontada	continuação de $0D4AB0
+0x0D4ABC	0x0D4AC0	instrucao_remontada	continuação de $0D4AB6
+0x0D4AC0	0x0D4AC4	instrucao_remontada	continuação de $0D4ABC
+0x0D4AC4	0x0D4AC6	instrucao_remontada	continuação de $0D4AC0
+0x0D4AC6	0x0D4ACA	instrucao_remontada	continuação de $0D4AC4
+0x0D4ACA	0x0D4ACC	instrucao_remontada	continuação de $0D4AC6
+0x0D4ACC	0x0D4AD0	instrucao_remontada	continuação de $0D4ACA
+0x0D4AD0	0x0D4AD2	instrucao_remontada	continuação de $0D4ACC
+0x0D4AD2	0x0D4AD4	trap_line_a	continuação de $0D4AD0
+0x0D4AD4	0x0D4AD6	instrucao_remontada	continuação de $0D4AD2
+0x0D4AD6	0x0D4AD8	instrucao_remontada	continuação de $0D4AD4
+0x0D4AD8	0x0D4ADA	instrucao_remontada	continuação de $0D4AD6
+0x0D4ADA	0x0D4AE0	instrucao_remontada	transferência em $0D4A46
+0x0D4AE0	0x0D4AE2	instrucao_remontada	continuação de $0D4ADA
+0x0D4AE2	0x0D4AE4	instrucao_remontada	continuação de $0D4AE0
+0x0D4AE4	0x0D4AE8	instrucao_remontada	ponteiro relativo +12 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4AE8	0x0D4AEC	instrucao_remontada	continuação de $0D4AE4
+0x0D4AEC	0x0D4AF0	instrucao_remontada	continuação de $0D4AE8
+0x0D4AF0	0x0D4AF4	instrucao_remontada	continuação de $0D4AEC
+0x0D4AF4	0x0D4AF8	instrucao_remontada	continuação de $0D4AF0
+0x0D4AF8	0x0D4AFA	instrucao_remontada	continuação de $0D4AF4
+0x0D4AFA	0x0D4B00	instrucao_remontada	continuação de $0D4AF8
+0x0D4B00	0x0D4B02	instrucao_remontada	continuação de $0D4AFA
+0x0D4B02	0x0D4B06	instrucao_remontada	continuação de $0D4B00
+0x0D4B06	0x0D4B0A	instrucao_remontada	continuação de $0D4B02
+0x0D4B0A	0x0D4B0C	instrucao_remontada	continuação de $0D4B06
+0x0D4B0C	0x0D4B0E	instrucao_remontada	continuação de $0D4B0A
+0x0D4B0E	0x0D4B12	instrucao_remontada	continuação de $0D4B0C
+0x0D4B12	0x0D4B16	instrucao_remontada	continuação de $0D4B0E
+0x0D4B16	0x0D4B1A	instrucao_remontada	continuação de $0D4B12
+0x0D4B1A	0x0D4B1C	instrucao_remontada	continuação de $0D4B16
+0x0D4B1C	0x0D4B1E	instrucao_remontada	continuação de $0D4B1A
+0x0D4B1E	0x0D4B20	instrucao_remontada	continuação de $0D4B1C
+0x0D4B20	0x0D4B22	instrucao_remontada	continuação de $0D4B1E
+0x0D4B22	0x0D4B26	instrucao_remontada	continuação de $0D4B20
+0x0D4B26	0x0D4B28	instrucao_remontada	continuação de $0D4B22
+0x0D4B28	0x0D4B2A	instrucao_remontada	continuação de $0D4B26
+0x0D4B2A	0x0D4B2E	instrucao_remontada	continuação de $0D4B28
+0x0D4B2E	0x0D4B30	instrucao_remontada	continuação de $0D4B2A
+0x0D4B30	0x0D4B32	instrucao_remontada	continuação de $0D4B2E
+0x0D4B32	0x0D4B36	instrucao_remontada	continuação de $0D4B30
+0x0D4B36	0x0D4B38	instrucao_remontada	continuação de $0D4B32
+0x0D4B38	0x0D4B3C	instrucao_remontada	continuação de $0D4B36
+0x0D4B3C	0x0D4B3E	instrucao_remontada	continuação de $0D4B38
+0x0D4B3E	0x0D4B42	instrucao_remontada	continuação de $0D4B3C
+0x0D4B42	0x0D4B44	instrucao_remontada	continuação de $0D4B3E
+0x0D4B44	0x0D4B46	instrucao_remontada	continuação de $0D4B42
+0x0D4B46	0x0D4B48	instrucao_remontada	continuação de $0D4B44
+0x0D4B48	0x0D4B4A	instrucao_remontada	continuação de $0D4B46
+0x0D4B4A	0x0D4B4C	instrucao_remontada	continuação de $0D4B48
+0x0D4B4C	0x0D4B4E	instrucao_remontada	continuação de $0D4B4A
+0x0D4B4E	0x0D4B50	instrucao_remontada	continuação de $0D4B4C
+0x0D4B50	0x0D4B52	instrucao_remontada	continuação de $0D4B4E
+0x0D4B52	0x0D4B56	instrucao_remontada	continuação de $0D4B50
+0x0D4B56	0x0D4B58	instrucao_remontada	continuação de $0D4B52
+0x0D4B58	0x0D4B5A	instrucao_remontada	continuação de $0D4B56
+0x0D4B5A	0x0D4B5C	instrucao_remontada	continuação de $0D4B58
+0x0D4B5C	0x0D4B5E	instrucao_remontada	continuação de $0D4B5A
+0x0D4B5E	0x0D4B62	instrucao_remontada	continuação de $0D4B5C
+0x0D4B62	0x0D4B66	instrucao_remontada	continuação de $0D4B5E
+0x0D4B66	0x0D4B6A	instrucao_remontada	continuação de $0D4B62
+0x0D4B6A	0x0D4B70	instrucao_remontada	continuação de $0D4B66
+0x0D4B70	0x0D4B72	instrucao_remontada	continuação de $0D4B6A
+0x0D4B72	0x0D4B76	instrucao_remontada	continuação de $0D4B70
+0x0D4B76	0x0D4B78	instrucao_remontada	continuação de $0D4B72
+0x0D4B78	0x0D4B7A	instrucao_remontada	continuação de $0D4B76
+0x0D4B7A	0x0D4B7C	instrucao_remontada	continuação de $0D4B78
+0x0D4B7C	0x0D4B80	instrucao_remontada	continuação de $0D4B7A
+0x0D4B80	0x0D4B84	instrucao_remontada	continuação de $0D4B7C
+0x0D4B84	0x0D4B86	instrucao_remontada	continuação de $0D4B80
+0x0D4B86	0x0D4B88	instrucao_remontada	continuação de $0D4B84
+0x0D4B88	0x0D4B8C	instrucao_remontada	continuação de $0D4B86
+0x0D4B8C	0x0D4B90	instrucao_remontada	continuação de $0D4B88
+0x0D4B90	0x0D4B98	instrucao_remontada	continuação de $0D4B8C
+0x0D4B98	0x0D4B9C	instrucao_remontada	continuação de $0D4B90
+0x0D4B9C	0x0D4B9E	instrucao_remontada	continuação de $0D4B98
+0x0D4B9E	0x0D4BA4	instrucao_remontada	continuação de $0D4B9C
+0x0D4BA4	0x0D4BA8	instrucao_remontada	continuação de $0D4B9E
+0x0D4BA8	0x0D4BAC	instrucao_remontada	continuação de $0D4BA4
+0x0D4BAC	0x0D4BAE	instrucao_remontada	continuação de $0D4BA8
+0x0D4BAE	0x0D4BB0	instrucao_remontada	continuação de $0D4BAC
+0x0D4BB0	0x0D4BB2	trap_line_a	continuação de $0D4BAE
+0x0D4BB2	0x0D4BB4	instrucao_remontada	continuação de $0D4BB0
+0x0D4BB4	0x0D4BB8	instrucao_remontada	continuação de $0D4BB2
+0x0D4BB8	0x0D4BBA	instrucao_remontada	continuação de $0D4BB4
+0x0D4BBA	0x0D4BBC	instrucao_remontada	continuação de $0D4BB8
+0x0D4BBC	0x0D4BC0	instrucao_remontada	continuação de $0D4BBA
+0x0D4BC0	0x0D4BC2	trap_line_a	continuação de $0D4BBC
+0x0D4BC2	0x0D4BC4	instrucao_remontada	continuação de $0D4BC0
+0x0D4BC4	0x0D4BC8	instrucao_remontada	continuação de $0D4BC2
+0x0D4BC8	0x0D4BCA	instrucao_remontada	continuação de $0D4BC4
+0x0D4BCA	0x0D4BCE	instrucao_remontada	transferência em $0D4DC0
+0x0D4BCE	0x0D4BD2	instrucao_remontada	continuação de $0D4BCA
+0x0D4BD2	0x0D4BD6	instrucao_remontada	continuação de $0D4BCE
+0x0D4BD6	0x0D4BDA	instrucao_remontada	continuação de $0D4BD2
+0x0D4BDA	0x0D4BDC	instrucao_remontada	continuação de $0D4BD6
+0x0D4BDC	0x0D4BDE	instrucao_remontada	continuação de $0D4BDA
+0x0D4BDE	0x0D4BE2	instrucao_remontada	continuação de $0D4BDC
+0x0D4BE2	0x0D4BE4	instrucao_remontada	continuação de $0D4BDE
+0x0D4BE4	0x0D4BE6	instrucao_remontada	continuação de $0D4BE2
+0x0D4BE6	0x0D4BE8	instrucao_remontada	continuação de $0D4BE4
+0x0D4BE8	0x0D4BEC	instrucao_remontada	transferência em $0D4BF2
+0x0D4BEC	0x0D4BEE	instrucao_remontada	continuação de $0D4BE8
+0x0D4BEE	0x0D4BF0	instrucao_remontada	continuação de $0D4BEC
+0x0D4BF0	0x0D4BF2	instrucao_remontada	transferência em $0D4BE6
+0x0D4BF2	0x0D4BF4	instrucao_remontada	continuação de $0D4BF0
+0x0D4BF4	0x0D4BF8	instrucao_remontada	transferência em $0D4BDC
+0x0D4BF8	0x0D4BFA	instrucao_remontada	continuação de $0D4BF4
+0x0D4BFA	0x0D4BFC	instrucao_remontada	PEA em $0D4BB4 e $0D4F30 antes de trap $A895
+0x0D4BFC	0x0D4BFE	instrucao_remontada	continuação de $0D4BFA
+0x0D4BFE	0x0D4C02	instrucao_remontada	continuação de $0D4BFC
+0x0D4C02	0x0D4C04	instrucao_remontada	continuação de $0D4BFE
+0x0D4C04	0x0D4C06	instrucao_remontada	continuação de $0D4C02
+0x0D4C06	0x0D4C0A	instrucao_remontada	transferência em $0D43E6
+0x0D4C0A	0x0D4C0C	instrucao_remontada	continuação de $0D4C06
+0x0D4C0C	0x0D4C10	instrucao_remontada	continuação de $0D4C0A
+0x0D4C10	0x0D4C14	instrucao_remontada	continuação de $0D4C0C
+0x0D4C14	0x0D4C16	instrucao_remontada	continuação de $0D4C10
+0x0D4C16	0x0D4C18	instrucao_remontada	continuação de $0D4C14
+0x0D4C18	0x0D4C1E	instrucao_remontada	continuação de $0D4C16
+0x0D4C1E	0x0D4C20	instrucao_remontada	continuação de $0D4C18
+0x0D4C20	0x0D4C22	instrucao_remontada	continuação de $0D4C1E
+0x0D4C22	0x0D4C26	instrucao_remontada	continuação de $0D4C20
+0x0D4C26	0x0D4C2A	instrucao_remontada	continuação de $0D4C22
+0x0D4C2A	0x0D4C2C	tabela	JSR/JMP em $0D4C26: índice 0 de 4
+0x0D4C2C	0x0D4C2E	tabela	JSR/JMP em $0D4C26: índice 1 de 4
+0x0D4C2E	0x0D4C30	tabela	JSR/JMP em $0D4C26: índice 2 de 4
+0x0D4C30	0x0D4C32	tabela	JSR/JMP em $0D4C26: índice 3 de 4
+0x0D4C32	0x0D4C38	instrucao_remontada	seletor 1 da tabela $0D4C2A
+0x0D4C38	0x0D4C3A	instrucao_remontada	continuação de $0D4C32
+0x0D4C3A	0x0D4C3C	instrucao_remontada	continuação de $0D4C38
+0x0D4C3C	0x0D4C40	instrucao_remontada	continuação de $0D4C3A
+0x0D4C40	0x0D4C42	instrucao_remontada	continuação de $0D4C3C
+0x0D4C42	0x0D4C44	instrucao_remontada	continuação de $0D4C40
+0x0D4C44	0x0D4C48	instrucao_remontada	seletor 2 da tabela $0D4C2A
+0x0D4C48	0x0D4C4A	instrucao_remontada	continuação de $0D4C44
+0x0D4C4A	0x0D4C4C	instrucao_remontada	continuação de $0D4C48
+0x0D4C4C	0x0D4C4E	instrucao_remontada	continuação de $0D4C4A
+0x0D4C4E	0x0D4C52	instrucao_remontada	continuação de $0D4C4C
+0x0D4C52	0x0D4C54	instrucao_remontada	continuação de $0D4C4E
+0x0D4C54	0x0D4C5A	instrucao_remontada	continuação de $0D4C52
+0x0D4C5A	0x0D4C5E	instrucao_remontada	seletor 0 da tabela $0D4C2A
+0x0D4C5E	0x0D4C60	instrucao_remontada	continuação de $0D4C5A
+0x0D4C60	0x0D4C62	instrucao_remontada	continuação de $0D4C5E
+0x0D4C62	0x0D4C66	instrucao_remontada	transferência em $0D4C3C
+0x0D4C66	0x0D4C6A	instrucao_remontada	continuação de $0D4C62
+0x0D4C6A	0x0D4C70	instrucao_remontada	continuação de $0D4C66
+0x0D4C70	0x0D4C72	instrucao_remontada	continuação de $0D4C6A
+0x0D4C72	0x0D4C78	instrucao_remontada	continuação de $0D4C70
+0x0D4C78	0x0D4C7C	instrucao_remontada	continuação de $0D4C72
+0x0D4C7C	0x0D4C7E	instrucao_remontada	continuação de $0D4C78
+0x0D4C7E	0x0D4C80	instrucao_remontada	continuação de $0D4C7C
+0x0D4C80	0x0D4C82	instrucao_remontada	continuação de $0D4C7E
+0x0D4C82	0x0D4C84	instrucao_remontada	continuação de $0D4C80
+0x0D4C84	0x0D4C86	instrucao_remontada	continuação de $0D4C82
+0x0D4C86	0x0D4C88	instrucao_remontada	continuação de $0D4C84
+0x0D4C88	0x0D4C8A	instrucao_remontada	continuação de $0D4C86
+0x0D4C8A	0x0D4C8C	instrucao_remontada	continuação de $0D4C88
+0x0D4C8C	0x0D4C90	instrucao_remontada	continuação de $0D4C8A
+0x0D4C90	0x0D4C92	instrucao_remontada	continuação de $0D4C8C
+0x0D4C92	0x0D4C96	instrucao_remontada	continuação de $0D4C90
+0x0D4C96	0x0D4C98	instrucao_remontada	continuação de $0D4C92
+0x0D4C98	0x0D4C9C	instrucao_remontada	ponteiro relativo +4 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4C9C	0x0D4CA0	instrucao_remontada	continuação de $0D4C98
+0x0D4CA0	0x0D4CA4	instrucao_remontada	continuação de $0D4C9C
+0x0D4CA4	0x0D4CA8	instrucao_remontada	continuação de $0D4CA0
+0x0D4CA8	0x0D4CAC	instrucao_remontada	continuação de $0D4CA4
+0x0D4CAC	0x0D4CAE	instrucao_remontada	continuação de $0D4CA8
+0x0D4CAE	0x0D4CB0	instrucao_remontada	continuação de $0D4CAC
+0x0D4CB0	0x0D4CB4	instrucao_remontada	continuação de $0D4CAE
+0x0D4CB4	0x0D4CB8	instrucao_remontada	continuação de $0D4CB0
+0x0D4CB8	0x0D4CBA	instrucao_remontada	continuação de $0D4CB4
+0x0D4CBA	0x0D4CBC	instrucao_remontada	continuação de $0D4CB8
+0x0D4CBC	0x0D4CC0	instrucao_remontada	continuação de $0D4CBA
+0x0D4CC0	0x0D4CC2	instrucao_remontada	continuação de $0D4CBC
+0x0D4CC2	0x0D4CC4	instrucao_remontada	continuação de $0D4CC0
+0x0D4CC4	0x0D4CC6	instrucao_remontada	continuação de $0D4CC2
+0x0D4CC6	0x0D4CCA	instrucao_remontada	continuação de $0D4CC4
+0x0D4CCA	0x0D4CCE	instrucao_remontada	continuação de $0D4CC6
+0x0D4CCE	0x0D4CD0	instrucao_remontada	continuação de $0D4CCA
+0x0D4CD0	0x0D4CD2	instrucao_remontada	continuação de $0D4CCE
+0x0D4CD2	0x0D4CD6	instrucao_remontada	continuação de $0D4CD0
+0x0D4CD6	0x0D4CD8	instrucao_remontada	continuação de $0D4CD2
+0x0D4CD8	0x0D4CDA	instrucao_remontada	continuação de $0D4CD6
+0x0D4CDA	0x0D4CDE	instrucao_remontada	transferência em $0D4CC4
+0x0D4CDE	0x0D4CE0	instrucao_remontada	continuação de $0D4CDA
+0x0D4CE0	0x0D4CE2	instrucao_remontada	continuação de $0D4CDE
+0x0D4CE2	0x0D4CE4	instrucao_remontada	continuação de $0D4CE0
+0x0D4CE4	0x0D4CE6	instrucao_remontada	continuação de $0D4CE2
+0x0D4CE6	0x0D4CEA	instrucao_remontada	continuação de $0D4CE4
+0x0D4CEA	0x0D4CEC	instrucao_remontada	continuação de $0D4CE6
+0x0D4CEC	0x0D4CEE	instrucao_remontada	continuação de $0D4CEA
+0x0D4CEE	0x0D4CF0	instrucao_remontada	continuação de $0D4CEC
+0x0D4CF0	0x0D4CF2	instrucao_remontada	transferência em $0D4CE4
+0x0D4CF2	0x0D4CF4	instrucao_remontada	transferência em $0D4CD8
+0x0D4CF4	0x0D4CF6	instrucao_remontada	continuação de $0D4CF2
+0x0D4CF6	0x0D4CF8	instrucao_remontada	continuação de $0D4CF4
+0x0D4CF8	0x0D4CFC	instrucao_remontada	continuação de $0D4CF6
+0x0D4CFC	0x0D4CFE	instrucao_remontada	continuação de $0D4CF8
+0x0D4CFE	0x0D4D00	instrucao_remontada	continuação de $0D4CFC
+0x0D4D00	0x0D4D02	instrucao_remontada	continuação de $0D4CFE
+0x0D4D02	0x0D4D06	instrucao_remontada	transferência em $0D4CF6
+0x0D4D06	0x0D4D08	instrucao_remontada	continuação de $0D4D02
+0x0D4D08	0x0D4D0C	instrucao_remontada	continuação de $0D4D06
+0x0D4D0C	0x0D4D10	instrucao_remontada	continuação de $0D4D08
+0x0D4D10	0x0D4D14	instrucao_remontada	continuação de $0D4D0C
+0x0D4D14	0x0D4D16	instrucao_remontada	continuação de $0D4D10
+0x0D4D16	0x0D4D18	instrucao_remontada	continuação de $0D4D14
+0x0D4D18	0x0D4D1A	instrucao_remontada	continuação de $0D4D16
+0x0D4D1A	0x0D4D1C	instrucao_remontada	continuação de $0D4D18
+0x0D4D1C	0x0D4D20	instrucao_remontada	continuação de $0D4D1A
+0x0D4D20	0x0D4D22	instrucao_remontada	continuação de $0D4D1C
+0x0D4D22	0x0D4D24	instrucao_remontada	continuação de $0D4D20
+0x0D4D24	0x0D4D26	instrucao_remontada	continuação de $0D4D22
+0x0D4D26	0x0D4D28	instrucao_remontada	continuação de $0D4D24
+0x0D4D28	0x0D4D2C	instrucao_remontada	continuação de $0D4D26
+0x0D4D2C	0x0D4D32	instrucao_remontada	transferência em $0D4D16
+0x0D4D32	0x0D4D34	instrucao_remontada	continuação de $0D4D2C
+0x0D4D34	0x0D4D36	instrucao_remontada	continuação de $0D4D32
+0x0D4D36	0x0D4D3A	instrucao_remontada	continuação de $0D4D34
+0x0D4D3A	0x0D4D3C	instrucao_remontada	continuação de $0D4D36
+0x0D4D3C	0x0D4D3E	instrucao_remontada	continuação de $0D4D3A
+0x0D4D3E	0x0D4D44	instrucao_remontada	continuação de $0D4D3C
+0x0D4D44	0x0D4D48	instrucao_remontada	continuação de $0D4D3E
+0x0D4D48	0x0D4D4C	instrucao_remontada	continuação de $0D4D44
+0x0D4D4C	0x0D4D4E	instrucao_remontada	continuação de $0D4D48
+0x0D4D4E	0x0D4D52	instrucao_remontada	continuação de $0D4D4C
+0x0D4D52	0x0D4D54	instrucao_remontada	continuação de $0D4D4E
+0x0D4D54	0x0D4D56	instrucao_remontada	continuação de $0D4D52
+0x0D4D56	0x0D4D58	instrucao_remontada	continuação de $0D4D54
+0x0D4D58	0x0D4D5A	instrucao_remontada	continuação de $0D4D56
+0x0D4D5A	0x0D4D5E	instrucao_remontada	continuação de $0D4D58
+0x0D4D5E	0x0D4D60	instrucao_remontada	continuação de $0D4D5A
+0x0D4D60	0x0D4D64	instrucao_remontada	continuação de $0D4D5E
+0x0D4D64	0x0D4D66	instrucao_remontada	continuação de $0D4D60
+0x0D4D66	0x0D4D68	instrucao_remontada	continuação de $0D4D64
+0x0D4D68	0x0D4D6A	instrucao_remontada	continuação de $0D4D66
+0x0D4D6A	0x0D4D6C	instrucao_remontada	continuação de $0D4D68
+0x0D4D6C	0x0D4D70	instrucao_remontada	continuação de $0D4D6A
+0x0D4D70	0x0D4D72	instrucao_remontada	continuação de $0D4D6C
+0x0D4D72	0x0D4D74	instrucao_remontada	continuação de $0D4D70
+0x0D4D74	0x0D4D78	instrucao_remontada	continuação de $0D4D72
+0x0D4D78	0x0D4D7A	instrucao_remontada	continuação de $0D4D74
+0x0D4D7A	0x0D4D7C	instrucao_remontada	continuação de $0D4D78
+0x0D4D7C	0x0D4D7E	instrucao_remontada	continuação de $0D4D7A
+0x0D4D7E	0x0D4D82	instrucao_remontada	continuação de $0D4D7C
+0x0D4D82	0x0D4D84	instrucao_remontada	continuação de $0D4D7E
+0x0D4D84	0x0D4D88	instrucao_remontada	continuação de $0D4D82
+0x0D4D88	0x0D4D8C	instrucao_remontada	continuação de $0D4D84
+0x0D4D8C	0x0D4D8E	instrucao_remontada	continuação de $0D4D88
+0x0D4D8E	0x0D4D90	instrucao_remontada	continuação de $0D4D8C
+0x0D4D90	0x0D4D92	instrucao_remontada	continuação de $0D4D8E
+0x0D4D92	0x0D4D94	instrucao_remontada	continuação de $0D4D90
+0x0D4D94	0x0D4D9A	instrucao_remontada	continuação de $0D4D92
+0x0D4D9A	0x0D4D9C	instrucao_remontada	continuação de $0D4D94
+0x0D4D9C	0x0D4DA0	instrucao_remontada	transferência em $0D4D92
+0x0D4DA0	0x0D4DA2	instrucao_remontada	continuação de $0D4D9C
+0x0D4DA2	0x0D4DA4	instrucao_remontada	continuação de $0D4DA0
+0x0D4DA4	0x0D4DA6	instrucao_remontada	continuação de $0D4DA2
+0x0D4DA6	0x0D4DA8	instrucao_remontada	continuação de $0D4DA4
+0x0D4DA8	0x0D4DAA	instrucao_remontada	continuação de $0D4DA6
+0x0D4DAA	0x0D4DAE	instrucao_remontada	continuação de $0D4DA8
+0x0D4DAE	0x0D4DB0	instrucao_remontada	continuação de $0D4DAA
+0x0D4DB0	0x0D4DB4	instrucao_remontada	continuação de $0D4DAE
+0x0D4DB4	0x0D4DB6	instrucao_remontada	continuação de $0D4DB0
+0x0D4DB6	0x0D4DB8	instrucao_remontada	continuação de $0D4DB4
+0x0D4DB8	0x0D4DBA	instrucao_remontada	continuação de $0D4DB6
+0x0D4DBA	0x0D4DBC	instrucao_remontada	continuação de $0D4DB8
+0x0D4DBC	0x0D4DBE	instrucao_remontada	continuação de $0D4DBA
+0x0D4DBE	0x0D4DC0	instrucao_remontada	continuação de $0D4DBC
+0x0D4DC0	0x0D4DC4	instrucao_remontada	continuação de $0D4DBE
+0x0D4DC4	0x0D4DC8	instrucao_remontada	continuação de $0D4DC0
+0x0D4DC8	0x0D4DCA	instrucao_remontada	continuação de $0D4DC4
+0x0D4DCA	0x0D4DCC	instrucao_remontada	continuação de $0D4DC8
+0x0D4DCC	0x0D4DCE	instrucao_remontada	continuação de $0D4DCA
+0x0D4DCE	0x0D4DD2	instrucao_remontada	continuação de $0D4DCC
+0x0D4DD2	0x0D4DD4	instrucao_remontada	continuação de $0D4DCE
+0x0D4DD4	0x0D4DDA	instrucao_remontada	transferência em $0D4D28
+0x0D4DDA	0x0D4DDC	instrucao_remontada	continuação de $0D4DD4
+0x0D4DDC	0x0D4DDE	instrucao_remontada	continuação de $0D4DDA
+0x0D4DDE	0x0D4DE2	instrucao_remontada	transferência em $0D4E72
+0x0D4DE2	0x0D4DE6	instrucao_remontada	continuação de $0D4DDE
+0x0D4DE6	0x0D4DEA	instrucao_remontada	continuação de $0D4DE2
+0x0D4DEA	0x0D4DEC	instrucao_remontada	continuação de $0D4DE6
+0x0D4DEC	0x0D4DEE	instrucao_remontada	continuação de $0D4DEA
+0x0D4DEE	0x0D4DF0	instrucao_remontada	continuação de $0D4DEC
+0x0D4DF0	0x0D4DF2	instrucao_remontada	continuação de $0D4DEE
+0x0D4DF2	0x0D4DF4	instrucao_remontada	transferência em $0D4DEC
+0x0D4DF4	0x0D4DF8	instrucao_remontada	continuação de $0D4DF2
+0x0D4DF8	0x0D4DFA	instrucao_remontada	continuação de $0D4DF4
+0x0D4DFA	0x0D4DFC	instrucao_remontada	continuação de $0D4DF8
+0x0D4DFC	0x0D4E02	instrucao_remontada	continuação de $0D4DFA
+0x0D4E02	0x0D4E04	instrucao_remontada	continuação de $0D4DFC
+0x0D4E04	0x0D4E06	instrucao_remontada	continuação de $0D4E02
+0x0D4E06	0x0D4E08	instrucao_remontada	continuação de $0D4E04
+0x0D4E08	0x0D4E0A	instrucao_remontada	continuação de $0D4E06
+0x0D4E0A	0x0D4E0E	instrucao_remontada	continuação de $0D4E08
+0x0D4E0E	0x0D4E10	instrucao_remontada	continuação de $0D4E0A
+0x0D4E10	0x0D4E12	instrucao_remontada	continuação de $0D4E0E
+0x0D4E12	0x0D4E14	instrucao_remontada	continuação de $0D4E10
+0x0D4E14	0x0D4E18	instrucao_remontada	continuação de $0D4E12
+0x0D4E18	0x0D4E1A	instrucao_remontada	continuação de $0D4E14
+0x0D4E1A	0x0D4E1C	instrucao_remontada	continuação de $0D4E18
+0x0D4E1C	0x0D4E1E	instrucao_remontada	continuação de $0D4E1A
+0x0D4E1E	0x0D4E20	instrucao_remontada	continuação de $0D4E1C
+0x0D4E20	0x0D4E22	instrucao_remontada	continuação de $0D4E1E
+0x0D4E22	0x0D4E26	instrucao_remontada	continuação de $0D4E20
+0x0D4E26	0x0D4E28	instrucao_remontada	continuação de $0D4E22
+0x0D4E28	0x0D4E2C	instrucao_remontada	ponteiro relativo +8 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4E2C	0x0D4E30	instrucao_remontada	continuação de $0D4E28
+0x0D4E30	0x0D4E34	instrucao_remontada	continuação de $0D4E2C
+0x0D4E34	0x0D4E38	instrucao_remontada	continuação de $0D4E30
+0x0D4E38	0x0D4E3C	instrucao_remontada	continuação de $0D4E34
+0x0D4E3C	0x0D4E3E	instrucao_remontada	continuação de $0D4E38
+0x0D4E3E	0x0D4E40	instrucao_remontada	continuação de $0D4E3C
+0x0D4E40	0x0D4E44	instrucao_remontada	continuação de $0D4E3E
+0x0D4E44	0x0D4E48	instrucao_remontada	continuação de $0D4E40
+0x0D4E48	0x0D4E4A	instrucao_remontada	continuação de $0D4E44
+0x0D4E4A	0x0D4E4C	instrucao_remontada	continuação de $0D4E48
+0x0D4E4C	0x0D4E50	instrucao_remontada	continuação de $0D4E4A
+0x0D4E50	0x0D4E52	instrucao_remontada	continuação de $0D4E4C
+0x0D4E52	0x0D4E54	instrucao_remontada	continuação de $0D4E50
+0x0D4E54	0x0D4E58	instrucao_remontada	continuação de $0D4E52
+0x0D4E58	0x0D4E5A	instrucao_remontada	continuação de $0D4E54
+0x0D4E5A	0x0D4E5C	instrucao_remontada	continuação de $0D4E58
+0x0D4E5C	0x0D4E5E	instrucao_remontada	continuação de $0D4E5A
+0x0D4E5E	0x0D4E60	instrucao_remontada	continuação de $0D4E5C
+0x0D4E60	0x0D4E64	instrucao_remontada	continuação de $0D4E5E
+0x0D4E64	0x0D4E66	instrucao_remontada	transferência em $0D4E5C
+0x0D4E66	0x0D4E68	trap_line_a	continuação de $0D4E64
+0x0D4E68	0x0D4E6A	instrucao_remontada	continuação de $0D4E66
+0x0D4E6A	0x0D4E6E	instrucao_remontada	continuação de $0D4E68
+0x0D4E6E	0x0D4E70	instrucao_remontada	continuação de $0D4E6A
+0x0D4E70	0x0D4E72	instrucao_remontada	continuação de $0D4E6E
+0x0D4E72	0x0D4E76	instrucao_remontada	continuação de $0D4E70
+0x0D4E76	0x0D4E78	instrucao_remontada	continuação de $0D4E72
+0x0D4E78	0x0D4E7A	instrucao_remontada	continuação de $0D4E76
+0x0D4E7A	0x0D4E7C	instrucao_remontada	continuação de $0D4E78
+0x0D4E7C	0x0D4E80	instrucao_remontada	continuação de $0D4E7A
+0x0D4E80	0x0D4E86	instrucao_remontada	continuação de $0D4E7C
+0x0D4E86	0x0D4E88	instrucao_remontada	continuação de $0D4E80
+0x0D4E88	0x0D4E8C	instrucao_remontada	transferência em $0D4E7A
+0x0D4E8C	0x0D4E92	instrucao_remontada	continuação de $0D4E88
+0x0D4E92	0x0D4E94	instrucao_remontada	continuação de $0D4E8C
+0x0D4E94	0x0D4E96	instrucao_remontada	continuação de $0D4E92
+0x0D4E96	0x0D4E98	instrucao_remontada	continuação de $0D4E94
+0x0D4E98	0x0D4E9A	instrucao_remontada	transferência em $0D4E92
+0x0D4E9A	0x0D4E9E	instrucao_remontada	continuação de $0D4E98
+0x0D4E9E	0x0D4EA0	instrucao_remontada	continuação de $0D4E9A
+0x0D4EA0	0x0D4EA2	instrucao_remontada	continuação de $0D4E9E
+0x0D4EA2	0x0D4EA4	instrucao_remontada	continuação de $0D4EA0
+0x0D4EA4	0x0D4EAA	instrucao_remontada	continuação de $0D4EA2
+0x0D4EAA	0x0D4EB0	instrucao_remontada	continuação de $0D4EA4
+0x0D4EB0	0x0D4EB2	instrucao_remontada	continuação de $0D4EAA
+0x0D4EB2	0x0D4EB4	instrucao_remontada	continuação de $0D4EB0
+0x0D4EB4	0x0D4EB8	instrucao_remontada	continuação de $0D4EB2
+0x0D4EB8	0x0D4EBA	instrucao_remontada	continuação de $0D4EB4
+0x0D4EBA	0x0D4EBC	instrucao_remontada	continuação de $0D4EB8
+0x0D4EBC	0x0D4EC0	instrucao_remontada	continuação de $0D4EBA
+0x0D4EC0	0x0D4EC2	instrucao_remontada	continuação de $0D4EBC
+0x0D4EC2	0x0D4EC4	instrucao_remontada	continuação de $0D4EC0
+0x0D4EC4	0x0D4EC6	instrucao_remontada	continuação de $0D4EC2
+0x0D4EC6	0x0D4ECA	instrucao_remontada	continuação de $0D4EC4
+0x0D4ECA	0x0D4ECC	instrucao_remontada	continuação de $0D4EC6
+0x0D4ECC	0x0D4ECE	instrucao_remontada	continuação de $0D4ECA
+0x0D4ECE	0x0D4ED2	instrucao_remontada	continuação de $0D4ECC
+0x0D4ED2	0x0D4ED4	instrucao_remontada	continuação de $0D4ECE
+0x0D4ED4	0x0D4ED6	instrucao_remontada	continuação de $0D4ED2
+0x0D4ED6	0x0D4EDA	instrucao_remontada	continuação de $0D4ED4
+0x0D4EDA	0x0D4EDC	instrucao_remontada	continuação de $0D4ED6
+0x0D4EDC	0x0D4EDE	instrucao_remontada	continuação de $0D4EDA
+0x0D4EDE	0x0D4EE0	instrucao_remontada	continuação de $0D4EDC
+0x0D4EE0	0x0D4EE2	instrucao_remontada	continuação de $0D4EDE
+0x0D4EE2	0x0D4EE4	instrucao_remontada	continuação de $0D4EE0
+0x0D4EE4	0x0D4EE8	instrucao_remontada	continuação de $0D4EE2
+0x0D4EE8	0x0D4EEA	instrucao_remontada	continuação de $0D4EE4
+0x0D4EEA	0x0D4EEC	instrucao_remontada	continuação de $0D4EE8
+0x0D4EEC	0x0D4EEE	instrucao_remontada	continuação de $0D4EEA
+0x0D4EEE	0x0D4EF0	instrucao_remontada	continuação de $0D4EEC
+0x0D4EF0	0x0D4EF4	instrucao_remontada	continuação de $0D4EEE
+0x0D4EF4	0x0D4EF6	instrucao_remontada	continuação de $0D4EF0
+0x0D4EF6	0x0D4EF8	instrucao_remontada	continuação de $0D4EF4
+0x0D4EF8	0x0D4EFA	instrucao_remontada	continuação de $0D4EF6
+0x0D4EFA	0x0D4EFC	instrucao_remontada	transferência em $0D4E86
+0x0D4EFC	0x0D4F02	instrucao_remontada	transferência em $0D4E60
+0x0D4F02	0x0D4F04	instrucao_remontada	continuação de $0D4EFC
+0x0D4F04	0x0D4F06	instrucao_remontada	continuação de $0D4F02
+0x0D4F06	0x0D4F08	instrucao_remontada	ponteiro relativo +16 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4F08	0x0D4F0C	instrucao_remontada	continuação de $0D4F06
+0x0D4F0C	0x0D4F10	instrucao_remontada	continuação de $0D4F08
+0x0D4F10	0x0D4F16	instrucao_remontada	continuação de $0D4F0C
+0x0D4F16	0x0D4F18	instrucao_remontada	continuação de $0D4F10
+0x0D4F18	0x0D4F1C	instrucao_remontada	continuação de $0D4F16
+0x0D4F1C	0x0D4F1E	instrucao_remontada	continuação de $0D4F18
+0x0D4F1E	0x0D4F20	instrucao_remontada	continuação de $0D4F1C
+0x0D4F20	0x0D4F22	instrucao_remontada	continuação de $0D4F1E
+0x0D4F22	0x0D4F26	instrucao_remontada	continuação de $0D4F20
+0x0D4F26	0x0D4F2A	instrucao_remontada	continuação de $0D4F22
+0x0D4F2A	0x0D4F2C	instrucao_remontada	continuação de $0D4F26
+0x0D4F2C	0x0D4F2E	instrucao_remontada	continuação de $0D4F2A
+0x0D4F2E	0x0D4F30	trap_line_a	continuação de $0D4F2C
+0x0D4F30	0x0D4F34	instrucao_remontada	continuação de $0D4F2E
+0x0D4F34	0x0D4F38	instrucao_remontada	continuação de $0D4F30
+0x0D4F38	0x0D4F3A	trap_line_a	continuação de $0D4F34
+0x0D4F3A	0x0D4F3C	instrucao_remontada	continuação de $0D4F38
+0x0D4F3C	0x0D4F40	instrucao_remontada	continuação de $0D4F3A
+0x0D4F40	0x0D4F42	instrucao_remontada	continuação de $0D4F3C
+0x0D4F42	0x0D4F44	instrucao_remontada	continuação de $0D4F40
+0x0D4F44	0x0D4F48	instrucao_remontada	ponteiro relativo +20 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4F48	0x0D4F4C	instrucao_remontada	continuação de $0D4F44
+0x0D4F4C	0x0D4F50	instrucao_remontada	continuação de $0D4F48
+0x0D4F50	0x0D4F52	instrucao_remontada	continuação de $0D4F4C
+0x0D4F52	0x0D4F56	instrucao_remontada	continuação de $0D4F50
+0x0D4F56	0x0D4F5A	instrucao_remontada	continuação de $0D4F52
+0x0D4F5A	0x0D4F5E	instrucao_remontada	continuação de $0D4F56
+0x0D4F5E	0x0D4F62	instrucao_remontada	continuação de $0D4F5A
+0x0D4F62	0x0D4F66	instrucao_remontada	continuação de $0D4F5E
+0x0D4F66	0x0D4F68	instrucao_remontada	continuação de $0D4F62
+0x0D4F68	0x0D4F6C	instrucao_remontada	continuação de $0D4F66
+0x0D4F6C	0x0D4F70	instrucao_remontada	continuação de $0D4F68
+0x0D4F70	0x0D4F72	tabela	JSR/JMP em $0D4F6C: índice 0 de 5
+0x0D4F72	0x0D4F74	tabela	JSR/JMP em $0D4F6C: índice 1 de 5
+0x0D4F74	0x0D4F76	tabela	JSR/JMP em $0D4F6C: índice 2 de 5
+0x0D4F76	0x0D4F78	tabela	JSR/JMP em $0D4F6C: índice 3 de 5
+0x0D4F78	0x0D4F7A	tabela	JSR/JMP em $0D4F6C: índice 4 de 5
+0x0D4F7A	0x0D4F7E	instrucao_remontada	seletor 0 da tabela $0D4F70
+0x0D4F7E	0x0D4F80	instrucao_remontada	continuação de $0D4F7A
+0x0D4F80	0x0D4F82	instrucao_remontada	continuação de $0D4F7E
+0x0D4F82	0x0D4F84	instrucao_remontada	continuação de $0D4F80
+0x0D4F84	0x0D4F86	instrucao_remontada	continuação de $0D4F82
+0x0D4F86	0x0D4F8A	instrucao_remontada	continuação de $0D4F84
+0x0D4F8A	0x0D4F8C	instrucao_remontada	continuação de $0D4F86
+0x0D4F8C	0x0D4F90	instrucao_remontada	continuação de $0D4F8A
+0x0D4F90	0x0D4F92	instrucao_remontada	continuação de $0D4F8C
+0x0D4F92	0x0D4F94	instrucao_remontada	continuação de $0D4F90
+0x0D4F94	0x0D4F96	instrucao_remontada	seletor 1 da tabela $0D4F70
+0x0D4F96	0x0D4F98	instrucao_remontada	continuação de $0D4F94
+0x0D4F98	0x0D4F9A	instrucao_remontada	continuação de $0D4F96
+0x0D4F9A	0x0D4F9C	instrucao_remontada	continuação de $0D4F98
+0x0D4F9C	0x0D4FA0	instrucao_remontada	continuação de $0D4F9A
+0x0D4FA0	0x0D4FA2	instrucao_remontada	continuação de $0D4F9C
+0x0D4FA2	0x0D4FA4	instrucao_remontada	continuação de $0D4FA0
+0x0D4FA4	0x0D4FA6	instrucao_remontada	continuação de $0D4FA2
+0x0D4FA6	0x0D4FAA	instrucao_remontada	continuação de $0D4FA4
+0x0D4FAA	0x0D4FAE	instrucao_remontada	continuação de $0D4FA6
+0x0D4FAE	0x0D4FB0	instrucao_remontada	continuação de $0D4FAA
+0x0D4FB0	0x0D4FB4	instrucao_remontada	seletor 3 da tabela $0D4F70
+0x0D4FB4	0x0D4FB6	instrucao_remontada	continuação de $0D4FB0
+0x0D4FB6	0x0D4FB8	instrucao_remontada	continuação de $0D4FB4
+0x0D4FB8	0x0D4FBA	instrucao_remontada	continuação de $0D4FB6
+0x0D4FBA	0x0D4FBC	instrucao_remontada	continuação de $0D4FB8
+0x0D4FBC	0x0D4FC0	instrucao_remontada	continuação de $0D4FBA
+0x0D4FC0	0x0D4FC2	instrucao_remontada	continuação de $0D4FBC
+0x0D4FC2	0x0D4FC4	instrucao_remontada	continuação de $0D4FC0
+0x0D4FC4	0x0D4FC8	instrucao_remontada	continuação de $0D4FC2
+0x0D4FC8	0x0D4FCA	instrucao_remontada	continuação de $0D4FC4
+0x0D4FCA	0x0D4FCC	instrucao_remontada	continuação de $0D4FC8
+0x0D4FCC	0x0D4FCE	instrucao_remontada	seletor 4 da tabela $0D4F70
+0x0D4FCE	0x0D4FD0	instrucao_remontada	continuação de $0D4FCC
+0x0D4FD0	0x0D4FD4	instrucao_remontada	continuação de $0D4FCE
+0x0D4FD4	0x0D4FD8	instrucao_remontada	continuação de $0D4FD0
+0x0D4FD8	0x0D4FDA	instrucao_remontada	continuação de $0D4FD4
+0x0D4FDA	0x0D4FDC	instrucao_remontada	continuação de $0D4FD8
+0x0D4FDC	0x0D4FE0	instrucao_remontada	continuação de $0D4FDA
+0x0D4FE0	0x0D4FE4	instrucao_remontada	continuação de $0D4FDC
+0x0D4FE4	0x0D4FE6	instrucao_remontada	continuação de $0D4FE0
+0x0D4FE6	0x0D4FE8	instrucao_remontada	seletor 2 da tabela $0D4F70
+0x0D4FE8	0x0D4FEA	instrucao_remontada	continuação de $0D4FE6
+0x0D4FEA	0x0D4FEE	instrucao_remontada	continuação de $0D4FE8
+0x0D4FEE	0x0D4FF0	instrucao_remontada	continuação de $0D4FEA
+0x0D4FF0	0x0D4FF4	instrucao_remontada	ponteiro relativo +24 do perfil $0D453A, copiado no Open em $0D3E28–$0D3E74
+0x0D4FF4	0x0D4FF8	instrucao_remontada	continuação de $0D4FF0
+0x0D4FF8	0x0D4FFC	instrucao_remontada	continuação de $0D4FF4
+0x0D4FFC	0x0D4FFE	instrucao_remontada	continuação de $0D4FF8
+0x0D4FFE	0x0D5002	instrucao_remontada	continuação de $0D4FFC
+0x0D5002	0x0D5006	instrucao_remontada	continuação de $0D4FFE
+0x0D5006	0x0D5008	instrucao_remontada	continuação de $0D5002
+0x0D5008	0x0D500C	instrucao_remontada	continuação de $0D5006
+0x0D500C	0x0D500E	instrucao_remontada	continuação de $0D5008
+0x0D500E	0x0D5010	instrucao_remontada	continuação de $0D500C
+0x0D5010	0x0D5014	instrucao_remontada	continuação de $0D500E
+0x0D5014	0x0D5018	instrucao_remontada	continuação de $0D5010
+0x0D5018	0x0D501A	tabela	JSR/JMP em $0D5014: índice 0 de 4
+0x0D501A	0x0D501C	tabela	JSR/JMP em $0D5014: índice 1 de 4
+0x0D501C	0x0D501E	tabela	JSR/JMP em $0D5014: índice 2 de 4
+0x0D501E	0x0D5020	tabela	JSR/JMP em $0D5014: índice 3 de 4
+0x0D5020	0x0D5026	instrucao_remontada	seletor 0 da tabela $0D5018
+0x0D5026	0x0D5028	instrucao_remontada	continuação de $0D5020
+0x0D5028	0x0D502A	instrucao_remontada	seletor 2 da tabela $0D5018
+0x0D502A	0x0D502C	instrucao_remontada	continuação de $0D5028
+0x0D502C	0x0D502E	instrucao_remontada	continuação de $0D502A
+0x0D502E	0x0D5030	instrucao_remontada	continuação de $0D502C
+0x0D5030	0x0D5034	instrucao_remontada	continuação de $0D502E
+0x0D5034	0x0D5036	instrucao_remontada	continuação de $0D5030
+0x0D5036	0x0D503A	instrucao_remontada	continuação de $0D5034
+0x0D503A	0x0D503C	instrucao_remontada	continuação de $0D5036
+0x0D503C	0x0D503E	instrucao_remontada	continuação de $0D503A
+0x0D503E	0x0D5040	instrucao_remontada	seletor 3 da tabela $0D5018
+0x0D5040	0x0D5042	instrucao_remontada	continuação de $0D503E
+0x0D5042	0x0D5046	instrucao_remontada	continuação de $0D5040
+0x0D5046	0x0D504A	instrucao_remontada	continuação de $0D5042
+0x0D504A	0x0D504E	instrucao_remontada	continuação de $0D5046
+0x0D504E	0x0D5050	instrucao_remontada	continuação de $0D504A
+0x0D5050	0x0D5052	instrucao_remontada	continuação de $0D504E
+0x0D5052	0x0D5054	instrucao_remontada	seletor 1 da tabela $0D5018
+0x0D5054	0x0D5056	instrucao_remontada	continuação de $0D5052
+0x0D5056	0x0D505A	instrucao_remontada	continuação de $0D5054
+0x0D505A	0x0D505C	instrucao_remontada	continuação de $0D5056
+0x0D505C	0x0D5060	instrucao_remontada	transferência em $0D4FC4
+0x0D5060	0x0D5064	instrucao_remontada	continuação de $0D505C
+0x0D5064	0x0D5066	instrucao_remontada	continuação de $0D5060
+0x0D5066	0x0D506A	instrucao_remontada	continuação de $0D5064
+0x0D506A	0x0D506C	instrucao_remontada	continuação de $0D5066
+0x0D506C	0x0D5070	instrucao_remontada	continuação de $0D506A
+0x0D5070	0x0D5072	instrucao_remontada	continuação de $0D506C
+0x0D5072	0x0D5074	instrucao_remontada	continuação de $0D5070
+0x0D5074	0x0D5076	instrucao_remontada	continuação de $0D5072
+0x0D5076	0x0D507A	instrucao_remontada	continuação de $0D5074
+0x0D507A	0x0D507C	instrucao_remontada	continuação de $0D5076
+0x0D507C	0x0D507E	instrucao_remontada	continuação de $0D507A
+0x0D507E	0x0D5080	instrucao_remontada	continuação de $0D507C
+0x0D5080	0x0D5084	instrucao_remontada	continuação de $0D507E
+0x0D5084	0x0D5088	instrucao_remontada	continuação de $0D5080
+0x0D5088	0x0D508C	instrucao_remontada	continuação de $0D5084
+0x0D508C	0x0D5090	instrucao_remontada	continuação de $0D5088
+0x0D5090	0x0D5092	instrucao_remontada	continuação de $0D508C
+0x0D50AE	0x0D50B4	metadados	Nome de depuração abs, após RTS e antes do stub de _CompactMem
+0x0D50B4	0x0D50B6	instrucao_remontada	stub Pascal com _CompactMem e saída comum; chamador indeterminado
+0x0D50B6	0x0D50B8	instrucao_remontada	continuação de $0D50B4
+0x0D50B8	0x0D50BA	trap_line_a	continuação de $0D50B6
+0x0D50BA	0x0D50BC	instrucao_remontada	continuação de $0D50B8
+0x0D50BC	0x0D50BE	instrucao_remontada	continuação de $0D50BA
+0x0D50BE	0x0D50C0	instrucao_remontada	continuação de $0D50BC
+0x0D50C0	0x0D50C2	instrucao_remontada	continuação de $0D50BE
+0x0D50C2	0x0D50C6	instrucao_remontada	continuação de $0D50C0
+0x0D50C6	0x0D50C8	instrucao_remontada	continuação de $0D50C2
+0x0D50C8	0x0D50CA	instrucao_remontada	moveq 0 e BRA para saída em $0D50C2; chamador indeterminado
+0x0D50CA	0x0D50CC	instrucao_remontada	continuação de $0D50C8
+0x0D50CC	0x0D50CE	instrucao_remontada	transferência em $0D3D9C
+0x0D50CE	0x0D50D0	instrucao_remontada	continuação de $0D50CC
+0x0D50D0	0x0D50D2	trap_line_a	continuação de $0D50CE
+0x0D50D2	0x0D50D4	instrucao_remontada	continuação de $0D50D0
+0x0D50D4	0x0D50D8	instrucao_remontada	continuação de $0D50D2
+0x0D50D8	0x0D50DA	instrucao_remontada	transferência em $0D3F0A
+0x0D50DA	0x0D50DC	instrucao_remontada	continuação de $0D50D8
+0x0D50DC	0x0D50DE	trap_line_a	continuação de $0D50DA
+0x0D50DE	0x0D50E2	instrucao_remontada	continuação de $0D50DC
+0x0D50E2	0x0D50E4	instrucao_remontada	transferência em $0D3EC4
+0x0D50E4	0x0D50E6	instrucao_remontada	continuação de $0D50E2
+0x0D50E6	0x0D50E8	trap_line_a	continuação de $0D50E4
+0x0D50E8	0x0D50EA	instrucao_remontada	continuação de $0D50E6
+0x0D50EA	0x0D50EC	instrucao_remontada	continuação de $0D50E8
+0x0D50EC	0x0D50EE	instrucao_remontada	transferência em $0D3EF2
+0x0D50EE	0x0D50F0	instrucao_remontada	continuação de $0D50EC
+0x0D50F0	0x0D50F2	trap_line_a	continuação de $0D50EE
+0x0D50F2	0x0D50F4	instrucao_remontada	continuação de $0D50F0
+0x0D50F4	0x0D50F6	instrucao_remontada	continuação de $0D50F2

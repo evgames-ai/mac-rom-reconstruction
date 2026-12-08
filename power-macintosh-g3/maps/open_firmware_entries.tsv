@@ -1,0 +1,4 @@
+bctr	offset_word_in_rom	target_rom_offset	address_base
+0x320450	0x32004C	0x322794	r25, endereço na seção antes de copiar
+0x320460	0x320050	0x322784	r25, endereço na seção antes de copiar
+0x320570	0x320048	0x320574	r28, base da cópia em RAM

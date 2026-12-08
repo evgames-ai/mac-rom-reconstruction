@@ -1,0 +1,268 @@
+start	end_exclusive	classification	evidence
+0x016588	0x01658C	instrucao_remontada	GestaltBuiltinSelectors: 0x73797376
+0x01658C	0x01658E	instrucao_remontada	sequencia de $016588
+0x01658E	0x016592	instrucao_remontada	sequencia de $01658C
+0x016592	0x016596	instrucao_remontada	sequencia de $01658E
+0x016596	0x01659A	instrucao_remontada	GestaltBuiltinSelectors: 0x726F6D76
+0x01659A	0x01659E	instrucao_remontada	sequencia de $016596
+0x01659E	0x0165A0	instrucao_remontada	sequencia de $01659A
+0x0165A0	0x0165A4	instrucao_remontada	sequencia de $01659E
+0x0165A4	0x0165A8	instrucao_remontada	sequencia de $0165A0
+0x0165A8	0x0165AE	instrucao_remontada	GestaltBuiltinSelectors: 0x612F7578
+0x0165AE	0x0165B2	instrucao_remontada	sequencia de $0165A8
+0x0165B2	0x0165B4	instrucao_remontada	sequencia de $0165AE
+0x0165B4	0x0165B8	instrucao_remontada	sequencia de $0165B2
+0x0165B8	0x0165BC	instrucao_remontada	sequencia de $0165B4
+0x0165BC	0x0165C0	instrucao_remontada	GestaltBuiltinSelectors: 0x6D616368
+0x0165C0	0x0165C4	instrucao_remontada	sequencia de $0165BC
+0x0165C4	0x0165C6	instrucao_remontada	sequencia de $0165C0
+0x0165C6	0x0165CA	instrucao_remontada	sequencia de $0165C4
+0x0165CA	0x0165CE	instrucao_remontada	sequencia de $0165C6
+0x0165CE	0x0165D0	instrucao_remontada	GestaltBuiltinSelectors: 0x70726F63
+0x0165D0	0x0165D4	instrucao_remontada	sequencia de $0165CE
+0x0165D4	0x0165D6	instrucao_remontada	sequencia de $0165D0
+0x0165D6	0x0165DA	instrucao_remontada	sequencia de $0165D4
+0x0165DA	0x0165DE	instrucao_remontada	GestaltBuiltinSelectors: 0x6B626420
+0x0165DE	0x0165E2	instrucao_remontada	sequencia de $0165DA
+0x0165E2	0x0165E4	instrucao_remontada	sequencia de $0165DE
+0x0165E4	0x0165E6	instrucao_remontada	sequencia de $0165E2
+0x0165E6	0x0165EA	instrucao_remontada	sequencia de $0165E4
+0x0165EA	0x0165EC	instrucao_remontada	sequencia de $0165E6
+0x0165EC	0x0165EE	instrucao_remontada	sequencia de $0165EA
+0x0165EE	0x0165F0	instrucao_remontada	sequencia de $0165EC
+0x0165F0	0x0165F2	instrucao_remontada	sequencia de $0165EE
+0x0165F2	0x0165F6	instrucao_remontada	sequencia de $0165F0
+0x0165F6	0x016600	tabela	leitura por byte iniciada pelo LEA em $0165DE, zero termina a lista
+0x016600	0x016606	instrucao_remontada	GestaltBuiltinSelectors: 0x66707520
+0x016606	0x016608	instrucao_remontada	caminho FPU substituído por getFPUTypePatch; sequência de FSAVE e comparações também em $08646C
+0x016608	0x01660A	instrucao_remontada	sequencia de $016606
+0x01660A	0x01660E	instrucao_remontada	sequencia de $016608
+0x01660E	0x016610	instrucao_remontada	sequencia de $01660A
+0x016610	0x016612	instrucao_remontada	sequencia de $01660E
+0x016612	0x016614	instrucao_remontada	sequencia de $016610
+0x016614	0x016618	instrucao_remontada	sequencia de $016612
+0x016618	0x01661A	instrucao_remontada	sequencia de $016614
+0x01661A	0x01661E	instrucao_remontada	sequencia de $016618
+0x01661E	0x016620	instrucao_remontada	sequencia de $01661A
+0x016620	0x016624	instrucao_remontada	sequencia de $01661E
+0x016624	0x016626	instrucao_remontada	sequencia de $016620
+0x016626	0x01662A	instrucao_remontada	sequencia de $016624
+0x01662A	0x01662C	instrucao_remontada	sequencia de $016626
+0x01662C	0x016630	instrucao_remontada	sequencia de $01662A
+0x016630	0x016632	instrucao_remontada	destino direto de $016618
+0x016632	0x016634	instrucao_remontada	sequencia de $016630
+0x016634	0x016636	instrucao_remontada	destino direto de $016624
+0x016636	0x016638	instrucao_remontada	sequencia de $016634
+0x016638	0x01663A	instrucao_remontada	destino direto de $016606
+0x01663A	0x01663E	instrucao_remontada	sequencia de $016638
+0x01663E	0x016640	instrucao_remontada	GestaltBuiltinSelectors: 0x6D6D7520
+0x016640	0x016644	instrucao_remontada	sequencia de $01663E
+0x016644	0x016648	instrucao_remontada	sequencia de $016640
+0x016648	0x01664A	instrucao_remontada	sequencia de $016644
+0x01664A	0x01664E	instrucao_remontada	sequencia de $016648
+0x01664E	0x016650	instrucao_remontada	sequencia de $01664A
+0x016650	0x016652	instrucao_remontada	sequencia de $01664E
+0x016652	0x016654	instrucao_remontada	sequencia de $016650
+0x016654	0x016656	instrucao_remontada	destino direto de $01664E
+0x016656	0x01665A	instrucao_remontada	destino direto de $016648
+0x01665A	0x016660	instrucao_remontada	GestaltBuiltinSelectors: 0x7067737A
+0x016660	0x016664	instrucao_remontada	caminho de páginas substituído por getPageSizePatch; sequência de PMOVE e leitura de TC também em $086432
+0x016664	0x01666A	instrucao_remontada	sequencia de $016660
+0x01666A	0x01666C	instrucao_remontada	sequencia de $016664
+0x01666C	0x016670	instrucao_remontada	sequencia de $01666A
+0x016670	0x016674	instrucao_remontada	sequencia de $01666C
+0x016674	0x016678	instrucao_remontada	sequencia de $016670
+0x016678	0x01667C	instrucao_codificada	sequencia de $016674; PMOVE 68030 em matriz montada para 68040
+0x01667C	0x016680	instrucao_remontada	sequencia de $016678
+0x016680	0x016682	instrucao_remontada	sequencia de $01667C
+0x016682	0x016684	instrucao_remontada	sequencia de $016680
+0x016684	0x016686	instrucao_remontada	sequencia de $016682
+0x016686	0x01668C	instrucao_remontada	destino direto de $01666A
+0x01668C	0x016690	instrucao_remontada	sequencia de $016686
+0x016690	0x016694	instrucao_remontada	destino direto de $016660
+0x016694	0x016698	instrucao_remontada	GestaltBuiltinSelectors: 0x6C6D656D
+0x016698	0x01669C	instrucao_remontada	sequencia de $016694
+0x01669C	0x0166A0	instrucao_remontada	GestaltBuiltinSelectors: 0x72616D20
+0x0166A0	0x0166A4	instrucao_remontada	sequencia de $01669C
+0x0166A4	0x0166AC	instrucao_remontada	sequencia de $0166A0
+0x0166AC	0x0166AE	instrucao_remontada	sequencia de $0166A4
+0x0166AE	0x0166B2	instrucao_remontada	sequencia de $0166AC
+0x0166B2	0x0166B4	instrucao_remontada	sequencia de $0166AE
+0x0166B4	0x0166B8	instrucao_remontada	destino direto de $0166AC
+0x0166B8	0x0166BC	instrucao_remontada	sequencia de $0166B4
+0x0166BC	0x0166C0	instrucao_remontada	GestaltBuiltinSelectors: 0x726F6D20
+0x0166C0	0x0166C4	instrucao_remontada	sequencia de $0166BC
+0x0166C4	0x0166C8	instrucao_remontada	sequencia de $0166C0
+0x0166C8	0x0166CA	instrucao_remontada	GestaltBuiltinSelectors: 0x71642020
+0x0166CA	0x0166CE	instrucao_remontada	sequencia de $0166C8
+0x0166CE	0x0166D0	instrucao_remontada	GestaltBuiltinSelectors: 0x61746C6B
+0x0166D0	0x0166D4	instrucao_remontada	sequencia de $0166CE
+0x0166D4	0x0166D6	instrucao_remontada	sequencia de $0166D0
+0x0166D6	0x0166DA	instrucao_remontada	sequencia de $0166D4
+0x0166DA	0x0166DE	instrucao_remontada	sequencia de $0166D6
+0x0166DE	0x0166E2	instrucao_remontada	sequencia de $0166DA
+0x0166E2	0x0166E4	instrucao_remontada	sequencia de $0166DE
+0x0166E4	0x0166E8	instrucao_remontada	sequencia de $0166E2
+0x0166E8	0x0166EC	instrucao_remontada	sequencia de $0166E4
+0x0166EC	0x0166F0	instrucao_remontada	destino direto de $0166D4
+0x0166F0	0x0166F2	instrucao_remontada	GestaltBuiltinSelectors: 0x706F7772
+0x0166F2	0x0166F6	instrucao_remontada	sequencia de $0166F0
+0x0166F6	0x0166FC	instrucao_remontada	GestaltBuiltinSelectors: 0x61646472
+0x0166FC	0x016706	zeros	dez bytes zero entre getAddrModePatch e o seletor snd
+0x016706	0x016708	instrucao_remontada	GestaltBuiltinSelectors: 0x736E6420
+0x016708	0x01670C	instrucao_remontada	sequencia de $016706
+0x01670C	0x016710	instrucao_remontada	sequencia de $016708
+0x016710	0x016716	instrucao_remontada	sequencia de $01670C
+0x016716	0x016718	instrucao_remontada	sequencia de $016710
+0x016718	0x01671C	instrucao_remontada	sequencia de $016716
+0x01671C	0x016722	instrucao_remontada	destino direto de $016716
+0x016722	0x016724	trap_line_a	sequencia de $01671C
+0x016724	0x016726	instrucao_remontada	sequencia de $016722
+0x016726	0x01672A	instrucao_remontada	sequencia de $016724
+0x01672A	0x01672C	instrucao_remontada	sequencia de $016726
+0x01672C	0x016730	instrucao_remontada	sequencia de $01672A
+0x016730	0x016732	instrucao_remontada	sequencia de $01672C
+0x016732	0x016736	instrucao_remontada	sequencia de $016730
+0x016736	0x016738	instrucao_remontada	sequencia de $016732
+0x016738	0x01673E	instrucao_remontada	sequencia de $016736
+0x01673E	0x016740	trap_line_a	sequencia de $016738
+0x016740	0x016744	instrucao_remontada	sequencia de $01673E
+0x016744	0x016746	instrucao_remontada	sequencia de $016740
+0x016746	0x016748	instrucao_remontada	destino direto de $016736
+0x016748	0x01674C	instrucao_remontada	sequencia de $016746
+0x01674C	0x01674E	instrucao_remontada	sequencia de $016748
+0x01674E	0x016754	instrucao_remontada	sequencia de $01674C
+0x016754	0x016756	trap_line_a	sequencia de $01674E
+0x016756	0x01675A	instrucao_remontada	sequencia de $016754
+0x01675A	0x01675E	instrucao_remontada	sequencia de $016756
+0x01675E	0x016760	instrucao_remontada	destino direto de $016744
+0x016760	0x016764	instrucao_remontada	sequencia de $01675E
+0x016764	0x016766	instrucao_remontada	destino direto de $01672A
+0x016766	0x01676A	instrucao_remontada	sequencia de $016764
+0x01676A	0x01676E	instrucao_remontada	GestaltBuiltinSelectors: 0x746D6772
+0x01676E	0x016770	instrucao_remontada	sequencia de $01676A
+0x016770	0x016774	instrucao_remontada	sequencia de $01676E
+0x016774	0x01677A	instrucao_remontada	sequencia de $016770
+0x01677A	0x01677C	trap_line_a	sequencia de $016774
+0x01677C	0x01677E	instrucao_remontada	sequencia de $01677A
+0x01677E	0x016782	instrucao_remontada	sequencia de $01677C
+0x016782	0x016784	instrucao_remontada	sequencia de $01677E
+0x016784	0x016786	instrucao_remontada	sequencia de $016782
+0x016786	0x016788	instrucao_remontada	sequencia de $016784
+0x016788	0x01678A	instrucao_remontada	sequencia de $016786
+0x01678A	0x01678C	instrucao_remontada	sequencia de $016788
+0x01678C	0x01678E	trap_line_a	destino direto de $016782
+0x01678E	0x016792	instrucao_remontada	sequencia de $01678C
+0x016792	0x016794	instrucao_remontada	sequencia de $01678E
+0x016794	0x016798	instrucao_remontada	sequencia de $016792
+0x016798	0x01679C	instrucao_remontada	GestaltBuiltinSelectors: 0x73636372
+0x01679C	0x0167A0	instrucao_remontada	sequencia de $016798
+0x0167A0	0x0167A4	instrucao_remontada	GestaltBuiltinSelectors: 0x73636377
+0x0167A4	0x0167A8	instrucao_remontada	sequencia de $0167A0
+0x0167A8	0x0167AE	instrucao_remontada	GestaltBuiltinSelectors: 0x72627620
+0x0167AE	0x0167B0	trap_line_a	sequencia de $0167A8
+0x0167B0	0x0167B2	instrucao_remontada	sequencia de $0167AE
+0x0167B2	0x0167B6	instrucao_remontada	sequencia de $0167B0
+0x0167B6	0x0167B8	instrucao_remontada	sequencia de $0167B2
+0x0167B8	0x0167BC	instrucao_remontada	sequencia de $0167B6
+0x0167BC	0x0167C0	instrucao_remontada	sequencia de $0167B8
+0x0167C0	0x0167C4	instrucao_remontada	sequencia de $0167BC
+0x0167C4	0x0167C8	instrucao_remontada	sequencia de $0167C0
+0x0167C8	0x0167CC	instrucao_remontada	GestaltBuiltinSelectors: 0x76696131
+0x0167CC	0x0167D0	instrucao_remontada	sequencia de $0167C8
+0x0167D0	0x0167D6	instrucao_remontada	GestaltBuiltinSelectors: 0x76696132
+0x0167D6	0x0167D8	trap_line_a	sequencia de $0167D0
+0x0167D8	0x0167DA	instrucao_remontada	sequencia de $0167D6
+0x0167DA	0x0167DE	instrucao_remontada	sequencia de $0167D8
+0x0167DE	0x0167E0	instrucao_remontada	sequencia de $0167DA
+0x0167E0	0x0167E4	instrucao_remontada	sequencia de $0167DE
+0x0167E4	0x0167E8	instrucao_remontada	sequencia de $0167E0
+0x0167E8	0x0167EE	instrucao_remontada	sequencia de $0167E4
+0x0167EE	0x0167F2	instrucao_remontada	sequencia de $0167E8
+0x0167F2	0x0167F4	instrucao_remontada	GestaltBuiltinSelectors: 0x766D2020
+0x0167F4	0x0167F8	instrucao_remontada	sequencia de $0167F2
+0x0167F8	0x0167FC	instrucao_remontada	GestaltBuiltinSelectors: 0x736C6F74
+0x0167FC	0x016800	instrucao_remontada	sequencia de $0167F8
+0x016800	0x016802	instrucao_remontada	sequencia de $0167FC
+0x016802	0x016804	instrucao_remontada	sequencia de $016800
+0x016804	0x01680A	instrucao_remontada	sequencia de $016802
+0x01680A	0x016810	instrucao_remontada	sequencia de $016804
+0x016810	0x016812	instrucao_remontada	sequencia de $01680A
+0x016812	0x016814	instrucao_remontada	sequencia de $016810
+0x016814	0x016816	instrucao_remontada	sequencia de $016812
+0x016816	0x016818	instrucao_remontada	sequencia de $016814
+0x016818	0x01681A	instrucao_remontada	sequencia de $016816
+0x01681A	0x01681C	instrucao_remontada	destino direto de $016810
+0x01681C	0x016822	instrucao_remontada	sequencia de $01681A
+0x016822	0x016824	instrucao_remontada	sequencia de $01681C
+0x016824	0x016826	instrucao_remontada	sequencia de $016822
+0x016826	0x01682E	instrucao_remontada	sequencia de $016824
+0x01682E	0x016832	instrucao_remontada	sequencia de $016826
+0x016832	0x016834	instrucao_remontada	sequencia de $01682E
+0x016834	0x01683C	instrucao_remontada	sequencia de $016832
+0x01683C	0x016840	instrucao_remontada	sequencia de $016834
+0x016840	0x016848	instrucao_remontada	sequencia de $01683C
+0x016848	0x01684C	instrucao_remontada	sequencia de $016840
+0x01684C	0x01684E	instrucao_remontada	sequencia de $016848
+0x01684E	0x016850	instrucao_remontada	sequencia de $01684C
+0x016850	0x016854	instrucao_remontada	sequencia de $01684E
+0x016854	0x016858	instrucao_remontada	sequencia de $016850
+0x016858	0x01685C	instrucao_remontada	sequencia de $016854
+0x01685C	0x016862	instrucao_remontada	GestaltBuiltinSelectors: 0x70727479
+0x016862	0x016864	trap_line_a	sequencia de $01685C
+0x016864	0x016866	instrucao_remontada	sequencia de $016862
+0x016866	0x01686A	instrucao_remontada	sequencia de $016864
+0x01686A	0x01686C	instrucao_remontada	sequencia de $016866
+0x01686C	0x01686E	instrucao_remontada	sequencia de $01686A
+0x01686E	0x016872	instrucao_remontada	sequencia de $01686C
+0x016872	0x016876	instrucao_remontada	sequencia de $01686E
+0x016876	0x01687A	instrucao_remontada	sequencia de $016872
+0x01687A	0x01687E	instrucao_remontada	sequencia de $016876
+0x01687E	0x016882	instrucao_remontada	sequencia de $01687A
+0x016882	0x016886	instrucao_remontada	sequencia de $01687E
+0x016886	0x01688A	instrucao_remontada	sequencia de $016882
+0x01688A	0x01688E	instrucao_remontada	sequencia de $016886
+0x016892	0x016894	instrucao_remontada	GestaltBuiltinSelectors: 0x68647772
+0x016894	0x016898	instrucao_remontada	sequencia de $016892
+0x016898	0x01689C	instrucao_remontada	sequencia de $016894
+0x01689C	0x01689E	instrucao_remontada	sequencia de $016898
+0x01689E	0x0168A2	instrucao_remontada	sequencia de $01689C
+0x0168A2	0x0168A4	instrucao_remontada	sequencia de $01689E
+0x0168A4	0x0168A6	instrucao_remontada	sequencia de $0168A2
+0x0168A6	0x0168A8	instrucao_remontada	sequencia de $0168A4
+0x0168A8	0x0168AA	instrucao_remontada	sequencia de $0168A6
+0x0168AA	0x0168AC	instrucao_remontada	sequencia de $0168A8
+0x0168AC	0x0168B0	instrucao_remontada	destino direto de $01689E
+0x0168B0	0x0168B4	instrucao_remontada	sequencia de $0168AC
+0x0168B4	0x0168B8	instrucao_remontada	sequencia de $0168B0
+0x0168B8	0x0168BC	instrucao_remontada	sequencia de $0168B4
+0x0168BC	0x0168C0	instrucao_remontada	sequencia de $0168B8
+0x0168C0	0x0168E0	tabela	pares de bits de destino e origem lidos em $01689C–$0168AA; byte negativo termina a lista
+0x0168E0	0x0168E4	instrucao_remontada	GestaltBuiltinSelectors: 0x76657273
+0x0168E4	0x0168EA	instrucao_remontada	sequencia de $0168E0
+0x0168EA	0x0168EC	instrucao_remontada	sequencia de $0168E4
+0x0168EC	0x0168F2	instrucao_remontada	sequencia de $0168EA
+0x0168F2	0x0168F4	instrucao_remontada	sequencia de $0168EC
+0x0168F4	0x0168FA	instrucao_remontada	sequencia de $0168F2
+0x0168FA	0x0168FC	instrucao_remontada	sequencia de $0168F4
+0x0168FC	0x016902	instrucao_remontada	sequencia de $0168FA
+0x016902	0x016904	instrucao_remontada	sequencia de $0168FC
+0x016904	0x01690A	instrucao_remontada	sequencia de $016902
+0x01690A	0x01690C	instrucao_remontada	sequencia de $016904
+0x01690C	0x016912	instrucao_remontada	destino direto de $0168FA
+0x016912	0x016914	instrucao_remontada	sequencia de $01690C
+0x016914	0x016916	instrucao_remontada	destino direto de $0168EA
+0x016916	0x016918	instrucao_remontada	sequencia de $016914
+0x016918	0x01691C	instrucao_remontada	destino direto de $0168F2
+0x01691C	0x016920	instrucao_remontada	sequencia de $016918
+0x016920	0x016922	instrucao_remontada	sequencia de $01691C
+0x016922	0x016924	instrucao_remontada	sequencia de $016920
+0x016924	0x01692A	instrucao_remontada	destino direto de $0165AE
+0x01692A	0x01692C	instrucao_remontada	sequencia de $016924
+0x01692C	0x016930	instrucao_remontada	destino direto de $0166CA
+0x016930	0x016932	instrucao_remontada	sequencia de $01692C
+0x016932	0x016936	instrucao_remontada	sequencia de $016930
+0x016936	0x016938	instrucao_remontada	destino direto de $01692A
+0x016938	0x01693A	instrucao_remontada	sequencia de $016936
+0x01693A	0x01693C	instrucao_remontada	sequencia de $016938
+0x0169AA	0x016AC2	tabela	INITGESTALT percorre pares seletor e offset de rotina em $016986–$0169A8; seletor zero termina a lista

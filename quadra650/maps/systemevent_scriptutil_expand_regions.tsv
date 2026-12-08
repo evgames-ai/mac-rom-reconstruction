@@ -1,0 +1,12 @@
+start	end_exclusive	classification	evidence
+0x01C774	0x01C78C	tabela	SYSTEMEVENT em $01C760–$01C772 limita what a 0–11 e soma a word de deslocamento à base antes de saltar.
+0x01C78C	0x01C790	instrucao_remontada	Entradas 0, 1 e 9 e retorno dos caminhos de driver. Incrementa byte da flag devolvida ao chamador.
+0x01C798	0x01C7B4	instrucao_remontada	Entradas 2–5, 10 e 11. Consulta FRONTWINDOW, resolve o driver e verifica a máscara de eventos antes de enviar operação de controle 64.
+0x01C7F0	0x01C7FC	instrucao_remontada	Entradas 6 e 8. Obtém janela pelo campo message de EventRecord e envia evento ao driver se $01C7B4 o encontrar.
+0x01C7FC	0x01C82C	instrucao_remontada	Entrada 7. Com word alta de message não zero chama o vetor em $07DC com a word baixa em D1 e D2=1. Caso contrário chama MOUNTVOL e grava o status na word alta.
+0x01E37C	0x01E38E	tabela	SCRIPTUTIL em $01E324–$01E328 seleciona uma de 18 entradas de byte pelo seletor antigo dividido por dois. O byte resultante entra na pilha e passa a indexar a tabela de tamanhos.
+0x01E38E	0x01E3B0	tabela	$01E32E busca a word por deslocamento par de 0 a 32. BITBUCKETREG em $01E3C0–$01E3D6 usa o byte baixo para ajustar a pilha e o byte alto para zerar a área do resultado em despacho não atendido.
+0x038A74	0x038A7C	tabela	$038A58 lê 8 bytes por índice dos bits 7–5. Máscaras por bit do índice $03, $1C, $E0.
+0x038A7C	0x038A8C	tabela	$038A62 lê 16 bytes por índice dos bits 5–2. Máscaras $01, $0E, $70, $80.
+0x038A8C	0x038A94	tabela	$038A6A lê 8 bytes por índice dos bits 2–0. Máscaras $07, $38, $C0. As três tabelas replicam cada bit do byte de entrada em exatamente três bits no fluxo de saída de 24 bits.
+0x038A94	0x038AA0	zeros	12 bytes zero após as 32 entradas de byte.

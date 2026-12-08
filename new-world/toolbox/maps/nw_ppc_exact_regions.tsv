@@ -1,0 +1,104 @@
+start	end_exclusive	classification	evidence
+0x313858	0x31385C	instrucao_codificada	Formato MFSPR com GPR 21, SPR 1 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3138EC	0x3138F0	instrucao_codificada	Formato MFSPR com GPR 21, SPR 8 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3138FC	0x313900	instrucao_codificada	Formato MFSPR com GPR 21, SPR 9 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313968	0x31396C	instrucao_codificada	Formato MFSPR com GPR 21, SPR 287 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313970	0x313974	instrucao_codificada	Formato MFSPR com GPR 21, SPR 952 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313978	0x31397C	instrucao_codificada	Formato MFSPR com GPR 21, SPR 953 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313980	0x313984	instrucao_codificada	Formato MFSPR com GPR 21, SPR 954 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313988	0x31398C	instrucao_codificada	Formato MFSPR com GPR 21, SPR 955 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313990	0x313994	instrucao_codificada	Formato MFSPR com GPR 21, SPR 956 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313998	0x31399C	instrucao_codificada	Formato MFSPR com GPR 21, SPR 957 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3139A0	0x3139A4	instrucao_codificada	Formato MFSPR com GPR 21, SPR 958 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x3139A8	0x3139AC	instrucao_codificada	Formato MFSPR com GPR 21, SPR 959 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A48	0x313A4C	instrucao_codificada	Formato MTSPR com GPR 17, SPR 1 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A58	0x313A5C	instrucao_codificada	Formato MTSPR com GPR 17, SPR 8 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313A64	0x313A68	instrucao_codificada	Formato MTSPR com GPR 17, SPR 9 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AC4	0x313AC8	instrucao_codificada	Formato MTSPR com GPR 17, SPR 952 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313ACC	0x313AD0	instrucao_codificada	Formato MTSPR com GPR 17, SPR 953 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AD4	0x313AD8	instrucao_codificada	Formato MTSPR com GPR 17, SPR 954 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313ADC	0x313AE0	instrucao_codificada	Formato MTSPR com GPR 17, SPR 955 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AE4	0x313AE8	instrucao_codificada	Formato MTSPR com GPR 17, SPR 956 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AEC	0x313AF0	instrucao_codificada	Formato MTSPR com GPR 17, SPR 957 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AF4	0x313AF8	instrucao_codificada	Formato MTSPR com GPR 17, SPR 958 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313AFC	0x313B00	instrucao_codificada	Formato MTSPR com GPR 17, SPR 959 e bit baixo 1. Usar o mnemônico padrão emitiria bit 0 e alteraria a ROM.
+0x313B34	0x313B44	tabela	Tabela de 16 offsets para a área de registradores salvos. R25 recebe a base 0x311400 em 0x3133A4 a partir do ponteiro instalado em 0x31025C–0x310270. RLWINM em 0x313B08 limita o índice a 0–15, ADDI em 0x313B14 soma 0x2734 e LBZX em 0x313B18 lê a entrada.
+0x3146A0	0x3146A4	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x314D44	0x314D48	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x314D54	0x314D58	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x315268	0x31526C	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x31526C	0x315270	instrucao_remontada	Forma exata tlbie r9; palavra original 0x7C004A64 comprovada na montagem do módulo.
+0x315274	0x315278	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x31527C	0x315280	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x3152A8	0x3152AC	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x316DD8	0x316DDC	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x316DEC	0x316DF0	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x316E04	0x316E08	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x316E0C	0x316E10	instrucao_remontada	Forma exata sync; palavra original 0x7C0004AC comprovada na montagem do módulo.
+0x363024	0x363028	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x363064	0x363068	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3630A4	0x3630A8	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3630E4	0x3630E8	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x363124	0x363128	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x363164	0x363168	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3631A4	0x3631A8	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3631E4	0x3631E8	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36635C	0x366360	instrucao_remontada	Forma exata bcctr 4,22,0; palavra original 0x4C960420 comprovada na montagem do módulo.
+0x3673F0	0x3673F4	instrucao_remontada	Forma exata bclr 4,2,0; palavra original 0x4C820020 comprovada na montagem do módulo.
+0x367C78	0x367C7C	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367CBC	0x367CC0	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367CFC	0x367D00	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367D3C	0x367D40	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367D7C	0x367D80	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367DBC	0x367DC0	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367E00	0x367E04	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367E30	0x367E34	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367E60	0x367E64	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367E90	0x367E94	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367ED0	0x367ED4	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367F7C	0x367F80	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x367FDC	0x367FE0	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36801C	0x368020	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36805C	0x368060	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36809C	0x3680A0	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x368148	0x36814C	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x368528	0x36852C	instrucao_remontada	Forma exata bclr 12,26,0; palavra original 0x4D9A0020 comprovada na montagem do módulo.
+0x368850	0x368854	instrucao_remontada	Forma exata bcctr 4,30,0; palavra original 0x4C9E0420 comprovada na montagem do módulo.
+0x3688A8	0x3688AC	instrucao_remontada	Forma exata bcctr 4,19,0; palavra original 0x4C930420 comprovada na montagem do módulo.
+0x3688B0	0x3688B4	instrucao_remontada	Forma exata bcctr 4,30,0; palavra original 0x4C9E0420 comprovada na montagem do módulo.
+0x369638	0x36963C	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3696BC	0x3696C0	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36975C	0x369760	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x3697B4	0x3697B8	instrucao_remontada	Forma exata bcctr 12,5,0; palavra original 0x4D850420 comprovada na montagem do módulo.
+0x36A158	0x36A15C	instrucao_remontada	Forma exata bclr 4,26,0; palavra original 0x4C9A0020 comprovada na montagem do módulo.
+0x36A17C	0x36A180	instrucao_remontada	Forma exata bclr 12,22,0; palavra original 0x4D960020 comprovada na montagem do módulo.
+0x36A200	0x36A204	instrucao_remontada	Forma exata bclr 4,22,0; palavra original 0x4C960020 comprovada na montagem do módulo.
+0x36C4F4	0x36C4F8	instrucao_remontada	Forma exata bcctrl 12,11,0; palavra original 0x4D8B0421 comprovada na montagem do módulo.
+0x36C9E8	0x36C9EC	instrucao_remontada	Forma exata bc 4,10,.+0; palavra original 0x408A0000 comprovada na montagem do módulo.
+0x36CA34	0x36CA38	instrucao_remontada	Forma exata bclr 12,30,0; palavra original 0x4D9E0020 comprovada na montagem do módulo.
+0x36CA4C	0x36CA50	instrucao_remontada	Forma exata bclr 12,11,0; palavra original 0x4D8B0020 comprovada na montagem do módulo.
+0x36D104	0x36D108	instrucao_remontada	Forma exata bcctr 4,23,0; palavra original 0x4C970420 comprovada na montagem do módulo.
+0x36D118	0x36D11C	instrucao_remontada	Forma exata bcctr 12,24,0; palavra original 0x4D980420 comprovada na montagem do módulo.
+0x36D160	0x36D164	instrucao_remontada	Forma exata bcctr 4,29,0; palavra original 0x4C9D0420 comprovada na montagem do módulo.
+0x36D1B8	0x36D1BC	instrucao_remontada	Forma exata bcctr 4,29,0; palavra original 0x4C9D0420 comprovada na montagem do módulo.
+0x36D29C	0x36D2A0	instrucao_remontada	Forma exata bclrl 4,30,0; palavra original 0x4C9E0021 comprovada na montagem do módulo.
+0x36D2AC	0x36D2B0	instrucao_remontada	Forma exata bcctr 4,23,0; palavra original 0x4C970420 comprovada na montagem do módulo.
+0x36D778	0x36D77C	instrucao_remontada	Forma exata bclrl 4,10,0; palavra original 0x4C8A0021 comprovada na montagem do módulo.
+0x36D960	0x36D964	instrucao_remontada	Forma exata bclrl 4,10,0; palavra original 0x4C8A0021 comprovada na montagem do módulo.
+0x3A87D0	0x3A87D4	instrucao_remontada	Forma exata creqv 31,31,31; palavra original 0x4FFFFA42 comprovada na montagem do módulo.
+0x3A87D8	0x3A87DC	instrucao_remontada	Forma exata creqv 31,31,31; palavra original 0x4FFFFA42 comprovada na montagem do módulo.
+0x3A87E0	0x3A87E4	instrucao_remontada	Forma exata creqv 31,31,31; palavra original 0x4FFFFA42 comprovada na montagem do módulo.
+0x3AB7D0	0x3AB7D4	instrucao_remontada	Forma exata crnor 31,2,2; palavra original 0x4FE21042 comprovada na montagem do módulo.
+0x3AB7D8	0x3AB7DC	instrucao_remontada	Forma exata crnor 31,2,2; palavra original 0x4FE21042 comprovada na montagem do módulo.
+0x3AB7E0	0x3AB7E4	instrucao_remontada	Forma exata crnor 31,2,2; palavra original 0x4FE21042 comprovada na montagem do módulo.
+0x3ABFD0	0x3ABFD4	instrucao_remontada	Forma exata cror 31,2,2; palavra original 0x4FE21382 comprovada na montagem do módulo.
+0x3ABFD8	0x3ABFDC	instrucao_remontada	Forma exata cror 31,2,2; palavra original 0x4FE21382 comprovada na montagem do módulo.
+0x3ABFE0	0x3ABFE4	instrucao_remontada	Forma exata cror 31,2,2; palavra original 0x4FE21382 comprovada na montagem do módulo.
+0x3AD7D0	0x3AD7D4	instrucao_remontada	Forma exata crnor 31,0,0; palavra original 0x4FE00042 comprovada na montagem do módulo.
+0x3AD7D8	0x3AD7DC	instrucao_remontada	Forma exata crnor 31,0,0; palavra original 0x4FE00042 comprovada na montagem do módulo.
+0x3AD7E0	0x3AD7E4	instrucao_remontada	Forma exata crnor 31,0,0; palavra original 0x4FE00042 comprovada na montagem do módulo.
+0x3ADFD0	0x3ADFD4	instrucao_remontada	Forma exata cror 31,0,0; palavra original 0x4FE00382 comprovada na montagem do módulo.
+0x3ADFD8	0x3ADFDC	instrucao_remontada	Forma exata cror 31,0,0; palavra original 0x4FE00382 comprovada na montagem do módulo.
+0x3ADFE0	0x3ADFE4	instrucao_remontada	Forma exata cror 31,0,0; palavra original 0x4FE00382 comprovada na montagem do módulo.
+0x3FF030	0x3FF034	instrucao_remontada	Forma exata creqv 31,31,31; palavra original 0x4FFFFA42 comprovada na montagem do módulo.
+0x3FF050	0x3FF054	instrucao_remontada	Forma exata crxor 31,31,31; palavra original 0x4FFFF982 comprovada na montagem do módulo.

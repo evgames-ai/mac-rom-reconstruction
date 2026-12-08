@@ -1,0 +1,5 @@
+start	end_exclusive	classification	evidence
+0x0D1B4C	0x0D1B50	instrucao_remontada	Define D0=2 e desvia ao epílogo em $0D1B52. Entrada ainda sem confirmação.
+0x0D1C52	0x0D1C56	instrucao_remontada	Define D0=2 e desvia ao epílogo em $0D1C58. Entrada ainda sem confirmação.
+0x0D1DBA	0x0D1DC8	instrucao_remontada	A sequência de leitura do registrador e teste do bit repete as operações em $0D1D74–$0D1D7A. Fecha com RTS. Entrada ainda sem confirmação.
+0x0D1DC8	0x0D1DD0	zeros	Preenchimento entre RTS e INITHW_SCSI96_BIOS.

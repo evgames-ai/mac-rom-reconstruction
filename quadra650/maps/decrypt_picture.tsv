@@ -1,0 +1,8 @@
+start	end_exclusive	structure	evidence
+0x057FB0	0x057FBC	PICT header	size 274, frame (123,82,147,145), VersionOp 0x11 0x01
+0x057FBC	0x057FC2	ShortComment	opcode 0xA0 with kinds 0x82 and 0x8E
+0x057FC2	0x057FCD	Clip	opcode 0x01, 10-byte rectangle (0,0,720,576)
+0x057FCD	0x057FEA	PackBitsRect	opcode 0x98, rowBytes 10, bounds (123,80,147,152), srcCopy with source and destination (123,82,147,145)
+0x057FEA	0x0580BB	bitmap	24 count-prefixed PackBits rows of 10 decoded bytes
+0x0580BB	0x0580C1	ShortComment	opcode 0xA0 with kinds 0x8F and 0x83
+0x0580C1	0x0580C2	EndPic	opcode 0xFF

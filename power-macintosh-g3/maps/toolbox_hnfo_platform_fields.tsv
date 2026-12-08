@@ -1,0 +1,13 @@
+field_address	record_offset	width	value	rom_target	evidence
+0x012D1C	0x00	4	0x0000009C	0x012DB8	$000A5E–$000A62 soma este campo à base antes da leitura de longwords.
+0x012D20	0x04	4	0x000003D8	0x0130F4	Deslocamento estrutural para subtabela Hnfo. Leitor G3 da instância em aberto.
+0x012D24	0x08	4	0x000003E8	0x013104	Deslocamento estrutural para parâmetros de slot. Leitor G3 da instância em aberto.
+0x012D28	0x0C	4	0x00000440	0x01315C	Deslocamento estrutural para flags de slot. Leitor G3 da instância em aberto.
+0x012D54	0x38	4	0x0000068C	0x0133A8	Subtabela na mesma posição do descritor New World. Leitor G3 em aberto.
+0x012D5C	0x40	4	0xFFFF5418	0x008134	Deslocamento estruturado correspondente ao campo Hnfo de mesma posição na New World.
+0x012D60	0x44	4	0xFFFF4D48	0x007A64	Deslocamento estruturado correspondente ao campo Hnfo de mesma posição na New World.
+0x012D64	0x48	4	0xFFFF4B44	0x007860	Deslocamento estruturado correspondente ao campo Hnfo de mesma posição na New World.
+0x012D68	0x4C	4	0xFFFF369C	0x0063B8	BSR $010FEC recebe de $010FE2–$010FEA base acrescida deste campo.
+0x012D6C	0x50	4	0x00000DFE	0x013B1A	Thunks $0133C0/$013408/$013418 somam este campo e o deslocamento do slot selecionado.
+0x012D74	0x58	2	0x3041		CMP.W $00EAEE compara o ID 0x3041 contra D0.
+0x012D78	0x5C	4	0x00000460	0x01317C	Deslocamento estrutural para primeiro byte após o bloco de flags. Leitor G3 em aberto.

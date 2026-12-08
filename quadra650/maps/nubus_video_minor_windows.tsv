@@ -1,0 +1,81 @@
+start	end_exclusive	classification	evidence
+0x0F4B64	0x0F4B68	nubus_dados	minorBaseOS em $0F36E6, minorBaseOS em $0F3716, minorBaseOS em $0F3742; campo de 32 bits big-endian
+0x0F4B68	0x0F4B6C	nubus_dados	minorBaseOS em $0F3ACA, minorBaseOS em $0F3AFA, minorBaseOS em $0F3B2E; campo de 32 bits big-endian
+0x0F4B6C	0x0F4B70	nubus_dados	minorBaseOS em $0F40AE; campo de 32 bits big-endian
+0x0F4B70	0x0F4B74	nubus_dados	minorBaseOS em $0F3BCA, minorBaseOS em $0F3BFA, minorBaseOS em $0F404A; campo de 32 bits big-endian
+0x0F4B74	0x0F4B78	nubus_dados	minorBaseOS em $0F3C62, minorBaseOS em $0F3CD2, minorBaseOS em $0F3F02; campo de 32 bits big-endian
+0x0F4B78	0x0F4B7C	nubus_dados	minorBaseOS em $0F3C2E, minorBaseOS em $0F3C9A, minorBaseOS em $0F3ECE; campo de 32 bits big-endian
+0x0F4B7C	0x0F4B80	nubus_dados	minorBaseOS em $0F40E6, minorBaseOS em $0F4116, minorBaseOS em $0F414A; campo de 32 bits big-endian
+0x0F4B80	0x0F4B84	nubus_dados	minorBaseOS em $0F41B6, minorBaseOS em $0F42B6; campo de 32 bits big-endian
+0x0F4B84	0x0F4B88	nubus_dados	minorBaseOS em $0F4316, minorBaseOS em $0F437E, minorBaseOS em $0F4416; campo de 32 bits big-endian
+0x0F4B88	0x0F4B8C	nubus_dados	minorBaseOS em $0F42E6, minorBaseOS em $0F434A, minorBaseOS em $0F43E6; campo de 32 bits big-endian
+0x0F4B8C	0x0F4B90	nubus_dados	minorBaseOS em $0F43B6, minorBaseOS em $0F44B6; campo de 32 bits big-endian
+0x0F4B90	0x0F4B94	nubus_dados	minorLength em $0F36EA; campo de 32 bits big-endian
+0x0F4B94	0x0F4B98	nubus_dados	minorLength em $0F371A; campo de 32 bits big-endian
+0x0F4B98	0x0F4B9C	nubus_dados	minorLength em $0F3746; campo de 32 bits big-endian
+0x0F4B9C	0x0F4BA0	nubus_dados	minorLength em $0F376E; campo de 32 bits big-endian
+0x0F4BA0	0x0F4BA4	nubus_dados	minorLength em $0F3792; campo de 32 bits big-endian
+0x0F4BA4	0x0F4BA8	nubus_dados	minorLength em $0F37BE; campo de 32 bits big-endian
+0x0F4BA8	0x0F4BAC	nubus_dados	minorLength em $0F37E6; campo de 32 bits big-endian
+0x0F4BAC	0x0F4BB0	nubus_dados	minorLength em $0F38B2; campo de 32 bits big-endian
+0x0F4BB0	0x0F4BB4	nubus_dados	minorLength em $0F38E2; campo de 32 bits big-endian
+0x0F4BB4	0x0F4BB8	nubus_dados	minorLength em $0F390E; campo de 32 bits big-endian
+0x0F4BB8	0x0F4BBC	nubus_dados	minorLength em $0F3936; campo de 32 bits big-endian
+0x0F4BBC	0x0F4BC0	nubus_dados	minorLength em $0F380A; campo de 32 bits big-endian
+0x0F4BC0	0x0F4BC4	nubus_dados	minorLength em $0F383A; campo de 32 bits big-endian
+0x0F4BC4	0x0F4BC8	nubus_dados	minorLength em $0F3866; campo de 32 bits big-endian
+0x0F4BC8	0x0F4BCC	nubus_dados	minorLength em $0F388E; campo de 32 bits big-endian
+0x0F4BCC	0x0F4BD0	nubus_dados	minorLength em $0F3A1A; campo de 32 bits big-endian
+0x0F4BD0	0x0F4BD4	nubus_dados	minorLength em $0F3A4A; campo de 32 bits big-endian
+0x0F4BD4	0x0F4BD8	nubus_dados	minorLength em $0F395A; campo de 32 bits big-endian
+0x0F4BD8	0x0F4BDC	nubus_dados	minorLength em $0F398E; campo de 32 bits big-endian
+0x0F4BDC	0x0F4BE0	nubus_dados	minorLength em $0F3A76; campo de 32 bits big-endian
+0x0F4BE0	0x0F4BE4	nubus_dados	minorLength em $0F3AA2; campo de 32 bits big-endian
+0x0F4BE4	0x0F4BE8	nubus_dados	minorLength em $0F39BE; campo de 32 bits big-endian
+0x0F4BE8	0x0F4BEC	nubus_dados	minorLength em $0F39EE; campo de 32 bits big-endian
+0x0F4BEC	0x0F4BF0	nubus_dados	minorLength em $0F3B6A, minorLength em $0F3FB2; campo de 32 bits big-endian
+0x0F4BF0	0x0F4BF4	nubus_dados	minorLength em $0F3B9A, minorLength em $0F3FE2; campo de 32 bits big-endian
+0x0F4BF4	0x0F4BF8	nubus_dados	minorLength em $0F4016; campo de 32 bits big-endian
+0x0F4BF8	0x0F4BFC	nubus_dados	minorLength em $0F3BCE, minorLength em $0F404E; campo de 32 bits big-endian
+0x0F4BFC	0x0F4C00	nubus_dados	minorLength em $0F3BFE, minorLength em $0F407E; campo de 32 bits big-endian
+0x0F4C00	0x0F4C04	nubus_dados	minorLength em $0F40B2; campo de 32 bits big-endian
+0x0F4C04	0x0F4C08	nubus_dados	minorLength em $0F3C32; campo de 32 bits big-endian
+0x0F4C08	0x0F4C0C	nubus_dados	minorLength em $0F3C9E; campo de 32 bits big-endian
+0x0F4C0C	0x0F4C10	nubus_dados	minorLength em $0F3C66, minorLength em $0F3CD6; campo de 32 bits big-endian
+0x0F4C10	0x0F4C14	nubus_dados	minorLength em $0F3D12, minorLength em $0F40EA, minorLength em $0F41BA; campo de 32 bits big-endian
+0x0F4C14	0x0F4C18	nubus_dados	minorLength em $0F3D46, minorLength em $0F3D7E, minorLength em $0F3DBA; campo de 32 bits big-endian
+0x0F4C18	0x0F4C1C	nubus_dados	minorLength em $0F411A, minorLength em $0F4182; campo de 32 bits big-endian
+0x0F4C1C	0x0F4C20	nubus_dados	minorLength em $0F3DF2, minorLength em $0F41EA, minorLength em $0F42BA; campo de 32 bits big-endian
+0x0F4C20	0x0F4C24	nubus_dados	minorLength em $0F3E5E, minorLength em $0F424E; campo de 32 bits big-endian
+0x0F4C24	0x0F4C28	nubus_dados	minorLength em $0F3E26, minorLength em $0F3E96, minorLength em $0F421A; campo de 32 bits big-endian
+0x0F4C28	0x0F4C2C	nubus_dados	minorLength em $0F43EA; campo de 32 bits big-endian
+0x0F4C2C	0x0F4C30	nubus_dados	minorLength em $0F444E; campo de 32 bits big-endian
+0x0F4C30	0x0F4C34	nubus_dados	minorLength em $0F441A, minorLength em $0F4482; campo de 32 bits big-endian
+0x0F4C34	0x0F4C38	nubus_dados	minorLength em $0F44BA; campo de 32 bits big-endian
+0x0F4C38	0x0F4C3C	nubus_dados	minorLength em $0F42EA; campo de 32 bits big-endian
+0x0F4C3C	0x0F4C40	nubus_dados	minorLength em $0F434E; campo de 32 bits big-endian
+0x0F4C40	0x0F4C44	nubus_dados	minorLength em $0F431A, minorLength em $0F4382; campo de 32 bits big-endian
+0x0F4C44	0x0F4C48	nubus_dados	minorLength em $0F43BA; campo de 32 bits big-endian
+0x0F4C48	0x0F4C4C	nubus_dados	minorLength em $0F3ED2; campo de 32 bits big-endian
+0x0F4C4C	0x0F4C50	nubus_dados	minorLength em $0F3F3E; campo de 32 bits big-endian
+0x0F4C50	0x0F4C54	nubus_dados	minorLength em $0F3F06, minorLength em $0F3F76; campo de 32 bits big-endian
+0x0F4C54	0x0F4C58	nubus_dados	minorLength em $0F3ACE; campo de 32 bits big-endian
+0x0F4C58	0x0F4C5C	nubus_dados	minorLength em $0F3AFE; campo de 32 bits big-endian
+0x0F4C5C	0x0F4C60	nubus_dados	minorLength em $0F3B32; campo de 32 bits big-endian
+0x0F4C60	0x0F4C64	nubus_dados	minorLength em $0F4512; campo de 32 bits big-endian
+0x0F4C64	0x0F4C68	nubus_dados	minorLength em $0F4542; campo de 32 bits big-endian
+0x0F4C68	0x0F4C6C	nubus_dados	minorLength em $0F44EA, minorLength em $0F4572; campo de 32 bits big-endian
+0x0F4C6C	0x0F4C70	nubus_dados	minorLength em $0F459A, minorLength em $0F4702; campo de 32 bits big-endian
+0x0F4C70	0x0F4C74	nubus_dados	minorLength em $0F45C6, minorLength em $0F472E; campo de 32 bits big-endian
+0x0F4C74	0x0F4C78	nubus_dados	minorLength em $0F45F6, minorLength em $0F475E; campo de 32 bits big-endian
+0x0F4C78	0x0F4C7C	nubus_dados	minorLength em $0F462A; campo de 32 bits big-endian
+0x0F4C7C	0x0F4C80	nubus_dados	minorLength em $0F465E; campo de 32 bits big-endian
+0x0F4C80	0x0F4C84	nubus_dados	minorLength em $0F4696; campo de 32 bits big-endian
+0x0F4C84	0x0F4C88	nubus_dados	minorLength em $0F46CA; campo de 32 bits big-endian
+0x0F4C88	0x0F4C8C	nubus_dados	minorLength em $0F4792; campo de 32 bits big-endian
+0x0F4C8C	0x0F4C90	nubus_dados	minorLength em $0F47C2; campo de 32 bits big-endian
+0x0F4C90	0x0F4C94	nubus_dados	minorLength em $0F47F6; campo de 32 bits big-endian
+0x0F4C94	0x0F4C98	nubus_dados	minorLength em $0F482E; campo de 32 bits big-endian
+0x0F4C98	0x0F4C9C	nubus_dados	minorLength em $0F4862; campo de 32 bits big-endian
+0x0F4C9C	0x0F4CA0	nubus_dados	minorLength em $0F489A; campo de 32 bits big-endian
+0x0F4CA0	0x0F4CA4	nubus_dados	minorLength em $0F48C6; campo de 32 bits big-endian

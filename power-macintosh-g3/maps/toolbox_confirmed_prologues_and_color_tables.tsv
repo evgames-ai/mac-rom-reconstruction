@@ -1,0 +1,40 @@
+start	end_exclusive	classification	evidence
+0x0502B0	0x0502B4	instrucao_remontada	0x0502B0 ← toolbox_low_runtime_static_targets.tsv 0x005E88. LINK abre quadro A6 usado pelas instruções seguintes.
+0x052D30	0x052D34	instrucao_remontada	0x052D30 ← control_flow.tsv 0x052DEE. LINK abre quadro A6 usado pelas instruções seguintes.
+0x076630	0x076634	instrucao_remontada	0x076630 ← control_flow.tsv 0x076A4A, control_flow.tsv 0x076B7C. LINK abre quadro A6 usado pelas instruções seguintes.
+0x076743	0x076750	zeros_sem_funcao_confirmada	Zeros antes de uma entrada LINK que recebeu referência estática. Uso específico em aberto.
+0x076750	0x076754	instrucao_remontada	0x076750 ← control_flow.tsv 0x076804, control_flow.tsv 0x076AAC. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0822A8	0x0822AC	instrucao_remontada	0x0822A8 ← toolbox_low_runtime_static_targets.tsv 0x00528C. LINK abre quadro A6 usado pelas instruções seguintes.
+0x09D2A0	0x09D2A4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2A4	0x09D2A8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2A8	0x09D2AC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2AC	0x09D2B0	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2B0	0x09D2B4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2B4	0x09D2B8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2B8	0x09D2BC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2BC	0x09D2C0	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2C0	0x09D2C4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2C4	0x09D2C8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2C8	0x09D2CC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2CC	0x09D2D0	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2D0	0x09D2D4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2D4	0x09D2D8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2D8	0x09D2DC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2DC	0x09D2E0	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2E0	0x09D2E4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2E4	0x09D2E8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2E8	0x09D2EC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2EC	0x09D2F0	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2F0	0x09D2F4	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2F4	0x09D2F8	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2F8	0x09D2FC	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x09D2FC	0x09D300	tabela	Três bases de trap $ABA8–$ABAA idênticas à New World. $09D284 seleciona o vetor em $1CA0, $09D28C limita D5 e $09D290 soma o deslocamento à base.
+0x0B9550	0x0B9554	instrucao_remontada	0x0B9550 ← toolbox_low_runtime_static_targets.tsv 0x003FF0. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0B9F90	0x0B9F94	instrucao_remontada	0x0B9F90 ← control_flow.tsv 0x0B9664. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0B9FD0	0x0B9FD4	instrucao_remontada	0x0B9FD0 ← control_flow.tsv 0x0B9848, control_flow.tsv 0x0B9DBE. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0BA150	0x0BA154	instrucao_remontada	0x0BA150 ← control_flow.tsv 0x0BB1DA. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0BB310	0x0BB314	instrucao_remontada	0x0BB310 ← toolbox_low_runtime_static_targets.tsv 0x003E88. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0BC090	0x0BC094	instrucao_remontada	0x0BC090 ← toolbox_low_runtime_static_targets.tsv 0x003EB0. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0CA486	0x0CA490	zeros_sem_funcao_confirmada	Zeros antes de uma entrada LINK que recebeu referência estática. Uso específico em aberto.
+0x0CA490	0x0CA494	instrucao_remontada	0x0CA490 ← control_flow.tsv 0x0CA3E8, control_flow.tsv 0x0CA408, control_flow.tsv 0x0CA428. LINK abre quadro A6 usado pelas instruções seguintes.
+0x0CA6F0	0x0CA6F4	instrucao_remontada	0x0CA6F0 ← control_flow.tsv 0x0CA546. LINK abre quadro A6 usado pelas instruções seguintes.

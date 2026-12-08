@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x08F6BA	0x08F6BE	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F6EA. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F6C6	0x08F6CA	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F704. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F6F0	0x08F6F4	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7E0. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F6FC	0x08F700	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7D2. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F70A	0x08F70E	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7E0. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F716	0x08F71A	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7D2. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F736	0x08F73A	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F764. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F742	0x08F746	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F77C. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F76A	0x08F76E	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7E0. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F776	0x08F77A	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7D2. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F77C	0x08F786	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7E0. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08F78E	0x08F792	instrucao_remontada	Fluxo FPSP com desvio condicional para $08F7D2. Mnemônicos remontados e comparados com os bytes da ROM.
+0x08FFD6	0x08FFDA	instrucao_remontada	Fluxo FPSP com desvio condicional para $08FFE6. Mnemônicos remontados e comparados com os bytes da ROM.
+0x0901DC	0x0901E0	instrucao_remontada	Fluxo FPSP com desvio condicional para $0901F8. Mnemônicos remontados e comparados com os bytes da ROM.
+0x090202	0x09020A	instrucao_remontada	Fluxo FPSP com desvio condicional para $090260, $090214. Mnemônicos remontados e comparados com os bytes da ROM.
+0x09024C	0x090250	instrucao_remontada	Fluxo FPSP com desvio condicional para $090260. Mnemônicos remontados e comparados com os bytes da ROM.
+0x0902C8	0x0902CC	instrucao_remontada	Fluxo FPSP com desvio condicional para $0902D6. Mnemônicos remontados e comparados com os bytes da ROM.
+0x0902F0	0x0902F4	instrucao_remontada	Fluxo FPSP com desvio condicional para $0902FC. Mnemônicos remontados e comparados com os bytes da ROM.

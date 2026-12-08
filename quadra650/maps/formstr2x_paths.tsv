@@ -1,0 +1,44 @@
+start	end_exclusive	classification	evidence
+0x020E1A	0x020E34	tabela	XFORMSTR2X limita tokens a 4–16 em $020E02–$020E0C; MOVE.W indexado em $020E12 e JMP em $020E16 com base $020E18
+0x020E34	0x020E38	instrucao_remontada	índice 4 em $020E1A, salto indexado em $020E16
+0x020E38	0x020E3A	instrucao_remontada	continuação de $020E34
+0x020E3A	0x020E3C	instrucao_remontada	continuação de $020E38
+0x020E3C	0x020E3E	instrucao_remontada	continuação de $020E3A
+0x020E3E	0x020E42	instrucao_remontada	continuação de $020E3C
+0x020E42	0x020E44	instrucao_remontada	continuação de $020E3E
+0x020E44	0x020E48	instrucao_remontada	continuação de $020E42
+0x020E48	0x020E4C	instrucao_remontada	destino direto de $020E38
+0x020E4C	0x020E4E	instrucao_remontada	índice 5 em $020E1C, salto indexado em $020E16
+0x020E4E	0x020E50	instrucao_remontada	continuação de $020E4C
+0x020E50	0x020E52	instrucao_remontada	continuação de $020E4E
+0x020E52	0x020E58	instrucao_remontada	continuação de $020E50
+0x020E58	0x020E5E	instrucao_remontada	continuação de $020E52
+0x020E5E	0x020E60	instrucao_remontada	destino direto de $020E4E
+0x020E60	0x020E64	instrucao_remontada	continuação de $020E5E
+0x020E64	0x020E68	instrucao_remontada	continuação de $020E60
+0x020E68	0x020E6C	instrucao_remontada	índice 14 em $020E2E, salto indexado em $020E16
+0x020E6C	0x020E6E	instrucao_remontada	continuação de $020E68
+0x020E6E	0x020E72	instrucao_remontada	continuação de $020E6C
+0x020E72	0x020E74	instrucao_remontada	continuação de $020E6E
+0x020E74	0x020E78	instrucao_remontada	continuação de $020E72
+0x020E78	0x020E7C	instrucao_remontada	continuação de $020E74
+0x020E7C	0x020E80	instrucao_remontada	continuação de $020E78
+0x020E80	0x020E86	instrucao_remontada	continuação de $020E7C
+0x020E86	0x020E8A	instrucao_remontada	continuação de $020E80
+0x020E8A	0x020E8C	instrucao_remontada	continuação de $020E86
+0x020E8C	0x020E8E	instrucao_remontada	índice 7 em $020E20, salto indexado em $020E16
+0x020E8E	0x020E90	instrucao_remontada	continuação de $020E8C
+0x020E90	0x020E94	instrucao_remontada	continuação de $020E8E
+0x020E94	0x020E96	instrucao_remontada	continuação de $020E90
+0x020E96	0x020E98	instrucao_remontada	continuação de $020E94
+0x020E98	0x020E9C	instrucao_remontada	continuação de $020E96
+0x020E9C	0x020EA0	instrucao_remontada	índice 15 em $020E30, salto indexado em $020E16
+0x020EA0	0x020EA2	instrucao_remontada	continuação de $020E9C
+0x020EA2	0x020EA4	instrucao_remontada	continuação de $020EA0
+0x020EA4	0x020EA6	instrucao_remontada	continuação de $020EA2
+0x020EA6	0x020EAA	instrucao_remontada	índice 16 em $020E32, salto indexado em $020E16
+0x020EAA	0x020EAE	instrucao_remontada	continuação de $020EA6
+0x020EAE	0x020EB0	instrucao_remontada	continuação de $020EAA
+0x020EB0	0x020EB2	instrucao_remontada	continuação de $020EAE
+0x020EB2	0x020EB6	instrucao_remontada	continuação de $020EB0
+0x020EB6	0x020EBA	instrucao_remontada	continuação de $020EB2

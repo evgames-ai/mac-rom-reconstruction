@@ -1,0 +1,644 @@
+new_world_entry	caller	operand
+0x0000BC	0x0000BA	fallthrough: sub.l d0, d0
+0x0000C8	0x0000C4	fallthrough: movec cacr, d0
+0x0000CE	0x0000CC	fallthrough: beq.b $f0
+0x000102	0x000100	fallthrough: beq.b $10a
+0x00010C	0x00010A	fallthrough: reset
+0x00017E	0x00017A	fallthrough: adda.l -$c(a4), a5
+0x0001B2	0x0001AE	fallthrough: move.l a1, $dd8.w
+0x00022E	0x00022A	fallthrough: movec d0, cacr
+0x00045E	0x000458	fallthrough: bsr.l $70ea0
+0x00047A	0x000478	fallthrough: sub.l d7, d7
+0x000486	0x000482	fallthrough: movec cacr, d7
+0x000490	0x00048E	fallthrough: beq.b $496
+0x000502	0x000500	fallthrough: bpl.b $50a
+0x00050A	0x000500	bpl.b $50a
+0x00050A	0x000506	fallthrough: movec d0, cacr
+0x00060E	0x00060A	fallthrough: movea.l $1d4.w, a1
+0x00063E	0x00063C	fallthrough: moveq #$2, d0
+0x00074A	0x0007E4	bsr.w $74a
+0x00079C	0x0007B2	bne.b $79c
+0x0007B4	0x0007B2	fallthrough: bne.b $79c
+0x000872	0x00086E	fallthrough: move.l a0, $1ef4.w
+0x0008A6	0x00089E	fallthrough: move.l #$10001, $a02.w
+0x0008B0	0x0008AC	fallthrough: move.w d0, $3f6.w
+0x0008C0	0x0008BC	fallthrough: clr.l $2ba.w
+0x0008D0	0x0008CE	fallthrough: moveq #$2, d1
+0x00092C	0x000928	fallthrough: clr.w $15a.w
+0x000938	0x000932	fallthrough: lea.l $77712.l, a0
+0x00094A	0x000944	fallthrough: move.w #$ff7f, $25e.w
+0x0009AE	0x0009AA	fallthrough: clr.w $12(a0)
+0x0009D8	0x0009D4	fallthrough: move.w #$6, -(a1)
+0x0009E8	0x0009E6	fallthrough: moveq #$7, d1
+0x000AD0	0x000AC8	bne.b $ad0
+0x000AD0	0x000ACA	fallthrough: move.l $c08.w, $c04.w
+0x000B06	0x000B02	fallthrough: move.w d0, $1d2.w
+0x000B1C	0x000B1A	fallthrough: bne.b $b44
+0x000CDA	0x000CD8	fallthrough: bne.b $cec
+0x000F2E	0x000F2A	fallthrough: move.l $c(a3), -(a7)
+0x00111C	0x001118	fallthrough: move.w d0, $c20.w
+0x00114A	0x001148	fallthrough: clr.w -(a7)
+0x0011BE	0x0011BC	fallthrough: clr.w (a0)+
+0x001294	0x001292	fallthrough: movea.l (a7), a1
+0x001308	0x001306	fallthrough: move.w (a7), d0
+0x001320	0x001310	beq.b $1320
+0x00141C	0x001418	fallthrough: movea.l $8(a6), a4
+0x001528	0x001526	fallthrough: bne.b $1522
+0x00154E	0x00154C	fallthrough: clr.w d7
+0x001556	0x001552	fallthrough: move.l a0, -$10(a6)
+0x00155E	0x00155A	fallthrough: move.l a0, -$c(a6)
+0x001568	0x001564	fallthrough: move.l d0, -$8(a6)
+0x001658	0x001718	beq.w $1658
+0x001662	0x001660	fallthrough: move.l a3, -(a7)
+0x00169C	0x001698	fallthrough: pea.l -$1a(a6)
+0x0016C4	0x0016C2	fallthrough: move.l a4, -(a7)
+0x0016FA	0x0016F8	fallthrough: move.l d0, -(a7)
+0x0017A4	0x0017A2	fallthrough: move.b d0, -(a7)
+0x0017D0	0x0017CE	fallthrough: move.l d7, -(a7)
+0x001838	0x001836	fallthrough: subq.l #$2, a7
+0x0019C8	0x0019C6	fallthrough: bne.b $19d4
+0x0019D4	0x0019C6	bne.b $19d4
+0x001CB0	0x001CAC	fallthrough: movea.l $c(a6), a4
+0x001CF0	0x001CEE	fallthrough: bne.b $1cf8
+0x001CF6	0x001CF4	fallthrough: bne.b $1cf8
+0x001D24	0x001D20	fallthrough: movea.l $8(a6), a4
+0x001D7C	0x001D7A	fallthrough: cmp.l d0, d1
+0x001D7E	0x001D64	beq.b $1d7e
+0x001D7E	0x001D70	beq.b $1d7e
+0x001DD2	0x001DD0	fallthrough: subq.l #$2, a7
+0x001F4C	0x001F48	fallthrough: move.l d0, -$8(a6)
+0x001F82	0x001F80	fallthrough: move.l d1, -(a7)
+0x001FB6	0x001FB2	fallthrough: move.l -$13e(a6), -(a7)
+0x001FEA	0x001FE6	fallthrough: move.l -$13e(a6), -(a7)
+0x00200E	0x00200A	fallthrough: move.l -$13e(a6), -(a7)
+0x002060	0x00205C	fallthrough: move.l -$13e(a6), -(a7)
+0x002094	0x002090	fallthrough: move.l -$13e(a6), -(a7)
+0x0020C8	0x0020C4	fallthrough: move.l -$13e(a6), -(a7)
+0x002114	0x002110	fallthrough: move.l -$13e(a6), -(a7)
+0x002148	0x002144	fallthrough: move.l -$13e(a6), -(a7)
+0x00219A	0x002196	fallthrough: move.l -$13e(a6), -(a7)
+0x0021BA	0x0021B8	fallthrough: beq.b $21c4
+0x00220C	0x00220A	fallthrough: move.l (a4), -(a7)
+0x0023EA	0x0023DE	beq.b $23ea
+0x0023EA	0x0023E8	fallthrough: move.w d0, sr
+0x002404	0x002402	fallthrough: movea.l a0, a1
+0x002484	0x002482	fallthrough: beq.b $2476
+0x002524	0x002520	fallthrough: movem.l (a7)+, d0-d2/a0-a1
+0x002544	0x002540	fallthrough: move.l $4(a0), -(a7)
+0x002564	0x002562	fallthrough: bne.b $2560
+0x00256A	0x002568	fallthrough: move.b d0, (a0)
+0x002578	0x002576	fallthrough: add.w d0, d0
+0x002590	0x00258C	fallthrough: addi.b #$1f, d1
+0x00259C	0x00259A	fallthrough: move.b d0, (a0)
+0x0025AA	0x0025A8	fallthrough: bne.b $25a6
+0x002922	0x00291E	fallthrough: movem.l a0-a1, -(a7)
+0x002930	0x00292C	fallthrough: move.b #$10, (a1)
+0x00299A	0x002A1C	beq.w $299a
+0x0029E2	0x0029E0	fallthrough: bne.b $29ea
+0x0029EA	0x0029E0	bne.b $29ea
+0x002A8A	0x002A88	fallthrough: suba.l a2, a2
+0x002A96	0x002A94	fallthrough: beq.b $2a9a
+0x002AB8	0x002AB4	fallthrough: move.b d0, $c2f.w
+0x002B72	0x002990	bsr.w $2b72
+0x002BEC	0x002BE8	fallthrough: movem.l d0-d3/a0-a2, -(a7)
+0x002C18	0x002C16	fallthrough: beq.b $2c22
+0x002C28	0x002994	bsr.w $2c28
+0x002C28	0x002A06	bsr.w $2c28
+0x002CEA	0x002CE6	fallthrough: move.w $b0e.w, d0
+0x002CEE	0x002CE4	bhi.b $2cee
+0x002CEE	0x002CEC	fallthrough: beq.b $2cc6
+0x002D7E	0x002D7A	fallthrough: move.w $b0e.w, d0
+0x002D8A	0x002D88	fallthrough: bne.b $2d8e
+0x002DA4	0x002DA0	fallthrough: movea.l $1c(a0), a0
+0x002E5E	0x002A0A	bsr.w $2e5e
+0x002E7C	0x002E74	fallthrough: addi.l #$3c, -$56(a4)
+0x002E86	0x002E80	beq.b $2e86
+0x002E86	0x002E82	fallthrough: move.b #$3, d6
+0x002F18	0x002F14	fallthrough: lea.l $1c(a7), a7
+0x00341C	0x00341A	fallthrough: or.b d1, d0
+0x0035C4	0x0035C2	fallthrough: move.l d7, d6
+0x0036F2	0x0036F0	fallthrough: moveq #$0, d0
+0x0036FC	0x0036F6	fallthrough: move.b #$3, -$ac(a6)
+0x003782	0x00377C	bne.b $3782
+0x003782	0x003780	fallthrough: bgt.b $3784
+0x003800	0x0037FE	fallthrough: beq.b $3802
+0x003A60	0x003A5E	fallthrough: move.b d1, d0
+0x003A84	0x003A80	fallthrough: pea.l -$4(a6)
+0x003A9C	0x003A9A	fallthrough: move.l a3, -(a7)
+0x003AB4	0x003AB0	fallthrough: pea.l -$4(a6)
+0x003ACC	0x003ACA	fallthrough: move.l a3, -(a7)
+0x003B90	0x003B8E	fallthrough: move.l d0, -(a7)
+0x003BEC	0x003BEA	fallthrough: bne.b $3c02
+0x003C30	0x003C2C	fallthrough: movea.l $10(a6), a0
+0x003F9E	0x003F9A	fallthrough: pea.l -$e(a6)
+0x003FDE	0x003FDC	fallthrough: move.l d0, -(a7)
+0x004010	0x00400C	fallthrough: pea.l -$6(a6)
+0x0040FA	0x0040F6	fallthrough: movea.l $c(a6), a3
+0x004248	0x004244	fallthrough: movem.l d7/a2-a4, -(a7)
+0x004250	0x00424C	fallthrough: movea.l $8(a6), a3
+0x0045A2	0x00459E	fallthrough: movea.l $10(a6), a0
+0x0045E2	0x0045DA	bra.b $45e2
+0x0045E2	0x0045E0	fallthrough: clr.b (a0)
+0x0045F8	0x0045F4	fallthrough: beq.w $46a4
+0x004604	0x004602	fallthrough: move.l d0, -(a7)
+0x00463E	0x00463C	fallthrough: move.w d7, d0
+0x00465A	0x00461A	bra.b $465a
+0x00465A	0x004652	bra.b $465a
+0x00465A	0x004658	fallthrough: move.l d6, (a0)
+0x00468C	0x00468A	fallthrough: move.w d7, d0
+0x00469C	0x00469A	fallthrough: beq.b $469e
+0x0046A8	0x0046A6	fallthrough: beq.b $46b8
+0x004738	0x004734	fallthrough: pea.l -$14(a6)
+0x004750	0x00474C	fallthrough: pea.l -$4(a6)
+0x004780	0x00477E	fallthrough: move.l a4, -(a7)
+0x0047B2	0x00476C	bcc.b $47b2
+0x0049DA	0x0049CE	bne.b $49da
+0x0049DA	0x0049D6	beq.b $49da
+0x0049DA	0x0049D8	fallthrough: moveq #$1, d3
+0x004A12	0x004A0E	fallthrough: jsr $36a0(pc)
+0x004C0C	0x004C0A	fallthrough: move.w (a7)+, d0
+0x004E38	0x004E36	fallthrough: move.w (a7)+, d0
+0x004E3C	0x004E2E	bne.b $4e3c
+0x004F3C	0x004F38	fallthrough: move.l $14(a6), d6
+0x004FB2	0x004FB0	fallthrough: move.l a0, d7
+0x004FFC	0x004FF8	fallthrough: move.w $b0e.w, d0
+0x005006	0x004F94	bsr.w $5006
+0x005368	0x005364	fallthrough: movea.l $1c(a0), a2
+0x0053A8	0x0053A4	fallthrough: subi.w #$16, d0
+0x0053CC	0x0053CA	fallthrough: lsr.l #$2, d3
+0x0053E2	0x0053E0	fallthrough: moveq #$7, d4
+0x00542E	0x00542A	fallthrough: mulu.w #$3, d5
+0x00545A	0x005456	fallthrough: dbra d4, $5424
+0x0054A6	0x0054A2	fallthrough: dbra d1, $549e
+0x00557A	0x005578	fallthrough: addq.w #$8, a0
+0x005584	0x005582	fallthrough: addq.w #$2, a1
+0x005590	0x00558C	fallthrough: dbra d0, $558a
+0x00559C	0x005598	fallthrough: dbra d0, $5596
+0x0055C2	0x0055BE	fallthrough: clr.b $bff.w
+0x0055E0	0x0055D8	bmi.b $55e0
+0x0055E0	0x0055DA	fallthrough: movem.l d0-d7/a0-a7, $c30.w
+0x0055F8	0x0055F4	fallthrough: move.l (a7)+, $c70.w
+0x0055FA	0x0055EE	bmi.b $55fa
+0x005618	0x005620	beq.b $5618
+0x0056B6	0x0056B4	fallthrough: move.l a1, -(a0)
+0x0056B6	0x0057C4	bra.w $56b6
+0x0056B6	0x0057C8	bsr.w $56b6
+0x0056DE	0x0056DC	fallthrough: move.l a1, -(a7)
+0x0057AE	0x0057AC	fallthrough: beq.b $57b0
+0x0057F0	0x0057EE	fallthrough: addq.w #$2, a0
+0x005834	0x005832	fallthrough: move.l d0, -(a7)
+0x005880	0x00587E	fallthrough: move.w d0, (a0)
+0x00589C	0x005898	fallthrough: move.w d0, $2(a0)
+0x0058AE	0x0058AC	fallthrough: bsr.b $58c4
+0x005A62	0x005A60	fallthrough: bne.b $5a5a
+0x005A74	0x005A72	fallthrough: blt.b $5a78
+0x005AD2	0x005AD0	fallthrough: move.w (a4)+, d7
+0x005AF4	0x005AF2	fallthrough: bne.b $5ad6
+0x005B2A	0x005B28	fallthrough: move.l d0, -(a7)
+0x005B38	0x005B34	fallthrough: clr.b $15d.w
+0x005B44	0x005B42	fallthrough: addq.w #$8, a7
+0x005B54	0x005B50	fallthrough: bsr.w $5c5e
+0x005C24	0x005C10	beq.b $5c24
+0x005CC8	0x005CC6	fallthrough: moveq #$8, d5
+0x005CC8	0x005CD2	bne.b $5cc8
+0x005DAE	0x005DAC	fallthrough: subq.l #$2, a7
+0x00848E	0x00848C	fallthrough: moveq #$6, d0
+0x0084A0	0x00849A	fallthrough: ori.l #$4e71207c, d0
+0x0086B2	0x0086AE	fallthrough: movea.l $8(a0), a1
+0x0087EE	0x0087EC	fallthrough: moveq #$9, d0
+0x0087F6	0x0087F4	fallthrough: moveq #$9, d0
+0x008862	0x008860	fallthrough: move.l (a7), -(a7)
+0x008872	0x00886E	fallthrough: lea.l $e(a7), a7
+0x008890	0x00888E	fallthrough: adda.l (a2), a2
+0x008898	0x008894	fallthrough: move.l $38(a2), d1
+0x0088D6	0x0088D2	fallthrough: lea.l $e(a7), a7
+0x00891A	0x008916	fallthrough: move.b #$2, (a1)
+0x0089EC	0x0089E8	fallthrough: lea.l $e(a7), a7
+0x008A12	0x008A0E	fallthrough: move.l $38(a2), d1
+0x008A42	0x008A40	fallthrough: move.l (a7), -(a7)
+0x008A52	0x008A4E	fallthrough: lea.l $e(a7), a7
+0x008B58	0x008B56	fallthrough: move.b (a1), d1
+0x008BB2	0x008BB0	fallthrough: move.b (a1), d1
+0x008BF8	0x008BF6	fallthrough: moveq #$0, d1
+0x008C02	0x008C00	fallthrough: clr.w -(a7)
+0x008C0E	0x008C0A	fallthrough: lea.l $c(a7), a7
+0x008C4E	0x008C4C	fallthrough: move.b d1, (a0)
+0x008EF0	0x008EEC	fallthrough: lea.l $c(a7), a7
+0x008EF6	0x008EF4	fallthrough: bne.b $8efe
+0x008EFE	0x008EF4	bne.b $8efe
+0x008F08	0x008F04	fallthrough: movem.l (a7)+, a0-a1
+0x0091A2	0x00919E	fallthrough: clr.l $b2(a2)
+0x0091DA	0x0091D6	fallthrough: cmp.l $16a.w, d0
+0x009204	0x009200	fallthrough: clr.l $b2(a2)
+0x009214	0x009212	fallthrough: beq.b $921c
+0x009226	0x009220	bne.b $9226
+0x009226	0x009222	fallthrough: move.b #$20, d0
+0x009232	0x00922E	fallthrough: cmp.l $16a.w, d0
+0x009264	0x009260	fallthrough: clr.l $b2(a2)
+0x009282	0x009280	fallthrough: bne.b $92a8
+0x0092A4	0x0092A2	fallthrough: bge.b $92ae
+0x0092CA	0x0092C8	fallthrough: bne.b $92f0
+0x0092EC	0x0092EA	fallthrough: bge.b $92f6
+0x0092FC	0x0092FA	fallthrough: beq.b $9310
+0x00930A	0x009304	fallthrough: move.l #$8c000002, d0
+0x009360	0x00935C	fallthrough: move.l $4.w, -(a7)
+0x009368	0x009366	fallthrough: beq.b $9370
+0x009370	0x009366	beq.b $9370
+0x009370	0x009390	dbne d1, $9370
+0x00937E	0x009378	fallthrough: move.l #$4c000002, d0
+0x009388	0x009384	fallthrough: movea.l $e6(a2), a0
+0x009394	0x009390	fallthrough: dbne d1, $9370
+0x00939C	0x00939A	fallthrough: beq.b $93a4
+0x00950A	0x009506	fallthrough: lea.l $c(a7), a7
+0x009510	0x00950E	fallthrough: bne.b $951a
+0x00951A	0x00950E	bne.b $951a
+0x009522	0x009520	fallthrough: beq.b $9532
+0x00952A	0x009528	fallthrough: bne.b $9558
+0x009532	0x009520	beq.b $9532
+0x009532	0x009530	fallthrough: bne.b $9558
+0x00953C	0x009538	fallthrough: move.b $54(a2), -(a7)
+0x00954C	0x00954A	fallthrough: beq.b $9552
+0x009644	0x009642	fallthrough: beq.b $967a
+0x00964C	0x00964A	fallthrough: bne.b $967a
+0x009654	0x009652	fallthrough: beq.b $965c
+0x009678	0x009676	fallthrough: bgt.b $967a
+0x009682	0x00967E	fallthrough: movem.l d0-d3/a0-a2, -(a7)
+0x0096AE	0x0096AC	fallthrough: beq.b $96b2
+0x0096D6	0x0096D2	fallthrough: pea.l -$8(a6)
+0x00981A	0x009818	fallthrough: beq.b $981e
+0x00981E	0x009812	beq.b $981e
+0x00981E	0x009818	beq.b $981e
+0x009896	0x0098B8	bra.b $9896
+0x0098A4	0x0098A0	fallthrough: dbra d0, $989e
+0x0098BC	0x0098BA	fallthrough: movea.l d2, a1
+0x0098CE	0x0098C8	fallthrough: adda.l #$16400, a2
+0x0098EC	0x0098EA	fallthrough: beq.b $98f4
+0x0098F4	0x0098EA	beq.b $98f4
+0x009ACC	0x009AC8	fallthrough: move.b d0, $1c00(a3)
+0x009B5A	0x009B56	fallthrough: movea.l $12(a2), a0
+0x009CD8	0x009CD6	fallthrough: beq.b $9ce0
+0x009CE0	0x009CD6	beq.b $9ce0
+0x009CFA	0x009D1C	bra.b $9cfa
+0x009D08	0x009D04	fallthrough: dbra d0, $9d02
+0x009D1E	0x009D18	beq.b $9d1e
+0x009D42	0x009D3C	fallthrough: adda.l #$16400, a0
+0x009DE2	0x009DE0	fallthrough: moveq #$1, d1
+0x009E76	0x009E72	fallthrough: clr.l $18(a0)
+0x009F3E	0x009F3C	fallthrough: clr.l -(a7)
+0x009F56	0x009F52	fallthrough: movem.l d0-d3/a0-a2, -(a7)
+0x00A222	0x00A21E	fallthrough: move.w $2(a0), d1
+0x00A404	0x00A402	fallthrough: moveq #$0, d1
+0x00A500	0x00A4FE	fallthrough: eor.b d0, d1
+0x00A51C	0x00A51A	fallthrough: clr.l (a3)
+0x00A532	0x00A52A	bra.b $a532
+0x00A532	0x00A52C	fallthrough: move.b #$20, $10(a3)
+0x00A53A	0x00A538	fallthrough: beq.b $a592
+0x00A548	0x00A546	fallthrough: beq.b $a54e
+0x00A5A2	0x00A4C4	bne.w $a5a2
+0x00A5A2	0x00A55E	beq.b $a5a2
+0x00A5A2	0x00A59C	fallthrough: move.b #$ff, $15(a3)
+0x00A5DA	0x00A5D6	fallthrough: move.b $2(a0), d1
+0x00A622	0x00A620	fallthrough: eor.b d0, d1
+0x00A634	0x00A632	fallthrough: addq.w #$8, a7
+0x00A63A	0x00A638	fallthrough: bne.b $a670
+0x00A670	0x00A638	bne.b $a670
+0x00A670	0x00A63E	beq.b $a670
+0x00A866	0x00A864	fallthrough: movea.l a0, a3
+0x00A89C	0x00A898	fallthrough: beq.w $a910
+0x00A8A6	0x00A8A2	fallthrough: bne.w $a910
+0x00A8BC	0x00A8B8	fallthrough: move.l $10(a0), d0
+0x00A8CA	0x00A8C0	beq.b $a8ca
+0x00AA12	0x00AA10	fallthrough: clr.w -(a7)
+0x00AD96	0x00AD94	fallthrough: subq.l #$2, a7
+0x00AE18	0x00AE16	fallthrough: subq.l #$2, a7
+0x00AE58	0x00AE56	fallthrough: subq.l #$2, a7
+0x00AE90	0x00AE8E	fallthrough: move.l d7, d0
+0x00AEDC	0x00AEDA	fallthrough: subq.l #$2, a7
+0x00AF24	0x00AF22	fallthrough: subq.l #$2, a7
+0x00AF54	0x00AF52	fallthrough: move.l d5, d0
+0x00AFFE	0x00AFFC	fallthrough: subq.l #$2, a7
+0x00B08E	0x00B08C	fallthrough: subq.l #$2, a7
+0x00B1F2	0x00B1EE	fallthrough: move.w $a(a6), d1
+0x00B21C	0x00B21A	fallthrough: move.l d0, -(a7)
+0x00B2D4	0x00B2D0	fallthrough: link.w a6, #$0
+0x00B2DC	0x00B2D8	fallthrough: move.w $e(a6), d5
+0x00B354	0x00B350	fallthrough: link.w a6, #$0
+0x00B3BE	0x00B3BC	fallthrough: beq.b $b3c0
+0x00B542	0x00B53E	fallthrough: movea.l $1d4.w, a1
+0x00B55A	0x00B556	fallthrough: move.l a0, $130(a3)
+0x00B5AC	0x00B5AA	fallthrough: bmi.b $b5b6
+0x00B5BC	0x00B5BA	fallthrough: bmi.b $b5f2
+0x00B61A	0x00B618	fallthrough: lsr.b #$4, d1
+0x00B626	0x00B624	fallthrough: beq.b $b632
+0x00B62C	0x00B62A	fallthrough: bne.b $b646
+0x00B63A	0x00B636	fallthrough: move.w $14e(a3), d2
+0x00B642	0x00B63E	fallthrough: andi.b #$f, d1
+0x00B650	0x00B64E	fallthrough: movea.l a0, a2
+0x00B656	0x00B654	fallthrough: bne.b $b670
+0x00B65E	0x00B65C	fallthrough: bne.b $b664
+0x00B664	0x00B65C	bne.b $b664
+0x00B67A	0x00B676	fallthrough: movea.l $1d4.w, a1
+0x00B69E	0x00B69C	fallthrough: bpl.b $b6fc
+0x00B6A6	0x00B6A4	fallthrough: bne.b $b6e2
+0x00B6B2	0x00B6AE	fallthrough: lea.l $184(a3), a0
+0x00B6FC	0x00B69C	bpl.b $b6fc
+0x00B710	0x00B70C	fallthrough: move.l a2, $178(a3)
+0x00B718	0x00B716	fallthrough: bne.b $b732
+0x00B73C	0x00B738	fallthrough: movea.l $648.w, a2
+0x00B756	0x00B754	fallthrough: bsr.b $b7a4
+0x00B772	0x00B76E	fallthrough: move.w $14e(a3), d1
+0x00B7E8	0x00B7E6	fallthrough: movea.l a7, a0
+0x00B9E6	0x00B9E2	fallthrough: ori.b #$c, d3
+0x00BE68	0x00BE64	fallthrough: movea.l $8(a0), a2
+0x00BE6E	0x00BE6C	fallthrough: beq.b $bed4
+0x00BEC4	0x00BEC2	fallthrough: move.l a3, d7
+0x00BEEC	0x00BEEA	fallthrough: move.l d0, d3
+0x00BEF2	0x00BEF0	fallthrough: bne.b $bef6
+0x00BF34	0x00BF32	fallthrough: addq.w #$3, d2
+0x00BF4A	0x00BF48	fallthrough: moveq #$2, d2
+0x00BF6A	0x00BF68	fallthrough: movea.l a3, a4
+0x00BF6E	0x00BF6C	fallthrough: swap d3
+0x00BF7C	0x00BF7A	fallthrough: adda.l (a0), a0
+0x00BFC8	0x00BFC6	fallthrough: move.l d0, d6
+0x00BFCC	0x00BFCA	fallthrough: movea.l a3, a4
+0x00BFE4	0x00BFE2	fallthrough: adda.l (a0), a0
+0x00C01C	0x00C018	beq.b $c01c
+0x00C01C	0x00C01A	fallthrough: moveq #$0, d3
+0x00C024	0x00C022	fallthrough: tst.b d1
+0x00C056	0x00C054	fallthrough: swap d0
+0x00C076	0x00C074	fallthrough: swap d1
+0x00C0B6	0x00C0B2	fallthrough: tst.b $1400(a2)
+0x00C11A	0x00C116	bpl.b $c11a
+0x00C11A	0x00C118	fallthrough: moveq #$c, d0
+0x00C158	0x00C15E	beq.b $c158
+0x00C158	0x00C164	bne.b $c158
+0x00C160	0x00C15E	fallthrough: beq.b $c158
+0x00C16A	0x00C166	fallthrough: tst.b $1400(a2)
+0x00C1E4	0x00C1E8	beq.b $c1e4
+0x00C1EA	0x00C1E8	fallthrough: beq.b $c1e4
+0x00C1FA	0x00C1F8	fallthrough: move.b d0, d1
+0x00C202	0x00C1FE	fallthrough: move.b d0, $1400(a2)
+0x00C20A	0x00C206	fallthrough: move.w #$7fff, d0
+0x00C20A	0x00C210	dbne d0, $c20a
+0x00C21A	0x00C216	fallthrough: tst.b $1400(a2)
+0x00C228	0x00C226	fallthrough: tst.w d0
+0x00C22E	0x00C234	beq.b $c22e
+0x00C236	0x00C234	fallthrough: beq.b $c22e
+0x00C23E	0x00C23A	fallthrough: move.b $1400(a2), d0
+0x00C2AA	0x00C2A4	fallthrough: ori.b #$c, $1600(a2)
+0x00C2BA	0x00C2C0	beq.b $c2ba
+0x00C2C2	0x00C2C0	fallthrough: beq.b $c2ba
+0x00C306	0x00C30C	beq.b $c306
+0x00C312	0x00C30E	fallthrough: tst.b $1400(a2)
+0x00C348	0x00C34E	beq.b $c348
+0x00C354	0x00C350	fallthrough: tst.b $1400(a2)
+0x00C3BA	0x00C3B4	fallthrough: ori.b #$c, $1600(a2)
+0x00C3CA	0x00C3D0	beq.b $c3ca
+0x00C3D2	0x00C3D0	fallthrough: beq.b $c3ca
+0x00C41C	0x00C422	beq.b $c41c
+0x00C41C	0x00C428	bne.b $c41c
+0x00C424	0x00C422	fallthrough: beq.b $c41c
+0x00C42E	0x00C42A	fallthrough: tst.b $1400(a2)
+0x00C432	0x00C438	beq.b $c432
+0x00C43A	0x00C438	fallthrough: beq.b $c432
+0x00C442	0x00C448	beq.b $c442
+0x00C44E	0x00C44A	fallthrough: tst.b $1400(a2)
+0x00C8AC	0x00C8AA	fallthrough: move.l d2, d6
+0x00C8B8	0x00C8B6	fallthrough: move.l d2, d7
+0x00C99E	0x00C99A	fallthrough: adda.w #$10, a0
+0x00C9D2	0x00C9CE	fallthrough: movem.l d1/a0, -(a7)
+0x00C9EE	0x00C9EA	fallthrough: movea.l $40(a0), a0
+0x00C9FA	0x00C9F6	fallthrough: movem.l d1/a0, -(a7)
+0x00CA16	0x00CA12	fallthrough: movea.l $28(a0), a0
+0x00CA7A	0x00CA78	fallthrough: moveq #$1, d1
+0x00CA8E	0x00CA8C	fallthrough: moveq #$0, d2
+0x00CAC8	0x00CAC6	fallthrough: bne.b $cad4
+0x00CAD8	0x00CAD6	fallthrough: moveq #$0, d2
+0x00CB50	0x00CB4C	fallthrough: adda.l $3c(a3), a3
+0x00CB5A	0x00CB54	beq.b $cb5a
+0x00CB5A	0x00CB56	fallthrough: ori.b #$8, d0
+0x00CBC0	0x00CBBE	fallthrough: move.l a0, -(a7)
+0x00CBD6	0x00CBD2	fallthrough: movem.l d1/a0, -(a7)
+0x00CBEC	0x00CBE8	fallthrough: ori.w #$700, sr
+0x00CBF8	0x00CBF4	fallthrough: movem.l d1/a0, -(a7)
+0x00CC14	0x00CC10	fallthrough: movea.l $4(a0), a0
+0x00CC26	0x00CC22	fallthrough: movem.l d1/a0, -(a7)
+0x00CC3A	0x00CC36	fallthrough: move.b d0, -$4(a0)
+0x00CC4E	0x00CC4A	fallthrough: movem.l d1/a0, -(a7)
+0x00CC6A	0x00CC66	fallthrough: movea.l $4(a0), a0
+0x00CC7C	0x00CC78	fallthrough: movem.l d1/a0, -(a7)
+0x00CC96	0x00CC92	fallthrough: move.b d1, -$5(a0)
+0x00CC9E	0x00CC9C	fallthrough: beq.b $cccc
+0x00CCAA	0x00CCA6	fallthrough: movem.l d1/a0, -(a7)
+0x00CCC6	0x00CCC2	fallthrough: movea.l $4(a0), a0
+0x00CCDE	0x00CCDC	fallthrough: moveq #$1, d2
+0x00CCEA	0x00CCE8	fallthrough: tst.w d0
+0x00CD30	0x00CD2E	fallthrough: bne.b $cd3c
+0x00CD4A	0x00CD46	fallthrough: movea.l $d18.w, a1
+0x00CDB4	0x00CDB0	fallthrough: move.b d0, $cb1.w
+0x00CDBC	0x00CDBA	fallthrough: beq.b $cdc2
+0x00CDC2	0x00CDBA	beq.b $cdc2
+0x00CE08	0x00CE04	fallthrough: ori.w #$700, sr
+0x00CEB2	0x00CEAE	fallthrough: clr.l -$a8(a5)
+0x00CEBA	0x00CEB6	fallthrough: move.b -$d(a5), d2
+0x00CED8	0x00CED4	fallthrough: clr.l -$46(a6)
+0x00CEE4	0x00CEDC	fallthrough: move.l #$ffffffff, -$98(a5)
+0x00CF0E	0x00CF0A	fallthrough: lea.l -$58(a5), a1
+0x00CF1C	0x00CF1A	fallthrough: sub.l a0, d1
+0x00CFCA	0x00CFC4	fallthrough: lea.l $ffff303c.l, a1
+0x00CFE6	0x00CFE4	fallthrough: movea.l d5, a5
+0x00D020	0x00D01E	fallthrough: moveq #$0, d1
+0x00D062	0x00D05E	fallthrough: move.b -$d(a5), d0
+0x00D0C6	0x00D0C4	fallthrough: moveq #$a, d0
+0x00D110	0x00D10E	fallthrough: moveq #$13, d0
+0x00D11E	0x00D11C	fallthrough: moveq #$14, d0
+0x00D208	0x00D206	fallthrough: move.l a0, -(a7)
+0x00D3D4	0x00D3D0	fallthrough: movea.l $dd8.w, a2
+0x00D5EC	0x00D5E8	fallthrough: addq.l #$1, $20c.w
+0x00D604	0x00D602	fallthrough: bhi.b $d60a
+0x00D61E	0x00D61C	fallthrough: adda.l d2, a2
+0x00D66C	0x00D666	fallthrough: move.l #$200000, d3
+0x00D686	0x00D680	fallthrough: move.l #$80100010, d3
+0x00D698	0x00D692	fallthrough: move.l #$80040008, d3
+0x00D6C0	0x00D6BC	fallthrough: dbra d3, $d6ba
+0x00D6EC	0x00D6E6	fallthrough: move.l #$80e00020, d3
+0x00D74A	0x00D748	fallthrough: adda.w d0, a7
+0x00D8B4	0x00D8B0	fallthrough: movea.l $8(a6), a2
+0x00D8DE	0x00D8DC	fallthrough: bge.b $d8f6
+0x00D8E8	0x00D8E2	beq.b $d8e8
+0x00D8E8	0x00D8E4	fallthrough: ori.w #$ff80, d0
+0x00D910	0x00D90E	fallthrough: bge.b $d926
+0x00D91A	0x00D914	beq.b $d91a
+0x00D91A	0x00D916	fallthrough: ori.w #$fc00, d0
+0x00D942	0x00D940	fallthrough: bge.b $d958
+0x00D94C	0x00D946	beq.b $d94c
+0x00D94C	0x00D948	fallthrough: ori.w #$e000, d0
+0x00D97A	0x00D978	fallthrough: moveq #$0, d1
+0x00D980	0x00D97E	fallthrough: bne.b $d982
+0x00D984	0x00D982	fallthrough: addq.b #$1, d1
+0x00D98A	0x00D988	fallthrough: bne.b $d98c
+0x00D994	0x00D992	fallthrough: bge.b $d9a8
+0x00D99A	0x00D998	fallthrough: bne.b $d99c
+0x00D99E	0x00D99C	fallthrough: addq.b #$1, d1
+0x00D9A4	0x00D9A2	fallthrough: bne.b $d98c
+0x00DA52	0x00DA50	fallthrough: moveq #$7, d3
+0x00DA52	0x00DA9C	dbra d3, $da52
+0x00DA56	0x00DA54	fallthrough: beq.b $da76
+0x00DA70	0x00DA6E	fallthrough: bmi.b $da9c
+0x00DA76	0x00DA54	beq.b $da76
+0x00DA86	0x00DA80	fallthrough: move.l $16a.w, $24(a2, d2.w)
+0x00DA92	0x00DA90	fallthrough: add.w d0, d0
+0x00DA9A	0x00DA96	fallthrough: adda.w (a0, d0.w), a0
+0x00DADC	0x00DADA	fallthrough: bne.b $daec
+0x00DAE6	0x00DAE0	beq.b $dae6
+0x00DAEC	0x00DADA	bne.b $daec
+0x00DAF4	0x00DAF2	fallthrough: bsr.b $db44
+0x00DAF8	0x00DAE4	bra.b $daf8
+0x00DAF8	0x00DAEA	bra.b $daf8
+0x00DAF8	0x00DAF0	bne.b $daf8
+0x00DB6E	0x00DB6C	fallthrough: bmi.b $db7c
+0x00DC3A	0x00DC36	bra.b $dc3a
+0x00DC3A	0x00DC38	fallthrough: moveq #$0, d5
+0x00DDA8	0x00DDA6	fallthrough: move.l d7, -(a7)
+0x00DF66	0x00DF62	fallthrough: movea.l $c(a3), a0
+0x00E03C	0x00E038	fallthrough: andi.w #$1c, d0
+0x00E04E	0x00E04A	fallthrough: andi.w #$f, d1
+0x00E070	0x00DFF6	bne.b $e070
+0x00E12C	0x00E0EE	bne.b $e12c
+0x00E244	0x00E240	fallthrough: bsr.w $db80
+0x00E28C	0x00E288	fallthrough: move.b d3, $2(a1)
+0x00E2BC	0x00E2BA	fallthrough: move.l a7, -(a7)
+0x00E2E8	0x00E2E6	fallthrough: move.l a7, -(a7)
+0x00E314	0x00E310	fallthrough: movea.l $2b6.w, a1
+0x00E31A	0x00E316	fallthrough: move.l a1, $1e0(a0)
+0x00E346	0x00E342	fallthrough: move.l d0, $16(a0)
+0x00E34E	0x00E34A	fallthrough: move.l a0, $1fb8.w
+0x00E36E	0x00E36C	fallthrough: movea.l d0, a0
+0x00E3E0	0x00E3DC	fallthrough: movea.l $de0.w, a2
+0x00E3E8	0x00E3E4	fallthrough: cmpi.b #$ff, (a0)
+0x00E3FE	0x00E3F8	fallthrough: move.l $2(a0), $2c(a2)
+0x00E402	0x00E3F6	bne.b $e402
+0x00E4AE	0x00E4AA	fallthrough: ori.w #$700, sr
+0x00E5C0	0x00E5BC	fallthrough: movea.l $19a.w, a0
+0x00E5E0	0x00E5DC	fallthrough: movea.l $de0.w, a2
+0x00E60E	0x00E60A	fallthrough: move.l a0, $4(a2)
+0x00E618	0x00E602	ble.b $e618
+0x00E628	0x00E624	fallthrough: move.l a0, $a(a2)
+0x00E66A	0x00E666	fallthrough: subq.w #$1, $e(a2)
+0x00E67A	0x00E674	fallthrough: cmpi.b #$2, $1(a0)
+0x00E73A	0x00E738	fallthrough: bne.b $e740
+0x00E740	0x00E738	bne.b $e740
+0x00E786	0x00E784	fallthrough: move.w sr, -(a7)
+0x00E7C8	0x00E7C6	fallthrough: move.w sr, d3
+0x00E7D6	0x00E746	bne.w $e7d6
+0x00E7D6	0x00E790	beq.b $e7d6
+0x00E80C	0x00E80A	fallthrough: move.w d3, -(a7)
+0x00E832	0x00E830	fallthrough: tst.b (a0)
+0x00E85C	0x00E858	fallthrough: clr.w $8(a2)
+0x00E880	0x00E87C	fallthrough: move.w d1, $2(a2)
+0x00E94E	0x00E94A	fallthrough: clr.w $12(a2)
+0x00E960	0x00E95A	fallthrough: move.l $8(a0), $14(a2)
+0x00E9A4	0x00E99E	fallthrough: move.w #$ffce, $e(a0)
+0x00E9DA	0x00E9D6	fallthrough: dbra d4, $e9d4
+0x00E9E6	0x00E9E0	fallthrough: move.l #$d05, d4
+0x00E9E6	0x00E9EE	dbra d4, $e9e6
+0x00E9FE	0x00E9F8	fallthrough: move.l #$3a98, d4
+0x00EA04	0x00EA02	fallthrough: nop
+0x00EA04	0x00EA0A	dbra d4, $ea04
+0x00EA1A	0x00EA14	fallthrough: move.l #$3a98, d4
+0x00EA1A	0x00EA22	dbra d4, $ea1a
+0x00EA2C	0x00EA26	fallthrough: move.l #$3a98, d4
+0x00EA32	0x00EA30	fallthrough: nop
+0x00EA32	0x00EA38	dbra d4, $ea32
+0x00EA4E	0x00EA48	fallthrough: move.l #$3a98, d4
+0x00EA4E	0x00EA58	dbra d4, $ea4e
+0x00EA6E	0x00EA6C	fallthrough: nop
+0x00EA7A	0x00EA74	fallthrough: move.l #$20000100, d4
+0x00EB1A	0x00EB18	fallthrough: swap d0
+0x00EB4C	0x00EB48	beq.b $eb4c
+0x00EB4C	0x00EB4A	fallthrough: sub.w d0, d0
+0x00EB86	0x00EB84	fallthrough: subq.w #$1, d4
+0x00ECAC	0x00ECA8	fallthrough: dbra d3, $eca6
+0x00EF98	0x00EF94	fallthrough: movea.l $2b6.w, a1
+0x00EFE2	0x00EFDE	fallthrough: movea.l $1d4.w, a1
+0x00F170	0x00F16E	fallthrough: beq.b $f1b2
+0x00F18A	0x00F188	fallthrough: lsr.w #$3, d1
+0x00F18A	0x00F196	dbra d1, $f18a
+0x00F1A6	0x00F1A2	fallthrough: lea.l $6(a3), a6
+0x00F1D2	0x00F1CE	fallthrough: movea.l $de0.w, a2
+0x00F1F6	0x00F1F2	fallthrough: move.l a0, $4(a2)
+0x00F214	0x00F210	fallthrough: move.l a0, $a(a2)
+0x00F268	0x00F264	fallthrough: subq.w #$1, $e(a2)
+0x00F288	0x00F284	fallthrough: subq.w #$1, $12(a2)
+0x00F29A	0x00F29E	beq.b $f29a
+0x00F2AE	0x00F2AC	fallthrough: bne.b $f2c4
+0x00F2B8	0x00F2B4	fallthrough: addq.w #$1, $e(a2)
+0x00F2C4	0x00F2AC	bne.b $f2c4
+0x00F2C4	0x00F2B2	bne.b $f2c4
+0x00F2D2	0x00F2A0	bra.b $f2d2
+0x00F2D2	0x00F2C8	bne.b $f2d2
+0x00F2D2	0x00F2CE	fallthrough: bgt.w $f3e4
+0x00F2D8	0x00F2D6	fallthrough: nop
+0x00F310	0x00F30E	fallthrough: bne.b $f316
+0x00F316	0x00F30E	bne.b $f316
+0x00F358	0x00F356	fallthrough: movea.l (a7)+, a0
+0x00F396	0x00F394	fallthrough: move.w d3, sr
+0x00F3A2	0x00F31C	bne.w $f3a2
+0x00F3A2	0x00F35E	beq.b $f3a2
+0x00F3D4	0x00F3D2	fallthrough: movea.l d2, a3
+0x00F3E4	0x00F2BC	bra.w $f3e4
+0x00F3E4	0x00F2CE	bgt.w $f3e4
+0x00F406	0x00F402	fallthrough: andi.b #$f, d0
+0x00F42C	0x00F412	bne.b $f42c
+0x00F48E	0x00F48A	fallthrough: clr.w $12(a2)
+0x00F4A0	0x00F49A	fallthrough: move.l $8(a0), $14(a2)
+0x00F592	0x00F590	fallthrough: moveq #$1, d2
+0x00F5AA	0x00F5A8	fallthrough: moveq #$1, d2
+0x00F5DA	0x00F5D8	fallthrough: moveq #$1, d2
+0x00F5E8	0x00F5E6	fallthrough: movea.l a4, a6
+0x00F5F4	0x00F5EE	fallthrough: move.l #$20000100, d4
+0x00F6CE	0x00F6CC	fallthrough: swap d0
+0x00F6F4	0x00F6F0	beq.b $f6f4
+0x00F6F4	0x00F6F2	fallthrough: sub.w d0, d0
+0x00F710	0x00F718	dbra d4, $f710
+0x00F724	0x00F722	fallthrough: subq.w #$1, d4
+0x00F74A	0x00F746	fallthrough: dbra d3, $f744
+0x00F79A	0x00F796	fallthrough: dbra d3, $f794
+0x00F7E4	0x00F7EA	beq.b $f7e4
+0x00F7EC	0x00F7EA	fallthrough: beq.b $f7e4
+0x00F7FE	0x00F7FC	fallthrough: tst.b (a1)
+0x00F80A	0x00F810	beq.b $f80a
+0x00F816	0x00F812	fallthrough: tst.b $1400(a1)
+0x00F824	0x00F820	fallthrough: dbra d3, $f81e
+0x00F83A	0x00F836	fallthrough: clr.l $10(a0)
+0x00F874	0x00F870	fallthrough: dbra d0, $f86e
+0x00F890	0x00F88A	fallthrough: move.w #$7, $4(a0)
+0x00F898	0x00F894	fallthrough: move.l a1, $8(a0)
+0x00F984	0x00F97E	fallthrough: lea.l $fffff372.l, a0
+0x00F996	0x00F990	fallthrough: lea.l $fffff34c.l, a0
+0x00F9A0	0x00F99A	fallthrough: lea.l $fffff34c.l, a1
+0x00F9A6	0x00F974	beq.b $f9a6
+0x00F9A6	0x00F97C	beq.b $f9a6
+0x00F9EE	0x00F9EA	fallthrough: clr.l $2(a0)
+0x00FA16	0x00FA10	fallthrough: move.b #$8, $1(a0)
+0x00FA60	0x00FA5A	fallthrough: move.l #$20000100, d4
+0x00FABA	0x00FAB6	fallthrough: move.l a2, $178(a3)
+0x00FAC2	0x00FAC0	fallthrough: bne.b $fadc
+0x00FADA	0x00FAD4	fallthrough: move.l #$1010000, d0
+0x00FAE6	0x00FAE2	fallthrough: movea.l $648.w, a2
+0x00FB1A	0x00FB12	bsr.b $fb1a
+0x00FB1A	0x00FB14	fallthrough: move.l #$101ff00, d0
+0x00FB46	0x00FB44	fallthrough: bsr.b $fb82
+0x00FB50	0x00FB4C	fallthrough: move.w $14e(a3), d1
+0x00FBA6	0x00FBA4	fallthrough: movea.l a1, a2
+0x00FCA8	0x00E77A	bsr.l $fca8
+0x00FCA8	0x00E7BA	bsr.l $fca8
+0x00FCA8	0x00E7FC	bsr.l $fca8
+0x00FCA8	0x00E816	bsr.l $fca8
+0x00FD38	0x00FD36	fallthrough: bne.b $fd3e
+0x00FD40	0x00FD3E	fallthrough: moveq #$0, d0
+0x00FEDE	0x00FEDC	fallthrough: bne.b $fef2
+0x00FF0E	0x00FF0C	fallthrough: bne.b $ff44
+0x00FF20	0x00FF1E	fallthrough: bhi.b $ff18
+0x00FF6C	0x00FF68	fallthrough: movem.l (a7)+, d1/a1-a2
+0x00FF86	0x00FF84	fallthrough: bne.b $ffa0

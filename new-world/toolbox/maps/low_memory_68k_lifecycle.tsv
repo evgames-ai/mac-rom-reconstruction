@@ -1,0 +1,10 @@
+ram_slot	symbol	phase	rom_write	value_or_rom_target	evidence
+0x013E	LM_PollProc	preenchimento inicial	0x000742	0xFFFFFFFF	$000188–$000190 define [$0100,$2800); MOVEQ #-1 e MOVE.L (A0)+ em $000740–$000748.
+0x013E	LM_PollProc	inicialização funcional	0x0008B8	0x00000000	$00024A chama $00088C; CLR.L absoluto $013E em $0008B8.
+0x013E	LM_PollProc	despacho condicional			$00F06C testa slot zero; $00F096/$00F09A transfere controle pelo valor se há dados, com retorno a $00F0A4.
+0x013E	LM_PollProc	alteração por API	0x140698		LMSetPollProc em PrivateInterfaceLib executa STW R3,$013E(0); o chamador fornece o valor.
+0x01A2	LM_Lvl1DT_4	preenchimento inicial	0x000742	0xFFFFFFFF	$000188–$000190 define [$0100,$2800); MOVEQ #-1 e MOVE.L (A0)+ em $000740–$000748.
+0x01A2	LM_Lvl1DT_4	tabela para o descritor $014C74	0x015F20	0x015D80	No caminho Hnfo ($010498–$0104AE), A1 aponta para $014C74; o boot salva A1 em $0DD8 em $0001AE. Campo +$50 ($014CC4) aponta a $015FC2, cuja lista +$58 contém $01601E -> grupo $015F36. O índice 4 usa $015F4A + 4 + sign32($FFFFFE32) = $015D80, RTS.
+0x01A2	LM_Lvl1DT_4	instalação condicional no boot	0x0123D2	0x01287E	$0002BC chama $012340; bloco $0123A0–$0123D2 escreve se bit 3 de $240A está limpo e bit 0 de $0B22 está ativo.
+0x01A2	LM_Lvl1DT_4	despacho			$00B684 empilha o vetor e usa RTS; $00F936 carrega o mesmo slot e JSR (A0) em $00F93A sob teste de $0B22.
+0x01A2	LM_Lvl1DT_4	alteração por API	0x1407BC		LMSetLvl1DT executa STW R3,$0192(R4) após escalar índice assinado por quatro; índice 4 grava $01A2.

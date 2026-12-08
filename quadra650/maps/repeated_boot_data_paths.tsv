@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x002756	0x002772	string	Sete ocorrências ASCII de SWC! contornadas por BRA em $002754; finalidade desconhecida
+0x09FFD6	0x09FFEC	zeros	Vinte e dois zeros consecutivos adjacentes a outras regiões zero

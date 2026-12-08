@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x06ECEC	0x06ECFC	tabela	Leitura indexada em $06ECE4 antes da escrita em $800(A0)
+0x06ECFC	0x06ED00	string	Marcador ASCII SWC! entre tabela e rotina seguinte; finalidade desconhecida

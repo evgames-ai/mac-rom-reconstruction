@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x005F04	0x005F06	instrucao_remontada	continuação empilhada em $005EF6 antes do RTS
+0x005F06	0x005F0A	instrucao_remontada	fallthrough from 0x005f04
+0x005F0A	0x005F12	instrucao_remontada	fallthrough from 0x005f06
+0x005F12	0x005F14	instrucao_remontada	fallthrough from 0x005f0a
+0x005F14	0x005F16	instrucao_remontada	retorno empilhado em $005F06 antes de RTS
+0x005F16	0x005F1A	instrucao_remontada	LEA em $005EF2 passa segunda continuação em A2 ao vetor via $0DB8
+0x005F1A	0x005F22	instrucao_remontada	fallthrough from 0x005f16
+0x005F22	0x005F24	instrucao_remontada	fallthrough from 0x005f1a
+0x005F24	0x005F26	instrucao_remontada	retorno empilhado em $005F16 antes de RTS

@@ -1,0 +1,16 @@
+descriptor	payload_start	validated_end	descriptor_upper_bound	payload_checksum	evidence
+	0x327954	0x33D728	0x33D72C	0x0767	imagem FCode com soma e comprimento validados
+0x33D72C	0x33D73C		0x33DF9C		descritor válido; payload sem cabeçalho FCode independente, limite superior pelo próximo descritor
+0x33DF9C	0x33DFAC		0x33E854		descritor válido; payload sem cabeçalho FCode independente, limite superior pelo próximo descritor
+0x33E854	0x33E864		0x33F4F4		descritor válido; payload sem cabeçalho FCode independente, limite superior pelo próximo descritor
+0x33F4F4	0x33F504	0x33FAE9	0x33FAEC	0xD481	imagem FCode com soma e comprimento validados
+0x33FAEC	0x33FAFC	0x34093E	0x340944	0xB2FA	imagem FCode com soma e comprimento validados
+0x340944	0x340954	0x340BCC	0x340BCC	0xD242	imagem FCode com soma e comprimento validados
+0x340BCC	0x340BDC	0x3411B7	0x3411BC	0x9519	imagem FCode com soma e comprimento validados
+0x3411BC	0x3411CC	0x3417F2	0x3417F4	0xEEDC	imagem FCode com soma e comprimento validados
+0x3417F4	0x341804	0x342299	0x34229C	0xF3B7	imagem FCode com soma e comprimento validados
+0x34229C	0x3422AC		0x34323C		descritor válido; payload sem cabeçalho FCode independente, limite superior pelo próximo descritor
+0x34323C	0x34324C		0x34428C		descritor válido; payload sem cabeçalho FCode independente, limite superior pelo próximo descritor
+0x34428C	0x34429C	0x3469CC	0x3469CC	0xF59C	imagem FCode com soma e comprimento validados
+0x3469CC	0x3469DC	0x348C84	0x348C84	0x417B	imagem FCode com soma e comprimento validados
+0x348C84	0x348C94	0x34ADE5	0x34ADEC	0xDD29	imagem FCode com soma e comprimento validados

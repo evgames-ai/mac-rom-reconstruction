@@ -1,0 +1,87 @@
+start	end_exclusive	classification	evidence
+0x3660CC	0x3660D0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3660EC	0x3660F0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36610C	0x366110	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366540	0x366544	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366544	0x366548	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366548	0x36654C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36654C	0x366550	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3665E0	0x3665E4	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3665E4	0x3665E8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3665E8	0x3665EC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3665EC	0x3665F0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366760	0x366764	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366764	0x366768	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366768	0x36676C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36676C	0x366770	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366800	0x366804	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366804	0x366808	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366808	0x36680C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36680C	0x366810	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366B0C	0x366B10	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x366B10	0x366B14	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x367810	0x367814	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x368AB8	0x368ABC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x368D50	0x368D54	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36C088	0x36C08C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36C248	0x36C24C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x36D7CA	0x36D7CC	zeros	Bytes nulos entre registros ou ao final do módulo. Finalidade específica em aberto.
+0x36E868	0x36E880	preenchimento	Seis desvios repetidos para a próxima instrução, margem do crédito.
+0x36E880	0x36E8A9	texto	Crédito ASCII terminado em NUL do intérprete 680x0.
+0x36E8A9	0x36E8AC	zeros	Três bytes nulos após o terminador do crédito.
+0x36E8AC	0x36E8C0	preenchimento	Cinco desvios repetidos para a próxima instrução, margem do crédito.
+0x3700D8	0x3700DC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x37088C	0x370890	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x370C88	0x370C8C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x370CC8	0x370CCC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x371014	0x371018	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3726FC	0x372700	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x372708	0x37270C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3728D8	0x3728DC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3728E4	0x3728E8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x372D3C	0x372D40	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x372E1C	0x372E20	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x372ED8	0x372EDC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x372F9C	0x372FA0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373418	0x37341C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x37344C	0x373450	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x37346C	0x373470	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373490	0x373494	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3734A4	0x3734A8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373958	0x37395C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373978	0x37397C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x37399C	0x3739A0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3739B0	0x3739B4	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373D8C	0x373D90	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373DAC	0x373DB0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373DD0	0x373DD4	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x373DE4	0x373DE8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x374A04	0x374A08	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x374A4C	0x374A50	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x374A50	0x374A54	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x374AA0	0x374AA4	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3770BC	0x3770C0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3772CC	0x3772D0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3772EC	0x3772F0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3773D4	0x3773D8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377688	0x37768C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x37768C	0x377690	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377900	0x377904	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377908	0x37790C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377910	0x377914	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377920	0x377924	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377978	0x37797C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3779DC	0x3779E0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377B64	0x377B68	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377BC4	0x377BC8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377BD8	0x377BDC	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377CD4	0x377CD8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377E64	0x377E68	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377EA4	0x377EA8	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377ECC	0x377ED0	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377EFC	0x377F00	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377F34	0x377F38	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x377F58	0x377F5C	instrucao_sem_entrada_confirmada	Mnemônico e palavra na mesma posição da New World, com pelo menos uma palavra vizinha idêntica. Entrada independente segue em aberto.
+0x3782E1	0x3782E4	zeros	Bytes nulos entre registros ou ao final do módulo. Finalidade específica em aberto.
+0x3782E4	0x3782E8	constante	Palavra alinhada entre crédito e zeros, idêntica na New World. Leitor e significado em aberto.
+0x3782E8	0x3782EB	zeros	Bytes nulos entre registros ou ao final do módulo. Finalidade específica em aberto.

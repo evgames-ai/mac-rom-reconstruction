@@ -1,0 +1,172 @@
+start	end_exclusive	classification	evidence
+0x00AB3C	0x00AB40	instrucao_remontada	LEA em $00AB0E, rotina de conclusão fornecida a ADBOP em $00AB24
+0x00AB40	0x00AB42	instrucao_remontada	continuação de $00AB3C
+0x00AB42	0x00AB46	preenchimento	quatro bytes zero entre o RTS de $00AB40 e a rotina de serviço de $00AB46
+0x00AB46	0x00AB48	instrucao_remontada	LEA em $00A928 e $00AAB0, endereço instalado em campo de serviço ADB
+0x00AB48	0x00AB4C	instrucao_remontada	continuação de $00AB46
+0x00AB4C	0x00AB4E	instrucao_remontada	continuação de $00AB48
+0x00AB4E	0x00AB50	instrucao_remontada	continuação de $00AB4C
+0x00AB50	0x00AB52	instrucao_remontada	continuação de $00AB4E
+0x00AB52	0x00AB54	instrucao_remontada	continuação de $00AB50
+0x00AB54	0x00AB56	instrucao_remontada	continuação de $00AB52
+0x00AB56	0x00AB5A	instrucao_remontada	continuação de $00AB54
+0x00AB5A	0x00AB5C	instrucao_remontada	continuação de $00AB56
+0x00AB5C	0x00AB5E	trap_line_a	continuação de $00AB5A
+0x00AB5E	0x00AB60	instrucao_remontada	continuação de $00AB5C
+0x00AB60	0x00AB62	instrucao_remontada	continuação de $00AB5E
+0x00AB62	0x00AB64	instrucao_remontada	continuação de $00AB60
+0x00AB64	0x00AB66	instrucao_remontada	continuação de $00AB62
+0x00AB66	0x00AB6A	instrucao_remontada	continuação de $00AB64
+0x00AB6A	0x00AB6E	instrucao_remontada	continuação de $00AB66
+0x00AB6E	0x00AB70	instrucao_remontada	continuação de $00AB6A
+0x00AB70	0x00AB72	instrucao_remontada	continuação de $00AB6E
+0x00AB72	0x00AB76	instrucao_remontada	destino direto de $00AB6E
+0x00AB76	0x00AB7A	instrucao_remontada	continuação de $00AB72
+0x00AB7A	0x00AB7E	instrucao_remontada	continuação de $00AB76
+0x00AB7E	0x00AB82	instrucao_remontada	continuação de $00AB7A
+0x00AB82	0x00AB84	instrucao_remontada	continuação de $00AB7E
+0x00AB84	0x00AB86	instrucao_remontada	continuação de $00AB82
+0x00AB86	0x00AB88	instrucao_remontada	continuação de $00AB84
+0x00AB88	0x00AB8C	instrucao_remontada	continuação de $00AB86
+0x00AB8C	0x00AB8E	instrucao_remontada	continuação de $00AB88
+0x00AB8E	0x00AB92	instrucao_remontada	continuação de $00AB8C
+0x00AB92	0x00AB96	instrucao_remontada	continuação de $00AB8E
+0x00AB96	0x00AB98	instrucao_remontada	continuação de $00AB92
+0x00AB98	0x00AB9A	instrucao_remontada	continuação de $00AB96
+0x00AB9A	0x00AB9C	instrucao_remontada	continuação de $00AB98
+0x00AB9C	0x00AB9E	instrucao_remontada	continuação de $00AB9A
+0x00AB9E	0x00ABA2	instrucao_remontada	continuação de $00AB9C
+0x00ABA2	0x00ABA6	instrucao_remontada	continuação de $00AB9E
+0x00ABA6	0x00ABAA	instrucao_remontada	continuação de $00ABA2
+0x00ABAA	0x00ABAE	instrucao_remontada	continuação de $00ABA6
+0x00ABAE	0x00ABB0	instrucao_remontada	destino direto de $00AB8C
+0x00ABB0	0x00ABB2	instrucao_remontada	continuação de $00ABAE
+0x00ABB2	0x00ABB4	instrucao_remontada	continuação de $00ABB0
+0x00ABB4	0x00ABB6	instrucao_remontada	continuação de $00ABB2
+0x00ABB6	0x00ABB8	instrucao_remontada	continuação de $00ABB4
+0x00ABB8	0x00ABBC	instrucao_remontada	continuação de $00ABB6
+0x00ABBC	0x00ABBE	instrucao_remontada	continuação de $00ABB8
+0x00ABBE	0x00ABC2	instrucao_remontada	destino direto de $00ABB6
+0x00ABC2	0x00ABC6	instrucao_remontada	continuação de $00ABBE
+0x00ABC6	0x00ABCC	instrucao_remontada	continuação de $00ABC2
+0x00ABCC	0x00ABD2	instrucao_remontada	continuação de $00ABC6
+0x00ABD2	0x00ABD4	instrucao_remontada	continuação de $00ABCC
+0x00ABD4	0x00ABD6	instrucao_remontada	continuação de $00ABD2
+0x00ABD6	0x00ABDA	instrucao_remontada	continuação de $00ABD4
+0x00ABDA	0x00ABDC	instrucao_remontada	continuação de $00ABD6
+0x00ABDC	0x00ABE0	instrucao_remontada	continuação de $00ABDA
+0x00ABE0	0x00ABE4	instrucao_remontada	continuação de $00ABDC
+0x00ABE4	0x00ABE6	instrucao_remontada	continuação de $00ABE0
+0x00ABE6	0x00ABE8	instrucao_remontada	continuação de $00ABE4
+0x00ABE8	0x00ABEC	instrucao_remontada	continuação de $00ABE6
+0x00ABEC	0x00ABEE	instrucao_remontada	continuação de $00ABE8
+0x00ABEE	0x00ABF0	instrucao_remontada	continuação de $00ABEC
+0x00ABF0	0x00ABF4	instrucao_remontada	continuação de $00ABEE
+0x00ABF4	0x00ABF6	trap_line_a	continuação de $00ABF0
+0x00ABF6	0x00ABF8	instrucao_remontada	continuação de $00ABF4
+0x00ABF8	0x00ABFA	instrucao_remontada	continuação de $00ABF6
+0x00ABFA	0x00ABFC	instrucao_remontada	continuação de $00ABF8
+0x00ABFC	0x00ABFE	instrucao_remontada	destino direto de $00ABF8
+0x00ABFE	0x00AC00	instrucao_remontada	continuação de $00ABFC
+0x00AC00	0x00AC02	instrucao_remontada	destino direto de $00ABFA
+0x00AC02	0x00AC04	instrucao_remontada	continuação de $00AC00
+0x00AC04	0x00AC06	instrucao_remontada	continuação de $00AC02
+0x00AC06	0x00AC08	instrucao_remontada	continuação de $00AC04
+0x00AC08	0x00AC0A	instrucao_remontada	continuação de $00AC06
+0x00AC0A	0x00AC0C	instrucao_remontada	continuação de $00AC08
+0x00AC0C	0x00AC10	instrucao_remontada	continuação de $00AC0A
+0x00AC10	0x00AC14	instrucao_remontada	continuação de $00AC0C
+0x00AC14	0x00AC18	instrucao_remontada	continuação de $00AC10
+0x00AC18	0x00AC1C	instrucao_remontada	continuação de $00AC14
+0x00AC1C	0x00AC1E	instrucao_remontada	continuação de $00AC18
+0x00AC1E	0x00AC22	instrucao_remontada	continuação de $00AC1C
+0x00AC22	0x00AC24	instrucao_remontada	continuação de $00AC1E
+0x00AC24	0x00AC28	instrucao_remontada	continuação de $00AC22
+0x00AC28	0x00AC2A	trap_line_a	continuação de $00AC24
+0x00AC2A	0x00AC2C	instrucao_remontada	destino direto de $00AB48
+0x00AC2C	0x00AC30	instrucao_remontada	destino direto de $00AC0A
+0x00AC30	0x00AC34	instrucao_remontada	continuação de $00AC2C
+0x00AC34	0x00AC36	trap_line_a	continuação de $00AC30
+0x00AC36	0x00AC38	instrucao_remontada	continuação de $00AC34
+0x00AC38	0x00AC3A	instrucao_remontada	destino direto de $00AB9E
+0x00AC3A	0x00AC3C	instrucao_remontada	continuação de $00AC38
+0x00AC3C	0x00AC3E	instrucao_remontada	continuação de $00AC3A
+0x00AC3E	0x00AC40	instrucao_remontada	continuação de $00AC3C
+0x00AC40	0x00AC42	instrucao_remontada	continuação de $00AC3E
+0x00AC42	0x00AC46	instrucao_remontada	continuação de $00AC40
+0x00AC46	0x00AC48	instrucao_remontada	continuação de $00AC42
+0x00AC48	0x00AC4A	instrucao_remontada	destino direto de $00AC3A
+0x00AC4A	0x00AC4C	instrucao_remontada	continuação de $00AC48
+0x00AC4C	0x00AC4E	instrucao_remontada	continuação de $00AC4A
+0x00AC4E	0x00AC52	instrucao_remontada	continuação de $00AC4C
+0x00AC52	0x00AC56	instrucao_remontada	continuação de $00AC4E
+0x00AC56	0x00AC5A	instrucao_remontada	continuação de $00AC52
+0x00AC5A	0x00AC5C	instrucao_remontada	continuação de $00AC56
+0x00AC5C	0x00AC60	instrucao_remontada	continuação de $00AC5A
+0x00AC60	0x00AC62	instrucao_remontada	continuação de $00AC5C
+0x00AC62	0x00AC66	instrucao_remontada	continuação de $00AC60
+0x00AC66	0x00AC68	instrucao_remontada	continuação de $00AC62
+0x00AC68	0x00AC6C	instrucao_remontada	destino direto de $00AC60
+0x00AC6C	0x00AC70	instrucao_remontada	continuação de $00AC68
+0x00AC70	0x00AC72	instrucao_remontada	continuação de $00AC6C
+0x00AC72	0x00AC74	instrucao_remontada	continuação de $00AC70
+0x00AC74	0x00AC76	instrucao_remontada	continuação de $00AC72
+0x00AC76	0x00AC78	instrucao_remontada	continuação de $00AC74
+0x00AC78	0x00AC7A	instrucao_remontada	continuação de $00AC76
+0x00AC7A	0x00AC7E	instrucao_remontada	continuação de $00AC78
+0x00AC7E	0x00AC82	instrucao_remontada	continuação de $00AC7A
+0x00AC82	0x00AC84	instrucao_remontada	continuação de $00AC7E
+0x00AC84	0x00AC88	instrucao_remontada	destino direto de $00AC78
+0x00AC88	0x00AC8E	instrucao_remontada	continuação de $00AC84
+0x00AC8E	0x00AC90	instrucao_remontada	continuação de $00AC88
+0x00AC90	0x00AC92	instrucao_remontada	continuação de $00AC8E
+0x00AC92	0x00AC96	instrucao_remontada	continuação de $00AC90
+0x00AC96	0x00AC98	instrucao_remontada	continuação de $00AC92
+0x00AC98	0x00AC9A	instrucao_remontada	continuação de $00AC96
+0x00AC9A	0x00AC9C	instrucao_remontada	destino direto de $00AC96
+0x00AC9C	0x00ACA0	instrucao_remontada	continuação de $00AC9A
+0x00ACA0	0x00ACA2	instrucao_remontada	continuação de $00AC9C
+0x00ACA2	0x00ACA4	instrucao_remontada	continuação de $00ACA0
+0x00ACA4	0x00ACA6	instrucao_remontada	continuação de $00ACA2
+0x00ACA6	0x00ACA8	instrucao_remontada	continuação de $00ACA4
+0x00ACA8	0x00ACAA	instrucao_remontada	continuação de $00ACA6
+0x00ACAA	0x00ACAC	trap_line_a	continuação de $00ACA8
+0x00ACAC	0x00ACAE	instrucao_remontada	continuação de $00ACAA
+0x00ACAE	0x00ACB0	instrucao_remontada	continuação de $00ACAC
+0x00ACB0	0x00ACB2	instrucao_remontada	destino direto de $00AC72
+0x00ACB2	0x00ACB6	instrucao_remontada	continuação de $00ACB0
+0x00ACB6	0x00ACBA	instrucao_remontada	continuação de $00ACB2
+0x00ACBA	0x00ACBC	instrucao_remontada	destino direto de $00ACAC
+0x00ACBC	0x00ACC0	instrucao_remontada	continuação de $00ACBA
+0x00ACC0	0x00ACC2	instrucao_remontada	continuação de $00ACBC
+0x00ACC2	0x00ACC4	instrucao_remontada	PEA em $00AC68, rotina de conclusão fornecida a ADBOP em $00ACAA
+0x00ACC4	0x00ACC6	instrucao_remontada	continuação de $00ACC2
+0x00ACC6	0x00ACC8	instrucao_remontada	continuação de $00ACC4
+0x00ACC8	0x00ACCA	instrucao_remontada	continuação de $00ACC6
+0x00ACCA	0x00ACCC	instrucao_remontada	continuação de $00ACC8
+0x00ACCC	0x00ACCE	instrucao_remontada	continuação de $00ACCA
+0x00ACCE	0x00ACD0	instrucao_remontada	continuação de $00ACCC
+0x00ACD0	0x00ACD4	instrucao_remontada	destino direto de $00ACCC
+0x00ACD4	0x00ACD6	instrucao_remontada	continuação de $00ACD0
+0x00ACD6	0x00ACD8	instrucao_remontada	continuação de $00ACD4
+0x00ACD8	0x00ACDA	instrucao_remontada	destino direto de $00ACDC
+0x00ACDA	0x00ACDC	instrucao_remontada	continuação de $00ACD8
+0x00ACDC	0x00ACE0	instrucao_remontada	destino direto de $00ACD6
+0x00ACE0	0x00ACE2	instrucao_remontada	continuação de $00ACDC
+0x00ACE2	0x00ACE4	instrucao_remontada	destino direto de $00ACE8
+0x00ACE4	0x00ACE6	instrucao_remontada	continuação de $00ACE2
+0x00ACE6	0x00ACE8	instrucao_remontada	continuação de $00ACE4
+0x00ACE8	0x00ACEC	instrucao_remontada	destino direto de $00ACD4
+0x00ACEC	0x00ACEE	instrucao_remontada	continuação de $00ACE8
+0x00ACEE	0x00ACF2	instrucao_remontada	continuação de $00ACEC
+0x00ACF2	0x00ACF4	instrucao_remontada	continuação de $00ACEE
+0x00ACF4	0x00ACF6	instrucao_remontada	continuação de $00ACF2
+0x00ACF6	0x00ACFA	instrucao_remontada	continuação de $00ACF4
+0x00ACFA	0x00ACFC	trap_line_a	continuação de $00ACF6
+0x00ACFC	0x00ACFE	instrucao_remontada	continuação de $00ACFA
+0x00ACFE	0x00AD00	instrucao_remontada	continuação de $00ACFC
+0x00AD00	0x00AD04	instrucao_remontada	continuação de $00ACFE
+0x00AD04	0x00AD08	instrucao_remontada	destino direto de $00ACFC
+0x00AD08	0x00AD0A	instrucao_remontada	continuação de $00AD04
+0x00AD0A	0x00AD0E	instrucao_remontada	PEA em $00AC62 e $00ACEE, rotina de conclusão fornecida a ADBOP em $00ACAA/$00ACFA
+0x00AD0E	0x00AD10	instrucao_remontada	continuação de $00AD0A

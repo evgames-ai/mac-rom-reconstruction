@@ -1,0 +1,19 @@
+instruction	destination	decoded_operand	status
+0x059682	0x05968E	selector 0 via 0x05967E	destino já mapeado
+0x059684	0x059692	selector 1 via 0x05967E	novo destino
+0x059686	0x0596A6	selector 2 via 0x05967E	novo destino
+0x059688	0x0596BC	selector 3 via 0x05967E	novo destino
+0x05968A	0x0596CC	selector 4 via 0x05967E	novo destino
+0x05968C	0x0596E4	selector 5 via 0x05967E	novo destino
+0x0596A0	0x059E8E	bsr.w $59e8e	destino já mapeado
+0x0596A4	0x0596FA	bra.b $596fa	novo destino
+0x0596B6	0x05A02E	bsr.w $5a02e	destino já mapeado
+0x0596BA	0x0596FA	bra.b $596fa	novo destino
+0x0596C6	0x05A02E	bsr.w $5a02e	destino já mapeado
+0x0596CA	0x0596FA	bra.b $596fa	novo destino
+0x0596D6	0x0596FA	beq.b $596fa	novo destino
+0x0596DE	0x059E8E	bsr.w $59e8e	destino já mapeado
+0x0596E2	0x0596FA	bra.b $596fa	novo destino
+0x0596EE	0x0596FA	bne.b $596fa	novo destino
+0x0596F6	0x05A02E	bsr.w $5a02e	destino já mapeado
+0x059702	0x059668	bra.w $59668	destino já mapeado

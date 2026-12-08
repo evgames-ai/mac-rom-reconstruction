@@ -1,0 +1,63 @@
+start	end_exclusive	classification	evidence
+0x009856	0x00985A	instrucao_remontada	direct edge from 0x009870
+0x00985A	0x00985E	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x00985E	0x009862	instrucao_remontada	fallthrough from 0x00985a
+0x009862	0x009866	instrucao_remontada	fallthrough from 0x00985e
+0x009866	0x00986A	instrucao_remontada	fallthrough from 0x009862
+0x00986A	0x00986E	instrucao_remontada	fallthrough from 0x009866
+0x00986E	0x009870	instrucao_remontada	fallthrough from 0x00986a
+0x009870	0x009872	instrucao_remontada	fallthrough from 0x00986e
+0x009872	0x009876	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x009876	0x00987A	instrucao_remontada	fallthrough from 0x009872
+0x00987A	0x00987C	instrucao_remontada	fallthrough from 0x009876
+0x00987C	0x00987E	instrucao_remontada	fallthrough from 0x00987a
+0x00987E	0x009882	instrucao_remontada	fallthrough from 0x00987c
+0x009882	0x009884	instrucao_remontada	fallthrough from 0x00987e
+0x009884	0x009886	instrucao_remontada	fallthrough from 0x009882
+0x009886	0x00988A	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x00988A	0x00988E	instrucao_remontada	fallthrough from 0x009886
+0x00988E	0x009894	instrucao_remontada	fallthrough from 0x00988a
+0x009894	0x009896	instrucao_remontada	fallthrough from 0x00988e
+0x009896	0x009898	instrucao_remontada	fallthrough from 0x009894
+0x009898	0x00989C	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x00989C	0x0098A0	instrucao_remontada	fallthrough from 0x009898
+0x0098A0	0x0098A6	instrucao_remontada	fallthrough from 0x00989c
+0x0098A6	0x0098A8	instrucao_remontada	fallthrough from 0x0098a0
+0x0098A8	0x0098AA	instrucao_remontada	fallthrough from 0x0098a6
+0x0098AA	0x0098AE	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x0098AE	0x0098B2	instrucao_remontada	fallthrough from 0x0098aa
+0x0098B2	0x0098B8	instrucao_remontada	fallthrough from 0x0098ae
+0x0098B8	0x0098BA	instrucao_remontada	fallthrough from 0x0098b2
+0x0098BA	0x0098BC	instrucao_remontada	fallthrough from 0x0098b8
+0x0098BC	0x0098C0	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x0098C0	0x0098C4	instrucao_remontada	fallthrough from 0x0098bc
+0x0098C4	0x0098C8	instrucao_remontada	fallthrough from 0x0098c0
+0x0098C8	0x0098CC	instrucao_remontada	fallthrough from 0x0098c4
+0x0098CC	0x0098D0	instrucao_remontada	fallthrough from 0x0098c8
+0x0098D0	0x0098D2	instrucao_remontada	fallthrough from 0x0098cc
+0x0098D2	0x0098D4	instrucao_remontada	fallthrough from 0x0098d0
+0x0098D4	0x0098D6	instrucao_remontada	fallthrough from 0x0098d2
+0x0098D6	0x0098DA	instrucao_remontada	fallthrough from 0x0098d4
+0x0098DA	0x0098DE	instrucao_remontada	direct edge from 0x0098d2
+0x0098DE	0x0098E0	instrucao_remontada	fallthrough from 0x0098da
+0x0098E0	0x0098E4	instrucao_remontada	fallthrough from 0x0098de
+0x0098E4	0x0098E8	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x0098E8	0x0098EC	instrucao_remontada	fallthrough from 0x0098e4
+0x0098EC	0x0098EE	instrucao_remontada	fallthrough from 0x0098e8
+0x0098EE	0x0098F2	instrucao_remontada	fallthrough from 0x0098ec
+0x0098F2	0x0098F4	instrucao_remontada	fallthrough from 0x0098ee
+0x0098FA	0x0098FC	instrucao_remontada	fallthrough from 0x0098f4
+0x0098FC	0x0098FE	instrucao_remontada	fallthrough from 0x0098fa
+0x0098FE	0x009902	instrucao_remontada	fallthrough from 0x0098fc
+0x009902	0x009904	instrucao_remontada	fallthrough from 0x0098fe
+0x009904	0x009908	instrucao_remontada	fallthrough from 0x009902
+0x009908	0x00990C	instrucao_remontada	destino da tabela $009830, JMP em $009854
+0x00990C	0x009910	instrucao_remontada	fallthrough from 0x009908
+0x009910	0x009912	instrucao_remontada	fallthrough from 0x00990c
+0x009918	0x00991A	instrucao_remontada	fallthrough from 0x009912
+0x009920	0x009922	instrucao_remontada	fallthrough from 0x00991a
+0x009922	0x009926	instrucao_remontada	fallthrough from 0x009920
+0x009830	0x009840	tabela_de_despacho	CMP #8 em $009840 restringe D0; ADD em $00984E e ADD.A em $009850 leem oito offsets de CACHEPROC
+0x0098F4	0x0098FA	instrucao_remontada	Operando absoluto de 16 bits em $020B, largura explícita :w reproduz opcode
+0x009912	0x009918	instrucao_remontada	Operando absoluto de 16 bits em $020B, largura explícita :w reproduz opcode
+0x00991A	0x009920	instrucao_remontada	Operando absoluto de 16 bits em $020B, largura explícita :w reproduz opcode

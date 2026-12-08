@@ -1,0 +1,20 @@
+instruction	destination	decoded_operand	status
+0x006AD8	0x0093BA	selector power-service via prólogo e caminho comparados à G3 $006AD8; chamador direto em aberto	novo destino
+0x0093CA	0x009480	bne.w $9480	novo destino
+0x0093F2	0x0093F8	bmi.b $93f8	novo destino
+0x009406	0x009480	bmi.b $9480	novo destino
+0x009418	0x00946E	beq.w $946e	novo destino
+0x009424	0x00946E	beq.w $946e	novo destino
+0x009430	0x00946E	beq.w $946e	novo destino
+0x00943C	0x00946E	beq.w $946e	novo destino
+0x009448	0x009480	bne.b $9480	novo destino
+0x00945C	0x009482	selector deferred-callback via PEA em $00945C carrega callback passado à requisição do trap $A082 em $00946A	novo destino
+0x00946C	0x009480	bra.b $9480	novo destino
+0x009476	0x009444	beq.b $9444	novo destino
+0x00947E	0x009444	ble.b $9444	novo destino
+0x00948E	0x00949C	bne.b $949c	novo destino
+0x00949E	0x009346	bsr.w $9346	preservado
+0x0094AA	0x0094B8	bne.b $94b8	novo destino
+0x0094B2	0x00949C	bpl.b $949c	novo destino
+0x0094B6	0x0094C2	bra.b $94c2	novo destino
+0x0094C0	0x00949C	beq.b $949c	novo destino

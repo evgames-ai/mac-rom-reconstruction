@@ -1,0 +1,253 @@
+start	end_exclusive	classification	evidence
+0x360870	0x360880	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3608F0	0x360900	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360970	0x360980	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3609F0	0x360A00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360A70	0x360A80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360AF0	0x360B00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360B70	0x360B80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360BF0	0x360C00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360C5C	0x360C60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360CDC	0x360CE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360D5C	0x360D60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360DDC	0x360DE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360E5C	0x360E60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360EDC	0x360EE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360F5C	0x360F60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x360FDC	0x360FE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36175C	0x361760	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3617BC	0x3617C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36181C	0x361820	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36187C	0x361880	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3618DC	0x3618E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36193C	0x361940	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36199C	0x3619A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3619FC	0x361A00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361AB0	0x361AC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361B70	0x361B80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361C30	0x361C40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361CF0	0x361D00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361DB0	0x361DC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361E70	0x361E80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361F30	0x361F40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x361FF0	0x362000	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362034	0x362040	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3620B8	0x3620C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3620F8	0x362100	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362134	0x362140	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3621B8	0x3621C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3621F8	0x362200	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362234	0x362240	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3622B8	0x3622C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3622F8	0x362300	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362334	0x362340	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3623B8	0x3623C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3623F8	0x362400	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362434	0x362440	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3624B8	0x3624C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3624F8	0x362500	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362534	0x362540	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3625B8	0x3625C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3625F8	0x362600	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362634	0x362640	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3626B8	0x3626C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3626F8	0x362700	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362734	0x362740	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3627B8	0x3627C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3627F8	0x362800	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362838	0x362840	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362878	0x362880	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3628B8	0x3628C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3628F8	0x362900	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362938	0x362940	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362978	0x362980	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3629B8	0x3629C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3629F8	0x362A00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362E3C	0x362E40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362E7C	0x362E80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362EBC	0x362EC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362EFC	0x362F00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362F3C	0x362F40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362F7C	0x362F80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362FBC	0x362FC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x362FFC	0x363000	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36443C	0x364440	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36447C	0x364480	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3644BC	0x3644C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3644FC	0x364500	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36453C	0x364540	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36457C	0x364580	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3645BC	0x3645C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3645FC	0x364600	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364618	0x364620	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364638	0x364640	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364658	0x364660	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364678	0x364680	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364698	0x3646A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3646B8	0x3646C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3646D8	0x3646E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3646F8	0x364700	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36471C	0x364724	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36475C	0x364764	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36479C	0x3647A4	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3647DC	0x3647E4	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36481C	0x364824	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36485C	0x364864	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36489C	0x3648A4	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3648DC	0x3648E4	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364C3C	0x364C40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364C54	0x364C60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364C9C	0x364CA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364CFC	0x364D00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364D14	0x364D20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364D5C	0x364D60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364DBC	0x364DC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364DD4	0x364DE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364E1C	0x364E20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364E7C	0x364E80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364E94	0x364EA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364EDC	0x364EE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364F3C	0x364F40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364F54	0x364F60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364F9C	0x364FA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x364FFC	0x365000	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365014	0x365020	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36505C	0x365060	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3650BC	0x3650C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3650D4	0x3650E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36511C	0x365120	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36517C	0x365180	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365194	0x3651A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3651DC	0x3651E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36523C	0x365240	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365298	0x3652A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3652DC	0x3652E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365338	0x365340	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36537C	0x365380	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3653D8	0x3653E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36541C	0x365420	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365478	0x365480	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3654BC	0x3654C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365518	0x365520	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36555C	0x365560	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3655B8	0x3655C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3655FC	0x365600	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365658	0x365660	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36569C	0x3656A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3656F8	0x365700	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3658D8	0x3658E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3658F8	0x365900	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365918	0x365920	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365938	0x365940	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365958	0x365960	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365978	0x365980	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3659BC	0x3659C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3659D4	0x3659E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365A1C	0x365A20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365A34	0x365A40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365A7C	0x365A80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365A94	0x365AA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365ADC	0x365AE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365AF4	0x365B00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365B3C	0x365B40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365B54	0x365B60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365B9C	0x365BA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365BB4	0x365BC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365BFC	0x365C00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365C14	0x365C20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365C5C	0x365C60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x365C74	0x365C80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366EB8	0x366EC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366EF8	0x366F00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366F38	0x366F40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366F54	0x366F60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366FB8	0x366FC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x366FF8	0x367000	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x367038	0x367040	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x367054	0x367060	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36707C	0x367080	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36709C	0x3670A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3670B4	0x3670C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x367914	0x367918	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x3685C0	0x368600	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis máscaras de condições de 32 bits. ORI em 0x368584 estabelece o endereço e LWZX em 0x368598 lê a máscara; RLWNM seleciona o bit pelos flags.
+0x368E5C	0x368E60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368E7C	0x368E80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368E9C	0x368EA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368EBC	0x368EC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368EDC	0x368EE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368EFC	0x368F00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368F1C	0x368F20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x368F3C	0x368F40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36940C	0x369410	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36ACFC	0x36AD00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AD3C	0x36AD40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AD7C	0x36AD80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36ADBC	0x36ADC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36ADFC	0x36AE00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AE3C	0x36AE40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AE7C	0x36AE80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AEBC	0x36AEC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AEFC	0x36AF00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AF3C	0x36AF40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AF7C	0x36AF80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AFBC	0x36AFC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36AFFC	0x36B000	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B03C	0x36B040	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B07C	0x36B080	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B0BC	0x36B0C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B2FC	0x36B300	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B314	0x36B320	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B35C	0x36B360	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B3BC	0x36B3C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B3D4	0x36B3E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B41C	0x36B420	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B47C	0x36B480	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B494	0x36B4A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B4DC	0x36B4E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B53C	0x36B540	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B554	0x36B560	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B59C	0x36B5A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B5FC	0x36B600	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B614	0x36B620	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B65C	0x36B660	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B6BC	0x36B6C0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B6D4	0x36B6E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B71C	0x36B720	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B77C	0x36B780	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B794	0x36B7A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B7DC	0x36B7E0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B83C	0x36B840	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B854	0x36B860	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36B89C	0x36B8A0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BC98	0x36BCA0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BCB8	0x36BCC0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BCD8	0x36BCE0	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BCF8	0x36BD00	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BD18	0x36BD20	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BD38	0x36BD40	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BD58	0x36BD60	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36BD78	0x36BD80	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.
+0x36C920	0x36C924	zeros	Bytes idênticos na mesma faixa da New World. Bytes zero.
+0x36D7B0	0x36D7CA	tabela	Bytes idênticos na mesma faixa da New World. Vinte e seis offsets de registradores em relação a R31. Comparação com 25 em 0x36D788 e LBZX em 0x36D7A0; endereço calculado em 0x36D790.
+0x370BEC	0x370C0C	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis palavras de flags, indexadas em 0x370C10 e lidas por LHZX em 0x370C14, com base 0x370280.
+0x371038	0x371040	zeros	Bytes idênticos na mesma faixa da New World. Bytes preservados; entrada ou estrutura não comprovada.
+0x371040	0x371338	tabela	Bytes idênticos na mesma faixa da New World. Comprimentos e flags indexados por campos do opcode 68k e lidos por LBZX, como em 0x370E70, antes do incremento de R23 em 0x370E78.
+0x371E7C	0x371EFC	tabela	Bytes idênticos na mesma faixa da New World. Banco 0 em 0x372508; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x371EFC	0x371F7C	tabela	Bytes idênticos na mesma faixa da New World. Banco 1 em 0x3724A0; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x371F7C	0x371FFC	tabela	Bytes idênticos na mesma faixa da New World. Banco 2 em 0x3724C8; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x371FFC	0x37207C	tabela	Bytes idênticos na mesma faixa da New World. Banco 3 em 0x3724F0; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x37207C	0x3720FC	tabela	Bytes idênticos na mesma faixa da New World. Banco 4 em 0x3724B8; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x3720FC	0x37217C	tabela	Bytes idênticos na mesma faixa da New World. Banco 5 em 0x3724D8; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x37217C	0x3721FC	tabela	Bytes idênticos na mesma faixa da New World. Banco 6 em 0x3724F8; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x3721FC	0x37227C	tabela	Bytes idênticos na mesma faixa da New World. Banco 7 em 0x3724C0; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x37227C	0x3722FC	tabela	Bytes idênticos na mesma faixa da New World. Banco 8 em 0x3724E0; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x3722FC	0x37237C	tabela	Bytes idênticos na mesma faixa da New World. Banco 9 em 0x372500; LHZX em 0x3724A8 e soma com a base 0x371338 antes de MTCTR/BCTR.
+0x37237C	0x3724A0	tabela	Bytes idênticos na mesma faixa da New World. Palavra PowerPC usada como modelo pelo emissor. R7 aponta para 0x371338; LWZ em 0x3715C4 lê a primeira palavra pelo offset 0x1044.
+0x376DA8	0x376E48	tabela	Bytes idênticos na mesma faixa da New World. Palavra PowerPC copiada como modelo pelo emissor, com endereço derivado do descritor e leitura LWZU em 0x376D6C.
+0x376E48	0x376E88	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis registros de emissor, selecionados por LWZX em 0x376D54 a partir do ponteiro em 0x376D50. A meia palavra alta ajusta a base 0x371338 e a meia palavra baixa fornece a contagem ao CTR em 0x376D5C.
+0x377184	0x377228	tabela	Bytes idênticos na mesma faixa da New World. Palavra PowerPC copiada como modelo pelo emissor, com endereço derivado do descritor e leitura LWZU em 0x3770B8.
+0x377228	0x377268	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis registros de emissor, selecionados por LWZX em 0x377098 a partir do ponteiro em 0x37708C. Meia palavra alta ajusta a base 0x371338. Os dois bytes baixos fornecem a contagem e as flags.
+0x377268	0x3772A8	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis registros de emissor, selecionados por LWZX em 0x377098 a partir do ponteiro em 0x377094. Meia palavra alta ajusta a base 0x371338. Os dois bytes baixos fornecem a contagem e as flags.
+0x3773E4	0x377470	tabela	Bytes idênticos na mesma faixa da New World. Palavra PowerPC copiada como modelo pelo emissor, com endereço derivado do descritor e leitura LWZU em 0x3772E8.
+0x377470	0x3774B0	tabela	Bytes idênticos na mesma faixa da New World. Dezesseis registros de emissor, selecionados por LWZX em 0x3772C8 a partir do ponteiro em 0x3772C4. Meia palavra alta ajusta a base 0x371338. Os dois bytes baixos fornecem a contagem e as flags.
+0x3780FC	0x378100	preenchimento	Bytes idênticos na mesma faixa da New World. NOP PowerPC em intervalo sem entrada observada.

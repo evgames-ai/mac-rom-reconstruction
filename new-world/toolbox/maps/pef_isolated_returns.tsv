@@ -1,0 +1,3 @@
+section	start	end_exclusive	classification	evidence
+1e9500-0	0x1E9774	0x1E977C	instrucao_sem_entrada_confirmada	Par NOP e BLR alinhado entre ramo incondicional e bloco seguinte. Não há queda de fluxo pelo ramo anterior; entrada e função em aberto.
+1f1230-0	0x1F44BC	0x1F44C4	instrucao_sem_entrada_confirmada	Par NOP e BLR alinhado entre ramo incondicional e bloco seguinte. Não há queda de fluxo pelo ramo anterior; entrada e função em aberto.

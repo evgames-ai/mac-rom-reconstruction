@@ -1,0 +1,177 @@
+start	end_exclusive	classification	evidence
+0x0130AC	0x0130B0	instrucao_remontada	Vetor tipo 1 no primeiro registro das duas tabelas $009074 e $009110 do descritor $0081D2. Seus deslocamentos com base de tabela dão $0130AC.
+0x0130B0	0x0130B4	instrucao_remontada	Vetor tipo 1 no primeiro registro das duas tabelas $009074 e $009110 do descritor $0081D2. Seus deslocamentos com base de tabela dão $0130AC.
+0x0130B4	0x0130B6	instrucao_remontada	Vetor tipo 1 no primeiro registro das duas tabelas $009074 e $009110 do descritor $0081D2. Seus deslocamentos com base de tabela dão $0130AC.
+0x0130B6	0x0130B8	instrucao_remontada	Vetor tipo 1 no primeiro registro das duas tabelas $009074 e $009110 do descritor $0081D2. Seus deslocamentos com base de tabela dão $0130AC.
+0x0130B8	0x0130BA	instrucao_remontada	Vetor tipo 1 no primeiro registro das duas tabelas $009074 e $009110 do descritor $0081D2. Seus deslocamentos com base de tabela dão $0130AC.
+0x01330C	0x01330E	instrucao_remontada	JSR indexado por D6 em $0132F0 usa base $01330C. O offset 0 segue BRA $01330C e o offset 2 entra em $01330E.
+0x01330E	0x013314	instrucao_remontada	JSR indexado por D6 em $0132F0 usa base $01330C. O offset 0 segue BRA $01330C e o offset 2 entra em $01330E.
+0x013314	0x013318	instrucao_remontada	JSR indexado por D6 em $0132F0 usa base $01330C. O offset 0 segue BRA $01330C e o offset 2 entra em $01330E.
+0x013318	0x01331A	instrucao_remontada	JSR indexado por D6 em $0132F0 usa base $01330C. O offset 0 segue BRA $01330C e o offset 2 entra em $01330E.
+0x013328	0x01332E	instrucao_remontada	JSR indexado por D6 em $0132E4 usa base $013326. Offset 2 chega a $013328. A variante base segue BRA $013326.
+0x01332E	0x013330	instrucao_remontada	JSR indexado por D6 em $0132E4 usa base $013326. Offset 2 chega a $013328. A variante base segue BRA $013326.
+0x013688	0x013696	instrucao_sem_entrada_confirmada	Teste seguido por três desvios condicionais complementares para entradas $012C4C, $012C2E e $012C1A. Entrada externa deste seletor em aberto.
+0x013BA6	0x013BA8	instrucao_sem_entrada_confirmada	Sequência G3 $011EC2 e Quadra $0895C8, seguida de configuração do bloco em A0. RTS anterior isola o início.
+0x014052	0x014054	preenchimento	NOP entre JMP (A0) em $014050 e continuação de $014036 em $014054.
+0x0140E2	0x0140E4	zeros	Dois bytes nulos entre RTS e cabeçalho de tabela.
+0x0149C0	0x0149C6	dados_ou_codigo_indeterminado	MOVEQ/MOVE.W/BEQ formam sequência plausível, mas ficam após um RTS. Não foi localizado seletor, ramificação ou ponteiro de entrada. Bytes: 70 00 30 12 67 4e.
+0x014A50	0x014A52	dados_ou_codigo_indeterminado	Bytes compatíveis com MOVEQ #0,D0 entre dois RTS. Sem referência a esta possível entrada curta. Bytes: 70 00.
+0x014C46	0x014C52	zeros	Doze zeros após BRA.L $014C40 e antes de dados residuais em $014C52.
+0x014C52	0x014C68	dados_ou_codigo_indeterminado	Inclui $0024 e pares de valores $3035/$0190 e $3041/$01F8. Fica entre veneer de exceção e Hnfo. Não foi localizado acesso que estabeleça o layout. Bytes: 00 24 00 00 00 00 00 00 30 35 00 00 01 90 00 00 30 41 00 00 01 f8.
+0x0151D6	0x0151DC	dados_estruturados	Campo +$38 do Hnfo em $014CAC aponta para a lista. $010416 soma base e $01041A–$010430 grava os primeiros seis bytes em registradores do dispositivo.
+0x0151DC	0x0151E4	dados_ou_codigo_indeterminado	Seis consumidores conhecidos esgotam a parte nomeada. Ainda não foi demonstrado acesso aos oito bytes seguintes. Proximidade ao ícone e ao Hnfo não resolve o formato. Bytes: 10 58 10 10 22 1c 00 58.
+0x0151E4	0x0151F0	zeros	Doze zeros entre dados do Hnfo e código.
+0x0152F8	0x015300	tabela	Quatro offsets assinados relativos a DebugUtil_Offsets, já simbolizados. DebugUtil_Selectors define seletor máximo 3.
+0x01534A	0x015352	dados_ou_codigo_indeterminado	BTST e BEQ plausíveis após RTS. Nenhum ponteiro confirmado para o bloco no caminho DebugUtil documentado. Bytes: 08 38 00 00 0b 22 67 42.
+0x016D6E	0x016D70	instrucao_sem_entrada_confirmada	G3 $0148BE tem MOVE.W D7,D0 na mesma posição. BRA anterior salta diretamente ao epílogo.
+0x01BAF6	0x01BAF8	instrucao_sem_entrada_confirmada	G3 $019646 tem BRA.B idêntico após tabela indexada. Destino local reproduzido.
+0x01CFB6	0x01CFBA	instrucao_sem_entrada_confirmada	G3 $01AB06 tem BRA.W depois da mesma tabela. Não há evidência de seletor que entre neste ponto.
+0x01D24B	0x01D250	zeros	Alinhamento entre cadeia MixedModeGestalt e template copiado.
+0x01D250	0x01D254	dados_estruturados	Template de quatro bytes delimitado por PEA $01D17E e $01D17A. $01D130 aloca e copia pela diferença entre ponteiros.
+0x01D254	0x01D256	preenchimento	NOP no limite exclusivo do template de quatro bytes.
+0x01D256	0x01D260	zeros	Região nula separa dois templates.
+0x01D260	0x01D26E	dados_estruturados	Template de catorze bytes entre PEA $01D1BE e $01D1BA. Contém FE07, BNE, RTE, JMP absoluto com operando $41234567 e RTE. Copiado por $01D130–$01D158.
+0x01D26E	0x01D270	preenchimento	NOP no limite exclusivo do segundo template.
+0x01D7C2	0x01D7C6	instrucao_remontada	PEA $01D7B4 empilha continuação antes de transferir controle ao Slot Manager.
+0x01DA34	0x01DA38	instrucao_remontada	PEA $01DA26 empilha continuação antes de transferir controle ao Slot Manager.
+0x01DCCE	0x01DCD0	instrucao_remontada	PEA $01DCC0 empilha continuação do Slot Manager.
+0x01DF22	0x01DF26	instrucao_remontada	PEA $01DF14 empilha continuação do Slot Manager.
+0x01E550	0x01E552	instrucao_remontada	PEA $01E542 empilha continuação do Slot Manager.
+0x01EC4E	0x01EC52	instrucao_remontada	PEA $01EC40 empilha retorno ao código que recarrega A2 e o seletor de erro D0.
+0x01EC52	0x01EC56	instrucao_remontada	PEA $01EC40 empilha retorno ao código que recarrega A2 e o seletor de erro D0.
+0x01EDB0	0x01EDB4	instrucao_remontada	PEA $01EDA2 empilha esta continuação, que prepara novo retorno para o vetor Slot Manager +$A4.
+0x01F6C8	0x01F6CD	string_c	PEA em 0x01F4AA passa a cadeia ASCII terminada em NUL.
+0x01F6CD	0x01F6CE	zeros	Alinhamento após cadeia referenciada.
+0x020F6C	0x020F70	dados_ou_codigo_indeterminado	MOVEQ/RTS possíveis, entre dois blocos com terminações próprias. PEA/BSR comprovam a entrada $020F70 imediatamente depois, sem referência a $020F6C. Bytes: 70 00 4e 75.
+0x021B23	0x021B24	zeros	Alinhamento depois de NV e antes de MOVEA.L.
+0x021B24	0x021B28	instrucao_sem_entrada_confirmada	G3 $01714C confirma a sequência MOVEA.L junto à cadeia NV e ao ORI.L subsequente.
+0x021B28	0x021B2C	instrucao_sem_entrada_confirmada	G3 $01714C confirma a sequência MOVEA.L junto à cadeia NV e ao ORI.L subsequente.
+0x02585A	0x02585E	instrucao_remontada	PEA $0257F8 empilha endereço de limpeza e RTS.
+0x02585E	0x025860	instrucao_remontada	PEA $0257F8 empilha endereço de limpeza e RTS.
+0x0259AA	0x0259B0	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x0259B0	0x0259B2	instrucao_remontada	Ponteiro $0067C0, entrada +$160 da tabela de boot $2030.
+0x028030	0x028044	dados_estruturados	Primeiro template carregado em $027FEA e copiado por BlockMove $027FFA usando 20 bytes de $028044.
+0x028044	0x028048	dados_estruturados	Comprimento de 20 bytes dos dois templates, lido em $027FE4 e $028012/$028018/$028028.
+0x028048	0x02805C	dados_estruturados	Segundo template carregado em $027FF6 se o estado de +$8(A2) for $D2D7. BlockMove copia 20 bytes.
+0x029800	0x029804	instrucao_sem_entrada_confirmada	Padrão de thunk que empilha o ponteiro de memória baixa $0784 e executa RTS. BRA anterior contorna o trecho.
+0x029804	0x029806	instrucao_sem_entrada_confirmada	Padrão de thunk que empilha o ponteiro de memória baixa $0784 e executa RTS. BRA anterior contorna o trecho.
+0x029AF6	0x029AFA	dados_ou_codigo_indeterminado	CLR.W +$18(A0) plausível, seguido de BRA.W. O desvio anterior transfere para outra rotina, e não foi identificado acesso ao início deste fragmento. Bytes: 42 68 00 18.
+0x02A8C6	0x02A8CC	dados_ou_codigo_indeterminado	Padrão de thunk com $07AC e RTS, depois de outro RTS. Campo de memória baixa é legível, mas relação com uma tabela de entradas deste thunk permanece em aberto. Bytes: 2f 38 07 ac 4e 75.
+0x02A9F0	0x02A9F4	instrucao_sem_entrada_confirmada	G3 $025C94 tem thunk equivalente via memória baixa $07A4. BRA anterior contorna o trecho.
+0x02A9F4	0x02A9F6	instrucao_sem_entrada_confirmada	G3 $025C94 tem thunk equivalente via memória baixa $07A4. BRA anterior contorna o trecho.
+0x02AB08	0x02AB0E	instrucao_sem_entrada_confirmada	G3 $025DAC confirma BCLR no caminho alternativo. BRA anterior contorna o trecho.
+0x02B326	0x02B330	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x02B330	0x02B332	instrucao_remontada	LEA $02BAA6 materializa esta entrada, publicada em $03E2 por $02BAAA.
+0x02B4CC	0x02B4D0	instrucao_remontada	LEA $02B35E seleciona esta limpeza e retorno, alcançada via salto indireto.
+0x02B4D0	0x02B4D2	instrucao_remontada	LEA $02B35E seleciona esta limpeza e retorno, alcançada via salto indireto.
+0x02B67C	0x02B680	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x02B680	0x02B686	instrucao_remontada	Ponteiro $00690C, entrada +$2AC da tabela de boot $2030.
+0x02BBFC	0x02BC02	instrucao_remontada	LEA $02BBCC seleciona entrada de controle do bit 7 da memória baixa $0376.
+0x02BC02	0x02BC04	instrucao_remontada	LEA $02BBCC seleciona entrada de controle do bit 7 da memória baixa $0376.
+0x02BC36	0x02BC3A	instrucao_sem_entrada_confirmada	G3 $026D26 tem thunk equivalente via memória baixa $0724. RTS anterior.
+0x02BC3A	0x02BC3C	instrucao_sem_entrada_confirmada	G3 $026D26 tem thunk equivalente via memória baixa $0724. RTS anterior.
+0x02BCAA	0x02BCAE	instrucao_sem_entrada_confirmada	G3 $026D9A tem thunk equivalente via memória baixa $0728. BRA anterior contorna o trecho.
+0x02BCAE	0x02BCB0	instrucao_sem_entrada_confirmada	G3 $026D9A tem thunk equivalente via memória baixa $0728. BRA anterior contorna o trecho.
+0x02CB3E	0x02CB42	instrucao_remontada	Ponteiro $006864, entrada +$204 da tabela de boot $2030.
+0x02CB46	0x02CB4A	instrucao_remontada	PEA $02CB20 empilha destino que restaura registradores e retorna.
+0x02CB4A	0x02CB4C	instrucao_remontada	PEA $02CB20 empilha destino que restaura registradores e retorna.
+0x02D7AA	0x02D7AE	instrucao_sem_entrada_confirmada	G3 $02889A tem a mesma saída MOVE.W #-50 e BRA.B. BRA anterior contorna o trecho.
+0x02D7AE	0x02D7B0	instrucao_sem_entrada_confirmada	G3 $02889A tem a mesma saída MOVE.W #-50 e BRA.B. BRA anterior contorna o trecho.
+0x02DBEA	0x02DBEE	instrucao_sem_entrada_confirmada	G3 $028CDA repete a preparação e chamada relativa. RTS anterior.
+0x02DBEE	0x02DBF2	instrucao_sem_entrada_confirmada	G3 $028CDA repete a preparação e chamada relativa. RTS anterior.
+0x02F13A	0x02F13E	instrucao_remontada	PEA $02F110 empilha destino que restaura registradores e retorna.
+0x02F13E	0x02F140	instrucao_remontada	PEA $02F110 empilha destino que restaura registradores e retorna.
+0x030390	0x030394	instrucao_remontada	Ponteiro $006854, entrada +$1F4 da tabela de boot $2030.
+0x030940	0x030942	instrucao_remontada	Ponteiro $0066DC, entrada +$7C da tabela de boot $2030.
+0x03166E	0x03167E	dados_ou_codigo_indeterminado	Oito palavras de 16 bits entre dois RTS. O padrão é compatível com offsets negativos, mas não foi encontrado LEA, tabela-base ou seletor que demonstre o uso. Bytes: ef c8 f0 6e f2 b8 f2 e0 f3 ca f3 5a f5 e0 f4 68.
+0x031D7A	0x031D7C	instrucao_remontada	LEA $031AB8 publica este RTS em $021A por $031ABC.
+0x0321D0	0x0321D6	instrucao_remontada	LEA $031AC8 materializa entrada do thunk BRA.L para o manipulador compartilhado.
+0x032CCA	0x032CCC	trap_line_f	Queda do fluxo em $032CC8. FE0C/FE20 encaminham ao emulador com seletores carregados em D0.
+0x032CCC	0x032CCE	instrucao_remontada	Queda do fluxo em $032CC8. FE0C/FE20 encaminham ao emulador com seletores carregados em D0.
+0x032CCE	0x032CD0	trap_line_f	Queda do fluxo em $032CC8. FE0C/FE20 encaminham ao emulador com seletores carregados em D0.
+0x032CD0	0x032CD4	instrucao_remontada	Queda do fluxo em $032CC8. FE0C/FE20 encaminham ao emulador com seletores carregados em D0.
+0x032F30	0x032F32	trap_line_f	Queda de $032F2E. FE0A recebe seletor $13 e o resultado é copiado para D3.
+0x032F32	0x032F34	instrucao_remontada	Queda de $032F2E. FE0A recebe seletor $13 e o resultado é copiado para D3.
+0x032F48	0x032F4A	trap_line_f	Queda de $032F46. FE0A recebe seletor $13 e o resultado é copiado para D4.
+0x032F4A	0x032F4C	instrucao_remontada	Queda de $032F46. FE0A recebe seletor $13 e o resultado é copiado para D4.
+0x032F56	0x032F58	trap_line_f	Queda de $032F54. FE0A recebe seletor 8, em seguida LEA de endereço absoluto 1.
+0x032F58	0x032F5C	instrucao_remontada	Queda de $032F54. FE0A recebe seletor 8, em seguida LEA de endereço absoluto 1.
+0x032F5C	0x032F5E	instrucao_remontada	Queda de $032F54. FE0A recebe seletor 8, em seguida LEA de endereço absoluto 1.
+0x032F64	0x032F66	trap_line_f	Queda após seletor 7 em D0, trap FE0A.
+0x032F66	0x032F6A	instrucao_remontada	LEA absoluto curto começa em $032F66. O falso MOVE.B em $032F68 era a palavra de extensão $1000.
+0x032F7E	0x032F80	trap_line_f	Queda de $032F7C. FE0A recebe seletor 8, seguido de LEA de endereço absoluto 1 e MOVE.L.
+0x032F80	0x032F84	instrucao_remontada	Queda de $032F7C. FE0A recebe seletor 8, seguido de LEA de endereço absoluto 1 e MOVE.L.
+0x032F84	0x032F86	instrucao_remontada	Queda de $032F7C. FE0A recebe seletor 8, seguido de LEA de endereço absoluto 1 e MOVE.L.
+0x032F8C	0x032F8E	trap_line_f	Queda de $032F8A. FE0A recebe seletor 7. Restauração de registradores e SR seguida de RTS.
+0x032F8E	0x032F92	instrucao_remontada	Queda de $032F8A. FE0A recebe seletor 7. Restauração de registradores e SR seguida de RTS.
+0x032F92	0x032F94	instrucao_remontada	Queda de $032F8A. FE0A recebe seletor 7. Restauração de registradores e SR seguida de RTS.
+0x032F94	0x032F96	instrucao_remontada	Queda de $032F8A. FE0A recebe seletor 7. Restauração de registradores e SR seguida de RTS.
+0x032F96	0x032F98	instrucao_sem_entrada_confirmada	RTS em $032F96 após RTS em $032F94. Sem entrada confirmada.
+0x033842	0x033844	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x033844	0x033846	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x033846	0x033848	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x033848	0x03384C	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x03384C	0x03384E	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x03384E	0x033850	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x033850	0x033854	instrucao_sem_entrada_confirmada	G3 $035A12 e Quadra $01C4D0 confirmam o trecho de testes/negação e ramos a rotinas adjacentes.
+0x034356	0x034358	instrucao_sem_entrada_confirmada	A9C9 isolado após RTS com contexto G3 correspondente em $036526. Entrada externa em aberto.
+0x0359D6	0x0359D8	instrucao_sem_entrada_confirmada	RTS após JMP, idêntico no G3 $037BA6 e Quadra $0230FC. Entrada em aberto.
+0x035B5A	0x035B5E	instrucao_sem_entrada_confirmada	G3 $037D2A confirma o carregamento do processo e leitura de campo a seguir. BRA anterior contorna o trecho.
+0x03941A	0x039420	instrucao_sem_entrada_confirmada	G3 $03B5EA confirma parâmetro empilhado antes do trap A8FD. BRA anterior contorna o trecho.
+0x039F34	0x039F38	dados_estruturados	Marca ASCII jeff idêntica no G3 $03C0B4. Fica entre a tabela A0A4 e o código seguinte.
+0x03F33E	0x03F340	instrucao_sem_entrada_confirmada	G3 $041D5C confirma cálculo e alinhamento. BRA anterior contorna o trecho.
+0x03F340	0x03F344	instrucao_sem_entrada_confirmada	G3 $041D5C confirma cálculo e alinhamento. BRA anterior contorna o trecho.
+0x03F374	0x03F37E	dados_ou_codigo_indeterminado	A02C/JSR/A02C/RTS formam wrapper plausível. Não há entrada demonstrada após o RTS anterior. Bytes: a0 2c 4e ba ff 88 a0 2c 4e 75.
+0x03FB22	0x03FB26	instrucao_sem_entrada_confirmada	G3 $0452C2 confirma início de thunk da tabela $2018, seguido de slot +$68 e JMP.
+0x042722	0x042726	instrucao_sem_entrada_confirmada	G3 $047EB2 confirma início de thunk da tabela $2018, seguido de slot +$B0 e JMP.
+0x042BEC	0x042BF0	tabela	Último byte $042BEF é o limite do seletor lido por CMP.B em $042BD0. Três bytes superiores são zero.
+0x042FFA	0x042FFE	instrucao_sem_entrada_confirmada	G3 $04882A tem o mesmo thunk que carrega slot +$EC de $2018 antes de JMP.
+0x042FFE	0x043002	instrucao_sem_entrada_confirmada	G3 $04882A tem o mesmo thunk que carrega slot +$EC de $2018 antes de JMP.
+0x043002	0x043004	instrucao_sem_entrada_confirmada	G3 $04882A tem o mesmo thunk que carrega slot +$EC de $2018 antes de JMP.
+0x043004	0x043010	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x045854	0x045860	dados_textuais	Sete caracteres correspondem ao comprimento no byte baixo da palavra anterior. Marcador textual após RTS, também na G3 $04C444. Significado do byte alto e consumidor em aberto.
+0x049FAA	0x049FAC	string_c	PEA em 0x049F54 passa a cadeia ASCII terminada em NUL.
+0x049FBD	0x049FBE	zeros	Alinhamento entre cadeias terminadas em NUL.
+0x049FBE	0x049FC0	string_c	PEA em 0x049ED4 passa a cadeia ASCII terminada em NUL.
+0x04B2EE	0x04B2F0	string_c	PEA em 0x04B0A2 passa a cadeia ASCII terminada em NUL.
+0x04C166	0x04C16B	string_c	PEA em 0x04C02C passa a cadeia ASCII terminada em NUL.
+0x04C16B	0x04C16C	zeros	Alinhamento entre cadeias terminadas em NUL.
+0x04C16C	0x04C178	string_c	PEA em 0x04C004 passa a cadeia ASCII terminada em NUL.
+0x04C178	0x04C17C	string_c	PEA em 0x04C008 passa a cadeia ASCII terminada em NUL.
+0x04C17C	0x04C180	zeros	Alinhamento após cadeia referenciada.
+0x04C2FA	0x04C301	string_c	PEA em 0x04C1B2 passa a cadeia ASCII terminada em NUL.
+0x04C301	0x04C302	zeros	Alinhamento entre cadeias terminadas em NUL.
+0x04C302	0x04C30E	string_c	PEA em 0x04C1AE passa a cadeia ASCII terminada em NUL.
+0x04C30E	0x04C310	zeros	Alinhamento após cadeia referenciada.
+0x04C4A6	0x04C4AA	string_c	PEA em 0x04C486 passa a cadeia ASCII terminada em NUL.
+0x04C4AA	0x04C4B6	string_c	PEA em 0x04C482 passa a cadeia ASCII terminada em NUL.
+0x04C61C	0x04C620	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x04C620	0x04C624	instrucao_remontada	Ponteiro $007C58, entrada +$128 da tabela runtime $208C.
+0x04C6A4	0x04C6A8	instrucao_sem_entrada_confirmada	G3 $0538E4 confirma thunk que carrega slot +$128 de $208C. BRA anterior contorna o trecho.
+0x04C6A8	0x04C6AC	instrucao_sem_entrada_confirmada	G3 $0538E4 confirma thunk que carrega slot +$128 de $208C. BRA anterior contorna o trecho.
+0x04C6AC	0x04C6AE	instrucao_sem_entrada_confirmada	G3 $0538E4 confirma thunk que carrega slot +$128 de $208C. BRA anterior contorna o trecho.
+0x04C6AE	0x04C6B0	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x04CFBE	0x04CFC0	string_c	PEA em 0x04CF7E passa a cadeia ASCII terminada em NUL.
+0x04E606	0x04E608	string_c	PEA em 0x04E4C4 passa a cadeia ASCII terminada em NUL.
+0x04E68C	0x04E68E	trap_line_f	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E68E	0x04E690	instrucao_remontada	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E690	0x04E692	instrucao_remontada	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E692	0x04E694	trap_line_f	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E694	0x04E696	instrucao_remontada	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E696	0x04E698	trap_line_f	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04E698	0x04E69C	instrucao_remontada	Queda após $04E68A. FE0C/FE20 acessam a rotina do emulador antes de ler campo +$1A(A4).
+0x04FDE8	0x04FDF0	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x04FDF0	0x04FDF4	instrucao_remontada	LEA $0516E0 aponta para prólogo LINK.W.
+0x050496	0x050498	trap_line_f	Queda após $050494. FE20 e MOVE.L procedem ao teste $05049A.
+0x050498	0x05049A	instrucao_remontada	Queda após $050494. FE20 e MOVE.L procedem ao teste $05049A.
+0x051571	0x051572	zeros	Alinhamento entre cadeias terminadas em NUL.
+0x051572	0x05157E	string_c	PEA em 0x05134E passa a cadeia ASCII terminada em NUL.
+0x051E30	0x051E35	string_c	PEA em 0x051D44 passa a cadeia ASCII terminada em NUL.
+0x051E35	0x051E36	zeros	Alinhamento após cadeia referenciada.
+0x051E78	0x051E94	string_pascal	Prefixo de 27 bytes e texto de erro. PEA $051E5A/$051E70 passam endereço ao caminho de diálogo/diagnóstico.
+0x052088	0x05208C	instrucao_remontada	LEA $051E68 publica a entrada do wrapper para o slot +$1C da tabela $2034.
+0x05208C	0x052090	instrucao_remontada	LEA $051E68 publica a entrada do wrapper para o slot +$1C da tabela $2034.
+0x052090	0x052092	instrucao_remontada	LEA $051E68 publica a entrada do wrapper para o slot +$1C da tabela $2034.
+0x052092	0x0520A0	zeros	Preenchimento nulo adjacente a entradas confirmadas ou comparáveis.
+0x05402C	0x054030	instrucao_sem_entrada_confirmada	G3 $058DAC tem BRA.W após a mesma tabela. Seletor que atinge o BRA segue aberto.
+0x054566	0x05456A	instrucao_sem_entrada_confirmada	G3 $0592E6 tem a mesma leitura de campo antes de EXT.L. BRA anterior contorna o trecho.

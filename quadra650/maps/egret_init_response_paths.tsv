@@ -1,0 +1,37 @@
+start	end_exclusive	classification	evidence
+0x014BE2	0x014BE6	instrucao_remontada	Callback de resposta inicial instalado em $0147E8 e chamado indiretamente em $014AE0
+0x014BE6	0x014BEA	instrucao_remontada	Callback de resposta inicial instalado em $0147E8 e chamado indiretamente em $014AE0
+0x014BEA	0x014BEC	instrucao_remontada	Callback de resposta inicial instalado em $0147E8 e chamado indiretamente em $014AE0
+0x014BEC	0x014C42	tabela	Words indexadas por comando em $014B34–$014B3E; byte alto seleciona comprimento e tratamento especial em $014B40–$014B68. Limite lógico das entradas zero finais em aberto.
+0x014C62	0x014C66	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C66	0x014C68	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C68	0x014C6E	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C6E	0x014C70	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C70	0x014C72	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C72	0x014C76	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C76	0x014C7A	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C7A	0x014C7C	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C7C	0x014C7E	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C7E	0x014C84	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C84	0x014C86	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C86	0x014C88	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C88	0x014C8C	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C8C	0x014C90	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C90	0x014C92	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C92	0x014C94	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C94	0x014C96	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C96	0x014C9A	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014C9A	0x014CA0	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CA0	0x014CA4	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CA4	0x014CAA	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CAA	0x014CAC	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CAC	0x014CAE	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CAE	0x014CB0	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CB0	0x014CB2	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CB2	0x014CB8	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CB8	0x014CBA	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CBA	0x014CBE	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CBE	0x014CC2	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CC2	0x014CC4	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CC4	0x014CC6	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos
+0x014CC6	0x014CC8	instrucao_remontada	Continuação carregada em A5 em $014C5A; envia três comandos com retorno em A6 e consulta GETHARDWAREINFO entre segundo e terceiro comandos

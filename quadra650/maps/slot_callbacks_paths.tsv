@@ -1,0 +1,49 @@
+start	end_exclusive	classification	evidence
+0x08BEF0	0x08BEF4	instrucao_remontada	retorno empilhado em $08BEE2 antes de RTS
+0x08BEF4	0x08BEFC	instrucao_remontada	fallthrough from 0x08bef0
+0x08BEFC	0x08BEFE	instrucao_remontada	fallthrough from 0x08bef4
+0x08BEFE	0x08BF02	instrucao_remontada	retorno empilhado em $08BEF0 antes de RTS
+0x08BF02	0x08BF0A	instrucao_remontada	fallthrough from 0x08befe
+0x08BF0A	0x08BF0C	instrucao_remontada	fallthrough from 0x08bf02
+0x08BF0C	0x08BF10	instrucao_remontada	retorno empilhado em $08BEFE antes de RTS
+0x08BF10	0x08BF18	instrucao_remontada	fallthrough from 0x08bf0c
+0x08BF18	0x08BF1A	instrucao_remontada	fallthrough from 0x08bf10
+0x08BF1A	0x08BF20	instrucao_remontada	fallthrough from 0x08bf18
+0x08BF20	0x08BF22	instrucao_remontada	fallthrough from 0x08bf1a
+0x08BF22	0x08BF26	instrucao_remontada	fallthrough from 0x08bf20
+0x08BF26	0x08BF2A	instrucao_remontada	fallthrough from 0x08bf22
+0x08BF2A	0x08BF32	instrucao_remontada	fallthrough from 0x08bf26
+0x08BF32	0x08BF34	instrucao_remontada	fallthrough from 0x08bf2a
+0x08BF34	0x08BF36	instrucao_remontada	retorno empilhado em $08BF26 antes de RTS
+0x08BF36	0x08BF3A	instrucao_remontada	fallthrough from 0x08bf34
+0x08BF3A	0x08BF3C	instrucao_remontada	fallthrough from 0x08bf36
+0x08BF3C	0x08BF40	instrucao_remontada	fallthrough from 0x08bf3a
+0x08BF40	0x08BF46	instrucao_remontada	fallthrough from 0x08bf3c
+0x08BF46	0x08BF4A	instrucao_remontada	fallthrough from 0x08bf40
+0x08BF4A	0x08BF52	instrucao_remontada	fallthrough from 0x08bf46
+0x08BF52	0x08BF54	instrucao_remontada	fallthrough from 0x08bf4a
+0x08BF54	0x08BF58	instrucao_remontada	retorno empilhado em $08BF46 antes de RTS
+0x08BF92	0x08BF94	instrucao_remontada	retorno empilhado em $08BF84 antes de RTS
+0x08BF94	0x08BF98	instrucao_remontada	fallthrough from 0x08bf92
+0x08BF98	0x08BFA0	instrucao_remontada	fallthrough from 0x08bf94
+0x08BFA0	0x08BFA2	instrucao_remontada	fallthrough from 0x08bf98
+0x08BFA2	0x08BFA6	instrucao_remontada	retorno empilhado em $08BF94 antes de RTS
+0x08BFA6	0x08BFA8	instrucao_remontada	fallthrough from 0x08bfa2
+0x08BFA8	0x08BFAC	instrucao_remontada	fallthrough from 0x08bfa6
+0x08BFAC	0x08BFAE	instrucao_remontada	fallthrough from 0x08bfa8
+0x08BFAE	0x08BFB4	instrucao_remontada	fallthrough from 0x08bfac
+0x08BFB4	0x08BFB6	instrucao_remontada	fallthrough from 0x08bfae
+0x08BFB6	0x08BFB8	instrucao_remontada	fallthrough from 0x08bfb4
+0x08BFB8	0x08BFBA	trap_line_a	fallthrough from 0x08bfb6
+0x08BFBA	0x08BFBC	instrucao_remontada	fallthrough from 0x08bfb8
+0x08BFBC	0x08BFC0	instrucao_remontada	fallthrough from 0x08bfba
+0x08BFC0	0x08BFC8	instrucao_remontada	fallthrough from 0x08bfbc
+0x08BFC8	0x08BFCA	instrucao_remontada	fallthrough from 0x08bfc0
+0x08BFCA	0x08BFCC	instrucao_remontada	retorno empilhado em $08BFBC antes de RTS
+0x08BFCC	0x08BFD4	instrucao_remontada	direct edge from 0x08bf92
+0x08BFD4	0x08BFDA	instrucao_remontada	fallthrough from 0x08bfcc
+0x08BFDA	0x08BFE2	instrucao_remontada	fallthrough from 0x08bfd4
+0x08BFE2	0x08BFE4	instrucao_remontada	fallthrough from 0x08bfda
+0x08BFE4	0x08BFE8	instrucao_remontada	fallthrough from 0x08bfe2
+0x08BFE8	0x08BFEC	instrucao_remontada	fallthrough from 0x08bfe4
+0x08BFEC	0x08BFEE	instrucao_remontada	fallthrough from 0x08bfe8

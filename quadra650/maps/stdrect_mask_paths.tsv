@@ -1,0 +1,31 @@
+start	end_exclusive	classification	evidence
+0x02C180	0x02C186	instrucao_remontada	chamada de STDDEVLOOP pelo ponteiro $1AA0, vetor AB28
+0x02C190	0x02C192	instrucao_remontada	endereço do callback empilhado pelo PEA $02C17C
+0x02C192	0x02C194	instrucao_remontada	fallthrough from 0x02c190
+0x02C194	0x02C198	instrucao_remontada	fallthrough from 0x02c192
+0x02C198	0x02C19A	instrucao_remontada	fallthrough from 0x02c194
+0x02C19A	0x02C19C	instrucao_remontada	fallthrough from 0x02c198
+0x02C19C	0x02C19E	instrucao_remontada	fallthrough from 0x02c19a
+0x02C19E	0x02C1A0	instrucao_remontada	fallthrough from 0x02c19c
+0x02C1A0	0x02C1A4	instrucao_remontada	endereço do callback empilhado pelo PEA $02C178
+0x02C1A4	0x02C1A6	instrucao_remontada	fallthrough from 0x02c1a0
+0x02C1A6	0x02C1A8	instrucao_remontada	fallthrough from 0x02c1a4
+0x02C1A8	0x02C1AC	instrucao_remontada	fallthrough from 0x02c1a6
+0x02C1AC	0x02C1AE	instrucao_remontada	fallthrough from 0x02c1a8
+0x02C1AE	0x02C1B2	instrucao_remontada	fallthrough from 0x02c1ac
+0x02C1B2	0x02C1B6	instrucao_remontada	fallthrough from 0x02c1ae
+0x02C1B6	0x02C1BA	instrucao_remontada	fallthrough from 0x02c1b2
+0x02C1BA	0x02C1BE	instrucao_remontada	fallthrough from 0x02c1b6
+0x02C1BE	0x02C1C2	instrucao_remontada	fallthrough from 0x02c1ba
+0x02C1C2	0x02C1C6	instrucao_remontada	fallthrough from 0x02c1be
+0x02C1C6	0x02C1C8	instrucao_remontada	fallthrough from 0x02c1c2
+0x02C1C8	0x02C1CE	instrucao_remontada	direct edge from 0x02c1a6
+0x02C1CE	0x02C1D2	instrucao_remontada	fallthrough from 0x02c1c8
+0x02C1D2	0x02C1D4	instrucao_remontada	fallthrough from 0x02c1ce
+0x02C1D4	0x02C1D8	zeros	zeros após RTS
+0x02EC1A	0x02EC3A	tabela	RIGHTMASK: leitura de word em $02EC08, índice limitado a 0..15
+0x02EC3A	0x02EC5A	tabela	LEFTMASK: leitura de word em $02EBFC, índice limitado a 0..15
+0x02EC5A	0x02EC7A	tabela	BITMASK: leitura de word em $02EC14, índice limitado a 0..15
+0x02EC7A	0x02EC80	zeros	zeros entre MASKTAB e ARITHMODE
+0x02EC80	0x02EC88	tabela	oito bytes de modos lidos em $028260 e $02ECDC com índice 0..7
+0x02EC88	0x02EC90	zeros	zeros entre ARITHMODE e COLORMAP

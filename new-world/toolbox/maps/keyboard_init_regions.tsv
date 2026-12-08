@@ -1,0 +1,6 @@
+start	end_exclusive	classification	evidence
+0x0321CA	0x0321D0	padding	seis zeros depois do RTS em $0321C8
+0x0321D6	0x0321E0	padding	dez zeros antes da entrada alinhada do bloco INIT
+0x0321E2	0x0321EE	estrutura	cabeçalho com tag INIT, pulado pelo BRA em $0321E0; leituras PC-relativas em $0321F4 e $032226
+0x03225E	0x03229E	tabela	permutação dos 64 valores de 0 a 63; LEA em $03220C e leitura indexada em $032210 após CMP em $0321EE
+0x03229E	0x0322A0	padding	dois zeros após a tabela, antes da entrada RemTime

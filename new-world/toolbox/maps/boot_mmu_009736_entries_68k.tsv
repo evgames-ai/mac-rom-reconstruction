@@ -1,0 +1,4 @@
+new_world_entry	table_entry	evidence
+0x009736	0x009736	selector state-save via MOVEC save sequence, SR and MOVEM frame matched by restore; exact G3 at 0x006E42
+0x0097C2	0x0097C2	selector state-restore via MOVEM and MOVEC restore until RTS; exact G3 at 0x006ECE
+0x009806	0x009806	selector next-routine via stack save and state use follows prior RTS; exact G3 at 0x006F12

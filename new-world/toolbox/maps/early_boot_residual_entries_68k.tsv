@@ -1,0 +1,729 @@
+new_world_entry	table_entry	evidence
+0x000A36	0x000A34	continuação de bge.b $a42
+0x000A4C	0x000A4A	continuação de bge.b $a5a
+0x000A5E	0x000A5A	continuação de subi.w #$20, d3
+0x000AA2	0x000A2A	desvio direto bmi.w $aa2
+0x000AAE	0x000AA6	desvio direto beq.b $aae
+0x000AAE	0x000AA8	continuação de move.l $60(a0), $c00.w
+0x000ABC	0x000AB2	desvio direto beq.b $abc
+0x000AC4	0x000AC2	continuação de bne.b $adc
+0x000AD0	0x000AC8	desvio direto bne.b $ad0
+0x000AD0	0x000ACA	continuação de move.l $c08.w, $c04.w
+0x000B1C	0x000B1A	continuação de bne.b $b44
+0x000BA6	0x000BA2	continuação de adda.w #$1a, a7
+0x000BAE	0x000BAC	continuação de beq.b $bca
+0x000BD8	0x000BD4	continuação de lea.l $32(a7), a7
+0x000BE6	0x000BDE	desvio direto beq.b $be6
+0x000BE6	0x000BE0	continuação de bsr.l $1dc0
+0x000BF8	0x000BF6	continuação de moveq #$1, d3
+0x000C00	0x000BFE	continuação de bne.b $c10
+0x000C1E	0x000C1C	continuação de trap 0xA9A0
+0x000CD2	0x000CD0	continuação de trap 0xA89E
+0x000CDA	0x000CD8	continuação de bne.b $cec
+0x000D0C	0x000D0A	continuação de movea.l a7, a0
+0x000D84	0x000D82	continuação de trap 0xA06E
+0x000FB2	0x000D28	endereço inscrito em $1FB8 e campo +12(A3)
+0x000FB2	0x000F2E	endereço inscrito em $1FB8 e no vetor $000C
+0x00114A	0x001148	continuação de clr.w -(a7)
+0x0011BE	0x0011BC	continuação de clr.w (a0)+
+0x001216	0x0001E4	desvio direto bsr.w $1216
+0x001264	0x00125E	continuação de move.w $6(a1), $26(a0)
+0x0012D2	0x0012D0	continuação de trap 0xA000
+0x00141C	0x001418	continuação de movea.l $8(a6), a4
+0x001658	0x001718	desvio direto beq.w $1658
+0x0017A4	0x0017A2	continuação de move.b d0, -(a7)
+0x0018E2	0x0018E0	continuação de moveq #$3f, d0
+0x0018F6	0x0018E8	desvio direto bra.b $18f6
+0x0018F6	0x0018F4	continuação de addq.l #$1, d7
+0x0018FC	0x0018FA	continuação de bcs.b $18ea
+0x00191C	0x00191A	continuação de moveq #$0, d0
+0x001956	0x001954	continuação de move.b d0, -(a7)
+0x0019A4	0x0019A2	continuação de move.b d0, -(a7)
+0x001A20	0x001A1C	continuação de jsr $1b10(pc)
+0x001B4C	0x001B48	continuação de move.l $2400.w, d0
+0x001B6E	0x001B6C	continuação de addq.l #$3, d0
+0x001CB0	0x001CAC	continuação de movea.l $c(a6), a4
+0x001CF0	0x001CEE	continuação de bne.b $1cf8
+0x001CF6	0x001CF4	continuação de bne.b $1cf8
+0x001D26	0x001D24	continuação de clr.b d7
+0x001F4C	0x001F48	continuação de move.l d0, -$8(a6)
+0x0021BA	0x0021B8	continuação de beq.b $21c4
+0x0023EA	0x0023DE	desvio direto beq.b $23ea
+0x0023EA	0x0023E8	continuação de move.w d0, sr
+0x002404	0x002402	continuação de movea.l a0, a1
+0x00240A	0x002408	continuação de trap 0xA02E
+0x002484	0x002482	continuação de beq.b $2476
+0x002524	0x002520	continuação de movem.l (a7)+, d0-d2/a0-a1
+0x00252A	0x002528	continuação de trap 0xABFF
+0x002904	0x002900	continuação de movea.l $a(a7), a0
+0x00290C	0x00290A	continuação de beq.b $2914
+0x002918	0x002914	continuação de movem.l (a7)+, a0-a1
+0x002922	0x00291E	continuação de movem.l a0-a1, -(a7)
+0x002930	0x00292C	continuação de move.b #$10, (a1)
+0x00299A	0x002A1C	desvio direto beq.w $299a
+0x0029EA	0x0029E0	desvio direto bne.b $29ea
+0x002AB8	0x002AB4	continuação de move.b d0, $c2f.w
+0x002B72	0x002990	desvio direto bsr.w $2b72
+0x002BEC	0x002BE8	continuação de movem.l d0-d3/a0-a2, -(a7)
+0x002C28	0x002994	desvio direto bsr.w $2c28
+0x002C28	0x002A06	desvio direto bsr.w $2c28
+0x002CEA	0x002CE6	continuação de move.w $b0e.w, d0
+0x002D7E	0x002D7A	continuação de move.w $b0e.w, d0
+0x002D8A	0x002D88	continuação de bne.b $2d8e
+0x002DAE	0x002DAA	continuação de move.w $4(a0), d0
+0x002E5E	0x002A0A	desvio direto bsr.w $2e5e
+0x002E7C	0x002E74	continuação de addi.l #$3c, -$56(a4)
+0x002E86	0x002E80	desvio direto beq.b $2e86
+0x002E86	0x002E82	continuação de move.b #$3, d6
+0x002F18	0x002F14	continuação de lea.l $1c(a7), a7
+0x0033F8	0x0033E2	seletor 0 da tabela 0x0033E8 via desvio indireto
+0x003400	0x0033E2	seletor 2 da tabela 0x0033E8 via desvio indireto
+0x003408	0x0033E2	seletor 1 da tabela 0x0033E8 via desvio indireto
+0x00341E	0x0033E2	seletor 3 da tabela 0x0033E8 via desvio indireto
+0x003456	0x003454	continuação de trap 0xA07F
+0x003468	0x003466	continuação de trap 0xA07F
+0x00347A	0x003478	continuação de trap 0xA07F
+0x003486	0x0033E2	seletor 7 da tabela 0x0033E8 via desvio indireto
+0x00348C	0x00348A	continuação de trap 0xA07F
+0x0035C4	0x0035C2	continuação de move.l d7, d6
+0x0036F2	0x0036F0	continuação de moveq #$0, d0
+0x0036FC	0x0036F6	continuação de move.b #$3, -$ac(a6)
+0x003782	0x00377C	desvio direto bne.b $3782
+0x003782	0x003780	continuação de bgt.b $3784
+0x003800	0x0037FE	continuação de beq.b $3802
+0x00381C	0x003818	continuação de movea.l $8(a6), a4
+0x003822	0x00381E	continuação de move.l d0, -$568(a6)
+0x003864	0x003862	continuação de move.w d0, d6
+0x0038EC	0x003982	desvio direto beq.w $38ec
+0x00399A	0x003998	continuação de beq.b $399e
+0x003A60	0x003A5E	continuação de move.b d1, d0
+0x003C30	0x003C2C	continuação de movea.l $10(a6), a0
+0x003C50	0x003C4C	continuação de movea.l $c(a6), a3
+0x003CA8	0x003CA4	continuação de pea.l -$10(a6)
+0x003CC8	0x003CC6	continuação de beq.b $3d0e
+0x003CDA	0x003CD8	continuação de beq.b $3d3a
+0x003D20	0x003D1C	continuação de pea.l -$8(a6)
+0x003D90	0x003E94	desvio direto beq.w $3d90
+0x003DBE	0x003DBA	continuação de pea.l -$16(a6)
+0x003DE4	0x003DE2	continuação de move.l a4, -(a7)
+0x003E1A	0x003E16	continuação de pea.l -$16(a6)
+0x003E40	0x003E3E	continuação de move.l a4, -(a7)
+0x003FDE	0x003FDC	continuação de move.l d0, -(a7)
+0x004088	0x004084	continuação de move.l $8(a6), d7
+0x004114	0x004112	continuação de move.w d1, d0
+0x00412E	0x00412C	continuação de move.w d1, d0
+0x004148	0x004146	continuação de move.w d1, d0
+0x00422A	0x004226	continuação de movea.l $14(a6), a0
+0x00429C	0x00429A	continuação de beq.b $42a0
+0x0042C4	0x0042C0	continuação de pea.l -$4(a6)
+0x0042DC	0x0042DA	continuação de move.l a3, -(a7)
+0x00434C	0x004348	continuação de pea.l -$30(a6)
+0x004420	0x0043F8	desvio direto beq.b $4420
+0x004420	0x00441C	continuação de bne.w $44c4
+0x004446	0x004442	continuação de pea.l -$10(a6)
+0x00446C	0x00446A	continuação de move.l a4, -(a7)
+0x004512	0x004510	continuação de bne.b $4524
+0x0045A2	0x00459E	continuação de movea.l $10(a6), a0
+0x0045E2	0x0045DA	desvio direto bra.b $45e2
+0x0045E2	0x0045E0	continuação de clr.b (a0)
+0x00463E	0x00463C	continuação de move.w d7, d0
+0x00465A	0x00461A	desvio direto bra.b $465a
+0x00465A	0x004652	desvio direto bra.b $465a
+0x00465A	0x004658	continuação de move.l d6, (a0)
+0x00468C	0x00468A	continuação de move.w d7, d0
+0x00469C	0x00469A	continuação de beq.b $469e
+0x0047B2	0x00476C	desvio direto bcc.b $47b2
+0x004804	0x004800	continuação de move.w $e(a6), d6
+0x004920	0x00491E	continuação de bne.b $4988
+0x004928	0x004926	continuação de beq.b $4930
+0x004A12	0x004A0E	continuação de jsr $36a0(pc)
+0x004A2E	0x004A2C	continuação de trap 0xA089
+0x004BC2	0x004BC0	continuação de move.l d4, d0
+0x004BD4	0x004BD2	continuação de add.l d4, d0
+0x004C38	0x004C32	continuação de move.w #$ac, -$aa(a6)
+0x004C48	0x004C46	continuação de trap 0xA089
+0x004DC6	0x004DC4	continuação de move.l d4, d0
+0x004E20	0x004E1E	continuação de move.l d1, d5
+0x004E3E	0x004E3C	continuação de move.l a2, d0
+0x004E46	0x004E44	continuação de move.l a2, d1
+0x004FB2	0x004FB0	continuação de move.l a0, d7
+0x004FFC	0x004FF8	continuação de move.w $b0e.w, d0
+0x005006	0x004F94	desvio direto bsr.w $5006
+0x0053A8	0x0053A4	continuação de subi.w #$16, d0
+0x0053CC	0x0053CA	continuação de lsr.l #$2, d3
+0x0053EC	0x0053E2	LEA em FP seguido de BRA, retorno indireto do auxiliar
+0x00542E	0x00542A	continuação de mulu.w #$3, d5
+0x00545A	0x005456	continuação de dbra d4, $5424
+0x0055C2	0x0055BE	continuação de clr.b $bff.w
+0x005600	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005602	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005604	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005606	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005608	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x00560A	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x00560C	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x00560E	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005610	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x005612	0x00557A	um dos dez stubs BSR publicado diretamente no VBR
+0x00561A	0x00559C	entrada inscrita no vetor VBR depois dos seis vetores comuns
+0x00561A	0x005618	continuação de bsr.b $55d0
+0x0056DE	0x0056DC	continuação de move.l a1, -(a7)
+0x0057F0	0x0057EE	continuação de addq.w #$2, a0
+0x005834	0x005832	continuação de move.l d0, -(a7)
+0x005880	0x00587E	continuação de move.w d0, (a0)
+0x00589C	0x005898	continuação de move.w d0, $2(a0)
+0x0058AE	0x0058AC	continuação de bsr.b $58c4
+0x005A62	0x005A60	continuação de bne.b $5a5a
+0x005A74	0x005A72	continuação de blt.b $5a78
+0x005AF4	0x005AF2	continuação de bne.b $5ad6
+0x005B54	0x005B50	continuação de bsr.w $5c5e
+0x005C24	0x005C10	desvio direto beq.b $5c24
+0x005CC8	0x005CC6	continuação de moveq #$8, d5
+0x005CC8	0x005CD2	desvio direto bne.b $5cc8
+0x00848E	0x00848C	continuação de moveq #$6, d0
+0x0084A0	0x00849A	continuação de ori.l #$4e71207c, d0
+0x0087EE	0x0087EC	continuação de moveq #$9, d0
+0x0087F6	0x0087F4	continuação de moveq #$9, d0
+0x008872	0x00886E	continuação de lea.l $e(a7), a7
+0x008890	0x00888E	continuação de adda.l (a2), a2
+0x008898	0x008894	continuação de move.l $38(a2), d1
+0x0088DC	0x0088DA	continuação de adda.l (a2), a2
+0x0088E4	0x0088E0	continuação de move.l $38(a2), d1
+0x00891A	0x008916	continuação de move.b #$2, (a1)
+0x0089EC	0x0089E8	continuação de lea.l $e(a7), a7
+0x008A12	0x008A0E	continuação de move.l $38(a2), d1
+0x008A60	0x008A5C	continuação de move.l $38(a2), d1
+0x008A96	0x008A92	continuação de move.b #$2, (a1)
+0x008B66	0x008B62	continuação de move.l $38(a1), d2
+0x008B6C	0x008B6A	continuação de bne.b $8b78
+0x008B72	0x008B70	continuação de beq.b $8b86
+0x008B78	0x008B6A	desvio direto bne.b $8b78
+0x008B7E	0x008B7C	continuação de beq.b $8b86
+0x008BC0	0x008BBC	continuação de move.l $38(a1), d2
+0x008BC6	0x008BC4	continuação de bne.b $8bd6
+0x008BD0	0x008BCE	continuação de beq.b $8be4
+0x008BD6	0x008BC4	desvio direto bne.b $8bd6
+0x008BDC	0x008BDA	continuação de beq.b $8be4
+0x008C22	0x008C1E	continuação de move.l $38(a0), d2
+0x008C28	0x008C26	continuação de beq.b $8c2c
+0x008C2C	0x008C26	desvio direto beq.b $8c2c
+0x008C32	0x008C30	continuação de beq.b $8c42
+0x008C3E	0x008C3C	continuação de beq.b $8c42
+0x008EF0	0x008EEC	continuação de lea.l $c(a7), a7
+0x008EF6	0x008EF4	continuação de bne.b $8efe
+0x008EFE	0x008EF4	desvio direto bne.b $8efe
+0x008FC8	0x008FC4	continuação de movea.l $d18.w, a2
+0x008FF4	0x008FF0	continuação de movem.l (a7)+, d0/a0-a2
+0x009192	0x009190	continuação de trap 0xA08A
+0x0091A2	0x00919E	continuação de clr.l $b2(a2)
+0x0091EC	0x0091EA	continuação de trap 0xA08A
+0x0091F4	0x0091F2	continuação de beq.b $9208
+0x009204	0x009200	continuação de clr.l $b2(a2)
+0x009214	0x009212	continuação de beq.b $921c
+0x009242	0x009240	continuação de moveq #$1, d0
+0x00924C	0x00924A	continuação de trap 0xA08A
+0x009254	0x009248	desvio direto bne.b $9254
+0x009254	0x009252	continuação de beq.b $9268
+0x009264	0x009260	continuação de clr.l $b2(a2)
+0x009282	0x009280	continuação de bne.b $92a8
+0x0092A4	0x0092A2	continuação de bge.b $92ae
+0x0092CA	0x0092C8	continuação de bne.b $92f0
+0x0092EC	0x0092EA	continuação de bge.b $92f6
+0x0092FC	0x0092FA	continuação de beq.b $9310
+0x00930A	0x009304	continuação de move.l #$8c000002, d0
+0x009346	0x00949E	desvio direto bsr.w $9346
+0x009360	0x00935C	continuação de move.l $4.w, -(a7)
+0x009368	0x009366	continuação de beq.b $9370
+0x009370	0x009366	desvio direto beq.b $9370
+0x009370	0x009390	desvio direto dbne d1, $9370
+0x00937E	0x009378	continuação de move.l #$4c000002, d0
+0x009394	0x009390	continuação de dbne d1, $9370
+0x00939C	0x00939A	continuação de beq.b $93a4
+0x00950A	0x009506	continuação de lea.l $c(a7), a7
+0x009510	0x00950E	continuação de bne.b $951a
+0x00951A	0x00950E	desvio direto bne.b $951a
+0x009522	0x009520	continuação de beq.b $9532
+0x00952A	0x009528	continuação de bne.b $9558
+0x009532	0x009520	desvio direto beq.b $9532
+0x009532	0x009530	continuação de bne.b $9558
+0x00953C	0x009538	continuação de move.b $54(a2), -(a7)
+0x009546	0x009544	continuação de trap 0xA08A
+0x00954C	0x00954A	continuação de beq.b $9552
+0x009644	0x009642	continuação de beq.b $967a
+0x00964C	0x00964A	continuação de bne.b $967a
+0x009654	0x009652	continuação de beq.b $965c
+0x009682	0x00967E	continuação de movem.l d0-d3/a0-a2, -(a7)
+0x0096D6	0x0096D2	continuação de pea.l -$8(a6)
+0x009752	0x00974E	continuação de movec d0, cacr
+0x009790	0x00978E	continuação de beq.b $979a
+0x0097EE	0x0097EA	continuação de movec a6, isp
+0x00980C	0x009808	continuação de movea.l $d18.w, a2
+0x009820	0x00981E	continuação de movea.l (a7)+, a0
+0x009848	0x009844	continuação de movem.w d0-d6, -(a7)
+0x009870	0x00986C	continuação de movem.w d0-d6, -(a7)
+0x0098BC	0x00988C	desvio direto bne.b $98bc
+0x0098BC	0x0098BA	continuação de movea.l d2, a1
+0x0098CE	0x0098C8	continuação de adda.l #$16400, a2
+0x0098EC	0x0098EA	continuação de beq.b $98f4
+0x0098F4	0x0098EA	desvio direto beq.b $98f4
+0x009904	0x009900	continuação de movec d0, cacr
+0x009938	0x009932	continuação de movem.l d0-d7/a3-a6, $1a0(a2)
+0x009998	0x009990	continuação de move.l #$53415241, $112(a2)
+0x0099A0	0x00999E	continuação de beq.b $99ac
+0x0099E6	0x0099E2	continuação de movem.l (a7)+, d0-d1/a0-a2
+0x009A26	0x009A24	continuação de adda.l (a1), a1
+0x009A5A	0x009A58	continuação de moveq #$3f, d1
+0x009B5A	0x009B56	continuação de movea.l $12(a2), a0
+0x009B80	0x009B7E	continuação de moveq #$6, d0
+0x009B82	0x009B7A	desvio direto beq.b $9b82
+0x009B86	0x009B84	continuação de move.l a1, -(a7)
+0x009BB4	0x009BB0	continuação de clr.l $244(a2)
+0x009CD8	0x009CD6	continuação de beq.b $9ce0
+0x009CE0	0x009CD6	desvio direto beq.b $9ce0
+0x009EB2	0x009E36	desvio direto bne.b $9eb2
+0x00A094	0x00A090	continuação de clr.l -$34(a6)
+0x00A0B0	0x00A0AC	continuação de beq.w $a10e
+0x00A0BE	0x00A0BA	continuação de move.w $2(a1), d1
+0x00A100	0x00A0F4	desvio direto beq.b $a100
+0x00A100	0x00A0FC	continuação de move.l d0, $8(a3)
+0x00A108	0x00A106	continuação de beq.b $a10e
+0x00A112	0x00A110	continuação de beq.b $a170
+0x00A120	0x00A11C	continuação de move.w $2(a2), d1
+0x00A162	0x00A156	desvio direto beq.b $a162
+0x00A162	0x00A15E	continuação de move.l d0, $c(a3)
+0x00A16A	0x00A168	continuação de beq.b $a170
+0x00A1BA	0x00A00A	desvio direto bne.w $a1ba
+0x00A1BA	0x00A0CC	desvio direto beq.w $a1ba
+0x00A1BA	0x00A12E	desvio direto beq.w $a1ba
+0x00A1C2	0x00A1C0	continuação de beq.b $a1ce
+0x00A202	0x00A1FE	continuação de move.w $8(a1), d2
+0x00A222	0x00A21E	continuação de move.w $2(a0), d1
+0x00A270	0x00A26E	continuação de add.l d3, d1
+0x00A3CC	0x00A3CA	continuação de trap 0xA085
+0x00A404	0x00A402	continuação de moveq #$0, d1
+0x00A500	0x00A4FE	continuação de eor.b d0, d1
+0x00A51C	0x00A51A	continuação de clr.l (a3)
+0x00A532	0x00A52A	desvio direto bra.b $a532
+0x00A532	0x00A52C	continuação de move.b #$20, $10(a3)
+0x00A53A	0x00A538	continuação de beq.b $a592
+0x00A548	0x00A546	continuação de beq.b $a54e
+0x00A5A2	0x00A4C4	desvio direto bne.w $a5a2
+0x00A5A2	0x00A55E	desvio direto beq.b $a5a2
+0x00A5A2	0x00A59C	continuação de move.b #$ff, $15(a3)
+0x00A5DA	0x00A5D6	continuação de move.b $2(a0), d1
+0x00A622	0x00A620	continuação de eor.b d0, d1
+0x00A634	0x00A632	continuação de addq.w #$8, a7
+0x00A63A	0x00A638	continuação de bne.b $a670
+0x00A670	0x00A638	desvio direto bne.b $a670
+0x00A670	0x00A63E	desvio direto beq.b $a670
+0x00A866	0x00A864	continuação de movea.l a0, a3
+0x00A892	0x00A890	continuação de trap 0xA085
+0x00A89C	0x00A898	continuação de beq.w $a910
+0x00A8A6	0x00A8A2	continuação de bne.w $a910
+0x00A8BC	0x00A8B8	continuação de move.l $10(a0), d0
+0x00A8CA	0x00A8C0	desvio direto beq.b $a8ca
+0x00AA32	0x00AA30	continuação de ror.b #$3, d0
+0x00AA3C	0x00AA3A	continuação de or.b d1, d0
+0x00AA9A	0x00AA98	continuação de move.w (a7)+, d0
+0x00AAAC	0x00AAA6	continuação de bsr.l $14980
+0x00AD80	0x009E04	desvio direto jsr $ad80(pc)
+0x00AE90	0x00AE8E	continuação de move.l d7, d0
+0x00AF54	0x00AF52	continuação de move.l d5, d0
+0x00B1F2	0x00B1EE	continuação de move.w $a(a6), d1
+0x00B21C	0x00B21A	continuação de move.l d0, -(a7)
+0x00B3BE	0x00B3BC	continuação de beq.b $b3c0
+0x00B538	0x00B534	continuação de ori.b #$0, d0
+0x00B542	0x00B53E	continuação de movea.l $1d4.w, a1
+0x00B5AC	0x00B5AA	continuação de bmi.b $b5b6
+0x00B5BC	0x00B5BA	continuação de bmi.b $b5f2
+0x00B61A	0x00B618	continuação de lsr.b #$4, d1
+0x00B626	0x00B624	continuação de beq.b $b632
+0x00B62C	0x00B62A	continuação de bne.b $b646
+0x00B63A	0x00B636	continuação de move.w $14e(a3), d2
+0x00B642	0x00B63E	continuação de andi.b #$f, d1
+0x00B650	0x00B64E	continuação de movea.l a0, a2
+0x00B656	0x00B654	continuação de bne.b $b670
+0x00B65E	0x00B65C	continuação de bne.b $b664
+0x00B664	0x00B65C	desvio direto bne.b $b664
+0x00B67A	0x00B676	continuação de movea.l $1d4.w, a1
+0x00B69E	0x00B69C	continuação de bpl.b $b6fc
+0x00B6A6	0x00B6A4	continuação de bne.b $b6e2
+0x00B6FC	0x00B69C	desvio direto bpl.b $b6fc
+0x00B710	0x00B70C	continuação de move.l a2, $178(a3)
+0x00B756	0x00B754	continuação de bsr.b $b7a4
+0x00B772	0x00B76E	continuação de move.w $14e(a3), d1
+0x00B9E8	0x00B9E6	continuação de moveq #$0, d2
+0x00BA14	0x00B9EE	desvio direto bra.b $ba14
+0x00BA34	0x00BA2C	desvio direto bmi.b $ba34
+0x00BA34	0x00BA30	continuação de dbra d2, $ba2e
+0x00BA3C	0x00BA3A	continuação de nop
+0x00BA44	0x00BA42	continuação de nop
+0x00BA4A	0x00BA54	desvio direto beq.b $ba4a
+0x00BA50	0x00BA4E	continuação de bne.b $ba58
+0x00BA58	0x00BA4E	desvio direto bne.b $ba58
+0x00BA66	0x00BA62	continuação de move.w $d00.w, d0
+0x00BA66	0x00BA6C	desvio direto dbra d0, $ba66
+0x00BA7E	0x00BA7C	continuação de movea.l d2, a2
+0x00BA90	0x00BA8A	continuação de beq.l $3187e
+0x00BAAC	0x00BAAA	continuação de bne.b $bade
+0x00BAB4	0x00BAB2	continuação de nop
+0x00BABA	0x00BAB8	continuação de nop
+0x00BAC2	0x00BAC0	continuação de nop
+0x00BAC2	0x00BAC8	desvio direto bne.b $bac2
+0x00BAD2	0x00BAD0	continuação de movea.l d2, a2
+0x00BB14	0x00BB0A	desvio direto bra.b $bb14
+0x00BB14	0x00BB12	continuação de move.l a0, (a7)
+0x00BB1A	0x00BB18	continuação de nop
+0x00BB22	0x00BC1C	PEA seguido de RTS passa ao endereço empilhado
+0x00BB2E	0x00BB2C	continuação de beq.b $bb38
+0x00BB4E	0x00BB4C	continuação de nop
+0x00BB54	0x00BB52	continuação de bne.b $bb5c
+0x00BB8E	0x00BB88	continuação de andi.l #$f, d0
+0x00BB96	0x00BB94	continuação de bne.b $bbb0
+0x00BB9C	0x00BB9A	continuação de beq.b $bbb0
+0x00BBAC	0x00BBA8	continuação de andi.b #$f, d0
+0x00BBB8	0x00BBB6	continuação de and.b d2, d1
+0x00BBE2	0x00BB76	desvio direto bra.b $bbe2
+0x00BBE2	0x00BBCC	desvio direto bmi.b $bbe2
+0x00BBE2	0x00BBE0	continuação de movea.l d1, a1
+0x00BBE8	0x00BBE6	continuação de nop
+0x00BBF2	0x00BBEC	continuação de bne.l $318b4
+0x00BE68	0x00BE64	continuação de movea.l $8(a0), a2
+0x00BE78	0x00BE6E	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00BECE	0x00BEC4	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00BEEC	0x00BEEA	continuação de move.l d0, d3
+0x00BEF2	0x00BEF0	continuação de bne.b $bef6
+0x00BF34	0x00BF32	continuação de addq.w #$3, d2
+0x00BF4A	0x00BF48	continuação de moveq #$2, d2
+0x00BF6A	0x00BF68	continuação de movea.l a3, a4
+0x00BF6E	0x00BF6C	continuação de swap d3
+0x00BF86	0x00BF7C	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00BFCC	0x00BFCA	continuação de movea.l a3, a4
+0x00BFEE	0x00BFE4	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00C01C	0x00C018	desvio direto beq.b $c01c
+0x00C01C	0x00C01A	continuação de moveq #$0, d3
+0x00C024	0x00C022	continuação de tst.b d1
+0x00C05C	0x00C058	continuação de move.w #$107, -(a7)
+0x00C076	0x00C074	continuação de swap d1
+0x00C08A	0x00C080	LEA em A5 e desvio a $00C21E, retorno JMP (A5) em $00C228
+0x00C0A8	0x00C0F8	desvio direto beq.b $c0a8
+0x00C0B6	0x00C0B2	continuação de tst.b $1400(a2)
+0x00C0F4	0x00C0EE	continuação de ori.b #$1c, $1600(a2)
+0x00C0FA	0x00C0F8	continuação de beq.b $c0a8
+0x00C10A	0x00C100	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00C160	0x00C15E	continuação de beq.b $c158
+0x00C174	0x00C16A	LEA em A5 e desvio a $00C21E, retorno JMP (A5) em $00C228
+0x00C1EA	0x00C1E8	continuação de beq.b $c1e4
+0x00C202	0x00C1FE	continuação de move.b d0, $1400(a2)
+0x00C20A	0x00C206	continuação de move.w #$7fff, d0
+0x00C20A	0x00C210	desvio direto dbne d0, $c20a
+0x00C21A	0x00C216	continuação de tst.b $1400(a2)
+0x00C228	0x00C226	continuação de tst.w d0
+0x00C22A	0x00C17C	desvio direto bra.l $c22a
+0x00C22E	0x00C234	desvio direto beq.b $c22e
+0x00C236	0x00C234	continuação de beq.b $c22e
+0x00C2AA	0x00C2A4	continuação de ori.b #$c, $1600(a2)
+0x00C2B6	0x00C2B0	continuação de move.b #$1, $1400(a2)
+0x00C2BA	0x00C2C0	desvio direto beq.b $c2ba
+0x00C312	0x00C30E	continuação de tst.b $1400(a2)
+0x00C3BA	0x00C3B4	continuação de ori.b #$c, $1600(a2)
+0x00C3C6	0x00C3C0	continuação de move.b #$1, $1400(a2)
+0x00C3CA	0x00C3D0	desvio direto beq.b $c3ca
+0x00C424	0x00C422	continuação de beq.b $c41c
+0x00C42E	0x00C42A	continuação de tst.b $1400(a2)
+0x00C432	0x00C438	desvio direto beq.b $c432
+0x00C442	0x00C43E	continuação de ori.b #$30, (a2)
+0x00C442	0x00C448	desvio direto beq.b $c442
+0x00C458	0x00C454	continuação de eori.b #$10, (a2)
+0x00C458	0x00C45E	desvio direto beq.b $c458
+0x00C46E	0x00C46A	continuação de tst.b $1400(a2)
+0x00C470	0x00C31A	desvio direto bra.l $c470
+0x00C470	0x00C476	desvio direto beq.b $c470
+0x00C484	0x00C480	continuação de eori.b #$10, (a2)
+0x00C4A6	0x00C4A4	continuação de move.l a0, -(a7)
+0x00C910	0x00C90E	continuação de movea.l a4, a0
+0x00C99E	0x00C99A	continuação de adda.w #$10, a0
+0x00C9D2	0x00C9CE	continuação de movem.l d1/a0, -(a7)
+0x00C9FA	0x00C9F6	continuação de movem.l d1/a0, -(a7)
+0x00CA98	0x00CA8E	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00CAC8	0x00CAC6	continuação de bne.b $cad4
+0x00CAE2	0x00CAD8	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00CB5E	0x00CB5A	continuação de movem.l d1-d2/a0-a1, -(a7)
+0x00CB92	0x00CB8E	continuação de movem.l d1/a0, -(a7)
+0x00CBC0	0x00CBBE	continuação de move.l a0, -(a7)
+0x00CBD6	0x00CBD2	continuação de movem.l d1/a0, -(a7)
+0x00CBEC	0x00CBE8	continuação de ori.w #$700, sr
+0x00CBF8	0x00CBF4	continuação de movem.l d1/a0, -(a7)
+0x00CC26	0x00CC22	continuação de movem.l d1/a0, -(a7)
+0x00CC3A	0x00CC36	continuação de move.b d0, -$4(a0)
+0x00CC4E	0x00CC4A	continuação de movem.l d1/a0, -(a7)
+0x00CC7C	0x00CC78	continuação de movem.l d1/a0, -(a7)
+0x00CC96	0x00CC92	continuação de move.b d1, -$5(a0)
+0x00CC9E	0x00CC9C	continuação de beq.b $cccc
+0x00CCAA	0x00CCA6	continuação de movem.l d1/a0, -(a7)
+0x00CCEA	0x00CCE8	continuação de tst.w d0
+0x00CD30	0x00CD2E	continuação de bne.b $cd3c
+0x00CD4A	0x00CD46	continuação de movea.l $d18.w, a1
+0x00CDB4	0x00CDB0	continuação de move.b d0, $cb1.w
+0x00CDC2	0x00CDBA	desvio direto beq.b $cdc2
+0x00CEB2	0x00CEAE	continuação de clr.l -$a8(a5)
+0x00CF12	0x00CF0E	continuação de bsr.w $d01a
+0x00CF1E	0x00CF1C	continuação de moveq #$0, d0
+0x00CFCA	0x00CFC4	continuação de lea.l $ffff303c.l, a1
+0x00CFE6	0x00CFE4	continuação de movea.l d5, a5
+0x00D020	0x00D01E	continuação de moveq #$0, d1
+0x00D0C6	0x00D0C4	continuação de moveq #$a, d0
+0x00D110	0x00D10E	continuação de moveq #$13, d0
+0x00D11E	0x00D11C	continuação de moveq #$14, d0
+0x00D142	0x0003BE	desvio direto bsr.l $d142
+0x00D224	0x00D222	continuação de moveq #$0, d0
+0x00D232	0x00D22E	continuação de movea.l $6e(a1), a2
+0x00D23C	0x00D23A	continuação de moveq #$0, d1
+0x00D23C	0x00D246	desvio direto blt.b $d23c
+0x00D242	0x00D240	continuação de addq.w #$1, d1
+0x00D37C	0x00D378	continuação de movea.l $cec.w, a0
+0x00D67C	0x00D676	continuação de lea.l $3ee8.l, a3
+0x00D68E	0x00D688	continuação de lea.l $3ee6.l, a3
+0x00D6C6	0x00D6C0	continuação de lea.l $3eb2.l, a2
+0x00D6D0	0x00D6CA	continuação de lea.l $3f16.l, a3
+0x00D8DE	0x00D8DC	continuação de bge.b $d8f6
+0x00D8E8	0x00D8E2	desvio direto beq.b $d8e8
+0x00D8E8	0x00D8E4	continuação de ori.w #$ff80, d0
+0x00D910	0x00D90E	continuação de bge.b $d926
+0x00D91A	0x00D914	desvio direto beq.b $d91a
+0x00D91A	0x00D916	continuação de ori.w #$fc00, d0
+0x00D942	0x00D940	continuação de bge.b $d958
+0x00D94C	0x00D946	desvio direto beq.b $d94c
+0x00D94C	0x00D948	continuação de ori.w #$e000, d0
+0x00D97A	0x00D978	continuação de moveq #$0, d1
+0x00D980	0x00D97E	continuação de bne.b $d982
+0x00D984	0x00D982	continuação de addq.b #$1, d1
+0x00D98A	0x00D988	continuação de bne.b $d98c
+0x00D994	0x00D992	continuação de bge.b $d9a8
+0x00D99A	0x00D998	continuação de bne.b $d99c
+0x00D99E	0x00D99C	continuação de addq.b #$1, d1
+0x00D9A4	0x00D9A2	continuação de bne.b $d98c
+0x00DA52	0x00DA50	continuação de moveq #$7, d3
+0x00DA52	0x00DA9C	desvio direto dbra d3, $da52
+0x00DA56	0x00DA54	continuação de beq.b $da76
+0x00DA70	0x00DA6E	continuação de bmi.b $da9c
+0x00DA76	0x00DA54	desvio direto beq.b $da76
+0x00DA86	0x00DA80	continuação de move.l $16a.w, $24(a2, d2.w)
+0x00DAB4	0x00DA9A	seletor 1 da tabela 0x00DAA4 via desvio indireto
+0x00DAC4	0x00DA9A	seletor 2 da tabela 0x00DAA4 via desvio indireto
+0x00DAD6	0x00DA9A	seletor 3 da tabela 0x00DAA4 via desvio indireto
+0x00DADC	0x00DADA	continuação de bne.b $daec
+0x00DAEC	0x00DADA	desvio direto bne.b $daec
+0x00DAFA	0x00DA9A	seletor 4 da tabela 0x00DAA4 via desvio indireto
+0x00DAFC	0x00DA9A	seletor 5 da tabela 0x00DAA4 via desvio indireto
+0x00DAFE	0x00DA9A	seletor 6 da tabela 0x00DAA4 via desvio indireto
+0x00DB6E	0x00DB6C	continuação de bmi.b $db7c
+0x00DC3A	0x00DC36	desvio direto bra.b $dc3a
+0x00DC3A	0x00DC38	continuação de moveq #$0, d5
+0x00DDA8	0x00DDA6	continuação de move.l d7, -(a7)
+0x00DDAE	0x00DDAC	continuação de trap 0xA868
+0x00E070	0x00DFF6	desvio direto bne.b $e070
+0x00E12C	0x00E0EE	desvio direto bne.b $e12c
+0x00E28C	0x00E288	continuação de move.b d3, $2(a1)
+0x00E314	0x00E310	continuação de movea.l $2b6.w, a1
+0x00E3B0	0x00E346	endereço gravado no vetor baixo $1FB8
+0x00E3C0	0x00E34E	endereço gravado no vetor baixo $1FBC
+0x00EA04	0x00EA02	continuação de nop
+0x00EA04	0x00EA0A	desvio direto dbra d4, $ea04
+0x00EA1A	0x00EA14	continuação de move.l #$3a98, d4
+0x00EA1A	0x00EA22	desvio direto dbra d4, $ea1a
+0x00EA2C	0x00EA26	continuação de move.l #$3a98, d4
+0x00EA32	0x00EA30	continuação de nop
+0x00EA32	0x00EA38	desvio direto dbra d4, $ea32
+0x00EA4E	0x00EA48	continuação de move.l #$3a98, d4
+0x00EA4E	0x00EA58	desvio direto dbra d4, $ea4e
+0x00EA7A	0x00EA74	continuação de move.l #$20000100, d4
+0x00EA8C	0x00EA86	continuação de bsr.l $ecae
+0x00EA9C	0x00EA9A	continuação de swap d4
+0x00EB1A	0x00EB18	continuação de swap d0
+0x00EB4C	0x00EB48	desvio direto beq.b $eb4c
+0x00EB4C	0x00EB4A	continuação de sub.w d0, d0
+0x00EB4E	0x00EAAA	desvio direto bra.l $eb4e
+0x00EB56	0x00EB54	continuação de nop
+0x00EB64	0x00EB62	continuação de nop
+0x00EB70	0x00EB6A	continuação de bsr.l $ecae
+0x00EBB0	0x00EBAE	continuação de nop
+0x00EBB6	0x00EB5A	desvio direto beq.w $ebb6
+0x00EBB6	0x00EBB4	continuação de nop
+0x00EBCC	0x00EBC6	continuação de bsr.l $ecae
+0x00EBDC	0x00EAA0	desvio direto beq.l $ebdc
+0x00EBF4	0x00EBF2	continuação de nop
+0x00EC00	0x00EBFA	continuação de bsr.l $ecae
+0x00EC24	0x00EC1E	continuação de bsr.l $ecae
+0x00EC50	0x00EC4A	continuação de bsr.l $ecae
+0x00EC6E	0x00EC6C	continuação de nop
+0x00EC76	0x00EC70	continuação de bsr.l $ecae
+0x00EC8A	0x00EC88	continuação de nop
+0x00F5B4	0x00F5AA	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x00F5FE	0x00F5F4	LEA em A5 e desvio ao auxiliar com JMP (A5)
+0x00F604	0x00F724	desvio direto beq.w $f604
+0x00F60A	0x00F608	continuação de nop
+0x00F61A	0x00F610	LEA em A5 e desvio ao auxiliar com JMP (A5)
+0x00F684	0x00F682	continuação de nop
+0x00F68A	0x00F688	continuação de nop
+0x00F6CE	0x00F6CC	continuação de swap d0
+0x00F6F4	0x00F6F0	desvio direto beq.b $f6f4
+0x00F6F4	0x00F6F2	continuação de sub.w d0, d0
+0x00F73A	0x00F738	continuação de nop
+0x00F74A	0x00F746	continuação de dbra d3, $f744
+0x00F77C	0x00F77A	continuação de nop
+0x00F77C	0x00F782	desvio direto beq.b $f77c
+0x00F784	0x00F782	continuação de beq.b $f77c
+0x00F79A	0x00F796	continuação de dbra d3, $f794
+0x00F7A0	0x00F79E	continuação de beq.b $f776
+0x00F7A6	0x00F7A4	continuação de nop
+0x00F7B6	0x00F7AC	LEA em A5 e desvio ao auxiliar com JMP (A5)
+0x00F7EC	0x00F7EA	continuação de beq.b $f7e4
+0x00F802	0x00F7FE	continuação de dbra d3, $f7fc
+0x00F808	0x00F806	continuação de nop
+0x00F80A	0x00F810	desvio direto beq.b $f80a
+0x00F898	0x00F894	continuação de move.l a1, $8(a0)
+0x00F91A	0x00F916	continuação de movea.l $cec.w, a1
+0x00F92A	0x00F924	desvio direto bra.w $f92a
+0x00F9EE	0x00F9EA	continuação de clr.l $2(a0)
+0x00FA16	0x00FA10	continuação de move.b #$8, $1(a0)
+0x00FA60	0x00FA5A	continuação de move.l #$20000100, d4
+0x00FABA	0x00FAB6	continuação de move.l a2, $178(a3)
+0x00FAE6	0x00FAE2	continuação de movea.l $648.w, a2
+0x00FB46	0x00FB44	continuação de bsr.b $fb82
+0x00FB50	0x00FB4C	continuação de move.w $14e(a3), d1
+0x00FD38	0x00FD36	continuação de bne.b $fd3e
+0x00FDCE	0x00FDCA	continuação de bne.w $fd00
+0x00FDE0	0x00FDDE	continuação de clr.w d1
+0x00FDEC	0x00FDEA	continuação de beq.b $fdf2
+0x00FE12	0x00FE10	continuação de move.l a1, d0
+0x00FE58	0x00FE56	continuação de moveq #$18, d0
+0x00FEDE	0x00FEDC	continuação de bne.b $fef2
+0x00FF0E	0x00FF0C	continuação de bne.b $ff44
+0x00FF20	0x00FF1E	continuação de bhi.b $ff18
+0x00FF6C	0x00FF68	continuação de movem.l (a7)+, d1/a1-a2
+0x00FF86	0x00FF84	continuação de bne.b $ffa0
+0x0100C2	0x0100BC	continuação de move.l -$4(a6), (a4, d3.l * 8)
+0x01010E	0x010108	continuação de move.l -$4(a6), (a4, d3.l * 8)
+0x010148	0x010144	continuação de movea.l $1ff4.w, a2
+0x010162	0x010160	continuação de bne.b $10178
+0x010188	0x010184	continuação de movea.l $1ff4.w, a2
+0x0101A2	0x0101A0	continuação de bne.b $101bc
+0x0101F2	0x0101EE	continuação de movec tc, d0
+0x010210	0x01020E	continuação de moveq #$0, d1
+0x010226	0x0101F6	desvio direto beq.b $10226
+0x010226	0x0101FA	desvio direto bra.b $10226
+0x010226	0x010220	desvio direto bcs.b $10226
+0x0102A0	0x01027C	desvio direto beq.b $102a0
+0x0102A0	0x01028A	desvio direto bcc.b $102a0
+0x0102BA	0x0102B8	continuação de moveq #$13, d0
+0x0102C8	0x0102C6	continuação de moveq #$14, d0
+0x0102D4	0x0102D0	continuação de movem.l d0-d4/a0-a1, -(a7)
+0x0102E2	0x0102DE	continuação de addi.w #$11, d0
+0x01032C	0x010322	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x01043A	0x010434	continuação de move.b #$7f, $1c00(a2)
+0x01047C	0x01043E	desvio direto beq.b $1047c
+0x01047C	0x010476	continuação de move.b #$19, $a00(a2)
+0x01047E	0x00012E	desvio direto bra.l $1047e
+0x01047E	0x00CA92	desvio direto bra.l $1047e
+0x01047E	0x00CADC	desvio direto bra.l $1047e
+0x01047E	0x010326	desvio direto bra.l $1047e
+0x01047E	0x01036C	desvio direto bra.l $1047e
+0x01053E	0x01053A	continuação de move.l $1c(a1), d0
+0x010546	0x010542	continuação de beq.w $1069e
+0x01066A	0x010668	continuação de moveq #$0, d0
+0x01067E	0x010678	continuação de lea.l $45d8.l, a2
+0x0106B4	0x0106AE	continuação de lea.l $45c6.l, a1
+0x0106C0	0x0106BC	continuação de movea.l -$c(a0), a2
+0x010708	0x010706	continuação de movea.l a6, a0
+0x010722	0x010718	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x010728	0x01070C	desvio direto beq.b $10728
+0x010740	0x01073E	continuação de bne.b $10750
+0x010750	0x01072C	desvio direto beq.b $10750
+0x010750	0x01073E	desvio direto bne.b $10750
+0x010766	0x01075C	LEA em FP e desvio ao auxiliar com JMP (FP)
+0x0107A2	0x01079E	continuação de move.l $10(a1), d2
+0x0107B2	0x0107B0	continuação de beq.b $107b6
+0x0107B6	0x0107A6	desvio direto beq.b $107b6
+0x0107B6	0x0107B0	desvio direto beq.b $107b6
+0x0107BC	0x0107BA	continuação de movea.l a7, a5
+0x0107DA	0x0107D8	continuação de bne.b $107de
+0x0107DE	0x0107C0	desvio direto beq.b $107de
+0x0107DE	0x0107D8	desvio direto bne.b $107de
+0x0107FC	0x0107FA	continuação de bne.b $10800
+0x01080A	0x010804	desvio direto bne.b $1080a
+0x01080A	0x010806	continuação de move.l -$1c(a0), d1
+0x01084E	0x010848	desvio direto bne.b $1084e
+0x01084E	0x01084A	continuação de move.l -$14(a0), d4
+0x0108B0	0x0108AE	continuação de moveq #$1, d1
+0x010924	0x010922	continuação de swap d1
+0x010976	0x010974	continuação de tst.b (a1)
+0x010984	0x010980	continuação de movea.l $4(a1), a1
+0x01098C	0x010986	continuação de cmpi.l #$726f6d70, d1
+0x010990	0x01048A	desvio direto bra.l $10990
+0x010990	0x010508	desvio direto bra.l $10990
+0x0109A2	0x0109A0	continuação de bne.b $109b0
+0x010A7C	0x010A7A	continuação de nop
+0x010B2A	0x010ABA	desvio direto bne.w $10b2a
+0x010BA6	0x010BA4	continuação de move.b (a0), d1
+0x010BAC	0x010BAA	continuação de beq.b $10bb0
+0x010BB0	0x010BAA	desvio direto beq.b $10bb0
+0x010BB6	0x010BB4	continuação de beq.b $10bba
+0x010C80	0x010C7C	continuação de move.w #$3040, d0
+0x010C90	0x010C8E	continuação de beq.b $10cc4
+0x010C96	0x010C94	continuação de bne.b $10ca2
+0x010CA6	0x010CA2	continuação de move.w #$3031, d0
+0x010CB6	0x010CB2	continuação de move.w #$3036, d0
+0x010CC6	0x010CC2	desvio direto bra.b $10cc6
+0x010CC6	0x010CC4	continuação de cmp.w d0, d0
+0x0118EE	0x000AE8	desvio direto bsr.l $118ee
+0x01194C	0x01194A	continuação de addq.w #$2, a7
+0x011B7E	0x011B7C	continuação de trap 0xA9EB
+0x011D9C	0x011D98	continuação de jsr $11ed0(pc)
+0x011E54	0x011E4E	continuação de move.w #$8, $28(a4)
+0x011EA2	0x011E8C	desvio direto beq.b $11ea2
+0x011EA2	0x011E98	desvio direto beq.b $11ea2
+0x011EB2	0x011EAE	continuação de move.l a0, $102(a4)
+0x011F42	0x011F40	continuação de add.l d1, d0
+0x011F78	0x011F76	continuação de addq.l #$3, d0
+0x012022	0x01201E	continuação de move.b $55(a4), d1
+0x012058	0x012054	continuação de move.b $55(a4), d1
+0x0121CA	0x0121C6	continuação de move.w $2ac(a4), d0
+0x0121E0	0x0121DC	continuação de move.w $2ac(a4), d0
+0x012286	0x012282	continuação de move.l (a3), $3c(a4)
+0x01229C	0x012296	continuação de move.w #$21, -$4(a6)
+0x012340	0x0002BC	desvio direto bsr.l $12340
+0x012356	0x012354	continuação de trap 0xA247
+0x01237A	0x012376	continuação de adda.l $4c(a0), a0
+0x01238C	0x012386	continuação de lea.l $ffff5e4c.l, a0
+0x0123A0	0x01239C	continuação de movea.l $d18.w, a3
+0x0123B2	0x0123A6	desvio direto beq.b $123b2
+0x012500	0x0124FC	continuação de move.b $1600(a0), -(a7)
+0x012510	0x01250C	continuação de move.b $1c13(a0), -(a7)
+0x012518	0x012514	continuação de move.b $12(a0), -(a7)
+0x012530	0x01252E	continuação de movea.l (a7)+, a3
+0x01259A	0x012598	continuação de beq.b $125a0
+0x0125D8	0x0125D6	continuação de beq.b $125de
+0x0125EA	0x0125E6	continuação de move.b $1600(a0), -(a7)
+0x0125FA	0x0125F6	continuação de move.b $1c13(a0), -(a7)
+0x012602	0x0125FE	continuação de move.b $12(a0), -(a7)
+0x01261A	0x012618	continuação de movea.l (a7)+, a3
+0x01265C	0x01265A	continuação de beq.b $12662
+0x01273C	0x01273A	continuação de beq.b $12742
+0x012828	0x01276C	desvio direto bsr.w $12828
+0x012828	0x0127A6	desvio direto bsr.w $12828
+0x012828	0x0127D0	desvio direto bsr.w $12828
+0x012846	0x0127AA	desvio direto bsr.w $12846
+0x012B0A	0x012B08	continuação de beq.b $12b14
+0x012BCC	0x012BCA	continuação de beq.b $12bd2
+0x012BD8	0x012BD6	continuação de beq.b $12bde
+0x012BE6	0x012BE4	continuação de beq.b $12bec
+0x012BF4	0x012BF2	continuação de beq.b $12bfa
+0x012C00	0x012BFE	continuação de beq.b $12c06
+0x012C76	0x012C74	continuação de beq.b $12c7c
+0x012D22	0x012D1C	continuação de bsr.l $12d4c
+0x012D2C	0x012D28	continuação de movea.l $d18.w, a0
+0x012D40	0x012D3E	continuação de beq.b $12d46
+0x012D7A	0x012D76	continuação de ori.w #$700, sr
+0x012D8A	0x012D88	continuação de bne.b $12d90
+0x012F72	0x012F6E	continuação de movea.l $b18.w, a0

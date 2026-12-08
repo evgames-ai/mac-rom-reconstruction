@@ -1,0 +1,85 @@
+start	end_exclusive	bytes	evidence_limit	reference_bytes
+0x058EEE	0x058EF0	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$05DCAE(+/-4)	70 ce
+0x058F64	0x058F6E	10	Nem destino estático confirmado nem correspondência única comprovam papel ou limites do intervalo.	70 00 30 38 01 5a 60 00 04 32
+0x058F7A	0x058F8E	20	Nem destino estático confirmado nem correspondência única comprovam papel ou limites do intervalo.	08 38 00 01 0b 22 67 00 04 14 70 00 30 3c 01 10 60 00 04 12
+0x05915A	0x05915E	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$05DE96(+/-12)	9e fc 00 16
+0x0591A6	0x0591AC	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$05DEE2(+/-12)	08 38 00 07 24 03
+0x059538	0x059544	12	Entre RTS $059536 e a tabela NWTrapA092Records $059544. A largura dos registros vizinhos é conhecida, mas esta região de 12 B possui outro formato e carece de leitor. G3:$05E21C(+/-4)	01 00 01 c0 04 06 50 8e a0 00 00 00
+0x059A64	0x059A6C	8	Nem destino estático confirmado nem correspondência única comprovam papel ou limites do intervalo.	00 00 00 00 ff ff f7 34
+0x05A35E	0x05A360	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$05EF8E(+/-12)	4e 75
+0x05A404	0x05A40A	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$05F034(+/-12)	4a 80 67 02 42 91
+0x063DD2	0x063DE4	18	Sequência zero anterior a uma possível LEA. A instrução isolada e seus limites de fluxo ainda carecem de entrada. G3:$068A32(+/-12)	00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 fa 00 0e
+0x06B322	0x06B332	16	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$06FEC2(+/-12)	00 00 00 00 00 00 00 00 00 00 00 00 00 00 70 00
+0x06BAB8	0x06BAC8	16	Existe referência no entorno ou ao intervalo. A amplitude de leitura e o papel dos bytes remanescentes ainda precisam ser demonstrados.  $06BAC0 via $06BAB0 lea %pc@(.+16),%a0	00 00 00 00 00 00 00 00 60 ff 00 03 2e 9c 00 00
+0x0710F4	0x07111C	40	Dois grupos de bytes não nulos separados por sequências zeradas. Uma word RTS e a progressão $0030/$0070/$00B0 isoladas não delimitam seus registros ou entradas.	00 00 00 00 00 00 00 00 00 00 00 00 01 00 80 00 4e 75 00 00 00 00 00 00 00 00 00 00 00 30 00 70 00 b0 00 00 00 00 00 00
+0x071414	0x071420	12	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$076154(+/-12)	a9 ff 00 00 00 00 00 00 00 00 00 00
+0x07170A	0x07170C	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07644A(+/-12)	60 18
+0x071816	0x071818	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$076556(+/-12)	60 16
+0x07372B	0x07372E	3	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0798EB(+/-12)	00 00 16
+0x0739B1	0x0739B4	3	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$079B7B(+/-12)	00 00 22
+0x073F5C	0x073F5E	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07A154(+/-12)	00 0c
+0x07421E	0x074220	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07A40E(+/-12)	00 3e
+0x074300	0x074302	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07A4E0(+/-12)	00 0c
+0x074372	0x074380	14	Existe referência no entorno ou ao intervalo. A amplitude de leitura e o papel dos bytes remanescentes ainda precisam ser demonstrados. G3:$07A542(+/-4) $074374 via $074336 pea %pc@(.+62)	00 04 64 69 64 00 00 00 00 00 00 00 00 00
+0x075A0B	0x075A0E	3	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07BAF1(+/-12)	00 00 06
+0x076529	0x07652C	3	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07C639(+/-12)	00 00 0c
+0x0776F0	0x0776FC	12	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07D760(+/-12)	20 2c 00 8c 67 f2 2f 08 a9 55 60 ec
+0x078870	0x078874	4	PEA $078864 aponta à sequência $01140000. A amplitude de leitura e os campos ainda carecem de prova direta. G3:$07E8E0(+/-12) $078870 via $078864 pea %pc@(.+12)	01 14 00 00
+0x078EA0	0x078EA2	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$07EF10(+/-8)	00 01
+0x07BF84	0x07BFA0	28	LEA $07F5BA fixa $07BF92 como base de deslocamentos assinados; $07F5C6 soma a word do registro. O endereço serve de âncora aritmética e a finalidade dos bytes locais não decorre dessa referência. G3:$082004(+/-12) $07BF92 via $07F5BA lea %pc@(.-13864),%a3	00 00 00 00 00 00 00 00 00 00 00 00 07 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x07C228	0x07C22A	2	Existe referência no entorno ou ao intervalo. A amplitude de leitura e o papel dos bytes remanescentes ainda precisam ser demonstrados. G3:$0822A8(+/-12), Q:$01DCEC(+/-12)  0x07C228 ← 0x0071EC slot 0x2060+0x007C	4e 56
+0x07CE02	0x07CE08	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$082E82(+/-12)	1d 7c 00 a0 ff da
+0x07DCE4	0x07DCE6	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$083D64(+/-12), Q:$020234(+/-12)	ba 74
+0x07DF54	0x07DF5A	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$083FD4(+/-12), Q:$020484(+/-12)	19 7c 00 d3 00 2c
+0x07E04C	0x07E052	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0840CC(+/-12), Q:$02057C(+/-12)	08 2e 00 04 ff f0
+0x07E082	0x07E088	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$084102(+/-12), Q:$0205B2(+/-12)	08 2e 00 03 ff f0
+0x07F0E2	0x07F0E6	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$085162(+/-12), Q:$021592(+/-12)	11 b1 10 00
+0x07F4A2	0x07F4A6	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$085522(+/-12), Q:$021952(+/-12)	11 b1 70 00
+0x0815E2	0x0815E6	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$087662(+/-12)	2e 9f 4e 75
+0x083146	0x08314E	8	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0891C6(+/-12)	5a 01 6e 04 5c 02 5b 01
+0x083278	0x083288	16	Sequência crescente aparente de words $4804/$4C04/.../$6301. Papel e largura de leitura seguem em aberto. G3:$0892F8(+/-12)	48 04 4c 04 50 04 54 04 58 04 5c 04 62 01 63 01
+0x08442A	0x08442E	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$08A4BA(+/-12)	58 4f 60 e8
+0x086BDE	0x086BE2	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$08CC52(+/-12)	4c 00 40 04
+0x087588	0x0875A0	24	$084932/$08493A fazem leitura indexada de oito bytes a partir de $087590. Os seis primeiros também decodificam como BRA.L para $08D8C0, outra tabela, sem prova de fluxo executável nesse endereço. Preservar a sequência enquanto se resolve o efeito da relocação.  $087590 via $084932 lea %pc@(.+11358),%a0	00 00 00 00 00 00 00 00 60 ff 00 00 63 2e 00 00 00 00 00 00 00 00 00 00
+0x08830A	0x08830C	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$08E37A(+/-12)	4e 71
+0x089FCC	0x089FD6	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09003C(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A020	0x08A022	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090090(+/-12)	20 4b
+0x08A16E	0x08A174	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0901DE(+/-12)	00 00 41 fa 00 1c
+0x08A426	0x08A42C	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090496(+/-12)	00 00 41 fa 00 22
+0x08A544	0x08A54E	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0905B4(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A58C	0x08A596	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0905FC(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A67C	0x08A686	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0906EC(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A6C4	0x08A6CE	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090734(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A7C4	0x08A7CE	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090834(+/-12)	00 00 00 00 20 4b 22 6e ff f4
+0x08A80E	0x08A81E	16	As bytes não nulas seguem o mesmo prólogo de manipulação de A0/A1 e precedem a sequência nativa. Correspondência G3/Quadra não comprova por si só a entrada New World. G3:$09087E(+/-12), Q:$02BC6E(+/-0)	00 00 20 4b 22 6e ff f4 30 3c 3d ef 34 7c 04 21
+0x08A88E	0x08A890	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0908FE(+/-12)	20 4b
+0x08A924	0x08A92A	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090994(+/-12), Q:$02BD8C(+/-12)	00 00 00 00 20 4b
+0x08AB00	0x08AB04	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090B70(+/-12)	41 fa 00 2c
+0x08AC08	0x08AC0E	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$090C78(+/-12)	20 4b 22 6e ff f4
+0x08AC32	0x08AC3E	12	Sequência de mesmo formato em G3/Quadra; falta origem de fluxo que prove a entrada New World. G3:$090CA2(+/-12), Q:$02C0DA(+/-4)	00 00 00 00 00 00 20 4b 22 6e ff f4
+0x08B786	0x08B788	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0917F6(+/-12)	70 00
+0x08B7C2	0x08B7C4	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$091832(+/-12)	70 00
+0x08B84A	0x08B84C	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0918BA(+/-12)	70 00
+0x08B886	0x08B888	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0918F6(+/-12)	70 00
+0x08E3DA	0x08E3DC	2	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09444A(+/-12)	22 c6
+0x08EA94	0x08EA9C	8	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$094B04(+/-12)	00 00 00 00 61 00 fe ce
+0x08EAD0	0x08EAD4	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$094B40(+/-12)	61 00 fe 96
+0x08EBFA	0x08EC04	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$094C6A(+/-12)	00 00 00 00 00 00 61 00 fd 66
+0x08EF7E	0x08EF84	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$094FEE(+/-12)	00 00 61 00 fc de
+0x08F714	0x08F720	12	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$095784(+/-12)	4e 71 00 00 00 00 00 00 00 00 00 00
+0x08F760	0x08F770	16	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0957D0(+/-12)	4e 71 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0x091578	0x09157E	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0975E8(+/-12)	7c 08 60 00 0b 56
+0x09183A	0x091840	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0978AA(+/-12)	08 b8 00 07 09 38
+0x091ECE	0x091ED2	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$097F3E(+/-12), Q:$032860(+/-12)	4c 03 40 04
+0x092050	0x092056	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0980C0(+/-12)	20 55 22 78 08 24
+0x098650	0x098654	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09E6C0(+/-12)	61 00 fe f6
+0x098688	0x09868C	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09E6F8(+/-12)	61 00 fe be
+0x0987B2	0x0987BC	10	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09E822(+/-12)	00 00 00 00 00 00 61 00 fd 8e
+0x098938	0x09893C	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09E9A8(+/-12)	61 00 fe de
+0x098986	0x09898C	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09E9F6(+/-12)	00 00 61 00 fe 8e
+0x098AE6	0x098AEC	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$09EB56(+/-12)	00 00 61 00 fd 2e
+0x0A2668	0x0A266E	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0A86D8(+/-12)	3d 78 0d 6e 00 16
+0x0A6AF0	0x0A6AF4	4	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0ACCD0(+/-12)	70 00 60 f2
+0x0B3D8C	0x0B3D94	8	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0B9F6C(+/-12)	2d 7c 00 00 10 02 00 10
+0x0BFB3E	0x0BFB44	6	Correspondência exata localizada. A equivalência de bytes não determina tipo, ponto de entrada ou leitor na New World. G3:$0C5D22(+/-12), Q:$027774(+/-12)	30 68 00 18 d0 c8
+0x0BFF9E	0x0BFFAE	16	Fragmento coincide no G3 desde $0C61CE e decodifica com continuidade ao código seguinte. Entrada de execução ainda não ancorada e intervalo está perto da fronteira de diagnóstico. G3:$0C61CE(+/-0)	00 00 9e fc 00 32 20 4f 43 fa 01 82 21 49 00 12

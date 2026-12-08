@@ -1,0 +1,48 @@
+section	start	end_exclusive	classification	evidence
+129010-0	0x129E84	0x129E88	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x129EE0	0x129EE4	instrucao_remontada	BLR entre salto de cauda e prólogo seguinte. Entrada local em aberto.
+129010-0	0x12E6D0	0x12E6D4	instrucao_remontada	Desvio direto para 0x12E6F0 em bloco vizinho. Entrada local em aberto.
+129010-0	0x12F8AC	0x12F8B0	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x131B94	0x131B98	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x131BA0	0x131BA4	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x131BB4	0x131BB8	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x131BC0	0x131BC4	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x131BD4	0x131BD8	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x13237C	0x132380	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x132928	0x13292C	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x13295C	0x132960	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x132994	0x132998	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x132A4C	0x132A50	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x132AF8	0x132AFC	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+129010-0	0x134D9C	0x134DA0	instrucao_remontada	Desvio direto para 0x134DD0 em bloco vizinho. Entrada local em aberto.
+129010-0	0x135A04	0x135A08	instrucao_remontada	Desvio direto para 0x135A0C em bloco vizinho. Entrada local em aberto.
+129010-0	0x136524	0x13652A	literais_de_diagnostico	O byte inicial vale 2. LWZ de TOC+0x114 em 0x12DD08 fixa o endereço inicial; 0x12DEE8 chama BlockMoveData. 0x12DF10 acessa literal em TOC[0x114]+3 e prepara cópia de três bytes.
+129010-0	0x13652A	0x13654C	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FABC.
+129010-0	0x13654C	0x13656F	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FB3C.
+129010-0	0x13656F	0x13658E	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FBD0.
+129010-0	0x13658E	0x136599	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x12FE94.
+129010-0	0x136599	0x1365CE	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x130494.
+129010-0	0x1365CE	0x1365F4	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x130884.
+129010-0	0x1365F4	0x136636	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1308B4.
+129010-0	0x136636	0x136659	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1308D4.
+129010-0	0x136659	0x13668D	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x132650.
+129010-0	0x13668D	0x1366CC	string_pascal	String Pascal no pool ancorado pelo fixup TOC dados+0x120 em 0x129214. Referência por base ou deslocamento em 0x1328A4.
+2db9f0-0	0x2DBD98	0x2DBD9C	instrucao_remontada	Epílogo com restauração R1, LR e R30–R31. Os cinco opcodes coincidem com o epílogo 0x2DBD74–0x2DBD88, na mesma função. Entrada local em aberto.
+2db9f0-0	0x2DBD9C	0x2DBDA0	instrucao_remontada	Continuação de 0x2DBD98.
+2db9f0-0	0x2DBDA0	0x2DBDA4	instrucao_remontada	Continuação de 0x2DBD9C.
+2db9f0-0	0x2DBDA4	0x2DBDA8	instrucao_remontada	Continuação de 0x2DBDA0.
+2db9f0-0	0x2DBDA8	0x2DBDAC	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD00C	0x2DD010	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD048	0x2DD04C	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD094	0x2DD098	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD110	0x2DD114	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD168	0x2DD16C	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD1B4	0x2DD1B8	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DD908	0x2DD90C	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DEDB0	0x2DEDB4	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DEFDC	0x2DEFE0	instrucao_remontada	NOP e BLR após salto de cauda para 0x2DEDAC. Entrada local em aberto.
+2db9f0-0	0x2DEFE0	0x2DEFE4	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2DEFE8	0x2DEFEC	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2E0414	0x2E0418	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2E07D4	0x2E07D8	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.
+2db9f0-0	0x2E0818	0x2E081C	instrucao_remontada	Retorno condicional via LR. Operandos BO, BI e BH extraídos da palavra e remontados explicitamente como BCLR.

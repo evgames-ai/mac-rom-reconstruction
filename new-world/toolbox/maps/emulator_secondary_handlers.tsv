@@ -1,0 +1,22 @@
+edp_offset	install_instruction	target_rom_offset	consumer_example	observation
+0x0A00	0x378254	0x377964	0x377838	carrega ponteiro em R23
+0x0A04	0x37825C	0x377FA0	0x36C7C8	chamada condicional na escrita de CACR
+0x0A08	0x378264	0x377E00	0x36A9E8	carrega CTR antes da chamada
+0x0A0C	0x37826C	0x377FFC	0x36D538	salto para CTR
+0x0A10	0x378274	0x3780C4	0x36D56C	chamada por CTR
+0x0A1C	0x378288	0x370280	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A20	0x378288	0x3702C0	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A24	0x378288	0x370300	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A28	0x378288	0x370340	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A2C	0x378288	0x370380	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A30	0x378288	0x3703C0	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A34	0x378288	0x370400	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A38	0x378288	0x370440	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A3C	0x378288	0x370480	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A40	0x378288	0x3704C0	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A44	0x378288	0x370500	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A48	0x378288	0x370540	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A4C	0x378288	0x370580	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A50	0x378288	0x3705C0	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A54	0x378288	0x370600	0x37007C	selecionado pelos quatro bits superiores do opcode 68k
+0x0A58	0x378288	0x370640	0x37007C	selecionado pelos quatro bits superiores do opcode 68k

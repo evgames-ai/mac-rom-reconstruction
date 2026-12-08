@@ -1,0 +1,194 @@
+start	end_exclusive	classification	evidence
+0x00F19E	0x00F1A4	instrucao_remontada	Continuidade após instrução estabelecida 0x00F19C (bhi).
+0x00F1A4	0x00F1A8	instrucao_remontada	Queda do fluxo de 0x00F19E (lea).
+0x00F1BC	0x00F1C0	instrucao_remontada	Seletor 2 da tabela 0x00F1A8, cujos words são lidos e usados no salto/chamada indexada em 0x00F1A4.
+0x00F1C0	0x00F1C2	instrucao_remontada	Queda do fluxo de 0x00F1BC (move).
+0x00F1C2	0x00F1C4	instrucao_remontada	Queda do fluxo de 0x00F1C0 (clr).
+0x00F308	0x00F30A	instrucao_remontada	Seletor 0 da tabela 0x00F2FE, cujos words são lidos e usados no salto/chamada indexada em 0x00F2FA.
+0x00F30A	0x00F30E	instrucao_remontada	Queda do fluxo de 0x00F308 (st).
+0x00F30E	0x00F310	instrucao_remontada	Queda do fluxo de 0x00F30A (lea).
+0x00F310	0x00F314	instrucao_remontada	Queda do fluxo de 0x00F30E (move).
+0x00F314	0x00F318	instrucao_remontada	Queda do fluxo de 0x00F310 (ori).
+0x00F318	0x00F31A	instrucao_remontada	Queda do fluxo de 0x00F314 (cmpa).
+0x00F31A	0x00F31E	instrucao_remontada	Queda do fluxo de 0x00F318 (beq).
+0x00F31E	0x00F322	instrucao_remontada	Queda do fluxo de 0x00F31A (jsr).
+0x00F322	0x00F324	instrucao_remontada	Queda do fluxo de 0x00F31E (cmpa).
+0x00F324	0x00F326	instrucao_remontada	Destino direto de 0x00F318 (beq).
+0x00F326	0x00F328	instrucao_remontada	Queda do fluxo de 0x00F324 (move).
+0x00F328	0x00F32C	instrucao_remontada	Queda do fluxo de 0x00F326 (moveq).
+0x00F32C	0x00F330	instrucao_remontada	Queda do fluxo de 0x00F328 (move).
+0x00F330	0x00F334	instrucao_remontada	Queda do fluxo de 0x00F32C (movea).
+0x00F334	0x00F338	instrucao_remontada	Queda do fluxo de 0x00F330 (move).
+0x00F338	0x00F33A	instrucao_remontada	Destino direto de 0x00F384 (bra).
+0x00F33A	0x00F33C	instrucao_remontada	Queda do fluxo de 0x00F338 (move).
+0x00F33C	0x00F340	instrucao_remontada	Queda do fluxo de 0x00F33A (lsl).
+0x00F340	0x00F344	instrucao_remontada	Queda do fluxo de 0x00F33C (move).
+0x00F344	0x00F346	instrucao_remontada	Queda do fluxo de 0x00F340 (movea).
+0x00F346	0x00F348	instrucao_remontada	Queda do fluxo de 0x00F344 (movea).
+0x00F348	0x00F34A	instrucao_remontada	Queda do fluxo de 0x00F346 (move).
+0x00F34A	0x00F34E	instrucao_remontada	Queda do fluxo de 0x00F348 (move).
+0x00F34E	0x00F350	instrucao_remontada	Queda do fluxo de 0x00F34A (bsr).
+0x00F350	0x00F352	instrucao_remontada	Queda do fluxo de 0x00F34E (move).
+0x00F352	0x00F354	instrucao_remontada	Queda do fluxo de 0x00F350 (movea).
+0x00F354	0x00F356	instrucao_remontada	Queda do fluxo de 0x00F352 (move).
+0x00F356	0x00F358	instrucao_remontada	Queda do fluxo de 0x00F354 (move).
+0x00F358	0x00F35C	instrucao_remontada	Queda do fluxo de 0x00F356 (move).
+0x00F35C	0x00F35E	instrucao_remontada	Destino direto de 0x00F38E (bra).
+0x00F364	0x00F366	instrucao_remontada	Destino direto de 0x00F322 (bne).
+0x00F366	0x00F368	instrucao_remontada	Queda do fluxo de 0x00F364 (move).
+0x00F368	0x00F36A	instrucao_remontada	Seletor 1 da tabela 0x00F2FE, cujos words são lidos e usados no salto/chamada indexada em 0x00F2FA.
+0x00F36A	0x00F36C	instrucao_remontada	Queda do fluxo de 0x00F368 (cmpa).
+0x00F36C	0x00F36E	instrucao_remontada	Queda do fluxo de 0x00F36A (bne).
+0x00F36E	0x00F370	instrucao_remontada	Queda do fluxo de 0x00F36C (tst).
+0x00F370	0x00F372	instrucao_remontada	Queda do fluxo de 0x00F36E (bne).
+0x00F372	0x00F374	instrucao_remontada	Queda do fluxo de 0x00F370 (st).
+0x00F374	0x00F378	instrucao_remontada	Queda do fluxo de 0x00F372 (moveq).
+0x00F378	0x00F37C	instrucao_remontada	Queda do fluxo de 0x00F374 (move).
+0x00F37C	0x00F380	instrucao_remontada	Queda do fluxo de 0x00F378 (movea).
+0x00F380	0x00F384	instrucao_remontada	Queda do fluxo de 0x00F37C (move).
+0x00F384	0x00F386	instrucao_remontada	Queda do fluxo de 0x00F380 (ori).
+0x00F386	0x00F388	instrucao_remontada	Seletor 2 da tabela 0x00F2FE, cujos words são lidos e usados no salto/chamada indexada em 0x00F2FA.
+0x00F388	0x00F38A	instrucao_remontada	Queda do fluxo de 0x00F386 (tst).
+0x00F38A	0x00F38C	instrucao_remontada	Queda do fluxo de 0x00F388 (bne).
+0x00F38C	0x00F38E	instrucao_remontada	Queda do fluxo de 0x00F38A (st).
+0x00F38E	0x00F390	instrucao_remontada	Queda do fluxo de 0x00F38C (move).
+0x00F390	0x00F392	instrucao_remontada	Seletor 3 da tabela 0x00F2FE, cujos words são lidos e usados no salto/chamada indexada em 0x00F2FA.
+0x00F392	0x00F394	instrucao_remontada	Queda do fluxo de 0x00F390 (cmpa).
+0x00F394	0x00F396	instrucao_remontada	Queda do fluxo de 0x00F392 (bne).
+0x00F396	0x00F398	instrucao_remontada	Queda do fluxo de 0x00F394 (clr).
+0x00F398	0x00F39A	instrucao_remontada	Queda do fluxo de 0x00F396 (clr).
+0x00F3E8	0x00F3EA	instrucao_remontada	Seletor 3 da tabela 0x00F3E0, cujos words são lidos e usados no salto/chamada indexada em 0x00F3D2.
+0x00F3EA	0x00F3EE	instrucao_remontada	Queda do fluxo de 0x00F3E8 (move).
+0x00F3EE	0x00F3F2	instrucao_remontada	Queda do fluxo de 0x00F3EA (ori).
+0x00F3F2	0x00F3F4	instrucao_remontada	Queda do fluxo de 0x00F3EE (move).
+0x00F3F4	0x00F3F6	instrucao_remontada	Queda do fluxo de 0x00F3F2 (move).
+0x00F3F6	0x00F3F8	instrucao_remontada	Queda do fluxo de 0x00F3F4 (moveq).
+0x00F3F8	0x00F3FA	instrucao_remontada	Queda do fluxo de 0x00F3F6 (move).
+0x00F3FA	0x00F3FC	instrucao_remontada	Queda do fluxo de 0x00F3F8 (move).
+0x00F3FC	0x00F3FE	instrucao_remontada	Queda do fluxo de 0x00F3FA (cmp).
+0x00F3FE	0x00F400	instrucao_remontada	Queda do fluxo de 0x00F3FC (beq).
+0x00F400	0x00F402	instrucao_remontada	Queda do fluxo de 0x00F3FE (move).
+0x00F402	0x00F404	instrucao_remontada	Queda do fluxo de 0x00F400 (beq).
+0x00F404	0x00F406	instrucao_remontada	Queda do fluxo de 0x00F402 (move).
+0x00F406	0x00F408	instrucao_remontada	Queda do fluxo de 0x00F404 (move).
+0x00F408	0x00F40A	instrucao_remontada	Queda do fluxo de 0x00F406 (subq).
+0x00F40A	0x00F40C	instrucao_remontada	Queda do fluxo de 0x00F408 (bne).
+0x00F40C	0x00F40E	instrucao_remontada	Destino direto de 0x00F400 (beq).
+0x00F40E	0x00F410	instrucao_remontada	Queda do fluxo de 0x00F40C (move).
+0x00F410	0x00F412	instrucao_remontada	Queda do fluxo de 0x00F40E (clr).
+0x00F412	0x00F414	instrucao_remontada	Queda do fluxo de 0x00F410 (move).
+0x00F6CE	0x00F6D4	instrucao_remontada	Continuidade após instrução estabelecida 0x00F6C8 (move).
+0x00F6D4	0x00F6D6	instrucao_remontada	Queda do fluxo de 0x00F6CE (jsr).
+0x00F6D6	0x00F6DC	instrucao_remontada	Queda do fluxo de 0x00F6D4 (movea).
+0x00F6DC	0x00F6E2	instrucao_remontada	Queda do fluxo de 0x00F6D6 (move).
+0x013572	0x013578	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B1A guarda o deslocamento do handler.
+0x013578	0x01357A	trap_line_a	Queda do fluxo de 0x013572 (move).
+0x01357A	0x013582	instrucao_remontada	Queda do fluxo de 0x013578 (trap).
+0x013582	0x013586	instrucao_remontada	Queda do fluxo de 0x01357A (move).
+0x013586	0x01358A	instrucao_remontada	Queda do fluxo de 0x013582 (beq).
+0x01358A	0x01358C	instrucao_remontada	Queda do fluxo de 0x013586 (movea).
+0x01358C	0x013590	instrucao_remontada	Queda do fluxo de 0x01358A (adda).
+0x013590	0x013592	instrucao_remontada	Queda do fluxo de 0x01358C (movea).
+0x013592	0x013596	instrucao_remontada	Queda do fluxo de 0x013590 (move).
+0x013596	0x01359C	instrucao_remontada	Queda do fluxo de 0x013592 (move).
+0x01359C	0x0135A0	instrucao_remontada	Queda do fluxo de 0x013596 (move).
+0x0135A0	0x0135A6	instrucao_remontada	Queda do fluxo de 0x01359C (move).
+0x0135A6	0x0135A8	instrucao_remontada	Queda do fluxo de 0x0135A0 (subi).
+0x0135A8	0x0135AA	instrucao_remontada	Queda do fluxo de 0x0135A6 (bge).
+0x0135AA	0x0135AE	instrucao_remontada	Queda do fluxo de 0x0135A8 (moveq).
+0x0135AE	0x0135B6	instrucao_remontada	Queda do fluxo de 0x0135AA (movem).
+0x0135B6	0x0135B8	instrucao_remontada	Queda do fluxo de 0x0135AE (movea).
+0x0135B8	0x0135BA	instrucao_remontada	Queda do fluxo de 0x0135B6 (movea).
+0x0135BA	0x0135BC	instrucao_remontada	Queda do fluxo de 0x0135B8 (moveq).
+0x0135BC	0x0135C0	instrucao_remontada	Queda do fluxo de 0x0135BA (bset).
+0x0135C0	0x0135C2	instrucao_remontada	Queda do fluxo de 0x0135BC (or).
+0x0135C2	0x0135C6	instrucao_remontada	Queda do fluxo de 0x0135C0 (nop).
+0x0135C6	0x0135CA	instrucao_remontada	Queda do fluxo de 0x0135C2 (movem).
+0x0135CA	0x0135CE	instrucao_remontada	Queda do fluxo de 0x0135C6 (lea).
+0x0135CE	0x0135D0	instrucao_remontada	Queda do fluxo de 0x0135CA (lea).
+0x0135D0	0x0135D2	instrucao_remontada	Queda do fluxo de 0x0135CE (moveq).
+0x0135D2	0x0135D4	instrucao_remontada	Queda do fluxo de 0x0135D0 (move).
+0x0135D4	0x0135DC	instrucao_remontada	Queda do fluxo de 0x0135D2 (move).
+0x0135DC	0x0135DE	instrucao_remontada	Queda do fluxo de 0x0135D4 (movea).
+0x0135DE	0x0135E2	instrucao_remontada	Queda do fluxo de 0x0135DC (lsl).
+0x0135E2	0x0135E6	instrucao_remontada	Queda do fluxo de 0x0135DE (move).
+0x0135E6	0x0135E8	instrucao_remontada	Queda do fluxo de 0x0135E2 (move).
+0x0135E8	0x0135EA	instrucao_remontada	Queda do fluxo de 0x0135E6 (move).
+0x0135EA	0x0135EE	instrucao_remontada	Queda do fluxo de 0x0135E8 (movea).
+0x0135EE	0x0135F6	instrucao_remontada	Queda do fluxo de 0x0135EA (movem).
+0x0135F6	0x0135F8	instrucao_remontada	Queda do fluxo de 0x0135EE (movea).
+0x0135F8	0x0135FA	instrucao_remontada	Queda do fluxo de 0x0135F6 (movea).
+0x0135FA	0x0135FC	instrucao_remontada	Queda do fluxo de 0x0135F8 (moveq).
+0x0135FC	0x013600	instrucao_remontada	Queda do fluxo de 0x0135FA (bset).
+0x013600	0x013602	instrucao_remontada	Queda do fluxo de 0x0135FC (or).
+0x013602	0x013606	instrucao_remontada	Queda do fluxo de 0x013600 (nop).
+0x013606	0x013608	instrucao_remontada	Queda do fluxo de 0x013602 (movem).
+0x013608	0x01360A	instrucao_remontada	Queda do fluxo de 0x013606 (moveq).
+0x01360A	0x01360C	instrucao_remontada	Queda do fluxo de 0x013608 (move).
+0x01360C	0x013614	instrucao_remontada	Queda do fluxo de 0x01360A (move).
+0x013614	0x013616	instrucao_remontada	Queda do fluxo de 0x01360C (movea).
+0x013616	0x01361A	instrucao_remontada	Queda do fluxo de 0x013614 (lsl).
+0x01361A	0x01361E	instrucao_remontada	Queda do fluxo de 0x013616 (move).
+0x01361E	0x013620	instrucao_remontada	Queda do fluxo de 0x01361A (move).
+0x013620	0x013622	instrucao_remontada	Queda do fluxo de 0x01361E (move).
+0x013622	0x013626	instrucao_remontada	Queda do fluxo de 0x013620 (movea).
+0x013626	0x01362E	instrucao_remontada	Queda do fluxo de 0x013622 (movem).
+0x01362E	0x013630	instrucao_remontada	Queda do fluxo de 0x013626 (movea).
+0x013630	0x013632	instrucao_remontada	Queda do fluxo de 0x01362E (movea).
+0x013632	0x013634	instrucao_remontada	Queda do fluxo de 0x013630 (moveq).
+0x013634	0x013638	instrucao_remontada	Queda do fluxo de 0x013632 (bset).
+0x013638	0x01363A	instrucao_remontada	Queda do fluxo de 0x013634 (or).
+0x01363A	0x01363E	instrucao_remontada	Queda do fluxo de 0x013638 (nop).
+0x01363E	0x013640	instrucao_remontada	Queda do fluxo de 0x01363A (movem).
+0x013640	0x013644	instrucao_remontada	Queda do fluxo de 0x01363E (moveq).
+0x013644	0x01364C	instrucao_remontada	Queda do fluxo de 0x013640 (movem).
+0x01364C	0x01364E	instrucao_remontada	Queda do fluxo de 0x013644 (movea).
+0x01364E	0x013650	instrucao_remontada	Queda do fluxo de 0x01364C (movea).
+0x013650	0x013652	instrucao_remontada	Queda do fluxo de 0x01364E (moveq).
+0x013652	0x013656	instrucao_remontada	Queda do fluxo de 0x013650 (bset).
+0x013656	0x013658	instrucao_remontada	Queda do fluxo de 0x013652 (or).
+0x013658	0x01365C	instrucao_remontada	Queda do fluxo de 0x013656 (nop).
+0x01365C	0x01365E	instrucao_remontada	Destino direto de 0x013582 (beq).
+0x01365E	0x013662	instrucao_remontada	Destino direto de 0x01366A (bsr).
+0x013662	0x013664	instrucao_remontada	Queda do fluxo de 0x01365E (movea).
+0x013664	0x013668	instrucao_remontada	Queda do fluxo de 0x013662 (adda).
+0x013668	0x01366A	instrucao_remontada	Queda do fluxo de 0x013664 (movea).
+0x01366A	0x01366C	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B1E guarda o deslocamento do handler.
+0x01366C	0x013674	instrucao_remontada	Queda do fluxo de 0x01366A (bsr).
+0x013674	0x01367C	instrucao_remontada	Queda do fluxo de 0x01366C (andi).
+0x01367C	0x01367E	instrucao_remontada	Queda do fluxo de 0x013674 (andi).
+0x01367E	0x013680	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B2A guarda o deslocamento do handler.
+0x013680	0x013688	instrucao_remontada	Queda do fluxo de 0x01367E (bsr).
+0x013688	0x01368A	instrucao_remontada	Queda do fluxo de 0x013680 (ori).
+0x01368A	0x01368C	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B2E guarda o deslocamento do handler.
+0x01368C	0x013694	instrucao_remontada	Queda do fluxo de 0x01368A (bsr).
+0x013694	0x013696	instrucao_remontada	Queda do fluxo de 0x01368C (andi).
+0x013696	0x013698	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B36 guarda o deslocamento do handler.
+0x013698	0x0136A0	instrucao_remontada	Queda do fluxo de 0x013696 (bsr).
+0x0136A0	0x0136A2	instrucao_remontada	Queda do fluxo de 0x013698 (ori).
+0x0136A2	0x0136A4	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B3A guarda o deslocamento do handler.
+0x0136A4	0x0136AC	instrucao_remontada	Queda do fluxo de 0x0136A2 (bsr).
+0x0136AC	0x0136AE	instrucao_remontada	Queda do fluxo de 0x0136A4 (andi).
+0x0136AE	0x0136B0	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B46 guarda o deslocamento do handler.
+0x0136B0	0x0136B8	instrucao_remontada	Queda do fluxo de 0x0136AE (bsr).
+0x0136B8	0x0136BA	instrucao_remontada	Queda do fluxo de 0x0136B0 (ori).
+0x0136BA	0x0136BC	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B4A guarda o deslocamento do handler.
+0x0136BC	0x0136C4	instrucao_remontada	Queda do fluxo de 0x0136BA (bsr).
+0x0136C4	0x0136C6	instrucao_remontada	Queda do fluxo de 0x0136BC (andi).
+0x0136C6	0x0136C8	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B52 guarda o deslocamento do handler.
+0x0136C8	0x0136D0	instrucao_remontada	Queda do fluxo de 0x0136C6 (bsr).
+0x0136D0	0x0136D2	instrucao_remontada	Queda do fluxo de 0x0136C8 (ori).
+0x0136D2	0x0136D4	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B56 guarda o deslocamento do handler.
+0x0136D4	0x0136DC	instrucao_remontada	Queda do fluxo de 0x0136D2 (bsr).
+0x0136DC	0x0136DE	instrucao_remontada	Queda do fluxo de 0x0136D4 (andi).
+0x0136DE	0x0136E2	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B5E guarda o deslocamento do handler.
+0x0136E2	0x0136EA	instrucao_remontada	Queda do fluxo de 0x0136DE (bsr).
+0x0136EA	0x0136EC	instrucao_remontada	Queda do fluxo de 0x0136E2 (ori).
+0x0136EC	0x0136F0	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B62 guarda o deslocamento do handler.
+0x0136F0	0x0136F8	instrucao_remontada	Queda do fluxo de 0x0136EC (bsr).
+0x0136F8	0x0136FA	instrucao_remontada	Queda do fluxo de 0x0136F0 (andi).
+0x0136FA	0x0136FE	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B6A guarda o deslocamento do handler.
+0x0136FE	0x013702	instrucao_remontada	Queda do fluxo de 0x0136FA (bsr).
+0x013702	0x013706	instrucao_remontada	Queda do fluxo de 0x0136FE (move).
+0x013706	0x013708	instrucao_remontada	Queda do fluxo de 0x013702 (and).
+0x0138D8	0x0138DA	instrucao_remontada	Descritor selecionado em $012D1C, campo +$50 aponta à tabela $013B1A. Posição 0x013B26 guarda o deslocamento do handler.

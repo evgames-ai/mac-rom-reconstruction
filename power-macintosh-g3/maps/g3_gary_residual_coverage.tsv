@@ -1,0 +1,339 @@
+start	end_exclusive	classification	evidence
+0x320048	0x32004C	estrutura	slot +0xc de bootstrap já simbólico, destino 0x320574
+0x32004C	0x320050	estrutura	slot +0x10 de bootstrap já simbólico, destino 0x322794
+0x320050	0x320054	estrutura	slot +0x14 de bootstrap já simbólico, destino 0x322784
+0x320058	0x320074	zeros	campo zerado entre os slots +0x18 e +0x38 do cabeçalho interno
+0x320094	0x3200B0	zeros	sequência nula após os slots do bootstrap
+0x3200B0	0x3201BC	zeros	diretiva zero existente no intervalo de cabeçalho, antes da entrada 0x3201BC
+0x320938	0x32093C	instrucao_remontada	sequência SYNC anterior ao desvio de bootstrap em 0x320944
+0x32093C	0x320940	instrucao_remontada	sequência SYNC anterior ao desvio de bootstrap em 0x320944
+0x320940	0x320944	instrucao_remontada	sequência SYNC anterior ao desvio de bootstrap em 0x320944
+0x320944	0x320948	instrucao_remontada	desvio delimitado para inicialização do dicionário em 0x32097C
+0x320974	0x320978	instrucao_remontada	ISYNC delimitado após BCTR e antes da entrada de inicialização 0x32097C
+0x320978	0x32097C	instrucao_remontada	ISYNC delimitado após BCTR e antes da entrada de inicialização 0x32097C
+0x320B5C	0x320B60	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320B90	0x320B94	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320BE0	0x320BE4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320C18	0x320C1C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320C88	0x320C8C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320CA8	0x320CAC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320CC8	0x320CCC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320CE8	0x320CEC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320D08	0x320D0C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320D28	0x320D2C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320D48	0x320D4C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320D68	0x320D6C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320DC0	0x320DC4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320DE0	0x320DE4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320E14	0x320E1C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320EC8	0x320ECC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320F08	0x320F0C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320F48	0x320F4C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320F70	0x320F74	zeros	sequência de bytes nulos, com finalidade não inferida
+0x320FC8	0x320FCC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3210A8	0x3210AC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321108	0x32110C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321128	0x32112C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3211A0	0x3211A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3211D0	0x3211D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321248	0x32124C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3212D0	0x3212D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321308	0x32130C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321328	0x32132C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321380	0x321384	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3213C0	0x3213C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3213E8	0x3213EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321460	0x321464	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3214F0	0x3214F4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321528	0x32152C	instrucao_remontada	slot NOP entre RFI e a sequência MFSRPG
+0x321770	0x321774	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321BC8	0x321BCC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321D14	0x321D18	slot_zero_papel_indeterminado	slot inicial zero da palavra <ext-int>; atualização em runtime ainda não demonstrada
+0x321D18	0x321D1C	instrucao_remontada	retorno delimitado após o slot zero de <ext-int>
+0x321D2C	0x321D30	slot_zero_papel_indeterminado	slot inicial zero da palavra crash; atualização em runtime ainda não demonstrada
+0x321D30	0x321D34	instrucao_remontada	retorno delimitado após o slot zero de crash
+0x321D78	0x321D7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321DB0	0x321DB4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321E40	0x321E44	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321F04	0x321F0C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x321F78	0x321F7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322034	0x322038	instrucao_remontada	três NOP após RFI de retorno de contexto
+0x322038	0x32203C	instrucao_remontada	três NOP após RFI de retorno de contexto
+0x32203C	0x322040	instrucao_remontada	três NOP após RFI de retorno de contexto
+0x322040	0x322044	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322190	0x322194	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3221B8	0x3221BC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322238	0x32223C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3222D0	0x3222D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322330	0x322334	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322370	0x322374	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3223A0	0x3223A4	instrucao_remontada	slot NOP antes da rotina comum de (pushlocals)
+0x3223D8	0x3223DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32240C	0x322410	instrucao_remontada	stub local índice 3, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322410	0x322414	instrucao_remontada	stub local índice 3, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x322414	0x322418	instrucao_remontada	stub local índice 4, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322418	0x32241C	instrucao_remontada	stub local índice 4, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x32241C	0x322420	instrucao_remontada	stub local índice 5, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322420	0x322424	instrucao_remontada	stub local índice 5, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x322424	0x322428	instrucao_remontada	stub local índice 6, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322428	0x32242C	instrucao_remontada	stub local índice 6, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x32242C	0x322430	instrucao_remontada	stub local índice 7, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322430	0x322434	instrucao_remontada	stub local índice 7, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x322434	0x322438	instrucao_remontada	stub local índice 8, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8
+0x322438	0x32243C	instrucao_remontada	stub local índice 8, base 0x3223F4 em 0x326AD0; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3223A4
+0x322448	0x32244C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322474	0x322478	instrucao_remontada	stub local índice 2, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x322478	0x32247C	instrucao_remontada	stub local índice 2, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x32247C	0x322480	instrucao_remontada	stub local índice 3, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x322480	0x322484	instrucao_remontada	stub local índice 3, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x322484	0x322488	instrucao_remontada	stub local índice 4, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x322488	0x32248C	instrucao_remontada	stub local índice 4, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x32248C	0x322490	instrucao_remontada	stub local índice 5, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x322490	0x322494	instrucao_remontada	stub local índice 5, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x322494	0x322498	instrucao_remontada	stub local índice 6, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x322498	0x32249C	instrucao_remontada	stub local índice 6, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x32249C	0x3224A0	instrucao_remontada	stub local índice 7, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8
+0x3224A0	0x3224A4	instrucao_remontada	stub local índice 7, base 0x322464 em 0x326B18; xa+ em 0x323D14 multiplica por 8; rotina comum 0x32243C
+0x3224DC	0x3224E0	instrucao_remontada	stub local índice 2, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x3224E0	0x3224E4	instrucao_remontada	stub local índice 2, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x3224E4	0x3224E8	instrucao_remontada	stub local índice 3, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x3224E8	0x3224EC	instrucao_remontada	stub local índice 3, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x3224EC	0x3224F0	instrucao_remontada	stub local índice 4, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x3224F0	0x3224F4	instrucao_remontada	stub local índice 4, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x3224F4	0x3224F8	instrucao_remontada	stub local índice 5, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x3224F8	0x3224FC	instrucao_remontada	stub local índice 5, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x3224FC	0x322500	instrucao_remontada	stub local índice 6, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x322500	0x322504	instrucao_remontada	stub local índice 6, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x322504	0x322508	instrucao_remontada	stub local índice 7, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8
+0x322508	0x32250C	instrucao_remontada	stub local índice 7, base 0x3224CC em 0x326B48; xa+ em 0x323D14 multiplica por 8; rotina comum 0x3224A4
+0x322538	0x32253C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322558	0x32255C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322578	0x32257C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3225A0	0x3225A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3225C0	0x3225C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3225E8	0x3225EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322608	0x32260C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322630	0x322634	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322658	0x32265C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322680	0x322684	instrucao_remontada	slot NOP entre BLR e a rotina de tradução 0x322684
+0x322818	0x32281C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3228E8	0x3228EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322910	0x322914	zeros	sequência de bytes nulos, com finalidade não inferida
+0x322938	0x32293C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323488	0x32348C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3234A8	0x3234AC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323520	0x323524	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323568	0x32356C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323590	0x323594	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3235B8	0x3235BC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3235D0	0x3235D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323600	0x323604	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323638	0x32363C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3236D8	0x3236DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323708	0x32370C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323738	0x32373C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323768	0x32376C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323790	0x323794	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3237B8	0x3237BC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3237E0	0x3237E4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323800	0x323804	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323828	0x32382C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323858	0x32385C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323880	0x323884	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3238A8	0x3238AC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323920	0x323924	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323948	0x32394C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323968	0x32396C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323988	0x32398C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3239B0	0x3239B4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323AA8	0x323AAC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323B00	0x323B04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323B28	0x323B2C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323B50	0x323B54	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323B78	0x323B7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323B98	0x323B9C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323BB8	0x323BBC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323BD8	0x323BDC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323BF8	0x323BFC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323C18	0x323C1C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323C38	0x323C3C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323C58	0x323C5C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323C78	0x323C7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323CC0	0x323CC4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323CE8	0x323CEC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323D00	0x323D04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323D28	0x323D2C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323D58	0x323D5C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323D70	0x323D74	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323DB8	0x323DBC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E00	0x323E04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E18	0x323E1C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E30	0x323E34	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E60	0x323E64	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E78	0x323E7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323E90	0x323E94	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323EC0	0x323EC4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323ED8	0x323EDC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323F00	0x323F04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323F58	0x323F5C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323FB0	0x323FB4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x323FD4	0x323FD8	instrucao_remontada	segundo retorno contíguo após u*
+0x323FD8	0x323FDC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324008	0x32400C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324030	0x324034	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324058	0x32405C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32407C	0x324080	instrucao_remontada	segundo retorno contíguo após /
+0x324080	0x324084	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324108	0x32410C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324138	0x32413C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324258	0x32425C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3242C8	0x3242CC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324300	0x324304	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324348	0x32434C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324370	0x324374	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324398	0x32439C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3243C0	0x3243C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3243E8	0x3243EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324410	0x324414	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324440	0x324444	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324470	0x324474	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3244A0	0x3244A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3244D0	0x3244D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324500	0x324504	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324530	0x324534	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324560	0x324564	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324590	0x324594	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3245C0	0x3245C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3245F0	0x3245F4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324730	0x324734	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324750	0x324754	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324770	0x324774	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3248E8	0x3248EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324988	0x32498C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324A14	0x324A18	instrucao_remontada	desvio delimitado para 0x324A20, sem entrada independente confirmada
+0x324A88	0x324A8C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324B60	0x324B64	instrucao_remontada	desvio delimitado para 0x324B68, sem entrada independente confirmada
+0x324B98	0x324B9C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324BD0	0x324BD4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324C10	0x324C14	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324C30	0x324C34	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324C78	0x324C7C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324CE0	0x324CE4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324D28	0x324D2C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324D48	0x324D4C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324D88	0x324D8C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324DA8	0x324DAC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324DE8	0x324DEC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324E88	0x324E8C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324ED8	0x324EDC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324F40	0x324F44	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324F68	0x324F6C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x324F88	0x324F8C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325008	0x32500C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325124	0x32512C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32514C	0x325154	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325174	0x325178	forth_celula_inline	`fc-addr: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325178	0x32517C	forth_celula_inline	`fc-addr: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x32519C	0x3251A0	forth_celula_inline	`fc-offset16?: MFLR/BL em 0x325194; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x3251A0	0x3251A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3251C4	0x3251C8	forth_celula_inline	`fc-spread: MFLR/BL em 0x3251BC; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x3251C8	0x3251CC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3251EC	0x3251F0	forth_celula_inline	`loading?: MFLR/BL em 0x3251E4; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x3251F0	0x3251F4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325214	0x325218	forth_celula_inline	`instance?: MFLR/BL em 0x32520C; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325218	0x32521C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325234	0x325238	forth_celula_inline	`str#: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325238	0x32523C	forth_celula_inline	`str#: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325254	0x325258	forth_celula_inline	`str0: MFLR/BL em 0x32524C; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325258	0x32525C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325274	0x325278	forth_celula_inline	`str1: MFLR/BL em 0x32526C; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325278	0x32527C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325294	0x325298	forth_celula_inline	`name: MFLR/BL em 0x32528C; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325298	0x32529C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3252B4	0x3252B8	forth_celula_inline	`fcode#: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x3252B8	0x3252BC	forth_celula_inline	`fcode#: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x3252D8	0x3252DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3252F8	0x3252FC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325318	0x32531C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325338	0x32533C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325358	0x32535C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325378	0x32537C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325398	0x32539C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3253B8	0x3253BC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3253D8	0x3253DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3253F8	0x3253FC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325418	0x32541C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325438	0x32543C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325478	0x32547C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3254B8	0x3254BC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3254F0	0x3254F4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325508	0x32550C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325520	0x325524	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325730	0x325734	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325800	0x325804	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325858	0x32585C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325874	0x325878	forth_celula_inline	state: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325878	0x32587C	forth_celula_inline	state: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x3258A0	0x3258A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3258C4	0x3258C8	forth_celula_inline	global-words: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x3258C8	0x3258CC	forth_celula_inline	global-words: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x3258EC	0x3258F0	forth_celula_inline	active-package: MFLR/BL em 0x3258E4; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x3258F0	0x3258F4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32590C	0x325910	forth_celula_inline	my-self: MFLR/BL em 0x325904; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325910	0x325914	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325970	0x325974	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3259C0	0x3259C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325AE0	0x325AE4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325B6C	0x325B70	forth_celula_inline	(latest): helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325B70	0x325B74	forth_celula_inline	(latest): helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325C30	0x325C34	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325D7C	0x325D80	forth_celula_inline	free-hdrs: MFLR/BL em 0x325D74; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325D80	0x325D84	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325D9C	0x325DA0	forth_celula_inline	&fc: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325DA0	0x325DA4	forth_celula_inline	&fc: helper 0x321294–0x3212A0 devolve endereço do armazenamento inline ao empilhar LR
+0x325DBC	0x325DC0	forth_celula_inline	`lastfc: MFLR/BL em 0x325DB4; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x325DC0	0x325DC4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325E00	0x325E04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325F38	0x325F3C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x325FC0	0x325FC4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326038	0x32603C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326080	0x326084	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326170	0x326174	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3261A0	0x3261A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3262C0	0x3262C4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3263E8	0x3263EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326430	0x326434	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326500	0x326504	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326530	0x326534	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32657C	0x326580	forth_celula_inline	`there: MFLR/BL em 0x326574; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x326580	0x326584	zeros	sequência de bytes nulos, com finalidade não inferida
+0x32659C	0x3265A0	forth_celula_inline	`depth: MFLR/BL em 0x326594; leitor 0x321190–0x321198 carrega 32 bits do endereço de retorno
+0x3265A0	0x3265A4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326738	0x32673C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3267F8	0x3267FC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326890	0x326894	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3268D8	0x3268DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3269E8	0x3269EC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326A70	0x326A74	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326AF0	0x326AF4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326CA0	0x326CA4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326D18	0x326D1C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326D60	0x326D64	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326E68	0x326E6C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326F00	0x326F04	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326F38	0x326F3C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326FB8	0x326FBC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x326FF0	0x326FF4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327090	0x327094	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327148	0x32714C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3271D0	0x3271D4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327200	0x327204	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327238	0x32723C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327270	0x327274	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3272E0	0x3272E4	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327348	0x32734C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327368	0x32736C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x3275D8	0x3275DC	zeros	sequência de bytes nulos, com finalidade não inferida
+0x327758	0x32775C	zeros	sequência de bytes nulos, com finalidade não inferida
+0x34ADE5	0x34ADEC	cauda_fcode_papel_indeterminado	sete bytes 0xFF após o fim validado da imagem e antes do fim .text; finalidade ainda não demonstrada
+0x34ADEC	0x34AE04	zeros	zeros fisicamente fora da seção .text, cujo limite é 0x34ADEC

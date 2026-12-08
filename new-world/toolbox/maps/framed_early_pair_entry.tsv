@@ -1,0 +1,3 @@
+selector	entry	target	dispatcher
+frame	0x02107A	0x021010	LINK A6 and matching MOVEM save/restore, UNLK A6, RTS
+frame	0x021E10	0x021D60	LINK A6 and matching MOVEM save/restore, UNLK A6, RTS

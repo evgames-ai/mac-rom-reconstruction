@@ -1,0 +1,4 @@
+record	sound_header	sample_start	sample_end_or_next_record	record_end	encoding	fixed_rate_hz	frame_count_or_sample_bytes	compression_id	packet_bits	sample_bits	sha256
+0x0BD4C4	0x0BD4D8	0x0BD518	0x0C2722	0x0C2722	0xFE	22050.0	1399	6	120	16	e323fa722b3eb091ce0b494eca06067a7d07258150fc5db921a2fa80717b186b
+0x0C2722	0x0C2736	0x0C2776	0x0C67BE	0x0C67BE	0xFE	22050.0	1096	6	120	16	ea35e92a7a0aa333abda39ee65d445eac9b29f5c09d589b4ac303386ea2ef681
+0x0C67BE	0x0C67D2	0x0C67E8	0x0CE1B2	0x0CE1BC	0x00	22254.545455932617	31178	0	0	8	67049613358333bdbe383fe717b5c6a9eae6aec8b9d2b4f6dc10ae05e09d529c

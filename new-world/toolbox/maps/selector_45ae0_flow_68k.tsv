@@ -1,0 +1,110 @@
+instruction	destination	decoded_operand	status
+0x045AE0	0x04801E	selector 0 via JMP at $0459E4	novo destino
+0x045AE4	0x04638A	selector 1 via JMP at $0459E4	novo destino
+0x045AE8	0x046A58	selector 2 via JMP at $0459E4	novo destino
+0x045AEC	0x045FE0	selector 3 via JMP at $0459E4	novo destino
+0x045AF0	0x0476AE	selector 4 via JMP at $0459E4	novo destino
+0x045AF4	0x047B64	selector 5 via JMP at $0459E4	novo destino
+0x045AF8	0x045F02	selector 6 via JMP at $0459E4	novo destino
+0x045AFC	0x047E28	selector 7 via JMP at $0459E4	novo destino
+0x045B00	0x047EBE	selector 8 via JMP at $0459E4	novo destino
+0x045B04	0x04739A	selector 9 via JMP at $0459E4	novo destino
+0x045B08	0x047C18	selector 10 via JMP at $0459E4	novo destino
+0x045B0C	0x047C56	selector 11 via JMP at $0459E4	novo destino
+0x045B10	0x047C8E	selector 12 via JMP at $0459E4	novo destino
+0x045B14	0x047CC6	selector 13 via JMP at $0459E4	novo destino
+0x045B18	0x047CFE	selector 14 via JMP at $0459E4	novo destino
+0x045B1C	0x047D36	selector 15 via JMP at $0459E4	novo destino
+0x045B20	0x047B9E	selector 16 via JMP at $0459E4	novo destino
+0x045B24	0x047BD6	selector 17 via JMP at $0459E4	novo destino
+0x045B28	0x0465DE	selector 18 via JMP at $0459E4	novo destino
+0x045B2C	0x046E62	selector 19 via JMP at $0459E4	novo destino
+0x045B30	0x0467A2	selector 20 via JMP at $0459E4	novo destino
+0x045B34	0x046D60	selector 21 via JMP at $0459E4	novo destino
+0x045B38	0x047648	selector 22 via JMP at $0459E4	novo destino
+0x045B3C	0x047FFC	selector 23 via JMP at $0459E4	destino já mapeado
+0x045B40	0x046DBE	selector 24 via JMP at $0459E4	novo destino
+0x045B44	0x045C7E	selector 25 via JMP at $0459E4	novo destino
+0x045B48	0x045ACC	selector 26 via JMP at $0459E4	novo destino
+0x045B4C	0x045ACC	selector 27 via JMP at $0459E4	novo destino
+0x045B50	0x046BC2	selector 28 via JMP at $0459E4	novo destino
+0x045B54	0x046C1E	selector 29 via JMP at $0459E4	novo destino
+0x045B58	0x046B3A	selector 30 via JMP at $0459E4	novo destino
+0x045B5C	0x047282	selector 31 via JMP at $0459E4	novo destino
+0x045B60	0x047318	selector 32 via JMP at $0459E4	novo destino
+0x045B64	0x047F2E	selector 33 via JMP at $0459E4	novo destino
+0x045B68	0x047F4C	selector 34 via JMP at $0459E4	novo destino
+0x045B6C	0x0468AC	selector 35 via JMP at $0459E4	novo destino
+0x045B70	0x045ACC	selector 36 via JMP at $0459E4	novo destino
+0x045B74	0x046814	selector 37 via JMP at $0459E4	novo destino
+0x045B78	0x045EE4	selector 38 via JMP at $0459E4	novo destino
+0x045B7C	0x045E66	selector 39 via JMP at $0459E4	novo destino
+0x045B80	0x047740	selector 40 via JMP at $0459E4	novo destino
+0x045B84	0x0486B0	selector 41 via JMP at $0459E4	destino já mapeado
+0x045B88	0x048106	selector 42 via JMP at $0459E4	novo destino
+0x045B8C	0x046130	selector 43 via JMP at $0459E4	destino já mapeado
+0x04775A	0x047A50	beq.w $47a50	novo destino
+0x047764	0x047776	beq.b $47776	novo destino
+0x04776C	0x047776	bne.b $47776	novo destino
+0x04777A	0x04778C	beq.b $4778c	novo destino
+0x047782	0x04778C	bne.b $4778c	novo destino
+0x047790	0x0477A2	beq.b $477a2	novo destino
+0x047798	0x0477A2	bne.b $477a2	novo destino
+0x0477A4	0x0477E8	bne.b $477e8	novo destino
+0x0477AA	0x0477BA	beq.b $477ba	novo destino
+0x0477B0	0x0477BA	beq.b $477ba	novo destino
+0x0477B8	0x0477E8	beq.b $477e8	novo destino
+0x0477BE	0x0477CE	beq.b $477ce	novo destino
+0x0477C4	0x0477CE	beq.b $477ce	novo destino
+0x0477CC	0x0477E8	beq.b $477e8	novo destino
+0x0477D2	0x047A50	beq.w $47a50	novo destino
+0x0477DA	0x047A50	beq.w $47a50	novo destino
+0x0477E4	0x047A50	bne.w $47a50	novo destino
+0x04780A	0x047810	bne.b $47810	novo destino
+0x04780E	0x04781A	bra.b $4781a	novo destino
+0x04781E	0x047A46	beq.w $47a46	novo destino
+0x04783C	0x047A24	bra.w $47a24	novo destino
+0x047848	0x047A20	bne.w $47a20	novo destino
+0x047854	0x047A20	bne.w $47a20	novo destino
+0x04785E	0x047874	bne.b $47874	novo destino
+0x047884	0x047A20	beq.w $47a20	novo destino
+0x047892	0x047890	dbra d0, $47890	novo destino
+0x04789C	0x0478A2	beq.b $478a2	novo destino
+0x0478A6	0x04790E	beq.b $4790e	novo destino
+0x0478AC	0x04790E	beq.b $4790e	novo destino
+0x0478B4	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x0478C6	0x0478E0	bne.b $478e0	novo destino
+0x0478D4	0x048030	jsr $48030(pc)	destino já mapeado
+0x0478DE	0x0478F0	bra.b $478f0	novo destino
+0x0478F4	0x04790E	beq.b $4790e	novo destino
+0x047900	0x04790E	bcc.b $4790e	novo destino
+0x047912	0x04797A	beq.b $4797a	novo destino
+0x047918	0x04797A	beq.b $4797a	novo destino
+0x047920	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047932	0x04794C	bne.b $4794c	novo destino
+0x047940	0x048030	jsr $48030(pc)	destino já mapeado
+0x04794A	0x04795C	bra.b $4795c	novo destino
+0x047960	0x04797A	beq.b $4797a	novo destino
+0x04796C	0x04797A	bcc.b $4797a	novo destino
+0x04797E	0x0479E6	beq.b $479e6	novo destino
+0x047984	0x0479E6	beq.b $479e6	novo destino
+0x04798C	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x04799E	0x0479B8	bne.b $479b8	novo destino
+0x0479AC	0x048030	jsr $48030(pc)	destino já mapeado
+0x0479B6	0x0479C8	bra.b $479c8	novo destino
+0x0479CC	0x0479E6	beq.b $479e6	novo destino
+0x0479D8	0x0479E6	bcc.b $479e6	novo destino
+0x0479E8	0x047A20	beq.b $47a20	novo destino
+0x0479F0	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047A02	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047A14	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047A26	0x047A34	beq.b $47a34	novo destino
+0x047A30	0x047840	bls.w $47840	novo destino
+0x047A3A	0x047A46	beq.b $47a46	novo destino
+0x047A58	0x04772A	jsr $4772a(pc)	novo destino
+0x047A64	0x04772A	jsr $4772a(pc)	novo destino
+0x047A70	0x04772A	jsr $4772a(pc)	novo destino
+0x047A7C	0x047AB4	beq.b $47ab4	novo destino
+0x047A84	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047A96	0x045C20	jsr $45c20(pc)	destino já mapeado
+0x047AA8	0x045C20	jsr $45c20(pc)	destino já mapeado

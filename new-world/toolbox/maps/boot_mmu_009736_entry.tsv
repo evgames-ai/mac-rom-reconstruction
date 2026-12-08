@@ -1,0 +1,4 @@
+selector	entry	target	dispatcher
+state-save	0x009736	0x009736	MOVEC save sequence, SR and MOVEM frame matched by restore; exact G3 at 0x006E42
+state-restore	0x0097C2	0x0097C2	MOVEM and MOVEC restore until RTS; exact G3 at 0x006ECE
+next-routine	0x009806	0x009806	stack save and state use follows prior RTS; exact G3 at 0x006F12

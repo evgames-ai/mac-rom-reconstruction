@@ -1,0 +1,124 @@
+start	end_exclusive	classification	evidence
+0x088AAE	0x088AB2	instrucao_remontada	68030, captura de CAAR via MOVEC
+0x088AD8	0x088ADE	instrucao_remontada	queda sequencial de POWERCYCLE030 em $088AD4
+0x088ADE	0x088AE4	instrucao_remontada	fallthrough from 0x088ad8
+0x088AE4	0x088AEA	instrucao_remontada	fallthrough from 0x088ade
+0x088AEA	0x088AF0	instrucao_remontada	fallthrough from 0x088ae4
+0x088AF0	0x088AF4	instrucao_remontada	fallthrough from 0x088aea
+0x088AF4	0x088AF8	instrucao_remontada	fallthrough from 0x088af0
+0x088AF8	0x088AFC	instrucao_remontada	fallthrough from 0x088af4
+0x088AFC	0x088B02	instrucao_remontada	fallthrough from 0x088af8
+0x088B02	0x088B06	instrucao_remontada	fallthrough from 0x088afc
+0x088B06	0x088B0A	instrucao_remontada	fallthrough from 0x088b02
+0x088B0A	0x088B0C	instrucao_remontada	fallthrough from 0x088b06
+0x088B0C	0x088B12	instrucao_remontada	fallthrough from 0x088b0a
+0x088B12	0x088B14	instrucao_remontada	fallthrough from 0x088b0c
+0x088B14	0x088B16	instrucao_remontada	fallthrough from 0x088b12
+0x088B16	0x088B1A	instrucao_remontada	direct edge from 0x088b0a
+0x088B1A	0x088B20	instrucao_remontada	fallthrough from 0x088b16
+0x088B20	0x088B24	instrucao_remontada	fallthrough from 0x088b1a
+0x088B24	0x088B28	instrucao_remontada	fallthrough from 0x088b20
+0x088B28	0x088B2A	instrucao_remontada	fallthrough from 0x088b24
+0x088B2A	0x088B2C	instrucao_remontada	fallthrough from 0x088b28
+0x088B2C	0x088B2E	instrucao_remontada	bloco irmão 68030 após RTS $088B2A, prólogo e caminho de energização correspondem byte a byte
+0x088B2E	0x088B32	instrucao_remontada	fallthrough from 0x088b2c
+0x088B32	0x088B36	instrucao_remontada	fallthrough from 0x088b2e
+0x088B36	0x088B3A	instrucao_remontada	fallthrough from 0x088b32
+0x088B3A	0x088B3E	instrucao_remontada	fallthrough from 0x088b36
+0x088B3E	0x088B42	instrucao_remontada	fallthrough from 0x088b3a
+0x088B42	0x088B46	instrucao_remontada	fallthrough from 0x088b3e
+0x088B46	0x088B48	instrucao_remontada	fallthrough from 0x088b42
+0x088B48	0x088B4C	instrucao_remontada	fallthrough from 0x088b46
+0x088B4C	0x088B50	instrucao_remontada	fallthrough from 0x088b48
+0x088B50	0x088B52	instrucao_remontada	fallthrough from 0x088b4c
+0x088B52	0x088B56	instrucao_remontada	fallthrough from 0x088b50
+0x088B56	0x088B5A	instrucao_remontada	fallthrough from 0x088b52
+0x088B5A	0x088B5E	instrucao_remontada	fallthrough from 0x088b56
+0x088B5E	0x088B64	instrucao_remontada	fallthrough from 0x088b5a
+0x088B64	0x088B68	instrucao_remontada	fallthrough from 0x088b5e
+0x088B68	0x088B6E	instrucao_remontada	fallthrough from 0x088b64
+0x088B6E	0x088B72	instrucao_remontada	fallthrough from 0x088b68
+0x088B72	0x088B76	instrucao_remontada	fallthrough from 0x088b6e
+0x088B76	0x088B78	instrucao_remontada	fallthrough from 0x088b72
+0x088B78	0x088B7E	instrucao_remontada	fallthrough from 0x088b76
+0x088B7E	0x088B80	instrucao_remontada	fallthrough from 0x088b78
+0x088B80	0x088B82	instrucao_remontada	fallthrough from 0x088b7e
+0x088B82	0x088B86	instrucao_remontada	direct edge from 0x088b76
+0x088B86	0x088B8C	instrucao_remontada	fallthrough from 0x088b82
+0x088B8C	0x088B90	instrucao_remontada	fallthrough from 0x088b86
+0x088B90	0x088B94	instrucao_remontada	fallthrough from 0x088b8c
+0x088B94	0x088B96	instrucao_remontada	fallthrough from 0x088b90
+0x088B96	0x088B98	instrucao_remontada	fallthrough from 0x088b94
+0x088B98	0x088B9C	instrucao_remontada	RESTORE030 declarado e selecionado pelos perfis PMGR 9/10/12
+0x088B9C	0x088BA0	instrucao_remontada	fallthrough from 0x088b98
+0x088BA0	0x088BA4	instrucao_remontada	fallthrough from 0x088b9c
+0x088BA4	0x088BAA	instrucao_remontada	fallthrough from 0x088ba0
+0x088BAA	0x088BB0	instrucao_remontada	fallthrough from 0x088ba4
+0x088BB0	0x088BB6	instrucao_remontada	fallthrough from 0x088baa
+0x088BB6	0x088BBC	instrucao_remontada	fallthrough from 0x088bb0
+0x088BBC	0x088BC0	instrucao_remontada	fallthrough from 0x088bb6
+0x088BC0	0x088BC4	instrucao_remontada	fallthrough from 0x088bbc
+0x088BC4	0x088BC8	instrucao_remontada	fallthrough from 0x088bc0
+0x088BC8	0x088BCC	instrucao_remontada	fallthrough from 0x088bc4
+0x088BCC	0x088BD0	instrucao_remontada	fallthrough from 0x088bc8
+0x088BD0	0x088BD4	instrucao_remontada	fallthrough from 0x088bcc
+0x088BD4	0x088BD8	instrucao_remontada	fallthrough from 0x088bd0
+0x088BD8	0x088BDE	instrucao_remontada	fallthrough from 0x088bd4
+0x088BDE	0x088BE2	instrucao_remontada	fallthrough from 0x088bd8
+0x088BE2	0x088BE4	instrucao_remontada	fallthrough from 0x088bde
+0x088BE4	0x088BE6	instrucao_remontada	fallthrough from 0x088be2
+0x088BE6	0x088BEA	instrucao_remontada	bloco irmão 68030 após RTS $088BE4, epílogo de restauração equivalente
+0x088BEA	0x088BEE	instrucao_remontada	fallthrough from 0x088be6
+0x088BEE	0x088BF2	instrucao_remontada	fallthrough from 0x088bea
+0x088BF2	0x088BF6	instrucao_remontada	fallthrough from 0x088bee
+0x088BF6	0x088BFA	instrucao_remontada	fallthrough from 0x088bf2
+0x088BFA	0x088BFC	instrucao_remontada	fallthrough from 0x088bf6
+0x088BFC	0x088C00	instrucao_remontada	fallthrough from 0x088bfa
+0x088C00	0x088C04	instrucao_remontada	fallthrough from 0x088bfc
+0x088C04	0x088C0A	instrucao_remontada	fallthrough from 0x088c00
+0x088C0A	0x088C0E	instrucao_remontada	fallthrough from 0x088c04
+0x088C0E	0x088C10	instrucao_remontada	fallthrough from 0x088c0a
+0x088C10	0x088C12	instrucao_remontada	fallthrough from 0x088c0e
+0x088DF8	0x088E02	instrucao_remontada	callback instalado no estado em $0885B2/$0885B6 e no vetor $019E em $088E94/$088E98
+0x088E02	0x088E06	instrucao_remontada	fallthrough from 0x088df8
+0x088E06	0x088E08	instrucao_remontada	fallthrough from 0x088e02
+0x088E08	0x088E10	instrucao_remontada	fallthrough from 0x088e06
+0x088E10	0x088E14	instrucao_remontada	fallthrough from 0x088e08
+0x088E14	0x088E16	instrucao_remontada	fallthrough from 0x088e10
+0x088E16	0x088E1A	instrucao_remontada	fallthrough from 0x088e14
+0x088E1A	0x088E1C	instrucao_remontada	fallthrough from 0x088e16
+0x088E1C	0x088E1E	instrucao_remontada	fallthrough from 0x088e1a
+0x088E1E	0x088E20	instrucao_remontada	fallthrough from 0x088e1c
+0x088E20	0x088E22	instrucao_remontada	fallthrough from 0x088e1e
+0x088E22	0x088E2A	instrucao_remontada	fallthrough from 0x088e20
+0x088E2A	0x088E2E	instrucao_remontada	fallthrough from 0x088e22
+0x088E2E	0x088E30	instrucao_remontada	fallthrough from 0x088e2a
+0x088E30	0x088E34	instrucao_remontada	fallthrough from 0x088e2e
+0x088E34	0x088E36	instrucao_remontada	fallthrough from 0x088e30
+0x088E36	0x088E38	instrucao_remontada	fallthrough from 0x088e34
+0x088E38	0x088E42	instrucao_remontada	fallthrough from 0x088e36
+0x088E42	0x088E46	instrucao_remontada	fallthrough from 0x088e38
+0x088E46	0x088E4A	instrucao_remontada	fallthrough from 0x088e42
+0x088E4A	0x088E4C	instrucao_remontada	fallthrough from 0x088e46
+0x088E4C	0x088E56	instrucao_remontada	callback LEA $088E42, gravação do vetor $019E em $088E46
+0x088E56	0x088E58	instrucao_remontada	fallthrough from 0x088e4c
+0x088E58	0x088E5A	instrucao_remontada	fallthrough from 0x088e56
+0x088E5A	0x088E62	instrucao_remontada	fallthrough from 0x088e58
+0x088E62	0x088E66	instrucao_remontada	fallthrough from 0x088e5a
+0x088E66	0x088E68	instrucao_remontada	fallthrough from 0x088e62
+0x088E68	0x088E6C	instrucao_remontada	fallthrough from 0x088e66
+0x088E6C	0x088E6E	instrucao_remontada	fallthrough from 0x088e68
+0x088E6E	0x088E70	instrucao_remontada	fallthrough from 0x088e6c
+0x088E70	0x088E72	instrucao_remontada	fallthrough from 0x088e6e
+0x088E72	0x088E74	instrucao_remontada	fallthrough from 0x088e70
+0x088E74	0x088E7C	instrucao_remontada	fallthrough from 0x088e72
+0x088E7C	0x088E80	instrucao_remontada	fallthrough from 0x088e74
+0x088E80	0x088E82	instrucao_remontada	fallthrough from 0x088e7c
+0x088E82	0x088E86	instrucao_remontada	fallthrough from 0x088e80
+0x088E86	0x088E88	instrucao_remontada	fallthrough from 0x088e82
+0x088E88	0x088E8A	instrucao_remontada	fallthrough from 0x088e86
+0x088E8A	0x088E94	instrucao_remontada	fallthrough from 0x088e88
+0x088E94	0x088E98	instrucao_remontada	fallthrough from 0x088e8a
+0x088E98	0x088E9C	instrucao_remontada	fallthrough from 0x088e94
+0x088E9C	0x088E9E	instrucao_remontada	fallthrough from 0x088e98
+0x088E9E	0x088EA0	zeros	zeros após retorno do callback de áudio

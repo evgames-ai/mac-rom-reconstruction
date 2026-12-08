@@ -1,0 +1,3 @@
+start	end_exclusive	classification	evidence
+0x01F51E	0x01F530	tabela	$01F32A–$01F332 lê byte no índice 6*D4+D2
+0x01F530	0x01F578	tabela	$01F33C–$01F348 formam índice 24*D5+4*D2 e lêem a partir de $12(A0); $01F34C testa resultado negativo

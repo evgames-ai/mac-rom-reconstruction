@@ -1,0 +1,7 @@
+start	end_exclusive	symbol	classification	evidence
+0x02D000	0x02D006	BlockCopyResetPattern	instrucao_remontada	DBNE em $02D052 reinicia o contador de padrão e recua A4 em 64 bytes antes de ler a primeira longword.
+0x02D006	0x02D008	BlockCopyLoadPattern	instrucao_remontada	DBEQ em $02D04E lê a próxima longword e avança A4 sem reiniciar o padrão.
+0x02D0DE	0x02D0E2	BlockXorResetPattern	instrucao_remontada	DBNE em $02D11E reinicia o contador e restaura A4 da base salva em A2 antes de ler a primeira longword.
+0x02D0E2	0x02D0E4	BlockXorLoadPattern	instrucao_remontada	DBEQ em $02D11A lê a próxima longword e avança A4 sem reiniciar o padrão.
+0x0387E0	0x0387F0	QDExpandNibbleMaskTable	tabela	Quatro MOVE.B PC-relativos em $0387A6, $0387B0, $0387BC e $0387C6 usam nibbles delimitados por shift de quatro ou AND #15. As 16 entradas são ORs das máscaras $0C, $10, $60 e $80 associadas aos quatro bits do índice.
+0x03C5D6	0x03C5E6	LegacyColorByRGBBits	tabela	RGB2OLD em $03C5BA–$03C5D0 acumula os bits mais significativos dos componentes RGB para formar índice de três bits e lê uma word de cor clássica. Índices binários 000 a 111 retornam preto, azul, verde, ciano, vermelho, magenta, amarelo e branco.

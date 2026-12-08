@@ -1,0 +1,10 @@
+start	end_exclusive	classification	evidence
+0x0000C4	0x0000C8	instrucao_remontada	Queda de $0000C0; PMOVE para TC no caminho 68030, idêntico à New World $000106.
+0x00044E	0x000450	instrucao_remontada	CINVA BC, codificação igual à Quadra $004018 e New World $000490.
+0x0004C0	0x0004C2	instrucao_remontada	CPUSHA BC, mesmo contexto da New World $000502.
+0x000562	0x000574	tabela	LEA $00051C carrega a base. $00052C–$000544 soma cada word de deslocamento à própria posição, executa a rotina e grava resultado no endereço da word seguinte. Quatro pares, terminador zero.
+0x000642	0x00064A	instrucao_codificada	MULU.L imediato #3 em D7, equivalente à New World $000784. A extensão original 0x7007 é preservada.
+0x0006E8	0x0006F6	estrutura	Registro InitZone de 14 bytes. LEA $000682 ou $0006A0 carrega A0 para o trap $A019 em $0006AC. Layout 4/4/2/4 confirmado na New World.
+0x0006F6	0x000704	estrutura	Registro InitZone de 14 bytes. LEA $000682 ou $0006A0 carrega A0 para o trap $A019 em $0006AC. Layout 4/4/2/4 confirmado na New World.
+0x002A00	0x002A02	tabela	Sentinela -1 da tabela BootMemoryResourceRecords. BMI anterior rejeita a palavra com sinal negativo.
+0x008A4E	0x008A5E	instrucao_sem_entrada_confirmada	Continuação 68030 a partir de $008A4C. PMOVE lê TT0/TT1 e o BRA em $008A5C converge com o caminho 68040. Bytes idênticos à Quadra $086D3C–$086D4C.

@@ -1,0 +1,78 @@
+start	end_exclusive	classification	evidence
+0x098C1C	0x098C20	instrucao_remontada	transferência em $098C5A
+0x098C20	0x098C24	instrucao_remontada	transferência em $098C4C
+0x098C24	0x098C26	instrucao_remontada	continuação de $098C20
+0x098C26	0x098C28	instrucao_remontada	continuação de $098C24
+0x098C28	0x098C2C	instrucao_remontada	continuação de $098C26
+0x098C2C	0x098C30	instrucao_remontada	continuação de $098C28
+0x098C30	0x098C34	instrucao_remontada	continuação de $098C2C
+0x098C4A	0x098C4C	instrucao_remontada	BRA da entrada TIB 0: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C4C	0x098C4E	instrucao_remontada	BRA da entrada TIB 1: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C4E	0x098C50	instrucao_remontada	BRA da entrada TIB 2: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C50	0x098C52	instrucao_remontada	BRA da entrada TIB 3: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C52	0x098C54	instrucao_remontada	BRA da entrada TIB 4: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C54	0x098C56	instrucao_remontada	BRA da entrada TIB 5: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C56	0x098C58	instrucao_remontada	BRA da entrada TIB 6: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C58	0x098C5A	instrucao_remontada	BRA da entrada TIB 7: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C5A	0x098C5C	instrucao_remontada	BRA da entrada TIB 8: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x098C60	0x098C64	instrucao_remontada	transferência em $098C4E
+0x098C64	0x098C66	instrucao_remontada	continuação de $098C60
+0x098C66	0x098C68	instrucao_remontada	continuação de $098C64
+0x098C68	0x098C6A	instrucao_remontada	continuação de $098C66
+0x098C6A	0x098C6C	instrucao_remontada	transferência em $098C50
+0x098C6C	0x098C6E	instrucao_remontada	continuação de $098C6A
+0x098C6E	0x098C70	instrucao_remontada	transferência em $098C52
+0x098C70	0x098C72	instrucao_remontada	continuação de $098C6E
+0x098C72	0x098C74	instrucao_remontada	continuação de $098C70
+0x098C74	0x098C76	instrucao_remontada	transferência em $098C54
+0x098C76	0x098C78	instrucao_remontada	continuação de $098C74
+0x098C78	0x098C7A	instrucao_remontada	continuação de $098C76
+0x098C7A	0x098C7E	instrucao_remontada	continuação de $098C78
+0x098C7E	0x098C80	instrucao_remontada	continuação de $098C7A
+0x098C80	0x098C82	instrucao_remontada	continuação de $098C7E
+0x098C82	0x098C84	instrucao_remontada	continuação de $098C80
+0x098C84	0x098C86	instrucao_remontada	transferência em $098C58
+0x0B84D2	0x0B84D4	instrucao_remontada	campo +32 de QDProcs: LEA em $0B851E e instalação em $0B8522
+0x0B84D4	0x0B84D8	instrucao_remontada	continuação de $0B84D2
+0x0B84D8	0x0B84DC	instrucao_remontada	continuação de $0B84D4
+0x0B84DC	0x0B84E0	instrucao_remontada	continuação de $0B84D8
+0x0B84E0	0x0B84E4	instrucao_remontada	continuação de $0B84DC
+0x0B84E4	0x0B84E8	instrucao_remontada	continuação de $0B84E0
+0x0B84E8	0x0B84EA	trap_line_a	continuação de $0B84E4
+0x0B84EA	0x0B84EC	trap_line_a	continuação de $0B84E8
+0x0B84EC	0x0B84F2	instrucao_remontada	continuação de $0B84EA
+0x0B84F2	0x0B84F6	instrucao_remontada	continuação de $0B84EC
+0x0B84F6	0x0B84F8	instrucao_remontada	continuação de $0B84F2
+0x0D17CA	0x0D17CE	instrucao_remontada	transferência em $0D1808
+0x0D17CE	0x0D17D2	instrucao_remontada	transferência em $0D17FA
+0x0D17D2	0x0D17D4	instrucao_remontada	continuação de $0D17CE
+0x0D17D4	0x0D17D6	instrucao_remontada	continuação de $0D17D2
+0x0D17D6	0x0D17DA	instrucao_remontada	continuação de $0D17D4
+0x0D17DA	0x0D17DE	instrucao_remontada	continuação de $0D17D6
+0x0D17DE	0x0D17E2	instrucao_remontada	continuação de $0D17DA
+0x0D17F8	0x0D17FA	instrucao_remontada	BRA da entrada TIB 0: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D17FA	0x0D17FC	instrucao_remontada	BRA da entrada TIB 1: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D17FC	0x0D17FE	instrucao_remontada	BRA da entrada TIB 2: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D17FE	0x0D1800	instrucao_remontada	BRA da entrada TIB 3: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D1800	0x0D1802	instrucao_remontada	BRA da entrada TIB 4: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D1802	0x0D1804	instrucao_remontada	BRA da entrada TIB 5: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D1804	0x0D1806	instrucao_remontada	BRA da entrada TIB 6: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D1806	0x0D1808	instrucao_remontada	BRA da entrada TIB 7: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D1808	0x0D180A	instrucao_remontada	BRA da entrada TIB 8: D1 limitado a 0–8 na comparação e escalado por dois antes do JMP
+0x0D180E	0x0D1812	instrucao_remontada	transferência em $0D17FC
+0x0D1812	0x0D1814	instrucao_remontada	continuação de $0D180E
+0x0D1814	0x0D1816	instrucao_remontada	continuação de $0D1812
+0x0D1816	0x0D1818	instrucao_remontada	continuação de $0D1814
+0x0D1818	0x0D181A	instrucao_remontada	transferência em $0D17FE
+0x0D181A	0x0D181C	instrucao_remontada	continuação de $0D1818
+0x0D181C	0x0D181E	instrucao_remontada	transferência em $0D1800
+0x0D181E	0x0D1820	instrucao_remontada	continuação de $0D181C
+0x0D1820	0x0D1822	instrucao_remontada	continuação de $0D181E
+0x0D1822	0x0D1824	instrucao_remontada	transferência em $0D1802
+0x0D1824	0x0D1826	instrucao_remontada	continuação de $0D1822
+0x0D1826	0x0D1828	instrucao_remontada	continuação de $0D1824
+0x0D1828	0x0D182C	instrucao_remontada	continuação de $0D1826
+0x0D182C	0x0D182E	instrucao_remontada	continuação de $0D1828
+0x0D182E	0x0D1830	instrucao_remontada	continuação de $0D182C
+0x0D1830	0x0D1832	instrucao_remontada	continuação de $0D182E
+0x0D1832	0x0D1834	instrucao_remontada	transferência em $0D1806

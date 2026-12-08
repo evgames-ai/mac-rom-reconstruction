@@ -1,0 +1,3 @@
+offset	module	opcode	operands	destination	evidence
+0x00417C	elf_text	bctr			indireto pelo registrador CTR
+0x0091C0	elf_text	bctr			indireto pelo registrador CTR

@@ -1,0 +1,13 @@
+start	end_exclusive	reference_module	evidence
+0x093500	0x093818	get_op	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x093820	0x093840	scosh	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x093840	0x0938B0	ssin	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x0938C0	0x0938E0	ssin	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x0938E0	0x093D50	stan	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x093D50	0x0941E0	setox	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x0941E0	0x094650	stwotox	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x094650	0x094660	sacos	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x094670	0x0946E0	satan	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x0946F0	0x094EF0	satan	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x094EF0	0x094F10	slog2	Correspondência binária com declarações de dados do módulo Motorola FPSP040
+0x094F10	0x0957A0	slogn	Correspondência binária com declarações de dados do módulo Motorola FPSP040

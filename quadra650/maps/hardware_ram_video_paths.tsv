@@ -1,0 +1,14 @@
+start	end_exclusive	classification	evidence
+0x003AEC	0x003B04	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B04	0x003B1C	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B1C	0x003B34	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B34	0x003B5C	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B5C	0x003B74	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B74	0x003B9C	tabela	passo e pares de limites usados em SIZEMEMORYPATCH $0A0180/$0A019C/$0A01AC, passo usado em $0A020E/$0A0218
+0x003B9C	0x003BAC	dados_estruturados	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BAC	0x003BBC	dados_estruturados	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BBC	0x003BCC	dados_estruturados	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BCC	0x003BDC	zeros	16 bytes zero entre registros de vídeo
+0x003BDC	0x003BEC	dados_estruturados	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BEC	0x003BFC	dados_estruturados	campo +8 do descritor, dwords +4 e +8 lidos em $08C304/$08C30A e byte +12 lido em $0063E8
+0x003BFC	0x003C04	zeros	zeros após VIDEOINFODAFB

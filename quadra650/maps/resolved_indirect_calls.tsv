@@ -1,0 +1,8 @@
+offset	destination	evidence
+0x021520	0x021440	APPENDSYMBOL carrega o campo $01C8 do Script Manager; o instalador em $021A68 usa a entrada $021BBC de SMGRTABLE para EXPHANDLING na tabela padrão
+0x021534	0x021440	APPENDSYMBOL carrega o campo $01C8 do Script Manager; o instalador em $021A68 usa a entrada $021BBC de SMGRTABLE para EXPHANDLING na tabela padrão
+0x0148F0	0x014912	INITEGRETALT instala o handler em $019A via LEA em $0147DC e MOVE.L em $0147E0; destino condicionado a essa inicialização
+0x014DE0	0x04A616	O LEA em $014DDA carrega $3583C em A3; base PC relativa $014DDA somada a A3 resulta em ERROR1HANDLER
+0x0D1666	0x0D16D0,0x0D1736,0x0D1750,0x0D1792,0x0D1852,0x0D17C2,0x0D17BA,0x0D167A,0x0D17BE,0x0D17B6,0x0D1680,0x0D1750,0x0D18F6,0x0D1914	Destinos por seletor na ordem 0–13 após SCSIINIT96BIOS preencher a tabela. $0D1646 rejeita os demais seletores.
+0x089A7E	0x089A82,0x089A84	Base $089A82 com D6.W fornecido por $089B5E e copiado em $089886. As rotas despachadas de $08A05C e $08A066 selecionam 2 se o bit 4 estiver ativo ou 0 se apenas o bit 5 estiver ativo.
+0x08DF5A	0x08DF5C,0x08DF60,0x08DFD8,0x08DF68,0x08DFA0	BFFFO de largura oito produz 24–32, subtração de 24 seleciona uma das nove words relativas a $08DE5A.

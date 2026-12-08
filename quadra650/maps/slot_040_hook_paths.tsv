@@ -1,0 +1,24 @@
+start	end_exclusive	classification	evidence
+0x08BCB2	0x08BCB4	instrucao_remontada	INITJMPTBLPATCH grava o endereço no slot RAM +$E4 em $08BCA2 quando CPUFlag é 4
+0x08BCB4	0x08BCB8	instrucao_remontada	fallthrough from 0x08bcb2
+0x08BCB8	0x08BCBC	instrucao_remontada	fallthrough from 0x08bcb4
+0x08BCBC	0x08BCC0	instrucao_remontada	fallthrough from 0x08bcb8
+0x08BCC0	0x08BCC2	instrucao_remontada	fallthrough from 0x08bcbc
+0x08BCC2	0x08BCC6	instrucao_remontada	fallthrough from 0x08bcc0
+0x08BCC6	0x08BCC8	instrucao_remontada	fallthrough from 0x08bcc2
+0x08BCC8	0x08BCCC	instrucao_remontada	fallthrough from 0x08bcc6
+0x08BCCC	0x08BCCE	instrucao_remontada	fallthrough from 0x08bcc8
+0x08BCCE	0x08BCD2	instrucao_remontada	fallthrough from 0x08bccc
+0x08BCD2	0x08BCD6	instrucao_remontada	fallthrough from 0x08bcce
+0x08BCD6	0x08BCD8	instrucao_remontada	fallthrough from 0x08bcd2
+0x08BCD8	0x08BCDC	instrucao_remontada	fallthrough from 0x08bcd6
+0x08BCDC	0x08BCDE	instrucao_remontada	fallthrough from 0x08bcd8
+0x08BCDE	0x08BCE2	instrucao_remontada	fallthrough from 0x08bcdc
+0x08BCE2	0x08BCE4	instrucao_remontada	fallthrough from 0x08bcde
+0x08BCE4	0x08BCE8	instrucao_remontada	fallthrough from 0x08bce2
+0x08BCE8	0x08BCEA	instrucao_remontada	fallthrough from 0x08bce4
+0x08BCEA	0x08BCEC	instrucao_remontada	fallthrough from 0x08bce8
+0x08BCEC	0x08BCEE	instrucao_remontada	direct edge from 0x08bcc0
+0x08BCEE	0x08BCF6	instrucao_remontada	fallthrough from 0x08bcec
+0x08BCF6	0x08BCF8	instrucao_remontada	fallthrough from 0x08bcee
+0x08BCF8	0x08BCFA	zeros	Dois bytes entre o RTS e a sequência de preenchimento adjacente

@@ -1,0 +1,51 @@
+new_world_entry	table_entry	evidence
+0x0589B4	0x058960	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x0589CC	0x058968	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x0589E0	0x058972	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x058A10	0x058978	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x058A50	0x05897E	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x058A80	0x058984	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table
+0x058AB0	0x058ACE	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058AB4	0x058ACE	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058AB8	0x058ACE	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058ABC	0x058ACE	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058AC0	0x058ACE	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058AC4	0x058AC4	selector dispatcher via selector check and indexed transfer in sound jump block
+0x058B04	0x058B04	selector dispatcher via selector check and indexed transfer in sound jump block
+0x058B30	0x058B5E	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B34	0x058B5E	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B38	0x058B5E	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B3C	0x058B5E	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B40	0x058B5E	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B44	0x058B5E	selector 20 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B48	0x058B5E	selector 24 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B4C	0x058B5E	selector 28 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B50	0x058B5E	selector 32 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058B54	0x058B54	selector dispatcher via selector check and indexed transfer in sound jump block
+0x058BC0	0x058C32	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BC4	0x058C32	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BC8	0x058C32	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BCC	0x058C32	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BD0	0x058C32	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BD4	0x058C32	selector 20 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BD8	0x058C32	selector 24 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BDC	0x058C32	selector 28 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BE0	0x058C32	selector 32 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BE4	0x058C32	selector 36 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BE8	0x058C32	selector 40 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BEC	0x058C32	selector 44 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BF0	0x058C32	selector 48 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BF4	0x058C32	selector 52 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BF8	0x058C32	selector 56 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058BFC	0x058C32	selector 60 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C00	0x058C32	selector 64 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C04	0x058C32	selector 68 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C08	0x058C32	selector 72 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C0C	0x058C32	selector 76 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C10	0x058C32	selector 80 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C14	0x058C32	selector 84 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C18	0x058C32	selector 88 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C1C	0x058C32	selector 92 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C20	0x058C32	selector 96 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C24	0x058C32	selector 100 via inline PC-relative JMP stub; four-byte boundaries examined
+0x058C28	0x058C28	selector dispatcher via selector check and indexed transfer in sound jump block

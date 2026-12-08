@@ -1,0 +1,17 @@
+rom_offset	instruction	effect
+0x31704C	lhz r9,3060(r1)	lê SpuriousIntVect do registro copiado
+0x31705C	lwbrx r6,r2,r6	lê registro do OpenPIC em base + 0x200A0
+0x317060	clrlwi r6,r6,20	retém o vetor de 12 bits
+0x317064	cmplw r6,r9	compara com SpuriousIntVect
+0x317068	beq 0x317184	em igualdade pula o caminho de prioridade e fila
+0x317184	mtmsr r3	restaura MSR anterior à leitura do controlador
+0x31718C	mtsrr0 r4	restaura endereço de retorno
+0x317190	mtsrr1 r5	restaura estado de retorno
+0x317194	lwz r7,1660(r1)	obtém o ponteiro do campo IPL do emulador
+0x317198	lhz r8,0(r7)	lê o nível já instalado
+0x31719C	b 0x317120	entra no epílogo compartilhado
+0x317144	sth r8,0(r3)	atualiza o campo IPL; para nível não zero o epílogo inclui o bit 0x8000
+0x317154	mtlr r2	restaura LR a partir do valor salvo em SPRG2
+0x317164	mtcr r0	restaura CR com o ajuste do epílogo
+0x317170	mfsprg r1,1	restaura R1 salvo no vetor
+0x317174	rfi	retorna usando SRR0 e SRR1

@@ -1,0 +1,117 @@
+dispatch_or_installer	selector	rom_entry	target	evidence
+0x00CA74	0	0x00CA7A	0x00CC9A	Control .ENET, csCode 238–255
+0x00CA74	1	0x00CA7C	0x00CCC6	Control .ENET, csCode 238–255
+0x00CA74	2	0x00CA7E	0x00CCCC	Control .ENET, csCode 238–255
+0x00CA74	3	0x00CA80	0x00CCF8	Control .ENET, csCode 238–255
+0x00CA74	4	0x00CA82	0x00CCFE	Control .ENET, csCode 238–255
+0x00CA74	5	0x00CA84	0x00CD46	Control .ENET, csCode 238–255
+0x00CA74	6	0x00CA86	0x00CD4C	Control .ENET, csCode 238–255
+0x00CA74	7	0x00CA88	0x00CDC6	Control .ENET, csCode 238–255
+0x00CA74	8	0x00CA8A	0x00CD52	Control .ENET, csCode 238–255
+0x00CA74	9	0x00CA8C	0x00CE2E	Control .ENET, csCode 238–255
+0x00CA74	10	0x00CA8E	0x00CE80	Control .ENET, csCode 238–255
+0x00CA74	11	0x00CA90	0x00CEB8	Control .ENET, csCode 238–255
+0x00CA74	12	0x00CA92	0x00D0C0	Control .ENET, csCode 238–255
+0x00CA74	13	0x00CA94	0x00D134	Control .ENET, csCode 238–255
+0x00CA74	14	0x00CA96	0x00D19C	Control .ENET, csCode 238–255
+0x00CA74	15	0x00CA98	0x00D482	Control .ENET, csCode 238–255
+0x00CA74	16	0x00CA9A	0x00CA9E	Control .ENET, csCode 238–255
+0x00CA74	17	0x00CA9C	0x00CAEA	Control .ENET, csCode 238–255
+0x00D986	0	0x00D990	0x00D9B0	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	1	0x00D992	0x00D9BA	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	2	0x00D994	0x00D9BC	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	3	0x00D996	0x00D9BE	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	4	0x00D998	0x00D9C0	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	5	0x00D99A	0x00D9C2	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	6	0x00D99C	0x00D9C4	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	7	0x00D99E	0x00D9C6	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	8	0x00D9A0	0x00DA02	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	9	0x00D9A2	0x00DA20	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	10	0x00D9A4	0x00DB0C	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	11	0x00D9A6	0x00DC14	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	12	0x00D9A8	0x00DC16	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	13	0x00D9AA	0x00DC18	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	14	0x00D9AC	0x00DC22	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x00D986	15	0x00D9AE	0x00DC22	Bit SONIC; máscara 0x66F1 aplicada antes da chamada
+0x01AF5C	0	0x01AF80	0x01B7AC	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	1	0x01AF82	0x01B7DC	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	2	0x01AF84	0x01B80E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	3	0x01AF86	0x01B8B4	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	4	0x01AF88	0x01B784	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	5	0x01AF8A	0x01B906	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	6	0x01AF8C	0x01B91C	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	7	0x01AF8E	0x01B9B6	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	8	0x01AF90	0x01C17E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	9	0x01AF92	0x01C696	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	10	0x01AF94	0x01C6D2	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	11	0x01AF96	0x01C6FA	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	12	0x01AF98	0x01C6E6	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	13	0x01AF9A	0x01B784	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	14	0x01AF9C	0x01B784	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	15	0x01AF9E	0x01B748	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	16	0x01AFA0	0x01B9E4	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	17	0x01AFA2	0x01C00A	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	18	0x01AFA4	0x01C000	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	19	0x01AFA6	0x01C132	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	20	0x01AFA8	0x01C65A	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	21	0x01AFAA	0x01C6F0	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	22	0x01AFAC	0x01C6AA	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	23	0x01AFAE	0x01BA04	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	24	0x01AFB0	0x01C15E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	25	0x01AFB2	0x01BA82	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	26	0x01AFB4	0x01C6BE	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	27	0x01AFB6	0x01BB56	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	28	0x01AFB8	0x01BB56	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	29	0x01AFBA	0x01C078	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	30	0x01AFBC	0x01B636	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	31	0x01AFBE	0x01B62C	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	32	0x01AFC0	0x01B672	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	33	0x01AFC2	0x01B64A	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	34	0x01AFC4	0x01BB7A	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	35	0x01AFC6	0x01BC3E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	36	0x01AFC8	0x01C8E0	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	37	0x01AFCA	0x01B654	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	38	0x01AFCC	0x01C958	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	39	0x01AFCE	0x01B640	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	40	0x01AFD0	0x01C840	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	41	0x01AFD2	0x01B65E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	42	0x01AFD4	0x01C6C8	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	43	0x01AFD6	0x01C6DC	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	44	0x01AFD8	0x01BCE0	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	45	0x01AFDA	0x01BDCA	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	46	0x01AFDC	0x01C0E0	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	47	0x01AFDE	0x01C03C	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	48	0x01AFE0	0x01C06E	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	49	0x01AFE2	0x01C6B4	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	50	0x01AFE4	0x01B752	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	51	0x01AFE6	0x01BFF6	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	52	0x01AFE8	0x01C68C	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	53	0x01AFEA	0x01C682	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	54	0x01AFEC	0x01C664	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	55	0x01AFEE	0x01C9FC	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	56	0x01AFF0	0x01CA06	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	57	0x01AFF2	0x01CDCC	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	58	0x01AFF4	0x01CE08	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	59	0x01AFF6	0x01CDFE	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	60	0x01AFF8	0x01C678	Inicializador instala no bloco RAM publicado em $0DB8
+0x01AF5C	61	0x01AFFA	0x01C66E	Inicializador instala no bloco RAM publicado em $0DB8
+0x010B7E	0	0x010B82	0x010B8A	Comparação de seletor em 0x010B70
+0x010B7E	1	0x010B84	0x010BAC	Comparação de seletor em 0x010B70
+0x010B7E	2	0x010B86	0x010BAC	Comparação de seletor em 0x010B70
+0x010B7E	3	0x010B88	0x010BAC	Comparação de seletor em 0x010B70
+0x010C04	0	0x010C08	0x010C10	Comparação de seletor em 0x010BF6
+0x010C04	1	0x010C0A	0x010C38	Comparação de seletor em 0x010BF6
+0x010C04	2	0x010C0C	0x010C4E	Comparação de seletor em 0x010BF6
+0x010C04	3	0x010C0E	0x010C62	Comparação de seletor em 0x010BF6
+0x019638	0	0x01963C	0x01968A	Comparação de seletor em 0x019628
+0x019638	1	0x01963E	0x019648	Comparação de seletor em 0x019628
+0x019638	2	0x019640	0x019666	Comparação de seletor em 0x019628
+0x019638	3	0x019642	0x019656	Comparação de seletor em 0x019628
+0x019638	4	0x019644	0x019676	Comparação de seletor em 0x019628
+0x019A00	0	0x019A04	0x019A16	Comparação de seletor em 0x0199F0
+0x019A00	1	0x019A06	0x019A1C	Comparação de seletor em 0x0199F0
+0x019A00	2	0x019A08	0x019A22	Comparação de seletor em 0x0199F0
+0x019A00	3	0x019A0A	0x019A28	Comparação de seletor em 0x0199F0
+0x019A00	4	0x019A0C	0x019A12	Comparação de seletor em 0x0199F0
+0x019A00	5	0x019A0E	0x019A12	Comparação de seletor em 0x0199F0
+0x019A00	6	0x019A10	0x019A2C	Comparação de seletor em 0x0199F0

@@ -1,0 +1,74 @@
+start	end_exclusive	classification	evidence
+0x0038D0	0x0039F0	tabela	BSR 0x0062F6 chama o instalador 0x0038C0. LEA carrega a base e MOVE.L grava em 0x2010. O primeiro long aponta para 0x006080, cujo campo +8 conta 71 alvos subsequentes.
+0x003A00	0x003A30	tabela	BSR 0x0062FC chama o instalador 0x0039F0. LEA carrega a base e MOVE.L grava em 0x2014. O primeiro long aponta para 0x006090, cujo campo +8 conta 11 alvos subsequentes.
+0x003A40	0x003BA0	tabela	BSR 0x006302 chama o instalador 0x003A30. LEA carrega a base e MOVE.L grava em 0x2018. O primeiro long aponta para 0x0060A0, cujo campo +8 conta 87 alvos subsequentes.
+0x003BB0	0x003BF8	tabela	BSR 0x006308 chama o instalador 0x003BA0. LEA carrega a base e MOVE.L grava em 0x201C. O primeiro long aponta para 0x0060B0, cujo campo +8 conta 17 alvos subsequentes.
+0x003C10	0x003D08	tabela	BSR 0x00630E chama o instalador 0x003C00. LEA carrega a base e MOVE.L grava em 0x2020. O primeiro long aponta para 0x0060C0, cujo campo +8 conta 61 alvos subsequentes.
+0x003D20	0x003D2C	tabela	BSR 0x006314 chama o instalador 0x003D10. LEA carrega a base e MOVE.L grava em 0x2024. O primeiro long aponta para 0x0060D0, cujo campo +8 conta 2 alvos subsequentes.
+0x003D40	0x003E14	tabela	BSR 0x00631A chama o instalador 0x003D30. LEA carrega a base e MOVE.L grava em 0x2028. O primeiro long aponta para 0x0060E0, cujo campo +8 conta 52 alvos subsequentes.
+0x003E30	0x004140	tabela	BSR 0x006320 chama o instalador 0x003E20. LEA carrega a base e MOVE.L grava em 0x202C. O primeiro long aponta para 0x0060F0, cujo campo +8 conta 195 alvos subsequentes.
+0x004150	0x0044D0	tabela	BSR 0x006326 chama o instalador 0x004140. LEA carrega a base e MOVE.L grava em 0x2030. O primeiro long aponta para 0x006100, cujo campo +8 conta 223 alvos subsequentes.
+0x0044E0	0x004510	tabela	BSR 0x00632C chama o instalador 0x0044D0. LEA carrega a base e MOVE.L grava em 0x2034. O primeiro long aponta para 0x006110, cujo campo +8 conta 11 alvos subsequentes.
+0x004520	0x004670	tabela	BSR 0x006332 chama o instalador 0x004510. LEA carrega a base e MOVE.L grava em 0x2038. O primeiro long aponta para 0x006120, cujo campo +8 conta 83 alvos subsequentes.
+0x004680	0x00470C	tabela	BSR 0x006338 chama o instalador 0x004670. LEA carrega a base e MOVE.L grava em 0x2040. O primeiro long aponta para 0x006130, cujo campo +8 conta 34 alvos subsequentes.
+0x00470C	0x004710	zeros	Zeros entre a última entrada e o limite de alinhamento após o vetor 0x004680.
+0x004720	0x0047A8	tabela	BSR 0x00633E chama o instalador 0x004710. LEA carrega a base e MOVE.L grava em 0x2044. O primeiro long aponta para 0x006140, cujo campo +8 conta 33 alvos subsequentes.
+0x0047C0	0x0047C8	tabela	BSR 0x006344 chama o instalador 0x0047B0. LEA carrega a base e MOVE.L grava em 0x2048. O primeiro long aponta para 0x006150, cujo campo +8 conta 1 alvos subsequentes.
+0x0047E0	0x004868	tabela	BSR 0x00634A chama o instalador 0x0047D0. LEA carrega a base e MOVE.L grava em 0x204C. O primeiro long aponta para 0x006160, cujo campo +8 conta 33 alvos subsequentes.
+0x004868	0x004870	zeros	Zeros entre a última entrada e o limite de alinhamento após o vetor 0x0047E0.
+0x004880	0x004B88	tabela	BSR 0x006350 chama o instalador 0x004870. LEA carrega a base e MOVE.L grava em 0x2050. O primeiro long aponta para 0x006170, cujo campo +8 conta 193 alvos subsequentes.
+0x004BA0	0x004F5C	tabela	BSR 0x006356 chama o instalador 0x004B90. LEA carrega a base e MOVE.L grava em 0x2054. O primeiro long aponta para 0x006180, cujo campo +8 conta 238 alvos subsequentes.
+0x004F70	0x005004	tabela	BSR 0x00635C chama o instalador 0x004F60. LEA carrega a base e MOVE.L grava em 0x2058. O primeiro long aponta para 0x006190, cujo campo +8 conta 36 alvos subsequentes.
+0x005020	0x0051F8	tabela	BSR 0x006362 chama o instalador 0x005010. LEA carrega a base e MOVE.L grava em 0x205C. O primeiro long aponta para 0x0061A0, cujo campo +8 conta 117 alvos subsequentes.
+0x005210	0x0053F8	tabela	BSR 0x006368 chama o instalador 0x005200. LEA carrega a base e MOVE.L grava em 0x2060. O primeiro long aponta para 0x0061B0, cujo campo +8 conta 121 alvos subsequentes.
+0x005410	0x00541C	tabela	BSR 0x00636E chama o instalador 0x005400. LEA carrega a base e MOVE.L grava em 0x2064. O primeiro long aponta para 0x0061C0, cujo campo +8 conta 2 alvos subsequentes.
+0x005430	0x005460	tabela	BSR 0x006374 chama o instalador 0x005420. LEA carrega a base e MOVE.L grava em 0x2068. O primeiro long aponta para 0x0061D0, cujo campo +8 conta 11 alvos subsequentes.
+0x005470	0x005588	tabela	BSR 0x00637A chama o instalador 0x005460. LEA carrega a base e MOVE.L grava em 0x206C. O primeiro long aponta para 0x0061E0, cujo campo +8 conta 69 alvos subsequentes.
+0x0055A0	0x00578C	tabela	BSR 0x006380 chama o instalador 0x005590. LEA carrega a base e MOVE.L grava em 0x2070. O primeiro long aponta para 0x0061F0, cujo campo +8 conta 122 alvos subsequentes.
+0x0057A0	0x0058DC	tabela	BSR 0x006386 chama o instalador 0x005790. LEA carrega a base e MOVE.L grava em 0x2078. O primeiro long aponta para 0x006200, cujo campo +8 conta 78 alvos subsequentes.
+0x0058F0	0x0059A0	tabela	BSR 0x00638C chama o instalador 0x0058E0. LEA carrega a base e MOVE.L grava em 0x207C. O primeiro long aponta para 0x006210, cujo campo +8 conta 43 alvos subsequentes.
+0x0059B0	0x0059C8	tabela	BSR 0x006392 chama o instalador 0x0059A0. LEA carrega a base e MOVE.L grava em 0x2080. O primeiro long aponta para 0x006220, cujo campo +8 conta 5 alvos subsequentes.
+0x0059E0	0x005BB8	tabela	BSR 0x006398 chama o instalador 0x0059D0. LEA carrega a base e MOVE.L grava em 0x2084. O primeiro long aponta para 0x006230, cujo campo +8 conta 117 alvos subsequentes.
+0x005BD0	0x005E34	tabela	BSR 0x00639E chama o instalador 0x005BC0. LEA carrega a base e MOVE.L grava em 0x2088. O primeiro long aponta para 0x006240, cujo campo +8 conta 152 alvos subsequentes.
+0x005E50	0x006074	tabela	BSR 0x0063A4 chama o instalador 0x005E40. LEA carrega a base e MOVE.L grava em 0x208C. O primeiro long aponta para 0x006250, cujo campo +8 conta 136 alvos subsequentes.
+0x006074	0x006080	zeros	Zeros entre a última entrada e o limite de alinhamento após o vetor 0x005E50.
+0x006080	0x006090	estrutura	Cabeçalho do vetor 0x2010, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 71 em +8.
+0x006090	0x0060A0	estrutura	Cabeçalho do vetor 0x2014, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 11 em +8.
+0x0060A0	0x0060B0	estrutura	Cabeçalho do vetor 0x2018, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 87 em +8.
+0x0060B0	0x0060C0	estrutura	Cabeçalho do vetor 0x201C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 17 em +8.
+0x0060C0	0x0060D0	estrutura	Cabeçalho do vetor 0x2020, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 61 em +8.
+0x0060D0	0x0060E0	estrutura	Cabeçalho do vetor 0x2024, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 2 em +8.
+0x0060E0	0x0060F0	estrutura	Cabeçalho do vetor 0x2028, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 52 em +8.
+0x0060F0	0x006100	estrutura	Cabeçalho do vetor 0x202C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 195 em +8.
+0x006100	0x006110	estrutura	Cabeçalho do vetor 0x2030, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 223 em +8.
+0x006110	0x006120	estrutura	Cabeçalho do vetor 0x2034, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 11 em +8.
+0x006120	0x006130	estrutura	Cabeçalho do vetor 0x2038, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 83 em +8.
+0x006130	0x006140	estrutura	Cabeçalho do vetor 0x2040, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 34 em +8.
+0x006140	0x006150	estrutura	Cabeçalho do vetor 0x2044, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 33 em +8.
+0x006150	0x006160	estrutura	Cabeçalho do vetor 0x2048, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 1 em +8.
+0x006160	0x006170	estrutura	Cabeçalho do vetor 0x204C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 33 em +8.
+0x006170	0x006180	estrutura	Cabeçalho do vetor 0x2050, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 193 em +8.
+0x006180	0x006190	estrutura	Cabeçalho do vetor 0x2054, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 238 em +8.
+0x006190	0x0061A0	estrutura	Cabeçalho do vetor 0x2058, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 36 em +8.
+0x0061A0	0x0061B0	estrutura	Cabeçalho do vetor 0x205C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 117 em +8.
+0x0061B0	0x0061C0	estrutura	Cabeçalho do vetor 0x2060, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 121 em +8.
+0x0061C0	0x0061D0	estrutura	Cabeçalho do vetor 0x2064, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 2 em +8.
+0x0061D0	0x0061E0	estrutura	Cabeçalho do vetor 0x2068, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 11 em +8.
+0x0061E0	0x0061F0	estrutura	Cabeçalho do vetor 0x206C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 69 em +8.
+0x0061F0	0x006200	estrutura	Cabeçalho do vetor 0x2070, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 122 em +8.
+0x006200	0x006210	estrutura	Cabeçalho do vetor 0x2078, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 78 em +8.
+0x006210	0x006220	estrutura	Cabeçalho do vetor 0x207C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 43 em +8.
+0x006220	0x006230	estrutura	Cabeçalho do vetor 0x2080, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 5 em +8.
+0x006230	0x006240	estrutura	Cabeçalho do vetor 0x2084, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 117 em +8.
+0x006240	0x006250	estrutura	Cabeçalho do vetor 0x2088, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 152 em +8.
+0x006250	0x006260	estrutura	Cabeçalho do vetor 0x208C, referenciado pelo primeiro longword da tabela. Quatro campos long, com contagem 136 em +8.
+0x00626A	0x0062EA	tabela	LEA $006260 publica esta lista em $2000. Prefixo 1 e contagem 30, seguidos dos 30 slots de memória baixa na mesma ordem dos instaladores.
+0x012A70	0x012A88	string_pascal	LEA 0x0129E2 carrega A1, MOVE.B (A1)+ lê comprimento e CMPSTRING em 0x0129E8 compara o nome.
+0x012A88	0x012AA4	string_pascal	LEA 0x0129F6 carrega A1, MOVE.B (A1)+ lê comprimento e CMPSTRING em 0x0129FC compara o nome.
+0x012AA4	0x012ABD	string_pascal	LEA 0x012A0A carrega A1, MOVE.B (A1)+ lê comprimento e CMPSTRING em 0x012A10 compara o nome.
+0x012ABE	0x012AD8	string_pascal	LEA 0x012A1E carrega A1, MOVE.B (A1)+ lê comprimento e CMPSTRING em 0x012A24 compara o nome.
+0x01468A	0x0146A3	string_pascal	Referência em 0x01458C a cadeia Pascal de 24 bytes. Em 0x0145AA, o ponteiro vai em +18 do bloco de parâmetros consumido pelo trap.
+0x0146A4	0x0146BD	string_pascal	Referência em 0x014578 a cadeia Pascal de 24 bytes. Em 0x014580, o trap recebe esta cadeia e um argumento de modo.
+0x0146BE	0x0146D7	string_pascal	Referência em 0x014568 a cadeia Pascal de 24 bytes. Em 0x01456C, o trap recebe esta cadeia junto ao diretório e volume.
+0x0146D8	0x0146F1	string_pascal	Referência em 0x01454C a cadeia Pascal de 24 bytes. Em 0x014554, o trap recebe esta cadeia e um argumento de modo.
+0x0228DA	0x022A9A	tabela	D0.W limitado a 0–111 por BLT/CMP/BCC em $0228B0–$0228BC. LEA $0228D0 carrega a base, ADDA.L $0228D4 indexa os deslocamentos de 32 bits por quatro e JMP (A2) $0228D8 transfere o controle.

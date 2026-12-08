@@ -1,0 +1,15 @@
+selector	table_word	target	evidence
+0	0x0A0022	0x0A017E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+1	0x0A0024	0x0A017E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+2	0x0A0026	0x0A017E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+3	0x0A0028	0x0A017E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+4	0x0A002A	0x0A0040	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+5	0x0A002C	0x0A017E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+6	0x0A002E	0x0A004E	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+7	0x0A0030	0x0A0086	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+8	0x0A0032	0x0A0068	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+9	0x0A0034	0x0A00FA	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+10	0x0A0036	0x0A0116	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+11	0x0A0038	0x0A0136	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+12	0x0A003A	0x0A00FA	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E
+13	0x0A003C	0x0A0142	D3.B de D2, duplicado em $0A0018; leitura em $0A001A e JMP em $0A001E

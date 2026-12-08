@@ -1,0 +1,4 @@
+start	end_exclusive	classification	evidence
+0x0984E2	0x098502	tabela	Dois grupos de 16 bytes gravados pelos laços em $09852E–$098532 e $098544–$09854C; o segundo é invertido
+0x099AFE	0x099B1A	tabela_de_despacho	SCSIINIT96 lê 14 words, soma a base SCSI96 ($098A20), grava destinos no bloco apontado por $0C0C
+0x099B1A	0x099B20	zeros	Seis zeros após os 14 offsets consumidos

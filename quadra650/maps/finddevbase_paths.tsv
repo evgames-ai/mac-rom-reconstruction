@@ -1,0 +1,43 @@
+start	end_exclusive	classification	evidence
+0x005B62	0x005B64	instrucao_remontada	continuação empilhada por PEA em $005B54 antes do salto via RTS
+0x005B64	0x005B66	instrucao_remontada	fallthrough from 0x005b62
+0x005B66	0x005B6A	instrucao_remontada	fallthrough from 0x005b64
+0x005B6A	0x005B70	instrucao_remontada	fallthrough from 0x005b66
+0x005B70	0x005B72	instrucao_remontada	fallthrough from 0x005b6a
+0x005B72	0x005B74	trap_line_a	fallthrough from 0x005b70
+0x005B74	0x005B76	instrucao_remontada	fallthrough from 0x005b72
+0x005B76	0x005B78	instrucao_remontada	fallthrough from 0x005b74
+0x005B78	0x005B7E	instrucao_remontada	fallthrough from 0x005b76
+0x005B7E	0x005B82	instrucao_remontada	fallthrough from 0x005b78
+0x005B82	0x005B84	instrucao_remontada	fallthrough from 0x005b7e
+0x005B84	0x005B86	instrucao_remontada	fallthrough from 0x005b82
+0x005B86	0x005B8C	instrucao_remontada	direct edge from 0x005b74
+0x005B8C	0x005B8E	instrucao_remontada	fallthrough from 0x005b86
+0x005B8E	0x005B90	trap_line_a	fallthrough from 0x005b8c
+0x005B90	0x005B92	instrucao_remontada	fallthrough from 0x005b8e
+0x005B92	0x005B94	instrucao_remontada	fallthrough from 0x005b90
+0x005B94	0x005B9A	instrucao_remontada	fallthrough from 0x005b92
+0x005B9A	0x005B9E	instrucao_remontada	fallthrough from 0x005b94
+0x005B9E	0x005BA0	instrucao_remontada	fallthrough from 0x005b9a
+0x005BA0	0x005BA2	instrucao_remontada	fallthrough from 0x005b9e
+0x005BA2	0x005BA4	instrucao_remontada	fallthrough from 0x005ba0
+0x005BA4	0x005BA6	instrucao_remontada	fallthrough from 0x005ba2
+0x005BA6	0x005BAC	instrucao_remontada	direct edge from 0x005b84
+0x005BAC	0x005BAE	instrucao_remontada	fallthrough from 0x005ba6
+0x005BAE	0x005BB2	instrucao_remontada	fallthrough from 0x005bac
+0x005BB2	0x005BB6	instrucao_remontada	fallthrough from 0x005bae
+0x005BB6	0x005BB8	instrucao_remontada	fallthrough from 0x005bb2
+0x005BB8	0x005BBE	instrucao_remontada	fallthrough from 0x005bb6
+0x005BBE	0x005BC0	instrucao_remontada	fallthrough from 0x005bb8
+0x005BC0	0x005BC2	trap_line_a	fallthrough from 0x005bbe
+0x005BC2	0x005BC4	instrucao_remontada	fallthrough from 0x005bc0
+0x005BC4	0x005BCA	instrucao_remontada	fallthrough from 0x005bc2
+0x005BCA	0x005BCC	instrucao_remontada	fallthrough from 0x005bc4
+0x005BCC	0x005BCE	instrucao_remontada	fallthrough from 0x005bca
+0x005BCE	0x005BD0	instrucao_remontada	fallthrough from 0x005bcc
+0x005BD0	0x005BD4	instrucao_remontada	direct edge from 0x005b62
+0x005BD4	0x005BD8	instrucao_remontada	fallthrough from 0x005bd0
+0x005BD8	0x005BDC	instrucao_remontada	fallthrough from 0x005bd4
+0x005BDC	0x005BDE	instrucao_remontada	fallthrough from 0x005bd8
+0x005BDE	0x005BE4	instrucao_remontada	direct edge from 0x005b82
+0x005BE4	0x005BE6	instrucao_remontada	fallthrough from 0x005bde

@@ -1,0 +1,9 @@
+start	end_exclusive	classification	evidence
+0x03B262	0x03B26C	instrucao_remontada	LEA em $03B256 fornece a continuação em A5 antes do salto por A4. DBRA retoma em $03B25C e o epílogo restaura os registradores salvos em $03B24A.
+0x03B286	0x03B292	instrucao_remontada	LEA em $03B26E fornece a continuação em A5 antes do salto por A4. DBRA retoma BFEXTU em $03B27A e o epílogo retorna D2=1.
+0x03B292	0x03B2A0	zeros	Preenchimento entre RTS e início de GetSeek_Target_03B2A0.
+0x03B17C	0x03B186	instrucao_remontada	LEA $03B172 fornece esta continuação em A5. DBRA retoma em $03B178 ou restaura os registradores no epílogo.
+0x03B1A8	0x03B1B4	instrucao_remontada	LEA $03B192 fornece esta continuação em A5. DBRA retoma em $03B19E ou restaura os registradores no epílogo.
+0x03B1B4	0x03B1C0	zeros	Preenchimento entre RTS e GetSeek_Target_03B1C0.
+0x03B33E	0x03B348	instrucao_remontada	LEA $03B330 fornece esta continuação em A5. DBRA retoma em $03B336 ou restaura os registradores no epílogo.
+0x03B364	0x03B370	instrucao_remontada	LEA $03B34A fornece esta continuação em A5. DBRA retoma em $03B356 ou restaura os registradores no epílogo.

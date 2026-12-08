@@ -1,0 +1,17 @@
+instruction	destination	decoded_operand	status
+0x009B56	0x009B5A	selector state-a0 via A0 vem de [$0D18]+$12 e o JMP continua o caminho de $009B4A	novo destino
+0x009B76	0x009B72	selector state-2ca via encadeamento idêntico no G3 $007276; chamador não localizado	novo destino
+0x009B7A	0x009B82	beq.b $9b82	novo destino
+0x009B86	0x009B84	selector state-sara via prólogo e teste idênticos no G3 $007288; chamador não localizado	novo destino
+0x009B8C	0x009BC2	beq.b $9bc2	novo destino
+0x009B96	0x009BC2	bhi.b $9bc2	novo destino
+0x009BA2	0x00AF70	bsr.l $af70	destino já mapeado
+0x009BC0	0x009BF8	bra.b $9bf8	novo destino
+0x009BCA	0x009BF8	bne.b $9bf8	novo destino
+0x009BD0	0x009BF2	bne.b $9bf2	novo destino
+0x009BD6	0x009BF8	beq.b $9bf8	novo destino
+0x009BDE	0x010FD4	jsr $10fd4(pc)	destino já mapeado
+0x009BE4	0x009BF8	bne.b $9bf8	novo destino
+0x009BEC	0x009BF8	bmi.b $9bf8	novo destino
+0x009BF2	0x013866	bsr.l $13866	preservado
+0x009C00	0x009BFC	selector state-mmu via restauração de estado idêntica no G3 $007300; chamador não localizado	novo destino

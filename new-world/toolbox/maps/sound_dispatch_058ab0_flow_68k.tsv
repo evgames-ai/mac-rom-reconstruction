@@ -1,0 +1,95 @@
+instruction	destination	decoded_operand	status
+0x058960	0x0589B4	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x058968	0x0589CC	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x058972	0x0589E0	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x058978	0x058A10	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x05897E	0x058A50	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x058984	0x058A80	selector install via A51E allocates 13 pointers; initializer writes LEA result into the table	destino já mapeado
+0x058AB0	0x058AD2	jmp $58ad2(pc)	novo destino
+0x058AB4	0x057E76	jmp $57e76(pc)	destino já mapeado
+0x058AB8	0x058078	jmp $58078(pc)	destino já mapeado
+0x058ABC	0x05847C	jmp $5847c(pc)	destino já mapeado
+0x058AC0	0x0586E0	jmp $586e0(pc)	destino já mapeado
+0x058AC4	0x058AC4	selector dispatcher via selector check and indexed transfer in sound jump block	novo destino
+0x058ACC	0x058ADC	bcc.b $58adc	novo destino
+0x058ACE	0x058AB0	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058ACE	0x058AB4	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058ACE	0x058AB8	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058ACE	0x058ABC	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058ACE	0x058AC0	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B04	0x058B04	selector dispatcher via selector check and indexed transfer in sound jump block	novo destino
+0x058B0C	0x058B14	bcc.b $58b14	novo destino
+0x058B30	0x058B70	jmp $58b70(pc)	novo destino
+0x058B34	0x058B70	jmp $58b70(pc)	novo destino
+0x058B38	0x058B70	jmp $58b70(pc)	novo destino
+0x058B3C	0x052BA0	jmp $52ba0(pc)	destino já mapeado
+0x058B40	0x052CC2	jmp $52cc2(pc)	destino já mapeado
+0x058B44	0x052D30	jmp $52d30(pc)	destino já mapeado
+0x058B48	0x052D60	jmp $52d60(pc)	destino já mapeado
+0x058B4C	0x052D92	jmp $52d92(pc)	destino já mapeado
+0x058B50	0x052DEE	jmp $52dee(pc)	destino já mapeado
+0x058B54	0x058B54	selector dispatcher via selector check and indexed transfer in sound jump block	novo destino
+0x058B5C	0x058B62	bcc.b $58b62	novo destino
+0x058B5E	0x058B30	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B34	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B38	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B3C	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B40	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B44	selector 20 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B48	selector 24 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B4C	selector 28 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058B5E	0x058B50	selector 32 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058BC0	0x052E5C	jmp $52e5c(pc)	destino já mapeado
+0x058BC4	0x052EF0	jmp $52ef0(pc)	destino já mapeado
+0x058BC8	0x0535F2	jmp $535f2(pc)	destino já mapeado
+0x058BCC	0x05885A	jmp $5885a(pc)	destino já mapeado
+0x058BD0	0x05317C	jmp $5317c(pc)	destino já mapeado
+0x058BD4	0x0532F0	jmp $532f0(pc)	destino já mapeado
+0x058BD8	0x053320	jmp $53320(pc)	destino já mapeado
+0x058BDC	0x053842	jmp $53842(pc)	destino já mapeado
+0x058BE0	0x0536C8	jmp $536c8(pc)	destino já mapeado
+0x058BE4	0x0538D8	jmp $538d8(pc)	destino já mapeado
+0x058BE8	0x05390C	jmp $5390c(pc)	destino já mapeado
+0x058BEC	0x053956	jmp $53956(pc)	destino já mapeado
+0x058BF0	0x0539B4	jmp $539b4(pc)	destino já mapeado
+0x058BF4	0x053B2C	jmp $53b2c(pc)	destino já mapeado
+0x058BF8	0x053A66	jmp $53a66(pc)	destino já mapeado
+0x058BFC	0x053BA0	jmp $53ba0(pc)	destino já mapeado
+0x058C00	0x053C00	jmp $53c00(pc)	destino já mapeado
+0x058C04	0x053C6A	jmp $53c6a(pc)	destino já mapeado
+0x058C08	0x053CDA	jmp $53cda(pc)	destino já mapeado
+0x058C0C	0x053276	jmp $53276(pc)	destino já mapeado
+0x058C10	0x05632C	jmp $5632c(pc)	destino já mapeado
+0x058C14	0x056366	jmp $56366(pc)	destino já mapeado
+0x058C18	0x0566EC	jmp $566ec(pc)	destino já mapeado
+0x058C1C	0x056866	jmp $56866(pc)	destino já mapeado
+0x058C20	0x0568B4	jmp $568b4(pc)	destino já mapeado
+0x058C24	0x05692E	jmp $5692e(pc)	destino já mapeado
+0x058C28	0x058C28	selector dispatcher via selector check and indexed transfer in sound jump block	novo destino
+0x058C30	0x058C36	bcc.b $58c36	novo destino
+0x058C32	0x058BC0	selector 0 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BC4	selector 4 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BC8	selector 8 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BCC	selector 12 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BD0	selector 16 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BD4	selector 20 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BD8	selector 24 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BDC	selector 28 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BE0	selector 32 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BE4	selector 36 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BE8	selector 40 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BEC	selector 44 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BF0	selector 48 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BF4	selector 52 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BF8	selector 56 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058BFC	selector 60 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C00	selector 64 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C04	selector 68 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C08	selector 72 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C0C	selector 76 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C10	selector 80 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C14	selector 84 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C18	selector 88 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C1C	selector 92 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C20	selector 96 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino
+0x058C32	0x058C24	selector 100 via inline PC-relative JMP stub; four-byte boundaries examined	novo destino

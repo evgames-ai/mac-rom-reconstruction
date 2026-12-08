@@ -1,0 +1,11 @@
+start	end_exclusive	classification	evidence
+0x007F3A	0x007F8A	preenchimento	Sequência de 40 palavras $4E71; função do espaço reservado não inferida
+0x008618	0x008668	preenchimento	Sequência de 40 palavras $4E71; função do espaço reservado não inferida
+0x008686	0x0086D6	preenchimento	Sequência de 40 palavras $4E71; função do espaço reservado não inferida
+0x008792	0x0087E0	preenchimento	Sequência de 39 palavras $4E71; função do espaço reservado não inferida
+0x0087EA	0x00883A	preenchimento	Sequência de 40 palavras $4E71; função do espaço reservado não inferida
+0x008EA4	0x008EB4	preenchimento	Sequência de 8 palavras $4E71; função do espaço reservado não inferida
+0x008F14	0x008F52	preenchimento	Sequência de 31 palavras $4E71; função do espaço reservado não inferida
+0x0091AC	0x0091D0	preenchimento	Sequência de 18 palavras $4E71; função do espaço reservado não inferida
+0x0091FC	0x00924C	preenchimento	Sequência de 40 palavras $4E71; função do espaço reservado não inferida
+0x0BAB42	0x0BAB4A	preenchimento	Sequência de 4 palavras $4E71; função do espaço reservado não inferida

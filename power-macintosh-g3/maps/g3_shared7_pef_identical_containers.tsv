@@ -1,0 +1,5 @@
+library	new_world_pef	g3_pef	section	kind	new_world_start	g3_start	size	sha256
+nlib 7	1427e0	17fc60	0	código	0x142A30	0x17FEB0	5056	6c138cadf88ae48609370ddd18d4c549ac8b4b2dda016ec80b475f30bff14eb4
+nlib 7	1427e0	17fc60	1	dados compactados	0x143DF0	0x181270	56	cde792d984ca14ffcf1dab71da91d8eb1dacc7f74dd5ab49b8cf4ebb06ba7afe
+nlib 7	1427e0	17fc60	2	loader e relocações	0x142860	0x17FCE0	460	5b4965af6bb59d998b25d69dd05f7b95a333cf984b07519fd28ba367e7eaad8f
+nlib 7	1427e0	17fc60	-1	cabeçalho e descritores	0x1427E0	0x17FC60	124	7903190558f8013f2d6afec36ca51b0fb4bd691db9f71755b761fff27b06a7e7

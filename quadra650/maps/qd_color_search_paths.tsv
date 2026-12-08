@@ -1,0 +1,19 @@
+start	end_exclusive	classification	evidence
+0x03D6FC	0x03D6FE	instrucao_remontada	LEA $03D552
+0x03D6FE	0x03D700	instrucao_remontada	fallthrough from 0x03d6fc
+0x03D700	0x03D706	instrucao_remontada	fallthrough from 0x03d6fe
+0x03D706	0x03D70A	instrucao_remontada	fallthrough from 0x03d700
+0x03D70A	0x03D70E	instrucao_remontada	fallthrough from 0x03d706
+0x03D70E	0x03D710	instrucao_remontada	fallthrough from 0x03d70a
+0x03D710	0x03D714	instrucao_remontada	fallthrough from 0x03d70e
+0x03D714	0x03D716	instrucao_remontada	fallthrough from 0x03d710
+0x03D716	0x03D718	instrucao_remontada	fallthrough from 0x03d714
+0x03D718	0x03D71A	instrucao_remontada	fallthrough from 0x03d716
+0x03D71A	0x03D71C	instrucao_remontada	fallthrough from 0x03d718
+0x03D71C	0x03D71E	instrucao_remontada	fallthrough from 0x03d71a
+0x03D71E	0x03D722	instrucao_remontada	fallthrough from 0x03d71c
+0x03D722	0x03D724	instrucao_remontada	fallthrough from 0x03d71e
+0x03D724	0x03D728	instrucao_remontada	fallthrough from 0x03d722
+0x03D728	0x03D72A	instrucao_remontada	LEA $03D56A
+0x03D72A	0x03D72C	instrucao_remontada	fallthrough from 0x03d728
+0x03D72C	0x03D72E	instrucao_remontada	fallthrough from 0x03d72a
