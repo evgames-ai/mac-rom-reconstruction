@@ -1,0 +1,74 @@
+diff --git a/src/basilisk/boot_gui.cpp b/src/basilisk/boot_gui.cpp
+index 9df915d..fc40a6f 100644
+--- a/src/basilisk/boot_gui.cpp
++++ b/src/basilisk/boot_gui.cpp
+@@ -1111,7 +1111,6 @@ struct SettingsKey {
+
+ static void runSettingsScreen(void)
+ {
+-    starter_requested |= !control_hold && !bootMediaReady();
+     for (;;) {
+         if (card_requested) {
+             card_requested = false;
+@@ -1228,7 +1227,6 @@ static void runSettingsScreen(void)
+ #endif
+                         } else if (pressed == Screens::kStartButton) {
+                             if (bootMediaReady()) next = kStart;
+-                            else starter_requested = true;
+                         }
+                         Serial.printf("[BOOT_GUI] Control %d activated\n", pressed);
+                     }
+@@ -2074,7 +2072,8 @@ void BootGUI_ControlPoll(void)
+ }
+
+ void BootGUI_ControlSetPhase(const char *phase) { control_phase = phase; }
+-bool BootGUI_StartInSettings(void) { return control_hold || !bootMediaReady(); }
++// Show the launcher even when the saved disk is ready to boot.
++bool BootGUI_StartInSettings(void) { return true; }
+ bool BootGUI_RestartPending(void)
+ {
+     return control_restart_at && (int32_t)(millis() - control_restart_at) >= 0;
+diff --git a/src/basilisk/preboot_screens.cpp b/src/basilisk/preboot_screens.cpp
+index 2b546cf..5929d6e 100644
+--- a/src/basilisk/preboot_screens.cpp
++++ b/src/basilisk/preboot_screens.cpp
+@@ -172,7 +172,7 @@ SettingsLayout LayoutSettings(int width, int height, bool usb_available)
+     const int rows = 4 + (height > 360 ? (height - 360) / kRowHeight : 0);
+     const int column_w = (usable - 2 * kMargin) / 3;
+
+-    int y = c.y + 8;
++    int y = c.y + 20;
+     for (int i = 0; i < 3; ++i) {
+         const int x = left + i * (column_w + kMargin);
+         L.column_label[i] = {x, y, column_w, 16};
+@@ -208,8 +208,18 @@ SettingsLayout LayoutSettings(int width, int height, bool usb_available)
+
+ void PaintSettings(const SettingsLayout &L, const SettingsView &v)
+ {
+-    backdrop(v.clock);
+-    Window(L.window, "Startup Settings");
++    const uint8_t desk = ColorFor(0x1AEB);
++    const uint8_t header = ColorFor(0x21C9);
++    Fill({0, 0, Width(), Height()}, desk);
++    Fill({0, 0, Width(), kMenuBarHeight}, header);
++    TextIn({12, 0, 170, kMenuBarHeight}, "QUADRA / P4", kWhite);
++    TextIn({Width() - 120, 0, 108, kMenuBarHeight}, v.clock, kWhite, kRight);
++    Window(L.window, "Startup Volume");
++    const Rect c = WindowContent(L.window);
++    TextIn({c.x + kMargin, c.y + 1, c.w - 2 * kMargin, 17},
++           v.needs_setup ? "Add Q650.ROM and a bootable System 7.6 disk to the SD card."
++                         : "Quadra 650   /   Select a startup disk",
++           kBlack);
+
+     for (int i = 0; i < 3; ++i) {
+         const MediaColumn &col = v.columns[i];
+@@ -266,7 +276,8 @@ void PaintSettings(const SettingsLayout &L, const SettingsView &v)
+     if (v.card_available && !v.usb_waits_for_update)
+         Button(L.controls[kSDCardButton], "SD Card...",
+                v.pressed == kSDCardButton ? kButtonPressed : kButtonNormal);
+-    Button(L.controls[kStartButton], v.needs_setup ? "Set Up..." : "Start Up",
++    Button(L.controls[kStartButton], "Start",
++           v.needs_setup ? kButtonDisabled :
+            v.pressed == kStartButton ? kButtonPressed : kButtonNormal, true);
+     ScreenCorners();
+ }
