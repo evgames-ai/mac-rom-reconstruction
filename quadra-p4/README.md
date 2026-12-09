@@ -28,7 +28,7 @@ Em um microSD FAT32, copie a ROM de Quadra 650 como `Q650.ROM` na raiz. Neste re
 
 ## Validação
 
-A validação no computador passou em três configurações do renderizador (escala 1×, Tab5 e Waveshare) com GCC e sanitizadores de memória e de comportamento indefinido. O [Infinite Mac](https://infinitemac.org/1997/Mac%20OS%207.6) também chegou ao Finder usando Basilisk II e a ROM Quadra 650 deste repositório servida ao emulador localmente. A imagem de disco desse teste foi a do Infinite Mac.
+A validação no computador passou em três configurações do renderizador (escala 1×, Tab5 e Waveshare) com GCC e sanitizadores de memória e de comportamento indefinido. O [Infinite Mac](https://infinitemac.org/1997/Mac%20OS%207.6) também chegou ao Finder usando Basilisk II e a ROM Quadra 650 deste repositório servida ao emulador localmente. A imagem de disco desse teste foi a do Infinite Mac. A janela [About This Computer](system76-about.png) confirmou o System Software 7.6.
 
 No checkout preparado, rode `python test/test_preboot_ui.py` com Clang e as dependências de teste do upstream. Esse teste renderiza o launcher no computador e compara os pixels do painel simulado. Para validar o guest, inicialize a mesma ROM e o mesmo disco num Basilisk II para computador e confirme o System 7.6 em **About This Computer**. No Tab5, confirme também a revisão do chip, toque nos controles, leitura do microSD e chegada ao Finder. A emulação do Mac no computador e o teste de pixels cobrem partes diferentes do fluxo.
 
