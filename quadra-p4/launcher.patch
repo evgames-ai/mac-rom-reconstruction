@@ -1,3 +1,16 @@
+diff --git a/scripts/post_build_merge.py b/scripts/post_build_merge.py
+index dd4f9b5..5ff48f5 100644
+--- a/scripts/post_build_merge.py
++++ b/scripts/post_build_merge.py
+@@ -95,6 +95,6 @@ def create_merged_binary(source, target, env):
+             try:
+-                subprocess.run([cmd, "--version"], capture_output=True, check=True)
++                subprocess.run([cmd, "version"], capture_output=True, check=True)
+                 esptool_cmd = cmd
+                 break
+-            except (subprocess.CalledProcessError, FileNotFoundError):
++            except (subprocess.CalledProcessError, OSError):
+                 continue
 diff --git a/src/basilisk/boot_gui.cpp b/src/basilisk/boot_gui.cpp
 index 9df915d..fc40a6f 100644
 --- a/src/basilisk/boot_gui.cpp
