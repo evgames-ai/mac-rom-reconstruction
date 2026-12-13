@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.19)
+project(TabProbe C)
+set(CMAKE_C_STANDARD 99)
+add_application(TabProbe probe.c tabs.r)
+add_application(TabPortProbe probe.c ../../../copier68k/tabs.c ../../../copier68k/tabs_mac.c)
+target_compile_definitions(TabPortProbe PRIVATE LOCAL_TABS)
+target_include_directories(TabPortProbe PRIVATE ../../../copier68k)

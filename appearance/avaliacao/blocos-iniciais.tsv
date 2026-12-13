@@ -1,0 +1,686 @@
+cdef	seletor	offset	bytes	mnemônico	operandos	trap_ref_quadra	limite
+2	0	0x01D4	4857	pea.l	(a7)		
+2	0	0x01D6	4eba0490	jsr	$668(pc)		transferência
+2	1	0x01E0	4857	pea.l	(a7)		
+2	1	0x01E2	2f2f000c	move.l	$c(a7), -(a7)		
+2	1	0x01E6	4eba0670	jsr	$858(pc)		transferência
+2	2	0x01F0	2f04	move.l	d4, -(a7)		
+2	2	0x01F2	2f0a	move.l	a2, -(a7)		
+2	2	0x01F4	4eba042c	jsr	$622(pc)		transferência
+2	3	0x01FC	4857	pea.l	(a7)		
+2	3	0x01FE	4eba0120	jsr	$320(pc)		transferência
+2	4	0x0206	4857	pea.l	(a7)		
+2	4	0x0208	4eba0324	jsr	$52e(pc)		transferência
+2	10	0x0210	2f04	move.l	d4, -(a7)		
+2	10	0x0212	2f0a	move.l	a2, -(a7)		
+2	10	0x0214	4eba0432	jsr	$648(pc)		transferência
+2	14	0x025A	4857	pea.l	(a7)		
+2	14	0x025C	4eba2db2	jsr	$3010(pc)		transferência
+2	15	0x0224	4857	pea.l	(a7)		
+2	15	0x0226	4eba0680	jsr	$8a8(pc)		transferência
+2	19	0x0232	4857	pea.l	(a7)		
+2	19	0x0234	4eba03aa	jsr	$5e0(pc)		transferência
+2	20	0x024C	4857	pea.l	(a7)		
+2	20	0x024E	4eba2a72	jsr	$2cc2(pc)		transferência
+2	21	0x023E	4857	pea.l	(a7)		
+2	21	0x0240	4eba282a	jsr	$2a6c(pc)		transferência
+2	27	0x021C	263c206f6b20	move.l	#$206f6b20, d3		
+2	27	0x0222	6040	bra.b	$264		transferência
+3	0	0x01EE	4857	pea.l	(a7)		
+3	0	0x01F0	4eba0122	jsr	$314(pc)		transferência
+3	1	0x01F8	4857	pea.l	(a7)		
+3	1	0x01FA	4eba0e32	jsr	$102e(pc)		transferência
+3	2	0x0250	4857	pea.l	(a7)		
+3	2	0x0252	2f2f003e	move.l	$3e(a7), -(a7)		
+3	2	0x0256	3f04	move.w	d4, -(a7)		
+3	2	0x0258	4eba0f64	jsr	$11be(pc)		transferência
+3	3	0x0216	4857	pea.l	(a7)		
+3	3	0x0218	4eba0070	jsr	$28a(pc)		transferência
+3	4	0x0220	4857	pea.l	(a7)		
+3	4	0x0222	4eba00d2	jsr	$2f6(pc)		transferência
+3	5	0x0234	4857	pea.l	(a7)		
+3	5	0x0236	2f2f003e	move.l	$3e(a7), -(a7)		
+3	5	0x023A	4eba0e74	jsr	$10b0(pc)		transferência
+3	6	0x0242	4857	pea.l	(a7)		
+3	6	0x0244	2f2f003e	move.l	$3e(a7), -(a7)		
+3	6	0x0248	4eba0ed2	jsr	$111c(pc)		transferência
+3	10	0x0250	4857	pea.l	(a7)		
+3	10	0x0252	2f2f003e	move.l	$3e(a7), -(a7)		
+3	10	0x0256	3f04	move.w	d4, -(a7)		
+3	10	0x0258	4eba0f64	jsr	$11be(pc)		transferência
+3	11	0x0250	4857	pea.l	(a7)		
+3	11	0x0252	2f2f003e	move.l	$3e(a7), -(a7)		
+3	11	0x0256	3f04	move.w	d4, -(a7)		
+3	11	0x0258	4eba0f64	jsr	$11be(pc)		transferência
+3	13	0x0262	4857	pea.l	(a7)		
+3	13	0x0264	4eba0358	jsr	$5be(pc)		transferência
+3	19	0x0204	7601	moveq	#$1, d3		
+3	19	0x0206	3006	move.w	d6, d0		
+3	19	0x0208	02400001	andi.w	#$1, d0		
+3	19	0x020C	6764	beq.b	$272		transferência
+3	26	0x022A	4857	pea.l	(a7)		
+3	26	0x022C	4eba1486	jsr	$16b4(pc)		transferência
+3	27	0x026C	263c206f6b20	move.l	#$206f6b20, d3		
+3	27	0x0272	2005	move.l	d5, d0		
+3	27	0x0274	c18c	exg.l	d0, a4		
+3	27	0x0276	2f430046	move.l	d3, $46(a7)		
+3	27	0x027A	4fef0022	lea.l	$22(a7), a7		
+3	27	0x027E	4cdf0478	movem.l	(a7)+, d3-d6/a2		
+3	27	0x0282	205f	movea.l	(a7)+, a0		
+3	27	0x0284	4fef000c	lea.l	$c(a7), a7		
+3	27	0x0288	4ed0	jmp	(a0)		transferência
+4	0	0x01C0	4857	pea.l	(a7)		
+4	0	0x01C2	4eba0148	jsr	$30c(pc)		transferência
+4	1	0x01CC	4857	pea.l	(a7)		
+4	1	0x01CE	2f2f0030	move.l	$30(a7), -(a7)		
+4	1	0x01D2	4eba050a	jsr	$6de(pc)		transferência
+4	2	0x01DC	2f2f002c	move.l	$2c(a7), -(a7)		
+4	2	0x01E0	2f0a	move.l	a2, -(a7)		
+4	2	0x01E2	4eba00e2	jsr	$2c6(pc)		transferência
+4	3	0x01EA	4857	pea.l	(a7)		
+4	3	0x01EC	4eba0076	jsr	$264(pc)		transferência
+4	4	0x01F4	4857	pea.l	(a7)		
+4	4	0x01F6	4eba00b4	jsr	$2ac(pc)		transferência
+4	10	0x01FE	2f2f002c	move.l	$2c(a7), -(a7)		
+4	10	0x0202	2f0a	move.l	a2, -(a7)		
+4	10	0x0204	4eba00e6	jsr	$2ec(pc)		transferência
+4	15	0x0224	4857	pea.l	(a7)		
+4	15	0x0226	4eba0770	jsr	$998(pc)		transferência
+4	19	0x0214	7640	moveq	#$40, d3		
+4	19	0x0216	3006	move.w	d6, d0		
+4	19	0x0218	02400002	andi.w	#$2, d0		
+4	19	0x021C	672e	beq.b	$24c		transferência
+4	20	0x0240	4857	pea.l	(a7)		
+4	20	0x0242	4eba0852	jsr	$a96(pc)		transferência
+4	21	0x0232	4857	pea.l	(a7)		
+4	21	0x0234	4eba0820	jsr	$a56(pc)		transferência
+4	27	0x020C	263c206f6b20	move.l	#$206f6b20, d3		
+4	27	0x0212	6038	bra.b	$24c		transferência
+5	0	0x01DE	4857	pea.l	(a7)		
+5	0	0x01E0	4eba0244	jsr	$426(pc)		transferência
+5	1	0x01EA	4857	pea.l	(a7)		
+5	1	0x01EC	4eba040a	jsr	$5f8(pc)		transferência
+5	2	0x01F8	4857	pea.l	(a7)		
+5	2	0x01FA	2f04	move.l	d4, -(a7)		
+5	2	0x01FC	2f0a	move.l	a2, -(a7)		
+5	2	0x01FE	4eba0174	jsr	$374(pc)		transferência
+5	3	0x020A	4857	pea.l	(a7)		
+5	3	0x020C	4eba00ec	jsr	$2fa(pc)		transferência
+5	4	0x0216	4857	pea.l	(a7)		
+5	4	0x0218	4eba0144	jsr	$35e(pc)		transferência
+5	10	0x0222	4857	pea.l	(a7)		
+5	10	0x0224	2f04	move.l	d4, -(a7)		
+5	10	0x0226	2f0a	move.l	a2, -(a7)		
+5	10	0x0228	4eba0176	jsr	$3a0(pc)		transferência
+5	18	0x023C	206f001a	movea.l	$1a(a7), a0		
+5	18	0x0240	2050	movea.l	(a0), a0		
+5	18	0x0242	4a280002	tst.b	$2(a0)		
+5	18	0x0246	6770	beq.b	$2b8		transferência
+5	19	0x02B6	7648	moveq	#$48, d3		
+5	19	0x02B8	4857	pea.l	(a7)		
+5	19	0x02BA	4eba003c	jsr	$2f8(pc)		transferência
+5	20	0x029A	4857	pea.l	(a7)		
+5	20	0x029C	4eba131e	jsr	$15bc(pc)		transferência
+5	21	0x02A8	4857	pea.l	(a7)		
+5	21	0x02AA	4eba12ce	jsr	$157a(pc)		transferência
+5	27	0x0234	263c206f6b20	move.l	#$206f6b20, d3		
+5	27	0x023A	607c	bra.b	$2b8		transferência
+6	0	0x059C	4857	pea.l	(a7)		
+6	0	0x059E	4eba00ac	jsr	$64c(pc)		transferência
+6	1	0x05A6	4857	pea.l	(a7)		
+6	1	0x05A8	4eba0354	jsr	$8fe(pc)		transferência
+6	2	0x05B2	2f04	move.l	d4, -(a7)		
+6	2	0x05B4	2f0a	move.l	a2, -(a7)		
+6	2	0x05B6	4eba004e	jsr	$606(pc)		transferência
+6	3	0x05BE	4857	pea.l	(a7)		
+6	3	0x05C0	4eba0040	jsr	$602(pc)		transferência
+6	4	0x05C8	4857	pea.l	(a7)		
+6	4	0x05CA	4eba0038	jsr	$604(pc)		transferência
+6	10	0x05D2	2f04	move.l	d4, -(a7)		
+6	10	0x05D4	2f0a	move.l	a2, -(a7)		
+6	10	0x05D6	4eba0054	jsr	$62c(pc)		transferência
+6	27	0x05DE	263c206f6b20	move.l	#$206f6b20, d3		
+6	27	0x05E4	4857	pea.l	(a7)		
+6	27	0x05E6	4eba0018	jsr	$600(pc)		transferência
+7	0	0x019C	4857	pea.l	(a7)		
+7	0	0x019E	4eba014a	jsr	$2ea(pc)		transferência
+7	1	0x01A8	7600	moveq	#$0, d3		
+7	1	0x01AA	60000090	bra.w	$23c		transferência
+7	2	0x01AE	2f04	move.l	d4, -(a7)		
+7	2	0x01B0	2f0a	move.l	a2, -(a7)		
+7	2	0x01B2	4eba00f0	jsr	$2a4(pc)		transferência
+7	3	0x01BC	4857	pea.l	(a7)		
+7	3	0x01BE	4eba0094	jsr	$254(pc)		transferência
+7	4	0x01C6	4857	pea.l	(a7)		
+7	4	0x01C8	4eba00c0	jsr	$28a(pc)		transferência
+7	10	0x01D0	2f04	move.l	d4, -(a7)		
+7	10	0x01D2	2f0a	move.l	a2, -(a7)		
+7	10	0x01D4	4eba00f4	jsr	$2ca(pc)		transferência
+7	18	0x01E8	594f	subq.w	#$4, a7		
+7	18	0x01EA	a975	line-a	0xA975	TICKCOUNT	trap
+7	19	0x01E4	7608	moveq	#$8, d3		
+7	19	0x01E6	6054	bra.b	$23c		transferência
+7	27	0x01DC	263c206f6b20	move.l	#$206f6b20, d3		
+7	27	0x01E2	6058	bra.b	$23c		transferência
+8	0	0x01B0	4857	pea.l	(a7)		
+8	0	0x01B2	4eba031e	jsr	$4d2(pc)		transferência
+8	1	0x01BC	4857	pea.l	(a7)		
+8	1	0x01BE	4eba0526	jsr	$6e6(pc)		transferência
+8	2	0x01CA	2f04	move.l	d4, -(a7)		
+8	2	0x01CC	2f0a	move.l	a2, -(a7)		
+8	2	0x01CE	4eba02bc	jsr	$48c(pc)		transferência
+8	3	0x01D8	4857	pea.l	(a7)		
+8	3	0x01DA	4eba015c	jsr	$338(pc)		transferência
+8	4	0x01E4	4857	pea.l	(a7)		
+8	4	0x01E6	4eba0240	jsr	$428(pc)		transferência
+8	10	0x01F0	2f04	move.l	d4, -(a7)		
+8	10	0x01F2	2f0a	move.l	a2, -(a7)		
+8	10	0x01F4	4eba02bc	jsr	$4b2(pc)		transferência
+8	15	0x0208	4857	pea.l	(a7)		
+8	15	0x020A	4eba061c	jsr	$828(pc)		transferência
+8	19	0x0270	263c000000e2	move.l	#$e2, d3		
+8	19	0x0276	601a	bra.b	$292		transferência
+8	20	0x0286	4857	pea.l	(a7)		
+8	20	0x0288	4eba172e	jsr	$19b8(pc)		transferência
+8	21	0x0278	4857	pea.l	(a7)		
+8	21	0x027A	4eba1648	jsr	$18c4(pc)		transferência
+8	23	0x0216	2444	movea.l	d4, a2		
+8	23	0x0218	2055	movea.l	(a5), a0		
+8	23	0x021A	90fc00ca	suba.w	#$ca, a0		
+8	23	0x021E	486800c2	pea.l	$c2(a0)		
+8	23	0x0222	a87c	line-a	0xA87C	BACKPAT	trap
+8	27	0x01FE	263c206f6b20	move.l	#$206f6b20, d3		
+8	27	0x0204	6000008c	bra.w	$292		transferência
+9	0	0x0194	4857	pea.l	(a7)		
+9	0	0x0196	4eba00f0	jsr	$288(pc)		transferência
+9	1	0x019E	4857	pea.l	(a7)		
+9	1	0x01A0	4eba0440	jsr	$5e2(pc)		transferência
+9	2	0x01AA	2f04	move.l	d4, -(a7)		
+9	2	0x01AC	2f0a	move.l	a2, -(a7)		
+9	2	0x01AE	4eba0092	jsr	$242(pc)		transferência
+9	3	0x01B6	4857	pea.l	(a7)		
+9	3	0x01B8	4eba0084	jsr	$23e(pc)		transferência
+9	4	0x01C0	4857	pea.l	(a7)		
+9	4	0x01C2	4eba007c	jsr	$240(pc)		transferência
+9	10	0x01CA	2f04	move.l	d4, -(a7)		
+9	10	0x01CC	2f0a	move.l	a2, -(a7)		
+9	10	0x01CE	4eba0098	jsr	$268(pc)		transferência
+9	27	0x01D6	263c206f6b20	move.l	#$206f6b20, d3		
+9	27	0x01DC	4857	pea.l	(a7)		
+9	27	0x01DE	4eba005c	jsr	$23c(pc)		transferência
+10	0	0x019E	4857	pea.l	(a7)		
+10	0	0x01A0	4eba028c	jsr	$42e(pc)		transferência
+10	1	0x01A8	4857	pea.l	(a7)		
+10	1	0x01AA	4eba0a26	jsr	$bd2(pc)		transferência
+10	2	0x01B4	2f04	move.l	d4, -(a7)		
+10	2	0x01B6	2f0a	move.l	a2, -(a7)		
+10	2	0x01B8	4eba01b2	jsr	$36c(pc)		transferência
+10	3	0x01C0	4857	pea.l	(a7)		
+10	3	0x01C2	4eba0060	jsr	$224(pc)		transferência
+10	4	0x01CA	4857	pea.l	(a7)		
+10	4	0x01CC	4eba0140	jsr	$30e(pc)		transferência
+10	8	0x01E0	4857	pea.l	(a7)		
+10	8	0x01E2	4eba01ce	jsr	$3b2(pc)		transferência
+10	10	0x01D4	2f04	move.l	d4, -(a7)		
+10	10	0x01D6	2f0a	move.l	a2, -(a7)		
+10	10	0x01D8	4eba01b8	jsr	$392(pc)		transferência
+10	19	0x01F2	7642	moveq	#$42, d3		
+10	19	0x01F4	601a	bra.b	$210		transferência
+10	20	0x0204	4857	pea.l	(a7)		
+10	20	0x0206	4eba0f2a	jsr	$1132(pc)		transferência
+10	21	0x01F6	4857	pea.l	(a7)		
+10	21	0x01F8	4eba0e8c	jsr	$1086(pc)		transferência
+10	27	0x01EA	263c206f6b20	move.l	#$206f6b20, d3		
+10	27	0x01F0	601e	bra.b	$210		transferência
+11	0	0x01A4	4857	pea.l	(a7)		
+11	0	0x01A6	4eba01e2	jsr	$38a(pc)		transferência
+11	1	0x01AE	4857	pea.l	(a7)		
+11	1	0x01B0	2f2f0032	move.l	$32(a7), -(a7)		
+11	1	0x01B4	4eba03e0	jsr	$596(pc)		transferência
+11	2	0x01BE	2f2f002e	move.l	$2e(a7), -(a7)		
+11	2	0x01C2	2f0a	move.l	a2, -(a7)		
+11	2	0x01C4	4eba0174	jsr	$33a(pc)		transferência
+11	3	0x01CC	4857	pea.l	(a7)		
+11	3	0x01CE	4eba0086	jsr	$256(pc)		transferência
+11	4	0x01D6	4857	pea.l	(a7)		
+11	4	0x01D8	4eba0106	jsr	$2e0(pc)		transferência
+11	10	0x01E0	2f2f002e	move.l	$2e(a7), -(a7)		
+11	10	0x01E4	2f0a	move.l	a2, -(a7)		
+11	10	0x01E6	4eba0178	jsr	$360(pc)		transferência
+11	15	0x021A	4857	pea.l	(a7)		
+11	15	0x021C	4eba1148	jsr	$1366(pc)		transferência
+11	19	0x01F6	7640	moveq	#$40, d3		
+11	19	0x01F8	7020	moveq	#$20, d0		
+11	19	0x01FA	8680	or.l	d0, d3		
+11	19	0x01FC	6026	bra.b	$224		transferência
+11	20	0x020C	4857	pea.l	(a7)		
+11	20	0x020E	4eba100a	jsr	$121a(pc)		transferência
+11	21	0x01FE	4857	pea.l	(a7)		
+11	21	0x0200	4eba0f2e	jsr	$1130(pc)		transferência
+11	27	0x01EE	263c206f6b20	move.l	#$206f6b20, d3		
+11	27	0x01F4	602e	bra.b	$224		transferência
+12	0	0x02EE	4857	pea.l	(a7)		
+12	0	0x02F0	4eba008a	jsr	$37c(pc)		transferência
+12	1	0x02F8	4857	pea.l	(a7)		
+12	1	0x02FA	4eba0228	jsr	$524(pc)		transferência
+12	2	0x0304	2f04	move.l	d4, -(a7)		
+12	2	0x0306	2f0a	move.l	a2, -(a7)		
+12	2	0x0308	4eba002c	jsr	$336(pc)		transferência
+12	10	0x0310	2f04	move.l	d4, -(a7)		
+12	10	0x0312	2f0a	move.l	a2, -(a7)		
+12	10	0x0314	4eba0046	jsr	$35c(pc)		transferência
+12	27	0x031C	263c206f6b20	move.l	#$206f6b20, d3		
+12	27	0x0322	2f430036	move.l	d3, $36(a7)		
+12	27	0x0326	4fef0016	lea.l	$16(a7), a7		
+12	27	0x032A	4cdf0438	movem.l	(a7)+, d3-d5/a2		
+12	27	0x032E	205f	movea.l	(a7)+, a0		
+12	27	0x0330	4fef000c	lea.l	$c(a7), a7		
+12	27	0x0334	4ed0	jmp	(a0)		transferência
+14	0	0x0190	486f0008	pea.l	$8(a7)		
+14	0	0x0194	4eba016a	jsr	$300(pc)		transferência
+14	1	0x019E	486f0008	pea.l	$8(a7)		
+14	1	0x01A2	4eba0432	jsr	$5d6(pc)		transferência
+14	2	0x01AE	2f04	move.l	d4, -(a7)		
+14	2	0x01B0	2f0a	move.l	a2, -(a7)		
+14	2	0x01B2	4eba0106	jsr	$2ba(pc)		transferência
+14	3	0x01BC	486f0008	pea.l	$8(a7)		
+14	3	0x01C0	4eba00d8	jsr	$29a(pc)		transferência
+14	4	0x01CA	486f0008	pea.l	$8(a7)		
+14	4	0x01CE	4eba00e8	jsr	$2b8(pc)		transferência
+14	10	0x01D8	2f04	move.l	d4, -(a7)		
+14	10	0x01DA	2f0a	move.l	a2, -(a7)		
+14	10	0x01DC	4eba0102	jsr	$2e0(pc)		transferência
+14	19	0x01F0	263c00000082	move.l	#$82, d3		
+14	19	0x01F6	60000086	bra.w	$27e		transferência
+14	23	0x01FA	41fa0096	lea.l	$292(pc), a0		
+14	23	0x01FE	2e90	move.l	(a0), (a7)		
+14	23	0x0200	2f6800040004	move.l	$4(a0), $4(a7)		
+14	23	0x0206	2444	movea.l	d4, a2		
+14	23	0x0208	4857	pea.l	(a7)		
+14	23	0x020A	a87c	line-a	0xA87C	BACKPAT	trap
+14	27	0x01E6	263c206f6b20	move.l	#$206f6b20, d3		
+14	27	0x01EC	60000090	bra.w	$27e		transferência
+15	0	0x019A	4857	pea.l	(a7)		
+15	0	0x019C	4eba035c	jsr	$4fa(pc)		transferência
+15	1	0x01A6	4857	pea.l	(a7)		
+15	1	0x01A8	4eba03b8	jsr	$562(pc)		transferência
+15	2	0x01B4	4857	pea.l	(a7)		
+15	2	0x01B6	2f04	move.l	d4, -(a7)		
+15	2	0x01B8	2f0a	move.l	a2, -(a7)		
+15	2	0x01BA	4eba02de	jsr	$49a(pc)		transferência
+15	3	0x01C6	4857	pea.l	(a7)		
+15	3	0x01C8	4eba0192	jsr	$35c(pc)		transferência
+15	4	0x01D2	4857	pea.l	(a7)		
+15	4	0x01D4	4eba02a2	jsr	$478(pc)		transferência
+15	10	0x01DE	4857	pea.l	(a7)		
+15	10	0x01E0	2f04	move.l	d4, -(a7)		
+15	10	0x01E2	2f0a	move.l	a2, -(a7)		
+15	10	0x01E4	4eba02e0	jsr	$4c6(pc)		transferência
+15	15	0x025E	206f0014	movea.l	$14(a7), a0		
+15	15	0x0262	2050	movea.l	(a0), a0		
+15	15	0x0264	4a90	tst.l	(a0)		
+15	15	0x0266	6756	beq.b	$2be		transferência
+15	16	0x027C	4857	pea.l	(a7)		
+15	16	0x027E	4eba0480	jsr	$700(pc)		transferência
+15	17	0x0288	2444	movea.l	d4, a2		
+15	17	0x028A	206f0014	movea.l	$14(a7), a0		
+15	17	0x028E	2050	movea.l	(a0), a0		
+15	17	0x0290	4a90	tst.l	(a0)		
+15	17	0x0292	672a	beq.b	$2be		transferência
+15	18	0x01FA	206f0014	movea.l	$14(a7), a0		
+15	18	0x01FE	2050	movea.l	(a0), a0		
+15	18	0x0200	4a90	tst.l	(a0)		
+15	18	0x0202	670000ba	beq.w	$2be		transferência
+15	19	0x0236	7668	moveq	#$68, d3		
+15	19	0x0238	554f	subq.w	#$2, a7		
+15	19	0x023A	206f0016	movea.l	$16(a7), a0		
+15	19	0x023E	2050	movea.l	(a0), a0		
+15	19	0x0240	2f10	move.l	(a0), -(a7)		
+15	19	0x0242	3f3c0002	move.w	#$2, -(a7)		
+15	19	0x0246	4eba2924	jsr	$2b6c(pc)		transferência
+15	20	0x0216	4857	pea.l	(a7)		
+15	20	0x0218	4eba0458	jsr	$672(pc)		transferência
+15	21	0x0226	4857	pea.l	(a7)		
+15	21	0x0228	4eba03bc	jsr	$5e6(pc)		transferência
+15	27	0x01F0	263c206f6b20	move.l	#$206f6b20, d3		
+15	27	0x01F6	600000c6	bra.w	$2be		transferência
+16	0	0x01B6	4857	pea.l	(a7)		
+16	0	0x01B8	4eba01ee	jsr	$3a8(pc)		transferência
+16	1	0x01C2	4857	pea.l	(a7)		
+16	1	0x01C4	4eba0288	jsr	$44e(pc)		transferência
+16	2	0x01D0	2f04	move.l	d4, -(a7)		
+16	2	0x01D2	2f0a	move.l	a2, -(a7)		
+16	2	0x01D4	4eba0172	jsr	$348(pc)		transferência
+16	3	0x01DE	4857	pea.l	(a7)		
+16	3	0x01E0	4eba00b4	jsr	$296(pc)		transferência
+16	4	0x01EA	4857	pea.l	(a7)		
+16	4	0x01EC	4eba0122	jsr	$310(pc)		transferência
+16	10	0x01F6	2f04	move.l	d4, -(a7)		
+16	10	0x01F8	2f0a	move.l	a2, -(a7)		
+16	10	0x01FA	4eba018a	jsr	$386(pc)		transferência
+16	11	0x0202	2f04	move.l	d4, -(a7)		
+16	11	0x0204	2f0a	move.l	a2, -(a7)		
+16	11	0x0206	4eba019e	jsr	$3a6(pc)		transferência
+16	15	0x021A	4857	pea.l	(a7)		
+16	15	0x021C	4eba0280	jsr	$49e(pc)		transferência
+16	16	0x0246	4857	pea.l	(a7)		
+16	16	0x0248	4eba0348	jsr	$592(pc)		transferência
+16	17	0x0230	4857	pea.l	(a7)		
+16	17	0x0232	4eba02e2	jsr	$516(pc)		transferência
+16	18	0x0226	4857	pea.l	(a7)		
+16	18	0x0228	4eba02c2	jsr	$4ec(pc)		transferência
+16	19	0x020E	4857	pea.l	(a7)		
+16	19	0x0210	4eba0118	jsr	$32a(pc)		transferência
+16	20	0x0260	4857	pea.l	(a7)		
+16	20	0x0262	4eba04b6	jsr	$71a(pc)		transferência
+16	21	0x0252	4857	pea.l	(a7)		
+16	21	0x0254	4eba0382	jsr	$5d8(pc)		transferência
+16	22	0x023C	4857	pea.l	(a7)		
+16	22	0x023E	4eba0324	jsr	$564(pc)		transferência
+16	23	0x026E	4857	pea.l	(a7)		
+16	23	0x0270	4eba0588	jsr	$7fa(pc)		transferência
+16	27	0x0278	263c206f6b20	move.l	#$206f6b20, d3		
+16	27	0x027E	2005	move.l	d5, d0		
+16	27	0x0280	c18c	exg.l	d0, a4		
+16	27	0x0282	2f430034	move.l	d3, $34(a7)		
+16	27	0x0286	4fef0010	lea.l	$10(a7), a7		
+16	27	0x028A	4cdf0478	movem.l	(a7)+, d3-d6/a2		
+16	27	0x028E	205f	movea.l	(a7)+, a0		
+16	27	0x0290	4fef000c	lea.l	$c(a7), a7		
+16	27	0x0294	4ed0	jmp	(a0)		transferência
+17	0	0x01EC	486f00b4	pea.l	$b4(a7)		
+17	0	0x01F0	4eba04d4	jsr	$6c6(pc)		transferência
+17	1	0x01FA	486f00b4	pea.l	$b4(a7)		
+17	1	0x01FE	4eba0a1c	jsr	$c1c(pc)		transferência
+17	2	0x020A	486f00b4	pea.l	$b4(a7)		
+17	2	0x020E	2f04	move.l	d4, -(a7)		
+17	2	0x0210	2f0a	move.l	a2, -(a7)		
+17	2	0x0212	4eba0442	jsr	$656(pc)		transferência
+17	3	0x021E	486f00b4	pea.l	$b4(a7)		
+17	3	0x0222	4eba0238	jsr	$45c(pc)		transferência
+17	4	0x022C	486f00b4	pea.l	$b4(a7)		
+17	4	0x0230	4eba03d2	jsr	$604(pc)		transferência
+17	10	0x023A	486f00b4	pea.l	$b4(a7)		
+17	10	0x023E	2f04	move.l	d4, -(a7)		
+17	10	0x0240	2f0a	move.l	a2, -(a7)		
+17	10	0x0242	4eba043e	jsr	$682(pc)		transferência
+17	15	0x0258	2644	movea.l	d4, a3		
+17	15	0x025A	486f00b0	pea.l	$b0(a7)		
+17	15	0x025E	a874	line-a	0xA874	GETPORT	trap
+17	16	0x03A2	486f00b4	pea.l	$b4(a7)		
+17	16	0x03A6	4eba08d8	jsr	$c80(pc)		transferência
+17	17	0x0312	206f00b4	movea.l	$b4(a7), a0		
+17	17	0x0316	2050	movea.l	(a0), a0		
+17	17	0x0318	0c2800ff0011	cmpi.b	#$ff, $11(a0)		
+17	17	0x031E	67000124	beq.w	$444		transferência
+17	18	0x03B2	206f00b4	movea.l	$b4(a7), a0		
+17	18	0x03B6	2050	movea.l	(a0), a0		
+17	18	0x03B8	0c2800ff0011	cmpi.b	#$ff, $11(a0)		
+17	18	0x03BE	67000084	beq.w	$444		transferência
+17	19	0x043E	263c0000017c	move.l	#$17c, d3		
+17	19	0x0444	2006	move.l	d6, d0		
+17	19	0x0446	c18c	exg.l	d0, a4		
+17	19	0x0448	2f4300ec	move.l	d3, $ec(a7)		
+17	19	0x044C	4fef00c4	lea.l	$c4(a7), a7		
+17	19	0x0450	4cdf0c78	movem.l	(a7)+, d3-d6/a2-a3		
+17	19	0x0454	205f	movea.l	(a7)+, a0		
+17	19	0x0456	4fef000c	lea.l	$c(a7), a7		
+17	19	0x045A	4ed0	jmp	(a0)		transferência
+17	20	0x0422	486f00b4	pea.l	$b4(a7)		
+17	20	0x0426	4eba0d16	jsr	$113e(pc)		transferência
+17	21	0x0412	486f00b4	pea.l	$b4(a7)		
+17	21	0x0416	4eba0b2a	jsr	$f42(pc)		transferência
+17	22	0x0432	486f00b4	pea.l	$b4(a7)		
+17	22	0x0436	4eba073a	jsr	$b72(pc)		transferência
+17	27	0x024E	263c206f6b20	move.l	#$206f6b20, d3		
+17	27	0x0254	600001ee	bra.w	$444		transferência
+18	0	0x019A	4857	pea.l	(a7)		
+18	0	0x019C	4eba013c	jsr	$2da(pc)		transferência
+18	1	0x01A4	4857	pea.l	(a7)		
+18	1	0x01A6	4eba03a2	jsr	$54a(pc)		transferência
+18	2	0x01B0	2f04	move.l	d4, -(a7)		
+18	2	0x01B2	2f0a	move.l	a2, -(a7)		
+18	2	0x01B4	4eba00de	jsr	$294(pc)		transferência
+18	3	0x01BC	4857	pea.l	(a7)		
+18	3	0x01BE	4eba0056	jsr	$216(pc)		transferência
+18	4	0x01C6	4857	pea.l	(a7)		
+18	4	0x01C8	4eba00ac	jsr	$276(pc)		transferência
+18	10	0x01D0	2f04	move.l	d4, -(a7)		
+18	10	0x01D2	2f0a	move.l	a2, -(a7)		
+18	10	0x01D4	4eba00e4	jsr	$2ba(pc)		transferência
+18	19	0x01F8	7640	moveq	#$40, d3		
+18	19	0x01FA	6006	bra.b	$202		transferência
+18	20	0x01EA	4857	pea.l	(a7)		
+18	20	0x01EC	4eba04ee	jsr	$6dc(pc)		transferência
+18	21	0x01DC	4857	pea.l	(a7)		
+18	21	0x01DE	4eba0408	jsr	$5e8(pc)		transferência
+18	27	0x01FC	263c206f6b20	move.l	#$206f6b20, d3		
+18	27	0x0202	2f430030	move.l	d3, $30(a7)		
+18	27	0x0206	4fef0010	lea.l	$10(a7), a7		
+18	27	0x020A	4cdf0438	movem.l	(a7)+, d3-d5/a2		
+18	27	0x020E	205f	movea.l	(a7)+, a0		
+18	27	0x0210	4fef000c	lea.l	$c(a7), a7		
+18	27	0x0214	4ed0	jmp	(a0)		transferência
+19	0	0x01A6	4857	pea.l	(a7)		
+19	0	0x01A8	4eba0160	jsr	$30a(pc)		transferência
+19	1	0x01B2	4857	pea.l	(a7)		
+19	1	0x01B4	2f2f0028	move.l	$28(a7), -(a7)		
+19	1	0x01B8	4eba0350	jsr	$50a(pc)		transferência
+19	2	0x01C2	2f2f0024	move.l	$24(a7), -(a7)		
+19	2	0x01C6	2f0a	move.l	a2, -(a7)		
+19	2	0x01C8	4eba00fa	jsr	$2c4(pc)		transferência
+19	3	0x01D0	4857	pea.l	(a7)		
+19	3	0x01D2	4eba007a	jsr	$24e(pc)		transferência
+19	4	0x01DA	4857	pea.l	(a7)		
+19	4	0x01DC	4eba00d0	jsr	$2ae(pc)		transferência
+19	10	0x01E4	2f2f0024	move.l	$24(a7), -(a7)		
+19	10	0x01E8	2f0a	move.l	a2, -(a7)		
+19	10	0x01EA	4eba00fe	jsr	$2ea(pc)		transferência
+19	15	0x020E	4857	pea.l	(a7)		
+19	15	0x0210	4eba05ba	jsr	$7cc(pc)		transferência
+19	19	0x01FA	7040	moveq	#$40, d0		
+19	19	0x01FC	8680	or.l	d0, d3		
+19	19	0x01FE	302f0004	move.w	$4(a7), d0		
+19	19	0x0202	02400001	andi.w	#$1, d0		
+19	19	0x0206	672c	beq.b	$234		transferência
+19	20	0x021A	4857	pea.l	(a7)		
+19	20	0x021C	4eba060c	jsr	$82a(pc)		transferência
+19	21	0x0228	4857	pea.l	(a7)		
+19	21	0x022A	4eba05be	jsr	$7ea(pc)		transferência
+19	27	0x01F2	263c206f6b20	move.l	#$206f6b20, d3		
+19	27	0x01F8	603a	bra.b	$234		transferência
+20	0	0x019E	4aaf000c	tst.l	$c(a7)		
+20	0	0x01A2	67000088	beq.w	$22c		transferência
+20	1	0x01B0	4857	pea.l	(a7)		
+20	1	0x01B2	2f2f000c	move.l	$c(a7), -(a7)		
+20	1	0x01B6	4eba049c	jsr	$654(pc)		transferência
+20	2	0x01C0	2f04	move.l	d4, -(a7)		
+20	2	0x01C2	2f0a	move.l	a2, -(a7)		
+20	2	0x01C4	4eba01ae	jsr	$374(pc)		transferência
+20	3	0x01CC	4857	pea.l	(a7)		
+20	3	0x01CE	4eba0070	jsr	$240(pc)		transferência
+20	4	0x01D6	4857	pea.l	(a7)		
+20	4	0x01D8	4eba0148	jsr	$322(pc)		transferência
+20	10	0x01E0	2f04	move.l	d4, -(a7)		
+20	10	0x01E2	2f0a	move.l	a2, -(a7)		
+20	10	0x01E4	4eba01b4	jsr	$39a(pc)		transferência
+20	15	0x0222	4857	pea.l	(a7)		
+20	15	0x0224	4eba060a	jsr	$830(pc)		transferência
+20	19	0x01F4	7640	moveq	#$40, d3		
+20	19	0x01F6	302f0004	move.w	$4(a7), d0		
+20	19	0x01FA	02400001	andi.w	#$1, d0		
+20	19	0x01FE	672c	beq.b	$22c		transferência
+20	20	0x0214	4857	pea.l	(a7)		
+20	20	0x0216	4eba05a2	jsr	$7ba(pc)		transferência
+20	21	0x0206	4857	pea.l	(a7)		
+20	21	0x0208	4eba0502	jsr	$70c(pc)		transferência
+20	27	0x01EC	263c206f6b20	move.l	#$206f6b20, d3		
+20	27	0x01F2	6038	bra.b	$22c		transferência
+21	0	0x0190	486f0008	pea.l	$8(a7)		
+21	0	0x0194	4eba0122	jsr	$2b8(pc)		transferência
+21	1	0x019E	486f0008	pea.l	$8(a7)		
+21	1	0x01A2	4eba0428	jsr	$5cc(pc)		transferência
+21	2	0x01AE	2f04	move.l	d4, -(a7)		
+21	2	0x01B0	2f0a	move.l	a2, -(a7)		
+21	2	0x01B2	4eba00be	jsr	$272(pc)		transferência
+21	3	0x01BC	486f0008	pea.l	$8(a7)		
+21	3	0x01C0	4eba009e	jsr	$260(pc)		transferência
+21	4	0x01CA	486f0008	pea.l	$8(a7)		
+21	4	0x01CE	4eba00a0	jsr	$270(pc)		transferência
+21	10	0x01D6	2f04	move.l	d4, -(a7)		
+21	10	0x01D8	2f0a	move.l	a2, -(a7)		
+21	10	0x01DA	4eba00bc	jsr	$298(pc)		transferência
+21	19	0x01EA	263c00000082	move.l	#$82, d3		
+21	19	0x01F0	605a	bra.b	$24c		transferência
+21	23	0x01F2	2eac0006	move.l	$6(a4), (a7)		
+21	23	0x01F6	2f6c000a0004	move.l	$a(a4), $4(a7)		
+21	23	0x01FC	2444	movea.l	d4, a2		
+21	23	0x01FE	4857	pea.l	(a7)		
+21	23	0x0200	a87c	line-a	0xA87C	BACKPAT	trap
+21	27	0x01E2	263c206f6b20	move.l	#$206f6b20, d3		
+21	27	0x01E8	6062	bra.b	$24c		transferência
+22	0	0x019E	486f003c	pea.l	$3c(a7)		
+22	0	0x01A2	4eba0428	jsr	$5cc(pc)		transferência
+22	1	0x01AC	486f003c	pea.l	$3c(a7)		
+22	1	0x01B0	4eba07e6	jsr	$998(pc)		transferência
+22	2	0x01BC	486f003c	pea.l	$3c(a7)		
+22	2	0x01C0	2f04	move.l	d4, -(a7)		
+22	2	0x01C2	2f0a	move.l	a2, -(a7)		
+22	2	0x01C4	4eba0394	jsr	$55a(pc)		transferência
+22	3	0x01D0	486f003c	pea.l	$3c(a7)		
+22	3	0x01D4	4eba013e	jsr	$314(pc)		transferência
+22	4	0x01DE	486f003c	pea.l	$3c(a7)		
+22	4	0x01E2	4eba0340	jsr	$524(pc)		transferência
+22	10	0x01EC	486f003c	pea.l	$3c(a7)		
+22	10	0x01F0	2f04	move.l	d4, -(a7)		
+22	10	0x01F2	2f0a	move.l	a2, -(a7)		
+22	10	0x01F4	4eba0390	jsr	$586(pc)		transferência
+22	15	0x020A	486f003c	pea.l	$3c(a7)		
+22	15	0x020E	4eba09f0	jsr	$c00(pc)		transferência
+22	16	0x027C	486f003c	pea.l	$3c(a7)		
+22	16	0x0280	4eba077a	jsr	$9fc(pc)		transferência
+22	17	0x021A	206f003c	movea.l	$3c(a7), a0		
+22	17	0x021E	2050	movea.l	(a0), a0		
+22	17	0x0220	0c2800fe0011	cmpi.b	#$fe, $11(a0)		
+22	17	0x0226	64000094	bcc.w	$2bc		transferência
+22	19	0x02B6	263c00000174	move.l	#$174, d3		
+22	19	0x02BC	2005	move.l	d5, d0		
+22	19	0x02BE	c18c	exg.l	d0, a4		
+22	19	0x02C0	2f430078	move.l	d3, $78(a7)		
+22	19	0x02C4	4fef0054	lea.l	$54(a7), a7		
+22	19	0x02C8	4cdf0478	movem.l	(a7)+, d3-d6/a2		
+22	19	0x02CC	205f	movea.l	(a7)+, a0		
+22	19	0x02CE	4fef000c	lea.l	$c(a7), a7		
+22	19	0x02D2	4ed0	jmp	(a0)		transferência
+22	20	0x029A	486f003c	pea.l	$3c(a7)		
+22	20	0x029E	4eba0b62	jsr	$e02(pc)		transferência
+22	21	0x028A	486f003c	pea.l	$3c(a7)		
+22	21	0x028E	4eba0aac	jsr	$d3c(pc)		transferência
+22	22	0x02AA	486f003c	pea.l	$3c(a7)		
+22	22	0x02AE	4eba0686	jsr	$936(pc)		transferência
+22	27	0x0200	263c206f6b20	move.l	#$206f6b20, d3		
+22	27	0x0206	600000b4	bra.w	$2bc		transferência
+23	0	0x0CA8	4857	pea.l	(a7)		
+23	0	0x0CAA	4eb900000d3e	jsr	$d3e.l		transferência
+23	1	0x0CB4	4857	pea.l	(a7)		
+23	1	0x0CB6	4eb900001c4c	jsr	$1c4c.l		transferência
+23	2	0x0CDC	4857	pea.l	(a7)		
+23	2	0x0CDE	2f06	move.l	d6, -(a7)		
+23	2	0x0CE0	2f0a	move.l	a2, -(a7)		
+23	2	0x0CE2	4eb900001d78	jsr	$1d78.l		transferência
+23	3	0x0CC2	4857	pea.l	(a7)		
+23	3	0x0CC4	4eb900001cda	jsr	$1cda.l		transferência
+23	4	0x0CCE	4857	pea.l	(a7)		
+23	4	0x0CD0	4eb900001d5a	jsr	$1d5a.l		transferência
+23	10	0x0CDA	7601	moveq	#$1, d3		
+23	10	0x0CDC	4857	pea.l	(a7)		
+23	10	0x0CDE	2f06	move.l	d6, -(a7)		
+23	10	0x0CE0	2f0a	move.l	a2, -(a7)		
+23	10	0x0CE2	4eb900001d78	jsr	$1d78.l		transferência
+23	11	0x0CDA	7601	moveq	#$1, d3		
+23	11	0x0CDC	4857	pea.l	(a7)		
+23	11	0x0CDE	2f06	move.l	d6, -(a7)		
+23	11	0x0CE0	2f0a	move.l	a2, -(a7)		
+23	11	0x0CE2	4eb900001d78	jsr	$1d78.l		transferência
+23	14	0x0CF6	4857	pea.l	(a7)		
+23	14	0x0CF8	3f05	move.w	d5, -(a7)		
+23	14	0x0CFA	4eb900001de0	jsr	$1de0.l		transferência
+23	19	0x0D04	263c00000240	move.l	#$240, d3		
+23	19	0x0D0A	601e	bra.b	$d2a		transferência
+23	20	0x0D0C	4857	pea.l	(a7)		
+23	20	0x0D0E	4eb900001f5e	jsr	$1f5e.l		transferência
+23	21	0x0D1C	4857	pea.l	(a7)		
+23	21	0x0D1E	4eb900001ee2	jsr	$1ee2.l		transferência
+23	27	0x0CEE	263c206f6b20	move.l	#$206f6b20, d3		
+23	27	0x0CF4	6034	bra.b	$d2a		transferência
+24	0	0x0218	2f0a	move.l	a2, -(a7)		
+24	0	0x021A	3f2a0008	move.w	$8(a2), -(a7)		
+24	0	0x021E	4eba01cc	jsr	$3ec(pc)		transferência
+24	1	0x0228	2f0a	move.l	a2, -(a7)		
+24	1	0x022A	2f2f003c	move.l	$3c(a7), -(a7)		
+24	1	0x022E	4eba04fa	jsr	$72a(pc)		transferência
+24	2	0x023A	2f0a	move.l	a2, -(a7)		
+24	2	0x023C	2f2f003c	move.l	$3c(a7), -(a7)		
+24	2	0x0240	4eba012c	jsr	$36e(pc)		transferência
+24	3	0x0248	2f0a	move.l	a2, -(a7)		
+24	3	0x024A	4eba00d0	jsr	$31c(pc)		transferência
+24	4	0x0252	2f0a	move.l	a2, -(a7)		
+24	4	0x0254	4eba00fc	jsr	$352(pc)		transferência
+24	5	0x025C	2f0a	move.l	a2, -(a7)		
+24	5	0x025E	2f2f003c	move.l	$3c(a7), -(a7)		
+24	5	0x0262	4eba060c	jsr	$870(pc)		transferência
+24	6	0x028E	2f0a	move.l	a2, -(a7)		
+24	6	0x0290	2f2f003c	move.l	$3c(a7), -(a7)		
+24	6	0x0294	4eba0910	jsr	$ba6(pc)		transferência
+24	10	0x029C	2f0a	move.l	a2, -(a7)		
+24	10	0x029E	2f2f003c	move.l	$3c(a7), -(a7)		
+24	10	0x02A2	4eba0108	jsr	$3ac(pc)		transferência
+24	11	0x02AA	2f0a	move.l	a2, -(a7)		
+24	11	0x02AC	2f2f003c	move.l	$3c(a7), -(a7)		
+24	11	0x02B0	4eba011c	jsr	$3ce(pc)		transferência
+24	13	0x0284	2f0a	move.l	a2, -(a7)		
+24	13	0x0286	4eba1714	jsr	$199c(pc)		transferência
+24	19	0x0272	7601	moveq	#$1, d3		
+24	19	0x0274	3006	move.w	d6, d0		
+24	19	0x0276	7202	moveq	#$2, d1		
+24	19	0x0278	c081	and.l	d1, d0		
+24	19	0x027A	6744	beq.b	$2c0		transferência
+24	26	0x02B8	2f0a	move.l	a2, -(a7)		
+24	26	0x02BA	4eba0748	jsr	$a04(pc)		transferência
+24	27	0x026A	263c206f6b20	move.l	#$206f6b20, d3		
+24	27	0x0270	604e	bra.b	$2c0		transferência
+25	0	0x024E	2053	movea.l	(a3), a0		
+25	0	0x0250	4a280010	tst.b	$10(a0)		
+25	0	0x0254	670000ae	beq.w	$304		transferência
+25	1	0x0266	2f2f005a	move.l	$5a(a7), -(a7)		
+25	1	0x026A	2f0b	move.l	a3, -(a7)		
+25	1	0x026C	4eba0a60	jsr	$cce(pc)		transferência
+25	2	0x0278	486f002a	pea.l	$2a(a7)		
+25	2	0x027C	2f2f0034	move.l	$34(a7), -(a7)		
+25	2	0x0280	4eba0af2	jsr	$d74(pc)		transferência
+25	3	0x0288	486f002a	pea.l	$2a(a7)		
+25	3	0x028C	4eba00d2	jsr	$360(pc)		transferência
+25	4	0x0294	486f002a	pea.l	$2a(a7)		
+25	4	0x0298	4eba0a96	jsr	$d30(pc)		transferência
+25	8	0x02A0	486f002a	pea.l	$2a(a7)		
+25	8	0x02A4	4eba0b26	jsr	$dcc(pc)		transferência
+25	10	0x0278	486f002a	pea.l	$2a(a7)		
+25	10	0x027C	2f2f0034	move.l	$34(a7), -(a7)		
+25	10	0x0280	4eba0af2	jsr	$d74(pc)		transferência
+25	11	0x0278	486f002a	pea.l	$2a(a7)		
+25	11	0x027C	2f2f0034	move.l	$34(a7), -(a7)		
+25	11	0x0280	4eba0af2	jsr	$d74(pc)		transferência
+25	14	0x02B6	486f002a	pea.l	$2a(a7)		
+25	14	0x02BA	4eba18a2	jsr	$1b5e(pc)		transferência
+25	15	0x02F8	486f002a	pea.l	$2a(a7)		
+25	15	0x02FC	4eba0dfa	jsr	$10f8(pc)		transferência
+25	19	0x02C2	263c00000240	move.l	#$240, d3		
+25	19	0x02C8	302f002e	move.w	$2e(a7), d0		
+25	19	0x02CC	02400010	andi.w	#$10, d0		
+25	19	0x02D0	6632	bne.b	$304		transferência
+25	20	0x02D8	486f002a	pea.l	$2a(a7)		
+25	20	0x02DC	4eba1e78	jsr	$2156(pc)		transferência
+25	21	0x02E8	486f002a	pea.l	$2a(a7)		
+25	21	0x02EC	4eba1e04	jsr	$20f2(pc)		transferência
+25	27	0x02AE	263c206f6b20	move.l	#$206f6b20, d3		
+25	27	0x02B4	604e	bra.b	$304		transferência

@@ -1,0 +1,202 @@
+80.dsk ['Apple Extras', 'Applications', 'Assistants', 'DesktopPrinters DB', 'Mac OS Read Me Files', 'System Folder', 'Utilities']
+System Folder/Control Panels/Appearance b'APPC' 0 241833
+  {'apcp': 1, 'nrct': 1, 'mach': 1, 'STR ': 2, 'DITL': 7, 'dftb': 3, 'CNTL': 16, 'ldes': 1, 'MENU': 5, 'rgb ': 1, 'FREF': 1, 'BNDL': 1, 'STR#': 2, 'icl8': 1, 'icl4': 1, 'ICN#': 1, 'cicn': 12, 'clut': 19, 'ppat': 6, 'ics#': 1, 'ics4': 1, 'ics8': 1, 'PICT': 27, 'ALRT': 3, 'MBAR': 1, 'SIZE': 2, 'dlgx': 4, 'CCI™': 1, 'dctb': 1, 'DLOG': 2, 'hdlg': 1, 'alrx': 3, 'gdir': 1, 'hfdr': 1, 'DLGX': 1, 'ictb': 1, 'LDEF': 1, 'CODE': 2, 'DATA': 1, 'vers': 2}
+  b'vers' 1 None 54 01008000000003312e302b312e302c20436f7079
+  b'vers' 2 None 21 08008000000003382e300a4d6163204f5320382e
+System Folder/Extensions/Appearance Extension b'INIT' 105512 611315
+  {'vers': 2, 'ics#': 119, 'ICN#': 90, 'ics8': 117, 'ics4': 116, 'icl8': 88, 'icl4': 88, 'icm#': 27, 'icm4': 25, 'icm8': 27, 'TMPL': 1, 'isrv': 1, 'INIT': 2, 'clut': 1, 'cicn': 4, 'snd ': 2, 'STR ': 2, 'CNTL': 2, 'sfn#': 1, 'pref': 1, 'sfs#': 1, 'sfe#': 1, 'MBDF': 2, 'MDEF': 2, 'CDEF': 26, 'WDEF': 7, 'proc': 1, 'ALRT': 2, 'alrx': 2, 'DITL': 2, 'dftb': 1, 'ROv#': 1, 'sysz': 1, 'BNDL': 1, 'FREF': 1, 'appr': 1, 'cfrg': 1}
+  b'vers' 1 None 54 01008000000003312e302b312e302c20436f7079
+  b'vers' 2 None 21 08008000000003382e300a4d6163204f5320382e
+  b'CDEF' 63 None 748 600a000043444546003f000048e7e0c84eba01e0
+  b'CDEF' 0 None 744 600a0000434445460000000048e7e0c84eba01dc
+  b'CDEF' 1 None 744 600a0001434445460001000048e7e0c84eba01dc
+  b'CDEF' 2 Bevel Buttons 14978 600a0000434445460002000048e7e0c84eba00f0
+  b'CDEF' 23 Push Buttons 11614 600a0000434445460017000048e7e0c84eba00f0
+  b'CDEF' 7 Chasing Arrows 2439 600a0000434445460007000048e7e0c84eba00f0
+  b'CDEF' 15 Clock 13884 600a000043444546000f000048e7e0c84eba00f0
+  b'CDEF' 9 Separator Lines 2639 600a0000434445460009000048e7e0c84eba00f0
+  b'CDEF' 17 Edit Text 8043 600a0000434445460011000048e7e0c84eba00f0
+  b'CDEF' 21 Window Header 2510 600a0000434445460015000048e7e0c84eba00f0
+  b'CDEF' 10 Group Box 6119 600a000043444546000a000048e7e0c84eba00f0
+  b'CDEF' 20 Icon 3384 600a0000434445460014000048e7e0c84eba00f0
+  b'CDEF' 11 Image Well 6636 600a000043444546000b000048e7e0c84eba00f0
+  b'CDEF' 22 List Box 7708 600a0000434445460016000048e7e0c84eba00f0
+  b'CDEF' 6 Little Arrows 4606 600a0000434445460006000048e7e0c84eba00f0
+  b'CDEF' 19 Picture 3768 600a0000434445460013000048e7e0c84eba00f0
+  b'CDEF' 14 Placard 2802 600a000043444546000e000048e7e0c84eba00f0
+  b'CDEF' 12 Popup Arrow 2831 600a000043444546000c000048e7e0c84eba00f0
+  b'CDEF' 25 Popup Button 10131 600a0000434445460019000048e7e0c84eba00f0
+  b'CDEF' 5 Progress Bar 7356 600a0000434445460005000048e7e0c84eba00f0
+  b'CDEF' 24 Scroll Bars 13329 600a0000434445460018000048e7e0c84eba00f0
+  b'CDEF' 3 None 11071 600a0000434445460003000048e7e0c84eba00f0
+  b'CDEF' 18 Static Text 3527 600a0000434445460012000048e7e0c84eba00f0
+  b'CDEF' 8 Tabs 13814 600a0000434445460008000048e7e0c84eba00f0
+  b'CDEF' 4 DisclosureTriangles 5784 600a0000434445460004000048e7e0c84eba00f2
+  b'CDEF' 16 User Pane 2097 600a0000434445460010000048e7e0c84eba00f0
+  b'cfrg' 0 None 392 0000000000000000000000010000000000000000
+System Folder/Finder b'FNDR' 2917600 496519
+  {'DITL': 51, 'ALRT': 47, 'alrx': 47, 'STR#': 95, 'acur': 1, 'CURS': 12, 'STR ': 69, 'fvew': 110, 'RECT': 2, 'DLOG': 5, 'dctb': 3, 'CGLU': 1, 'fmap': 20, 'fcds': 8, 'fcol': 3, 'fmn2': 30, 'cicn': 11, 'PICT': 2, 'WDEF': 1, 'dlgx': 3, 'scsz': 1, 'erm#': 1, 'aete': 1, 'fdm2': 22, 'fabi': 2, 'LDEF': 4, 'oktb': 1, 'SIZE': 1, 'CODE': 2, 'ics8': 67, 'ics4': 67, 'ics#': 67, 'pltt': 1, 'tycr': 1, 'fvl8': 1, 'hmnu': 21, 'SICN': 1, 'minw': 1, 'ICN#': 79, 'icl4': 79, 'icl8': 79, 'fndl': 14, 'FREF': 42, 'finf': 2, 'CNTL': 2, 'ICON': 1, 'MENU': 2, 'hdlg': 1, 'cfrg': 1, 'vers': 2}
+  b'cfrg' 0 None 420 0000000000000000000000010000000000000000
+  b'vers' 1 None 54 08008000000003382e302b382e302c20436f7079
+  b'vers' 2 None 21 08008000000003382e300a4d6163204f5320382e
+System Folder/Preferences/Appearance Preferences b'pref' 0 452
+  {'STR#': 1, 'clut': 1, 'pref': 1}
+System Folder/System b'zsys' 954384 5480116
+  {'ALRT': 40, 'BNDL': 1, 'boot': 3, 'bst#': 1, 'CDEF': 5, 'clut': 4, 'cmtb': 7, 'CNTL': 14, 'ctb ': 3, 'CURS': 13, 'dbex': 1, 'dcmp': 4, 'DITL': 107, 'DLOG': 64, 'DRVR': 30, 'DSAT': 2, 'fmap': 2, 'fovr': 13, 'FREF': 8, 'FRSV': 1, 'GDEF': 1, 'gnld': 1, 'gpch': 52, 'gtbl': 34, 'ICN#': 44, 'ICON': 31, 'ics#': 61, 'ics4': 59, 'ics8': 55, 'indl': 2, 'INTL': 2, 'itl0': 18, 'itl1': 18, 'itl2': 12, 'itl4': 15, 'itlb': 1, 'itlc': 1, 'itlm': 1, 'KCHR': 21, 'kcs#': 23, 'KMAP': 3, 'LDEF': 5, 'lmem': 2, 'lpch': 21, 'lstr': 8, 'mcky': 7, 'MENU': 9, 'mitq': 1, 'mst#': 4, 'mstr': 3, 'ntrb': 11, 'PACK': 11, 'PAT ': 5, 'PAT#': 1, 'PICT': 41, 'ppat': 3, 'ppci': 1, 'ppt#': 1, 'proc': 14, 'ptbl': 1, 'ptch': 13, 'PTCH': 7, 'RECT': 2, 'resf': 1, 'rgb ': 8, 'ROv#': 5, 'ROvr': 1, 'scod': 12, 'sfvr': 3, 'SICN': 24, 'sift': 18, 'snd ': 10, 'STR ': 126, 'STR#': 82, 'thng': 35, 'TWIT': 1, 'WDEF': 5, 'accl': 3, 'bpch': 1, 'card': 9, 'dimg': 1, 'dctb': 15, 'dspf': 1, 'ecf2': 16, 'ecfg': 10, 'enet': 16, 'flst': 2, 'hdlg': 21, 'hmnu': 9, 'icl4': 40, 'icl8': 39, 'INIT': 1, 'inpm': 1, 'itlk': 16, 'KCAP': 21, 'kcs4': 23, 'ltlk': 12, 'mntr': 1, 'prob': 7, 'pslt': 31, 'shal': 2, 'snth': 8, 'thn#': 1, 'tokn': 2, 'vdig': 7, 'vdpm': 24, 'vm  ': 2, 'lodr': 1, 'dbag': 1, 'gbly': 1, 'gusd': 1, 'onot': 1, 'qtcm': 1, 'nlib': 12, 'gmra': 1, 'gdef': 2, 'ndrv': 11, 'expt': 1, 'dmfd': 2, 'cfm ': 2, 'ncmp': 2, 'gnxt': 1, 'FKEY': 2, 'MDEF': 1, 'MBDF': 1, 'slut': 1, 'dlgx': 2, 'ictb': 1, 'nfd#': 1, 'nrt#': 1, 'MACA': 1, 'MPNT': 1, 'MDRW': 1, 'SIZE': 1, 'AINI': 6, 'SERD': 1, 'nsrd': 1, 'nift': 13, 'clok': 1, 'adio': 3, 'nsnd': 2, 'code': 7, 'gnth': 1, 'bfdf': 31, 'i2c ': 1, 'bfim': 24, 'bmgr': 3, 'tdig': 1, 'scal': 1, 'dcod': 1, 'hqda': 3, 'drsc': 1, 'dcrd': 1, 'pg&e': 4, 'cmu!': 1, 'ndlc': 1, 'epch': 1, 'citt': 3, 'nitt': 2, 'gcko': 1, 'cicn': 15, 'ADBS': 3, 'KSWP': 1, 'pnll': 1, 'osl ': 3, 'cpud': 1, 'cfrg': 12, 'MACS': 1, 'atlk': 2, 'drvr': 1, 'iopc': 2, 'lmgr': 2, 'otdr': 1, 'otlm': 1, 'wart': 2, 'wctb': 1, 'cctb': 1, 'vers': 2, 'acur': 1, 'picb': 1, 'hfdr': 1, 'wedg': 2, 'rtt#': 1, 'ppcc': 1, 'pmap': 2, 'pixs': 12, 'fld#': 1, 'FOND': 3, 'FONT': 3, 'NFNT': 1, 'audt': 1}
+  b'CDEF' 61 None 1006 600a000043444546003d00024e56ff6248e71f78
+  b'CDEF' 63 None 5404 600a000043444546003f00004efa00024e56ffcc
+  b'CDEF' 1 None 3172 600a0001434445460001000b4e56ff7848e71e78
+  b'CDEF' 62 None 1108 4e56fff448e707082a2e00083e2e0012286e000e
+  b'CDEF' 0 None 1350 600a0000434445460000000b4e56ffc648e71f78
+  b'cfrg' 0 None 632 0000000000000000000000010000000000000000
+  b'cfrg' 19 None 1004 0000000000000000000000010000000000000000
+  b'cfrg' 31 None 812 0000000000000000000000010000000000000000
+  b'cfrg' 28 None 648 0000000000000000000000010000000000000000
+  b'cfrg' 25 None 1332 0000000000000000000000010000000000000000
+  b'cfrg' 22 None 812 0000000000000000000000010000000000000000
+  b'cfrg' 16 None 864 0000000000000000000000010000000000000000
+  b'cfrg' 13 None 916 0000000000000000000000010000000000000000
+  b'cfrg' 10 None 812 0000000000000000000000010000000000000000
+  b'cfrg' 7 None 864 0000000000000000000000010000000000000000
+  b'cfrg' 4 None 920 0000000000000000000000010000000000000000
+  b'cfrg' 1 None 864 0000000000000000000000010000000000000000
+  b'vers' 2 None 21 08008000000003382e300a4d6163204f5320382e
+  b'vers' 1 None 54 08008000000003382e302b382e302c20436f7079
+85.dsk ['Apple Extras', 'Applications', 'Assistants', 'Cleanup At Startup', 'DesktopPrinters DB', 'Internet', 'Mac OS Read Me Files', 'OpenFolderListDF\r', 'System Folder', 'Utilities', 'Web Pages']
+System Folder/Appearance/Desktop Pictures/3D Graphics/Capsule b'JPEG' 139679 61321
+  {'ICN#': 1, 'icl8': 1, 'pnot': 1, 'PICT': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 66 01108000000003312e3137312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/3D Graphics/Tub b'JPEG' 161424 10098
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 65 01108000000003312e3136312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/3D Graphics/UFO 1 b'JPEG' 86411 7128
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 65 01108000000003312e3136312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/3D Graphics/UFO 2 b'JPEG' 98233 7530
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 65 01108000000003312e3136312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Convergency/Convergence 1 b'JPEG' 99744 6025
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Convergency/Convergence 10 b'JPEG' 68565 4937
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Convergency/Convergence 11 b'JPEG' 60583 4777
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Convergency/Convergence 4 b'JPEG' 118209 6247
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Photos/Bottles b'JPEG' 288214 58822
+  {'ICN#': 1, 'icl8': 1, 'pnot': 1, 'PICT': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 51 01108000000003312e3128312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Photos/Golden Poppy b'JPEG' 163008 7752
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 51 01108000000003312e3128312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Photos/Mac OS Background b'JPEG' 21397 4492
+  {'PICT': 1, 'pnot': 1, 'icl8': 1, 'ICN#': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 55 01108000000003312e312c312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Desktop Pictures/Photos/Shutters b'JPEG' 280427 59624
+  {'ICN#': 1, 'icl8': 1, 'pnot': 1, 'PICT': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 51 01108000000003312e3128312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Appearance/Sound Sets/Platinum Sounds b'tsnd' 0 1094612
+  {'snd#': 2, 'snd ': 68, 'vers': 2, 'ftag': 1}
+  b'snd#' 1001 drag sounds 620 0001000e776d6f76000100050028000000000000
+  b'snd#' 1000 effects sounds 5108 000100746d6e756f00020005003c00000203009b
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+  b'ftag' 0 None 38 01011080000f506c6174696e756d20536f756e64
+System Folder/Appearance/Theme Files/Apple platinum b'pltn' 0 333886
+  {'icl8': 1, 'ICN#': 1, 'ics#': 1, 'ics4': 1, 'ics8': 1, 'BNDL': 1, 'FREF': 1, 'tthm': 1, 'icl4': 1, 'TMPL': 1, 'PICT': 9, 'CNTL': 1, 'DITL': 1, 'DLOG': 1, 'clut': 21, 'dftb': 1, 'dlgx': 1, 'scen': 8, 'tvar': 1, 'vers': 2, 'ftag': 1}
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Control Panels/Appearance b'APPC' 183986 452104
+  {'LDEF': 1, 'apcp': 1, 'STR ': 2, 'STR#': 16, 'BNDL': 2, 'FREF': 7, 'icl4': 1, 'icl8': 4, 'ICN#': 4, 'ics#': 4, 'ics4': 1, 'ics8': 4, 'cicn': 6, 'MPSR': 2, 'ALRT': 2, 'DITL': 11, 'MBAR': 1, 'MENU': 13, 'dlgx': 7, 'dctb': 1, 'DLOG': 4, 'alrx': 3, 'gdir': 1, 'DLGX': 1, 'TEXT': 1, 'styl': 1, 'hmnu': 3, 'aedt': 4, 'CCI™': 1, 'hfdr': 1, 'CNTL': 36, 'tab#': 1, 'dftb': 7, 'aete': 1, 'ldes': 2, 'hdlg': 2, 'ppat': 44, 'hlit': 1, 'cfrg': 1, 'SIZE': 1, 'vers': 2, 'ftag': 1}
+  b'cfrg' 0 None 88 0000000000000000000000010000000000000000
+  b'vers' 1 None 54 01108000000003312e312b312e312c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+System Folder/Finder b'FNDR' 1870234 638602
+  {'fmap': 20, 'STR#': 92, 'fvew': 141, 'DITL': 58, 'ALRT': 54, 'alrx': 54, 'acur': 1, 'CURS': 18, 'STR ': 68, 'icl8': 87, 'ICN#': 87, 'icl4': 87, 'ics8': 68, 'ics#': 68, 'ics4': 68, 'fmn2': 43, 'DLOG': 5, 'dctb': 3, 'CGLU': 1, 'fcds': 8, 'fcol': 3, 'cicn': 11, 'PICT': 2, 'WDEF': 1, 'dlgx': 3, 'scsz': 1, 'erm#': 1, 'Copy': 1, 'fdm2': 25, 'fabi': 2, 'oktb': 1, 'vers': 2, 'SIZE': 1, 'CODE': 2, 'pltt': 1, 'tycr': 1, 'tab#': 1, 'fvl8': 1, 'hmnu': 22, 'icns': 1, 'fndl': 14, 'FREF': 42, 'finf': 1, 'LDEF': 1, 'CNTL': 2, 'ICON': 1, 'MENU': 2, 'hdlg': 1, 'ldes': 1, 'SABT': 38, 'sabi': 2, 'aete': 1, 'minw': 1, 'cfrg': 1, 'ftag': 1}
+  b'vers' 1 None 54 08508000000003382e352b382e352c20436f7079
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+  b'cfrg' 0 None 200 0000000000000000000000010000000000000000
+System Folder/System b'zsys' 4072175 6125138
+  {'ftag': 1, 'zsyr': 1, 'MACS': 1, 'vers': 2, 'cfrg': 9, 'cpud': 1, 'mnrm': 1, 'mlrm': 1, 'itl4': 15, 'itlm': 1, 'nvlc': 1, 'nvrs': 1, 'tdat': 1, 'frg#': 2, 'tbdf': 1, 'sfs#': 1, 'sfn#': 1, 'sfe#': 1, 'pref': 1, 'crsr': 9, 'dftb': 2, 'alrx': 2, 'icns': 3, 'icm8': 19, 'icm4': 16, 'icm#': 20, 'lgri': 1, 'isrv': 1, 'osl ': 3, 'pnll': 1, 'KSWP': 1, 'ADBS': 4, 'pthg': 2, 'gcko': 1, 'nitt': 2, 'citt': 3, 'epch': 1, 'cmu!': 1, 'pg&e': 4, 'dcrd': 1, 'drsc': 1, 'edid': 1, 'tovr': 3, 'tinf': 4, 'dovr': 2, 'hqda': 3, 'tdig': 1, 'ppct': 1, 'bstr': 1, 'htab': 1, 'scal': 1, 'dcod': 1, 'code': 2, 'i2c ': 1, 'gnth': 1, 'nsnd': 1, 'adio': 2, 'clok': 1, 'nift': 14, 'nsrd': 1, 'SERD': 1, 'ROv#': 1, 'SIZE': 2, 'scod': 10, 'lmem': 1, 'MDRW': 1, 'MPNT': 1, 'MACA': 1, 'p2u#': 1, 'TEXT': 2, 'ppci': 1, 'nrt#': 1, 'nfd#': 1, 'fld#': 1, 'fomp': 10, 'cdek': 4, 'cdci': 4, 'uchr': 1, 'loc#': 1, 'utos': 11, 'ufqc': 23, 'ufrm': 23, 'utom': 30, 'tprp': 1, 'tnam': 6, 'thdr': 1, 'uhdr': 1, 'uesd': 1, 'ufrs': 1, 'slut': 1, 'dimg': 1, 'MBDF': 3, 'MDEF': 3, 'FKEY': 2, 'gnxt': 1, 'cfrf': 1, 'fovr': 8, 'ncmp': 2, 'dmfd': 2, 'stty': 2, 'ptch': 9, 'expt': 1, 'ndrv': 14, 'gdef': 2, 'gmra': 1, 'ntrb': 13, 'nlib': 18, 'dem ': 2, 'bfdf': 35, 'bfim': 29, 'bmgr': 3, 'qtcm': 1, 'gpch': 44, 'onot': 1, 'gtbl': 15, 'gusd': 1, 'gbly': 1, 'dbag': 1, 'lodr': 1, 'cctb': 1, 'wctb': 1, 'dctb': 14, 'MENU': 11, 'FREF': 8, 'dlgx': 3, 'CNTL': 17, 'BNDL': 1, 'ALRT': 43, 'wart': 2, 'DLOG': 59, 'DITL': 105, 'STR#': 86, 'otlm': 1, 'otdr': 1, 'lmgr': 2, 'iopc': 2, 'drvr': 1, 'atlk': 2, 'AINI': 8, 'vm  ': 3, 'vdpm': 13, 'vdig': 11, 'tokn': 2, 'thn#': 1, 'snth': 8, 'shal': 2, 'pslt': 16, 'prob': 7, 'ltlk': 12, 'kcs4': 23, 'KCAP': 23, 'itlk': 9, 'INIT': 1, 'icl8': 47, 'icl4': 47, 'hmnu': 10, 'hdlg': 17, 'flst': 2, 'enet': 17, 'ecfg': 10, 'ecf2': 16, 'dspf': 1, 'card': 9, 'bpch': 1, 'accl': 3, 'WDEF': 13, 'TWIT': 1, 'thng': 45, 'STR ': 159, 'snd ': 12, 'sift': 18, 'SICN': 25, 'sfvr': 3, 'ROvr': 1, 'rgb ': 8, 'resf': 1, 'RECT': 2, 'PTCH': 2, 'ptbl': 1, 'proc': 15, 'ppt#': 1, 'ppat': 3, 'PICT': 39, 'PAT#': 1, 'PAT ': 5, 'PACK': 11, 'mstr': 3, 'mst#': 4, 'mitq': 1, 'mcky': 7, 'lstr': 8, 'LDEF': 5, 'KMAP': 3, 'kcs#': 23, 'KCHR': 21, 'itlc': 1, 'itlb': 1, 'itl2': 12, 'itl1': 18, 'itl0': 18, 'INTL': 2, 'indl': 2, 'ics8': 67, 'ics4': 68, 'ics#': 71, 'ICON': 32, 'ICN#': 52, 'gnld': 1, 'GDEF': 1, 'FRSV': 1, 'fmap': 2, 'DSAT': 2, 'DRVR': 26, 'dcmp': 4, 'dbex': 1, 'CURS': 40, 'ctb ': 3, 'cmtb': 7, 'clut': 5, 'cicn': 20, 'CDEF': 33, 'bst#': 1, 'boot': 4, 'pixs': 12, 'pmap': 2, 'rtt#': 1, 'wedg': 2, 'hfdr': 1, 'picb': 1, 'ppcc': 1, 'acur': 1, 'sfnt': 2, 'FOND': 4, 'NFNT': 4, 'audt': 1}
+  b'vers' 2 None 21 08508000000003382e350a4d6163204f5320382e
+  b'vers' 1 None 54 08508000000003382e352b382e352c20436f7079
+  b'cfrg' 0 None 928 0000000000000000000000010000000000000000
+  b'cfrg' 49 None 772 0000000000000000000000010000000000000000
+  b'cfrg' 52 None 1620 0000000000000000000000010000000000000000
+  b'cfrg' 34 None 1256 0000000000000000000000010000000000000000
+  b'cfrg' 25 None 1508 0000000000000000000000010000000000000000
+  b'cfrg' 16 None 928 0000000000000000000000010000000000000000
+  b'cfrg' 55 None 876 0000000000000000000000010000000000000000
+  b'cfrg' 4 None 812 0000000000000000000000010000000000000000
+  b'cfrg' 1 None 756 0000000000000000000000010000000000000000
+  b'CDEF' 61 None 1006 600a000043444546003d00024e56ff6248e71f78
+  b'CDEF' 63 None 1392 600a000043444546003f0000aafe072000000000
+  b'CDEF' 1 None 1392 600a0001434445460001000baafe072000000000
+  b'CDEF' 0 None 1076 600a0000434445460000000baafe072000000000
+  b'CDEF' 27 None 412 600a000043444546001b0002aafe072000000000
+  b'CDEF' 16 None 396 600a00004344454600100002aafe072000000000
+  b'CDEF' 4 None 396 600a00004344454600040002aafe072000000000
+  b'CDEF' 8 None 396 600a00004344454600080002aafe072000000000
+  b'CDEF' 23 None 396 600a00004344454600170002aafe072000000000
+  b'CDEF' 18 None 396 600a00004344454600120002aafe072000000000
+  b'CDEF' 3 None 396 600a00004344454600030002aafe072000000000
+  b'CDEF' 24 None 396 600a00004344454600180002aafe072000000000
+  b'CDEF' 26 None 396 600a000043444546001a0002aafe072000000000
+  b'CDEF' 5 None 396 600a00004344454600050002aafe072000000000
+  b'CDEF' 25 None 396 600a00004344454600190002aafe072000000000
+  b'CDEF' 12 None 396 600a000043444546000c0002aafe072000000000
+  b'CDEF' 14 None 396 600a000043444546000e0002aafe072000000000
+  b'CDEF' 19 None 396 600a00004344454600130002aafe072000000000
+  b'CDEF' 6 None 396 600a00004344454600060002aafe072000000000
+  b'CDEF' 22 None 396 600a00004344454600160002aafe072000000000
+  b'CDEF' 11 None 396 600a000043444546000b0002aafe072000000000
+  b'CDEF' 20 None 396 600a00004344454600140002aafe072000000000
+  b'CDEF' 10 None 396 600a000043444546000a0002aafe072000000000
+  b'CDEF' 21 None 396 600a00004344454600150002aafe072000000000
+  b'CDEF' 17 None 396 600a00004344454600110002aafe072000000000
+  b'CDEF' 9 None 396 600a00004344454600090002aafe072000000000
+  b'CDEF' 15 None 396 600a000043444546000f0002aafe072000000000
+  b'CDEF' 7 None 412 600a00004344454600070002aafe072000000000
+  b'CDEF' 2 None 396 600a00004344454600020002aafe072000000000
+  b'CDEF' -32767 None 1338 600a0000434445460000000b4e56ffc848e71f78
+  b'CDEF' -63 None 5426 600a000043444546003f00004efa00024e56ffcc
+  b'CDEF' -1 None 3172 600a0001434445460001000b4e56ff7848e71e78
+  b'CDEF' 62 None 1108 4e56fff448e707082a2e00083e2e0012286e000e
+../audio/mac76.dsk ['About Mac OS 7.6', 'Apple Extras', 'System Folder']
+System Folder/Finder b'FNDR' 0 515019
+  {'hjcr': 362, 'STR#': 30, 'STR ': 40, 'CODE': 228, 'PICT': 23, 'aete': 1, 'ics8': 12, 'DITL': 11, 'icl8': 8, 'SICN': 7, 'CDEF': 1, 'icl4': 8, 'cicn': 7, 'WDEF': 1, 'fdmn': 4, 'fval': 1, 'ICN#': 11, 'DLOG': 3, 'scsz': 1, 'acur': 1, 'hcsl': 1, 'ALRT': 7, 'MACS': 1, 'gest': 1, 'ics4': 12, 'fAni': 1, 'pltt': 1, 'RECT': 2, 'dctb': 1, 'CURS': 7, 'ics#': 12, 'sirz': 1, 'vers': 2, 'SIZE': 1, 'fmnu': 22, 'fmap': 13, 'fvew': 67}
+  b'CDEF' 128 None 288 000000014e56ffec48e7031847eeffec2c2e0008
+  b'vers' 1 None 50 07568000000005372e352e3625372e352e362c20
+  b'vers' 2 None 30 07608000000003372e361353797374656d20536f
+System Folder/System b'zsys' 274782 4394425
+  {'ALRT': 39, 'BNDL': 1, 'boot': 3, 'bst#': 1, 'CDEF': 5, 'clut': 4, 'cmtb': 7, 'CNTL': 14, 'ctb ': 3, 'CURS': 13, 'dbex': 1, 'dcmp': 4, 'DITL': 106, 'DLOG': 64, 'DRVR': 26, 'DSAT': 2, 'fmap': 2, 'fovr': 11, 'FREF': 8, 'FRSV': 1, 'gnld': 1, 'gpch': 47, 'gtbl': 31, 'ICN#': 41, 'ICON': 29, 'ics#': 57, 'ics4': 56, 'ics8': 52, 'indl': 2, 'INTL': 2, 'itl0': 17, 'itl1': 17, 'itl2': 11, 'itl4': 14, 'itlb': 1, 'itlc': 1, 'itlm': 1, 'KCHR': 20, 'kcs#': 22, 'KMAP': 3, 'LDEF': 5, 'lmem': 2, 'lpch': 21, 'lstr': 8, 'mcky': 7, 'MENU': 8, 'mitq': 1, 'mst#': 4, 'mstr': 3, 'PACK': 11, 'PAT ': 5, 'PAT#': 1, 'PICT': 38, 'ppat': 2, 'ppci': 1, 'ppt#': 1, 'proc': 14, 'ptbl': 1, 'ptch': 13, 'PTCH': 7, 'RECT': 2, 'resf': 1, 'rgb ': 8, 'ROv#': 6, 'ROvr': 1, 'scod': 12, 'sfvr': 3, 'SICN': 24, 'sift': 18, 'snd ': 9, 'STR ': 90, 'STR#': 75, 'thng': 29, 'WDEF': 5, 'accl': 3, 'bpch': 1, 'card': 9, 'dimg': 1, 'dctb': 14, 'dspf': 1, 'ecf2': 16, 'ecfg': 10, 'enet': 16, 'flst': 2, 'hdlg': 21, 'hmnu': 9, 'icl4': 38, 'icl8': 37, 'INIT': 1, 'inpm': 1, 'itlk': 15, 'KCAP': 18, 'kcs4': 22, 'ltlk': 12, 'mntr': 1, 'prob': 7, 'pslt': 31, 'shal': 2, 'snth': 8, 'thn#': 1, 'timd': 8, 'tokn': 2, 'vdig': 6, 'vdpm': 23, 'vm  ': 2, 'lodr': 1, 'MDEF': 1, 'MBDF': 1, 'slut': 1, 'dmfd': 2, 'ncmp': 2, 'nlib': 8, 'ntrb': 8, 'gnxt': 1, 'gbly': 1, 'gusd': 1, 'onot': 1, 'qtcm': 1, 'gmra': 1, 'gdef': 1, 'GDEF': 1, 'pg&e': 3, 'SERD': 1, 'nsrd': 1, 'MACA': 1, 'MPNT': 1, 'MDRW': 1, 'TWIT': 1, 'SIZE': 1, 'bmgr': 3, 'bfim': 16, 'bfdf': 23, 'code': 7, 'ndrv': 5, 'i2c ': 1, 'nift': 12, 'clok': 1, 'adio': 2, 'nsnd': 2, 'gnth': 1, 'ADBS': 3, 'KSWP': 1, 'cmu!': 1, 'dbag': 1, 'ndlc': 1, 'nitt': 2, 'epch': 1, 'FKEY': 2, 'cicn': 11, 'citt': 2, 'gcko': 1, 'pnll': 1, 'cpud': 1, 'cfrg': 7, 'MACS': 1, 'AINI': 5, 'atlk': 2, 'drvr': 1, 'iopc': 2, 'lmgr': 2, 'otdr': 1, 'otlm': 1, 'wart': 2, 'acfg': 1, 'wctb': 1, 'cctb': 1, 'vers': 2, 'acur': 1, 'picb': 1, 'hfdr': 1, 'wedg': 2, 'rtt#': 1, 'ppcc': 1, 'pmap': 2, 'pixs': 12, 'fld#': 1, 'FOND': 3, 'FONT': 3, 'audt': 1, 'dtpp': 1}
+  b'CDEF' 1 None 3202 600a0001434445460001000b4e56ff7848e71e78
+  b'CDEF' 63 None 3905 a89f65720012090100001576000303ff00003ff6
+  b'CDEF' 62 None 822 a89f65720012090100000454000303ff00003f04
+  b'CDEF' 61 None 882 a89f657200120901000003ee000303fc00003dcc
+  b'CDEF' 0 None 1147 a89f65720012090100000546000303ff00003d8c
+  b'cfrg' 22 None 412 0000000000000000000000010000000000000000
+  b'cfrg' 16 None 520 0000000000000000000000010000000000000000
+  b'cfrg' 13 None 572 0000000000000000000000010000000000000000
+  b'cfrg' 10 None 412 0000000000000000000000010000000000000000
+  b'cfrg' 7 None 464 0000000000000000000000010000000000000000
+  b'cfrg' 4 None 520 0000000000000000000000010000000000000000
+  b'cfrg' 1 None 464 0000000000000000000000010000000000000000
+  b'vers' 2 None 30 07608000000003372e361353797374656d20536f
+  b'vers' 1 None 46 07608000000003372e3623372e362c20a9204170
